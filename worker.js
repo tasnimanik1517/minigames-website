@@ -1,4 +1,7 @@
-// minigames-website worker: serves the static site from ASSETS, plus one tiny
+import { DurableObject } from 'cloudflare:workers';
+
+// minigames-website worker: serves the static site from ASSETS, plus two API routes.
+// GET /api/room/<game>/<CODE> (WebSocket): a room where friends play online, see GameRoom below.
 // API route — GET /api/craft?a=<name>&b=<name> -> { "name": "...", "emoji": "..." }
 // Results come from Groq (needs the GROQ_API_KEY secret); without it the route
 // answers 503 {"error":"unconfigured"} and the site behaves exactly as before.
@@ -130,6 +133,8 @@ async function craft(url, env, ctx) {
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
+    const room = ROOM_PATH.exec(url.pathname);
+    if (room) return openRoom(request, env, url, room[1], room[2]);
     if (url.pathname === '/api/craft') {
       if (request.method !== 'GET') return json({ error: 'bad_input' }, 400);
       return craft(url, env, ctx);
@@ -137,3 +142,133 @@ export default {
     return env.ASSETS.fetch(request);
   },
 };
+
+/* ---------- online rooms ----------
+ * One Durable Object per game + code ("tic-tac-toe:K7XQ2M"). The first browser to connect
+ * takes seat 0, the next seat 1, and so on up to `seats` (2-4). The room only relays: each
+ * move a player sends is passed to the others and kept in a short log, so a player who
+ * reloads or loses signal gets the game back. `seal` messages stay hidden until every seat
+ * has sent one (Rock Paper Scissors: nobody sees the other's pick first). Rooms forget
+ * everything a day after their last message. */
+const ROOM_PATH = /^\/api\/room\/([a-z0-9-]{1,40})\/([A-Z0-9]{4,8})$/;
+const DAY = 24 * 60 * 60 * 1000;
+// games that have an online mode; any other name gets a 404, so rooms are only made for real games
+const ONLINE_GAMES = new Set(['tic-tac-toe', 'tic-tac-toe-4x4-4-in-a-row', 'four-in-a-row', 'rock-paper-scissors']);
+
+function openRoom(request, env, url, game, code) {
+  if (!ONLINE_GAMES.has(game)) return json({ error: 'not_found' }, 404);
+  if (request.headers.get('Upgrade') !== 'websocket') return json({ error: 'expected_websocket' }, 426);
+  const origin = request.headers.get('Origin');
+  if (origin) {
+    let host = '';
+    try { host = new URL(origin).host; } catch (e) { /* bad origin */ }
+    if (host !== url.host) return json({ error: 'forbidden' }, 403);
+  }
+  if (!env.ROOMS) return json({ error: 'unconfigured' }, 503);
+  const stub = env.ROOMS.get(env.ROOMS.idFromName(game + ':' + code));
+  return stub.fetch(request);
+}
+
+export class GameRoom extends DurableObject {
+  async fetch(request) {
+    const url = new URL(request.url);
+    const cid = url.searchParams.get('cid') || '';
+    if (!/^[A-Za-z0-9]{8,40}$/.test(cid)) return json({ error: 'bad_input' }, 400);
+    const want = Math.min(4, Math.max(2, parseInt(url.searchParams.get('seats'), 10) || 2));
+
+    const now = Date.now();
+    let room = await this.ctx.storage.get('room');
+    if (!room || now - room.touched > DAY) room = { max: want, seats: [], log: [], sealed: {}, touched: now };
+
+    const pair = new WebSocketPair();
+    const client = pair[0], server = pair[1];
+    let seat = room.seats.indexOf(cid);
+    if (seat < 0 && room.seats.length >= room.max) {
+      // everyone is already here: say so, then close
+      this.ctx.acceptWebSocket(server, ['full']);
+      server.send(JSON.stringify({ t: 'full' }));
+      server.close(4000, 'full');
+      return new Response(null, { status: 101, webSocket: client });
+    }
+    if (seat < 0) { seat = room.seats.length; room.seats.push(cid); }
+    // the same player in a newer tab or after a reload replaces the older connection
+    for (const old of this.ctx.getWebSockets('s' + seat)) { try { old.close(4001, 'replaced'); } catch (e) { /* already closed */ } }
+    this.ctx.acceptWebSocket(server, ['s' + seat]);
+    server.serializeAttachment({ seat });
+    room.touched = now;
+    await this.ctx.storage.put('room', room);
+    await this.ctx.storage.setAlarm(now + DAY + 60000);
+    server.send(JSON.stringify({ t: 'welcome', seat, max: room.max, log: room.log, seats: this.seatInfo(room, server) }));
+    this.broadcast({ t: 'presence', seats: this.seatInfo(room, server) }, server);
+    return new Response(null, { status: 101, webSocket: client });
+  }
+
+  online(seat, extra) {
+    if (extra && (extra.deserializeAttachment() || {}).seat === seat) return true;
+    return this.ctx.getWebSockets('s' + seat).some(ws => ws.readyState === 1);
+  }
+  seatInfo(room, extra) {
+    return room.seats.map((c, i) => ({ seat: i, online: this.online(i, extra) }));
+  }
+  broadcast(msg, except) {
+    const text = JSON.stringify(msg);
+    for (const ws of this.ctx.getWebSockets()) {
+      if (ws === except || ws.readyState !== 1) continue;
+      const a = ws.deserializeAttachment();
+      if (!a || typeof a.seat !== 'number') continue;
+      try { ws.send(text); } catch (e) { /* closing */ }
+    }
+  }
+
+  async webSocketMessage(ws, raw) {
+    if (typeof raw !== 'string' || raw.length > 4096) return;
+    let m;
+    try { m = JSON.parse(raw); } catch (e) { return; }
+    if (!m || typeof m.t !== 'string') return;
+    if (m.t === 'ping') { ws.send('{"t":"pong"}'); return; }
+    const a = ws.deserializeAttachment();
+    if (!a || typeof a.seat !== 'number') return;
+    if (m.t === 'bye') { this.broadcast({ t: 'left', seat: a.seat }, ws); return; } // chose to stop, not a lost connection
+    const room = await this.ctx.storage.get('room');
+    if (!room) return;
+    room.touched = Date.now();
+    if (m.t === 'msg') {
+      if (m.reset) { // a new game: named, so that two players who both press "Play again" start it once
+        const ep = String(m.reset).slice(0, 40);
+        if (ep === room.epoch) return;
+        room.epoch = ep; room.log = []; room.sealed = {};
+      }
+      room.log.push({ from: a.seat, d: m.d });
+      if (room.log.length > 600) room.log.splice(0, room.log.length - 600);
+      await this.ctx.storage.put('room', room);
+      this.broadcast({ t: 'msg', from: a.seat, d: m.d, reset: !!m.reset }, ws);
+    } else if (m.t === 'seal') {
+      const k = String(m.k || '').slice(0, 40);
+      const box = room.sealed[k] || (room.sealed[k] = {});
+      box[a.seat] = m.d;
+      if (Object.keys(box).length >= room.max) {
+        delete room.sealed[k];
+        room.log.push({ from: -1, k: k, d: box });
+        await this.ctx.storage.put('room', room);
+        this.broadcast({ t: 'unseal', k: k, d: box });
+      } else {
+        await this.ctx.storage.put('room', room);
+        this.broadcast({ t: 'sealed', k: k, from: a.seat }, ws);
+      }
+    }
+  }
+
+  async webSocketClose(ws, code) {
+    try { ws.close(code === 1005 || code === 1006 ? 1000 : code, 'bye'); } catch (e) { /* already closed */ }
+    const room = await this.ctx.storage.get('room');
+    if (room) this.broadcast({ t: 'presence', seats: this.seatInfo(room) }, ws);
+  }
+  async webSocketError(ws) { return this.webSocketClose(ws, 1011); }
+
+  async alarm() {
+    const room = await this.ctx.storage.get('room');
+    if (!room) return;
+    if (Date.now() - room.touched >= DAY && this.ctx.getWebSockets().length === 0) await this.ctx.storage.deleteAll();
+    else await this.ctx.storage.setAlarm(room.touched + DAY + 60000);
+  }
+}

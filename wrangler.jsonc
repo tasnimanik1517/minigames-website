@@ -7,6 +7,12 @@
   "compatibility_date": "2026-10-01",
   "workers_dev": true,
   "preview_urls": true,
+  // Online rooms for playing with a friend (see GameRoom in worker.js). SQLite-backed, so
+  // they run on the Workers Free plan.
+  "durable_objects": {
+    "bindings": [{ "name": "ROOMS", "class_name": "GameRoom" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["GameRoom"] }],
   "assets": {
     "binding": "ASSETS",
     "directory": "./dist",
