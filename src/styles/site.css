@@ -337,6 +337,15 @@ h1, h2, h3 { font-family: var(--font-display); line-height: 1.15; letter-spacing
     max-height: none; min-height: 0; border-radius: 20px; overflow: hidden; box-shadow: var(--shadow-lg);
   }
 }
+/* Computer screens and other wide screens: one big landscape frame that fills the screen's height,
+   whatever the game's own shape. Square and tall games then lay out with a side column (see sdk/mg.css). */
+@media (min-width: 760px) and (min-aspect-ratio: 5/4) {
+  .game-stage { padding-top: 14px; }
+  .game-frame {
+    --fh: max(300px, calc(100svh - var(--header-h) - 28px));
+    aspect-ratio: 16 / 10; width: min(100%, 1280px, calc(var(--fh) * 1.6));
+  }
+}
 .game-frame:fullscreen { width: 100vw; height: 100vh; max-height: none; aspect-ratio: auto; border-radius: 0; }
 .game-frame:-webkit-full-screen { width: 100vw; height: 100vh; max-height: none; border-radius: 0; }
 .game-frame.is-pseudo-fs {

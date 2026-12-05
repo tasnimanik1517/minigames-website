@@ -484,4 +484,17 @@
     }
   };
   window.MG = MG;
+
+  /* PC view: when a square or tall game sits in a wide frame (a computer screen, a phone held sideways,
+     full screen), the score bar and buttons move to a side column so the board can use the full height. */
+  (function () {
+    var tall = +(root.getAttribute('data-aspect') || 0);
+    if (!tall || tall > 1.1 || (window.GAME_OPTIONS || {}).showcase) return;
+    function check() {
+      var w = window.innerWidth, h = window.innerHeight;
+      root.classList.toggle('mg-wide', w >= 460 && h > 0 && w / h >= 1.3);
+    }
+    check();
+    window.addEventListener('resize', check);
+  })();
 })();

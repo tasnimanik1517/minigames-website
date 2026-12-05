@@ -54,6 +54,19 @@ button { font: inherit; color: inherit; }
   flex-wrap: wrap;
 }
 .mg-spacer { flex: 1 1 auto; }
+/* PC view (mg.js sets .mg-wide on wide frames): a game that has its own bar under the play area (dice, mode
+   switch, controls) gets the play area on the left at full height and the score bar and its bars stacked in a
+   column on the right. Games without such a bar keep the score bar on top. Overlays still cover the whole frame. */
+.mg-wide .mg-root:not(.mg-noside):has(> .mg-hud + * ~ :not(.mg-overlay):not(.mg-sr):not([hidden])) {
+  display: grid; grid-template-columns: minmax(0, 1fr) clamp(200px, 28%, 330px); grid-template-rows: auto minmax(0, 1fr);
+  grid-auto-rows: auto;
+}
+.mg-wide .mg-root:not(.mg-noside):has(> .mg-hud + * ~ :not(.mg-overlay):not(.mg-sr):not([hidden])) > .mg-hud { grid-column: 2; grid-row: 1; flex-wrap: wrap; align-content: flex-start; padding: 14px 14px 6px 6px; }
+.mg-wide .mg-root:not(.mg-noside):has(> .mg-hud + * ~ :not(.mg-overlay):not(.mg-sr):not([hidden])) > .mg-hud + * { grid-column: 1; grid-row: 1 / span 9; min-height: 0; min-width: 0; height: 100%; padding-block: 12px; }
+.mg-wide .mg-root:not(.mg-noside):has(> .mg-hud + * ~ :not(.mg-overlay):not(.mg-sr):not([hidden])) > .mg-hud + * ~ :not(.mg-overlay):not(.mg-sr):not([hidden]) { grid-column: 2; min-width: 0; align-self: center; padding-left: 6px; padding-right: 14px; }
+.mg-wide .mg-modeseg { flex-direction: column; width: 100%; }
+.mg-wide .mg-modeseg button { justify-content: flex-start; }
+.mg-wide .mg-modes { justify-items: stretch; }
 .mg-pill {
   display: inline-flex; align-items: baseline; gap: 6px; padding: 6px 11px; border-radius: 999px;
   background: var(--g-surface); box-shadow: inset 0 0 0 1px var(--g-line);

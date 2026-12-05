@@ -487,7 +487,7 @@ ${scripts(ctx)}
 /* ------------------------------------------------------------------ game frame (iframe document) */
 export function gameFrame(ctx, g, parts) {
   return `<!doctype html>
-<html lang="en" data-slug="${g.slug}"${g.formerSlug ? ` data-former="${g.formerSlug}"` : ''}>
+<html lang="en" data-slug="${g.slug}" data-aspect="${(([w, h]) => +(w / h).toFixed(3))(g.aspect.split('/').map(Number))}"${g.formerSlug ? ` data-former="${g.formerSlug}"` : ''}>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">

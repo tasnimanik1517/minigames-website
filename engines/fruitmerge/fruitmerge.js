@@ -46,7 +46,7 @@
   var live = h('p', { class: 'mg-sr', 'aria-live': 'polite' });
   var overlay = h('div', { class: 'mg-overlay', hidden: true });
   var main = h('div', { class: 'fm-main' }, cv);
-  var root = h('div', { class: 'mg-root fm' },
+  var root = h('div', { class: 'mg-root fm mg-noside' },
     h('div', { class: 'mg-hud' }, h('span', { class: 'mg-pill fm-score' }, h('small', { text: 'Score' }), scoreEl), h('span', { class: 'mg-pill' }, h('small', { text: 'Best' }), bestEl), nextPill,
       h('span', { class: 'mg-spacer' }), restartBtn, soundBtn),
     main, ladder, live, overlay);

@@ -47,7 +47,7 @@
   var controls = h('div', { class: 'dn-controls' }, duckBtn, jumpBtn);
   var stage = h('div', { class: 'dn-stage' }, canvas);
   var overlay = h('div', { class: 'mg-overlay', hidden: true });
-  var root = h('div', { class: 'mg-root dn' },
+  var root = h('div', { class: 'mg-root dn mg-noside' },
     h('div', { class: 'mg-hud' }, pill('Score', scoreEl), pill('Speed', speedEl), pill('Best', bestEl),
       h('span', { class: 'mg-spacer' }), pauseBtn, soundBtn),
     stage, controls, overlay);
