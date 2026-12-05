@@ -2,7 +2,7 @@
   "slug": "tic-tac-toe",
   "title": "Tic Tac Toe",
   "seoTitle": "Tic Tac Toe – Play Online vs Computer or 2 Players",
-  "description": "Play Tic Tac Toe online for free against the computer (Easy, Medium or unbeatable Hard) or with a friend on the same device. Quick rounds, no download.",
+  "description": "Play Tic Tac Toe free against the computer (Easy, Medium or unbeatable Hard), or with a friend online with a link or on one device. No download.",
   "tagline": "Three in a row wins. Can you beat Hard mode?",
   "categories": [
     "board",
@@ -34,7 +34,7 @@
     ]
   ],
   "added": "2026-11-02",
-  "updated": "2026-11-11",
+  "updated": "2026-12-05",
   "popularity": 95,
   "featured": false,
   "color": "#2F6BFF",
@@ -109,7 +109,7 @@
       "faq": [
         [
           "How do I play with a friend?",
-          "Open the options under the board and choose 2 Players. You take turns on the same device: X first, then O."
+          "Two ways. To play online, tap Play online under the board and send the link to your friend: the game starts as soon as they open it, and you can keep playing rounds together. To share one device, open the options and choose 2 Players. X goes first, then O."
         ],
         [
           "What is the best first move?",

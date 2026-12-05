@@ -65,7 +65,7 @@
 .cf-status { margin: 0; font-size: clamp(15px, 3.8vmin, 18px); font-weight: 800; letter-spacing: -.01em; text-align: center; }
 .cf-status.is-good { color: var(--g-good); }
 .cf-status.is-bad { color: var(--g-bad); }
-.cf-bar { display: flex; justify-content: center; padding: 0 12px 12px; }
+.cf-bar { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 8px; padding: 0 12px 12px; }
 
 .cf.is-showcase { zoom: 2; }
 .cf.is-showcase .mg-hud { display: none; }

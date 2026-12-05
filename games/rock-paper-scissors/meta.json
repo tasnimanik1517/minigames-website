@@ -2,7 +2,7 @@
   "slug": "rock-paper-scissors",
   "title": "Rock Paper Scissors",
   "seoTitle": "Rock Paper Scissors – Play Online vs Computer",
-  "description": "Play Rock Paper Scissors online against a computer that learns your patterns, or with a friend on one device. Best of 3, best of 5 or endless. Free, no download.",
+  "description": "Play Rock Paper Scissors online against a computer that learns your patterns, or with a friend online or on one device. Free, no download.",
   "tagline": "Can you outsmart a computer that learns?",
   "categories": [
     "casual",
@@ -28,7 +28,7 @@
     ]
   ],
   "added": "2026-11-02",
-  "updated": "2026-11-02",
+  "updated": "2026-12-05",
   "popularity": 90,
   "featured": false,
   "color": "#FF8A1F",
@@ -72,9 +72,10 @@
       ]
     },
     {
-      "h": "Two players, one device",
+      "h": "Playing with a friend",
       "p": [
-        "Choose 2 Players in the options. Player 1 taps a move, which stays hidden. Player 2 then picks, and both hands are revealed together."
+        "To play online, tap Play online and send the link to your friend. You both pick a move, and neither of you can see the other’s choice until both have picked. Then both hands are revealed together, and the score is kept for both of you.",
+        "To share one device, choose 2 Players in the options. Player 1 taps a move, which stays hidden. Player 2 then picks, and both hands are revealed together."
       ]
     },
     {
