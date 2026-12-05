@@ -11,6 +11,9 @@ const I = {
   expand: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>',
   share: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7.5 7.5 12 3l4.5 4.5"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>',
   chevron: '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>',
+  chevronLeft: '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg>',
+  play: '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M8 5.6v12.8a1 1 0 0 0 1.5.86l10.2-6.4a1 1 0 0 0 0-1.72L9.5 4.74A1 1 0 0 0 8 5.6Z"/></svg>',
+  dice: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="8.5" cy="8.5" r="1.4" fill="currentColor" stroke="none"/><circle cx="15.5" cy="15.5" r="1.4" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.4" fill="currentColor" stroke="none"/></svg>',
   bolt: '<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M13.5 2 4 13.5h6.5L9.5 22 20 9.5h-6.6L13.5 2Z"/></svg>',
   shield: '<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 2 4 5v6.5c0 5 3.4 9 8 10.5 4.6-1.5 8-5.5 8-10.5V5l-8-3Zm-1.2 13.6-3.5-3.5 1.4-1.4 2.1 2.1 4.6-4.6 1.4 1.4-6 6Z"/></svg>',
   phone: '<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 2h8a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Zm0 3v13h8V5H8Zm4 14.2a1 1 0 1 0 0 2 1 1 0 0 0 0-2Z"/></svg>',
@@ -140,9 +143,9 @@ const capSizes = {
   4: '(min-width: 1320px) 315px, (min-width: 860px) 23vw, (min-width: 560px) 31vw, 46vw',
   5: '(min-width: 1320px) 250px, (min-width: 1100px) 19vw, (min-width: 860px) 23vw, (min-width: 560px) 31vw, 46vw',
 };
-export function grid(list, { eagerCount = 4, label = '' } = {}) {
+export function grid(list, { eagerCount = 4, label = '', cls = '' } = {}) {
   const cap = list.length <= 5 ? Math.max(3, list.length) : 0;
-  return `<div class="grid-wrap"><div class="grid${cap ? ' max-' + cap : ''}"${label ? ` aria-label="${esc(label)}"` : ''}>
+  return `<div class="grid-wrap"><div class="grid${cap ? ' max-' + cap : ''}${cls ? ' ' + cls : ''}"${label ? ` aria-label="${esc(label)}"` : ''}>
 ${list.map((g, i) => tile(g, { eager: i < eagerCount, priority: i === 0, sizes: cap ? capSizes[cap] : undefined })).join('\n')}
 </div></div>`;
 }
@@ -154,8 +157,10 @@ export function adSlot(name) {
 
 /* One card per category for the homepage "Browse by category" section: the category's most
  * popular game provides the picture, the whole card links to the category page. */
-export function catCard(c, games) {
-  const top = games.filter(g => g.categories.includes(c.slug)).sort((a, b) => b.popularity - a.popularity)[0];
+export function catCard(c, games, used = new Set()) {
+  const inCat = games.filter(g => g.categories.includes(c.slug)).sort((a, b) => b.popularity - a.popularity);
+  const top = inCat.find(g => !used.has(g.slug)) || inCat[0]; // no two cards with the same picture
+  used.add(top.slug);
   return `<a class="cat-card" href="${u('/' + c.slug + '-games/')}" style="--cc:${c.color}">
 <span class="cat-card-media">${picture(top, { sizes: '(min-width: 1280px) 300px, (min-width: 860px) 23vw, (min-width: 560px) 31vw, 46vw' })}</span>
 <span class="cat-card-info"><span class="cat-card-name"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path fill="currentColor" d="${c.icon}"/></svg>${esc(c.name)} games</span><span class="cat-card-count">${c.count} games</span></span>
@@ -174,7 +179,22 @@ export function pageHome(ctx) {
   const fresh = [...games].sort((a, b) => b.added.localeCompare(a.added));
   const sectioned = games.length >= site.sectionedHomeAt;
   const catsWithGames = categories.filter(c => c.count >= 3);
-  const first = popular[0];
+  const friends = popular.filter(g => g.categories.includes('two-player')).slice(0, 10);
+  // The hero shows the newest game while it is new, otherwise the most played one
+  const heroIsNew = (Date.now() - Date.parse(fresh[0].added)) / 864e5 < 14;
+  const hero = heroIsNew ? fresh[0] : popular[0];
+  const first = hero;
+  const catBy = Object.fromEntries(categories.map(c => [c.slug, c]));
+  const moods = [
+    { cat: catBy['two-player'], emoji: '🤝', title: 'Play with a friend', sub: n => `${n} games · online too` },
+    { cat: catBy.puzzle, emoji: '🧩', title: 'Train your brain', sub: n => `${n} puzzles` },
+    { cat: catBy.arcade, emoji: '⚡', title: 'Quick reflexes', sub: n => `${n} arcade games` },
+    { cat: catBy.word, emoji: '🔤', title: 'Word games', sub: n => `${n} word games` },
+  ].filter(m => m.cat && m.cat.count >= 3);
+  const shelf = (id, title, list, more) => `<section class="wrap home-section" aria-labelledby="${id}-h">
+    <div class="section-head"><h2 id="${id}-h">${esc(title)}</h2><span class="shelf-tools">${more ? `<a class="see-all" href="${u(more)}">See all ${I.chevron}</a>` : ''}<button class="shelf-btn" type="button" data-dir="-1" aria-label="Scroll ${esc(title.toLowerCase())} back" hidden>${I.chevronLeft}</button><button class="shelf-btn" type="button" data-dir="1" aria-label="Scroll ${esc(title.toLowerCase())} forward" hidden>${I.chevron}</button></span></div>
+    <div class="recent-row shelf">${list.map((g, i) => tile(g, { eager: id === 'popular' && i < 4, sizes: '(min-width: 1100px) 250px, (min-width: 560px) 34vw, 62vw' })).join('\n')}</div>
+  </section>`;
   const faq = [
     ['What are mini games?', 'Mini games are short, simple browser games you can start in seconds — classics like Snake and Tic Tac Toe, puzzles, and quick two-player games. Every game on this site is free and runs in your browser.'],
     ['Do I need to download anything or sign up?', 'No. Every game plays instantly in your browser on your phone or computer. There is nothing to download and no account to create.'],
@@ -185,7 +205,7 @@ export function pageHome(ctx) {
     title: `Play ${games.length} Mini Games Online Free – No Download`,
     ogTitle: 'MiniGames.website – Free mini games, ready to play',
     description: `Play ${games.length} free mini games online — Snake, 2048, Tic Tac Toe, Dino Runner and more. Instant play on phone or computer. No download, no sign-up.`,
-    preload: `<link rel="preload" as="image" type="image/avif" imagesrcset="${u('/' + first.slug + '/thumb-400.avif')} 400w, ${u('/' + first.slug + '/thumb-800.avif')} 800w" imagesizes="(min-width: 1280px) 200px, (min-width: 860px) 23vw, (min-width: 560px) 31vw, 46vw" fetchpriority="high">\n`,
+    preload: `<link rel="preload" as="image" type="image/avif" imagesrcset="${u('/' + first.slug + '/thumb-400.avif')} 400w, ${u('/' + first.slug + '/thumb-800.avif')} 800w" imagesizes="(min-width: 1100px) 600px, (min-width: 760px) 50vw, 92vw" fetchpriority="high">\n`,
     jsonld: [
       { '@context': 'https://schema.org', '@type': 'WebSite', '@id': site.url + '/#website', name: site.name, alternateName: ['MiniGames', 'Mini Games Website', 'minigames.website'], url: site.url + '/', inLanguage: 'en', publisher: { '@id': site.url + '/#org' } },
       { '@context': 'https://schema.org', '@type': 'Organization', '@id': site.url + '/#org', name: site.name, url: site.url + '/', logo: { '@type': 'ImageObject', url: site.url + '/icon-512.png', width: 512, height: 512 } },
@@ -195,27 +215,43 @@ export function pageHome(ctx) {
 <body class="page-home">
 ${header({ active: 'home' })}
 <main id="main">
-  <section class="wrap home-intro">
-    <h1>Free mini games, <span>ready to play</span></h1>
+  <section class="hero" aria-labelledby="hero-h">
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <p class="hero-eyebrow">${games.length} free games · no download · no sign-up</p>
+        <h1 id="hero-h">Free mini games, <span>ready to play</span></h1>
+        <p class="hero-sub">Classics, puzzles and games for two that start in a second on your phone or computer.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="${u('/' + hero.slug + '/')}">${I.play}<span>Play ${esc(hero.title)}</span></a>
+          <a class="btn btn-soft" href="${u('/all-games/')}" data-surprise="${esc(games.map(g => g.slug).join(' '))}">${I.dice}<span>Surprise me</span></a>
+        </div>
+      </div>
+      <a class="hero-card" href="${u('/' + hero.slug + '/')}" style="--tc:${hero.color}" aria-label="Play ${esc(hero.title)}">
+        <span class="hero-card-media">${picture(hero, { eager: true, priority: true, sizes: '(min-width: 1100px) 600px, (min-width: 760px) 50vw, 92vw' })}</span>
+        <span class="hero-card-label"><span class="hero-card-kicker">${heroIsNew ? 'New game' : 'Most played'}</span><span class="hero-card-title">${esc(hero.title)}</span><span class="hero-card-play" aria-hidden="true">${I.play}</span></span>
+      </a>
+    </div>
   </section>
-  <section class="wrap recent" id="recent" hidden aria-labelledby="recent-h">
+  <section class="wrap home-section recent" id="recent" hidden aria-labelledby="recent-h">
     <div class="section-head"><h2 id="recent-h">Continue playing</h2></div>
-    <div class="recent-row" id="recent-row"></div>
+    <div class="recent-row shelf" id="recent-row"></div>
   </section>
   <script>${ctx.recentInline}</script>
-  <section class="wrap" aria-labelledby="popular-h">
-    <div class="section-head"><h2 id="popular-h">${sectioned ? 'Popular games' : 'All games'}</h2>${sectioned ? `<a class="see-all" href="${u('/all-games/')}">See all ${I.chevron}</a>` : ''}</div>
-    ${grid(sectioned ? popular.filter(g => !fresh.slice(0, 6).includes(g)).slice(0, 8) : popular, { eagerCount: 5, label: 'Popular games' })}
-  </section>
+  ${sectioned ? `<section class="wrap home-section" aria-labelledby="moods-h">
+    <div class="section-head"><h2 id="moods-h">What do you feel like?</h2></div>
+    <div class="moods">${moods.map(m => `<a class="mood" href="${u('/' + m.cat.slug + '-games/')}" style="--cc:${m.cat.color}"><span class="mood-emoji" aria-hidden="true">${m.emoji}</span><span class="mood-text"><span class="mood-title">${esc(m.title)}</span><span class="mood-sub">${esc(m.sub(m.cat.count))}</span></span></a>`).join('')}</div>
+  </section>` : ''}
+  ${shelf('popular', sectioned ? 'Popular games' : 'All games', popular.filter(g => g !== hero).slice(0, sectioned ? 10 : 99), '/all-games/')}
   ${adSlot('home')}
-  ${sectioned ? `<section class="wrap" aria-labelledby="new-h"><div class="section-head"><h2 id="new-h">New games</h2></div>${grid(fresh.slice(0, 6), { eagerCount: 0 })}</section>
-  <section class="wrap" aria-labelledby="cats-h"><div class="section-head"><h2 id="cats-h">Browse by category</h2><a class="see-all" href="${u('/all-games/')}">See all ${I.chevron}</a></div><div class="cat-cards">
-${catsWithGames.map(c => catCard(c, games)).join('\n')}
-</div></section>` : ''}
-  <section class="wrap home-about">
+  ${sectioned ? shelf('new', 'New games', fresh.filter(g => g !== hero).slice(0, 8)) : ''}
+  ${sectioned && friends.length >= 3 ? shelf('friends', 'Play with a friend', friends, '/two-player-games/') : ''}
+  <section class="wrap home-section home-all">
+    <a class="btn btn-big" href="${u('/all-games/')}">Browse all ${games.length} games ${I.chevron}</a>
+  </section>
+  <section class="wrap home-section home-about">
     <p>MiniGames.website collects small, free browser games — classics, puzzles and quick two-player games — and adds new ones regularly. <a href="${u('/about/')}">More about this site</a></p>
   </section>
-  <section class="wrap home-faq" aria-labelledby="faq-h">
+  <section class="wrap home-section home-faq" aria-labelledby="faq-h">
     <div class="section-head"><h2 id="faq-h">Questions</h2></div>
     <div class="faq">${faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>
   </section>
@@ -326,6 +362,8 @@ export function pageGame(ctx, g) {
   const [aw, ah] = g.aspect.split('/').map(s => +s.trim());
   const [mw, mh] = (g.aspectMobile || g.aspect).split('/').map(s => +s.trim());
   const related = ctx.related[g.slug];
+  const shown = new Set(related.slice(0, 8).map(o => o.slug).concat(g.slug));
+  const side = [...ctx.games].sort((a, b) => b.popularity - a.popularity).filter(o => !shown.has(o.slug)).slice(0, 8);
   const og = site.url + '/' + g.slug + '/og.jpg';
   const plain = t => t.replace(/\[\[(?:[^\]|]+\|)?([^\]]+)\]\]/g, '$1');
   const faqItems = g.sections.flatMap(s => (s.faq || []).map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: plain(a) } })));
@@ -378,12 +416,19 @@ ${header({ cats: false })}
     <div class="section-head"><h2 id="more-h">More games</h2><a class="see-all" href="${u('/all-games/')}">All games ${I.chevron}</a></div>
     <div class="recent-row">${related.slice(0, 8).map(r => tile(r)).join('\n')}</div>
   </section>
-  <article class="wrap game-article prose">
+  <div class="wrap game-body">
+  <article class="game-article prose">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="${u('/')}">Home</a>${I.chevron}<a href="${u('/' + primary.slug + '-games/')}">${esc(primary.name)} games</a>${I.chevron}<span aria-current="page">${esc(g.title)}</span></nav>
     <p class="lede">${rich(g.lede)}</p>
     ${g.sections.map((sec, i) => renderSection(sec, g) + (i === 1 ? adSlot('gameContent') : '')).join('\n    ')}
     <p class="updated">Updated ${fmtDate(g.updated)}</p>
   </article>
+  <aside class="game-side" aria-labelledby="side-h">
+    <div class="section-head"><h2 id="side-h">Popular games</h2></div>
+    <ul class="side-list">${side.map(o => `<li><a href="${u('/' + o.slug + '/')}">${picture(o, { sizes: '112px' })}<span><span class="side-title">${esc(o.shortTitle || o.title)}</span><span class="side-meta">${esc(catLabel(o))} · ${esc(playersLabel(o))}</span></span></a></li>`).join('')}</ul>
+    <a class="see-all side-all" href="${u('/all-games/')}">All ${ctx.games.length} games ${I.chevron}</a>
+  </aside>
+  </div>
   ${adSlot('gameBottom')}
 </main>
 ${footer()}

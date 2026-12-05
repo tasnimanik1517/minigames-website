@@ -416,6 +416,46 @@
       later();
       return later;
     },
+    /** Player mode switch that stays visible under the board, so choosing who to play takes one tap.
+     *  Takes the same cfg as MG.options: groups[0] is the mode (values cpu / pvp / online get icons) and shows
+     *  as big buttons; the other visible groups show as small drop-down chips below it, then cfg.extra() nodes.
+     *  Returns { el, refresh, open, close } like MG.options, so an engine can switch between the two. */
+    modeBar: function (cfg) {
+      var ICONS = {
+        cpu: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="8" width="15" height="11" rx="3.5"/><path d="M12 4.5V8M2.5 13v2M21.5 13v2"/><circle cx="9.3" cy="13.2" r="1.2" fill="currentColor" stroke="none"/><circle cx="14.7" cy="13.2" r="1.2" fill="currentColor" stroke="none"/></svg>',
+        pvp: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8.5" cy="8" r="3"/><circle cx="16.5" cy="9" r="2.5"/><path d="M3 19c0-3 2.5-5 5.5-5s5.5 2 5.5 5M14.5 14.2c.6-.2 1.3-.2 2-.2 2.6 0 4.5 1.8 4.5 4.5"/></svg>',
+        online: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>'
+      };
+      var el = MG.h('div', { class: 'mg-modes' });
+      function render() {
+        var f = document.activeElement, keep = f && el.contains(f) ? f.getAttribute('aria-label') || f.textContent : null;
+        el.innerHTML = '';
+        var mode = cfg.groups[0];
+        var seg = MG.h('div', { class: 'mg-modeseg', role: 'group', 'aria-label': mode.label || 'Mode' });
+        mode.items.forEach(function (it) {
+          var b = MG.h('button', { type: 'button', 'aria-pressed': String(mode.get() === it[0]), html: (ICONS[it[0]] || '') + '<span>' + it[1] + '</span>' });
+          b.addEventListener('click', function () { if (mode.get() !== it[0]) { MG.sfx.tap(); mode.set(it[0]); } render(); });
+          seg.append(b);
+        });
+        el.append(seg);
+        var row = MG.h('div', { class: 'mg-modesub' });
+        cfg.groups.slice(1).forEach(function (g) {
+          if (g.visible && !g.visible()) return;
+          var sel = MG.h('select', { 'aria-label': g.label });
+          g.items.forEach(function (it) { var o = MG.h('option', { value: String(it[0]), text: it[1] }); if (g.get() === it[0]) o.selected = true; sel.append(o); });
+          sel.addEventListener('change', function () {
+            var v = g.items.filter(function (it) { return String(it[0]) === sel.value; })[0];
+            if (v) { MG.sfx.tap(); g.set(v[0]); } render();
+          });
+          row.append(MG.h('label', { class: 'mg-pick' }, MG.h('span', { text: g.label }), sel));
+        });
+        if (cfg.extra) cfg.extra().forEach(function (n) { if (n && n.tagName === 'BUTTON') row.append(n); });
+        if (row.childNodes.length) el.append(row);
+        if (keep) [].slice.call(el.querySelectorAll('button,select')).some(function (n) { if ((n.getAttribute('aria-label') || n.textContent) === keep) { n.focus(); return true; } });
+      }
+      render();
+      return { el: el, refresh: render, open: function () {}, close: function () {} };
+    },
     /** Online play with friends through a shared link (rooms live on /api/room, see worker.js).
      *  MG.online.code: the room code in the page address (?room=CODE), or null.
      *  MG.online(cfg) opens or joins a room and returns { send, seal, leave, seat, link }.

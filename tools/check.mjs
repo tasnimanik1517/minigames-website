@@ -119,11 +119,7 @@ plays['tic-tac-toe'] = await play('tic-tac-toe', async (f) => {
 });
 plays['tic-tac-toe-4x4-4-in-a-row'] = await play('tic-tac-toe-4x4-4-in-a-row', async (f) => {
   // Switch to 2 Players so the scripted line below is deterministic (no CPU replies).
-  await f.click('.mg-chip');
-  await f.waitForTimeout(300);
-  await f.evaluate(() => { const b = [...document.querySelectorAll('.mg-overlay .mg-seg button')].find(x => x.textContent === '2 Players'); if (b) b.click(); });
-  await f.waitForTimeout(200);
-  await f.click('.mg-overlay .mg-btn');
+  await f.click('.mg-modeseg button:has-text("2 Players")');
   await f.waitForTimeout(200);
   // X takes the main diagonal (0, 5, 10, 15) for four in a row; O fills the top row (1, 2, 3).
   for (const i of [0, 1, 5, 2, 10, 3, 15]) { await f.click(`.ttt-cell[data-i="${i}"]`); await f.waitForTimeout(140); }
@@ -133,8 +129,8 @@ plays['tic-tac-toe-4x4-4-in-a-row'] = await play('tic-tac-toe-4x4-4-in-a-row', a
 plays['rock-paper-scissors'] = await play('rock-paper-scissors', async (f) => {
   for (const k of ['r', 'p', 's', 'r']) { await f.press('body', k); await f.waitForTimeout(700); }
   const out = { result: await f.textContent('.rps-result'), detail: await f.textContent('.rps-detail'), history: await f.$$eval('.rps-history li', l => l.length) };
-  await f.click('.mg-chip'); await f.waitForTimeout(200);
-  out.optionGroups = await f.$$eval('.mg-overlay .mg-seg', x => x.length);
+  out.modes = await f.$$eval('.mg-modeseg button', x => x.map(b => b.textContent).join(' / '));
+  out.optionPickers = await f.$$eval('.mg-modes .mg-pick', x => x.length);
   return out;
 });
 plays['2048'] = await play('2048', async (f) => {
@@ -274,11 +270,7 @@ plays['perfect-circle'] = await play('perfect-circle', async (f) => {
 });
 plays['four-in-a-row'] = await play('four-in-a-row', async (f) => {
   // Switch to 2 Players so the scripted line below is deterministic (no CPU replies).
-  await f.click('.mg-chip');
-  await f.waitForTimeout(300);
-  await f.evaluate(() => { const b = [...document.querySelectorAll('.mg-overlay .mg-seg button')].find(x => x.textContent === '2 Players'); if (b) b.click(); });
-  await f.waitForTimeout(200);
-  await f.click('.mg-overlay .mg-btn');
+  await f.click('.mg-modeseg button:has-text("2 Players")');
   await f.waitForTimeout(200);
   // Red wins vertically in column 4 (index 3): Red 3, Yellow 2, Red 3, Yellow 2, Red 3, Yellow 2, Red 3.
   for (const c of [3, 2, 3, 2, 3, 2, 3]) { await f.click(`.cf-col[data-c="${c}"]`); await f.waitForTimeout(450); }

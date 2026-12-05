@@ -101,7 +101,7 @@
     h('div', { class: 'rps-side' }, handB, nameB));
   var overlay = h('div', { class: 'mg-overlay', hidden: true });
   function cap(x) { return x.charAt(0).toUpperCase() + x.slice(1); }
-  var opts = MG.options({
+  var opts = MG.modeBar({ // who to play: always visible under the board
     overlay: overlay, title: 'Game options',
     summary: function () {
       var m = match === 'bo3' ? 'Best of 3' : match === 'bo5' ? 'Best of 5' : 'Endless';
@@ -109,23 +109,22 @@
       return (opp === 'cpu' ? 'vs CPU \u00b7 ' + cap(level) : '2 Players') + ' \u00b7 ' + m;
     },
     groups: [
-      { label: 'Opponent', items: [['cpu', 'vs Computer'], ['pvp', '2 Players'], ['online', 'Online']], get: function () { return opp; },
+      { label: 'Opponent', items: [['cpu', 'Computer'], ['pvp', '2 Players'], ['online', 'Online']], get: function () { return opp; },
         set: function (v) {
-          if (v === 'online') { setTimeout(function () { opts.close(); goOnline(); }, 0); return; }
+          if (v === 'online') { setTimeout(goOnline, 0); return; }
           if (net) { net.leave(); net = null; netOn = false; }
           opp = offlineOpp = v; MG.store.set('opp', v); resetMatch(); syncUi();
         } },
-      { label: 'Difficulty', items: [['easy', 'Easy'], ['normal', 'Normal'], ['hard', 'Hard']], get: function () { return level; }, set: function (v) { level = v; MG.store.set('level', v); resetMatch(); }, visible: function () { return opp === 'cpu'; } },
+      { label: 'Level', items: [['easy', 'Easy'], ['normal', 'Normal'], ['hard', 'Hard']], get: function () { return level; }, set: function (v) { level = v; MG.store.set('level', v); resetMatch(); }, visible: function () { return opp === 'cpu'; } },
       { label: 'Match', items: [['endless', 'Endless'], ['bo3', 'Best of 3'], ['bo5', 'Best of 5']], get: function () { return match; }, set: function (v) { match = v; MG.store.set('match', v); resetMatch(); }, visible: function () { return opp !== 'online'; } }
     ],
     extra: function () {
       if (opp === 'online') return [];
       var r = h('button', { class: 'mg-linkbtn', type: 'button', text: 'Reset score' });
       r.addEventListener('click', function () { resetMatch(); r.textContent = 'Score reset'; });
-      return [opp === 'cpu' && level === 'hard' ? h('p', { class: 'mg-hint', text: 'Hard mode learns your patterns as you play.' }) : null, r].filter(Boolean);
+      return [r];
     }
   });
-  var onlineBtn = MG.onlineButton(function () { goOnline(); });
   var rootEl = h('div', { class: 'mg-root rps' + (FIVE ? ' rps-5' : '') },
     h('div', { class: 'mg-hud' },
       h('span', { class: 'mg-pill rps-a' }, aLabel, aScore),
@@ -134,7 +133,7 @@
       streakPill,
       h('span', { class: 'mg-spacer' }), FIVE ? rulesBtn : null, soundBtn),
     h('div', { class: 'rps-main' }, arena, h('div', { class: 'rps-text' }, result, detail), buttons, histEl),
-    h('div', { class: 'rps-bar' }, opts.el, onlineBtn),
+    h('div', { class: 'rps-bar' }, opts.el),
     overlay);
   document.getElementById('game').append(rootEl);
 
@@ -275,7 +274,7 @@
     myPick = null; friendPicked = false;
     play(a, b, instant);
   }
-  function syncUi() { onlineBtn.hidden = opp === 'online'; labels(); prompt(); }
+  function syncUi() { labels(); prompt(); }
 
   function endMatch() {
     matchOver = true;
