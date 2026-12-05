@@ -32,6 +32,7 @@
       h('span', { class: 'mg-spacer' }), pauseBtn, soundBtn),
     stage, overlay, live);
   document.getElementById('game').append(rootEl);
+  var refit = !SHOW ? MG.fit(rootEl.querySelector('.gm-stage')) : function () {}; // shrink to fit short or narrow frames
   function renderSoundBtn() {
     soundBtn.innerHTML = MG.sound.muted ? ICON.soundOff : ICON.soundOn;
     soundBtn.setAttribute('aria-label', MG.sound.muted ? 'Turn sound on' : 'Turn sound off');

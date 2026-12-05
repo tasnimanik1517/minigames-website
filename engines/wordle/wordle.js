@@ -165,6 +165,7 @@
       h('span', { class: 'mg-spacer' }), pauseBtn, soundBtn),
     h('div', { class: 'wd-main' }, msg, board, keyboard), overlay);
   document.getElementById('game').append(root);
+  var refit = !SHOW ? MG.fit(root.querySelector('.wd-main')) : function () {}; // shrink to fit short or narrow frames
 
   /* ---------- helpers ---------- */
   function renderHud() {

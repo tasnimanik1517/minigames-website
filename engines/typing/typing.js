@@ -125,6 +125,7 @@
     });
   }
   document.getElementById('game').append(root);
+  var refit = !o.showcase ? MG.fit(root.querySelector('.ty-main')) : function () {}; // shrink to fit short or narrow frames
 
   /* ---------- the rainbow keyboard: one colour per finger ---------- */
   var ROWS = [['q', 'w', 'e', 'r', 't', 'y', 'u', 'i', 'o', 'p'], ['a', 's', 'd', 'f', 'g', 'h', 'j', 'k', 'l', ';', "'"],

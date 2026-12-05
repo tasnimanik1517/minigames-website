@@ -41,6 +41,7 @@
       h('span', { class: 'mg-spacer' }), pauseBtn, soundBtn),
     h('div', { class: 'wk-main' }, msg, board), overlay);
   document.getElementById('game').append(root);
+  var refit = !o.showcase ? MG.fit(root.querySelector('.wk-main')) : function () {}; // shrink to fit short or narrow frames
 
   /* ---------- helpers ---------- */
   function rank(s) { var r = RANKS[0]; RANKS.forEach(function (x) { if (s >= x[0]) r = x; }); return r; }

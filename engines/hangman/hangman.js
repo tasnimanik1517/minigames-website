@@ -85,6 +85,7 @@
       h('span', { class: 'mg-spacer' }), pauseBtn, soundBtn),
     h('div', { class: 'hm-main' }, msg, gallows, hintEl, wordEl, keyboard), overlay);
   document.getElementById('game').append(root);
+  var refit = !SHOW ? MG.fit(root.querySelector('.hm-main')) : function () {}; // shrink to fit short or narrow frames
 
   /* ---------- helpers ---------- */
   function renderHud() {
@@ -103,6 +104,7 @@
       wordEl.append(t);
     }
     revealed = done ? answer.length : 0;
+    refit(); // a new word or hint can change the height
     return done;
   }
   function renderParts() {
