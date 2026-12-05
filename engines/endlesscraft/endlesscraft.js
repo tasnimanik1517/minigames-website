@@ -549,7 +549,7 @@
    * player ([name, emoji] pairs, saved), `isAI` marks those names, and `pairCache`
    * remembers pair -> result so a repeated pair never asks the AI twice. The saved
    * 'found' list only ever holds book elements; AI names join `found` at load from aiList. */
-  var pairCache = MG.store.get('pairs', null);
+  var pairCache = MG.store.get('pairs2', null); // v2: answers from the real-words prompt (old 'pairs' held invented names)
   if (!pairCache || typeof pairCache !== 'object') pairCache = {};
   var aiList = MG.store.get('ai', null);
   if (!Array.isArray(aiList)) aiList = [];
@@ -623,7 +623,7 @@
       if (ok && ALL.indexOf(name) < 0 && !registerAI(name, emoji)) ok = false; // by-product names are not discoveries
       if (ok) {
         pairCache[key] = { n: name, e: EMOJI[name] };
-        MG.store.set('pairs', pairCache);
+        MG.store.set('pairs2', pairCache);
         if (onTable) { resolveMix(a, b, name, true); return; }
         // the player cleared the table mid-craft: the discovery still counts
         if (found.indexOf(name) < 0) {
@@ -639,7 +639,7 @@
     var ctrl = null;
     try {
       if (window.AbortController) { ctrl = new AbortController(); timer = setTimeout(function () { ctrl.abort(); }, 12000); }
-      fetch('/api/craft?a=' + encodeURIComponent(a.name) + '&b=' + encodeURIComponent(b.name), ctrl ? { signal: ctrl.signal } : undefined)
+      fetch('/api/craft?v=2&a=' + encodeURIComponent(a.name) + '&b=' + encodeURIComponent(b.name), ctrl ? { signal: ctrl.signal } : undefined)
         .then(function (r) { if (!r.ok) throw new Error('http ' + r.status); return r.json(); })
         .then(function (d) {
           var name = d && typeof d.name === 'string' ? d.name.trim() : '';
@@ -695,7 +695,7 @@
     yes.addEventListener('click', function () {
       closeOverlay(); found = BASE.slice(); fresh = {}; query = ''; search.value = '';
       aiList = []; isAI = {}; pairCache = {};
-      MG.store.set('ai', aiList); MG.store.set('pairs', pairCache); saveFound();
+      MG.store.set('ai', aiList); MG.store.set('pairs2', pairCache); saveFound();
       items.slice().forEach(removeItem); select(null);
       addItem('Water', 34, 50, 'is-pop'); addItem('Fire', 66, 50, 'is-pop');
       renderList(); updateHint(); save(); MG.sfx.tap();

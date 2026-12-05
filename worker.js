@@ -5,13 +5,23 @@
 
 const GROQ_URL = 'https://api.groq.com/openai/v1/chat/completions';
 const GROQ_MODEL = 'openai/gpt-oss-120b';
-const SYSTEM_PROMPT =
-  'You are the crafting engine of a family-friendly element-combining game. ' +
-  'Given two element names, invent the single most plausible or fun result of combining them. ' +
-  'Reply ONLY with a JSON object {"name": "...", "emoji": "..."}. ' +
-  'The name must be 1-3 words in Title Case: a thing, creature, concept, place or phenomenon. ' +
-  'Never a sentence, never the word "Nothing", and do not just repeat an input unless that is truly apt (Water + Water = Puddle is fine). ' +
-  'The emoji must be exactly one emoji that best represents the result.';
+// The answer must read like a real word list, not a fantasy novel: early versions
+// invented coinages ("Flamekin", "Stormsteel") and adjective + noun blends ("Charged Fog").
+const SYSTEM_PROMPT = [
+  'You are the crafting engine of a family-friendly element-combining game.',
+  'Given two elements, answer with the one thing most people would think of first when they hear the two together.',
+  'Rules for the result:',
+  '1. It must be a real, existing, well-known thing: a common English word or an established name you would find in a dictionary or an encyclopedia.',
+  '2. Never invent words. Never glue two words into a new one (not "Flamekin", "Stormsteel", "Ashwood", "Duststorm").',
+  '3. Never describe with an adjective + noun (not "Charged Fog", "Static Dust", "Misty Peak", "Magma Tree"). Use the real word instead.',
+  '4. Prefer simple everyday nouns that a 10-year-old knows. One word is best. Use two or three words only for an established name such as "Hot Air Balloon", "Ice Cream" or "Black Hole".',
+  '5. Good results are things, animals, foods, jobs, places, inventions, sports, weather, myths and famous characters or people, when they clearly fit.',
+  '6. Move the game forward: the result should differ from both inputs. Return an input only when nothing else fits.',
+  '7. Family friendly: nothing violent, sexual, hateful, drug-related or about real politics.',
+  'Examples: Cloud + Metal = Airplane; Tree + Smoke = Wildfire; Human + Fire = Firefighter; Wind + Stone = Sand; Plant + Lava = Ash;',
+  'Bird + Volcano = Phoenix; Steam + Mountain = Geyser; Mud + Fire = Brick; Energy + Mist = Rainbow; Dust + Lightning = Static.',
+  'Reply ONLY with a JSON object {"name": "...", "emoji": "..."}: the name in Title Case, the emoji exactly one emoji that best represents it.',
+].join('\n');
 
 function json(body, status, headers) {
   return new Response(JSON.stringify(body), {
@@ -29,6 +39,15 @@ function cleanName(raw) {
   return s;
 }
 
+// First user-perceived character, so a ZWJ emoji such as 🧑‍🚒 stays whole.
+function firstGrapheme(str) {
+  if (typeof Intl !== 'undefined' && Intl.Segmenter) {
+    const it = new Intl.Segmenter('en', { granularity: 'grapheme' }).segment(str)[Symbol.iterator]().next();
+    return it.done ? '' : it.value.segment;
+  }
+  return Array.from(str)[0] || '';
+}
+
 // Pull the first {...} JSON object out of a model reply and validate it.
 function parseResult(text) {
   if (typeof text !== 'string') return null;
@@ -38,10 +57,10 @@ function parseResult(text) {
   try { obj = JSON.parse(m[0]); } catch (e) { return null; }
   if (!obj || typeof obj.name !== 'string' || typeof obj.emoji !== 'string') return null;
   const name = obj.name.replace(/[<>"`\\]/g, '').replace(/\s+/g, ' ').trim().slice(0, 40);
-  if (!name || name.length < 1) return null;
+  if (!name || name.split(' ').length > 3) return null;
   // Emoji: first grapheme-ish cluster, and it must contain no letters or digits.
-  const emoji = Array.from(obj.emoji.trim())[0] || '';
-  if (!emoji || emoji.length > 8 || /[\p{L}\p{N}]/u.test(emoji)) return null;
+  const emoji = firstGrapheme(obj.emoji.trim());
+  if (!emoji || emoji.length > 16 || /[\p{L}\p{N}]/u.test(emoji)) return null;
   return { name: name, emoji: emoji };
 }
 
