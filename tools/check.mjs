@@ -454,10 +454,10 @@ plays['pinball'] = await play('pinball', async (f) => {
     overlay: await f.$eval('.mg-overlay', e => !e.hidden), canvas: await f.$eval('.pb-canvas', e => e.width > 0 && e.height > 0) };
 });
 plays['word-guess'] = await play('word-guess', async (f) => {
-  // start a game, type ARISE and submit, read the first row's tile colours
+  // start an unlimited game, type QUIRK (only in the full word list) and submit, read the first row's tile colours
   await f.click('.mg-overlay .mg-btn');
   await f.waitForTimeout(300);
-  for (const k of ['A', 'R', 'I', 'S', 'E']) { await f.press('body', 'Key' + k); await f.waitForTimeout(120); }
+  for (const k of ['Q', 'U', 'I', 'R', 'K']) { await f.press('body', 'Key' + k); await f.waitForTimeout(120); }
   await f.press('body', 'Enter');
   await f.waitForTimeout(1400);
   return { tiles: await f.$$eval('.wd-row:first-child .wd-tile', ts => ts.map(t => t.className)),
