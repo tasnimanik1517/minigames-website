@@ -178,6 +178,11 @@
     });
   }
 
+  /* ---------------------------------------------------------------- "New" badges expire 14 days after release */
+  d.querySelectorAll('.badge[data-added]').forEach(function (b) {
+    if ((Date.now() - Date.parse(b.getAttribute('data-added'))) / 864e5 >= 14) b.remove();
+  });
+
   /* ---------------------------------------------------------------- ads (only when AdSense is configured) */
   if (window.MG_ADS && d.querySelector('.adsbygoogle')) {
     var loaded = false;

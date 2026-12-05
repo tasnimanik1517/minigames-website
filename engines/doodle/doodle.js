@@ -13,7 +13,7 @@
   var MOVE_SPEED = 330;
   var PR = 20; // player radius
   var RANKS = [[0, '🌱', 'First Hop'], [100, '🐸', 'Little Leaper'], [300, '☁️', 'Cloud Climber'],
-    [600, '🚀', 'Sky Rocket'], [1000, '💎', 'High Flyer'], [1500, '👑', 'Doodle Champion']];
+    [600, '🚀', 'Sky Rocket'], [1000, '💎', 'High Flyer'], [1500, '👑', 'Sky Champion']];
   var best = +MG.store.get('best', 0) || 0;
 
   /* ---------- state ---------- */
@@ -32,7 +32,7 @@
   var soundBtn = h('button', { class: 'mg-icon-btn', type: 'button' });
   var pauseBtn = h('button', { class: 'mg-icon-btn', type: 'button', 'aria-label': 'Pause the game' },
     h('span', { html: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1.2"/><rect x="14" y="5" width="4" height="14" rx="1.2"/></svg>' }));
-  var canvas = h('canvas', { class: 'dj-canvas', role: 'img', 'aria-label': 'Doodle Jump game board' });
+  var canvas = h('canvas', { class: 'dj-canvas', role: 'img', 'aria-label': 'Sky Jump game board' });
   var stage = h('div', { class: 'dj-stage' }, canvas);
   var overlay = h('div', { class: 'mg-overlay', hidden: true });
   var root = h('div', { class: 'mg-root dj' },
@@ -408,7 +408,7 @@
     overlay.innerHTML = '';
     overlay.append(h('div', { class: 'mg-card', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Paused' },
       h('h2', { class: 'mg-title', text: 'Paused' }),
-      h('p', { class: 'mg-sub', text: 'The doodler is frozen mid-bounce. The sky is waiting.' }),
+      h('p', { class: 'mg-sub', text: 'The jumper is frozen mid-bounce. The sky is waiting.' }),
       h('div', { class: 'mg-row' }, restart, resume)));
     overlay.hidden = false;
     MG.focusSafe(resume, 300);
@@ -432,10 +432,10 @@
     var play = h('button', { class: 'mg-btn', type: 'button', text: 'Start jumping' });
     play.addEventListener('click', start);
     overlay.innerHTML = '';
-    overlay.append(h('div', { class: 'mg-card', role: 'dialog', 'aria-label': 'Doodle Jump' },
+    overlay.append(h('div', { class: 'mg-card', role: 'dialog', 'aria-label': 'Sky Jump' },
       h('div', { class: 'dj-badge', 'aria-hidden': 'true', text: '🐸' }),
-      h('h2', { class: 'mg-title', text: 'Doodle Jump' }),
-      h('p', { class: 'mg-sub', text: 'Your little doodler bounces on its own — you just steer. Ride the platforms up through the clouds, grab the springs, and see how high you can climb before gravity wins.' + (best ? ' Your best is ' + best + ' points.' : '') }),
+      h('h2', { class: 'mg-title', text: 'Sky Jump' }),
+      h('p', { class: 'mg-sub', text: 'Your little jumper bounces on its own — you just steer. Ride the platforms up through the clouds, grab the springs, and see how high you can climb before gravity wins.' + (best ? ' Your best is ' + best + ' points.' : '') }),
       play));
     overlay.hidden = false;
   }

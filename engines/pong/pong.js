@@ -13,7 +13,7 @@
   var BASE_SPEED = 250, SPEED_PER_HIT = 12, MAX_SPEED = 540;
   var AI_SPEED = 245;
   var RANKS = [[0, '🥚', 'First Rally'], [2, '🏓', 'Paddle Rookie'], [4, '🔥', 'Rally Runner'],
-    [6, '🏆', 'Table Tennis Star'], [7, '👑', 'Pong Champion']];
+    [6, '🏆', 'Table Tennis Star'], [7, '👑', 'Ping Pong Champion']];
   var wins = +MG.store.get('wins', 0) || 0;
 
   /* ---------- state ---------- */
@@ -32,7 +32,7 @@
   var pauseBtn = h('button', { class: 'mg-icon-btn', type: 'button', 'aria-label': 'Pause the match' },
     h('span', { html: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1.2"/><rect x="14" y="5" width="4" height="14" rx="1.2"/></svg>' }));
   var msg = h('div', { class: 'pg-msg', 'aria-live': 'polite', text: 'First to 7 wins the match' });
-  var canvas = h('canvas', { class: 'pg-canvas', role: 'img', 'aria-label': 'Pong table' });
+  var canvas = h('canvas', { class: 'pg-canvas', role: 'img', 'aria-label': 'Ping Pong table' });
   var stage = h('div', { class: 'pg-stage' }, canvas);
   var overlay = h('div', { class: 'mg-overlay', hidden: true });
   var root = h('div', { class: 'mg-root pg' },
@@ -209,7 +209,7 @@
     overlay.innerHTML = '';
     overlay.append(h('div', { class: 'mg-card pg-card', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Match result' },
       h('div', { class: 'pg-badge', 'aria-hidden': 'true', text: won ? '🏆' : r[1] }),
-      h('div', null, h('small', { class: 'mg-label', text: won ? 'You won the match!' : 'CPU won the match' }), h('h2', { class: 'mg-title', text: won ? 'Pong Champion' : r[2] })),
+      h('div', null, h('small', { class: 'mg-label', text: won ? 'You won the match!' : 'CPU won the match' }), h('h2', { class: 'mg-title', text: won ? 'Ping Pong Champion' : r[2] })),
       h('div', { class: 'pg-score' }, h('span', { class: 'mg-big', text: you + ' – ' + cpu }), h('span', { text: 'final score · best rally ' + bestRally })),
       won && prev ? h('span', { class: 'mg-badge', text: 'Match win ' + wins + '!' }) : null,
       h('p', { class: 'mg-sub', text: won ? 'You beat the computer — first to 7, and you got there first.' : 'The computer reached 7 first. Your best rally was ' + bestRally + ' hits — try to stretch it next time.' }),
@@ -262,9 +262,9 @@
     var play = h('button', { class: 'mg-btn', type: 'button', text: 'Start the match' });
     play.addEventListener('click', start);
     overlay.innerHTML = '';
-    overlay.append(h('div', { class: 'mg-card', role: 'dialog', 'aria-label': 'Pong' },
+    overlay.append(h('div', { class: 'mg-card', role: 'dialog', 'aria-label': 'Ping Pong' },
       h('div', { class: 'pg-badge', 'aria-hidden': 'true', text: '🏓' }),
-      h('h2', { class: 'mg-title', text: 'Pong' }),
+      h('h2', { class: 'mg-title', text: 'Ping Pong' }),
       h('p', { class: 'mg-sub', text: 'The original arcade duel: bounce the ball past the computer paddle. First to 7 wins the match — drag, or use the arrow keys.' + (wins ? ' You have won ' + wins + (wins === 1 ? ' match.' : ' matches.') : '') }),
       play));
     overlay.hidden = false;

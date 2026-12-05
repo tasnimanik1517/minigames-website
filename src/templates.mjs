@@ -125,9 +125,10 @@ export function picture(g, { sizes = '(min-width: 1280px) 200px, (min-width: 860
 }
 
 export function tile(g, { eager = false, priority = false, sizes } = {}) {
-  const isNew = (Date.now() - Date.parse(g.added)) / 864e5 < 21;
+  // "New" for 14 days. The page can be served long after the build, so site.js re-checks the date in the browser.
+  const isNew = (Date.now() - Date.parse(g.added)) / 864e5 < 14;
   return `<a class="tile" href="${u('/' + g.slug + '/')}" style="--tc:${g.color}" data-title="${esc(g.title.toLowerCase())}" data-tags="${esc(g.categories.join(' '))}">
-<span class="tile-media">${picture(g, { eager, priority, sizes })}${isNew ? '<span class="badge">New</span>' : ''}</span>
+<span class="tile-media">${picture(g, { eager, priority, sizes })}${isNew ? `<span class="badge" data-added="${g.added}">New</span>` : ''}</span>
 <span class="tile-info"><span class="tile-title">${esc(g.shortTitle || g.title)}</span><span class="tile-meta">${esc(catLabel(g))} · ${g.players === '1' ? '1P' : g.players + 'P'}</span></span>
 </a>`;
 }
@@ -183,7 +184,7 @@ export function pageHome(ctx) {
     css: ctx.css, path: '/',
     title: `Play ${games.length} Mini Games Online Free – No Download`,
     ogTitle: 'MiniGames.website – Free mini games, ready to play',
-    description: `Play ${games.length} free mini games online — Snake, Tetris, Tic Tac Toe, Dino Runner and more. Instant play on phone or computer. No download, no sign-up.`,
+    description: `Play ${games.length} free mini games online — Snake, 2048, Tic Tac Toe, Dino Runner and more. Instant play on phone or computer. No download, no sign-up.`,
     preload: `<link rel="preload" as="image" type="image/avif" imagesrcset="${u('/' + first.slug + '/thumb-400.avif')} 400w, ${u('/' + first.slug + '/thumb-800.avif')} 800w" imagesizes="(min-width: 1280px) 200px, (min-width: 860px) 23vw, (min-width: 560px) 31vw, 46vw" fetchpriority="high">\n`,
     jsonld: [
       { '@context': 'https://schema.org', '@type': 'WebSite', '@id': site.url + '/#website', name: site.name, alternateName: ['MiniGames', 'Mini Games Website', 'minigames.website'], url: site.url + '/', inLanguage: 'en', publisher: { '@id': site.url + '/#org' } },
@@ -204,7 +205,7 @@ ${header({ active: 'home' })}
   <script>${ctx.recentInline}</script>
   <section class="wrap" aria-labelledby="popular-h">
     <div class="section-head"><h2 id="popular-h">${sectioned ? 'Popular games' : 'All games'}</h2>${sectioned ? `<a class="see-all" href="${u('/all-games/')}">See all ${I.chevron}</a>` : ''}</div>
-    ${grid(sectioned ? popular.slice(0, 8) : popular, { eagerCount: 5, label: 'Popular games' })}
+    ${grid(sectioned ? popular.filter(g => !fresh.slice(0, 6).includes(g)).slice(0, 8) : popular, { eagerCount: 5, label: 'Popular games' })}
   </section>
   ${adSlot('home')}
   ${sectioned ? `<section class="wrap" aria-labelledby="new-h"><div class="section-head"><h2 id="new-h">New games</h2></div>${grid(fresh.slice(0, 6), { eagerCount: 0 })}</section>
@@ -436,7 +437,7 @@ ${scripts(ctx)}
 /* ------------------------------------------------------------------ game frame (iframe document) */
 export function gameFrame(ctx, g, parts) {
   return `<!doctype html>
-<html lang="en" data-slug="${g.slug}">
+<html lang="en" data-slug="${g.slug}"${g.formerSlug ? ` data-former="${g.formerSlug}"` : ''}>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">

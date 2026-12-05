@@ -104,7 +104,7 @@
   var pauseBtn = h('button', { class: 'mg-icon-btn', type: 'button', 'aria-label': 'Pause the game' },
     h('span', { html: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1.2"/><rect x="14" y="5" width="4" height="14" rx="1.2"/></svg>' }));
   var msg = h('div', { class: 'wd-msg', 'aria-live': 'polite', text: 'Guess the five-letter word!' });
-  var board = h('div', { class: 'wd-board', role: 'grid', 'aria-label': 'Wordle board' });
+  var board = h('div', { class: 'wd-board', role: 'grid', 'aria-label': 'Word Guess board' });
   var tileEls = [];
   for (var r = 0; r < 6; r++) {
     var rowEl = h('div', { class: 'wd-row', role: 'row' });
@@ -276,7 +276,7 @@
     overlay.innerHTML = '';
     overlay.append(h('div', { class: 'mg-card', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Paused' },
       h('h2', { class: 'mg-title', text: 'Paused' }),
-      h('p', { class: 'mg-sub', text: 'The word is waiting. Take your time — there is no clock in Wordle.' }),
+      h('p', { class: 'mg-sub', text: 'The word is waiting. Take your time — there is no clock in Word Guess.' }),
       h('div', { class: 'mg-row' }, restart, resume)));
     overlay.hidden = false;
     MG.focusSafe(resume, 300);
@@ -310,9 +310,9 @@
     var play = h('button', { class: 'mg-btn', type: 'button', text: 'Start guessing' });
     play.addEventListener('click', start);
     overlay.innerHTML = '';
-    overlay.append(h('div', { class: 'mg-card', role: 'dialog', 'aria-label': 'Wordle' },
+    overlay.append(h('div', { class: 'mg-card', role: 'dialog', 'aria-label': 'Word Guess' },
       h('div', { class: 'wd-badge', 'aria-hidden': 'true', text: '🔤' }),
-      h('h2', { class: 'mg-title', text: 'Wordle' }),
+      h('h2', { class: 'mg-title', text: 'Word Guess' }),
       h('p', { class: 'mg-sub', text: 'Guess the five-letter word in six tries. Green means the letter is right and in the right place, yellow means it is in the word but in the wrong place, and grey means it is not in the word at all.' + (stats.played ? ' You have played ' + stats.played + ' game' + (stats.played === 1 ? '' : 's') + ' and won ' + stats.won + '.' : '') }),
       play));
     overlay.hidden = false;

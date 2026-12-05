@@ -18,6 +18,16 @@
   }
   applyTheme(lsGet('mg:theme', ''));
 
+  // A renamed game keeps the scores saved under its old slug.
+  var former = root.getAttribute('data-former');
+  if (former) {
+    try {
+      var pre = 'mg:' + former + ':', keys = [];
+      for (var i = 0; i < localStorage.length; i++) { var k = localStorage.key(i); if (k && k.indexOf(pre) === 0) keys.push(k); }
+      keys.forEach(function (k) { var nk = 'mg:' + slug + ':' + k.slice(pre.length); if (localStorage.getItem(nk) === null) localStorage.setItem(nk, localStorage.getItem(k)); localStorage.removeItem(k); });
+    } catch (e) { /* storage blocked */ }
+  }
+
   function post(type, data) {
     if (!inFrame) return;
     try { window.parent.postMessage({ mg: 1, type: type, slug: slug, data: data || {} }, origin === 'null' ? '*' : origin); } catch (e) { /* ignore */ }

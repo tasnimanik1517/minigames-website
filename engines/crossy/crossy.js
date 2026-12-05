@@ -20,7 +20,7 @@
   var scoreEl = h('b', { text: '0' }), bestEl = h('b', { text: '0' }), coinsEl = h('b', { text: '0' });
   var pauseBtn = h('button', { class: 'mg-icon-btn', type: 'button', 'aria-label': 'Pause', html: ICON.pause });
   var soundBtn = h('button', { class: 'mg-icon-btn', type: 'button' });
-  var canvas = h('canvas', { role: 'img', 'aria-label': 'Crossy Road game board' });
+  var canvas = h('canvas', { role: 'img', 'aria-label': 'Cross the Road game board' });
   var stage = h('div', { class: 'cy-stage' }, canvas);
   var overlay = h('div', { class: 'mg-overlay' });
   var live = h('div', { class: 'mg-sr', 'aria-live': 'polite' });
@@ -504,7 +504,7 @@
       bestLine.textContent = 'Best: ' + best() + (coins ? ' · 🪙 ' + coins + ' coins' : '');
       var over = kind === 'over';
       card = h('div', { class: 'mg-card' },
-        h('h2', { class: 'mg-title', text: over ? (dieKind === 'drowned' ? 'Splashed!' : 'Squashed!') : 'Crossy Road' }),
+        h('h2', { class: 'mg-title', text: over ? (dieKind === 'drowned' ? 'Splashed!' : 'Squashed!') : 'Cross the Road' }),
         over ? h('div', { class: 'mg-big', text: String(score) }) : h('p', { class: 'mg-sub', text: 'Hop the chicken across roads and rivers. Dodge the cars, ride the logs, grab the coins — and don’t get squashed or wet.' }),
         over && isBest ? h('span', { class: 'mg-badge', text: 'New best!' }) : null,
         h('button', { class: 'mg-btn', type: 'button', onclick: function () { start(); }, text: over ? 'Play again' : 'Play' }),
