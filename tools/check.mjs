@@ -272,7 +272,7 @@ plays['perfect-circle'] = await play('perfect-circle', async (f) => {
   await f.waitForTimeout(300);
   return { head: await f.$eval('.ci-head', e => e.innerText.replace(/\n/g, ' / ')), best: await f.evaluate(() => localStorage.getItem('mg:perfect-circle:best')) };
 });
-plays['connect-four'] = await play('connect-four', async (f) => {
+plays['four-in-a-row'] = await play('four-in-a-row', async (f) => {
   // Switch to 2 Players so the scripted line below is deterministic (no CPU replies).
   await f.click('.mg-chip');
   await f.waitForTimeout(300);
@@ -286,7 +286,7 @@ plays['connect-four'] = await play('connect-four', async (f) => {
   return { cells: await f.$$eval('.cf-cell', cs => cs.length), marks, status: await f.textContent('.cf-status'),
     redWins: await f.textContent('.mg-hud .mg-pill:nth-child(1) b'), wins: await f.$$eval('.cf-cell.is-win', l => l.length) };
 });
-plays['space-invaders'] = await play('space-invaders', async (f) => {
+plays['alien-attack'] = await play('alien-attack', async (f) => {
   // start defending, steer left and right while firing, then read the score pill
   await f.click('.mg-overlay .mg-btn');
   await f.waitForTimeout(300);
@@ -317,7 +317,7 @@ plays['simon-says'] = await play('simon-says', async (f) => {
   await f.waitForTimeout(1200);
   return { round: await f.textContent('.mg-pill b'), pads: await f.$$eval('.sm-pad', l => l.length), seq: seq.join(',') };
 });
-plays['bubble-shooter'] = await play('bubble-shooter', async (f) => {
+plays['bubble-pop'] = await play('bubble-pop', async (f) => {
   // start popping, then fire a few bubbles straight up and read the score pill
   await f.click('.mg-overlay .mg-btn');
   await f.waitForTimeout(400);
@@ -328,7 +328,7 @@ plays['bubble-shooter'] = await play('bubble-shooter', async (f) => {
   return { score: await f.textContent('.mg-pill b'), level: await f.textContent('.mg-hud .mg-pill:nth-child(2) b'),
     overlay: await f.$eval('.mg-overlay', e => !e.hidden), canvas: await f.$eval('.bb-canvas', e => e.width > 0 && e.height > 0) };
 });
-plays['tetris'] = await play('tetris', async (f) => {
+plays['falling-blocks'] = await play('falling-blocks', async (f) => {
   // start stacking, steer a few pieces, hard-drop them, read the score pill
   await f.click('.mg-overlay .mg-btn');
   await f.waitForTimeout(400);
@@ -357,7 +357,7 @@ plays['gem-match'] = await play('gem-match', async (f) => {
     time: await f.textContent('.gm-time b'), cells: await f.$$eval('.gm-cell', l => l.length),
     gems: await f.$$eval('.gm-gem', l => l.length), overlay: await f.$eval('.mg-overlay', e => !e.hidden) };
 });
-plays['crossy-road'] = await play('crossy-road', async (f) => {
+plays['cross-the-road'] = await play('cross-the-road', async (f) => {
   // start hopping, hop forward a few times, read the score pill
   await f.click('.mg-overlay .mg-btn');
   await f.waitForTimeout(300);
@@ -394,7 +394,7 @@ plays['stack'] = await play('stack', async (f) => {
   for (let i = 0; i < 4; i++) { await f.tap('.st-canvas'); await f.waitForTimeout(650); }
   return { score: await f.textContent('.mg-pill b'), blocks: await f.evaluate(() => document.querySelectorAll('.st-canvas').length) };
 });
-plays['breakout'] = await play('breakout', async (f) => {
+plays['brick-breaker'] = await play('brick-breaker', async (f) => {
   // start, launch the ball with a tap, let it fly at the wall, read the score pill
   await f.click('.mg-overlay .mg-btn');
   await f.waitForTimeout(300);
@@ -402,7 +402,7 @@ plays['breakout'] = await play('breakout', async (f) => {
   await f.waitForTimeout(2500);
   return { score: await f.textContent('.mg-pill b'), lives: await f.textContent('.mg-hud .mg-pill:nth-child(2) b'), overlay: await f.$eval('.mg-overlay', e => !e.hidden) };
 });
-plays['doodle-jump'] = await play('doodle-jump', async (f) => {
+plays['sky-jump'] = await play('sky-jump', async (f) => {
   // start the climb, steer left and right while it bounces, read the height pill
   await f.click('.mg-overlay .mg-btn');
   await f.waitForTimeout(400);
@@ -453,7 +453,7 @@ plays['pinball'] = await play('pinball', async (f) => {
   return { score: await f.textContent('.mg-pill b'), balls: await f.textContent('.mg-hud .mg-pill:nth-child(2) b'),
     overlay: await f.$eval('.mg-overlay', e => !e.hidden), canvas: await f.$eval('.pb-canvas', e => e.width > 0 && e.height > 0) };
 });
-plays['wordle'] = await play('wordle', async (f) => {
+plays['word-guess'] = await play('word-guess', async (f) => {
   // start a game, type ARISE and submit, read the first row's tile colours
   await f.click('.mg-overlay .mg-btn');
   await f.waitForTimeout(300);
@@ -465,7 +465,7 @@ plays['wordle'] = await play('wordle', async (f) => {
     overlay: await f.$eval('.mg-overlay', e => !e.hidden),
     keys: await f.$$eval('.wd-key.is-green, .wd-key.is-yellow, .wd-key.is-grey', l => l.length) };
 });
-plays['flappy-bird'] = await play('flappy-bird', async (f) => {
+plays['flying-bird'] = await play('flying-bird', async (f) => {
   // start a flight, then keep the bird alive with steady taps; stop when the
   // game-over overlay appears (a tap on the overlay is not a flap). Check for
   // the overlay before each tap and keep taps short-timeout: with the gentler
@@ -484,7 +484,7 @@ plays['flappy-bird'] = await play('flappy-bird', async (f) => {
   return { score: await f.textContent('.mg-pill b'), best: await f.textContent('.mg-hud .mg-pill:nth-child(2) b'),
     overlay: await f.$eval('.mg-overlay', e => !e.hidden), canvas: await f.$eval('.fp-canvas', e => e.width > 0 && e.height > 0) };
 });
-plays['pong'] = await play('pong', async (f) => {
+plays['ping-pong'] = await play('ping-pong', async (f) => {
   // start the match, steer the paddle with the arrow keys, read the score pills
   await f.click('.mg-overlay .mg-btn');
   await f.waitForTimeout(900);

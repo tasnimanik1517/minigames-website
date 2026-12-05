@@ -94,7 +94,7 @@
   var soundBtn = h('button', { class: 'mg-icon-btn', type: 'button' });
   var pauseBtn = h('button', { class: 'mg-icon-btn', type: 'button', 'aria-label': 'Pause the game' },
     h('span', { html: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1.2"/><rect x="14" y="5" width="4" height="14" rx="1.2"/></svg>' }));
-  var canvas = h('canvas', { class: 'iv-canvas', role: 'img', 'aria-label': 'Space Invaders game board' });
+  var canvas = h('canvas', { class: 'iv-canvas', role: 'img', 'aria-label': 'Alien Attack game board' });
   var fireBtn = h('button', { class: 'iv-fire', type: 'button', 'aria-label': 'Fire' }, h('span', { 'aria-hidden': 'true', text: 'FIRE' }));
   var stage = h('div', { class: 'iv-stage' }, canvas, fireBtn);
   var overlay = h('div', { class: 'mg-overlay', hidden: true });
@@ -547,9 +547,9 @@
     var play = h('button', { class: 'mg-btn', type: 'button', text: 'Start defending' });
     play.addEventListener('click', function () { play.blur(); start(); });
     overlay.innerHTML = '';
-    overlay.append(h('div', { class: 'mg-card', role: 'dialog', 'aria-label': 'Space Invaders' },
+    overlay.append(h('div', { class: 'mg-card', role: 'dialog', 'aria-label': 'Alien Attack' },
       h('div', { class: 'iv-badge', 'aria-hidden': 'true', text: '👾' }),
-      h('h2', { class: 'mg-title', text: 'Space Invaders' }),
+      h('h2', { class: 'mg-title', text: 'Alien Attack' }),
       h('p', { class: 'mg-sub', text: 'The invaders are descending. Move your cannon, shoot them all, and don’t let them land. You have three lives — clear a wave and the next one comes faster.' + (best ? ' Your best is ' + best + ' points.' : '') }),
       play));
     overlay.hidden = false;

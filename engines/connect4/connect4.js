@@ -141,7 +141,7 @@
     cb.addEventListener('pointerleave', preview.bind(null, ci, false));
     colBtns.push(cb); cols.append(cb);
   }
-  var grid = h('div', { class: 'cf-grid', role: 'grid', 'aria-label': 'Connect Four board, 7 columns by 6 rows' });
+  var grid = h('div', { class: 'cf-grid', role: 'grid', 'aria-label': 'Four in a Row board, 7 columns by 6 rows' });
   var cellEls = [];
   for (var ii = 0; ii < CELLS; ii++) {
     var cell = h('div', { class: 'cf-cell', role: 'gridcell', 'data-i': String(ii), 'data-v': '0' },

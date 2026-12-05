@@ -1,8 +1,8 @@
 /* Wordle: a clean white board, chunky letter tiles and a full on-screen keyboard. */
 .wd {
   --g-bg: #FFFFFF; --g-surface: #FFFFFF; --g-surface-2: #F2F3F5; --g-ink: #1A1A2E; --g-muted: #5A6079; --g-line: #D3D6DA;
-  --g-brand: #538D4E; --g-brand-edge: #3A6B38; --g-accent: #C9B458; --g-focus: #2F6BFF;
-  --wd-green: #6AAA64; --wd-yellow: #C9B458; --wd-grey: #787C7E;
+  --g-brand: #3FA34D; --g-brand-edge: #2E7D3A; --g-accent: #E5A823; --g-focus: #2F6BFF;
+  --wd-green: #3FA34D; --wd-yellow: #E5A823; --wd-grey: #6B7280;
   color-scheme: light; color: var(--g-ink); overflow: hidden;
   background: linear-gradient(180deg, #F4F6F0 0%, #FFFFFF 40%, #F4F6F0 100%);
 }

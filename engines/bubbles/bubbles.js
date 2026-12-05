@@ -44,7 +44,7 @@
   var soundBtn = h('button', { class: 'mg-icon-btn', type: 'button' });
   var pauseBtn = h('button', { class: 'mg-icon-btn', type: 'button', 'aria-label': 'Pause the game' },
     h('span', { html: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1.2"/><rect x="14" y="5" width="4" height="14" rx="1.2"/></svg>' }));
-  var canvas = h('canvas', { class: 'bb-canvas', role: 'img', 'aria-label': 'Bubble Shooter game board' });
+  var canvas = h('canvas', { class: 'bb-canvas', role: 'img', 'aria-label': 'Bubble Pop game board' });
   var fireBtn = h('button', { class: 'bb-fire', type: 'button', 'aria-label': 'Shoot' }, h('span', { 'aria-hidden': 'true', text: 'SHOOT' }));
   var stage = h('div', { class: 'bb-stage' }, canvas, fireBtn);
   var overlay = h('div', { class: 'mg-overlay', hidden: true });
@@ -322,9 +322,9 @@
     var play = h('button', { class: 'mg-btn', type: 'button', text: 'Start popping' });
     play.addEventListener('click', start);
     overlay.innerHTML = '';
-    overlay.append(h('div', { class: 'mg-card', role: 'dialog', 'aria-label': 'Bubble Shooter' },
+    overlay.append(h('div', { class: 'mg-card', role: 'dialog', 'aria-label': 'Bubble Pop' },
       h('div', { class: 'bb-badge', 'aria-hidden': 'true', text: '🫧' }),
-      h('h2', { class: 'mg-title', text: 'Bubble Shooter' }),
+      h('h2', { class: 'mg-title', text: 'Bubble Pop' }),
       h('p', { class: 'mg-sub', text: 'Aim the cannon and shoot bubbles at the board. Match three or more of a colour to pop them, and clear the whole board before the bubbles cross the red line.' + (best ? ' Your best is ' + best + ' points.' : '') }),
       play));
     overlay.hidden = false;

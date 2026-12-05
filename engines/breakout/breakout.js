@@ -16,7 +16,7 @@
   var ROW_COLORS = ['#E8481C', '#FF9F1C', '#FFD93D', '#6BCB3D', '#4EC0CA'];
   var ROW_POINTS = [50, 40, 30, 20, 10];
   var RANKS = [[0, '🥚', 'First Bounce'], [100, '🧱', 'Brick Breaker'], [300, '🔥', 'Smash Specialist'],
-    [600, '🏆', 'Breakout Star'], [1000, '💎', 'Brick Master'], [1500, '👑', 'Breakout Champion']];
+    [600, '🏆', 'Brick Star'], [1000, '💎', 'Brick Master'], [1500, '👑', 'Brick Champion']];
   var best = +MG.store.get('best', 0) || 0;
 
   /* ---------- state ---------- */
@@ -35,7 +35,7 @@
   var soundBtn = h('button', { class: 'mg-icon-btn', type: 'button' });
   var pauseBtn = h('button', { class: 'mg-icon-btn', type: 'button', 'aria-label': 'Pause the game' },
     h('span', { html: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1.2"/><rect x="14" y="5" width="4" height="14" rx="1.2"/></svg>' }));
-  var canvas = h('canvas', { class: 'bo-canvas', role: 'img', 'aria-label': 'Breakout game board' });
+  var canvas = h('canvas', { class: 'bo-canvas', role: 'img', 'aria-label': 'Brick Breaker game board' });
   var stage = h('div', { class: 'bo-stage' }, canvas);
   var overlay = h('div', { class: 'mg-overlay', hidden: true });
   var root = h('div', { class: 'mg-root bo' },
@@ -375,9 +375,9 @@
     var play = h('button', { class: 'mg-btn', type: 'button', text: 'Start breaking' });
     play.addEventListener('click', start);
     overlay.innerHTML = '';
-    overlay.append(h('div', { class: 'mg-card', role: 'dialog', 'aria-label': 'Breakout' },
+    overlay.append(h('div', { class: 'mg-card', role: 'dialog', 'aria-label': 'Brick Breaker' },
       h('div', { class: 'bo-badge', 'aria-hidden': 'true', text: '🧱' }),
-      h('h2', { class: 'mg-title', text: 'Breakout' }),
+      h('h2', { class: 'mg-title', text: 'Brick Breaker' }),
       h('p', { class: 'mg-sub', text: 'Steer the paddle, bounce the ball, and smash every brick. You have three lives — clear the wall to reach the next level, where the ball flies faster.' + (best ? ' Your best is ' + best + ' points.' : '') }),
       play));
     overlay.hidden = false;

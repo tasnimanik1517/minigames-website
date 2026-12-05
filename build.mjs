@@ -99,7 +99,7 @@ function recentInline() {
   const map = Object.fromEntries(games.map(g => [g.slug, [esc(g.shortTitle || g.title), g.color]]));
   const B = PREVIEW ? './' : '/', I = PREVIEW ? 'index.html' : '';
   return minJs(`(function(){try{var r=JSON.parse(localStorage.getItem('mg:recent')||'[]');if(!r.length)return;var G=${JSON.stringify(map)},h='',n=0;
-r.forEach(function(s){var g=G[s];if(!g||n>=10)return;h+='<a class="tile" href="${B}'+s+'/${I}" style="--tc:'+g[1]+'"><span class="tile-media"><img src="${B}'+s+'/thumb-400.webp" width="400" height="300" alt="" decoding="async" loading="'+(n<3?'eager':'lazy')+'"></span><span class="tile-info"><span class="tile-title">'+g[0]+'</span></span></a>';n++});
+var F=${JSON.stringify(Object.fromEntries(games.filter(g => g.formerSlug).map(g => [g.formerSlug, g.slug])))};r=r.map(function(s){return F[s]||s});r.forEach(function(s){var g=G[s];if(!g||n>=10)return;h+='<a class="tile" href="${B}'+s+'/${I}" style="--tc:'+g[1]+'"><span class="tile-media"><img src="${B}'+s+'/thumb-400.webp" width="400" height="300" alt="" decoding="async" loading="'+(n<3?'eager':'lazy')+'"></span><span class="tile-info"><span class="tile-title">'+g[0]+'</span></span></a>';n++});
 if(h){document.getElementById('recent-row').innerHTML=h;document.getElementById('recent').hidden=false}}catch(e){}})();`);
 }
 
@@ -229,6 +229,13 @@ https://:version.:subdomain.workers.dev/*
   Content-Type: application/rss+xml; charset=utf-8
 `);
 
+// Games renamed away from trademarked names on 2026-12-05 ("formerSlug" in meta.json):
+// the old URLs, images and game frames move permanently to the new ones.
+function renamedRedirects() {
+  return allGames.filter(g => g.formerSlug).map(g => [
+    `/${g.formerSlug} /${g.slug}/ 301`, `/${g.formerSlug}/ /${g.slug}/ 301`, `/${g.formerSlug}/* /${g.slug}/:splat 301`,
+  ].join('\n')).join('\n') + '\n# Renamed games end.\n';
+}
 // Old image URLs (shared on social media / indexed by image search) keep working.
 write('/_redirects', `# Old image URLs (shared on social media / indexed by image search) keep working.
 /assets/rock-paper-scissors-lizard-spock.webp /rock-paper-scissors/thumb-800.webp 301
@@ -247,7 +254,7 @@ write('/_redirects', `# Old image URLs (shared on social media / indexed by imag
 /minesweeper /all-games/ 301
 /minesweeper/ /all-games/ 301
 /minesweeper/* /all-games/ 301
-# Old internal template page.
+${renamedRedirects()}# Old internal template page.
 /game-template / 301
 /game-template/ / 301
 /game-template/* / 301

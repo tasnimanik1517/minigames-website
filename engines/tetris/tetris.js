@@ -26,7 +26,7 @@
   var KEYS = ['I', 'O', 'T', 'S', 'Z', 'J', 'L'];
   var LINE_POINTS = [0, 100, 300, 500, 800];
   var RANKS = [[0, '🧱', 'Block Stacker'], [500, '🎯', 'Line Clearer'], [1500, '💥', 'Combo Breaker'],
-    [3000, '🌈', 'Tetris Master'], [5000, '🏆', 'Block Champion'], [8000, '👑', 'Grand Master']];
+    [3000, '🌈', 'Line Master'], [5000, '🏆', 'Block Champion'], [8000, '👑', 'Grand Master']];
   var best = +MG.store.get('best', 0) || 0;
 
   /* ---------- state ---------- */
@@ -47,7 +47,7 @@
   var soundBtn = h('button', { class: 'mg-icon-btn', type: 'button' });
   var pauseBtn = h('button', { class: 'mg-icon-btn', type: 'button', 'aria-label': 'Pause the game' },
     h('span', { html: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1.2"/><rect x="14" y="5" width="4" height="14" rx="1.2"/></svg>' }));
-  var canvas = h('canvas', { class: 'tt-canvas', role: 'img', 'aria-label': 'Tetris game board' });
+  var canvas = h('canvas', { class: 'tt-canvas', role: 'img', 'aria-label': 'Falling Blocks game board' });
   function ctlBtn(label, aria, fn) {
     var b = h('button', { class: 'tt-btn', type: 'button', 'aria-label': aria }, h('span', { 'aria-hidden': 'true', text: label }));
     var timer = null, iv = null;
@@ -182,7 +182,7 @@
       var gain = LINE_POINTS[full.length] * level;
       score += gain;
       lines += full.length;
-      if (full.length === 4) { tetrises++; popups.push({ text: 'TETRIS! +' + gain, x: BX + BW / 2, y: BY + BH * 0.4, t: 0 }); MG.confetti(90); MG.sfx.win(); }
+      if (full.length === 4) { tetrises++; popups.push({ text: 'QUAD! +' + gain, x: BX + BW / 2, y: BY + BH * 0.4, t: 0 }); MG.confetti(90); MG.sfx.win(); }
       else { popups.push({ text: '+' + gain, x: BX + BW / 2, y: BY + BH * 0.4, t: 0 }); MG.sfx.bonus(); }
       level = Math.floor(lines / 10) + 1;
     } else {
@@ -225,8 +225,8 @@
     overlay.innerHTML = '';
     overlay.append(h('div', { class: 'mg-card tt-card', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Your result' },
       h('div', { class: 'tt-badge', 'aria-hidden': 'true', text: r[1] }),
-      h('div', null, h('small', { class: 'mg-label', text: 'Your Tetris badge' }), h('h2', { class: 'mg-title', text: r[2] })),
-      h('div', { class: 'tt-score' }, h('span', { class: 'mg-big', text: score }), h('span', { text: lines + ' lines · level ' + level + (tetrises ? ' · ' + tetrises + ' Tetris' + (tetrises > 1 ? 'es' : '') : '') })),
+      h('div', null, h('small', { class: 'mg-label', text: 'Your block badge' }), h('h2', { class: 'mg-title', text: r[2] })),
+      h('div', { class: 'tt-score' }, h('span', { class: 'mg-big', text: score }), h('span', { text: lines + ' lines · level ' + level + (tetrises ? ' · ' + tetrises + ' Quad' + (tetrises > 1 ? 'es' : '') : '') })),
       isBest && prev ? h('span', { class: 'mg-badge', text: 'New best!' }) : null,
       h('p', { class: 'mg-sub', text: 'The stack reached the top after ' + pieces + ' pieces.' + (prev && !isBest ? ' Your best is ' + prev + '.' : '') }),
       h('div', { class: 'mg-row' }, again)));
@@ -275,10 +275,10 @@
     var play = h('button', { class: 'mg-btn', type: 'button', text: 'Start stacking' });
     play.addEventListener('click', start);
     overlay.innerHTML = '';
-    overlay.append(h('div', { class: 'mg-card', role: 'dialog', 'aria-label': 'Tetris' },
+    overlay.append(h('div', { class: 'mg-card', role: 'dialog', 'aria-label': 'Falling Blocks' },
       h('div', { class: 'tt-badge', 'aria-hidden': 'true', text: '🧱' }),
-      h('h2', { class: 'mg-title', text: 'Tetris' }),
-      h('p', { class: 'mg-sub', text: 'Blocks fall from the top. Move and rotate them to fill whole lines — a full line clears, and four at once is a Tetris. The stack must never reach the top.' + (best ? ' Your best is ' + best + ' points.' : '') }),
+      h('h2', { class: 'mg-title', text: 'Falling Blocks' }),
+      h('p', { class: 'mg-sub', text: 'Blocks fall from the top. Move and rotate them to fill whole lines — a full line clears, and four at once is a Quad. The stack must never reach the top.' + (best ? ' Your best is ' + best + ' points.' : '') }),
       play));
     overlay.hidden = false;
   }

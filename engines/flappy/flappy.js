@@ -32,7 +32,7 @@
   var soundBtn = h('button', { class: 'mg-icon-btn', type: 'button' });
   var pauseBtn = h('button', { class: 'mg-icon-btn', type: 'button', 'aria-label': 'Pause the game' },
     h('span', { html: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1.2"/><rect x="14" y="5" width="4" height="14" rx="1.2"/></svg>' }));
-  var canvas = h('canvas', { class: 'fp-canvas', role: 'img', 'aria-label': 'Flappy Bird game board' });
+  var canvas = h('canvas', { class: 'fp-canvas', role: 'img', 'aria-label': 'Flying Bird game board' });
   var stage = h('div', { class: 'fp-stage' }, canvas);
   var overlay = h('div', { class: 'mg-overlay', hidden: true });
   var root = h('div', { class: 'mg-root fp' },
@@ -357,9 +357,9 @@
     var play = h('button', { class: 'mg-btn', type: 'button', text: 'Start flapping' });
     play.addEventListener('click', function () { start(); flap(); });
     overlay.innerHTML = '';
-    overlay.append(h('div', { class: 'mg-card', role: 'dialog', 'aria-label': 'Flappy Bird' },
+    overlay.append(h('div', { class: 'mg-card', role: 'dialog', 'aria-label': 'Flying Bird' },
       h('div', { class: 'fp-badge', 'aria-hidden': 'true', text: '🐤' }),
-      h('h2', { class: 'mg-title', text: 'Flappy Bird' }),
+      h('h2', { class: 'mg-title', text: 'Flying Bird' }),
       h('p', { class: 'mg-sub', text: 'Tap to flap and thread the little bird through the pipes. One pipe, one point. How far can you fly?' + (best ? ' Your best is ' + best + '.' : '') }),
       play));
     overlay.hidden = false;
