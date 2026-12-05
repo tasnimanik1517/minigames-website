@@ -79,6 +79,7 @@ export const covers = {
   'word-guess': () => engineCover('wordle', { showcase: true }, 'body'),
   'ping-pong': () => engineCover('pong', { showcase: true }, 'body'),
   'hangman': () => engineCover('hangman', { showcase: true }, 'body'),
+  'ludo': () => engineCover('ludo', { showcase: true }, 'body'),
 };
 
 /* Focal point (0..1) used to crop the square app icon from each cover. */
@@ -104,4 +105,5 @@ export const iconFocus = {
   'word-guess': [0.5, 0.5, 0.7],
   'ping-pong': [0.5, 0.5, 0.7],
   'hangman': [0.5, 0.5, 0.7],
+  'ludo': [0.5, 0.45, 0.62],
 };
