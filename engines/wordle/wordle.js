@@ -8,8 +8,9 @@
   var MG = window.MG, h = MG.h, o = window.GAME_OPTIONS || {};
   var SHOW = !!o.showcase;
 
-  /* The first 200 words are the common words answers are picked from;
-   * the whole list is accepted as a guess. */
+  /* Every word in this list is a common word and can be an answer. Any real
+   * five-letter word is accepted as a guess: the full list (words.txt next to
+   * this page) loads in the background. */
   var WORDS = [
     'ABOUT', 'ABOVE', 'ACTOR', 'ACUTE', 'ADMIT', 'ADOPT', 'ADULT', 'AFTER', 'AGAIN', 'AGENT',
     'AGREE', 'AHEAD', 'ALARM', 'ALBUM', 'ALERT', 'ALIKE', 'ALIVE', 'ALLOW', 'ALONE', 'ALONG',
@@ -71,16 +72,38 @@
     'WEIGH', 'WEIRD', 'WHALE', 'WHEEL', 'WHERE', 'WHICH', 'WHILE', 'WHITE', 'WHOLE', 'WHOSE',
     'WOMAN', 'WOMEN', 'WORLD', 'WORRY', 'WORTH', 'WOULD', 'WOUND', 'WRITE', 'WRONG', 'YIELD',
     'YOUNG', 'YOUTH', 'CRANE', 'SLATE'
-  ];;;
-  var ANSWERS_N = 200;
+  ];
+  var ANSWERS_N = WORDS.length;
   var WORD_SET = {};
   WORDS.forEach(function (w) { WORD_SET[w] = true; });
+  var fullList = null; // Promise, once the full guess list is requested
+  function loadFullList() {
+    if (!fullList) fullList = fetch('words.txt').then(function (r) { return r.ok ? r.text() : ''; }).then(function (t) {
+      for (var i = 0; i + 5 <= t.length; i += 5) WORD_SET[t.substr(i, 5)] = true;
+    }).catch(function () { fullList = null; });
+    return fullList || Promise.resolve();
+  }
+
+  /* Daily puzzle: the same word for everyone on a given day (local date), numbered from launch day. */
+  var DAY0 = Date.UTC(2026, 11, 5);
+  function todayKey() { var d = new Date(); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
+  function dayNumber() { var d = new Date(); return Math.floor((Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) - DAY0) / 864e5) + 1; }
+  var dailyOrder = (function () { // fixed shuffle of the answer list, so daily words are not alphabetical
+    var a = WORDS.slice(), seed = 20261205;
+    function rnd() { seed = (seed * 1103515245 + 12345) % 2147483648; return seed / 2147483648; }
+    for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(rnd() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; }
+    return a;
+  })();
+  function dailyWord() { var n = dayNumber(); return dailyOrder[((n - 1) % dailyOrder.length + dailyOrder.length) % dailyOrder.length]; }
 
   /* ---------- state ---------- */
   var state = 'idle'; // idle | playing | done
   var answer = '', row = 0, col = 0, guesses = [];
   var stats = MG.store.get('stats', null) || { played: 0, won: 0, streak: 0, maxStreak: 0, best: 0 };
   var lastWord = MG.store.get('lastWord', '');
+  var mode = 'daily'; // daily | unlimited
+  var daily = MG.store.get('daily', null); // { day, guesses, won, done }
+  if (daily && daily.day !== todayKey()) daily = null;
 
   function pickAnswer() {
     var a = '';
@@ -189,24 +212,39 @@
   }
 
   /* ---------- the game ---------- */
-  function start() {
-    answer = pickAnswer();
+  function start(m) {
+    mode = m === 'daily' ? 'daily' : 'unlimited';
+    if (mode === 'daily' && daily && daily.done) { showResult(daily.won, true); return; }
+    answer = mode === 'daily' ? dailyWord() : pickAnswer();
     guesses = []; row = 0; col = 0;
     tileEls.forEach(function (t) { t.textContent = ''; t.className = 'wd-tile'; t.style.transitionDelay = ''; });
     for (var k in keyEls) keyEls[k].classList.remove('is-green', 'is-yellow', 'is-grey');
     state = 'playing'; overlay.hidden = true;
-    msg.textContent = 'Guess the five-letter word!';
+    msg.textContent = mode === 'daily' ? 'Daily word #' + dayNumber() + ' — the same word for everyone today.' : 'Guess the five-letter word!';
+    if (mode === 'daily' && daily && daily.guesses.length) { // resume today's puzzle
+      guesses = daily.guesses.slice(); row = guesses.length;
+      for (var i = 0; i < row; i++) renderRow(i, true);
+      renderKeys();
+    }
     renderHud();
-    MG.event('game_start');
+    loadFullList();
+    MG.event('game_start', { mode: mode });
   }
   function submit() {
     var g = guesses[row];
     if (!g || g.length < 5) { flash('Not enough letters'); shakeRow(); MG.tone(200, 0.08, 'triangle', 0.04, 140); return; }
-    if (!WORD_SET[g]) { flash('Not in the word list'); shakeRow(); MG.tone(200, 0.08, 'triangle', 0.04, 140); return; }
+    if (!WORD_SET[g]) {
+      if (!fullList || !fullList.done) { // the full list may still be loading: check again once it is in
+        var p = loadFullList(); p.then(function () { if (p) p.done = true; if (WORD_SET[g] && state === 'playing' && guesses[row] === g) submit(); else if (state === 'playing') { flash('Not in the word list'); shakeRow(); } });
+        return;
+      }
+      flash('Not in the word list'); shakeRow(); MG.tone(200, 0.08, 'triangle', 0.04, 140); return;
+    }
     renderRow(row, true);
     renderKeys();
     var won = g === answer;
-    row++;
+    row++; col = 0;
+    if (mode === 'daily') { daily = { day: todayKey(), guesses: guesses.slice(0, row), won: won, done: won || row >= 6 }; MG.store.set('daily', daily); }
     renderHud();
     if (won) {
       MG.sfx.win(); MG.confetti(120);
@@ -220,6 +258,23 @@
       msg.textContent = left + (left === 1 ? ' guess left' : ' guesses left') + ' — keep going!';
     }
   }
+  function shareText(won) {
+    var lines = guesses.slice(0, row).map(function (g) {
+      return evaluate(g, answer).map(function (v) { return v === 2 ? '🟩' : v === 1 ? '🟨' : '⬜'; }).join('');
+    });
+    var head = mode === 'daily' ? 'Word Guess #' + dayNumber() : 'Word Guess';
+    return head + ' ' + (won ? row : 'X') + '/6\n\n' + lines.join('\n') + '\n\nhttps://minigames.website/word-guess/';
+  }
+  function share(won, btn) {
+    var text = shareText(won);
+    var done = function () { btn.textContent = 'Copied!'; setTimeout(function () { btn.textContent = 'Share result'; }, 1800); };
+    if (navigator.share && matchMedia('(pointer: coarse)').matches) { navigator.share({ text: text }).catch(function () { /* cancelled */ }); return; }
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(text).then(done, function () { window.prompt('Copy your result:', text); }); return; }
+    } catch (e) { /* fall through */ }
+    window.prompt('Copy your result:', text);
+  }
+  function msToMidnight() { var n = new Date(), m = new Date(n.getFullYear(), n.getMonth(), n.getDate() + 1); return m - n; }
   function finish(won) {
     state = 'done';
     stats.played++;
@@ -231,8 +286,22 @@
     } else stats.streak = 0;
     MG.store.set('stats', stats);
     renderHud();
-    var again = h('button', { class: 'mg-btn', type: 'button', text: 'Play another word' });
-    again.addEventListener('click', function () { MG.adBreak('next', 'wordle-again', start); });
+    showResult(won, false);
+    MG.event('game_over', { won: won, guesses: row, mode: mode });
+  }
+  function showResult(won, revisit) {
+    state = 'done';
+    if (revisit) { // today's daily is already solved: show the finished board again
+      answer = dailyWord(); guesses = daily.guesses.slice(); row = guesses.length;
+      tileEls.forEach(function (t) { t.textContent = ''; t.className = 'wd-tile'; });
+      for (var i = 0; i < row; i++) renderRow(i, true);
+      renderKeys(); renderHud();
+    }
+    var again = h('button', { class: 'mg-btn' + (mode === 'daily' ? ' is-secondary' : ''), type: 'button', text: mode === 'daily' ? 'Play unlimited' : 'Play another word' });
+    again.addEventListener('click', function () { MG.adBreak('next', 'word-guess-again', function () { start('unlimited'); }); });
+    var shareBtn = h('button', { class: 'mg-btn', type: 'button', text: 'Share result' });
+    shareBtn.addEventListener('click', function () { share(won, shareBtn); });
+    var hrs = Math.floor(msToMidnight() / 36e5), mins = Math.floor(msToMidnight() / 6e4) % 60;
     overlay.innerHTML = '';
     overlay.append(h('div', { class: 'mg-card wd-card', role: 'dialog', 'aria-modal': 'true', 'aria-label': won ? 'You found the word' : 'Out of guesses' },
       h('div', { class: 'wd-badge', 'aria-hidden': 'true', text: won ? '🎉' : '🔤' }),
@@ -241,11 +310,10 @@
         !won ? h('p', { class: 'mg-sub', text: 'Six guesses, and the word was ' + answer + '.' }) : null),
       h('div', { class: 'wd-score' }, h('span', { class: 'mg-big', text: won ? row + '/6' : '0/6' }),
         h('span', { text: (won ? 'guesses · ' : '') + stats.won + ' wins in ' + stats.played + ' games · streak ' + stats.streak + (stats.maxStreak ? ' (best ' + stats.maxStreak + ')' : '') })),
-      h('p', { class: 'mg-sub', text: won ? (row === 1 ? 'One guess — a perfect first try!' : row <= 3 ? 'Sharp guessing — that was quick.' : 'Found it with room to spare.') : 'A new word is waiting — common words only, so the next one is very gettable.' }),
-      h('div', { class: 'mg-row' }, again)));
+      h('p', { class: 'mg-sub', text: (mode === 'daily' ? 'Daily word #' + dayNumber() + '. A new daily word in ' + hrs + 'h ' + mins + 'm. ' : '') + (won ? (row === 1 ? 'One guess — a perfect first try!' : row <= 3 ? 'Sharp guessing — that was quick.' : 'Found it with room to spare.') : (mode === 'daily' ? 'Warm up for tomorrow with unlimited words.' : 'A new word is waiting — common words only, so the next one is very gettable.')) }),
+      h('div', { class: 'mg-row' }, again, shareBtn)));
     overlay.hidden = false;
-    MG.focusSafe(again, 700);
-    MG.event('game_over', { won: won, guesses: row });
+    MG.focusSafe(shareBtn, 700);
   }
   function onKey(k) {
     if (state !== 'playing') return;
@@ -270,9 +338,9 @@
     if (state !== 'playing') return;
     state = 'paused';
     var resume = h('button', { class: 'mg-btn', type: 'button', text: 'Resume' });
-    var restart = h('button', { class: 'mg-btn is-secondary', type: 'button', text: 'New word' });
+    var restart = h('button', { class: 'mg-btn is-secondary', type: 'button', text: mode === 'daily' ? 'Play unlimited' : 'New word' });
     resume.addEventListener('click', function () { state = 'playing'; overlay.hidden = true; });
-    restart.addEventListener('click', start);
+    restart.addEventListener('click', function () { start('unlimited'); });
     overlay.innerHTML = '';
     overlay.append(h('div', { class: 'mg-card', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Paused' },
       h('h2', { class: 'mg-title', text: 'Paused' }),
@@ -298,7 +366,7 @@
   /* ---------- input: physical keyboard ---------- */
   document.addEventListener('keydown', function (e) {
     if (e.metaKey || e.ctrlKey || e.altKey) return;
-    if (state === 'idle') { if (e.code === 'Enter' || e.code === 'Space') { e.preventDefault(); start(); } return; }
+    if (state === 'idle') { if (e.code === 'Enter' || e.code === 'Space') { e.preventDefault(); start('daily'); } return; }
     if (state !== 'playing') return;
     if (e.code === 'Enter') { e.preventDefault(); onKey('ENTER'); }
     else if (e.code === 'Backspace') { e.preventDefault(); onKey('BACK'); }
@@ -307,14 +375,17 @@
 
   /* ---------- start screen ---------- */
   function showStart() {
-    var play = h('button', { class: 'mg-btn', type: 'button', text: 'Start guessing' });
-    play.addEventListener('click', start);
+    var doneToday = daily && daily.done;
+    var play = h('button', { class: 'mg-btn', type: 'button', text: doneToday ? 'See today\'s result' : 'Play today\'s word #' + dayNumber() });
+    play.addEventListener('click', function () { start('daily'); });
+    var free = h('button', { class: 'mg-btn is-secondary', type: 'button', text: 'Unlimited words' });
+    free.addEventListener('click', function () { start('unlimited'); });
     overlay.innerHTML = '';
     overlay.append(h('div', { class: 'mg-card', role: 'dialog', 'aria-label': 'Word Guess' },
       h('div', { class: 'wd-badge', 'aria-hidden': 'true', text: '🔤' }),
       h('h2', { class: 'mg-title', text: 'Word Guess' }),
       h('p', { class: 'mg-sub', text: 'Guess the five-letter word in six tries. Green means the letter is right and in the right place, yellow means it is in the word but in the wrong place, and grey means it is not in the word at all.' + (stats.played ? ' You have played ' + stats.played + ' game' + (stats.played === 1 ? '' : 's') + ' and won ' + stats.won + '.' : '') }),
-      play));
+      h('div', { class: 'mg-row' }, free, play)));
     overlay.hidden = false;
   }
 
