@@ -179,10 +179,15 @@ export function pageHome(ctx) {
   const fresh = [...games].sort((a, b) => b.added.localeCompare(a.added));
   const sectioned = games.length >= site.sectionedHomeAt;
   const catsWithGames = categories.filter(c => c.count >= 3);
-  const friends = popular.filter(g => g.categories.includes('two-player')).slice(0, 10);
   // The hero shows the newest game while it is new, otherwise the most played one
   const heroIsNew = (Date.now() - Date.parse(fresh[0].added)) / 864e5 < 14;
   const hero = heroIsNew ? fresh[0] : popular[0];
+  // Each game shows up once on the home page, so the shelves don't repeat each other
+  const shown = new Set([hero]);
+  const take = (list, n) => { const out = list.filter(g => !shown.has(g)).slice(0, n); out.forEach(g => shown.add(g)); return out; };
+  const popularShelf = take(popular, sectioned ? 8 : 99);
+  const friends = take(popular.filter(g => g.categories.includes('two-player')), 8);
+  const freshShelf = take(fresh, 8);
   const first = hero;
   const catBy = Object.fromEntries(categories.map(c => [c.slug, c]));
   const moods = [
@@ -193,7 +198,7 @@ export function pageHome(ctx) {
   ].filter(m => m.cat && m.cat.count >= 3);
   const shelf = (id, title, list, more) => `<section class="wrap home-section" aria-labelledby="${id}-h">
     <div class="section-head"><h2 id="${id}-h">${esc(title)}</h2><span class="shelf-tools">${more ? `<a class="see-all" href="${u(more)}">See all ${I.chevron}</a>` : ''}<button class="shelf-btn" type="button" data-dir="-1" aria-label="Scroll ${esc(title.toLowerCase())} back" hidden>${I.chevronLeft}</button><button class="shelf-btn" type="button" data-dir="1" aria-label="Scroll ${esc(title.toLowerCase())} forward" hidden>${I.chevron}</button></span></div>
-    <div class="recent-row shelf">${list.map((g, i) => tile(g, { eager: id === 'popular' && i < 4, sizes: '(min-width: 1100px) 250px, (min-width: 560px) 34vw, 62vw' })).join('\n')}</div>
+    <div class="recent-row shelf">${list.map((g, i) => tile(g, { eager: id === 'popular' && i < 4, sizes: '(min-width: 1100px) 310px, (min-width: 560px) 34vw, 62vw' })).join('\n')}</div>
   </section>`;
   const faq = [
     ['What are mini games?', 'Mini games are short, simple browser games you can start in seconds — classics like Snake and Tic Tac Toe, puzzles, and quick two-player games. Every game on this site is free and runs in your browser.'],
@@ -241,10 +246,10 @@ ${header({ active: 'home' })}
     <div class="section-head"><h2 id="moods-h">What do you feel like?</h2></div>
     <div class="moods">${moods.map(m => `<a class="mood" href="${u('/' + m.cat.slug + '-games/')}" style="--cc:${m.cat.color}"><span class="mood-emoji" aria-hidden="true">${m.emoji}</span><span class="mood-text"><span class="mood-title">${esc(m.title)}</span><span class="mood-sub">${esc(m.sub(m.cat.count))}</span></span></a>`).join('')}</div>
   </section>` : ''}
-  ${shelf('popular', sectioned ? 'Popular games' : 'All games', popular.filter(g => g !== hero).slice(0, sectioned ? 10 : 99), '/all-games/')}
+  ${shelf('popular', sectioned ? 'Popular games' : 'All games', popularShelf, '/all-games/')}
   ${adSlot('home')}
-  ${sectioned ? shelf('new', 'New games', fresh.filter(g => g !== hero).slice(0, 8)) : ''}
   ${sectioned && friends.length >= 3 ? shelf('friends', 'Play with a friend', friends, '/two-player-games/') : ''}
+  ${sectioned && freshShelf.length >= 3 ? shelf('new', 'More to try', freshShelf) : ''}
   <section class="wrap home-section home-all">
     <a class="btn btn-big" href="${u('/all-games/')}">Browse all ${games.length} games ${I.chevron}</a>
   </section>
