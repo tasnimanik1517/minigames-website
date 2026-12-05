@@ -179,6 +179,7 @@
     h('div', { class: 'cf-bar' }, opts.el),
     overlay);
   document.getElementById('game').append(rootEl);
+  var refit = !o.showcase ? MG.fit(rootEl.querySelector('.cf-main')) : function () {}; // shrink to fit short or narrow frames
 
   function renderSound() {
     soundBtn.innerHTML = MG.sound.muted ? ICON.soundOff : ICON.soundOn;

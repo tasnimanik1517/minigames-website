@@ -233,6 +233,30 @@
       refresh();
       return { el: chip, refresh: refresh, open: open, close: close };
     },
+    /** Shrink a flex area's content to fit when the frame is too short or narrow for it (a phone
+     *  turned sideways, a small window). `el` is the area that takes the free space (flex: 1,
+     *  min-height: 0); its whole content is zoomed down, never up. Returns a function to re-run
+     *  after the content changes size (a longer word, a bigger board). */
+    fit: function (el) {
+      function run() {
+        el.style.zoom = '';
+        var jc = el.style.justifyContent;
+        el.style.justifyContent = 'flex-start'; // overflow above a centred block does not count in scrollHeight
+        var ch = el.clientHeight, cw = el.clientWidth, sh = el.scrollHeight, sw = el.scrollWidth;
+        el.style.justifyContent = jc;
+        if (!ch || !cw || !sh || !sw || (sh <= ch && sw <= cw)) return;
+        var k = Math.min(1, (ch - 4) / sh, cw / sw); // 4px for shadows and borders at the edge
+        if (k < 0.995) el.style.zoom = String(Math.max(0.45, Math.floor(k * 1000) / 1000));
+      }
+      var queued = false;
+      function later() { if (queued) return; queued = true; requestAnimationFrame(function () { queued = false; run(); }); }
+      // watch the parent, not el: el's own size changes with its zoom
+      if (window.ResizeObserver && el.parentNode) new ResizeObserver(later).observe(el.parentNode);
+      window.addEventListener('resize', later);
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(later);
+      later();
+      return later;
+    },
     themeChanged: function (cb) {
       new MutationObserver(cb).observe(root, { attributes: true, attributeFilter: ['data-theme'] });
       if (window.matchMedia) {

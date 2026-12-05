@@ -60,7 +60,7 @@
     // prefer landscape grids on wide screens and portrait grids on tall ones
     if (H > W * 1.15) { var t = cols; cols = rows; rows = t; }
     var gap = Math.max(6, Math.min(12, W * 0.016));
-    var cw = Math.min((W - gap * (cols - 1)) / cols, ((H - gap * (rows - 1)) / rows) * 0.78, 150);
+    var cw = Math.min((W - gap * (cols - 1)) / cols, ((H - gap * (rows - 1)) / rows) * 0.75, 150); // cards are 3:4
     grid.style.setProperty('--cols', cols); grid.style.setProperty('--cw', Math.floor(cw) + 'px'); grid.style.setProperty('--gap', gap + 'px');
   }
   if (window.ResizeObserver) new ResizeObserver(layout).observe(main); else window.addEventListener('resize', layout);
