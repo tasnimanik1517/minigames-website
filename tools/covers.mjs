@@ -5,13 +5,13 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
-function engineCover(engine, options, selector = 'canvas') {
+function engineCover(engine, options, selector = 'canvas', zoom = 1) {
   const rd = p => fs.readFileSync(path.join(ROOT, p), 'utf8');
   return {
-    selector,
+    selector, zoom,
     html: `<!doctype html><html data-slug="cover" data-theme="light"><head><meta charset="utf-8"><style>${rd('sdk/mg.css')}
 ${rd(`engines/${engine}/${engine}.css`)}
-html,body{width:1600px;height:1200px}</style></head><body><div id="game"></div>
+html,body{width:${Math.round(1600 / zoom)}px;height:${Math.round(1200 / zoom)}px}</style></head><body><div id="game"></div>
 <script>window.GAME_OPTIONS=${JSON.stringify(options)};</script><script>${rd('sdk/mg.js')}
 ${rd(`engines/${engine}/${engine}.js`)}</script></body></html>`,
   };
@@ -76,9 +76,9 @@ export const covers = {
   'cross-the-road': () => engineCover('crossy', { showcase: true }),
   'gem-match': () => engineCover('gems', { showcase: true }, 'body'),
   'pinball': () => engineCover('pinball', { showcase: true }, 'body'),
-  'word-guess': () => engineCover('wordle', { showcase: true }, 'body'),
+  'word-guess': () => engineCover('wordle', { showcase: true }, 'body', 2),
   'ping-pong': () => engineCover('pong', { showcase: true }, 'body'),
-  'hangman': () => engineCover('hangman', { showcase: true }, 'body'),
+  'hangman': () => engineCover('hangman', { showcase: true }, 'body', 2),
   'ludo': () => engineCover('ludo', { showcase: true }, 'body'),
 };
 

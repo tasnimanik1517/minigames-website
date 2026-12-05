@@ -17,7 +17,7 @@
     ['GARDEN', 'Outdoors'], ['RIVER', 'Outdoors'], ['MOUNTAIN', 'Outdoors'], ['BEACH', 'Outdoors'], ['FOREST', 'Outdoors'],
     ['DESERT', 'Outdoors'], ['ISLAND', 'Outdoors'], ['VALLEY', 'Outdoors'], ['MEADOW', 'Outdoors'], ['OCEAN', 'Outdoors'],
     ['PIANO', 'Music'], ['GUITAR', 'Music'], ['DRUM', 'Music'], ['VIOLIN', 'Music'], ['TRUMPET', 'Music'],
-    ['MELODY', 'Music'], ['RHYTHM', 'Music'], ['SINGER', 'Music'], ['CONCERT', 'Music'], ['BANJO', 'Music'],
+    ['MELODY', 'Music'], ['RHYTHM', 'Music'], ['FLUTE', 'Music'], ['CONCERT', 'Music'], ['BANJO', 'Music'],
     ['BREAD', 'Food'], ['CHEESE', 'Food'], ['PIZZA', 'Food'], ['PASTA', 'Food'], ['BUTTER', 'Food'],
     ['HONEY', 'Food'], ['SUGAR', 'Food'], ['COOKIE', 'Food'], ['DINNER', 'Food'], ['LUNCH', 'Food'],
     ['SCHOOL', 'Place'], ['LIBRARY', 'Place'], ['MUSEUM', 'Place'], ['MARKET', 'Place'], ['BRIDGE', 'Place'],

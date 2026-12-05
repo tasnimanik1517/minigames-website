@@ -294,7 +294,10 @@
     MG.event('win', { size: n, moves: moves });
     var keep = h('button', { class: 'mg-btn', type: 'button', text: 'Keep going' });
     var again = h('button', { class: 'mg-btn is-secondary', type: 'button', text: 'New game' });
-    keep.addEventListener('click', closeOverlay);
+    keep.addEventListener('click', function () { // the winning move can also be the last one
+      closeOverlay();
+      if (!canMove()) { over = true; save(); MG.event('game_over', { score: score, size: n, tile: bestTile }); setTimeout(showOver, 200); }
+    });
     again.addEventListener('click', function () { MG.adBreak('next', '2048-win', newGame); });
     card('win', [gem(TARGET[n]), h('h2', { class: 'mg-title', text: TARGET[n] + '!' }),
       h('p', { class: 'mg-sub', text: 'You made the ' + TARGET[n] + ' gem in ' + moves + ' moves. Keep going for an even bigger one.' }),

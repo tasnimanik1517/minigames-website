@@ -38,12 +38,15 @@ const ctxPage = await browser.newPage({ viewport: { width: 1600, height: 1200 },
 async function shot(html, w, h, type = 'png') {
   await ctxPage.setViewportSize({ width: w, height: h });
   if (typeof html === 'object') { // still frame from the real game: capture its canvas, fill the 4:3 cover
-    await ctxPage.setContent(html.html, { waitUntil: 'load' });
-    await ctxPage.waitForSelector('html[data-ready="1"]', { timeout: 15000 });
-    await ctxPage.waitForTimeout(150);
+    // zoom > 1 lays the game out in a smaller window and renders it sharper, so small boards fill the cover
+    const z = html.zoom || 1, pg = z === 1 ? ctxPage : await browser.newPage({ viewport: { width: Math.round(w / z), height: Math.round(h / z) }, deviceScaleFactor: z });
+    await pg.setContent(html.html, { waitUntil: 'load' });
+    await pg.waitForSelector('html[data-ready="1"]', { timeout: 15000 });
+    await pg.waitForTimeout(150);
     const buf = html.selector === 'body'
-      ? await ctxPage.screenshot({ type: 'png', clip: { x: 0, y: 0, width: w, height: h } })
-      : await ctxPage.locator(html.selector).first().screenshot({ type: 'png' });
+      ? await pg.screenshot({ type: 'png', clip: { x: 0, y: 0, width: Math.round(w / z), height: Math.round(h / z) } })
+      : await pg.locator(html.selector).first().screenshot({ type: 'png' });
+    if (pg !== ctxPage) await pg.close();
     return sharp(buf).resize(w, h, { fit: 'cover' }).png().toBuffer();
   }
   await ctxPage.setContent(html, { waitUntil: 'load' });

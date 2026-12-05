@@ -140,9 +140,9 @@ const capSizes = {
   4: '(min-width: 1320px) 315px, (min-width: 860px) 23vw, (min-width: 560px) 31vw, 46vw',
   5: '(min-width: 1320px) 250px, (min-width: 1100px) 19vw, (min-width: 860px) 23vw, (min-width: 560px) 31vw, 46vw',
 };
-export function grid(list, { eagerCount = 4, label = '' } = {}) {
+export function grid(list, { eagerCount = 4, label = '', cls = '' } = {}) {
   const cap = list.length <= 5 ? Math.max(3, list.length) : 0;
-  return `<div class="grid-wrap"><div class="grid${cap ? ' max-' + cap : ''}"${label ? ` aria-label="${esc(label)}"` : ''}>
+  return `<div class="grid-wrap"><div class="grid${cap ? ' max-' + cap : ''}${cls ? ' ' + cls : ''}"${label ? ` aria-label="${esc(label)}"` : ''}>
 ${list.map((g, i) => tile(g, { eager: i < eagerCount, priority: i === 0, sizes: cap ? capSizes[cap] : undefined })).join('\n')}
 </div></div>`;
 }
@@ -154,8 +154,10 @@ export function adSlot(name) {
 
 /* One card per category for the homepage "Browse by category" section: the category's most
  * popular game provides the picture, the whole card links to the category page. */
-export function catCard(c, games) {
-  const top = games.filter(g => g.categories.includes(c.slug)).sort((a, b) => b.popularity - a.popularity)[0];
+export function catCard(c, games, used = new Set()) {
+  const inCat = games.filter(g => g.categories.includes(c.slug)).sort((a, b) => b.popularity - a.popularity);
+  const top = inCat.find(g => !used.has(g.slug)) || inCat[0]; // no two cards with the same picture
+  used.add(top.slug);
   return `<a class="cat-card" href="${u('/' + c.slug + '-games/')}" style="--cc:${c.color}">
 <span class="cat-card-media">${picture(top, { sizes: '(min-width: 1280px) 300px, (min-width: 860px) 23vw, (min-width: 560px) 31vw, 46vw' })}</span>
 <span class="cat-card-info"><span class="cat-card-name"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path fill="currentColor" d="${c.icon}"/></svg>${esc(c.name)} games</span><span class="cat-card-count">${c.count} games</span></span>
@@ -174,6 +176,8 @@ export function pageHome(ctx) {
   const fresh = [...games].sort((a, b) => b.added.localeCompare(a.added));
   const sectioned = games.length >= site.sectionedHomeAt;
   const catsWithGames = categories.filter(c => c.count >= 3);
+  const friends = popular.filter(g => g.categories.includes('two-player')).slice(0, 10);
+  const usedPics = new Set();
   const first = popular[0];
   const faq = [
     ['What are mini games?', 'Mini games are short, simple browser games you can start in seconds — classics like Snake and Tic Tac Toe, puzzles, and quick two-player games. Every game on this site is free and runs in your browser.'],
@@ -205,13 +209,18 @@ ${header({ active: 'home' })}
   <script>${ctx.recentInline}</script>
   <section class="wrap" aria-labelledby="popular-h">
     <div class="section-head"><h2 id="popular-h">${sectioned ? 'Popular games' : 'All games'}</h2>${sectioned ? `<a class="see-all" href="${u('/all-games/')}">See all ${I.chevron}</a>` : ''}</div>
-    ${grid(sectioned ? popular.filter(g => !fresh.slice(0, 6).includes(g)).slice(0, 8) : popular, { eagerCount: 5, label: 'Popular games' })}
+    ${grid(sectioned ? popular.filter(g => !fresh.slice(0, 6).includes(g)).slice(0, 12) : popular, { eagerCount: 5, label: 'Popular games', cls: sectioned ? 'fill-12' : '' })}
   </section>
   ${adSlot('home')}
-  ${sectioned ? `<section class="wrap" aria-labelledby="new-h"><div class="section-head"><h2 id="new-h">New games</h2></div>${grid(fresh.slice(0, 6), { eagerCount: 0 })}</section>
+  ${sectioned ? `<section class="wrap" aria-labelledby="new-h"><div class="section-head"><h2 id="new-h">New games</h2></div>${grid(fresh.slice(0, 6), { eagerCount: 0, cls: 'fill-6' })}</section>
+  ${friends.length >= 3 ? `<section class="wrap" aria-labelledby="friends-h"><div class="section-head"><h2 id="friends-h">Play with a friend</h2><a class="see-all" href="${u('/two-player-games/')}">See all ${I.chevron}</a></div>
+    <div class="recent-row">${friends.map(g => tile(g)).join('\n')}</div></section>` : ''}
   <section class="wrap" aria-labelledby="cats-h"><div class="section-head"><h2 id="cats-h">Browse by category</h2><a class="see-all" href="${u('/all-games/')}">See all ${I.chevron}</a></div><div class="cat-cards">
-${catsWithGames.map(c => catCard(c, games)).join('\n')}
-</div></section>` : ''}
+${catsWithGames.map(c => catCard(c, games, usedPics)).join('\n')}
+</div></section>
+  <section class="wrap" aria-labelledby="all-h"><div class="section-head"><h2 id="all-h">All ${games.length} games</h2><a class="see-all" href="${u('/all-games/')}">A–Z ${I.chevron}</a></div>
+    ${grid(popular, { eagerCount: 0, label: 'All games' })}
+  </section>` : ''}
   <section class="wrap home-about">
     <p>MiniGames.website collects small, free browser games — classics, puzzles and quick two-player games — and adds new ones regularly. <a href="${u('/about/')}">More about this site</a></p>
   </section>
@@ -326,6 +335,8 @@ export function pageGame(ctx, g) {
   const [aw, ah] = g.aspect.split('/').map(s => +s.trim());
   const [mw, mh] = (g.aspectMobile || g.aspect).split('/').map(s => +s.trim());
   const related = ctx.related[g.slug];
+  const shown = new Set(related.slice(0, 8).map(o => o.slug).concat(g.slug));
+  const side = [...ctx.games].sort((a, b) => b.popularity - a.popularity).filter(o => !shown.has(o.slug)).slice(0, 8);
   const og = site.url + '/' + g.slug + '/og.jpg';
   const plain = t => t.replace(/\[\[(?:[^\]|]+\|)?([^\]]+)\]\]/g, '$1');
   const faqItems = g.sections.flatMap(s => (s.faq || []).map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: plain(a) } })));
@@ -378,12 +389,19 @@ ${header({ cats: false })}
     <div class="section-head"><h2 id="more-h">More games</h2><a class="see-all" href="${u('/all-games/')}">All games ${I.chevron}</a></div>
     <div class="recent-row">${related.slice(0, 8).map(r => tile(r)).join('\n')}</div>
   </section>
-  <article class="wrap game-article prose">
+  <div class="wrap game-body">
+  <article class="game-article prose">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="${u('/')}">Home</a>${I.chevron}<a href="${u('/' + primary.slug + '-games/')}">${esc(primary.name)} games</a>${I.chevron}<span aria-current="page">${esc(g.title)}</span></nav>
     <p class="lede">${rich(g.lede)}</p>
     ${g.sections.map((sec, i) => renderSection(sec, g) + (i === 1 ? adSlot('gameContent') : '')).join('\n    ')}
     <p class="updated">Updated ${fmtDate(g.updated)}</p>
   </article>
+  <aside class="game-side" aria-labelledby="side-h">
+    <div class="section-head"><h2 id="side-h">Popular games</h2></div>
+    <ul class="side-list">${side.map(o => `<li><a href="${u('/' + o.slug + '/')}">${picture(o, { sizes: '112px' })}<span><span class="side-title">${esc(o.shortTitle || o.title)}</span><span class="side-meta">${esc(catLabel(o))} · ${esc(playersLabel(o))}</span></span></a></li>`).join('')}</ul>
+    <a class="see-all side-all" href="${u('/all-games/')}">All ${ctx.games.length} games ${I.chevron}</a>
+  </aside>
+  </div>
   ${adSlot('gameBottom')}
 </main>
 ${footer()}

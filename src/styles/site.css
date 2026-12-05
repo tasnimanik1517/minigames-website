@@ -150,6 +150,10 @@ h1, h2, h3 { font-family: var(--font-display); line-height: 1.15; letter-spacing
 @media (min-width: 1100px) { .grid { --cols: 5; --gap: 14px; } }
 @media (min-width: 1280px) { .grid { --cols: 6; } }
 /* Only a few games: use fewer, bigger columns so the row is filled instead of half empty */
+/* Home rows end full: a grid of 12 or 6 hides the tiles that would sit alone on a last row */
+@media (max-width: 559.98px) { .grid.fill-12 > :nth-child(n+9) { display: none; } }
+@media (min-width: 860px) and (max-width: 1099.98px) { .grid.fill-6 > :nth-child(n+5) { display: none; } }
+@media (min-width: 1100px) and (max-width: 1279.98px) { .grid.fill-12 > :nth-child(n+11), .grid.fill-6 > :nth-child(n+6) { display: none; } }
 @media (min-width: 860px) { .grid.max-3 { --cols: 3; } }
 @media (min-width: 1100px) { .grid.max-4 { --cols: 4; } }
 @media (min-width: 1280px) { .grid.max-5 { --cols: 5; } }
@@ -279,7 +283,23 @@ body.is-fs-lock { overflow: hidden; }
 .act span { display: none; }
 @media (min-width: 560px) { .act span { display: inline; } .act { padding: 0 14px 0 12px; } }
 .more-row { padding-top: 4px; }
-.game-article { padding-block: 8px 30px; }
+.game-article { padding-block: 8px 30px; min-width: 0; }
+/* Wide screens: the article sits beside a list of popular games instead of next to empty space */
+.game-side { display: none; }
+@media (min-width: 1100px) {
+  .game-body { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 40px; align-items: start; }
+  .game-side { display: block; padding-top: 14px; }
+}
+.side-list { list-style: none; margin: 0 0 6px; padding: 0; display: grid; gap: 2px; }
+.side-list a { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 12px; align-items: center; padding: 6px; border-radius: 14px; text-decoration: none; color: inherit; }
+.side-list a:hover { background: var(--surface); }
+.side-list a:focus-visible { outline: 3px solid var(--focus); outline-offset: 1px; }
+.side-list picture { display: block; }
+.side-list img { display: block; width: 112px; height: 84px; border-radius: 11px; object-fit: cover; background: var(--surface-2); }
+.side-list a > span { display: grid; gap: 2px; min-width: 0; }
+.side-title { font-weight: 800; font-size: 15px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.side-meta { color: var(--muted); font-size: 13px; font-weight: 600; }
+.side-all { margin-left: 6px; }
 .crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 2px; font-size: 13.5px; font-weight: 600; color: var(--muted); margin: 18px 0 10px; }
 .crumbs a { color: inherit; text-decoration: none; }
 .crumbs a:hover { color: var(--ink); text-decoration: underline; }
