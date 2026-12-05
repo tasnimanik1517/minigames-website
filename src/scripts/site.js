@@ -183,6 +183,32 @@
     if ((Date.now() - Date.parse(b.getAttribute('data-added'))) / 864e5 >= 14) b.remove();
   });
 
+  /* ---------------------------------------------------------------- home: surprise me + shelf arrows */
+  d.querySelectorAll('[data-surprise]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      var list = a.getAttribute('data-surprise').split(' ').filter(Boolean), recent = lsGet('mg:recent', []);
+      var fresh = list.filter(function (s) { return !recent.some(function (r) { return (r.slug || r) === s; }); });
+      var pick = (fresh.length ? fresh : list)[Math.floor(Math.random() * (fresh.length || list.length))];
+      if (!pick) return;
+      e.preventDefault(); location.href = href('/' + pick + '/');
+    });
+  });
+  if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    d.querySelectorAll('.shelf').forEach(function (row) {
+      var btns = row.parentNode.querySelectorAll('.shelf-btn');
+      if (!btns.length) return;
+      function sync() {
+        var max = row.scrollWidth - row.clientWidth - 2;
+        btns.forEach(function (b) { b.hidden = max <= 0; b.disabled = +b.getAttribute('data-dir') < 0 ? row.scrollLeft <= 2 : row.scrollLeft >= max; });
+      }
+      btns.forEach(function (b) {
+        b.addEventListener('click', function () { row.scrollBy({ left: +b.getAttribute('data-dir') * row.clientWidth * 0.8, behavior: 'smooth' }); });
+      });
+      row.addEventListener('scroll', function () { requestAnimationFrame(sync); }, { passive: true });
+      addEventListener('resize', sync); sync();
+    });
+  }
+
   /* ---------------------------------------------------------------- ads (only when AdSense is configured) */
   if (window.MG_ADS && d.querySelector('.adsbygoogle')) {
     var loaded = false;

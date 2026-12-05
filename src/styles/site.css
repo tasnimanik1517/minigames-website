@@ -130,11 +130,102 @@ h1, h2, h3 { font-family: var(--font-display); line-height: 1.15; letter-spacing
 .home-intro { padding-block: 18px 6px; display: grid; gap: 10px; }
 .home-intro h1 { font-size: clamp(24px, 6vw, 38px); font-weight: 850; }
 .home-intro h1 span { color: var(--brand); }
-.section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding-block: 18px 10px; }
+.section-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-block: 18px 10px; }
 .section-head h2 { font-size: 20px; font-weight: 800; }
 .see-all { display: inline-flex; align-items: center; gap: 2px; font-weight: 700; font-size: 14.5px; text-decoration: none; color: var(--muted); }
 .see-all:hover { color: var(--ink); }
 .see-all svg { width: 16px; height: 16px; }
+
+/* Home: one calm hero, then a few roomy shelves that scroll sideways instead of a wall of tiles */
+.page-home .cats { border-bottom: 0; }
+.home-section { padding-top: 26px; }
+@media (min-width: 860px) { .home-section { padding-top: 40px; } .page-home .section-head { padding-bottom: 14px; } .page-home .section-head h2 { font-size: 23px; } }
+.hero { position: relative; overflow: hidden; padding-block: 8px 6px; }
+.hero::before, .hero::after { /* two soft colour washes, no images */
+  content: ""; position: absolute; z-index: -1; border-radius: 50%; filter: blur(60px); opacity: .55; pointer-events: none;
+}
+.hero::before { width: 520px; height: 420px; left: -160px; top: -140px; background: color-mix(in srgb, var(--accent) 70%, transparent); }
+.hero::after { width: 560px; height: 460px; right: -180px; bottom: -220px; background: color-mix(in srgb, #7EA2FF 60%, transparent); }
+.hero-grid { display: grid; gap: 22px; align-items: center; padding-block: 18px 8px; }
+@media (min-width: 860px) { .hero-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 48px; padding-block: 34px 14px; } }
+.hero-eyebrow {
+  display: inline-flex; margin: 0 0 12px; padding: 6px 12px; border-radius: 999px; font-weight: 750; font-size: 13px; color: var(--muted);
+  background: color-mix(in srgb, var(--surface) 80%, transparent); box-shadow: inset 0 0 0 1px var(--line);
+}
+.hero h1 { font-size: clamp(30px, 7.4vw, 56px); font-weight: 850; letter-spacing: -.03em; line-height: 1.04; }
+.hero h1 span { color: var(--brand); display: inline-block; }
+.hero-sub { margin: 14px 0 0; color: var(--muted); font-size: clamp(16px, 2.2vw, 18.5px); max-width: 34ch; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 50px; padding: 0 22px; border-radius: 999px;
+  font-weight: 800; font-size: 16px; text-decoration: none; white-space: nowrap; transition: transform .15s ease, box-shadow .2s ease, background-color .2s ease;
+}
+.btn svg { flex: none; }
+.btn-primary { background: var(--brand); color: var(--brand-ink); box-shadow: 0 10px 24px -10px color-mix(in srgb, var(--brand) 80%, transparent); }
+.btn-primary:hover { transform: translateY(-1px); box-shadow: 0 14px 28px -10px color-mix(in srgb, var(--brand) 85%, transparent); }
+.btn-soft { background: var(--surface); color: var(--ink); box-shadow: inset 0 0 0 1.5px var(--line); }
+.btn-soft:hover { background: var(--surface-2); }
+.btn:active { transform: scale(.97); }
+.btn-big { height: 54px; padding: 0 26px; background: var(--surface); box-shadow: inset 0 0 0 1.5px var(--line); color: var(--ink); }
+.btn-big:hover { background: var(--surface-2); }
+.home-all { display: flex; justify-content: center; }
+.hero-card { position: relative; display: block; border-radius: 28px; text-decoration: none; color: inherit; }
+.hero-card-media {
+  display: block; aspect-ratio: 4 / 3; border-radius: 28px; overflow: hidden; background: var(--tc);
+  box-shadow: 0 30px 60px -30px rgba(23, 26, 43, .55), 0 2px 6px rgba(23, 26, 43, .08); transition: transform .3s ease, box-shadow .3s ease;
+}
+.hero-card-media img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; }
+.hero-card-label {
+  position: absolute; left: 14px; bottom: 14px; display: grid; grid-template-columns: auto auto; column-gap: 14px; align-items: center;
+  padding: 10px 10px 10px 16px; border-radius: 18px; background: color-mix(in srgb, var(--surface) 90%, transparent);
+  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); box-shadow: var(--shadow-sm);
+}
+.hero-card-kicker { grid-column: 1; font-size: 11.5px; font-weight: 800; letter-spacing: .07em; text-transform: uppercase; color: var(--brand); }
+.hero-card-title { grid-column: 1; font-family: var(--font-display); font-size: 19px; font-weight: 850; line-height: 1.15; }
+.hero-card-play { grid-column: 2; grid-row: 1 / 3; width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; background: var(--brand); color: #fff; }
+@media (hover: hover) and (pointer: fine) {
+  .hero-card:hover .hero-card-media { transform: translateY(-4px); box-shadow: 0 40px 70px -30px rgba(23, 26, 43, .6), 0 2px 6px rgba(23, 26, 43, .08); }
+  .hero-card:hover img { transform: scale(1.035); }
+}
+.hero-card:focus-visible { outline: none; }
+.hero-card:focus-visible .hero-card-media { outline: 3px solid var(--focus); outline-offset: 4px; }
+
+/* "What do you feel like?" cards */
+.moods { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+@media (min-width: 860px) { .moods { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; } }
+.mood {
+  display: flex; align-items: center; gap: 12px; min-width: 0; padding: 16px; border-radius: 22px; text-decoration: none; color: var(--ink);
+  background: linear-gradient(135deg, color-mix(in srgb, var(--cc) 16%, var(--surface)), color-mix(in srgb, var(--cc) 5%, var(--surface)));
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--cc) 22%, transparent); transition: transform .18s ease, box-shadow .2s ease;
+}
+@media (min-width: 860px) { .mood { padding: 20px; gap: 14px; } }
+.mood-emoji {
+  flex: none; width: 48px; height: 48px; display: grid; place-items: center; border-radius: 16px; font-size: 26px;
+  background: var(--surface); box-shadow: 0 6px 14px -8px color-mix(in srgb, var(--cc) 70%, transparent);
+}
+.mood-text { display: grid; gap: 2px; min-width: 0; }
+.mood-title { font-family: var(--font-display); font-weight: 850; font-size: 16px; line-height: 1.2; }
+.mood-sub { color: var(--muted); font-size: 13px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+@media (max-width: 420px) { .mood { flex-direction: column; align-items: flex-start; } }
+@media (hover: hover) and (pointer: fine) { .mood:hover { transform: translateY(-3px); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--cc) 40%, transparent), var(--shadow-lg); } }
+.mood:active { transform: scale(.98); }
+
+/* Shelves: one row that scrolls sideways; arrows on computers */
+.shelf-tools { display: inline-flex; align-items: center; gap: 6px; }
+.shelf-btn {
+  appearance: none; border: 0; width: 36px; height: 36px; border-radius: 50%; display: inline-grid; place-items: center; cursor: pointer;
+  background: var(--surface); box-shadow: inset 0 0 0 1.5px var(--line); color: var(--ink);
+}
+.shelf-btn:hover:not(:disabled) { background: var(--surface-2); }
+.shelf-btn:disabled { opacity: .35; cursor: default; }
+.recent-row.shelf { --gap: 14px; grid-auto-columns: 62%; scrollbar-width: none; scroll-behavior: smooth; padding: 4px 4px 10px; margin: -4px -4px 0; }
+.recent-row.shelf::-webkit-scrollbar { display: none; }
+@media (min-width: 560px) { .recent-row.shelf { grid-auto-columns: calc((100% - 2 * var(--gap)) / 2.6); } }
+@media (min-width: 860px) { .recent-row.shelf { --gap: 18px; grid-auto-columns: calc((100% - 3 * var(--gap)) / 4); } }
+@media (min-width: 1100px) { .recent-row.shelf { --gap: 20px; grid-auto-columns: calc((100% - 4 * var(--gap)) / 5); } }
+.shelf .tile-media { border-radius: 20px; }
+.shelf .tile-title { font-size: 15.5px; }
+@media (prefers-reduced-motion: reduce) { .recent-row.shelf { scroll-behavior: auto; } }
 
 /* ---------------------------------------------------------------- grid + tiles */
 .grid-wrap { container-type: inline-size; }
@@ -231,7 +322,7 @@ h1, h2, h3 { font-family: var(--font-display); line-height: 1.15; letter-spacing
 .prose li { margin: 4px 0; }
 .prose a { color: var(--ink); text-decoration-color: color-mix(in srgb, var(--brand) 70%, transparent); text-decoration-thickness: 2px; text-underline-offset: 3px; }
 .prose a:hover { text-decoration-color: var(--brand); }
-.home-about { padding-block: 26px 10px; }
+.home-about { padding-bottom: 6px; }
 .home-about p { margin: 0; color: var(--muted); max-width: 70ch; }
 .home-about a { color: var(--ink); text-decoration-color: color-mix(in srgb, var(--brand) 70%, transparent); text-decoration-thickness: 2px; text-underline-offset: 3px; }
 .static { padding-block: 24px 40px; }

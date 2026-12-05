@@ -174,17 +174,17 @@
   var status = h('p', { class: 'ttt-status', 'aria-live': 'polite' });
   var nextBtn = h('button', { class: 'mg-btn is-small', type: 'button', text: 'Play again', hidden: true });
   var overlay = h('div', { class: 'mg-overlay', hidden: true });
-  var opts = MG.options({
+  var opts = MG.modeBar({ // who to play: always visible under the board
     overlay: overlay, title: 'Game options',
     summary: function () { return mode === 'cpu' ? 'vs Computer \u00b7 ' + level.charAt(0).toUpperCase() + level.slice(1) : mode === 'online' ? 'Online with a friend' : '2 Players'; },
     groups: [
-      { label: 'Mode', items: [['cpu', 'vs Computer'], ['pvp', '2 Players'], ['online', 'Online']], get: function () { return mode; },
+      { label: 'Mode', items: [['cpu', 'Computer'], ['pvp', '2 Players'], ['online', 'Online']], get: function () { return mode; },
         set: function (v) {
-          if (v === 'online') { setTimeout(function () { opts.close(); goOnline(); }, 0); return; }
+          if (v === 'online') { setTimeout(goOnline, 0); return; }
           if (net) { net.leave(); net = null; netOn = false; }
           mode = offlineMode = v; MG.store.set('mode', v); loadScores(); newRound(true); syncUi();
         } },
-      { label: 'Difficulty', items: [['easy', 'Easy'], ['medium', 'Medium'], ['hard', 'Hard']], get: function () { return level; },
+      { label: 'Level', items: [['easy', 'Easy'], ['medium', 'Medium'], ['hard', 'Hard']], get: function () { return level; },
         set: function (v) { level = v; MG.store.set('level', v); loadScores(); newRound(true); }, visible: function () { return mode === 'cpu'; } }
     ],
     extra: function () {
@@ -201,7 +201,6 @@
     cells.push(cb); grid.append(cb);
   }
   var rule = MAXP ? h('p', { class: 'ttt-rule', html: 'You can only keep <b>' + MAXP + '</b> pieces. Your faded piece vanishes when you place the next one.' }) : null;
-  var onlineBtn = MG.onlineButton(function () { goOnline(); });
   var rootEl = h('div', { class: 'mg-root ttt ttt-' + N },
     h('div', { class: 'mg-hud' },
       h('span', { class: 'mg-pill ttt-x' }, xLabel, xScore),
@@ -210,7 +209,7 @@
       h('span', { class: 'mg-spacer' }), soundBtn),
     h('div', { class: 'ttt-main' }, h('div', { class: 'ttt-inner' }, boardWrap,
       h('div', { class: 'ttt-statusrow' }, status, nextBtn), rule)),
-    h('div', { class: 'ttt-bar' }, opts.el, onlineBtn),
+    h('div', { class: 'ttt-bar' }, opts.el),
     overlay);
   document.getElementById('game').append(rootEl);
 
@@ -292,7 +291,6 @@
     if (over) { nextBtn.hidden = false; rootEl.classList.add('is-over'); }
   }
   function syncUi() {
-    onlineBtn.hidden = mode === 'online';
     opts.refresh(); renderScores(); render();
   }
   function cpuTurn() {
@@ -383,7 +381,7 @@
     try { cells[j].focus({ preventScroll: true }); } catch (e) { cells[j].focus(); }
   }
   document.addEventListener('keydown', function (e) {
-    if (!overlay.hidden) { if (e.key === 'Escape') opts.close(); return; }
+    if (!overlay.hidden) { if (e.key === 'Escape') overlay.hidden = true; return; }
     if (N === 3 && /^[1-9]$/.test(e.key)) { e.preventDefault(); var i = +e.key - 1; focusCell(i); cells[i].click(); }
     else if ((e.key === 'Enter' || e.key === ' ') && over && !(document.activeElement && document.activeElement.closest('button'))) { e.preventDefault(); nextBtn.click(); }
     else if (e.key.indexOf('Arrow') === 0 && !(document.activeElement && document.activeElement.closest('.ttt-grid'))) { e.preventDefault(); focusCell(0); }
