@@ -111,16 +111,14 @@ h1, h2, h3 { font-family: var(--font-display); line-height: 1.15; letter-spacing
   display: flex; gap: 8px; overflow-x: auto; padding-block: 10px; scrollbar-width: none; -webkit-overflow-scrolling: touch;
   scroll-snap-type: x proximity; scroll-padding-inline: 16px;
 }
-@media (min-width: 768px) {
-  .cats-row { justify-content: space-between; }
-}
 .cats-row::-webkit-scrollbar { display: none; }
 .chip {
   flex: 0 0 auto; display: inline-flex; align-items: center; gap: 6px; height: 36px; padding: 0 14px 0 11px; border-radius: 999px;
-  background: var(--surface); box-shadow: inset 0 0 0 1.5px var(--line); text-decoration: none; font-weight: 700; font-size: 14.5px;
+  background: transparent; box-shadow: inset 0 0 0 1px var(--line); text-decoration: none; font-weight: 700; font-size: 14.5px; color: var(--ink);
   white-space: nowrap; scroll-snap-align: start;
 }
-.chip svg { color: var(--cc, var(--muted)); }
+.chip svg { color: var(--muted); transition: color .15s ease; }
+.chip:hover svg { color: var(--cc, var(--muted)); }
 .chip:first-child { padding-left: 14px; }
 .chip:hover { background: var(--surface-2); }
 .chip.is-active { background: var(--ink); color: var(--bg); box-shadow: none; }
@@ -139,13 +137,8 @@ h1, h2, h3 { font-family: var(--font-display); line-height: 1.15; letter-spacing
 /* Home: one calm hero, then a few roomy shelves that scroll sideways instead of a wall of tiles */
 .page-home .cats { border-bottom: 0; }
 .home-section { padding-top: 26px; }
-@media (min-width: 860px) { .home-section { padding-top: 40px; } .page-home .section-head { padding-bottom: 14px; } .page-home .section-head h2 { font-size: 23px; } }
-.hero { position: relative; overflow: hidden; padding-block: 8px 6px; }
-.hero::before, .hero::after { /* two soft colour washes, no images */
-  content: ""; position: absolute; z-index: -1; border-radius: 50%; filter: blur(60px); opacity: .55; pointer-events: none;
-}
-.hero::before { width: 520px; height: 420px; left: -160px; top: -140px; background: color-mix(in srgb, var(--accent) 70%, transparent); }
-.hero::after { width: 560px; height: 460px; right: -180px; bottom: -220px; background: color-mix(in srgb, #7EA2FF 60%, transparent); }
+@media (min-width: 860px) { .home-section { padding-top: 52px; } .page-home .section-head { padding-bottom: 14px; } .page-home .section-head h2 { font-size: 23px; } }
+.hero { position: relative; padding-block: 8px 6px; background: linear-gradient(180deg, var(--bg) 0%, color-mix(in srgb, var(--accent) 11%, var(--bg)) 28%, var(--bg) 100%); }
 .hero-grid { display: grid; gap: 22px; align-items: center; padding-block: 18px 8px; }
 @media (min-width: 860px) { .hero-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 48px; padding-block: 34px 14px; } }
 .hero-eyebrow {
@@ -222,7 +215,7 @@ h1, h2, h3 { font-family: var(--font-display); line-height: 1.15; letter-spacing
 .recent-row.shelf::-webkit-scrollbar { display: none; }
 @media (min-width: 560px) { .recent-row.shelf { grid-auto-columns: calc((100% - 2 * var(--gap)) / 2.6); } }
 @media (min-width: 860px) { .recent-row.shelf { --gap: 18px; grid-auto-columns: calc((100% - 3 * var(--gap)) / 4); } }
-@media (min-width: 1100px) { .recent-row.shelf { --gap: 20px; grid-auto-columns: calc((100% - 4 * var(--gap)) / 5); } }
+@media (min-width: 1100px) { .recent-row.shelf { --gap: 24px; grid-auto-columns: calc((100% - 3 * var(--gap)) / 4); } }
 .shelf .tile-media { border-radius: 20px; }
 .shelf .tile-title { font-size: 15.5px; }
 @media (prefers-reduced-motion: reduce) { .recent-row.shelf { scroll-behavior: auto; } }
@@ -342,6 +335,15 @@ h1, h2, h3 { font-family: var(--font-display); line-height: 1.15; letter-spacing
   .game-frame {
     aspect-ratio: var(--aw) / var(--ah); width: min(100%, 1040px, calc((100svh - var(--header-h) - 120px) * var(--aw) / var(--ah)));
     max-height: none; min-height: 0; border-radius: 20px; overflow: hidden; box-shadow: var(--shadow-lg);
+  }
+}
+/* Computer screens and other wide screens: one big landscape frame that fills the screen's height,
+   whatever the game's own shape. Square and tall games then lay out with a side column (see sdk/mg.css). */
+@media (min-width: 760px) and (min-aspect-ratio: 5/4) {
+  .game-stage { padding-top: 14px; }
+  .game-frame {
+    --fh: max(300px, calc(100svh - var(--header-h) - 28px));
+    aspect-ratio: 16 / 10; width: min(100%, 1280px, calc(var(--fh) * 1.6));
   }
 }
 .game-frame:fullscreen { width: 100vw; height: 100vh; max-height: none; aspect-ratio: auto; border-radius: 0; }

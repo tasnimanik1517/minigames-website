@@ -74,7 +74,7 @@
   var controls = h('div', { class: 'tt-controls' }, leftBtn, rotBtn, rightBtn, downBtn, dropBtn);
   var stage = h('div', { class: 'tt-stage' }, canvas);
   var overlay = h('div', { class: 'mg-overlay', hidden: true });
-  var root = h('div', { class: 'mg-root tt' },
+  var root = h('div', { class: 'mg-root tt mg-noside' },
     h('div', { class: 'mg-hud' }, pill('Score', scoreEl), pill('Level', levelEl), pill('Lines', linesEl), pill('Best', bestEl),
       h('span', { class: 'mg-spacer' }), pauseBtn, soundBtn),
     stage, controls, overlay);

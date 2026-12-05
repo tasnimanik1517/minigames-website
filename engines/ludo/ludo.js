@@ -93,7 +93,7 @@
 
   function layout() {
     var cs = getComputedStyle(main);
-    var W = main.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight), H = main.clientHeight;
+    var W = main.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight), H = main.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom);
     if (!W || !H) return;
     var side = Math.floor(Math.min(W, H) - 6);
     board.style.width = board.style.height = side + 'px';
