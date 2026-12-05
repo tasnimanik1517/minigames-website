@@ -97,6 +97,165 @@
   document.addEventListener('click', function (e) { // keyboard clicks have detail 0
     if (guardEl && e.detail === 0 && performance.now() < guardUntil && guardEl.contains(e.target)) { e.preventDefault(); e.stopPropagation(); }
   }, true);
+  /* ---------- online play: a room per shared link, moves relayed by the site's worker ---------- */
+  var CODE_ABC = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+  function randCode(n) {
+    var out = '', r = new Uint8Array(n);
+    try { crypto.getRandomValues(r); } catch (e) { for (var j = 0; j < n; j++) r[j] = Math.random() * 256; }
+    for (var i = 0; i < n; i++) out += CODE_ABC[r[i] % CODE_ABC.length];
+    return out;
+  }
+  function pageSearch() { // the room code can be on this frame's address or on the page that hosts it
+    var q = location.search;
+    try { if (!/[?&]room=/.test(q) && inFrame) q = window.parent.location.search; } catch (e) { /* other origin */ }
+    return q;
+  }
+  function pageUrl() { try { return inFrame ? window.parent.location : location; } catch (e) { return location; } }
+  function setRoomInUrl(code) { // keeps the link in the address bar, so a reload rejoins the same game
+    var w = window; try { if (inFrame) w = window.parent; void w.location.pathname; } catch (e) { w = window; }
+    try {
+      var u = new URL(w.location.href);
+      if (code) u.searchParams.set('room', code); else u.searchParams.delete('room');
+      w.history.replaceState(w.history.state, '', u.pathname + u.search + u.hash);
+    } catch (e) { /* ignore */ }
+  }
+  function playerId() { // one id per browser tab: two tabs are two players
+    var k = 'mg:player', v = null;
+    try { v = sessionStorage.getItem(k); if (!v) { v = randCode(20); sessionStorage.setItem(k, v); } } catch (e) { v = v || randCode(20); }
+    return v;
+  }
+  var roomMatch = /[?&]room=([A-Za-z0-9]{4,8})/.exec(pageSearch());
+
+  function online(cfg) {
+    var h = MG.h, n = Math.min(4, Math.max(2, cfg.seats || 2));
+    var code = (online.code || randCode(6)).toUpperCase(), me = playerId();
+    var ws = null, tries = 0, timer = 0, ping = 0, left = false, started = false, everConnected = false, gone = {};
+    var api = { seat: -1, seats: n, code: code, link: '', send: send, seal: seal, leave: leave, players: [] };
+    var u = pageUrl();
+    api.link = u.protocol + '//' + u.host + '/' + slug + '/?room=' + code;
+    online.code = code; setRoomInUrl(code);
+
+    /* the invite / waiting card and the "friend is offline" bar */
+    var ov = h('div', { class: 'mg-overlay mg-net', hidden: true });
+    var bar = h('div', { class: 'mg-net-bar', role: 'status', hidden: true });
+    cfg.root.append(ov, bar);
+    function card(parts) { ov.innerHTML = ''; ov.append(h('div', { class: 'mg-card mg-net-card', role: 'dialog', 'aria-label': 'Play online' }, parts)); ov.hidden = false; }
+    function stopBtn(label) {
+      var b = h('button', { class: 'mg-linkbtn', type: 'button', text: label || 'Play offline instead' });
+      b.addEventListener('click', function () { leave(); if (cfg.onLeave) cfg.onLeave(); });
+      return b;
+    }
+    function waitLine(text) { return h('p', { class: 'mg-net-wait' }, h('span', { class: 'mg-net-spin', 'aria-hidden': 'true' }), text); }
+    function inviteCard() {
+      var field = h('input', { class: 'mg-net-link', type: 'text', readonly: true, value: api.link, 'aria-label': 'Invite link', spellcheck: 'false' });
+      field.addEventListener('focus', function () { field.select(); });
+      var copy = h('button', { class: 'mg-btn is-small', type: 'button', text: 'Copy link' });
+      copy.addEventListener('click', function () {
+        function ok() { copy.textContent = 'Copied!'; MG.sfx.good(); setTimeout(function () { copy.textContent = 'Copy link'; }, 1800); }
+        try { navigator.clipboard.writeText(api.link).then(ok, function () { field.select(); document.execCommand('copy'); ok(); }); }
+        catch (e) { field.select(); try { document.execCommand('copy'); ok(); } catch (e2) { /* ignore */ } }
+      });
+      var row = h('div', { class: 'mg-row' }, copy);
+      if (navigator.share) {
+        var sh = h('button', { class: 'mg-btn is-small is-secondary', type: 'button', text: 'Share' });
+        sh.addEventListener('click', function () { navigator.share({ title: cfg.what || document.title, text: 'Play ' + (cfg.what || 'a game') + ' with me!', url: api.link }).catch(function () {}); });
+        row.append(sh);
+      }
+      var need = n - api.players.length;
+      card([h('div', { class: 'mg-net-emoji', 'aria-hidden': 'true', text: '🔗' }),
+        h('h2', { class: 'mg-title', text: 'Play with ' + (n > 2 ? 'friends' : 'a friend') }),
+        h('p', { class: 'mg-sub', text: 'Send this link' + (n > 2 ? ' to your friends' : ' to a friend') + '. The game starts as soon as ' + (n > 2 ? 'everyone has' : 'they have') + ' opened it.' }),
+        field, row,
+        waitLine(n > 2 && api.players.length > 1 ? 'Waiting for ' + need + ' more player' + (need === 1 ? '' : 's') + '…' : 'Waiting for your friend…'),
+        stopBtn()]);
+      MG.focusSafe(copy);
+    }
+    function joiningCard(text) {
+      card([h('div', { class: 'mg-net-emoji', 'aria-hidden': 'true', text: '🎮' }),
+        h('h2', { class: 'mg-title', text: 'Joining the game' }), waitLine(text || 'Connecting…'), stopBtn()]);
+    }
+    function problemCard(title, text) {
+      var again = h('button', { class: 'mg-btn is-small', type: 'button', text: 'Start a new online game' });
+      again.addEventListener('click', function () { leave(); online.code = null; if (cfg.onRestart) cfg.onRestart(); else if (cfg.onLeave) cfg.onLeave(); });
+      card([h('div', { class: 'mg-net-emoji', 'aria-hidden': 'true', text: '😕' }), h('h2', { class: 'mg-title', text: title }),
+        h('p', { class: 'mg-sub', text: text }), h('div', { class: 'mg-row' }, again), stopBtn()]);
+    }
+    function update() {
+      if (left) return;
+      var filled = api.players.length >= n;
+      if (!filled) { if (api.seat === 0 || everConnected && api.seat >= 0) inviteCard(); return; }
+      ov.hidden = true;
+      var awayList = api.players.filter(function (p) { return p.seat !== api.seat && !p.online; }), away = awayList.length;
+      var quit = awayList.some(function (p) { return gone[p.seat]; });
+      bar.hidden = !away;
+      bar.textContent = !away ? '' : quit ? (n > 2 ? 'A player left the game.' : 'Your friend left the game.') :
+        n > 2 ? away + ' player' + (away > 1 ? 's are' : ' is') + ' offline. Waiting for them to come back…' : 'Your friend is offline. Waiting for them to come back…';
+    }
+
+    /* the connection */
+    function wsUrl() { return (location.protocol === 'https:' ? 'wss://' : 'ws://') + location.host + '/api/room/' + slug + '/' + code + '?cid=' + me + '&seats=' + n; }
+    function connect() {
+      if (left) return;
+      try { ws = new WebSocket(wsUrl()); } catch (e) { retry(); return; }
+      ws.onopen = function () { tries = 0; clearInterval(ping); ping = setInterval(function () { raw({ t: 'ping' }); }, 25000); };
+      ws.onmessage = function (e) { var m; try { m = JSON.parse(e.data); } catch (x) { return; } handle(m); };
+      ws.onclose = function (e) {
+        clearInterval(ping);
+        if (left) return;
+        if (e.code === 4000) { problemCard('This game is full', 'Everyone this link was for has already joined. Start your own online game and send your friend the new link.'); return; }
+        if (e.code === 4001) { leftQuietly(); problemCard('Opened in another tab', 'This game is now running in your other tab or window.'); return; }
+        retry();
+      };
+    }
+    function retry() {
+      tries++;
+      if (!everConnected && tries >= 4) { problemCard('Online play is not available', 'We could not reach the game server. Check your connection and try again.'); return; }
+      if (started) { bar.hidden = false; bar.textContent = 'Connection lost. Reconnecting…'; }
+      clearTimeout(timer); timer = setTimeout(connect, Math.min(8000, 400 * Math.pow(2, tries)));
+    }
+    function leftQuietly() { left = true; clearInterval(ping); clearTimeout(timer); }
+    function raw(m) { if (ws && ws.readyState === 1) { ws.send(JSON.stringify(m)); return true; } return false; }
+    function handle(m) {
+      if (m.t === 'welcome') {
+        everConnected = true; api.seat = m.seat; n = api.seats = m.max; api.players = m.seats;
+        if (api.players.length >= n) {
+          var first = !started; started = true; ov.hidden = true;
+          if (cfg.onStart) cfg.onStart({ seat: api.seat, seats: n, log: m.log || [], resumed: !first });
+        }
+        update();
+      } else if (m.t === 'left') {
+        gone[m.seat] = true; update();
+      } else if (m.t === 'presence') {
+        var wasFull = api.players.length >= n;
+        api.players = m.seats;
+        api.players.forEach(function (p) { if (p.online) delete gone[p.seat]; });
+        update();
+        if (!wasFull && api.players.length >= n && !started) {
+          started = true; MG.sfx.good();
+          if (cfg.onStart) cfg.onStart({ seat: api.seat, seats: n, log: [], resumed: false });
+        }
+        if (cfg.onPresence) cfg.onPresence(api.players);
+      } else if (m.t === 'msg') { if (cfg.onMsg) cfg.onMsg(m.d, m.from); }
+      else if (m.t === 'unseal') { if (cfg.onUnseal) cfg.onUnseal(m.k, m.d); }
+      else if (m.t === 'sealed') { if (cfg.onSealed) cfg.onSealed(m.k, m.from); }
+    }
+    // newGame: a name for the game this message starts (such as 'r3' for round 3). The room keeps only the
+    // moves since the last new game, and when both players start the same one, the second is dropped.
+    function send(d, newGame) { return raw(newGame ? { t: 'msg', d: d, reset: String(newGame) } : { t: 'msg', d: d }); }
+    function seal(k, d) { return raw({ t: 'seal', k: String(k), d: d }); }
+    function leave() {
+      raw({ t: 'bye' }); leftQuietly();
+      try { if (ws) ws.close(1000, 'left'); } catch (e) { /* ignore */ }
+      ov.remove(); bar.remove();
+      online.code = null; setRoomInUrl(null);
+    }
+
+    if (roomMatch && online.code === roomMatch[1].toUpperCase()) joiningCard(); else inviteCard();
+    connect();
+    return api;
+  }
+  online.code = roomMatch ? roomMatch[1].toUpperCase() : null;
+
   var MG = {
     slug: slug,
     store: {
@@ -256,6 +415,25 @@
       if (document.fonts && document.fonts.ready) document.fonts.ready.then(later);
       later();
       return later;
+    },
+    /** Online play with friends through a shared link (rooms live on /api/room, see worker.js).
+     *  MG.online.code: the room code in the page address (?room=CODE), or null.
+     *  MG.online(cfg) opens or joins a room and returns { send, seal, leave, seat, link }.
+     *  cfg = { root, seats (2-4), what ("Tic Tac Toe"),
+     *          onStart(info)        every seat is filled, or the player came back; info = { seat, seats, log, resumed }
+ *                               (log: [{ from, d }] or [{ from: -1, k, d }] for unsealed keys, since the last new game),
+     *          onMsg(data, from)    a move from another seat,
+     *          onUnseal(key, all)   every seat sealed `key`; all = { seat: data },
+     *          onSealed(key, from)  another seat sealed `key` (its data stays hidden),
+     *          onPresence(seats)    [{ seat, online }],
+     *          onLeave()            the player chose to stop playing online } */
+    online: online,
+    /** The "Play online" chip that sits next to the options chip. */
+    onlineButton: function (onClick) {
+      var b = MG.h('button', { class: 'mg-chip is-online', type: 'button', 'aria-label': 'Play online with a friend',
+        html: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg><span>Play online</span>' });
+      b.addEventListener('click', onClick);
+      return b;
     },
     themeChanged: function (cb) {
       new MutationObserver(cb).observe(root, { attributes: true, attributeFilter: ['data-theme'] });

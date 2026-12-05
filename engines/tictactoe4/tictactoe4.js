@@ -153,12 +153,17 @@
   }
 
   /* ---------- settings + persistent score ---------- */
-  var mode = MG.store.get('mode', 'cpu');      // 'cpu' | 'pvp'
+  var mode = MG.store.get('mode', 'cpu');      // 'cpu' | 'pvp' | 'online' (online is never saved)
+  if (mode !== 'pvp') mode = 'cpu';
+  var offlineMode = mode;                       // where "Play offline instead" goes back to
   var level = MG.store.get('level', 'medium'); // 'easy' | 'medium' | 'hard'
   function scoreKey() { return 'score-' + mode + (mode === 'cpu' ? '-' + level : ''); }
   var scores = MG.store.get(scoreKey(), { x: 0, o: 0, d: 0 });
+  var TITLE = N === 3 ? 'Tic Tac Toe' : 'Tic Tac Toe ' + N + 'x' + N;
 
   var S = newState(), turn = 1, over = false, winLine = null, starter = 1, busy = false, cpuTimer = 0, lastPlaced = -1;
+  // online: seat 0 plays X, seat 1 plays O; the first move alternates by round number
+  var net = null, netOn = false, me = 1, round = 0, replaying = false;
 
   /* ---------- DOM ---------- */
   var xScore = h('b'), oScore = h('b'), dScore = h('b'), xLabel = h('small'), oLabel = h('small');
@@ -173,14 +178,19 @@
   var overlay = h('div', { class: 'mg-overlay', hidden: true });
   var opts = MG.options({
     overlay: overlay, title: 'Game options',
-    summary: function () { return mode === 'cpu' ? 'vs Computer \u00b7 ' + level.charAt(0).toUpperCase() + level.slice(1) : '2 Players'; },
+    summary: function () { return mode === 'cpu' ? 'vs Computer \u00b7 ' + level.charAt(0).toUpperCase() + level.slice(1) : mode === 'online' ? 'Online with a friend' : '2 Players'; },
     groups: [
-      { label: 'Mode', items: [['cpu', 'vs Computer'], ['pvp', '2 Players']], get: function () { return mode; },
-        set: function (v) { mode = v; MG.store.set('mode', v); loadScores(); newRound(true); } },
+      { label: 'Mode', items: [['cpu', 'vs Computer'], ['pvp', '2 Players'], ['online', 'Online']], get: function () { return mode; },
+        set: function (v) {
+          if (v === 'online') { setTimeout(function () { opts.close(); goOnline(); }, 0); return; }
+          if (net) { net.leave(); net = null; netOn = false; }
+          mode = offlineMode = v; MG.store.set('mode', v); loadScores(); newRound(true); syncUi();
+        } },
       { label: 'Difficulty', items: [['easy', 'Easy'], ['medium', 'Medium'], ['hard', 'Hard']], get: function () { return level; },
         set: function (v) { level = v; MG.store.set('level', v); loadScores(); newRound(true); }, visible: function () { return mode === 'cpu'; } }
     ],
     extra: function () {
+      if (mode === 'online') return [];
       var r = h('button', { class: 'mg-linkbtn', type: 'button', text: 'Reset score' });
       r.addEventListener('click', function () { scores = { x: 0, o: 0, d: 0 }; MG.store.set(scoreKey(), scores); renderScores(); MG.sfx.tap(); r.textContent = 'Score reset'; });
       return [r];
@@ -193,6 +203,7 @@
     cells.push(cb); grid.append(cb);
   }
   var rule = MAXP ? h('p', { class: 'ttt-rule', html: 'You can only keep <b>' + MAXP + '</b> pieces. Your faded piece vanishes when you place the next one.' }) : null;
+  var onlineBtn = MG.onlineButton(function () { goOnline(); });
   var rootEl = h('div', { class: 'mg-root ttt ttt-' + N },
     h('div', { class: 'mg-hud' },
       h('span', { class: 'mg-pill ttt-x' }, xLabel, xScore),
@@ -201,7 +212,7 @@
       h('span', { class: 'mg-spacer' }), soundBtn),
     h('div', { class: 'ttt-main' }, h('div', { class: 'ttt-inner' }, boardWrap,
       h('div', { class: 'ttt-statusrow' }, status, nextBtn), rule)),
-    h('div', { class: 'ttt-bar' }, opts.el),
+    h('div', { class: 'ttt-bar' }, opts.el, onlineBtn),
     overlay);
   document.getElementById('game').append(rootEl);
 
@@ -213,13 +224,19 @@
   nextBtn.addEventListener('click', function () { MG.adBreak('next', 'ttt-next', function () { newRound(false); }); });
   function loadScores() { scores = MG.store.get(scoreKey(), { x: 0, o: 0, d: 0 }); renderScores(); }
   function renderScores() {
-    xLabel.textContent = mode === 'cpu' ? 'You' : 'X';
-    oLabel.textContent = mode === 'cpu' ? 'CPU' : 'O';
+    xLabel.textContent = mode === 'cpu' ? 'You' : mode === 'online' ? (me === 1 ? 'You' : 'Friend') : 'X';
+    oLabel.textContent = mode === 'cpu' ? 'CPU' : mode === 'online' ? (me === 2 ? 'You' : 'Friend') : 'O';
     xScore.textContent = scores.x; oScore.textContent = scores.o; dScore.textContent = scores.d;
   }
 
   /* ---------- flow ---------- */
   function newRound(resetStarter) {
+    if (mode === 'online') { // "Play again" starts the next round on both screens
+      if (!netOn || !over) return;
+      var r = round + 1, sc = [scores.x, scores.o, scores.d];
+      if (net.send({ n: r, sc: sc }, 'r' + r)) netRound(r, sc);
+      return;
+    }
     clearTimeout(cpuTimer); busy = false;
     starter = resetStarter ? 1 : 3 - starter;
     S = newState(); turn = starter; over = false; winLine = null; lastPlaced = -1;
@@ -231,12 +248,54 @@
   function place(i) {
     if (over || S.board[i]) return;
     apply(S, i, turn); lastPlaced = i;
-    MG.sfx.place(); MG.vibrate(8);
+    if (!replaying) { MG.sfx.place(); MG.vibrate(8); }
     var w = winAt(S.board, i, turn);
     if (w) { finish(turn, w); return; }
     if (isDrawn(S)) { finish(0, null); return; }
     turn = 3 - turn; render();
     if (mode === 'cpu' && turn === 2) cpuTurn();
+  }
+
+  /* ---------- online play with a friend ---------- */
+  function goOnline() {
+    if (net) return;
+    clearTimeout(cpuTimer); busy = false;
+    mode = 'online'; netOn = false; me = 1;
+    scores = { x: 0, o: 0, d: 0 }; netRound(0, null);
+    net = MG.online({
+      root: rootEl, seats: 2, what: TITLE,
+      onStart: function (info) { netOn = true; me = info.seat === 0 ? 1 : 2; rebuild(info.log); MG.event('game_start', { mode: 'online' }); },
+      onMsg: onNet,
+      onLeave: function () { net = null; netOn = false; mode = offlineMode; loadScores(); newRound(true); syncUi(); },
+      onRestart: function () { net = null; netOn = false; goOnline(); }
+    });
+    syncUi();
+  }
+  function netRound(r, sc) {
+    round = r; if (sc) scores = { x: sc[0] | 0, o: sc[1] | 0, d: sc[2] | 0 };
+    starter = r % 2 === 0 ? 1 : 2;
+    S = newState(); turn = starter; over = false; winLine = null; lastPlaced = -1;
+    nextBtn.hidden = true; lineSvg.innerHTML = ''; rootEl.classList.remove('is-over');
+    renderScores(); render();
+  }
+  function onNet(d, from) { // a move or a new round, from the friend or replayed from the room's log
+    if (!d || mode !== 'online') return;
+    if (typeof d.n === 'number') { if (d.n > round || replaying) netRound(d.n, d.sc); return; }
+    var side = from === 0 ? 1 : 2, i = d.i;
+    if (d.r !== round || over || side !== turn || !(i >= 0 && i < CELLS) || S.board[i]) return;
+    place(i);
+  }
+  function rebuild(log) { // the state of the current round, from the moves since it started
+    replaying = true;
+    scores = { x: 0, o: 0, d: 0 }; netRound(0, null);
+    (log || []).forEach(function (e) { onNet(e.d, e.from); });
+    replaying = false;
+    renderScores(); render();
+    if (over) { nextBtn.hidden = false; rootEl.classList.add('is-over'); }
+  }
+  function syncUi() {
+    onlineBtn.hidden = mode === 'online';
+    opts.refresh(); renderScores(); render();
   }
   function cpuTurn() {
     busy = true; render();
@@ -250,13 +309,15 @@
   function finish(p, line) {
     over = true; winLine = line;
     if (p === 1) scores.x++; else if (p === 2) scores.o++; else scores.d++;
-    MG.store.set(scoreKey(), scores); renderScores();
-    var result = p === 0 ? 'draw' : mode === 'cpu' ? (p === 1 ? 'win' : 'lose') : 'win';
-    if (result === 'win') { MG.sfx.win(); MG.confetti(); } else if (result === 'lose') MG.sfx.lose(); else MG.sfx.draw();
-    MG.event('game_over', { result: result, mode: mode });
+    if (mode !== 'online') MG.store.set(scoreKey(), scores);
+    renderScores();
+    var result = p === 0 ? 'draw' : mode === 'cpu' ? (p === 1 ? 'win' : 'lose') : mode === 'online' ? (p === me ? 'win' : 'lose') : 'win';
     if (line) drawWinLine(line);
     rootEl.classList.add('is-over'); nextBtn.hidden = false;
     render();
+    if (replaying) return;
+    if (result === 'win') { MG.sfx.win(); MG.confetti(); } else if (result === 'lose') MG.sfx.lose(); else MG.sfx.draw();
+    MG.event('game_over', { result: result, mode: mode });
     setTimeout(function () { if (over) MG.focusSafe(nextBtn); }, 60);
   }
   function drawWinLine(line) {
@@ -270,7 +331,7 @@
   function render() {
     var fading = {};
     if (MAXP && !over) [1, 2].forEach(function (p) { if (S.pieces[p].length === MAXP) fading[S.pieces[p][0]] = p === turn ? 'next' : 'later'; });
-    var locked = over || busy || (mode === 'cpu' && turn === 2);
+    var locked = over || busy || (mode === 'cpu' && turn === 2) || (mode === 'online' && (!netOn || turn !== me));
     for (var i = 0; i < CELLS; i++) {
       var v = S.board[i], el = cells[i], want = v === 1 ? 'x' : v === 2 ? 'o' : '';
       if (el.getAttribute('data-v') !== want) {
@@ -286,14 +347,16 @@
       el.setAttribute('aria-disabled', String(!!(v || locked)));
     }
     rootEl.setAttribute('data-turn', turn === 1 ? 'x' : 'o');
-    rootEl.classList.toggle('is-thinking', busy);
+    rootEl.classList.toggle('is-thinking', busy || (mode === 'online' && !over && (!netOn || turn !== me)));
     status.className = 'ttt-status';
     var t;
     if (over) {
       if (!winLine) t = 'It’s a draw!';
       else if (mode === 'cpu') { var youWon = S.board[winLine[0]] === 1; t = youWon ? 'You win!' : 'Computer wins'; status.classList.add(youWon ? 'is-good' : 'is-bad'); }
+      else if (mode === 'online') { var meWon = S.board[winLine[0]] === me; t = meWon ? 'You win!' : 'Your friend wins'; status.classList.add(meWon ? 'is-good' : 'is-bad'); }
       else { t = (S.board[winLine[0]] === 1 ? 'X' : 'O') + ' wins!'; status.classList.add('is-good'); }
     } else if (busy) t = 'Computer is thinking…';
+    else if (mode === 'online') t = !netOn ? 'Waiting for your friend…' : turn !== me ? 'Your friend’s turn…' : S.moves === 0 ? 'You go first — you’re ' + (me === 1 ? 'X' : 'O') : 'Your turn — you’re ' + (me === 1 ? 'X' : 'O');
     else if (mode === 'cpu') t = S.moves === 0 && turn === 1 ? 'You go first — you’re X' : 'Your turn';
     else t = (turn === 1 ? 'X' : 'O') + '’s turn';
     if (!over && MAXP && DRAW_AFTER - S.moves <= 10) t += ' · draw in ' + (DRAW_AFTER - S.moves);
@@ -304,6 +367,7 @@
     var i = +e.currentTarget.getAttribute('data-i');
     if (over) { nextBtn.click(); return; }
     if (busy || (mode === 'cpu' && turn === 2) || S.board[i]) return;
+    if (mode === 'online') { if (!netOn || turn !== me || !net.send({ i: i, r: round })) return; }
     place(i);
   }
   grid.addEventListener('keydown', function (e) {
@@ -334,6 +398,6 @@
     over = true; winLine = [0, 5, 10, 15]; lastPlaced = -1; render(); drawWinLine(winLine);
     rootEl.append(h('div', { class: 'ttt-spare s1', html: X_SVG.replace('<svg', '<svg data-v="x"') }), h('div', { class: 'ttt-spare s2', html: O_SVG.replace('<svg', '<svg data-v="o"') }));
     document.documentElement.setAttribute('data-ready', '1');
-  }
+  } else if (MG.online.code) goOnline(); // opened from a friend's invite link
   MG.ready();
 })();
