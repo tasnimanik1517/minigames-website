@@ -5,6 +5,9 @@
 
 const GROQ_URL = 'https://api.groq.com/openai/v1/chat/completions';
 const GROQ_MODEL = 'openai/gpt-oss-120b';
+// Groq rate-limits each model separately: when the main model is busy (429), the smaller
+// one answers instead, then the main model gets one more try after a short pause.
+const GROQ_FALLBACK = 'openai/gpt-oss-20b';
 // The answer must read like a real word list, not a fantasy novel: early versions
 // invented coinages ("Flamekin", "Stormsteel") and adjective + noun blends ("Charged Fog").
 const SYSTEM_PROMPT = [
@@ -15,9 +18,10 @@ const SYSTEM_PROMPT = [
   '2. Never invent words. Never glue two words into a new one (not "Flamekin", "Stormsteel", "Ashwood", "Duststorm").',
   '3. Never describe with an adjective + noun (not "Charged Fog", "Static Dust", "Misty Peak", "Magma Tree"). Use the real word instead.',
   '4. Prefer simple everyday nouns that a 10-year-old knows. One word is best. Use two or three words only for an established name such as "Hot Air Balloon", "Ice Cream" or "Black Hole".',
-  '5. Good results are things, animals, foods, jobs, places, inventions, sports, weather, myths and famous characters or people, when they clearly fit.',
-  '6. Move the game forward: the result should differ from both inputs. Return an input only when nothing else fits.',
-  '7. Family friendly: nothing violent, sexual, hateful, drug-related or about real politics.',
+  '5. Avoid rare, literary or technical words (not "Leviathan", "Ignimbrite", "Pyroclast") and brand or product names: pick the everyday word instead ("Sea Monster", "Rock").',
+  '6. Good results are things, animals, foods, jobs, places, inventions, sports, weather, myths and famous characters or people, when they clearly fit.',
+  '7. Move the game forward: the result should differ from both inputs. Return an input only when nothing else fits.',
+  '8. Family friendly: nothing violent, sexual, hateful, drug-related or about real politics.',
   'Examples: Cloud + Metal = Airplane; Tree + Smoke = Wildfire; Human + Fire = Firefighter; Wind + Stone = Sand; Plant + Lava = Ash;',
   'Bird + Volcano = Phoenix; Steam + Mountain = Geyser; Mud + Fire = Brick; Energy + Mist = Rainbow; Dust + Lightning = Static.',
   'Reply ONLY with a JSON object {"name": "...", "emoji": "..."}: the name in Title Case, the emoji exactly one emoji that best represents it.',
@@ -79,7 +83,7 @@ async function craft(url, env, ctx) {
   // the whole token budget on hidden reasoning and return empty content, so
   // keep the effort low and the budget comfortably above it. One retry covers
   // transient upstream errors and the occasional empty reply.
-  async function askGroq() {
+  async function askGroq(model) {
     const res = await fetch(GROQ_URL, {
       method: 'POST',
       headers: {
@@ -87,7 +91,7 @@ async function craft(url, env, ctx) {
         'Content-Type': 'application/json',
       },
       body: JSON.stringify({
-        model: GROQ_MODEL,
+        model: model,
         temperature: 0.2,
         max_tokens: 400,
         reasoning_effort: 'low',
@@ -105,9 +109,11 @@ async function craft(url, env, ctx) {
 
   let out = null;
   let failure = 'bad_result';
-  for (let attempt = 0; attempt < 2 && !out; attempt++) {
+  const plan = [[GROQ_MODEL, 0], [GROQ_FALLBACK, 0], [GROQ_MODEL, 900]];
+  for (let i = 0; i < plan.length && !out; i++) {
+    if (plan[i][1]) await new Promise(r => setTimeout(r, plan[i][1]));
     try {
-      out = await askGroq();
+      out = await askGroq(plan[i][0]);
       failure = 'bad_result';
     } catch (e) {
       failure = 'busy';
