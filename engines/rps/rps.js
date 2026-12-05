@@ -33,12 +33,17 @@
   };
 
   /* ---------- settings ---------- */
-  var opp = MG.store.get('opp', 'cpu');          // 'cpu' | 'pvp'
+  var opp = MG.store.get('opp', 'cpu');          // 'cpu' | 'pvp' | 'online' (online is never saved)
+  if (opp !== 'pvp') opp = 'cpu';
+  var offlineOpp = opp;                           // where "Play offline instead" goes back to
   var level = MG.store.get('level', 'normal');   // 'easy' | 'normal' | 'hard'
   var match = MG.store.get('match', 'endless');  // 'endless' | 'bo3' | 'bo5'
   var bestStreak = MG.store.get('bestStreak', 0);
   var score = { a: 0, b: 0, d: 0 }, streak = 0, history = [], playerMoves = [], busy = false, matchOver = false;
   var pvpFirst = null; // Player 1's hidden choice in pass & play
+  // online: both players seal a move for round k; the server reveals both once both are in
+  var net = null, netOn = false, mySeat = 0, myPick = null, friendPicked = false;
+  var playTimer = 0;
 
   /* ---------- AI ---------- */
   function cpuMove() {
@@ -100,19 +105,27 @@
     overlay: overlay, title: 'Game options',
     summary: function () {
       var m = match === 'bo3' ? 'Best of 3' : match === 'bo5' ? 'Best of 5' : 'Endless';
+      if (opp === 'online') return 'Online with a friend';
       return (opp === 'cpu' ? 'vs CPU \u00b7 ' + cap(level) : '2 Players') + ' \u00b7 ' + m;
     },
     groups: [
-      { label: 'Opponent', items: [['cpu', 'vs Computer'], ['pvp', '2 Players']], get: function () { return opp; }, set: function (v) { opp = v; MG.store.set('opp', v); resetMatch(); } },
+      { label: 'Opponent', items: [['cpu', 'vs Computer'], ['pvp', '2 Players'], ['online', 'Online']], get: function () { return opp; },
+        set: function (v) {
+          if (v === 'online') { setTimeout(function () { opts.close(); goOnline(); }, 0); return; }
+          if (net) { net.leave(); net = null; netOn = false; }
+          opp = offlineOpp = v; MG.store.set('opp', v); resetMatch(); syncUi();
+        } },
       { label: 'Difficulty', items: [['easy', 'Easy'], ['normal', 'Normal'], ['hard', 'Hard']], get: function () { return level; }, set: function (v) { level = v; MG.store.set('level', v); resetMatch(); }, visible: function () { return opp === 'cpu'; } },
-      { label: 'Match', items: [['endless', 'Endless'], ['bo3', 'Best of 3'], ['bo5', 'Best of 5']], get: function () { return match; }, set: function (v) { match = v; MG.store.set('match', v); resetMatch(); } }
+      { label: 'Match', items: [['endless', 'Endless'], ['bo3', 'Best of 3'], ['bo5', 'Best of 5']], get: function () { return match; }, set: function (v) { match = v; MG.store.set('match', v); resetMatch(); }, visible: function () { return opp !== 'online'; } }
     ],
     extra: function () {
+      if (opp === 'online') return [];
       var r = h('button', { class: 'mg-linkbtn', type: 'button', text: 'Reset score' });
       r.addEventListener('click', function () { resetMatch(); r.textContent = 'Score reset'; });
       return [opp === 'cpu' && level === 'hard' ? h('p', { class: 'mg-hint', text: 'Hard mode learns your patterns as you play.' }) : null, r].filter(Boolean);
     }
   });
+  var onlineBtn = MG.onlineButton(function () { goOnline(); });
   var rootEl = h('div', { class: 'mg-root rps' + (FIVE ? ' rps-5' : '') },
     h('div', { class: 'mg-hud' },
       h('span', { class: 'mg-pill rps-a' }, aLabel, aScore),
@@ -121,7 +134,7 @@
       streakPill,
       h('span', { class: 'mg-spacer' }), FIVE ? rulesBtn : null, soundBtn),
     h('div', { class: 'rps-main' }, arena, h('div', { class: 'rps-text' }, result, detail), buttons, histEl),
-    h('div', { class: 'rps-bar' }, opts.el),
+    h('div', { class: 'rps-bar' }, opts.el, onlineBtn),
     overlay);
   document.getElementById('game').append(rootEl);
 
@@ -133,14 +146,14 @@
   rulesBtn.addEventListener('click', showRules);
 
   function labels() {
-    aLabel.textContent = opp === 'cpu' ? 'You' : 'P1';
-    bLabel.textContent = opp === 'cpu' ? 'CPU' : 'P2';
-    nameA.textContent = opp === 'cpu' ? 'You' : 'Player 1';
-    nameB.textContent = opp === 'cpu' ? 'Computer' : 'Player 2';
-    streakPill.hidden = opp === 'pvp'; // the streak only counts against the computer
+    aLabel.textContent = opp === 'pvp' ? 'P1' : 'You';
+    bLabel.textContent = opp === 'cpu' ? 'CPU' : opp === 'online' ? 'Friend' : 'P2';
+    nameA.textContent = opp === 'pvp' ? 'Player 1' : 'You';
+    nameB.textContent = opp === 'cpu' ? 'Computer' : opp === 'online' ? 'Your friend' : 'Player 2';
+    streakPill.hidden = opp !== 'cpu'; // the streak only counts against the computer
     if (opts) opts.refresh();
   }
-  function target() { return match === 'bo3' ? 2 : match === 'bo5' ? 3 : 0; }
+  function target() { return opp === 'online' ? 0 : match === 'bo3' ? 2 : match === 'bo5' ? 3 : 0; }
   function renderScore() {
     aScore.textContent = score.a; bScore.textContent = score.b; dScore.textContent = score.d; streakEl.textContent = streak;
   }
@@ -155,6 +168,14 @@
   }
   function prompt() {
     detail.textContent = '';
+    if (opp === 'online') {
+      buttons.classList.toggle('is-locked', !netOn || !!myPick);
+      [].forEach.call(buttons.children, function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-m') === myPick)); });
+      if (!netOn) { result.textContent = 'Waiting for your friend…'; return; }
+      result.textContent = myPick ? 'Waiting for your friend to choose…' : 'Choose your move';
+      detail.textContent = myPick ? 'You chose ' + ALL[myPick].name + '. It stays hidden until your friend picks.' : friendPicked ? 'Your friend has chosen. Your move!' : 'Your friend can’t see your choice until you both pick.';
+      return;
+    }
     if (opp === 'pvp') result.textContent = pvpFirst ? 'Player 2: choose your move' : 'Player 1: choose your move';
     else result.textContent = target() ? 'First to ' + target() + ' wins. Choose your move' : 'Choose your move';
     if (opp === 'pvp' && pvpFirst) detail.textContent = 'Player 1 has chosen. Player 2, no peeking needed—it’s hidden.';
@@ -170,6 +191,12 @@
 
   function choose(m) {
     if (busy) return;
+    if (opp === 'online') {
+      if (!netOn || myPick || !net.seal('r' + history.length, m)) return;
+      myPick = m; MG.sfx.tap();
+      handA.textContent = ALL[m].e;
+      prompt(); return;
+    }
     if (matchOver) { resetMatch(); }
     if (opp === 'pvp' && !pvpFirst) {
       pvpFirst = m; MG.sfx.tap();
@@ -183,35 +210,73 @@
     pvpFirst = null;
     play(a, b);
   }
-  function play(a, b) {
+  function play(a, b, instant) {
+    if (instant) { record(a, b); return; }
     busy = true;
     rootEl.classList.remove('is-win', 'is-lose', 'is-draw', 'is-hidden-a');
     handA.textContent = ALL.rock.e; handB.textContent = ALL.rock.e;
     rootEl.classList.add('is-shaking');
     result.textContent = opp === 'cpu' ? 'Rock… paper…' : 'Rock… paper…'; detail.textContent = '';
     MG.sfx.tap();
-    setTimeout(function () {
+    clearTimeout(playTimer);
+    playTimer = setTimeout(function () {
       rootEl.classList.remove('is-shaking');
       handA.textContent = ALL[a].e; handB.textContent = ALL[b].e;
-      var res = a === b ? 'd' : beats(a, b) ? 'w' : 'l';
-      history.push({ a: a, b: b, res: res });
-      if (res === 'w') { score.a++; streak = opp === 'cpu' ? streak + 1 : streak; }
-      else if (res === 'l') { score.b++; if (opp === 'cpu') streak = 0; }
-      else score.d++;
-      if (streak > bestStreak) { bestStreak = streak; MG.store.set('bestStreak', bestStreak); }
+      var res = record(a, b);
       if (res === 'w' && opp === 'cpu' && streak > 0 && streak % 3 === 0) { MG.confetti(60); }
       rootEl.classList.add(res === 'w' ? 'is-win' : res === 'l' ? 'is-lose' : 'is-draw');
-      var who = opp === 'cpu' ? (res === 'w' ? 'You win!' : res === 'l' ? 'You lose' : 'Draw') : (res === 'w' ? 'Player 1 wins!' : res === 'l' ? 'Player 2 wins!' : 'Draw');
+      var who = opp !== 'pvp' ? (res === 'w' ? 'You win!' : res === 'l' ? (opp === 'online' ? 'Your friend wins' : 'You lose') : 'Draw') : (res === 'w' ? 'Player 1 wins!' : res === 'l' ? 'Player 2 wins!' : 'Draw');
       result.textContent = who;
       detail.textContent = res === 'd' ? 'Both chose ' + ALL[a].name + '.' : res === 'w' ? ALL[a].name + ' ' + RULES[a][b] + ' ' + ALL[b].name + '.' : ALL[b].name + ' ' + RULES[b][a] + ' ' + ALL[a].name + '.';
       if (res === 'w') MG.sfx.good(); else if (res === 'l') MG.sfx.bad(); else MG.sfx.draw();
       renderScore(); renderHistory();
       MG.event('round', { result: res });
       busy = false;
+      if (opp === 'online') { buttons.classList.remove('is-locked'); [].forEach.call(buttons.children, function (x) { x.setAttribute('aria-pressed', 'false'); }); if (friendPicked) detail.textContent += ' Your friend has already chosen again.'; }
       var t = target();
       if (t && (score.a >= t || score.b >= t)) endMatch();
     }, 520);
   }
+  function record(a, b) { // score one round; a is always this screen's player
+    var res = a === b ? 'd' : beats(a, b) ? 'w' : 'l';
+    history.push({ a: a, b: b, res: res });
+    if (res === 'w') { score.a++; streak = opp === 'cpu' ? streak + 1 : streak; }
+    else if (res === 'l') { score.b++; if (opp === 'cpu') streak = 0; }
+    else score.d++;
+    if (streak > bestStreak) { bestStreak = streak; MG.store.set('bestStreak', bestStreak); }
+    return res;
+  }
+
+  /* ---------- online play with a friend ---------- */
+  function goOnline() {
+    if (net) return;
+    opp = 'online'; netOn = false; myPick = null; friendPicked = false;
+    resetMatch();
+    net = MG.online({
+      root: rootEl, seats: 2, what: FIVE ? 'Rock Paper Scissors Lizard Spock' : 'Rock Paper Scissors',
+      onStart: function (info) {
+        netOn = true; mySeat = info.seat; clearTimeout(playTimer); rootEl.classList.remove('is-shaking');
+        score = { a: 0, b: 0, d: 0 }; history = []; myPick = null; friendPicked = false; busy = false;
+        (info.log || []).forEach(function (e) { if (e.from === -1) reveal(e.k, e.d, true); });
+        renderScore(); renderHistory(); prompt();
+        MG.event('game_start', { opponent: 'online' });
+      },
+      onSealed: function (k) { if (k === 'r' + history.length || busy) { friendPicked = true; if (!busy) prompt(); } },
+      onUnseal: function (k, d) { reveal(k, d, false); },
+      onLeave: function () { net = null; netOn = false; opp = offlineOpp; resetMatch(); syncUi(); },
+      onRestart: function () { net = null; netOn = false; goOnline(); }
+    });
+    syncUi();
+  }
+  function reveal(k, d, instant) {
+    if (!d || k !== 'r' + history.length) return; // not the round both screens are on
+    var a = d[mySeat], b = d[1 - mySeat];
+    if (!ALL[a] || !ALL[b] || MOVES.indexOf(a) < 0 || MOVES.indexOf(b) < 0) return;
+    myPick = null; friendPicked = false;
+    play(a, b, instant);
+  }
+  function syncUi() { onlineBtn.hidden = opp === 'online'; labels(); prompt(); }
+
   function endMatch() {
     matchOver = true;
     var aWon = score.a > score.b;
@@ -251,5 +316,6 @@
   });
 
   renderSound(); labels(); renderScore(); prompt();
+  if (MG.online.code) goOnline(); // opened from a friend's invite link
   MG.ready();
 })();

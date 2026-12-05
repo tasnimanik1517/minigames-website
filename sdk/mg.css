@@ -157,3 +157,25 @@ button { font: inherit; color: inherit; }
 }
 
 .mg-confetti { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 40; }
+
+.mg-chip.is-online { gap: 6px; padding: 7px 14px 7px 11px; background: var(--g-brand); color: var(--g-brand-ink); box-shadow: inset 0 -2px 0 var(--g-brand-edge); }
+.mg-chip.is-online:hover { background: var(--g-brand-edge); }
+.mg-chip.is-online svg { width: 17px; height: 17px; flex: none; }
+.mg-chip.is-online[hidden] { display: none; }
+/* online play: invite card, waiting spinner, "friend is offline" bar */
+.mg-net { z-index: 60; }
+.mg-net-card { max-width: 380px; }
+.mg-net-emoji { font-size: 40px; line-height: 1; }
+.mg-net-link {
+  width: 100%; box-sizing: border-box; padding: 10px 12px; border-radius: 12px; border: 0; font: inherit; font-size: 14px; font-weight: 700;
+  color: var(--g-ink); background: var(--g-surface-2); box-shadow: inset 0 0 0 1.5px var(--g-line); text-overflow: ellipsis;
+}
+.mg-net-wait { display: flex; align-items: center; justify-content: center; gap: 8px; margin: 0; color: var(--g-muted); font-weight: 700; font-size: 14px; }
+.mg-net-spin { width: 16px; height: 16px; border-radius: 50%; border: 2.5px solid var(--g-line); border-top-color: var(--g-brand); animation: mg-net-spin .8s linear infinite; flex: none; }
+@keyframes mg-net-spin { to { transform: rotate(360deg); } }
+.mg-net-bar {
+  position: absolute; left: 50%; top: 56px; transform: translateX(-50%); z-index: 55; max-width: calc(100% - 24px);
+  padding: 7px 14px; border-radius: 999px; background: #1F2433; color: #fff; font-weight: 700; font-size: 13px; text-align: center;
+  box-shadow: 0 6px 18px -6px rgba(0, 0, 0, .45);
+}
+@media (prefers-reduced-motion: reduce) { .mg-net-spin { animation-duration: 2.4s; } }
