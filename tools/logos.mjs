@@ -638,6 +638,28 @@ const wordleEmblem = `<svg width="1024" height="1024" viewBox="0 0 1024 1024"><d
 <rect width="1024" height="560" fill="url(#wdgl)"/></g>
 <rect x="24" y="24" width="976" height="976" rx="230" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="10"/></svg>`;
 
+
+// Ludo: four coloured quarters meeting at a home star, glossy tokens and a dice mid-roll.
+const ludoEmblem = `<svg width="1024" height="1024" viewBox="0 0 1024 1024"><defs>
+<linearGradient id="ldgl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".4"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<radialGradient id="ldtr" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#FF8A7E"/><stop offset="1" stop-color="#A8261B"/></radialGradient>
+<radialGradient id="ldtg" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#6FE39C"/><stop offset="1" stop-color="#13733A"/></radialGradient>
+<radialGradient id="ldty" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#FFE08A"/><stop offset="1" stop-color="#B9820A"/></radialGradient>
+<radialGradient id="ldtb" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#8CB8FF"/><stop offset="1" stop-color="#1B4FA8"/></radialGradient>
+<clipPath id="ldclip"><rect x="24" y="24" width="976" height="976" rx="230"/></clipPath></defs>
+<g clip-path="url(#ldclip)">
+<rect x="0" y="0" width="512" height="512" fill="#E5483B"/><rect x="512" y="0" width="512" height="512" fill="#21A35A"/>
+<rect x="512" y="512" width="512" height="512" fill="#F0B21A"/><rect x="0" y="512" width="512" height="512" fill="#2F7BEA"/>
+<g fill="#fff"><rect x="380" y="0" width="264" height="1024"/><rect x="0" y="380" width="1024" height="264"/></g>
+<g stroke="#D5DAE3" stroke-width="5"><path d="M468 0v1024M556 0v1024M0 468h1024M0 556h1024"/></g>
+<polygon points="380,380 380,644 512,512" fill="#E5483B"/><polygon points="380,380 644,380 512,512" fill="#21A35A"/>
+<polygon points="644,380 644,644 512,512" fill="#F0B21A"/><polygon points="380,644 644,644 512,512" fill="#2F7BEA"/>
+<g stroke="#fff" stroke-width="16"><circle cx="190" cy="190" r="70" fill="url(#ldtr)"/><circle cx="834" cy="190" r="70" fill="url(#ldtg)"/><circle cx="190" cy="834" r="70" fill="url(#ldtb)"/></g>
+<g transform="translate(790 790) rotate(14)"><rect x="-150" y="-150" width="300" height="300" rx="62" fill="#fff" stroke="#1E2433" stroke-opacity=".12" stroke-width="10" filter="drop-shadow(0 22px 24px rgba(0,0,0,.4))"/>
+<g fill="#1E2433"><circle cx="-80" cy="-80" r="30"/><circle cx="80" cy="-80" r="30"/><circle cx="-80" cy="0" r="30"/><circle cx="80" cy="0" r="30"/><circle cx="-80" cy="80" r="30"/><circle cx="80" cy="80" r="30"/></g></g>
+<rect width="1024" height="520" fill="url(#ldgl)"/></g>
+<rect x="24" y="24" width="976" height="976" rx="230" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="10"/></svg>`;
+
 /* ------------------------------------------------------------ wordmarks (title lettering per game) */
 function wordmark({ text, fill, outline, depth, size = 210, italic = false, tilt = 0, letters, lines }) {
   if (lines) { // stacked title: several centred lines, same treatment
@@ -690,9 +712,10 @@ const wordmarks = {
   'pinball': wordmark({ text: 'Pinball', size: 200, fill: ['#FFE3F1', '#FF6B9D', '#E8487D'], outline: '#4A0E2E', depth: '#2E0619', tilt: -3 }),
   'word-guess': wordmark({ lines: ['Word', 'Guess'], size: 172, fill: ['#E8F5E9', '#8FCE8A', '#538D4E'], outline: '#1E3A1E', depth: '#122612', tilt: -3 }),
   'ping-pong': wordmark({ lines: ['Ping', 'Pong'], size: 190, fill: ['#FFF6B0', '#FFC53D', '#FF8A1F'], outline: '#241A03', depth: '#160F02', tilt: -3 }),
+  'ludo': wordmark({ text: 'Ludo', size: 250, fill: ['#FFFFFF', '#FFE08A', '#F0B21A'], outline: '#3A1408', depth: '#240B03', letters: [['L', '#EF5A4D'], ['u', '#2BBB68'], ['d', '#FFC83A'], ['o', '#4A8DF5']], tilt: -3 }),
   'hangman': wordmark({ text: 'Hangman', size: 180, fill: ['#E8F5E9', '#8FCE8A', '#2F7D4F'], outline: '#1E3A1E', depth: '#122612', tilt: -3 }),
 };
-const emblems = { 'snake': snakeEmblem, 'tic-tac-toe': tttEmblem, 'tic-tac-toe-4x4-4-in-a-row': tttEmblem, 'rock-paper-scissors': rpsEmblem, '2048': g2048Emblem, 'block-puzzle': blockEmblem, 'ball-sort': ballEmblem, 'memory-match': memoryEmblem, 'fruit-merge': fruitEmblem, 'endless-craft': craftEmblem, 'typing-speed-test': typingEmblem, 'reaction-time-test': reactionEmblem, 'perfect-circle': circleEmblem, 'whack-a-mole': whackEmblem, 'flying-bird': flappyEmblem, 'stack': stackEmblem, 'brick-breaker': breakoutEmblem, 'sky-jump': doodleEmblem, 'fruit-slice': fruitSliceEmblem, 'four-in-a-row': connectFourEmblem, 'alien-attack': spaceInvadersEmblem, 'simon-says': simonEmblem, 'bubble-pop': bubbleEmblem, 'falling-blocks': tetrisEmblem, 'dino-runner': dinoEmblem, 'cross-the-road': crossyEmblem, 'gem-match': gemEmblem, 'pinball': pinballEmblem, 'word-guess': wordleEmblem, 'ping-pong': pongEmblem, 'hangman': hangmanEmblem };
+const emblems = { 'ludo': ludoEmblem, 'snake': snakeEmblem, 'tic-tac-toe': tttEmblem, 'tic-tac-toe-4x4-4-in-a-row': tttEmblem, 'rock-paper-scissors': rpsEmblem, '2048': g2048Emblem, 'block-puzzle': blockEmblem, 'ball-sort': ballEmblem, 'memory-match': memoryEmblem, 'fruit-merge': fruitEmblem, 'endless-craft': craftEmblem, 'typing-speed-test': typingEmblem, 'reaction-time-test': reactionEmblem, 'perfect-circle': circleEmblem, 'whack-a-mole': whackEmblem, 'flying-bird': flappyEmblem, 'stack': stackEmblem, 'brick-breaker': breakoutEmblem, 'sky-jump': doodleEmblem, 'fruit-slice': fruitSliceEmblem, 'four-in-a-row': connectFourEmblem, 'alien-attack': spaceInvadersEmblem, 'simon-says': simonEmblem, 'bubble-pop': bubbleEmblem, 'falling-blocks': tetrisEmblem, 'dino-runner': dinoEmblem, 'cross-the-road': crossyEmblem, 'gem-match': gemEmblem, 'pinball': pinballEmblem, 'word-guess': wordleEmblem, 'ping-pong': pongEmblem, 'hangman': hangmanEmblem };
 const only = process.argv.slice(2); // node tools/logos.mjs 2048 -> just that game's logo, nothing else
 
 /* ------------------------------------------------------------ render */

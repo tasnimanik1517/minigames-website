@@ -1,0 +1,147 @@
+{
+  "slug": "ludo",
+  "title": "Ludo",
+  "seoTitle": "Ludo – Play Ludo Online Free vs Computer or Friends",
+  "description": "Play Ludo online free: roll the dice, race your four tokens home and capture your rivals. Play the computer or 2–4 friends on one device. No download.",
+  "tagline": "Roll a six, race round the board, bring all four tokens home.",
+  "categories": [
+    "board",
+    "two-player",
+    "classic",
+    "casual"
+  ],
+  "engine": "ludo",
+  "options": {},
+  "aspect": "1 / 1",
+  "aspectMobile": "3 / 4",
+  "players": "1–4",
+  "time": "10–20 min",
+  "controls": [
+    [
+      "Tap the dice, or press Space",
+      "Roll the dice"
+    ],
+    [
+      "Tap a glowing token",
+      "Move that token"
+    ],
+    [
+      "Keys 1 to 4",
+      "Pick a token with the keyboard"
+    ],
+    [
+      "P or Esc",
+      "Pause the game"
+    ]
+  ],
+  "added": "2026-12-05",
+  "updated": "2026-12-05",
+  "popularity": 95,
+  "color": "#E5483B",
+  "aka": [
+    "ludo",
+    "ludo game",
+    "ludo online",
+    "ludo king",
+    "play ludo",
+    "ludo with friends",
+    "ludo vs computer",
+    "ludu"
+  ],
+  "lede": "The family board game everyone grew up with, free in your browser. Roll the dice, bring your tokens out with a six, race them round the board and get all four home before anyone else. Land on a rival and send them back to base, or hide on a star where nobody can touch you. Play against the computer, one or three opponents, or pass the phone between two, three or four friends on one device.",
+  "sections": [
+    {
+      "h": "How to play Ludo",
+      "p": [
+        "Each player has four tokens waiting in their coloured base in a corner of the board. On your turn you roll the dice. You need a 6 to bring a token out onto your coloured start square; after that, every roll moves a token forward that many squares, clockwise round the board.",
+        "Once a token has gone all the way round, it turns into the coloured lane that leads to the middle of the board. The first player to get all four tokens into the home triangle in the middle wins."
+      ]
+    },
+    {
+      "h": "Controls",
+      "controls": true
+    },
+    {
+      "h": "The rules in this game",
+      "ul": [
+        "A 6 brings a token out of base, and a 6 always earns you another roll.",
+        "Three 6s in a row and your turn ends straight away.",
+        "Land exactly on a rival's token to capture it: it goes back to its base, and you get an extra roll.",
+        "Coloured start squares and the grey stars are safe squares. Nobody can be captured there.",
+        "You need the exact number to reach home. If a roll would take a token past the middle, that token cannot move.",
+        "Getting a token home also earns an extra roll.",
+        "If you have no legal move, the turn passes to the next player."
+      ]
+    },
+    {
+      "h": "Playing modes",
+      "dl": [
+        [
+          "You vs computer",
+          "You play red against one computer player in yellow, sitting opposite. The computer plays a sensible game: it captures when it can and keeps its tokens safe."
+        ],
+        [
+          "You vs 3 computers",
+          "A full four-colour game against three computer players. More tokens on the board means more captures and more chaos."
+        ],
+        [
+          "2, 3 or 4 players",
+          "Everyone plays on the same phone, tablet or computer and takes turns to roll. The colour of the dot next to the message shows whose turn it is."
+        ]
+      ]
+    },
+    {
+      "h": "Tips for winning at Ludo",
+      "ol": [
+        "Get tokens out early. With more tokens on the board you have more choices for every roll.",
+        "Do not stop just in front of a rival. A token one to six squares ahead of an opponent can be captured on their next roll.",
+        "Use the safe squares. The stars and start squares are perfect places to wait.",
+        "Spread the risk. Moving one token all the way round leaves the others stuck in base when you roll a 6.",
+        "Capture whenever you can, especially a token that has nearly gone all the way round. It costs your rival the most.",
+        "Near home, think about exact counts. Keep a token a few squares from the middle so that small rolls are still useful."
+      ]
+    },
+    {
+      "h": "Where Ludo comes from",
+      "p": [
+        "Ludo comes from Pachisi, a race game played in India for many centuries, famously on giant boards in royal courtyards with people as the playing pieces. A simplified version with a dice and a square board was patented in England in 1896 under the name Ludo, from the Latin for \"I play\".",
+        "Today it is one of the most played board games in the world, especially in South Asia, where it is a favourite with families and friends, and many people know it as Ludu."
+      ]
+    },
+    {
+      "h": "More games to try",
+      "p": [
+        "For another board game you can play with a friend on one screen, try [[four-in-a-row]] or [[tic-tac-toe]]. There are more games for two people in [[cat:two-player|2 player games]] and more classics in [[cat:board|board games]]."
+      ]
+    },
+    {
+      "h": "Questions",
+      "faq": [
+        [
+          "Can I play Ludo with friends?",
+          "Yes. Choose 2, 3 or 4 players and take turns on the same device. Each player taps the dice on their turn and then taps the token they want to move."
+        ],
+        [
+          "Can I play Ludo against the computer?",
+          "Yes. Choose to play against one computer player or three. The computer captures your tokens when it can, so watch out."
+        ],
+        [
+          "Do I need a 6 to start?",
+          "Yes. A token can only leave its base on a roll of 6, and every 6 gives you another roll."
+        ],
+        [
+          "Which squares are safe?",
+          "The coloured start squares and the squares marked with a grey star. A token on a safe square cannot be captured."
+        ],
+        [
+          "Is Ludo free here?",
+          "Yes. Ludo is free to play in your browser on any phone, tablet or computer, with nothing to download and no account to create."
+        ],
+        [
+          "Is this the official Ludo King game?",
+          "No. This is our own version of the traditional board game, made for this site. It is not connected with any Ludo app."
+        ]
+      ]
+    }
+  ]
+}
