@@ -1,0 +1,76 @@
+{
+  "title": "Yılan Oyunu",
+  "aka": ["yılan oyunu oyna", "snake", "snake oyunu", "nokia yılan oyunu", "nokia snake", "klasik yılan oyunu", "eski yılan oyunu", "solucan oyunu", "yılan oyunları"],
+  "seoTitle": "Yılan Oyunu – Klasik Snake'i Ücretsiz Online Oyna",
+  "description": "Yılan Oyunu'nu ücretsiz oyna: orman zemininde gerçekçi bir yılan. Yumurtaları ye, uza ve kaydırarak ya da ok tuşlarıyla rekorunu kır. İndirme yok.",
+  "tagline": "Yumurtaları ye, uza, kendi kuyruğunu ısırma.",
+  "time": "1–5 dk",
+  "lede": "Klasik Snake, doğal ortamındaki gerçekçi bir yılanla: taşlarla çevrili, çimenli bir orman zemini. Kaydır ya da ok tuşlarını kullan, yumurtaları ye ve her birinin yılanın gövdesinden aşağı kayışını izle. En yüksek skorun cihazına kaydedilir.",
+  "controls": [
+    ["Ok tuşları ya da WASD", "Yılanı yönlendir"],
+    ["Dokun ya da kaydır", "Telefonda ya da tablette yönlendir"],
+    ["Space ya da P", "Duraklat ve devam et"],
+    ["Enter", "Yeni oyun başlat"]
+  ],
+  "sections": [
+    {
+      "h": "Yılan Oyunu nasıl oynanır?",
+      "p": [
+        "Yılanı yumurtaya götür. Her yumurta bir puan değerindedir ve yılanı bir boğum uzatır; yutulduktan sonra gövdeden aşağı kaydığını görebilirsin.",
+        "Yılan hiç durmaz ve her yumurtayla biraz daha hızlanır. Kenardaki taşlara ya da kendi gövdesine çarptığında oyun biter."
+      ]
+    },
+    {
+      "h": "Kontroller",
+      "controls": true
+    },
+    {
+      "h": "Klasik mi, Duvarsız mı?",
+      "dl": [
+        ["Klasik", "Tahta taşlarla çevrilidir. Onlara değersen oyun biter. Oyunun orijinal hâli budur."],
+        ["Duvarsız", "Taşların yerini uzun çimenler alır. Tahtadan bir taraftan çıkarsan öbür taraftan geri girersin; seni yalnızca kendi kuyruğun durdurabilir. Uzun oyunlar için pratik yapmaya çok uygun bir mod."]
+      ],
+      "p": [
+        "Her mod kendi en yüksek skorunu ayrı tutar; böylece hiçbir rekorunu kaybetmeden ikisini de deneyebilirsin."
+      ]
+    },
+    {
+      "h": "Altın yumurta",
+      "p": [
+        "Her yedinci yumurtada, etrafında bir halka olan bir altın yumurta çıkar. Halka yaklaşık beş saniyede boşalır. Zamanında yetişirsen 5 bonus puan kazanırsın. Altın yumurta yılanı uzatmaz; bu yüzden tahta kalabalıkken bile yolunu değiştirmeye değer."
+      ]
+    },
+    {
+      "h": "Daha yüksek skor için ipuçları",
+      "ul": [
+        "Dönüşlerini birkaç kare önceden planla. En yüksek hızda geç tepki verirsin, o yüzden her dönüşü erkenden hazırla.",
+        "Yılan uzadığında kenarlar boyunca düzenli halkalar çizerek ilerle. Böylece orta, bir sonraki yumurta için açık kalır.",
+        "Dar bir boşluğa dönmeden önce bir çıkış yolu olduğundan emin ol.",
+        "Sıkı bir U dönüşü için iki yöne hızlıca art arda basabilirsin, örneğin önce yukarı sonra sağa. Oyun ikisini de hatırlar.",
+        "Mola vermen gerekirse Space tuşuna bas. Sekme değiştirdiğinde oyun kendiliğinden de durur."
+      ]
+    },
+    {
+      "h": "Yılan Oyunu nereden geliyor?",
+      "p": [
+        "Fikir 1976 yapımı arcade oyunu Blockade'e dayanır. Snake, 1997'de Nokia cep telefonlarına bir sürümünü koyunca dünya çapında bir hit oldu ve o günden beri en sevilen kısa oyunlardan biri."
+      ]
+    },
+    {
+      "h": "Denenecek başka oyunlar",
+      "p": [
+        "Refleks oyunlarını sever misin? Gerçekte ne kadar hızlı olduğunu [[reaction-time-test]] ile öğren ya da [[block-puzzle]] ile daha sakin bir meydan okuma dene. Başka kısa oyunlar [[cat:arcade|arcade oyunları]] ve [[cat:classic|klasik oyunlar]] bölümlerinde."
+      ]
+    },
+    {
+      "h": "Sorular",
+      "faq": [
+        ["Yılan Oyunu'nu telefonumda oynayabilir miyim?", "Evet. Gitmek istediğin yöndeki tahtaya dokun ya da dönmek için tahtanın herhangi bir yerinde kaydır. Her modern mobil tarayıcıda çalışır."],
+        ["Neden elma değil de yumurta?", "Gerçek yılanlar meyve yemez, ama birçoğu yumurta yer. Bu sürüm bir yılanın doğal ortamında geçtiği için bir yılanın gerçekten peşine düşeceği yiyeceği kullanır."],
+        ["En yüksek skorum kaydediliyor mu?", "En yüksek skorun bu cihazdaki tarayıcına, her mod için ayrı ayrı kaydedilir. Tarayıcı verilerini silersen sıfırlanır."],
+        ["Bir şey indirmem gerekiyor mu?", "Hayır. Yılan Oyunu tarayıcında çalışır; kurulacak bir şey yok, hesap açman da gerekmez."]
+      ]
+    }
+  ],
+  "nameNote": "“Yılan Oyunu”: CrazyGames Türkçe (crazygames.com/tr/t/yılan) bu türü “Yılan Oyunları” başlığıyla listeliyor ve Nokia'nın klasiğini “Orijinal Yılan Oyunu” diye anıyor; “snake” ve “nokia yılan oyunu” aka'da."
+}

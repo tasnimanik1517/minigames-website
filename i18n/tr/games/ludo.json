@@ -1,0 +1,84 @@
+{
+  "title": "Kızma Birader",
+  "aka": ["kızma birader oyna", "kızma birader online", "kızma birader oyunu", "ludo", "ludo oyna", "ludo online", "ludo king", "bilgisayara karşı kızma birader", "arkadaşlarla kızma birader", "ludu"],
+  "seoTitle": "Kızma Birader – Ücretsiz Online Ludo Oyna",
+  "description": "Kızma Birader'i ücretsiz oyna: zarı at, dört piyonunu eve yarıştır, rakiplerini kır. Bilgisayara ya da aynı cihazda 2–4 arkadaşına karşı. İndirme yok.",
+  "tagline": "6 at, tahtayı dolaş, dört piyonunu da eve getir.",
+  "time": "10–20 dk",
+  "lede": "Herkesin çocukluğundan bildiği aile oyunu, tarayıcında ücretsiz. Zarı at, 6 ile piyonlarını çıkar, tahtanın etrafında yarıştır ve dördünü de herkesten önce eve getir. Bir rakibin üstüne gelip onu evine geri gönder ya da kimsenin dokunamayacağı bir yıldıza saklan. Bilgisayara karşı bir ya da üç rakiple oyna veya telefonu aynı cihazda iki, üç ya da dört arkadaş arasında elden ele dolaştır.",
+  "controls": [
+    ["Zara dokun ya da Space tuşuna bas", "Zarı at"],
+    ["Parlayan bir piyona dokun", "O piyonu ilerlet"],
+    ["1'den 4'e tuşlar", "Klavyeyle piyon seç"],
+    ["P ya da Esc", "Oyunu duraklat"]
+  ],
+  "sections": [
+    {
+      "h": "Kızma Birader nasıl oynanır?",
+      "p": [
+        "Her oyuncunun, tahtanın bir köşesindeki kendi renkli evinde bekleyen dört piyonu vardır. Sıran geldiğinde zarı atarsın. Bir piyonu renkli başlangıç karene çıkarmak için 6 atman gerekir; ondan sonra her atış, bir piyonu tahtanın etrafında saat yönünde o kadar kare ilerletir.",
+        "Bir piyon tahtanın etrafını tamamen dolaşınca tahtanın ortasına giden renkli yola sapar. Dört piyonunun hepsini ortadaki ev üçgenine ilk getiren oyuncu kazanır."
+      ]
+    },
+    {
+      "h": "Kontroller",
+      "controls": true
+    },
+    {
+      "h": "Bu oyundaki kurallar",
+      "ul": [
+        "6, evden bir piyon çıkarır ve her 6 sana bir zar hakkı daha kazandırır.",
+        "Üst üste üç kez 6 atarsan sıran hemen biter.",
+        "Bir rakibin piyonunu kırmak için tam üstüne gel: o piyon evine döner, sen de bir zar hakkı daha kazanırsın.",
+        "Renkli başlangıç kareleri ve gri yıldızlar güvenli karelerdir. Oralarda kimse kırılamaz.",
+        "Eve girmek için tam sayıyı atman gerekir. Bir atış piyonu ortayı geçirecekse o piyon hareket edemez.",
+        "Bir piyonu eve getirmek de bir zar hakkı daha kazandırır.",
+        "Oynayabileceğin bir hamle yoksa sıra bir sonraki oyuncuya geçer."
+      ]
+    },
+    {
+      "h": "Oyun modları",
+      "dl": [
+        ["Sen ve bilgisayar", "Kırmızı piyonlarla, karşında oturan sarı renkli bir bilgisayar oyuncusuna karşı oynarsın. Bilgisayar akıllıca oynar: fırsat buldukça kırar ve piyonlarını güvende tutar."],
+        ["Sen ve 3 bilgisayar", "Üç bilgisayar oyuncusuna karşı dört renkli tam bir oyun. Tahtada daha çok piyon, daha çok kırma ve daha çok kargaşa demek."],
+        ["2, 3 ya da 4 oyuncu", "Herkes aynı telefon, tablet ya da bilgisayarda oynar ve zarı sırayla atar. Mesajın yanındaki noktanın rengi sıranın kimde olduğunu gösterir."]
+      ]
+    },
+    {
+      "h": "Kızma Birader'de kazanmak için ipuçları",
+      "ol": [
+        "Piyonlarını erkenden çıkar. Tahtada ne kadar çok piyonun olursa her atış için o kadar çok seçeneğin olur.",
+        "Bir rakibin hemen önünde durma. Bir rakibin bir ila altı kare önündeki piyon, onun bir sonraki atışında kırılabilir.",
+        "Güvenli kareleri kullan. Yıldızlar ve başlangıç kareleri beklemek için ideal yerlerdir.",
+        "Riski dağıt. Tek bir piyonu tahtanın etrafında sonuna kadar götürmek, 6 attığında diğerlerini evde sıkışık bırakır.",
+        "Fırsat bulduğunda kır, özellikle tahtayı neredeyse dolaşmış bir piyonu. Bu, rakibine en pahalıya patlayanıdır.",
+        "Eve yaklaşınca tam sayıları düşün. Bir piyonu ortaya birkaç kare uzakta tut ki küçük atışlar da işe yarasın."
+      ]
+    },
+    {
+      "h": "Kızma Birader nereden geliyor?",
+      "p": [
+        "Türkiye'de çoğu kişinin Kızma Birader diye bildiği Ludo, Hindistan'da yüzyıllardır oynanan ve ünlü olarak saray avlularındaki dev tahtalarda insanların piyon olarak kullanıldığı bir yarış oyunu olan Pachisi'den gelir. Zarla ve kare bir tahtayla oynanan sadeleştirilmiş bir sürümü 1896'da İngiltere'de, Latincede “oynuyorum” anlamına gelen Ludo adıyla patentlendi.",
+        "Bugün dünyanın en çok oynanan kutu oyunlarından biridir; özellikle aileler ve arkadaşlar arasında çok sevildiği Güney Asya'da pek çok kişi onu Ludu adıyla tanır."
+      ]
+    },
+    {
+      "h": "Denenecek başka oyunlar",
+      "p": [
+        "Aynı ekranda bir arkadaşınla oynayabileceğin başka bir kutu oyunu için [[four-in-a-row]] ya da [[tic-tac-toe]] oyununu dene. İki kişilik başka oyunlar [[cat:two-player|2 kişilik oyunlar]] bölümünde, başka klasikler de [[cat:board|masa oyunları]] bölümünde."
+      ]
+    },
+    {
+      "h": "Sorular",
+      "faq": [
+        ["Kızma Birader'i arkadaşlarımla oynayabilir miyim?", "Evet. 2, 3 ya da 4 oyuncuyu seç ve aynı cihazda sırayla oynayın. Her oyuncu kendi sırasında zara, sonra ilerletmek istediği piyona dokunur."],
+        ["Kızma Birader'i bilgisayara karşı oynayabilir miyim?", "Evet. Bir ya da üç bilgisayar oyuncusuna karşı oynamayı seç. Bilgisayar fırsat buldukça piyonlarını kırar, dikkatli ol."],
+        ["Başlamak için 6 atmam gerekiyor mu?", "Evet. Bir piyon evinden ancak 6 atınca çıkabilir ve her 6 sana bir zar hakkı daha verir."],
+        ["Hangi kareler güvenli?", "Renkli başlangıç kareleri ve gri yıldızla işaretli kareler. Güvenli karedeki bir piyon kırılamaz."],
+        ["Kızma Birader burada ücretsiz mi?", "Evet. Kızma Birader'i herhangi bir telefon, tablet ya da bilgisayarda tarayıcından ücretsiz oynayabilirsin; indirecek bir şey yok, hesap açman da gerekmez."],
+        ["Bu resmî Ludo King oyunu mu?", "Hayır. Bu, geleneksel kutu oyununun bu site için yapılmış kendi sürümümüzdür. Herhangi bir Ludo uygulamasıyla bağlantısı yoktur."]
+      ]
+    }
+  ],
+  "nameNote": "“Kızma Birader”: Board Game Arena Türkçe sitesi Ludo'yu (game=ludo) “Kızma Birader” adıyla listeliyor; Posta ve Aydınlık'taki kural yazıları da bu adı kullanıyor. “ludo”, “ludo king” ve “ludu” aka'da."
+}

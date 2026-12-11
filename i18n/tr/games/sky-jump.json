@@ -1,0 +1,177 @@
+{
+  "title": "Bulutlara Zıpla",
+  "aka": [
+    "zıplama oyunu",
+    "zıplama oyunları",
+    "platform zıplama oyunu",
+    "yukarı zıplama oyunu",
+    "sonsuz zıplama oyunu",
+    "doodle jump",
+    "doodle jump oyna",
+    "zıpla zıpla oyunu",
+    "bulut zıplama oyunu"
+  ],
+  "seoTitle": "Bulutlara Zıpla – Ücretsiz Zıplama Oyunu Oyna",
+  "description": "Bulutlara Zıpla'yı ücretsiz oyna: zıplayıcın kendi kendine seker, sen yönlendirirsin. Platformlarda yüksel, yaylara bas, ne kadar tırmanabilirsin?",
+  "tagline": "Daha yükseğe zıpla. Yönünü sen seç. Sakın aşağı bakma.",
+  "time": "1 dk",
+  "lede": "Cep telefonlarının klasiği, şimdi tarayıcında. Minik yeşil zıplayıcın, bulutlarla dolu masmavi bir gökyüzünde kendi kendine sekerek yükseliyor — senin tek işin onu yönlendirmek. Yeşil platformlar güvenli, mavi olanlar yana kayıyor, kahverengiler ayağının altında ufalanıyor; yay ise seni normalin iki katı yükseğe fırlatıyor. Oyun yumuşak başlıyor, platformlar geniş ve birbirine yakın; ama tırmandıkça aralarındaki mesafe açılıyor. Tek bir yanlış iniş ve yer çekimi kazanır.",
+  "controls": [
+    [
+      "Sol / sağ ok tuşları ya da A / D",
+      "Zıplayıcıyı havada yönlendir"
+    ],
+    [
+      "Parmağını ya da fareyi sürükle",
+      "Zıplayıcıyı parmağına doğru yönlendir"
+    ],
+    [
+      "Üstteki duraklat düğmesi",
+      "Tırmanışı duraklat (sekme değiştirirsen oyun kendiliğinden de durur)"
+    ],
+    [
+      "Yeniden zıpla düğmesi",
+      "Yeni bir tırmanışa başla"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Bulutlara Zıpla nasıl oynanır?",
+      "p": [
+        "Zıplamaya başla düğmesine bastığında zıplayıcı en alttaki platformda sekmeye başlar. Kendi kendine zıplar — zıplamak için hiçbir şeye basman gerekmez. Ok tuşlarıyla (ya da A ve D ile) sağa sola yönlendir veya parmağını ya da fareni oyun alanında sürükle; zıplayıcı parmağına doğru gider. Bir platforma indiğinde dosdoğru yukarı seker; senin işin, aşağı inerken onu bir sonraki platformun üstüne getirmek.",
+        "Kamera seni yukarı doğru takip eder ve yüksekliğin puan olarak sayılır: tırmandığın her on piksel için bir puan. Bir platformu kaçırıp ekranın altına düşersen tırmanış biter. En yüksek skorun bu cihaza kaydedilir, yani her zaman geçilecek daha yüksek bir skor vardır."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kontroller"
+    },
+    {
+      "h": "Platformlar, yaylar ve renkler",
+      "p": [
+        "Her platform üç türden biridir. Yeşil platformlar sağlam ve güvenlidir — güvenebileceğin tek platformlar bunlardır. Mavi platformlar bir yandan öbür yana kayar; inişini iyi zamanlamalı ve platformun şu an olduğu yere değil, olacağı yere nişan almalısın. Kahverengi platformlar çatlaktır: dokunduğun anda ufalanır ve içinden düşüp gidersin, bu yüzden onları ancak inecek başka bir yer yoksa kullan.",
+        "Bazı yeşil platformların üstünde yay vardır. Yaya basarsan normal bir sekmenin yaklaşık iki katı yükseğe fırlarsın; gökyüzünde yükseldikçe açılan büyük boşlukları böyle geçersin. Yaylar ancak biraz tırmandıktan sonra çıkmaya başlar ve rotanın dışında kalsalar bile onlara doğru yön değiştirmeye değer."
+      ],
+      "table": {
+        "head": [
+          "Platform",
+          "Ne yapar?"
+        ],
+        "rows": [
+          [
+            "🟢 Yeşil",
+            "Sağlam ve güvenli — normal sekersin"
+          ],
+          [
+            "🔵 Mavi",
+            "Yana kayar — inişini zamanla"
+          ],
+          [
+            "🟤 Kahverengi",
+            "İnince ufalanır — içinden düşersin"
+          ],
+          [
+            "🌀 Yay",
+            "Seni yaklaşık iki kat yükseğe fırlatır"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Tırmanıcı rütbeleri",
+      "table": {
+        "head": [
+          "Rütbe",
+          "Puan"
+        ],
+        "rows": [
+          [
+            "🌱 İlk Sıçrayış",
+            "100'ün altı"
+          ],
+          [
+            "🐸 Minik Zıplayıcı",
+            "100–299"
+          ],
+          [
+            "☁️ Bulut Tırmanıcısı",
+            "300–599"
+          ],
+          [
+            "🚀 Gökyüzü Roketi",
+            "600–999"
+          ],
+          [
+            "💎 Yüksek Uçan",
+            "1.000–1.499"
+          ],
+          [
+            "👑 Gökyüzü Şampiyonu",
+            "1.500 ve üzeri"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Telefondaki bir karalamadan dünya çapında bir olaya",
+      "p": [
+        "Doodle Jump, 2009'da Igor ve Marko Pušenjak kardeşlerin kurduğu Hırvat stüdyo Lima Sky tarafından yayımlandı. Telefon için yapılmış gibi hissettiren ilk oyunlardan biriydi: karakter kendi kendine zıplıyor, sen de cihazı eğerek yönlendiriyordun; böylece otobüste tek elle, hiç düğmeye basmadan oynanabiliyordu.",
+        "Döneminin en çok satan mobil oyunlarından biri oldu, yüz milyonlarca kez indirildi ve basit fikri — her sekişte biraz daha yükseğe, gidebildiğin kadar yukarı — o günden beri sayısız zıplama oyununda kopyalandı. Buradaki sürüm de aynı fikri koruyor: zıplamak için düğme yok, sadece yönlendirme, yaylar ve giderek uzaklaşan gökyüzü."
+      ]
+    },
+    {
+      "h": "Daha yükseğe tırmanmak için ipuçları",
+      "ol": [
+        "Erken yönlendir. Zıplayıcı sürekli ya yükselir ya alçalır; bir sonraki platformun nerede olduğuna inerken değil, henüz yükselirken karar ver.",
+        "Ekranın kenarından geçmeyi kullan. Zıplayıcı ekranın öbür tarafından geri çıkar; yani sol kenarın hemen dışındaki bir platforma, sağ kenardan çıkarak ulaşabilirsin.",
+        "Mavi platformların ortasına in. Kayan platform sen indikten sonra da hareket etmeye devam eder; kenarına yakın bir iniş seni doğrudan aşağı düşürebilir.",
+        "Rotanın dışında da olsa yayı al. Yaydan sekmek normal bir sekmenin kabaca iki katı yükseklik kazandırır ve bir sonraki platformu görmen için sana zaman tanır.",
+        "Kesikli yükseklik işaretlerine dikkat et. Her 500 puanlık tırmanışta bir çıkarlar; ne kadar yükseldiğini ve platformların birbirinden ne kadar uzaklaştığını gösterirler."
+      ]
+    },
+    {
+      "h": "Daha fazla arcade oyunu",
+      "p": [
+        "\"Bir el daha\" dedirten başka bir klasik için [[flying-bird]] oyununda dokun, kanat çırp ve boruların arasından geç. Tırmanmak yerine kırıp dökmek istersen [[brick-breaker]] oyununda duvarı temizle. Hızlı, bir el daha dedirten tüm oyunları [[cat:arcade|arcade oyunları]] bölümünde bulabilirsin."
+      ]
+    },
+    {
+      "h": "Sorular",
+      "faq": [
+        [
+          "Zıplayıcıyı nasıl hareket ettiririm?",
+          "Sol ve sağ ok tuşlarını (ya da A ve D'yi) kullan veya parmağını ya da fareni oyun alanında sürükle. Zıplayıcı parmağına doğru gider ve ekranın kenarlarından öbür tarafa geçer."
+        ],
+        [
+          "Zıplamak için bir şeye basmam gerekiyor mu?",
+          "Hayır. Zıplayıcı her platforma indiğinde kendi kendine seker. Senin tek işin onu bir sonraki platforma yönlendirmek."
+        ],
+        [
+          "Platformların farklı renkleri ne anlama geliyor?",
+          "Yeşil platformlar sağlam ve güvenlidir. Mavi platformlar bir yandan öbür yana kayar. Kahverengi platformlar üstlerine indiğin anda ufalanır ve içinden düşersin — onları ancak son çare olarak kullan."
+        ],
+        [
+          "Yay ne işe yarar?",
+          "Bir platformun üstündeki yay, seni normal bir sekmeden çok daha yükseğe — yaklaşık iki katı — fırlatır. Üstteki platformlar birbirinden uzaksa yaya inmeye çalış."
+        ],
+        [
+          "Bir platformu kaçırırsam ne olur?",
+          "Düşersin. Ekranın altına düşersen tırmanış biter ve yüksekliğini, puanını ve tırmanıcı rütbeni görürsün."
+        ],
+        [
+          "Skor nasıl hesaplanıyor?",
+          "Tırmandığın her on piksel için bir puan; yani 100 puan kabaca bin piksel yukarı demek. En yüksek skorun bu cihazdaki bu tarayıcıya kaydedilir."
+        ],
+        [
+          "Oyunu duraklatabilir miyim?",
+          "Evet. Üstteki duraklat düğmesini kullan; başka bir sekmeye ya da uygulamaya geçersen tırmanış kendiliğinden de durur, yani sen bakmazken asla düşmezsin."
+        ],
+        [
+          "Bu resmî Doodle Jump mı?",
+          "Hayır. Bulutlara Zıpla, bu site için yapılmış ve klasik bir türden esinlenmiş kendi oyunumuzdur. Lima Sky ile bir bağlantısı yoktur ve onun tarafından onaylanmamıştır. Doodle Jump, sahibinin ticari markasıdır."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "\"Bulutlara Zıpla\": Türkçede bu türün yerleşik bir adı yok; Türkçe portallar (Poki Türkiye, Playgama) bu oyunları zıplama/platform oyunu olarak sınıflıyor, marka adı Doodle Jump yalnızca aka'da."
+}

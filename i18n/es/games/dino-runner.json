@@ -8,17 +8,17 @@
   "lede": "El clásico de correr sin fin, en tu navegador. Un pequeño dino verde corre por un desierto soleado que nunca se acaba, y los únicos controles son saltar y agacharse. Los cactus cortan el camino: sáltalos. Los pterodáctilos vuelan a la altura de la cabeza: agáchate bajo los bajos y sigue corriendo bajo los altos. Empieza a trote suave y acelera cada 100 puntos, así que la carrera siempre termina con un tropiezo. La única pregunta es hasta dónde llegas antes.",
   "controls": [
     ["Space, flecha arriba o toca el juego", "Saltar los cactus"],
-    ["Flecha abajo o S, o mantén pulsado el botón DUCK", "Agacharse bajo los pterodáctilos bajos"],
-    ["Botón JUMP (abajo a la derecha)", "Saltar en el teléfono"],
-    ["Botón DUCK (abajo a la izquierda)", "Agacharse en el teléfono"],
+    ["Flecha abajo o S, o mantén pulsado el botón ABAJO", "Agacharse bajo los pterodáctilos bajos"],
+    ["Botón SALTA (abajo a la derecha)", "Saltar en el teléfono"],
+    ["Botón ABAJO (abajo a la izquierda)", "Agacharse en el teléfono"],
     ["Botón de pausa arriba", "Pausar la partida (también se pausa sola si cambias de pestaña)"]
   ],
   "sections": [
     {
       "h": "Cómo jugar al Juego del dinosaurio",
       "p": [
-        "Pulsa el botón para empezar y el dino sale corriendo solo: nunca lo diriges, solo saltas y te agachas. Toca el juego, pulsa Space o el botón grande JUMP para saltar. Un salto supera un cactus o un grupo de cactus, pero cuanto más alto saltas, más tiempo pasas en el aire, así que salta tarde y bajo para un cactus suelto y antes para un grupo ancho.",
-        "Los pterodáctilos vuelan a dos alturas. Uno bajo pasa a la altura de la cabeza: mantén pulsada la flecha abajo o el botón DUCK y el dino se agacha hasta que pase el pájaro. Uno alto vuela por encima de la cabeza del dino, así que sigue corriendo por debajo. Tu puntuación es la distancia recorrida, un punto por metro, con una fanfarria cada 100 puntos."
+        "Pulsa el botón para empezar y el dino sale corriendo solo: nunca lo diriges, solo saltas y te agachas. Toca el juego, pulsa Space o el botón grande SALTA para saltar. Un salto supera un cactus o un grupo de cactus, pero cuanto más alto saltas, más tiempo pasas en el aire, así que salta tarde y bajo para un cactus suelto y antes para un grupo ancho.",
+        "Los pterodáctilos vuelan a dos alturas. Uno bajo pasa a la altura de la cabeza: mantén pulsada la flecha abajo o el botón ABAJO y el dino se agacha hasta que pase el pájaro. Uno alto vuela por encima de la cabeza del dino, así que sigue corriendo por debajo. Tu puntuación es la distancia recorrida, un punto por metro, con una fanfarria cada 100 puntos."
       ]
     },
     { "h": "Controles", "controls": true },
@@ -67,7 +67,7 @@
         "A los pájaros bajos, agáchate; no saltes. Un pterodáctilo bajo vuela a la altura de la cabeza, y saltar contra él es la forma más común de terminar una carrera.",
         "Pasa por debajo de los pájaros altos. Si un pájaro vuela bien por encima de la cabeza del dino, sigue corriendo: saltar bajo él solo te arriesga a caer sobre el siguiente cactus.",
         "Ojo con el hueco después de un grupo. Los obstáculos vienen en grupos y el segundo cactus suele llegar más pegado que el primero: aterriza y vuelve a saltar enseguida.",
-        "En el teléfono, usa los dos pulgares. El izquierdo mantiene DUCK y el derecho toca JUMP: así, un pájaro bajo justo después de un cactus no te cuesta nada.",
+        "En el teléfono, usa los dos pulgares. El izquierdo mantiene ABAJO y el derecho toca SALTA: así, un pájaro bajo justo después de un cactus no te cuesta nada.",
         "Mantén la calma cuando acelera. El juego va más rápido, pero los saltos siguen teniendo la misma altura: el ritmo que aprendiste a 1,0× sigue sirviendo a 2,0×, solo que llega antes."
       ]
     },
@@ -79,8 +79,8 @@
     },
     {
       "faq": [
-        ["¿Cómo salto?", "Pulsa Space, la flecha arriba o W en el teclado, toca la zona de juego o pulsa el botón verde grande JUMP en el teléfono. El dino salta siempre que esté en el suelo: no puedes hacer doble salto en el aire."],
-        ["¿Cómo me agacho bajo un pájaro?", "Mantén pulsada la flecha abajo o S en el teclado, o mantén pulsado el botón DUCK en el teléfono. El dino se queda agachado hasta que sueltas. Agacharse solo sirve contra los pterodáctilos bajos: los altos ya vuelan por encima de la cabeza del dino."],
+        ["¿Cómo salto?", "Pulsa Space, la flecha arriba o W en el teclado, toca la zona de juego o pulsa el botón verde grande SALTA en el teléfono. El dino salta siempre que esté en el suelo: no puedes hacer doble salto en el aire."],
+        ["¿Cómo me agacho bajo un pájaro?", "Mantén pulsada la flecha abajo o S en el teclado, o mantén pulsado el botón ABAJO en el teléfono. El dino se queda agachado hasta que sueltas. Agacharse solo sirve contra los pterodáctilos bajos: los altos ya vuelan por encima de la cabeza del dino."],
         ["¿Hay que saltar los pájaros altos?", "No. Un pterodáctilo alto vuela por encima de la cabeza del dino, así que sigue corriendo por debajo. Solo los pájaros bajos exigen agacharse, y solo los cactus exigen saltar."],
         ["¿Cuánto acelera?", "El dino empieza a trote suave y acelera con tu puntuación: un 20 % más rápido a los 100 puntos, y hasta dos veces y media la velocidad inicial a partir de los 700 puntos. Los saltos tienen siempre la misma altura."],
         ["¿Qué pasa cuando choco con un cactus?", "La carrera termina en el acto y tu distancia aparece en la tarjeta de resultados. Tu mejor puntuación se guarda en este navegador, así que puedes intentar superarla en la siguiente carrera."],

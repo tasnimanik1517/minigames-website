@@ -1,0 +1,138 @@
+{
+  "title": "Mücevher Eşleştirme",
+  "aka": [
+    "3'lü eşleştirme",
+    "3'lü eşleştirme oyunu",
+    "elmas eşleştirme oyunu",
+    "elmas oyunu",
+    "mücevher oyunu",
+    "taş eşleştirme oyunu",
+    "üçlü eşleştirme",
+    "candy crush tarzı oyun",
+    "match 3 oyunu"
+  ],
+  "seoTitle": "Mücevher Eşleştirme – Ücretsiz 3'lü Eşleştirme Oyunu",
+  "description": "Mücevher Eşleştirme'yi ücretsiz oyna: komşu mücevherleri değiştir, üç ve fazlasını diz. 60 saniyen var — zincirleme patlamalar puanı katlar.",
+  "tagline": "Altmış saniye. Altı mücevher. Kaç tanesini eşleştirebilirsin?",
+  "time": "1 dk",
+  "lede": "Altı renk, altı şekil, altmış saniye. Yan yana iki mücevherin yerini değiştirip aynı türden üç ya da daha fazlasını sıraya diz; patlarlar, üstteki mücevherler aşağı düşer ve yenileri yağar — o yeniler de kendi aralarında eşleşirse puanlar katlanır. Bulmaca oyunlarının en basit kuralı ve elden bırakması en zor olanı: bir hamle daha, bir zincir daha, bir rekor daha.",
+  "controls": [
+    [
+      "Bir mücevhere, sonra komşusuna tıkla",
+      "İki mücevherin yerini değiştir"
+    ],
+    [
+      "Bir mücevheri sürükle",
+      "Sürüklediğin yöndeki mücevherle yer değiştir"
+    ],
+    [
+      "Ok tuşları",
+      "İmleci hareket ettir; Enter bir mücevheri seçer, ardından bir ok tuşu onu kaydırır"
+    ],
+    [
+      "İpucu düğmesi",
+      "Eşleşme yapan bir hamleyi gösterir"
+    ],
+    [
+      "Üstteki duraklat düğmesi",
+      "60 saniyelik süreyi duraklat (sekme değiştirirsen oyun kendiliğinden de durur)"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Mücevher Eşleştirme nasıl oynanır?",
+      "p": [
+        "Oyna düğmesine bastığında süre başlar: 60 saniye. Bir mücevhere tıkla, sonra yerini değiştirmek için komşusuna tıkla — ya da mücevheri gitmesini istediğin yöne sürükle. Hamle aynı renkten üç veya daha fazla mücevheri bir satır ya da sütunda yan yana getirirse temizlenirler ve puan kazanırsın. Eşleşme olmazsa mücevherler hemen eski yerlerine döner; yani yanlış bir tahmin sana bir an dışında hiçbir şeye mal olmaz.",
+        "Eşleşen mücevherler kaybolur ve üstlerindeki her şey aşağı düşer; bu da çoğu zaman kendiliğinden ikinci bir eşleşme oluşturur. Bu zincirleme patlamalar — kaskadlar — puanını katlar; şanslı bir tahtada tek bir hamle art arda temizlemelere dönüşebilir. Süre sıfıra indiğinde skorun kesinleşir."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kontroller"
+    },
+    {
+      "h": "Puanlama nasıl işler?",
+      "p": [
+        "Temizlediğin her mücevher 10 puan değerindedir ve ait olduğu kaskadın çarpanıyla çarpılır: bir hamlenin ilk eşleşmesi ×1, ardından gelen zincirleme patlama ×2, bir sonraki ×3 ile puanlanır ve bu böyle devam eder. Uzun eşleşmeler aynı anda daha çok mücevher temizler; yani dörtlü bir sıra üçlüden fazla puan getirir — ve bir kaskad hazırlamak, gördüğün ilk eşleşmeyi kapmaktan çok daha değerlidir.",
+        "Eşleşme yapmayan bir hamlenin cezası yoktur, ipucu sayısının da sınırı yoktur: İpucu düğmesi her zaman işe yarayan bir hamle gösterir. Tükenen tek şey zaman; o yüzden onu bakınarak değil, eşleştirerek harca."
+      ],
+      "table": {
+        "head": [
+          "Ne oluyor?",
+          "Puan"
+        ],
+        "rows": [
+          [
+            "İlk eşleşmede temizlenen her mücevher",
+            "10"
+          ],
+          [
+            "İkinci kaskadda temizlenen her mücevher",
+            "20"
+          ],
+          [
+            "Üçüncü kaskadda temizlenen her mücevher",
+            "30"
+          ],
+          [
+            "Dörtlü sıra",
+            "Kaskad bonusundan önce 40 veya daha fazla"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Bejeweled'dan Candy Crush'a",
+      "p": [
+        "Üçlü eşleştirme fikri akıllı telefondan eskidir: 1994 yapımı bir DOS oyunu olan Shariki'de oyuncular bir ızgarada taşların yerini değiştiriyordu; ama mücevher kaydırmayı dünyanın en çok oynanan bulmaca türlerinden birine dönüştüren, PopCap Games'in 2001'de çıkardığı Bejeweled oldu. Kuralı tam olarak buydu: komşuları değiştir, üçünü eşleştir, patlamalarını izle.",
+        "King'in 2012'de çıkardığı Candy Crush Saga, aynı fikri süre, hamle sınırı ve yüzlerce bölümlük bir haritayla telefonlara taşıdı ve tüm zamanların en çok kazandıran mobil oyunlarından biri oldu. Bu sürüm orijinalin ruhunu koruyor: tek tahta, tek dakika ve önemli olan tek şey skor."
+      ]
+    },
+    {
+      "h": "Daha yüksek skor için ipuçları",
+      "ol": [
+        "Eşleşmeyi değil, kaskadı ara. Mücevherleri ikinci bir eşleşmeye düşüren hamle iki kat, üçüncüsü üç kat değerlidir.",
+        "Önce tahtanın altında eşleştir. Mücevherler tepeden düşer; alttaki bir eşleşme, üstteki bir eşleşmeden tahtanın çok daha büyük kısmını sarsar.",
+        "Dörtlü bir sıra dört mücevher temizler ve çoğu zaman bir kaskad başlatır — neredeyse her zaman iki ayrı üçlüden daha değerlidir.",
+        "Tahta tıkanmış görünüyorsa İpucu düğmesini kullan. Göz açıp kapayıncaya kadar işe yarayan bir hamle bulur ve kullanmanın hiçbir cezası yoktur.",
+        "15 saniyeden az kaldığında kaskad avını bırak ve gördüğün her eşleşmeyi kap — cebe atılmış küçük bir eşleşme, hiç yapamadığın büyük bir eşleşmeden iyidir."
+      ]
+    },
+    {
+      "h": "Daha fazla bulmaca oyunu",
+      "p": [
+        "Mücevher değiştirmek yerine taş kaydırmayı seviyorsan [[2048]] oyununda 2048 taşının peşine düş. Hiç süresi olmayan daha sakin bir eşleştirme oyunu için [[memory-match]] oyununda çiftleri aç. Bütün bulmacaları [[cat:puzzle|bulmaca oyunları]] bölümünde bulabilirsin."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Hamlem eşleşme yapmazsa ne olur?",
+          "Kötü bir şey olmaz. İki mücevher hemen eski yerine döner, skorun değişmez ve süre akmaya devam eder. Yanlış tahminin cezası yoktur."
+        ],
+        [
+          "Kaskad nedir?",
+          "Temizlenen mücevherlerin yerine yenileri düştüğünde ve bunlar kendi kendilerine bir eşleşme oluşturduğunda olur. Bir hamlenin ilk eşleşmesi ×1, ardından gelen kaskad ×2, sonra ×3 ile puanlanır ve bu böyle devam eder."
+        ],
+        [
+          "Hiç hamle kalmazsa ne olur?",
+          "Tahta kendiliğinden karışır ve oyun devam eder — tıkanmış bir tahtada asla takılıp kalmazsın."
+        ],
+        [
+          "Bir tur ne kadar sürer?",
+          "60 saniye. Üstteki sayaç geri sayar, son on saniyede kırmızıya döner ve sıfıra ulaştığında tur olduğu yerde biter."
+        ],
+        [
+          "En yüksek skorum kaydediliyor mu?",
+          "Evet. En yüksek skorun bu cihazdaki bu tarayıcıya kaydedilir; ekranın üstünde ve başlangıç kartında gösterilir."
+        ],
+        [
+          "Süreyi duraklatabilir miyim?",
+          "Evet. Üstteki duraklat düğmesini kullan; başka bir sekmeye ya da uygulamaya geçersen oyun kendiliğinden de durur, yani sen bakmazken süre asla akmaz."
+        ]
+      ],
+      "h": "Sorular"
+    }
+  ],
+  "nameNote": "\"Mücevher Eşleştirme\": Poki Türkiye bu türü \"3'lü Eşleştirme Oyunları\" olarak listeliyor (poki.com/tr/3lü-eşleştirme); mücevherli sürümler için açıklayıcı ad seçildi, \"3'lü eşleştirme\" seoTitle ve aka'da."
+}

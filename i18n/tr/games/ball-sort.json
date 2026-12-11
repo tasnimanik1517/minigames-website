@@ -1,0 +1,99 @@
+{
+  "title": "Top Sıralama",
+  "aka": ["top sıralama oyunu", "ball sort", "ball sort puzzle", "renk sıralama", "renk sıralama oyunu", "tüpte top sıralama", "bilye sıralama", "top ayırma oyunu", "renkli top bulmacası"],
+  "seoTitle": "Top Sıralama – Renkleri Ayır, Ücretsiz Online Bölümler",
+  "description": "Top Sıralama'yı ücretsiz oyna: her tüpte tek renk kalana kadar topları cam tüpler arasında taşı. Sonsuz çözülebilir bölüm, ipucu, geri al ve simgeler.",
+  "tagline": "Her tüpe tek renk. Sakin, zekice, sonsuz.",
+  "time": "Bölüm başına 2–5 dk",
+  "lede": "İnsanı dinlendiren ama derinliği olan bir sıralama bulmacası. Bir cam tüpten bir top al, aynı renkte bir topun üstüne ya da boş bir tüpe bırak ve her tüpte tek bir renk kalana kadar devam et. Bölümler hiç bitmez ve her biri sen görmeden önce bir çözücü tarafından kontrol edilir; yani her zaman bir çıkış yolu vardır.",
+  "controls": [
+    ["Bir tüpe, sonra başka bir tüpe dokun", "En üstteki topu al ve ikinci tüpe bırak"],
+    ["Aynı tüpe yeniden dokun", "Topu geri bırak"],
+    ["1'den 9'a, 0, Q, W, E, R", "Klavyeyle 1'den 14'e kadar tüp seç"],
+    ["U ya da Ctrl+Z", "Bir hamleyi geri al"],
+    ["H", "İpucu göster"],
+    ["Shift+R", "Bölümü yeniden başlat"]
+  ],
+  "sections": [
+    {
+      "h": "Top Sıralama nasıl oynanır?",
+      "p": [
+        "Bir tüpün en üstteki topunu almak için ona dokun, sonra topu taşımak istediğin tüpe dokun. Top boş bir tüpe ya da aynı renkte bir topun üstüne inebilir, yeter ki o tüp zaten dolu olmasın. Her tüp dört top alır.",
+        "Bir tüp, aynı renkten dört top taşıdığında tamamlanır; ağzı altın rengine döner. Her rengin kendi tüpü olduğunda bölüm çözülmüş olur. Bir tüpten yalnızca en üstteki top hareket edebilir; bu yüzden bulmacanın büyük kısmı, alta gömülmüş renkleri çıkarmakla ilgilidir."
+      ]
+    },
+    {
+      "h": "Kontroller",
+      "controls": true
+    },
+    {
+      "h": "Bölümler nasıl zorlaşır?",
+      "p": [
+        "Bölümler ilerledikçe renk sayısı artar ama boş yedek tüp sayısı hep ikide kalır; yani tahta büyüdükçe çalışacak yerin azalır. 22. bölümden itibaren her bölümde on iki rengin tamamı vardır."
+      ],
+      "table": {
+        "head": ["Bölümler", "Renk", "Tüp"],
+        "rows": [
+          ["1–2", "3", "5"],
+          ["3–4", "4", "6"],
+          ["5–7", "5", "7"],
+          ["8–9", "6", "8"],
+          ["10–12", "7", "9"],
+          ["13–14", "8", "10"],
+          ["15–16", "9", "11"],
+          ["17–19", "10", "12"],
+          ["20–21", "11", "13"],
+          ["22 ve sonrası", "12", "14"]
+        ]
+      }
+    },
+    {
+      "h": "Her bölüm çözülebilir",
+      "p": [
+        "Bölümler elle çizilmez. Her biri kendi bölüm numarasından üretilir: toplar tüplere karıştırılır, ardından bir çözücü bölümü sen görmeden önce baştan sona oynar. Çözücü bitiremezse o karışım atılır ve yenisi denenir. Bu, her bölümün en az bir çözümü olduğu ve 37. bölümün her oyuncu için aynı bulmaca olduğu anlamına gelir; yani bir arkadaşınla taktik karşılaştırabilirsin.",
+        "Çok düzenli başlayan, yani birçok aynı renk topun zaten üst üste dizili olduğu karışımlar da atılır; böylece ilk bölümler yarı çözülmüş oldukları için değil, küçük oldukları için kolaydır."
+      ]
+    },
+    {
+      "h": "İpucu, geri alma ve ekstra tüp",
+      "dl": [
+        ["İpucu", "Bulunduğun konumdan çözücüye iyi bir sonraki hamleyi sorar ve iki tüpü yakar. Mevcut konumunun çıkışı yoksa bunun yerine geri almanı söyler."],
+        ["Geri al", "Hamleleri tek tek, istediğin kadar geri alır. Geri almak toplam hamlene bir hamle olarak eklenir; yani temiz bir çözüm daha düşük bir sayı gösterir."],
+        ["Ekstra tüp", "Bölüm başına bir kez, boş bir tüp daha ekler. Tamamen tıkandığında işe yarar; sonuç ekranı onu kullandığını not eder."]
+      ]
+    },
+    {
+      "h": "Strateji",
+      "ol": [
+        "Boş tüpleri çalışma alanın olarak gör. İkisini aynı anda farklı renklerle doldurmamaya çalış, yoksa yerin kalmaz.",
+        "Hamle yapmadan önce aynı renkte bir topun üstüne gidebilecek bir top ara. Bu hamleler sana hiçbir şeye mal olmaz.",
+        "Topları rastgele taşımak yerine gömülü renkleri birer birer açığa çıkarmaya odaklan.",
+        "Bir tüpte yalnızca tek renk kaldığında o rengi oraya dizmeye devam et ve tüpü bitir. Biten bir tüp bölümün geri kalanında görmezden gelinebilir.",
+        "Bir rengin kaç topunun hâlâ gömülü olduğunu say. Dördü de üste yakın olan bir renk hızlı bir kazançtır.",
+        "Kısır döngüye girdiysen birkaç hamle geri al ve farklı bir ilk hamle dene. Geri alma sınırsızdır."
+      ]
+    },
+    {
+      "h": "Renk körlüğü simgeleri",
+      "p": [
+        "On iki rengi ayırt etmek, özellikle renk görme eksikliği olan oyuncular için zordur. Tüplerin altındaki seçeneklerden simgeleri aç; her topa ayrıca küçük beyaz bir şekil eklenir: daire, üçgen, kare, eşkenar dörtgen, yıldız, kalp ve benzeri. Böylece bulmaca, renkleri hiç ayırt etmeden de oynanabilir. Seçimin bu cihazda hatırlanır."
+      ]
+    },
+    {
+      "h": "Denenecek başka oyunlar",
+      "p": [
+        "Sakin ve rengârenk başka bir bulmaca için [[block-puzzle]] oyununu dene ya da [[2048]] oyununda taşları birleştir. Bir şeyleri adım adım keşfetmeyi seviyorsan [[endless-craft]] ile sonsuza kadar element karıştırabilirsin. Daha fazlası [[cat:puzzle|bulmaca oyunları]] bölümünde."
+      ]
+    },
+    {
+      "h": "Sorular",
+      "faq": [
+        ["Aynı anda birden fazla top taşıyabilir miyim?", "Hayır. Her seferinde tek top hareket eder; ileri bölümleri gerçek bir bulmaca yapan da budur."],
+        ["İlerlemem kaydediliyor mu?", "Evet. Bölümün, her topun konumu ve hamlelerin bu cihaza kaydedilir; bölümün ortasında sayfayı kapatabilirsin."],
+        ["Tıkanırsam ne olur?", "Öneri için İpucu'nu kullan, birkaç hamle geri al, ekstra tüpü ekle ya da bölümü yeniden başlat. Hiçbir zaman bölüm atlaman gerekmez."],
+        ["Önceki bir bölümü yeniden oynayabilir miyim?", "Seçeneklerden 1. bölümden yeniden başlayabilirsin. Bölümler numaralarından üretildiği için öncekinin tıpatıp aynısı olur."]
+      ]
+    }
+  ],
+  "nameNote": "“Top Sıralama”: Türkçe uygulama mağazalarında bu tür “top sıralama” ve “renk sıralama” diye listeleniyor; en yaygın görünen “Top Sıralama” seçildi, “ball sort” ve “renk sıralama” aka'da (web araması kotası dolduğu için ayrıca doğrulanamadı)."
+}

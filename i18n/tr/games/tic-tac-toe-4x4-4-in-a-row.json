@@ -1,0 +1,72 @@
+{
+  "title": "XOX 4x4",
+  "aka": ["4x4 xox", "xox 4x4 oyna", "4'lü xox", "dörtlü xox", "büyük xox", "tic tac toe 4x4", "4x4 tic tac toe", "tic tac toe 4 in a row", "google tic tac toe 4x4", "16 kareli xox"],
+  "seoTitle": "XOX 4x4 – 4×4 Tahtada Dörtlü Sıra, Ücretsiz Oyna",
+  "description": "XOX 4x4'ü ücretsiz oyna: daha büyük 4×4 tahtada dördünü yan yana dizen kazanır. Bilgisayara ya da online veya aynı ekranda arkadaşına karşı oyna.",
+  "tagline": "Daha büyük tahta. Dörtlü sıra kazanır.",
+  "time": "1 dk",
+  "lede": "Kazanmak için dörtlü sıra gereken 4×4'lük tahtada XOX. Klasik oyun ([[tic-tac-toe]]) iyi oyuncular arasında zorunlu bir beraberliktir; büyük tahtada ise gerçek ataklara, tuzaklara ve geri dönüşlere yer var.",
+  "controls": [
+    ["Tıkla ya da dokun", "İşaretini koy"],
+    ["Ok tuşları, sonra Enter", "Kareler arasında gezin ve koy"]
+  ],
+  "sections": [
+    {
+      "h": "Kurallar",
+      "p": [
+        "Oyuncular sırayla kendi işaretlerini, X ya da O, 4×4'lük bir ızgaraya koyar. Yatay, dikey ya da çapraz dörtlü sırayı ilk yapan kazanır. Yalnızca on kazanma sırası vardır: dört satır, dört sütun ve iki uzun çapraz. On altı karenin hepsi dörtlü bir sıra oluşmadan dolarsa el berabere biter.",
+        "Bu sürümde sen bilgisayara karşı X'sin. İlk hamle her elde el değiştirir, yani bazen bilgisayar başlar."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kontroller"
+    },
+    {
+      "h": "Büyük tahta nasıl oynanır?",
+      "ol": [
+        "Kazan: üç işaretin yan yanaysa ve dördüncü kare boşsa onu al.",
+        "Engelle: rakibinin üçlüsü varsa dördüncü kareyi al. O hamlede başka hiçbir şeyin önemi yok.",
+        "Üç sıraya birden ait kareleri al: ortadaki dört kare ve dört köşe, on sıranın üçünde yer alır. Kenar kareleri yalnızca ikisinde.",
+        "Çift tehdit kur: aynı anda iki sırada üçlü oluşturacak bir hamle hedefle. Yalnızca biri engellenebilir.",
+        "Çaprazları erkenden say. Yalnızca iki tane oldukları için sessizce dolan bir çaprazı gözden kaçırmak kolaydır."
+      ],
+      "p": [
+        "3×3'lük tahtada kusursuz oyun her zaman berabere biter. 4×4'te tek bir hata ölümcül değildir, ama dördüncü karesi boş bir üçlü dolu bir silah gibidir: hemen karşılık verilmesi gerekir. Burada oyun kazandıran birkaç alışkanlık:"
+      ]
+    },
+    {
+      "dl": [
+        ["Kolay", "Çoğunlukla rastgele. Bazen kazandıran hamleyi görür, seninkileri nadiren engeller. Büyük tahtayı öğrenmek için ideal."],
+        ["Orta", "Gördüğünde kazanır ve sıralarını genellikle engeller, ama yalnızca birkaç hamle ilerisine baktığı için bir çift tehditle yakalanabilir."],
+        ["Zor", "Her hamleden önce, sıkı bir süre sınırı içinde binlerce konumu ileriye doğru tarar. Çok güçlüdür, ama 4×4'lük tahtada 3×3 sürümündeki gibi kusursuz değildir; yani yenilebilir."]
+      ],
+      "h": "Zorluk seviyeleri"
+    },
+    {
+      "h": "Neden dörtlü sıra?",
+      "p": [
+        "Küçük bir tahtada üçlü sıra çözülmüş bir oyundur: iki dikkatli oyuncu her zaman berabere kalır. Hedefi 4×4'lük tahtada dörtlü sıraya çıkarmak aynı basit kuralları korur ama oyunu açar; tıpkı Connect Four'un (1974) üst üste dizme oyunları için, 1960'ların 4×4×4'lük dörtlü sıra oyunu Qubic'in de yaptığı gibi.",
+        "Orijinalini tercih ediyorsan klasik 3×3'lük oyun [[tic-tac-toe]]."
+      ]
+    },
+    {
+      "h": "Denenecek başka oyunlar",
+      "p": [
+        "Orijinal [[tic-tac-toe]] ile başla ya da aynı ekranda bir arkadaşınla [[rock-paper-scissors]] ve [[memory-match]] oyna. İki kişilik başka oyunlar [[cat:two-player|2 kişilik oyunlar]] bölümünde, başka düşünme oyunları da [[cat:strategy|strateji oyunları]] bölümünde."
+      ]
+    },
+    {
+      "faq": [
+        ["XOX 4x4'te nasıl kazanılır?", "Dört işaretini yan yana diz — yatay, dikey ya da çapraz. Tahtada on kazanma sırası var: dört satır, dört sütun ve iki uzun çapraz. On altı karenin hepsi dörtlü bir sıra oluşmadan dolarsa el berabere biter."],
+        ["4x4 XOX tahtası nedir?", "On altı kareli, klasik 3×3 tahtadan yedi kare fazla olan 4×4'lük bir ızgara. Kazanmak için üç yerine dört işaret yan yana gerekir; bu da gerçek ataklara, tuzaklara ve geri dönüşlere yer açar."],
+        ["Normal XOX'tan farkı ne?", "Tahta 3×3 yerine 4×4 ve kazanmak için üç yerine dört işaret yan yana gerekiyor. Geri kalan her şey (sıralar, beraberlikler, modlar) aynı şekilde işler."],
+        ["Bir arkadaşımla nasıl oynarım?", "İki şekilde. Online oynamak için tahtanın altındaki Online oyna'ya dokun ve bağlantıyı arkadaşına gönder: o açar açmaz oyun başlar ve birlikte el üstüne el oynayabilirsiniz. Tek cihazı paylaşmak için seçenekleri aç ve 2 Oyuncu'yu seç. Önce X, sonra O oynar."],
+        ["Zor mod yenilebilir mi?", "Evet. Büyük tahtada bilgisayar oyunun tamamını çözmek yerine süre sınırının izin verdiği kadar derine tarar; bu yüzden iyi kurulmuş bir çift tehdit onu yenebilir. 3×3'lük tahtada ise Zor hiç kaybetmez."],
+        ["Skorum kaydediliyor mu?", "Evet. Galibiyet, mağlubiyet ve beraberlikler cihazında her mod ve zorluk için ayrı ayrı sayılır."]
+      ],
+      "h": "Sorular"
+    }
+  ],
+  "nameNote": "“XOX 4x4”: Türkiye'de tic tac toe en çok “XOX” diye biliniyor (App Store'da “XOX Tic Tac Toe Oyunu”, poyo.ai'de “Ücretsiz XOX oyunu”); 4×4 sürümü için bu ad korundu, “tic tac toe 4x4” ve “4'lü xox” aka'da."
+}

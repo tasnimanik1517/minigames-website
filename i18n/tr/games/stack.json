@@ -1,0 +1,145 @@
+{
+  "title": "Blok Kulesi",
+  "aka": [
+    "kule yapma oyunu",
+    "blok dizme oyunu",
+    "üst üste blok koyma oyunu",
+    "kule oyunu",
+    "blok kulesi oyna",
+    "stack oyunu",
+    "stack",
+    "stack tower",
+    "tek dokunuş kule oyunu"
+  ],
+  "seoTitle": "Blok Kulesi – Ücretsiz Kule Yapma Oyunu Oyna",
+  "description": "Blok Kulesi'ni ücretsiz oyna: dokun, sallanan blok kuleye düşsün, kuleni yükselt. Mükemmel inişler kuleyi geniş tutar — tek ıska ve oyun biter.",
+  "tagline": "Dokun, bırak. Yükselt. Iskalama.",
+  "time": "1 dk",
+  "lede": "Tek dokunuşla kule yapma oyunu, şimdi tarayıcında. Kulenin üstünde bir blok bir o yana bir bu yana sallanıyor ve tek bir dokunuş onu bırakıyor. Tam üstüne oturtursan kule yükselir; ortadan kaçırırsan taşan kısım kesilip atılır ve üstüne inşa edeceğin daha dar bir kule kalır. Kule yükseldikçe her blok renk değiştirir, salınım hızlanır ve tek bir tam ıska oyunu bitirir. Öğrenmesi beş saniye; bağımlı olmak için tek bir mükemmel iniş yeter.",
+  "controls": [
+    [
+      "Dokun, tıkla ya da Space tuşuna bas",
+      "Sallanan bloğu kuleye bırak"
+    ],
+    [
+      "Aşağı ok ya da Enter",
+      "Klavyeyle bloğu bırak"
+    ],
+    [
+      "Üstteki duraklat düğmesi",
+      "Oyunu duraklat (sekme değiştirirsen oyun kendiliğinden de durur)"
+    ],
+    [
+      "Yeniden diz düğmesi",
+      "Yeni bir kuleye başla"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Blok Kulesi nasıl oynanır?",
+      "p": [
+        "Dizmeye başla düğmesine bastığında kulenin üstünde bir blok sağa sola sallanmaya başlar. Bırakmak için herhangi bir yere dokun, tıkla ya da Space tuşuna bas. Bloğun herhangi bir kısmı kuleye denk gelirse blok kalır: kenardan taşan kısım kesilip düşer ve kulede yalnızca denk gelen kısım kalır.",
+        "Dizdiğin her blok bir puandır ve ekranın üstünde büyük rakamlarla gösterilir. Kuleyi tamamen ıskalarsan oyun biter: kaç blok dizdiğini, bunun hangi inşaatçı rütbesini kazandırdığını ve bu cihaza kaydedilen en iyi kuleni geçip geçmediğini görürsün."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kontroller"
+    },
+    {
+      "h": "Mükemmel inişler ve daralan kule",
+      "p": [
+        "Bir bloğu alttakinin neredeyse tam üstüne — birkaç piksel içinde — bırakırsan yerine oturur ve mükemmel iniş sayılır. Mükemmel iniş kuleyi tam genişlikte tutar; art arda mükemmel inişler altın renkli bir MÜKEMMEL rozetiyle gösterilen bir kombo oluşturur. Ne kadar çok mükemmel inişi zincirlersen kulen o kadar yükselebilir.",
+        "Mükemmel olmayan her iniş kuleyi kırpar: taşan kısım kesilir ve üstteki her blok daha dar olur. 240 piksel genişliğinde başlayan bir kule incecik bir şeride dönüşebilir; yani asıl oyun hızlı bırakmak değil, düz bırakmaktır. Blok saniyede yaklaşık 150 piksel hızla sallanmaya başlar ve dizdiğin her blokla biraz hızlanır, saniyede yaklaşık 380 piksele kadar."
+      ]
+    },
+    {
+      "h": "Kule rütbeleri",
+      "table": {
+        "head": [
+          "Rütbe",
+          "Dizilen blok"
+        ],
+        "rows": [
+          [
+            "🧱 İlk Tuğla",
+            "5'in altı"
+          ],
+          [
+            "🏗️ Çırak İnşaatçı",
+            "5–9"
+          ],
+          [
+            "🏢 Kule Ustası",
+            "10–19"
+          ],
+          [
+            "🌆 Silüet Yapıcı",
+            "20–29"
+          ],
+          [
+            "🏙️ Usta Dizici",
+            "30–39"
+          ],
+          [
+            "👑 Kule Şampiyonu",
+            "40 ve üzeri"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Listeleri alt üst eden küçük oyun",
+      "p": [
+        "Blok dizmek eski bir atari fikridir: Stacker gibi ödüllü makinelerde oyuncular kayan bir ışık sırasını alttaki sıranın tam üstünde durduracak şekilde zamanlar. Çoğu kişinin bildiği tek dokunuşlu sürüm ise Ketchapp'in 2016'da çıkardığı mobil oyun Stack'ten geldi. Oyun tek bir şey istiyordu — doğru anda dokun — ve yılın en çok indirilen oyunlarından biri oldu, onlarca sürümde kopyalandı.",
+        "Fikir işe yarıyor, çünkü geri bildirim anında geliyor: bir inişi yanlış zamanladığın an taşan kısmın kesildiğini, mükemmel bir inişin de altın bir parıltıyla yerine oturduğunu görüyorsun. Buradaki sürüm aynı fikir, tarayıcında ücretsiz; sen oynadıkça gökyüzüne tırmanan gökkuşağı renkli bir kuleyle."
+      ]
+    },
+    {
+      "h": "Daha yüksek kuleler için ipuçları",
+      "ol": [
+        "Kuleye değil, bloğa bak. Sallanan blok kenara ulaştığında değil, alttakiyle hizalandığında bırak.",
+        "Geç kalmaktansa bir tık erken bırak: blok salınımının ortasında en hızlıdır ve geç bir dokunuş, erken bir dokunuştan daha çok taşar.",
+        "Kırpılmış bir inişten sonra yavaşla. Dar bir kule hiçbir hatayı affetmez; bırakmadan önce bloğun ortaya geri gelmesini bekle.",
+        "Hızın değil, mükemmel inişlerin peşinden git. Mükemmel iniş kuleni geniş tutar ve geniş bir kule, aceleyle dizilmiş iki bloktan çok daha değerlidir.",
+        "Telefonda cihazı iki elinle tut ve başparmağınla dokun. Bütün oyun o dokunuştan ibaret, başparmağın ekranın hemen üstünde hazır beklesin."
+      ]
+    },
+    {
+      "h": "Daha fazla arcade oyunu",
+      "p": [
+        "Tek dokunuşla oynanan başka bir klasik için [[flying-bird]] oyununda minik bir kuşu boruların arasından geçir. Kule yapmak yerine tahta temizlemek istersen [[2048]] oyununda taşları kaydır ve 2048'in peşine düş. Hızlı, bir el daha dedirten tüm oyunları [[cat:arcade|arcade oyunları]] bölümünde bulabilirsin."
+      ]
+    },
+    {
+      "h": "Sorular",
+      "faq": [
+        [
+          "Bloğu nasıl bırakırım?",
+          "Oyunda herhangi bir yere dokun, tıkla ya da Space, aşağı ok veya Enter tuşuna bas. Her dokunuş sallanan bloğu bir kez bırakır."
+        ],
+        [
+          "Blok kenardan taşarsa ne olur?",
+          "Taşan kısım kesilip düşer. Kulede yalnızca denk gelen kısım kalır; yani ortadan kaçan her inişte kule daralır."
+        ],
+        [
+          "Mükemmel iniş nedir?",
+          "Alttaki bloğun neredeyse tam üstüne, birkaç piksel içinde yapılan iniş. Blok yerine oturur, kuleyi tam genişlikte tutar ve mükemmel kombonu büyütür."
+        ],
+        [
+          "Oynadıkça blok daha hızlı sallanıyor mu?",
+          "Evet. Saniyede yaklaşık 150 pikselle başlar ve dizdiğin her blokla biraz hızlanır, saniyede yaklaşık 380 piksele kadar."
+        ],
+        [
+          "En iyi kulem kaydediliyor mu?",
+          "Evet. En iyi kulen bu cihazdaki bu tarayıcıya kaydedilir; ekranın üstünde ve başlangıç kartında gösterilir."
+        ],
+        [
+          "Oyunu duraklatabilir miyim?",
+          "Evet. Üstteki duraklat düğmesini kullan; başka bir sekmeye ya da uygulamaya geçersen oyun kendiliğinden de durur, yani sen bakmazken blok asla düşmez."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "\"Blok Kulesi\": Türkçede yerleşik bir ad yok; Türkçe portallar (Playgama, Poki Türkiye) bu oyunları İngilizce \"Stack\"/\"Stack Tower\" adlarıyla gösteriyor, bu yüzden açıklayıcı Türkçe ad seçildi; \"kule yapma oyunu\" ve \"stack\" aka'da."
+}

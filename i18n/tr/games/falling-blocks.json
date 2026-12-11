@@ -1,0 +1,101 @@
+{
+  "title": "Düşen Bloklar",
+  "aka": ["tetris", "tetris oyna", "tetris oyunu", "ücretsiz tetris", "blok oyunu", "düşen blok oyunu", "blok düşürme oyunu", "klasik tetris", "blok dizme oyunu"],
+  "seoTitle": "Düşen Bloklar – Ücretsiz Online Blok Dizme Oyunu",
+  "description": "Düşen Bloklar'ı ücretsiz oyna: düşen parçaları kaydır ve döndür, satırları doldurup sil, dört satırlık Dörtlü'yü kovala. Her 10 satırda hızlanır.",
+  "tagline": "Düşen blokları diz, dolu satırları sil — dördü birden Dörtlü'dür.",
+  "time": "5 dk",
+  "lede": "Düşen blokların klasiği, şimdi tarayıcında. Yedi şekil — I, O, T, S, Z, J ve L — 10 kare genişliğindeki kuyunun tepesinden birer birer düşer. Her birini sağa sola kaydır, döndürüp yerine oturt ve bir satırı tamamen doldurarak sil. Boşluk bırakırsan yığın yükselir; tek bir I parçasıyla dört satırı birden silersen Dörtlü yaparsın. Birinci seviye bilerek yavaş başlar, sonra her 10 satırda bloklar daha hızlı düşer.",
+  "controls": [
+    ["Sol / sağ ok tuşu", "Düşen bloğu kaydır"],
+    ["Yukarı ok tuşu ya da X", "Bloğu döndür"],
+    ["Aşağı ok tuşu", "Yumuşak indirme (daha hızlı düşer, adım başına +1 puan)"],
+    ["Space", "Sert indirme — bloğu bir anda aşağı çak (adım başına +2 puan)"],
+    ["Tahtanın altındaki düğmeler", "Telefonda kaydır, döndür ve indir"],
+    ["Üstteki duraklat düğmesi", "Oyunu duraklat (sekme değiştirirsen oyun kendiliğinden de durur)"]
+  ],
+  "sections": [
+    {
+      "h": "Düşen Bloklar nasıl oynanır?",
+      "p": [
+        "Başlat düğmesine bas, ilk blok düşmeye başlasın. Ok tuşlarıyla — telefonda tahtanın altındaki büyük düğmelerle — bloğu sağa sola kaydır, döndür ve indir. Yere inen her blok düştüğü yerde kalır, o yüzden hep bir parça ileriyi düşün: sağdaki Sıradaki kutusu gelecek parçayı her zaman gösterir.",
+        "Bir satır tamamen dolunca puan getirerek silinir ve üstündeki her şey bir sıra aşağı kayar. Bir satır 100 puan, iki satır 300, üç satır 500 eder — dört satırı tek bir düz I parçasıyla birden silersen 800. Bu dört satırlık silme Dörtlü'dür ve tek satırın sekiz katı değerindedir; bu yüzden bir kenarda I parçası için tek sütunluk bir boşluk bırakmak kârlıdır.",
+        "Yığın tepeye ulaşıp yeni bloğun inecek yeri kalmadığında oyun biter. En yüksek skorun bu tarayıcıya kaydedilir; düşen her bloğun altındaki hayalet çizgi de tam olarak nereye ineceğini gösterir."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kontroller"
+    },
+    {
+      "h": "Puanlar ve seviyeler",
+      "p": [
+        "Puanlar satır silmekten gelir ve bir satırın değeri seviyenle birlikte artar: aşağıdaki tablo taban değerleri gösterir, bunlar bulunduğun seviyeyle çarpılır. Bloğu hızlı indirmek de kazandırır — Aşağı tuşuyla yumuşak indirmede adım başına bir puan, Space ile sert indirmede adım başına iki puan.",
+        "Birinci seviyede blok yaklaşık saniyede bir düşer. Sildiğin her 10 satırda seviye yükselir ve bloklar hızlanır — 5. seviyede kabaca iki kat, 10. seviyede yaklaşık üç kat hızlı düşerler. Son seviye yok: tek soru, ne kadar dayanabileceğin."
+      ],
+      "table": {
+        "head": ["Ne oldu?", "Puan"],
+        "rows": [
+          ["Bir satır silindi", "100 × seviye"],
+          ["Aynı anda iki satır", "300 × seviye"],
+          ["Aynı anda üç satır", "500 × seviye"],
+          ["Dört satır — Dörtlü", "800 × seviye"],
+          ["Yumuşak indirme, adım başına", "1"],
+          ["Sert indirme, adım başına", "2"]
+        ]
+      }
+    },
+    {
+      "h": "Blok rozetleri",
+      "table": {
+        "head": ["Rozet", "Puan"],
+        "rows": [
+          ["🧱 Blok Dizici", "500'ün altı"],
+          ["🎯 Satır Silici", "500–1.499"],
+          ["💥 Kombo Ustası", "1.500–2.999"],
+          ["🌈 Satır Ustası", "3.000–4.999"],
+          ["🏆 Blok Şampiyonu", "5.000–7.999"],
+          ["👑 Büyük Usta", "8.000 ve üzeri"]
+        ]
+      }
+    },
+    {
+      "h": "Atari salonundan tarayıcıya",
+      "p": [
+        "Tetris, 1985'te Moskova'daki Sovyet Bilimler Akademisi'nde araştırmacı olan Aleksey Pajitnov tarafından yaratıldı. Adı, Yunancada dört anlamına gelen “tetra” — çünkü her parça dört kareden oluşur — ile Pajitnov'un en sevdiği spor olan tenisi birleştirir. İlk sürüm bir Elektronika 60 bilgisayarında çalışıyordu ve parçalar metin karakterlerinden oluşuyordu.",
+        "Oyun 1989'da konsolla birlikte kutudan çıkan Nintendo Game Boy sürümüyle dünyayı dolaştı ve tüm zamanların en çok satan oyunlarından biri oldu — yalnızca o sürüm 100 milyondan fazla sattı. Düşen blokları ve dört satırlık Tetris peşinde koşmak o günden bu yana yüzlerce oyunda taklit edildi, ama asıl kural hiç değişmedi: satırı doldur, satırı sil, yığının tepeye ulaşmasına izin verme."
+      ]
+    },
+    {
+      "h": "Daha yükseğe dizmek için ipuçları",
+      "ol": [
+        "Bir kuyu bırak. Yığının bir kenarında tek bir sütunu boş tut ki düz I parçası her zaman Dörtlü için içeri düşebilsin — dört satır birden, sekiz tek satır değerindedir.",
+        "Sıradaki kutusunu izle. Bu parçadan sonra geleni sağda görürsün; ilkini yerleştirmeden önce iki parçanın da nereye gideceğini planla.",
+        "Düz oyna. Derin delikleri olmayan düz bir yüzey, inişli çıkışlı bir siluetten çok daha kolay doldurulur — başka blokların altına gömülen delikler ancak üstlerindeki satır silinince açılır.",
+        "Hayalet parçayı kullan. Düşen bloğun altındaki soluk çizgi tam olarak nereye ineceğini gösterir; zor bir inişi yapmadan önce kontrol edebilirsin.",
+        "Hızlı indir, daha hızlı karar ver. Yumuşak indirme adım başına bir, sert indirme iki puan kazandırır ama asıl kazanç zamandır: hızlı ve kararlı bir iniş, sonraki parça için daha çok düşünme süresi bırakır.",
+        "Telefonda düğmeyi basılı tutarak kaydır. Tahtada ilerlemek için ◀ ya da ▶ düğmesini basılı tut, her çeyrek tur için ⟳ düğmesine bir kez dokun."
+      ]
+    },
+    {
+      "h": "Daha fazla bulmaca oyunu",
+      "p": [
+        "Daha sakin bir bulmaca için [[2048]] oyununda taşları kaydırıp birleştir ya da [[block-puzzle]] oyununda parçaları tahtaya yerleştir. Dizmek yerine hafızanı sınamak istersen [[memory-match]] ile kartları çevir. Tüm zekâ oyunlarını [[cat:puzzle|bulmaca oyunları]] bölümünde bulabilirsin."
+      ]
+    },
+    {
+      "faq": [
+        ["Bloğu nasıl döndürürüm?", "Klavyede yukarı ok tuşuna ya da X'e bas, telefonda tahtanın altındaki ⟳ düğmesine dokun. Blok saat yönünde döner; bir duvara ya da başka bir bloğa sıkışıksa sığmak için bir kare yana kayar."],
+        ["Dörtlü nedir?", "Tek bir parçayla dört satırı birden silmek. Bunu yalnızca düz I parçası yapabilir, çünkü dört kare uzunluğunda ya da genişliğinde olan tek parça odur. Değeri 800 puan çarpı seviyendir; oyundaki en büyük tek seferlik puan budur."],
+        ["Bloklar ne kadar hızlı düşer?", "Birinci seviyede yaklaşık saniyede bir. Sildiğin her 10 satırda seviye yükselir ve hız artar; 5. seviyede bloklar başlangıca göre kabaca iki kat hızlı düşer."],
+        ["Hayalet parça nedir?", "Düşen bloğun altındaki soluk çizgi, bloğu şimdi indirirsen tam olarak nereye ineceğini gösterir. Bloğu kaydırıp döndürdükçe onu takip eder, yani sürpriz olmaz."],
+        ["Bir parçayı sonraya saklayabilir miyim?", "Bu sürümde hayır — saklama kutusu yok. Sıradaki kutusu gelecek parçayı gösterir; buradaki beceri bir parçayı saklamak değil, iki parça ilerisini planlamaktır."],
+        ["Yığın tepeye ulaşınca ne olur?", "Yeni bloğun inecek yeri kalmadığı anda oyun biter. Skorun, sildiğin satırlar ve seviyen sonuç kartında gösterilir; en yüksek skorun da bu tarayıcıya kaydedilir."],
+        ["En yüksek skorum kaydediliyor mu?", "Evet. En yüksek skorun bu cihazdaki bu tarayıcıya kaydedilir; ekranın üstünde ve başlangıç kartında gösterilir."],
+        ["Bu resmî Tetris mi?", "Hayır. Düşen Bloklar, bu site için yapılmış ve klasik bir türden esinlenmiş kendi oyunumuzdur. The Tetris Company ile bir bağlantısı yoktur ve onun tarafından onaylanmamıştır. Tetris, sahibinin ticari markasıdır."]
+      ],
+      "h": "Sorular"
+    }
+  ],
+  "nameNote": "“Düşen Bloklar”: Türkçede tür neredeyse yalnızca marka adı Tetris ile anılıyor ve yerel bir genel ad bulunamadı; bu yüzden İngilizce adın en açık Türkçe karşılığı seçildi (web araması kotası dolduğu için ayrıca doğrulanamadı). “tetris”, “blok oyunu” ve “blok düşürme oyunu” aka'da."
+}

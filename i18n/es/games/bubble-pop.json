@@ -10,7 +10,7 @@
     ["Arrastra sobre el tablero o mueve el mouse", "Apuntar el cañón"],
     ["Suelta el dedo, haz clic o pulsa Space", "Disparar una burbuja"],
     ["Flecha izquierda / derecha", "Apuntar el cañón también"],
-    ["Botón SHOOT abajo", "Disparar en el teléfono"],
+    ["Botón DISPARA abajo", "Disparar en el teléfono"],
     ["Botón de pausa arriba", "Pausar la partida (también se pausa sola si cambias de pestaña)"]
   ],
   "sections": [
@@ -67,7 +67,7 @@
         "Sigue la línea de puntos. Muestra el rebote y se detiene donde va a caer la burbuja, así que puedes comprobar un tiro difícil antes de lanzarlo.",
         "Administra tus colores. El cañón siempre carga un color que todavía está en el tablero, y la siguiente burbuja aparece junto al cañón: piensa dos tiros por delante, no uno.",
         "Elimina un color por completo cuando puedas. Con menos colores en el tablero, el cañón carga más a menudo los que necesitas.",
-        "En el teléfono, arrastra con un pulgar para apuntar y toca SHOOT con el otro. El cañón sigue a tu dedo, así que puedes seguir ajustando hasta el último momento."
+        "En el teléfono, arrastra con un pulgar para apuntar y toca DISPARA con el otro. El cañón sigue a tu dedo, así que puedes seguir ajustando hasta el último momento."
       ]
     },
     {

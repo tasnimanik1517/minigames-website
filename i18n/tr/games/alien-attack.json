@@ -1,0 +1,173 @@
+{
+  "title": "Uzaylı Saldırısı",
+  "aka": [
+    "uzaylı vurma oyunu",
+    "uzaylı oyunu",
+    "uzay savaşı oyunu",
+    "uzay oyunları",
+    "uzaylı istilası oyunu",
+    "space invaders",
+    "space invaders oyna",
+    "retro uzay oyunu",
+    "atari uzaylı oyunu"
+  ],
+  "seoTitle": "Uzaylı Saldırısı – Ücretsiz Retro Uzay Savaşı Oyunu",
+  "description": "Uzaylı Saldırısı'nı ücretsiz oyna: topunu oynat, inen uzaylıları vur, yere inmelerine izin verme. Üç can, bitmeyen dalgalar, bonus UFO. İndirme yok.",
+  "tagline": "Retro bir atari nişancı oyunu — uzaylılar inmeden hepsini vur.",
+  "time": "2 dk",
+  "lede": "1978'in atari salonu klasiği, şimdi tarayıcında. Sıra sıra pikselli istilacılar ekranın tepesinden aşağı yürüyor, her adımda yana kayıp biraz daha alçalıyor; onlarla Dünya arasında duran tek şey senin minik yeşil topun. Dalgayı temizlemek için hepsini vur — ama bir sonraki dalga daha hızlı geliyor ve ara sıra tepeden 100 puan değerinde kırmızı bir UFO geçiyor. Üç canın var, her atışın hesabını iyi yap.",
+  "controls": [
+    [
+      "← → ya da A / D, veya alanda sürükle",
+      "Topunu hareket ettir"
+    ],
+    [
+      "Space ya da ATEŞ düğmesi",
+      "Ateş et"
+    ],
+    [
+      "Üstteki duraklat düğmesi",
+      "Oyunu duraklat (sekme değiştirirsen oyun kendiliğinden de durur)"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Uzaylı Saldırısı nasıl oynanır?",
+      "p": [
+        "Savunmaya başla düğmesine bastığında istilacılar yürüyüşe geçer. Topunu ok tuşlarıyla ya da alanda sürükleyerek hareket ettir; ateş etmek için Space tuşuna bas — ya da ATEŞ düğmesine dokun. Mermilerin yukarı uçar ve her biri bir istilacıyı yok eder. İstilacılar hep birlikte yana adım atar, bir kenara ulaştıklarında bir sıra aşağı iner ve sana karşılık ateş eder.",
+        "Üç canın var. Topuna isabet eden bir uzaylı mermisi bir can götürür; herhangi bir istilacı yeşil zemin çizgisine ulaşırsa oyun anında biter. Dalgayı bitirmek için bütün istilacıları temizle: 100 puan bonus kazanırsın ve yerini daha hızlı bir dalga alır."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kontroller"
+    },
+    {
+      "h": "Puanlar",
+      "p": [
+        "Her istilacı aynı değerde değildir. En üstteki küçük mürekkep balığı en çok puanı getirir, ortadaki yengeçler 20, en alttaki büyük ahtapotlar ise 10 puan değerindedir. Ara sıra ekranın tepesinden geçen kırmızı UFO 100 puan eder — gördüğün an vur."
+      ],
+      "table": {
+        "head": [
+          "Hedef",
+          "Puan"
+        ],
+        "rows": [
+          [
+            "👾 Mürekkep balığı (en üst sıra)",
+            "30"
+          ],
+          [
+            "🦀 Yengeç (orta sıralar)",
+            "20"
+          ],
+          [
+            "🐙 Ahtapot (alt sıralar)",
+            "10"
+          ],
+          [
+            "🛸 Kırmızı UFO",
+            "100"
+          ],
+          [
+            "🏆 Dalga temizleme bonusu",
+            "100"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "İstilacı rütbeleri",
+      "table": {
+        "head": [
+          "Rütbe",
+          "Puan"
+        ],
+        "rows": [
+          [
+            "🚀 İlk Atış",
+            "100'ün altı"
+          ],
+          [
+            "👾 İstilacı Avcısı",
+            "100–299"
+          ],
+          [
+            "🛡️ Dünya'nın Koruyucusu",
+            "300–599"
+          ],
+          [
+            "🏆 Uzay Ası",
+            "600–999"
+          ],
+          [
+            "💎 Galaksi Bekçisi",
+            "1.000–1.499"
+          ],
+          [
+            "👑 Uzaylı Şampiyonu",
+            "1.500 ve üzeri"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Bir çılgınlığı başlatan oyun",
+      "p": [
+        "Space Invaders, Tomohiro Nishikado'nun tasarımıyla 1978'de Japonya'da Taito tarafından çıkarıldı. Grup hâlinde hareket eden düşmanlarla dolu sabit bir ekrana sahip ilk nişancı oyunlarından biriydi ve tam bir fenomene dönüştü: atari salonları oyunun makineleriyle doldu ve anlatılana göre oyuncular makinelere durmadan para attığı için Japonya'da 100 yenlik bozuk para sıkıntısı yaşandı.",
+        "Nishikado oyunu, bu kadar çok karakteri zar zor hareket ettirebilen bir donanım üzerinde yaptı ve meşhur hızlanma aslında bir kazaydı: sen istilacıları vurdukça işlemcinin çizmesi gereken karakter sayısı azalıyor, hayatta kalanlar da daha hızlı hareket ediyordu. Bu oyun da aynı davranışı koruyor — bir dalganın son birkaç istilacısı en hızlı ve en tehlikeli olanlardır."
+      ]
+    },
+    {
+      "h": "Dünya'yı savunmak için ipuçları",
+      "ol": [
+        "Önce alt sıraları vur. En alttaki istilacılar yere inmeye en yakın olanlardır ve bir sütunu temizlemek üstteki sıralara giden bir yol açar.",
+        "Bir sütunun değil, bir boşluğun altında dur. Uzaylı mermileri her sütundaki en alttaki istilacıdan gelir; en güvenli yer zaten temizlediğin bir sütunun altıdır.",
+        "Kenarları kullan. İstilacılar bir kenara ulaştığında bir sıra aşağı iner; bırak yürüsünler — her kenar dönüşü onları alçaltır ve dizilim daraldıkça atışların kolaylaşır.",
+        "UFO'yu gözden kaçırma. Tepeden hızla geçer ve 100 puan eder, yani üç mürekkep balığından fazla — ama onu kovalarken asla bir uzaylı mermisinin içine yürüme.",
+        "Rastgele değil, nişan alarak ateş et. Ekranda aynı anda en fazla üç merminin olabilir, gelişigüzel ateş etmek atış harcatır. Bir istilacı hizana gelene kadar bekle, sonra ateş et.",
+        "Telefonda bir başparmağınla sürükleyerek yönlendir, diğeriyle ATEŞ'e dokun. Top parmağını takip eder; ateş ederken hareket etmeye devam edebilirsin."
+      ]
+    },
+    {
+      "h": "Daha fazla arcade oyunu",
+      "p": [
+        "Hızlı, \"bir el daha\" dedirten başka bir klasik için [[brick-breaker]] oyununda tuğlaları kır ya da [[whack-a-mole]] oyununda köstebeklere vur. Ateş etmek yerine uçmak istersen [[flying-bird]] oyununda boruların arasından geç. Hızlı, bir el daha dedirten tüm oyunları [[cat:arcade|arcade oyunları]] bölümünde bulabilirsin."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Nasıl hareket edip ateş ederim?",
+          "Sol ve sağ ok tuşlarıyla ya da A ve D ile hareket et veya parmağını alanda sürükle. Ateş etmek için Space tuşuna bas — ya da sarı ATEŞ düğmesine dokun."
+        ],
+        [
+          "Kaç canım var?",
+          "Üç. Topuna isabet eden bir uzaylı mermisi bir can götürür; top kısa bir koruma süresiyle geri döner, böylece aynı anda iki kez vurulamazsın."
+        ],
+        [
+          "İstilacılar en alta ulaşırsa ne olur?",
+          "Hâlâ canın olsa bile oyun anında biter. Alttaki yeşil çizgi son savunma hattıdır."
+        ],
+        [
+          "İstilacılar neden hızlanıyor?",
+          "Hep öyleydiler. İstilacıları yok ettikçe hareket edecek daha az istilacı kalır, böylece hayatta kalanlar daha hızlı adım atar — ve her yeni dalga bir öncekinden daha hızlı başlar."
+        ],
+        [
+          "Kırmızı UFO kaç puan?",
+          "100 puan. Arada bir ekranın tepesinden hızla geçer. Temiz bir atış fırsatı bulduğunda vur."
+        ],
+        [
+          "En yüksek skorum kaydediliyor mu?",
+          "Evet. En yüksek skorun bu cihazdaki bu tarayıcıya kaydedilir; ekranın üstünde ve başlangıç kartında gösterilir."
+        ],
+        [
+          "Bu resmî Space Invaders mı?",
+          "Hayır. Uzaylı Saldırısı, bu site için yapılmış ve klasik bir türden esinlenmiş kendi oyunumuzdur. Taito ile bir bağlantısı yoktur ve onun tarafından onaylanmamıştır. Space Invaders, sahibinin ticari markasıdır."
+        ]
+      ],
+      "h": "Sorular"
+    }
+  ],
+  "nameNote": "\"Uzaylı Saldırısı\": Türkçede bu türün marka dışı yerleşik bir adı yok; Poki Türkiye bu oyunları \"Uzay Oyunları\" altında topluyor (poki.com/tr/uzay), açıklayıcı Türkçe ad seçildi, Space Invaders yalnızca aka'da."
+}

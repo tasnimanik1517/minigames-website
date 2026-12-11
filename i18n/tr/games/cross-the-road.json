@@ -1,0 +1,83 @@
+{
+  "title": "Karşıdan Karşıya Geç",
+  "aka": ["crossy road", "crossy road oyna", "tavuk yol geçme oyunu", "tavuk karşıdan karşıya geçme", "yolu geçme oyunu", "karşıdan karşıya geçme oyunu", "tavuk oyunu", "frogger", "kurbağa yol geçme oyunu"],
+  "seoTitle": "Karşıdan Karşıya Geç – Ücretsiz Tavuk Yol Geçme Oyunu",
+  "description": "Karşıdan Karşıya Geç'i ücretsiz oyna: tavuğu kalabalık yollardan ve nehirlerden geçir. Arabalardan kaç, kütüklere bin, altınları topla, en uzağa git.",
+  "tagline": "Bir tavuk. Bitmeyen trafik. Ne kadar uzağa zıplayabilirsin?",
+  "time": "2 dk",
+  "lede": "Bir tavuk, bitmeyen bir yol. Çimenlerin üzerinden ileri zıpla, yolda akan arabalardan kaç, sonra bir kütüğe binip nehri geç — ve bunu tekrar tekrar yap, ta ki trafik sonunda kazanana kadar. Sakin başlar: yavaş arabalar, geniş aralıklar. Ama ne kadar ilerlersen trafik o kadar hızlanır ve sıklaşır. En uzun mesafen kaydedilir, yani geçilecek bir sıra daha hep vardır.",
+  "controls": [
+    ["Ok tuşları ya da WASD", "Yukarı, aşağı, sola ya da sağa zıpla"],
+    ["Kaydır ya da tavuğun çevresine dokun", "Parmağının olduğu yöne zıpla"],
+    ["Üstteki duraklat düğmesi", "Geçişi duraklat (sekme değiştirirsen oyun kendiliğinden de durur)"],
+    ["Tekrar oyna düğmesi", "Yeni bir geçişe başla"]
+  ],
+  "sections": [
+    {
+      "h": "Karşıdan Karşıya Geç nasıl oynanır?",
+      "p": [
+        "Oyna'ya bas ve tavuğu ok tuşlarıyla, WASD ile, kaydırarak ya da tavuğun çevresine dokunarak ileri zıplat. Her zıplayış bir kare ilerletir: çimenin üzerinde, yolun karşısına ya da nehirdeki bir kütüğe. Skorun, ulaştığın en uzak sıra artı yol boyunca topladığın her altın için 5 puandır.",
+        "İlk üç sıra güvenli çimendir; böylece bir şey hareket etmeye başlamadan zıplamayı öğrenebilirsin. Ondan sonrası çimen, yol ve nehrin karışımıdır ve her oyunda yeniden üretilir; yani iki geçiş asla aynı olmaz."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kontroller"
+    },
+    {
+      "h": "Yollar, nehirler ve seni ne öldürür?",
+      "p": [
+        "Yolda arabalar ve kamyonlar tek yönde akar. Yanlış anda şeride adım atarsan ezilirsin — aralıkları izle, araçların arasından zıpla ve yolun ortasında asla oyalanma. Ne kadar uzağa gidersen trafik o kadar hızlanır, aralıklar da o kadar daralır.",
+        "Nehirde tehlike suyun kendisidir: kütük olmadan atlarsan dümdüz batarsın. Kütükler nehirde süzülür ve birinin üstünde durmak seni de beraberinde taşır; o yüzden hızla karşıya zıpla ve bir kütükle asla ekranın kenarından çıkma. Çimen sırasındaki bir ağaç zıplamanı engeller, etrafından dolaş.",
+        "Bazı çimen sıralarında altınlar durur. Toplamak için üzerine zıpla, 5 bonus puan kazan — ama yalnızca bu sapma seni bir kamyonun önüne atmıyorsa."
+      ]
+    },
+    {
+      "h": "Skor ve altınlar",
+      "table": {
+        "head": ["Ne yaparsın?", "Puan"],
+        "rows": [
+          ["Geçilen her sıra", "1"],
+          ["Toplanan her altın", "5"],
+          ["En uzun mesafen", "Bu cihaza kaydedilir"]
+        ]
+      }
+    },
+    {
+      "h": "Frogger'dan tavuğa",
+      "p": [
+        "Trafiğin arasından zıplamak, arcade oyunlarının en eski fikirlerinden biridir: Konami'nin 1981'de çıkardığı Frogger'da bir kurbağa yolları ve nehirleri tam olarak bu şekilde geçiyordu ve oyun, tüm zamanların en çok taklit edilen arcade oyunlarından biri oldu.",
+        "Avustralyalı stüdyo Hipster Whale'in 2014'te çıkardığı Crossy Road aynı fikri aldı, kurbağanın yerine tavuğu koydu, geçişi sonsuz yaptı ve toplanacak altınlar ekledi. Telefonlarda büyük bir hit oldu, 100 milyon indirmeyi aştı ve İngilizcedeki meşhur “Tavuk yolun karşısına neden geçti?” fıkrasını gerçekten oynanabilen bir oyuna dönüştürdü. Bu sürüm de aynı kuralı korur: her seferinde tek zıplayış ve asla durmayan trafik."
+      ]
+    },
+    {
+      "h": "Daha uzağa gitmek için ipuçları",
+      "ol": [
+        "Kısa atılımlarla zıpla, ilerideki yolu okumak için güvenli çimende dur. Trafiğe dalmak, ezilmenin en yaygın yoludur.",
+        "Zıplayışını, önündeki boşluğu kovalamak yerine bir arabanın hemen arkasına, onun bıraktığı boşluğa ineceğin şekilde zamanla.",
+        "Nehirlerde kütüğün ortasına yakın bir yere atla ve iki üç hızlı zıplayışla karşıya geç — üstünde durduğun sürece kütük seni hep yana taşır.",
+        "Trafik yavaşken, oyunun başında altınlar sapmaya değer. Sonraları 5 puan, riskli bir yan zıplayışa nadiren değer.",
+        "Telefonda dokunmak yerine kaydır: parmağın tam ortaya denk gelmese bile kaydırma her zaman istediğin yöne zıplatır."
+      ]
+    },
+    {
+      "h": "Daha fazla arcade oyunu",
+      "p": [
+        "Zıplamaktan çok yön vermeyi seviyorsan klasik [[snake]] ile yumurtaları ye ve uza. Zıplayış yerine atlayışlı başka bir sonsuz koşu için [[dino-runner]] oyununu dene. Hızlı, lunapark tadındaki tüm oyunları [[cat:arcade|arcade oyunları]] bölümünde bulabilirsin."
+      ]
+    },
+    {
+      "faq": [
+        ["Nehirde neden öldüm?", "Bir kütüğün üstünde durmuyorsan su ölümcüldür. Bir kütüğe atla, hızlı zıplayışlarla karşıya geç ve bir kütükle asla ekranın kenarından çıkma — kütük seni de beraberinde taşır."],
+        ["Arabalar hızlanıyor mu?", "Evet. Ne kadar ilerlersen trafiğin hızı ve yoğunluğu artar, araçlar arasındaki aralıklar daralır; yani hayatta kaldıkça geçiş zorlaşır."],
+        ["Altınlar ne işe yarar?", "Her altın skoruna eklenen 5 bonus puan değerindedir. Altınlar yalnızca çimen sıralarında çıkar ve birini toplamak trafiği hiçbir zaman değiştirmez."],
+        ["Geriye zıplayabilir miyim?", "Evet. Daha önce geçtiğin bir sıraya geri dönmek için aşağı zıpla — ilerideki yol kamyonlarla doluyken beklemek için güvenli bir yer gerektiğinde işe yarar."],
+        ["En yüksek skorum kaydediliyor mu?", "Evet. En yüksek skorun bu cihazdaki bu tarayıcıya kaydedilir; ekranın üstünde ve başlangıç kartında gösterilir."],
+        ["Oyunu duraklatabilir miyim?", "Evet. Üstteki duraklat düğmesini kullan; başka bir sekmeye ya da uygulamaya geçersen oyun kendiliğinden de durur."],
+        ["Bu resmî Crossy Road mu?", "Hayır. Karşıdan Karşıya Geç, bu site için yapılmış ve klasik bir türden esinlenmiş kendi oyunumuzdur. Hipster Whale ile bir bağlantısı yoktur ve onun tarafından onaylanmamıştır. Crossy Road, sahibinin ticari markasıdır."]
+      ],
+      "h": "Sorular"
+    }
+  ],
+  "nameNote": "“Karşıdan Karşıya Geç”: Türkçede yoldan geçmek için kullanılan gündelik ifade; tür için yerleşik bir yerel ad yok, Türk oyuncular marka adı Crossy Road'u ya da “tavuk yol geçme oyunu”nu arıyor, bunlar aka'da (web araması kotası dolduğu için ayrıca doğrulanamadı)."
+}

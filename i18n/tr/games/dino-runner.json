@@ -1,0 +1,178 @@
+{
+  "title": "Dinozor Oyunu",
+  "aka": [
+    "dinozor oyunu oyna",
+    "dino oyunu",
+    "koşan dinozor oyunu",
+    "internet yok dinozor oyunu",
+    "chrome dinozor oyunu",
+    "google dinozor oyunu",
+    "t-rex oyunu",
+    "dinozor koşu oyunu",
+    "zıplayan dinozor"
+  ],
+  "seoTitle": "Dinozor Oyunu – Klasik Dino Koşu Oyununu Ücretsiz Oyna",
+  "description": "Dinozor Oyunu'nu ücretsiz oyna: çölde koş, kaktüslerden atla, pterodaktillerin altından eğil. Gittikçe hızlanıyor — dinon ne kadar uzağa gidebilir?",
+  "tagline": "Kaktüslerden atla, kuşlardan eğil — dinon ne kadar uzağa koşabilir?",
+  "time": "2 dk",
+  "lede": "Sonsuz koşu oyunlarının klasiği, şimdi tarayıcında. Minik yeşil bir dinozor, hiç bitmeyen güneşli bir çölde koşuyor ve tek kontroller zıplamak ve eğilmek. Kaktüsler yolu kesiyor — üstlerinden atla. Pterodaktiller kafa hizasında süzülüyor — alçaktan uçanların altından eğilerek geç, yüksekten uçanların altından koşmaya devam et. Oyun yavaş bir tempoyla başlıyor ve her 100 puanda biraz daha hızlanıyor; yani koşu eninde sonunda bir tökezlemeyle biter. Tek soru, o ana kadar ne kadar yol alacağın.",
+  "controls": [
+    [
+      "Space, yukarı ok ya da oyun alanına dokun",
+      "Kaktüslerin üstünden atla"
+    ],
+    [
+      "Aşağı ok ya da S, veya EĞİL düğmesini basılı tut",
+      "Alçak uçan pterodaktillerin altından eğil"
+    ],
+    [
+      "ZIPLA düğmesi (sağ altta)",
+      "Telefonda zıpla"
+    ],
+    [
+      "EĞİL düğmesi (sol altta)",
+      "Telefonda eğil"
+    ],
+    [
+      "Üstteki duraklat düğmesi",
+      "Oyunu duraklat (sekme değiştirirsen oyun kendiliğinden de durur)"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Dinozor Oyunu nasıl oynanır?",
+      "p": [
+        "Koşmaya başla düğmesine bastığında dinozor kendi kendine koşmaya başlar — onu yönlendirmezsin, sadece zıplatır ve eğdirirsin. Atlamak için oyun alanına dokun, Space tuşuna bas ya da büyük ZIPLA düğmesine dokun. Bir zıplayış tek bir kaktüsü ya da bir kaktüs grubunu aşar; ama zıplayış ne kadar yüksekse havada o kadar uzun kalırsın. Tek bir kaktüs için geç ve alçak, geniş bir grup için erken zıpla.",
+        "Pterodaktiller iki farklı yükseklikte uçar. Alçak uçan kafa hizasından gelir: aşağı ok tuşunu ya da EĞİL düğmesini basılı tut, dinozor kuş geçene kadar yere yapışır. Yüksek uçan ise dinozorun başının üstünden geçer; altından koşmaya devam etmen yeterli. Skorun koştuğun mesafedir: metre başına bir puan ve her 100 puanda küçük bir kutlama."
+      ]
+    },
+    {
+      "h": "Kontroller",
+      "controls": true
+    },
+    {
+      "h": "Puanlar ve hız",
+      "p": [
+        "Koştuğun her metre bir puandır; yani 250 puan 250 metre demek. Altın da yok, güçlendirme de — tek ödül mesafe, tek düşman da hız. Dinozor yavaş bir tempoyla başlar ve skorun arttıkça hızlanır: 100 puanda başlangıçtakinden yaklaşık %20 daha hızlı koşar, 700 puana geldiğinde ise başlangıç hızının neredeyse iki buçuk katıyla tam gaz koşmaktadır.",
+        "Bir kaktüse ya da kuşa değdiğin anda oyun biter. İkinci şans da yok, kalkan da — ama en uzun mesafen bu tarayıcıya kaydedilir, yani her koşu onu geçmek için yeni bir fırsattır."
+      ],
+      "table": {
+        "head": [
+          "Skor",
+          "Hız"
+        ],
+        "rows": [
+          [
+            "0 puan",
+            "1,0× — yavaş tempo"
+          ],
+          [
+            "100 puan",
+            "Yaklaşık 1,2×"
+          ],
+          [
+            "300 puan",
+            "Yaklaşık 1,6×"
+          ],
+          [
+            "500 puan",
+            "Yaklaşık 2,1×"
+          ],
+          [
+            "700 puan ve üzeri",
+            "2,5× — tam gaz"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Dinozor rozetleri",
+      "table": {
+        "head": [
+          "Rozet",
+          "Puan"
+        ],
+        "rows": [
+          [
+            "🦕 Yumurtadan Yeni Çıkmış",
+            "100'ün altı"
+          ],
+          [
+            "🌵 Kaktüs Atlatıcı",
+            "100–299"
+          ],
+          [
+            "🏃 Hızlı Koşucu",
+            "300–599"
+          ],
+          [
+            "💨 Çöl Fırtınası",
+            "600–999"
+          ],
+          [
+            "🏆 Dinozor Şampiyonu",
+            "1.000–1.499"
+          ],
+          [
+            "👑 T-Rex Efsanesi",
+            "1.500 ve üzeri"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Tarayıcıdan çöle",
+      "p": [
+        "Koşan dinozor, Chrome'un çevrimdışı oyunu olarak doğdu: Google'ın tarayıcısında bağlantı kesildiğinde hata sayfasında minik, pikselli bir T-Rex beliriyor, Space tuşuna basınca da siyah beyaz bir çölde koşmaya başlıyordu. 2014'te eklendi ve Google 2018'de oyunun ayda 270 milyon kez oynandığını açıkladı — çoğunlukla da interneti az önce kesilmiş kişiler tarafından.",
+        "Fikir tuttu, çünkü kuralı tek cümleye sığıyor: kaktüslerden atla, kuşlardan eğil. Eğitim yok, öğrenilecek düğme yok, sayılacak can yok — sadece zamanlama. Bu sürüm aynı kuralı koruyor ve üstüne renk katıyor: güneşli bir çöl, yeşil kaktüsler, mor pterodaktiller ve pikselli orijinalinden biraz daha karakterli eğilen, zıplayan ve tökezleyen bir dinozor."
+      ]
+    },
+    {
+      "h": "Daha uzağa koşmak için ipuçları",
+      "ol": [
+        "Erken değil, geç zıpla. Çok uzaktan zıplarsan kaktüsün tam üstüne inersin — kaktüs yaklaşana kadar bekle, sonra dokun.",
+        "Alçak kuşlarda zıplama, eğil. Alçak bir pterodaktil kafa hizasında uçar: içine doğru zıplamak, koşunun bitmesinin en yaygın sebebidir.",
+        "Yüksek kuşların altından koş. Kuş dinozorun başının epey üstünden uçuyorsa koşmaya devam et — altında zıplamak, seni sadece bir sonraki kaktüsün üstüne indirme riski taşır.",
+        "Bir gruptan sonraki boşluğa dikkat et. Engeller grup hâlinde gelir ve ikinci kaktüs çoğu zaman ilkinden daha yakın olur — yere in ve hemen yeniden zıpla.",
+        "Telefonda iki başparmağını kullan. Sol başparmağın EĞİL'i basılı tutsun, sağ başparmağın ZIPLA'ya dokunsun — böylece bir kaktüsün hemen ardından gelen alçak kuş sana hiçbir şey kaybettirmez.",
+        "Hızlandıkça sakin kal. Oyun hızlanır ama zıplayışlar hep aynı yükseklikte kalır — 1,0×'te öğrendiğin zamanlama 2,0×'te de işe yarar, sadece daha erken gelir."
+      ]
+    },
+    {
+      "h": "Daha fazla arcade oyunu",
+      "p": [
+        "\"Bir el daha\" dedirten başka bir klasik için [[flying-bird]] oyununda boruların arasından uç ya da [[sky-jump]] oyununda platformlardan yukarı sek. Zamanlama yerine nişanını sınamak istersen [[bubble-pop]] oyununda balonları vur. Hızlı, bir el daha dedirten tüm oyunları [[cat:arcade|arcade oyunları]] bölümünde bulabilirsin."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Nasıl zıplarım?",
+          "Klavyede Space, yukarı ok ya da W tuşuna bas, oyun alanına dokun veya telefonda büyük yeşil ZIPLA düğmesine dokun. Dinozor yerde olduğu sürece zıplar — havadayken ikinci kez zıplayamazsın."
+        ],
+        [
+          "Kuşun altından nasıl eğilirim?",
+          "Klavyede aşağı ok ya da S tuşunu, telefonda ise EĞİL düğmesini basılı tut. Dinozor sen bırakana kadar yere yapışır. Eğilmek sadece alçak uçan pterodaktillere karşı işe yarar — yüksek uçanlar zaten dinozorun başının üstünden geçer."
+        ],
+        [
+          "Yüksek uçan kuşlar için zıplamak gerekir mi?",
+          "Hayır. Yüksek uçan pterodaktil dinozorun başının üstünden geçer; altından koşmaya devam et. Sadece alçak kuşlar için eğilmen, sadece kaktüsler için zıplaman gerekir."
+        ],
+        [
+          "Ne kadar hızlanıyor?",
+          "Dinozor yavaş bir tempoyla başlar ve skorun arttıkça hızlanır — 100 puanda yaklaşık %20 daha hızlı, 700 puandan sonra ise başlangıç hızının iki buçuk katına kadar. Zıplayışlar baştan sona aynı yükseklikte kalır."
+        ],
+        [
+          "Bir kaktüse çarparsam ne olur?",
+          "Koşu anında biter ve mesafen sonuç kartında gösterilir. En yüksek skorun bu tarayıcıya kaydedilir, yani bir sonraki koşuda onu geçmeyi deneyebilirsin."
+        ],
+        [
+          "En yüksek skorum kaydediliyor mu?",
+          "Evet. En yüksek skorun bu cihazdaki bu tarayıcıya kaydedilir; ekranın üstünde ve başlangıç kartında gösterilir."
+        ]
+      ],
+      "h": "Sorular"
+    }
+  ],
+  "nameNote": "\"Dinozor Oyunu\": Türkiye'de Chrome'un çevrimdışı oyunu \"dinozor oyunu\" diye aranıyor ve Poki Türkiye de bu oyunu \"Dinosaur Game\" sayfasında Türkçe olarak sunuyor (poki.com/tr/g/dinosaur-game); \"dino oyunu\" ve \"internet yok dinozor oyunu\" aka'da."
+}

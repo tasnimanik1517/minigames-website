@@ -1,0 +1,57 @@
+{
+  "title": "Taş Kağıt Makas",
+  "aka": ["taş kağıt makas oyunu", "taş kağıt makas oyna", "taş kâğıt makas", "taş makas kağıt", "bilgisayara karşı taş kağıt makas", "online taş kağıt makas", "iki kişilik taş kağıt makas", "janken", "rock paper scissors"],
+  "seoTitle": "Taş Kağıt Makas – Bilgisayara Karşı Online Oyna",
+  "description": "Taş Kağıt Makas'ı alışkanlıklarını öğrenen bilgisayara karşı ya da arkadaşınla online veya tek cihazda oyna. Ücretsiz, indirme yok.",
+  "tagline": "Öğrenen bir bilgisayarı alt edebilir misin?",
+  "time": "1–3 dk",
+  "lede": "Alışkanlıklarını öğrenebilen bir bilgisayara karşı Taş Kağıt Makas. Bitmeyen turlar ya da kaç el üzerinden bir maç oyna veya cihazı bir arkadaşına uzat.",
+  "controls": [
+    ["R, P ya da S", "Taş, Kağıt ya da Makas oyna"],
+    ["Tıkla ya da dokun", "Hamleni seç"]
+  ],
+  "sections": [
+    {
+      "h": "Kurallar",
+      "p": [
+        "Sen ve rakibin Taş, Kağıt ya da Makas'tan birini seçersiniz, sonra iki el birden açılır. Taş makası kırar, makas kağıdı keser, kağıt taşı sarar. İki taraf aynı hamleyi yaparsa berabere.",
+        "Bitmeyen turlar oyna ya da seçeneklerden 3 elden 2'si veya 5 elden 3'ü maçını seç. Bilgisayara karşı oynarken galibiyet serin ve en uzun serin kaydedilir."
+      ]
+    },
+    {
+      "h": "Kontroller",
+      "controls": true
+    },
+    {
+      "h": "Bilgisayar nasıl seçiyor?",
+      "dl": [
+        ["Kolay", "Tamamen rastgele seçer; her hamlenin şansı aynıdır."],
+        ["Normal", "Birkaç turdan sonra en çok kullandığın hamleyi fark eder ve çoğu zaman onu yenen hamleyi oynar."],
+        ["Zor", "Son bir ya da iki hamlenden sonra genellikle ne oynadığını aklında tutar ve karşılığını verir. Kendisi de tahmin edilebilir olmasın diye biraz rastgelelik katar."]
+      ],
+      "p": [
+        "Zor seviyeyi yenmek için kalıplardan kaçın. Kazandıktan sonra aynı hamleyi tekrarlamak ya da hep bir önceki hamleni yenecek hamleye geçmek, bilgisayarın en hızlı öğrendiği alışkanlıklardır."
+      ]
+    },
+    {
+      "h": "Arkadaşınla oynamak",
+      "p": [
+        "Online oynamak için Online oyna'ya dokun ve bağlantıyı arkadaşına gönder. İkiniz de bir hamle seçersiniz ve ikiniz de seçmeden hiçbiriniz diğerinin seçimini göremez. Sonra iki el birlikte açılır ve skor ikiniz için de tutulur.",
+        "Tek cihazda oynamak için seçeneklerden 2 Oyuncu'yu seç. 1. oyuncu bir hamleye dokunur ve hamle gizli kalır. Ardından 2. oyuncu seçer ve iki el birlikte açılır."
+      ]
+    },
+    {
+      "h": "Nereden geliyor?",
+      "p": [
+        "Bunun gibi el oyunları Doğu Asya'da yüzyıllardır oynanıyor. Dünyanın çoğunun bildiği sürüm, 20. yüzyılda janken adıyla bilindiği Japonya'dan yayıldı. Bugün her yerde hızlı kararları çözmek için kullanılıyor."
+      ]
+    },
+    {
+      "h": "Denenecek başka oyunlar",
+      "p": [
+        "Bilgisayarın aklını okumaktan hoşlanıyorsan sıradaki doğal adım bir el [[tic-tac-toe]]. Saf bir hız testi için [[reaction-time-test]] oyununda ne kadar hızlı tepki verdiğini gör. İki kişilik daha fazla oyun [[cat:two-player|2 kişilik oyunlar]] bölümünde."
+      ]
+    }
+  ],
+  "nameNote": "\"Taş Kağıt Makas\": Türkiye'de oyunun yerleşik adı (görevde verilen başlangıç noktası; arama kotası dolduğu için ayrıca aranmadı, ama Türkçede tartışmasız yaygın ad); \"taş kâğıt makas\" yazımı ve janken aka'da."
+}

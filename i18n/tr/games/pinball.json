@@ -1,0 +1,82 @@
+{
+  "title": "Pinball",
+  "aka": ["pinball oyunu", "pinball oyna", "pinball makinesi", "tilt oyunu", "tilt makinesi", "online pinball", "ücretsiz pinball oyunu", "atari pinball", "flipper oyunu"],
+  "seoTitle": "Pinball – Klasik Pinball Oyununu Ücretsiz Oyna",
+  "description": "Pinball'u ücretsiz oyna: paletleri çevir, topu tamponlardan sektir ve kaçırma. Üç top — üç tamponu da yak, 500 puanlık jackpotu kap.",
+  "tagline": "Üç top. İki palet. Topu kaçırma.",
+  "time": "2 dk",
+  "lede": "Atari salonlarının klasiği, ışıl ışıl tek bir masaya sığdı. Gümüş bir top tepeden düşüyor, üç parlak tampondan sekiyor, sapanları sallıyor ve iki paletinin arasındaki boşluğa doğru iniyor — onu oyunda tutmak senin işin. Her tampon 100 puan, her sapan 10 puan değerinde; aynı topla üç tamponu da yakarsan 500 puanlık jackpotu kazanırsın. Üç topun var ve masa geç kalan bir vuruşu asla affetmez.",
+  "controls": [
+    ["Sol ok ya da Z tuşu", "Sol paleti çevir"],
+    ["Sağ ok ya da / tuşu", "Sağ paleti çevir"],
+    ["Masanın sol ya da sağ yarısına dokun", "O taraftaki paleti çevir (yukarıda tutmak için basılı tut)"],
+    ["Space ya da dokunma", "Topu fırlat"],
+    ["Üstteki duraklat düğmesi", "Oyunu duraklat (sekme değiştirirsen oyun kendiliğinden de durur)"],
+    ["Yeniden oyna düğmesi", "Üç topla yeni bir oyuna başla"]
+  ],
+  "sections": [
+    {
+      "h": "Pinball nasıl oynanır?",
+      "p": [
+        "Oynamaya başla düğmesine bas, sonra topu fırlatmak için ekrana dokun ya da Space tuşuna bas. Top tamponların arasından yukarı fırlar ve paletlerine doğru geri iner. Onu masanın yukarısına geri göndermek için doğru anda paleti çevir: sol palet sol ok ya da Z tuşu, sağ palet sağ ok ya da / tuşudur; telefonda ise masanın sol ya da sağ yarısına dokunursun. Topu paletin üstünde tutmak için paleti yukarıda tut, top otursun, sonra vur.",
+        "Top, eğimli kılavuzları geçip iki paletin arasından düşerse kaybolur. Her oyunda üç topun var. Üçüncü top da düştüğünde oyun biter ve skorun kesinleşir. En yüksek skorunu geçersen yenisi bu cihaza kaydedilir."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kontroller"
+    },
+    {
+      "h": "Puanlama nasıl işler?",
+      "p": [
+        "Her tampon vuruşu 100 puan değerindedir ve bir tamponu vurduktan sonra o top boyunca yanık kalır. Aynı topla üç tamponu da yakarsan 500 puanlık jackpotu kazanırsın — sonra ışıklar sıfırlanır ve jackpotu yeniden kazanabilirsin. Her sapan vuruşu 10 puan getirir; bir geçiş şeridinden geçmek ise 50 puanlık bir yıldız yakar. Aynı topla iki yıldızı da yakarsan 250 puanlık şerit bonusu kazanırsın.",
+        "Süre de yok, seviye de: bir topu bitiren tek şey düşmesidir. Uzun bir ralli, şanslı bir sekmeden çok daha değerlidir, çünkü yukarı çıkarken yapılan her tampon vuruşu 100 puan daha demektir."
+      ],
+      "table": {
+        "head": ["Ne oluyor?", "Puan"],
+        "rows": [
+          ["Tampon vuruşu", "100"],
+          ["Aynı topla üç tampon da yandı", "500 jackpot"],
+          ["Sapan vuruşu", "10"],
+          ["Geçiş şeridi", "50"],
+          ["Aynı topla iki şerit de yandı", "250 bonus"]
+        ]
+      }
+    },
+    {
+      "h": "İlk pinball makinesinden atari salonlarına",
+      "p": [
+        "Pinball, oyuncuların çivilerle dolu eğimli bir tahtada top fırlattığı bir salon oyunu olan bagatelle'den doğdu. Jetonla çalışan ilk pinball makinesi Baffle Ball 1931'de çıktı; oyunu bugün tanımlayan paletler ise 1947'de Gottlieb'in Humpty Dumpty makinesiyle eklendi — ondan önce oyuncular topun düşüşünü sadece izleyebiliyordu.",
+        "1970'ler ve 1980'lerde pinball, elektronik skor tabelaları, yanıp sönen ışıkları ve ses efektleriyle her atari salonunun vazgeçilmeziydi; The Addams Family (1992) gibi makineler tüm zamanların en çok satan pinball makinesi oldu. Bu masa da işin özünü koruyor: iki palet, üç tampon ve her fırsatta düşmeye can atan bir top."
+      ]
+    },
+    {
+      "h": "Daha yüksek skor için ipuçları",
+      "ol": [
+        "Paleti erken değil, bir tık geç çevir. Palet kalktığında top palete yakın olmalı; böylece vuruş onu yana değil, yükseğe ve dümdüz gönderir.",
+        "Duvarlara değil, tamponlara nişan al. Masanın ortasından yukarı gönderilen top tamponların arasından geri düşer ve oradaki her vuruş 100 puandır.",
+        "Top yavaş yuvarlanırken onu paletin üstünde tut: paleti yukarıda tut, topun oturmasını bekle, nişan almaya hazır olduğunda vur.",
+        "Tampon ışıklarını izle. İki tanesi yanıyorsa jackpot bir iyi vuruş uzaktadır — sıradaki atışı sönük tampona yönelt.",
+        "Telefonda cihazı iki elinle tut ve başparmaklarınla dokun: sol başparmak sol palet, sağ başparmak sağ palet için."
+      ]
+    },
+    {
+      "h": "Daha fazla arcade oyunu",
+      "p": [
+        "Topu bir masada sektirmeyi seviyorsan [[brick-breaker]] oyununda raketi yönlendir ve tuğlaları kır. Bir uzaylı filosuna karşı reflekslerini daha hızlı sınamak için [[alien-attack]] oyununu dene. Hızlı, lunapark havasındaki tüm oyunları [[cat:arcade|arcade oyunları]] bölümünde bulabilirsin."
+      ]
+    },
+    {
+      "faq": [
+        ["Paletleri nasıl çeviririm?", "Sol ok ya da Z sol paleti, sağ ok ya da / sağ paleti çevirir. Telefonda masanın sol ya da sağ yarısına dokun. Paleti yukarıda tutmak için basılı tut."],
+        ["Kaç topum var?", "Her oyunda üç top. Bir top paletlerin arasından düştüğünde biter; üçüncü top düştüğünde oyun biter."],
+        ["Jackpotu nasıl kazanırım?", "Aynı topla üç tampona da vur. Vurduğun her tampon yanık kalır; üçüncüsünü yakmak 500 puan kazandırır ve ışıkları sıfırlar."],
+        ["Geçiş şeritleri nedir?", "Masanın solundaki ve sağındaki iki yıldızlı daire. Topu birinin içinden geçirince 50 puanla yanar; aynı topla ikisini de yakarsan 250 puan bonus alırsın."],
+        ["En yüksek skorum kaydediliyor mu?", "Evet. En yüksek skorun bu cihazdaki bu tarayıcıya kaydedilir; ekranın üstünde ve başlangıç kartında gösterilir."],
+        ["Oyunu duraklatabilir miyim?", "Evet. Üstteki duraklat düğmesini kullan; başka bir sekmeye ya da uygulamaya geçersen oyun kendiliğinden de durur, yani sen bakmazken top asla düşmez."]
+      ],
+      "h": "Sorular"
+    }
+  ],
+  "nameNote": "\"Pinball\": Türkçede de oyunun adı pinball (CrazyGames Türkçe, FRVR Türkçe sayfaları); eski adı \"tilt\" de kullanıldığı için (\"tilt oyunu\", androidout Türkçe) aka'ya eklendi."
+}

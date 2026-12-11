@@ -1,0 +1,73 @@
+{
+  "title": "XOX",
+  "aka": ["xox oyunu", "xox oyna", "tic tac toe", "tic tac toe oyna", "tiktaktoe", "x o oyunu", "xox online", "bilgisayara karşı xox", "iki kişilik xox", "xox 3x3"],
+  "seoTitle": "XOX – Tic Tac Toe'yu Bilgisayara ya da 2 Kişi Oyna",
+  "description": "XOX'u ücretsiz oyna: bilgisayara karşı (Kolay, Orta ya da yenilmez Zor) ya da bir arkadaşınla bağlantıyla online veya aynı cihazda. İndirme yok.",
+  "tagline": "Üçünü yan yana dizen kazanır. Zor modu yenebilir misin?",
+  "time": "1 dk",
+  "lede": "Üç zorluk seviyesi olan bilgisayara ya da aynı ekranda bir arkadaşına karşı XOX. Zor mod hiç kaybetmez, yani beraberlik bir zaferdir.",
+  "controls": [
+    ["Tıkla ya da dokun", "İşaretini koy"],
+    ["1'den 9'a", "Bir kareye koy (1 sol üst köşedir)"],
+    ["Ok tuşları, sonra Enter", "Kareler arasında gezin ve koy"]
+  ],
+  "sections": [
+    {
+      "h": "Kurallar",
+      "p": [
+        "Oyuncular sırayla kendi işaretlerini, X ya da O, 3×3'lük bir ızgaraya koyar. Yatay, dikey ya da çapraz üçlü sırayı ilk yapan kazanır. Dokuz karenin hepsi bir sıra oluşmadan dolarsa el berabere biter.",
+        "Bu sürümde sen bilgisayara karşı X'sin. İlk hamle her elde el değiştirir, yani bazen bilgisayar başlar."
+      ]
+    },
+    {
+      "h": "Kontroller",
+      "controls": true
+    },
+    {
+      "h": "Hiç kaybetmemenin yolu",
+      "p": [
+        "Kusursuz oynanan XOX her zaman berabere biter. Kusursuz oynamak için her hamlede bu listeyi yukarıdan aşağı izle ve uyan ilk maddeyi uygula:"
+      ],
+      "ol": [
+        "Kazan: iki işaretin yan yanaysa ve üçüncü kare boşsa onu al.",
+        "Engelle: rakibinin iki işareti yan yanaysa üçüncü kareyi al.",
+        "Çatal kur: aynı anda iki ayrı ikili sıra oluşturan bir hamle yap. Yalnızca biri engellenebilir.",
+        "Çatalı engelle: rakibin bir sonraki hamlede çatal kurabilecekse bunu engelle; tercihen kendin bir ikili yaparak onu karşılık vermeye zorla.",
+        "Merkezi al.",
+        "Rakibin bir köşedeyse karşı köşeyi al.",
+        "Boş bir köşeyi al.",
+        "Boş bir kenar karesini al."
+      ]
+    },
+    {
+      "h": "Zorluk seviyeleri",
+      "dl": [
+        ["Kolay", "Çoğunlukla rastgele. Bazen kazandıran hamleyi görür, seninkileri nadiren engeller. Öğrenmek ya da küçük oyuncular için ideal."],
+        ["Orta", "Gördüğünde kazanır ve sıralarını genellikle engeller, ama bir çatalla yakalanabilir."],
+        ["Zor", "Hamle yapmadan önce mümkün olan her oyuna bakar, bu yüzden hiç kaybetmez. Hedefin beraberlik."]
+      ]
+    },
+    {
+      "h": "Çok eski bir oyun",
+      "p": [
+        "Üçlü sıra oyunları uzun zamandır oynanıyor. Roma İmparatorluğu'nda insanlar terni lapilli adlı bir sürümünü oynardı; Britanya'da ise oyun hâlâ noughts and crosses (sıfırlar ve çarpılar) diye anılır.",
+        "1952'de Cambridge Üniversitesi'ndeki EDSAC bilgisayarında OXO adlı bir sürümü programlandı. Bu, ilk video oyunlarından biridir."
+      ]
+    },
+    {
+      "h": "Denenecek başka oyunlar",
+      "p": [
+        "Daha büyük bir tahtaya hazır mısın? [[tic-tac-toe-4x4-4-in-a-row]], aynı oyunu dörtlü sıranın kazandığı 4×4'lük bir ızgarada oynatır. Aynı ekranda bir arkadaşınla oynanacak başka bir oyun için [[rock-paper-scissors]] oyununu dene ya da [[memory-match]] ile sırayla oynayın. İki kişilik başka oyunlar [[cat:two-player|2 kişilik oyunlar]] bölümünde, başka düşünme oyunları da [[cat:strategy|strateji oyunları]] bölümünde."
+      ]
+    },
+    {
+      "h": "Sorular",
+      "faq": [
+        ["Bir arkadaşımla nasıl oynarım?", "İki şekilde. Online oynamak için tahtanın altındaki Online oyna'ya dokun ve bağlantıyı arkadaşına gönder: o açar açmaz oyun başlar ve birlikte el üstüne el oynayabilirsiniz. Tek cihazı paylaşmak için seçenekleri aç ve 2 Oyuncu'yu seç. Önce X, sonra O oynar."],
+        ["En iyi ilk hamle nedir?", "Merkez, ardından bir köşe. İkisi de sana üçlü sıra yapmanın en çok yolunu verir."],
+        ["Skorum kaydediliyor mu?", "Evet. Galibiyet, mağlubiyet ve beraberlikler cihazında her mod ve zorluk için ayrı ayrı sayılır."]
+      ]
+    }
+  ],
+  "nameNote": "“XOX”: Türkiye'de oyunun en yaygın adı; App Store'da “XOX Tic Tac Toe Oyunu” ve poyo.ai Türkçe sayfasında “Ücretsiz XOX oyunu” olarak geçiyor. Poki ve CrazyGames Türkçe İngilizce “Tic Tac Toe” adını kullandığı için o da aka'da ve seoTitle'da."
+}

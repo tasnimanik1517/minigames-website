@@ -8,14 +8,14 @@
   "lede": "El clásico de los recreativos de 1978, en tu navegador. Filas de invasores pixelados bajan marchando desde arriba de la pantalla, avanzando de lado y bajando un poco más con cada paso, y tu pequeño cañón verde es lo único que se interpone entre ellos y la Tierra. Derríbalos a todos para superar la oleada, pero la siguiente vuelve más rápida, y a veces un ovni rojo cruza la parte de arriba a toda velocidad y vale 100 puntos. Tienes tres vidas, así que haz que cada disparo cuente.",
   "controls": [
     ["← → o A / D, o arrastra sobre el tablero", "Mover el cañón"],
-    ["Space o el botón FIRE", "Disparar"],
+    ["Space o el botón FUEGO", "Disparar"],
     ["Botón de pausa arriba", "Pausar la partida (también se pausa sola si cambias de pestaña)"]
   ],
   "sections": [
     {
       "h": "Cómo jugar a Ataque alienígena",
       "p": [
-        "Pulsa el botón para empezar y los invasores inician su marcha. Mueve el cañón con las flechas o arrastrando sobre el tablero, y pulsa Space (o toca el botón FIRE) para disparar. Cada bala sube y destruye a un invasor. Los invasores avanzan de lado todos juntos, bajan una fila cada vez que llegan a un borde y te devuelven el fuego.",
+        "Pulsa el botón para empezar y los invasores inician su marcha. Mueve el cañón con las flechas o arrastrando sobre el tablero, y pulsa Space (o toca el botón FUEGO) para disparar. Cada bala sube y destruye a un invasor. Los invasores avanzan de lado todos juntos, bajan una fila cada vez que llegan a un borde y te devuelven el fuego.",
         "Tienes tres vidas. Una bala alienígena que alcanza tu cañón te cuesta una vida, y si algún invasor llega a la línea verde del suelo, la partida termina en el acto. Elimina a todos los invasores para superar la oleada: ganas un bono de 100 puntos y llega una oleada más rápida."
       ]
     },
@@ -65,7 +65,7 @@
         "Aprovecha los bordes. Los invasores bajan una fila al llegar a un borde, así que déjalos marchar: cada giro en el borde los acerca más, y tus disparos se vuelven más fáciles a medida que la formación se estrecha.",
         "Atento al ovni. Cruza la parte de arriba muy rápido y vale 100 puntos, más que tres calamares, pero nunca lo persigas tanto que acabes metiéndote en una bala alienígena.",
         "Apunta, no dispares a lo loco. Solo puedes tener tres balas tuyas en pantalla a la vez, así que disparar sin control desperdicia tiros. Espera a tener un invasor en línea y entonces dispara.",
-        "En el teléfono, arrastra con un pulgar para moverte y toca FIRE con el otro. El cañón sigue a tu dedo, así que puedes seguir moviéndote mientras disparas."
+        "En el teléfono, arrastra con un pulgar para moverte y toca FUEGO con el otro. El cañón sigue a tu dedo, así que puedes seguir moviéndote mientras disparas."
       ]
     },
     {
@@ -76,7 +76,7 @@
     },
     {
       "faq": [
-        ["¿Cómo me muevo y disparo?", "Muévete con las flechas izquierda y derecha o con A y D, o arrastra el dedo por el tablero. Pulsa Space (o toca el botón amarillo FIRE) para disparar."],
+        ["¿Cómo me muevo y disparo?", "Muévete con las flechas izquierda y derecha o con A y D, o arrastra el dedo por el tablero. Pulsa Space (o toca el botón amarillo FUEGO) para disparar."],
         ["¿Cuántas vidas tengo?", "Tres. Una bala alienígena que alcanza tu cañón te cuesta una vida, y el cañón vuelve con un breve momento de protección para que no te den dos veces seguidas."],
         ["¿Qué pasa si los invasores llegan abajo?", "La partida termina en el acto, aunque todavía te queden vidas. La línea verde de abajo es la última línea de defensa."],
         ["¿Por qué aceleran los invasores?", "Siempre lo hicieron. A medida que los destruyes, quedan menos por mover, así que los supervivientes avanzan más rápido, y cada oleada nueva empieza más rápida que la anterior."],

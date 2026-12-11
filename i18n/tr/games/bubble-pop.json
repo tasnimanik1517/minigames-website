@@ -1,0 +1,97 @@
+{
+  "title": "Balon Patlatma",
+  "aka": ["balon patlatma oyunu", "balon patlatma oyunları", "baloncuk patlatma", "baloncuk patlatma oyunu", "bubble shooter", "bubble shooter oyna", "renkli balon patlatma", "balon vurma oyunu", "3'lü balon eşleştirme"],
+  "seoTitle": "Balon Patlatma – Ücretsiz Balon Patlatma Oyunu Oyna",
+  "description": "Balon Patlatma'yı ücretsiz oyna: topu nişan al, aynı renkten üç veya daha fazla balonu eşleştirip patlat, tavan kırmızı çizgiye inmeden alanı temizle.",
+  "tagline": "Nişan al. Ateş et. Üç ve fazlasını patlat — tavan inmeden alanı temizle.",
+  "time": "2 dk",
+  "lede": "Herkesin bildiği klasik, şimdi tarayıcında. Ekranın tepesinde parlak, rengârenk balonlarla dolu bir alan asılı duruyor; en altta da dolu ve hazır bekleyen topun. Nişan al, ateş et, aynı renkten üç ya da daha fazla balonu yan yana getirip patlat — sonra boşta kalan balonların aşağı dökülüşünü izle ve bonus puanları topla. Bir sonraki seviyeye geçmek için alanı tamamen temizle, ama dikkat: hiçbir şey patlatmayan birkaç atışta bir tavan, kırmızı çizgiye bir sıra daha yaklaşır.",
+  "controls": [
+    ["Alanda sürükle ya da fareyi oynat", "Topu nişan al"],
+    ["Parmağını kaldır, tıkla ya da Space tuşuna bas", "Balon fırlat"],
+    ["Sol / sağ ok tuşları", "Klavyeyle nişan al"],
+    ["Alttaki ATEŞ düğmesi", "Telefonda ateş et"],
+    ["Üstteki duraklat düğmesi", "Oyunu duraklat (sekme değiştirirsen oyun kendiliğinden de durur)"]
+  ],
+  "sections": [
+    {
+      "h": "Balon Patlatma nasıl oynanır?",
+      "p": [
+        "Patlatmaya başla düğmesine bastığında beş sıra derinliğinde rengârenk bir balon alanı belirir. Topu nişan almak için parmağını ya da fareni alan üzerinde sürükle — noktalı çizgi, yan duvardan bir sekme dahil balonun nereye gideceğini gösterir — sonra bırakıp ateş et. Balonun, değdiği yere yapışır.",
+        "Aynı renkten üç veya daha fazla balonu bir araya getir; her biri 10 puan getirerek patlar. Üstüne tutunacak bir şey kalmayan balonlar da aşağı düşer ve onlar da tanesi 10 puan değerindedir. Seviyeyi bitirmek için alandaki bütün balonları temizle: bonus kazanırsın ve biraz daha derin, üçüncü seviyeden itibaren de beşinci bir renk içeren yeni bir alan gelir. Ama hiçbir şey patlatmayan her altı atışta tavanın tamamı bir sıra aşağı iner ve herhangi bir balon kırmızı çizgiyi geçerse oyun biter."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kontroller"
+    },
+    {
+      "h": "Puanlar ve seviyeler",
+      "p": [
+        "Patlattığın her balon 10 puan değerindedir; beş ve daha fazla balonluk bir grup ise üstüne 50 puan bonus kazandırır. Tutunduğu yer kalmadığı için düşen balonlar da tanesi 10 puan getirir; yani bütün bir kümeyi koparan iyi yerleştirilmiş bir atış, patlattığı üç balondan çok daha fazla puan kazandırabilir.",
+        "Bir seviyeyi temizlemek 150 puan artı seviye başına 50 puan kazandırır; yani birinci seviyenin bonusu 200 puandır. Birinci seviye beş sıra ve dört renkle başlar; üçüncü seviyede altıncı bir sıra ve beşinci renk olarak mor eklenir. Tavan, hiçbir şey patlatmayan her altı atışta bir iner; düzenli patlatmaya devam edersen alan yukarıda kalır."
+      ],
+      "table": {
+        "head": ["Ne oldu?", "Puan"],
+        "rows": [
+          ["Bir balon patladı", "10"],
+          ["Beş veya daha fazla balonluk grup", "50 bonus"],
+          ["Bir balon düştü", "10"],
+          ["Seviye temizleme bonusu", "150 + seviye başına 50"]
+        ]
+      }
+    },
+    {
+      "h": "Balon rozetleri",
+      "table": {
+        "head": ["Rozet", "Puan"],
+        "rows": [
+          ["🫧 İlk Patlama", "100'ün altı"],
+          ["🎯 Keskin Nişancı", "100–249"],
+          ["💥 Patlatma Ustası", "250–499"],
+          ["🌈 Balon Ustası", "500–899"],
+          ["🏆 Alan Temizleyici", "900–1.499"],
+          ["👑 Balon Şampiyonu", "1.500 ve üzeri"]
+        ]
+      }
+    },
+    {
+      "h": "Atari salonundan tarayıcıya",
+      "p": [
+        "Balon atma oyunları, Taito'nun 1994'te çıkardığı ve Japonya dışında Bust-A-Move adıyla bilinen Puzzle Bobble ile başladı. İki küçük balon ejderhası alana renkli balonlar fırlatıyor, üç aynı renk bir araya gelince balonlar patlıyordu — bu oyunun kuralı da tam olarak bu. Bubblun ve Bobblun adlı ejderhalar, düşmanları balonlara hapsedip patlattıkları 1986 yapımı Taito atari oyunu Bubble Bobble sayesinde zaten ünlüydü.",
+        "On yıl sonra fikir internete taşındı ve fareyle nişan alınan sade bir Bubble Shooter, 2000'lerin en çok oynanan gündelik oyunlarından biri oldu. Can yok, süre yok, sadece nişan al ve patlat — formül o günden beri pek değişmedi, çünkü değişmesine hiç gerek olmadı. Buradaki sürüm de klasik kuralları koruyor: başlangıçta dört renk, üçüncü seviyeden itibaren beşinci renk ve patlatmayı bıraktığında inen bir tavan."
+      ]
+    },
+    {
+      "h": "Daha çok balon patlatmak için ipuçları",
+      "ol": [
+        "Kümenin tepesini değil, altını hedefle. Bir gruptaki en alttaki balonları patlatmak, üstlerindeki her şeyi koparır; düşen balonlar da patlayanlar kadar puan getirir.",
+        "Duvarları kullan. Balon yan duvardan bir kez seker; açılı bir atışla, doğrudan vuramadığın bir sütunun arkasına saklanan renge ulaşabilirsin.",
+        "Noktalı çizgiyi takip et. Çizgi sekmeyi gösterir ve balonun ineceği yerde biter; böylece zor bir atışı yapmadan önce kontrol edebilirsin.",
+        "Renklerini idareli kullan. Top her zaman alanda hâlâ bulunan bir rengi yükler ve sıradaki balon topun yanında görünür — bir değil, iki atış ilerisini planla.",
+        "Fırsatın olduğunda bir rengi tamamen temizle. Alanda daha az renk kaldıkça top, ihtiyacın olan renkleri daha sık yükler.",
+        "Telefonda bir başparmağınla sürükleyerek nişan al, diğeriyle ATEŞ düğmesine dokun. Top parmağını takip eder, bu yüzden atışa kadar ayar yapmaya devam edebilirsin."
+      ]
+    },
+    {
+      "h": "Daha fazla arcade oyunu",
+      "p": [
+        "\"Bir el daha\" dedirten başka bir klasik için [[brick-breaker]] oyununda tuğlaları kır ya da [[fruit-slice]] oyununda meyveleri doğra. Nişan yerine hafızanı sınamak istersen [[simon-says]] oyununda deseni tekrarla. Hızlı, bir el daha dedirten tüm oyunları [[cat:arcade|arcade oyunları]] bölümünde bulabilirsin."
+      ]
+    },
+    {
+      "faq": [
+        ["Kaç balonu eşleştirmem gerekiyor?", "Birbirine değen, aynı renkten üç veya daha fazla balon. İki balon patlamaz — fırlattığın balon alana yapışıp kalır."],
+        ["Boşta kalan balonlara ne olur?", "Aşağı düşerler. Tavana bağlantısı kalmayan her balon, atışın sonuçlandığı anda alandan düşer ve tanesi 10 puan getirir."],
+        ["Tavan ne zaman iner?", "Hiçbir şey patlatmayan her altı atıştan sonra. Balon patlatan atışlar sayacı sıfırlar, yani düzenli patlatırsan alan yukarıda kalır. Geri sayım üstte \"İnişe kalan\" olarak gösterilir."],
+        ["Atışları duvarlardan sektirebilir miyim?", "Evet. Balon sol ve sağ duvardan bir kez seker ve noktalı nişan çizgisi bu sekmeyi gösterir; böylece başka balonların arkasına saklanan renklere ulaşabilirsin."],
+        ["Balonlar kırmızı çizgiyi geçerse ne olur?", "Oyun anında biter. Alttaki kırmızı kesikli çizgi son savunma hattıdır — ona değen herhangi bir balon, bitirmek üzere olduğun bir seviyede bile oyunu sona erdirir."],
+        ["Kaç renk var?", "Başta dört: kırmızı, mavi, yeşil ve sarı. Üçüncü seviyeden itibaren beşinci renk olarak mor eklenir ve alan bir sıra daha derin başlar."],
+        ["En yüksek skorum kaydediliyor mu?", "Evet. En yüksek skorun bu cihazdaki bu tarayıcıya kaydedilir; ekranın üstünde ve başlangıç kartında gösterilir."],
+        ["Bu resmî Bubble Shooter mı?", "Hayır. Balon Patlatma, bu site için yapılmış ve klasik bir türden esinlenmiş kendi oyunumuzdur. Hak sahipleriyle bir bağlantısı yoktur ve onlar tarafından onaylanmamıştır. Bubble Shooter, sahibinin ticari markasıdır."]
+      ],
+      "h": "Sorular"
+    }
+  ],
+  "nameNote": "\"Balon Patlatma\": Poki Türkiye bu türü \"Balon Patlatma Oyunları\" adıyla listeliyor (poki.com/tr/balon-patlatma); \"baloncuk patlatma\" ve marka adı Bubble Shooter aka'da."
+}
