@@ -1,11 +1,11 @@
 {
   "title": "2048",
-  "aka": ["juego 2048", "2048 online", "2048 gratis", "rompecabezas 2048", "juego de sumar números", "juego de unir números", "puzle de números deslizantes", "dos mil cuarenta y ocho"],
-  "seoTitle": "2048 – Juega al puzle de números online gratis",
+  "aka": ["juego 2048", "2048 online", "2048 gratis", "rompecabezas 2048", "juego de sumar números", "juego de unir números", "puzzle de números deslizantes", "dos mil cuarenta y ocho"],
+  "seoTitle": "2048 – Juega al puzzle de números online gratis",
   "description": "Juega gratis a 2048: desliza las joyas, une números iguales y forja el diamante 2048. Tableros de 3×3, 4×4 y 5×5, deshacer y partidas guardadas.",
   "tagline": "Desliza, une y forja la joya 2048.",
   "time": "5–20 min",
-  "lede": "El puzle de números deslizantes, rehecho con joyas. Cada unión convierte dos joyas iguales en otra más rara, hasta que forjas el diamante arcoíris del 2048. Elige un tablero de 3×3, 4×4 o 5×5, guárdate tres deshacer en la manga y vuelve a tu partida cuando quieras.",
+  "lede": "El puzzle de números deslizantes, rehecho con joyas. Cada unión convierte dos joyas iguales en otra más rara, hasta que forjas el diamante arcoíris del 2048. Elige un tablero de 3×3, 4×4 o 5×5, guárdate tres deshacer en la manga y vuelve a tu partida cuando quieras.",
   "controls": [
     ["Flechas o WASD", "Deslizar todas las joyas en esa dirección"],
     ["Desliza el dedo", "Deslizar en el teléfono o la tableta"],
@@ -85,7 +85,7 @@
     {
       "h": "Más juegos para probar",
       "p": [
-        "¿Te gusta unir cosas? Suelta frutas en un frasco y haz crecer una sandía en el [[fruit-merge]], o completa filas y columnas en [[block-puzzle]]. Para un puzle sin ninguna prisa, ordena bolas de colores en [[ball-sort]]. Tienes más retos para la cabeza en [[cat:puzzle|juegos de puzle]]."
+        "¿Te gusta unir cosas? Suelta frutas en un frasco y haz crecer una sandía en el [[fruit-merge]], o completa filas y columnas en [[block-puzzle]]. Para un puzzle sin ninguna prisa, ordena bolas de colores en [[ball-sort]]. Tienes más retos para la cabeza en [[cat:puzzle|juegos de puzzle]]."
       ]
     },
     {

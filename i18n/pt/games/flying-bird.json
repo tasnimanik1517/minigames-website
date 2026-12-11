@@ -10,13 +10,13 @@
     ["Toque, clique ou aperte Space", "Bater as asas do passarinho"],
     ["Seta para cima ou W", "Também bate as asas"],
     ["Botão de pausa, no alto", "Pausar o voo (ele também pausa sozinho se você trocar de aba)"],
-    ["Botão de voar de novo", "Começar um voo novo"]
+    ["Botão Voar de novo", "Começar um voo novo"]
   ],
   "sections": [
     {
       "h": "Como jogar Passarinho Voador",
       "p": [
-        "Toque em Começar e o passarinho já está no ar. Toque em qualquer lugar, clique ou aperte Space para ele bater as asas e subir um pouquinho; entre uma batida e outra a gravidade puxa ele para baixo. Guie o passarinho pelo vão de cada cano verde. Cada cano que você passa vale um ponto, mostrado em números grandes no alto da tela.",
+        "Toque em Começar a voar e o passarinho já está no ar. Toque em qualquer lugar, clique ou aperte Space para ele bater as asas e subir um pouquinho; entre uma batida e outra a gravidade puxa ele para baixo. Guie o passarinho pelo vão de cada cano verde. Cada cano que você passa vale um ponto, mostrado em números grandes no alto da tela.",
         "Encostou num cano ou no chão, o voo acaba. Você vê quantos canos passou, qual medalha isso vale e se bateu o seu melhor voo, que fica salvo neste aparelho."
       ]
     },
@@ -59,9 +59,9 @@
       ]
     },
     {
-      "h": "Mais jogos de fliperama",
+      "h": "Mais jogos de arcade",
       "p": [
-        "Para outro teste de reflexos, veja o quanto você é rápido quando o sinal aparece no [[reaction-time-test]]. Se prefere guiar em vez de voar, coma ovos e cresça no clássico [[snake]]. Todos os jogos rápidos com cara de parque de diversões estão em [[cat:arcade|jogos de fliperama]]."
+        "Para outro teste de reflexos, veja o quanto você é rápido quando o sinal aparece no [[reaction-time-test]]. Se prefere guiar em vez de voar, coma ovos e cresça no clássico [[snake]]. Todos os jogos rápidos com cara de parque de diversões estão em [[cat:arcade|jogos de arcade]]."
       ]
     },
     {

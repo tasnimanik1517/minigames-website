@@ -48,7 +48,7 @@
     {
       "h": "As quatro formas de vencer",
       "p": [
-        "Existem 69 linhas de quatro diferentes num tabuleiro de Quatro em Linha: 24 horizontais, 21 verticais e 24 diagonais. A maioria das vitórias é construída, não encontrada — você coloca três fichas com uma ponta aberta e obriga o adversário a escolher qual ameaça bloquear. A linha vertical é a mais simples: soltar quatro fichas na mesma coluna antes que o adversário perceba. A horizontal precisa de uma fileira aberta e de um espaço livre embaixo de cada ficha. As diagonais são as que pegam todo mundo de surpresa, porque a ficha da vitória muitas vezes cai duas colunas longe de onde a linha começou."
+        "Existem 69 linhas de quatro diferentes num tabuleiro de Quatro em Linha: 24 horizontais, 21 verticais e 24 diagonais. A maioria das vitórias é construída, não encontrada — você coloca três fichas com uma ponta aberta e obriga o adversário a escolher qual ameaça bloquear. A linha vertical é a mais simples: soltar quatro fichas na mesma coluna antes que o adversário perceba. A horizontal precisa de uma fileira aberta e de um espaço preenchido embaixo de cada ficha. As diagonais são as que pegam todo mundo de surpresa, porque a ficha da vitória muitas vezes cai duas colunas longe de onde a linha começou."
       ],
       "table": {
         "head": [

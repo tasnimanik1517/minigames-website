@@ -10,7 +10,7 @@
     ["Toca o haz clic en un botón", "Encenderlo y tocar su nota"],
     ["Teclas 1 a 4, o las flechas", "Verde, rojo, amarillo y azul, en ese orden"],
     ["Botón de pausa arriba", "Pausar la partida (también se pausa sola si cambias de pestaña)"],
-    ["Botón para volver a jugar", "Empezar una secuencia nueva desde la ronda uno"]
+    ["Botón Jugar otra vez", "Empezar una secuencia nueva desde la ronda uno"]
   ],
   "sections": [
     {

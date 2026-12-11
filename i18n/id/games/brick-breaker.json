@@ -1,0 +1,160 @@
+{
+  "title": "Pemecah Bata",
+  "aka": [
+    "game pecah bata",
+    "game pemecah bata",
+    "game pecah balok",
+    "brick breaker",
+    "game brick breaker",
+    "breakout",
+    "game breakout online",
+    "game bola dan papan pemukul"
+  ],
+  "seoTitle": "Pemecah Bata – Game Bola dan Papan Pantul Online Gratis",
+  "description": "Main Pemecah Bata gratis: gerakkan papan, pantulkan bola, hancurkan semua bata. Tiga nyawa, bola makin cepat tiap level. Sanggup habiskan semua?",
+  "tagline": "Gerakkan papan. Hancurkan semua bata. Jangan biarkan bola jatuh.",
+  "time": "1 menit",
+  "lede": "Klasik arcade aslinya, langsung di browsermu. Sebuah tembok bata warna-warni, satu bola yang memantul, dan papan pemantul di bagian bawah. Gerakkan papan untuk menjaga bola tetap dalam permainan, hancurkan semua bata untuk menyelesaikan level, dan lihat bola melesat makin cepat di setiap tembok yang kamu runtuhkan. Baris paling atas bernilai poin tertinggi karena paling sulit dijangkau — dan ujung-ujung papan adalah setirmu, yang melontarkan bola dengan sudut tajam untuk memburu pojok-pojok terjauh.",
+  "controls": [
+    [
+      "Gerakkan mouse atau geser jarimu",
+      "Menggerakkan papan"
+    ],
+    [
+      "Panah Kiri / Kanan atau A / D",
+      "Juga untuk menggerakkan papan"
+    ],
+    [
+      "Ketuk, klik, atau tekan Space",
+      "Meluncurkan bola"
+    ],
+    [
+      "Tombol jeda di bagian atas",
+      "Menjeda permainan (juga berhenti sendiri kalau kamu pindah tab)"
+    ],
+    [
+      "Tombol main lagi",
+      "Memulai permainan baru"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cara main Pemecah Bata",
+      "p": [
+        "Tekan tombol mulai dan bola diam di atas papan, menunggu. Ketuk di mana saja, klik, atau tekan Space untuk meluncurkannya. Bola terbang ke arah tembok bata, dan setiap bata yang tersentuh hancur dan memberimu poin. Gerakkan papan dengan mouse, jarimu, atau tombol panah untuk menangkap bola saat turun kembali.",
+        "Kalau bola lolos melewati papan, kamu kehilangan satu dari tiga nyawamu. Bersihkan semua bata dan tembok baru muncul untuk level berikutnya, dengan bola yang lebih cepat. Saat ketiga nyawa habis, kamu akan melihat skormu, berapa bata yang kamu hancurkan, dan peringkat pemecah yang kamu raih."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kontrol"
+    },
+    {
+      "h": "Poin, level, dan kecepatan",
+      "p": [
+        "Setiap baris bata punya nilai poin berbeda: baris teratas 50, lalu 40, 30, 20, dan baris terbawah 10. Satu tembok penuh berisi 40 bata bernilai 1.200 poin, jadi level yang bersih total memberi skor besar — tapi baris atas baru bisa runtuh setelah baris di bawahnya habis, dan bola harus menempuh jarak terjauh untuk mencapainya.",
+        "Bola mulai dengan kecepatan sekitar 265 piksel per detik dan bertambah 30 piksel per detik di setiap level yang kamu selesaikan, hingga sekitar 480 piksel per detik. Papan tidak pernah mengecil, jadi tantangannya murni kecepatan: di level lima, bola melintasi layar dalam waktu kurang dari dua detik."
+      ]
+    },
+    {
+      "h": "Peringkat pemecah",
+      "table": {
+        "head": [
+          "Peringkat",
+          "Poin"
+        ],
+        "rows": [
+          [
+            "🥚 Pantulan Pertama",
+            "Di bawah 100"
+          ],
+          [
+            "🧱 Pemecah Bata",
+            "100 sampai 299"
+          ],
+          [
+            "🔥 Spesialis Hancur",
+            "300 sampai 599"
+          ],
+          [
+            "🏆 Bintang Bata",
+            "600 sampai 999"
+          ],
+          [
+            "💎 Master Bata",
+            "1.000 sampai 1.499"
+          ],
+          [
+            "👑 Juara Bata",
+            "1.500 atau lebih"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Dari mesin Atari ke browsermu",
+      "p": [
+        "Breakout dirilis Atari pada 1976 sebagai lanjutan Pong. Nolan Bushnell dan Steve Bristow mencetuskan idenya — tembok bata sebagai pengganti pemain kedua — dan prototipenya dibuat oleh Steve Wozniak muda, dibantu Steve Jobs, dalam empat hari kerja nyaris tanpa henti. Kisah ini sangat terkenal.",
+        "Game itu menjadi salah satu mesin arcade paling ikonik di akhir 1970-an, dan idenya tidak pernah hilang: setiap game pemecah bata sesudahnya, dari game bawaan di komputer rumahan generasi awal sampai game papan pemantul di HP sekarang, adalah versi dari tembok yang sama. Versi di sini membawa ide yang sama, gratis di browsermu, dengan papan yang bercahaya dan bola yang meninggalkan jejak percikan."
+      ]
+    },
+    {
+      "h": "Tips menghancurkan lebih banyak bata",
+      "ol": [
+        "Tangkap bola dengan ujung papan, bukan bagian tengahnya. Pantulan miring bisa mencapai baris atas dan pojok-pojok jauh yang tak pernah tersentuh pantulan lurus.",
+        "Terus gerakkan papan, jangan diam saja. Gerakan kecil yang lebih awal membuatmu berada di bawah bola lebih cepat daripada satu koreksi besar di detik terakhir.",
+        "Sengaja bersihkan baris bawah lebih dulu: begitu ada celah, bola bisa menyelinap masuk dan menghantam baris atas yang bernilai tinggi dari atas.",
+        "Di HP, geser dengan jari satu tangan dan perhatikan bolanya, bukan papannya. Papan mengikuti jarimu, jadi matamu harus tertuju ke bola.",
+        "Biarkan bola bekerja sendiri di baris atas. Bola yang memantul di antara langit-langit dan baris teratas akan menghancurkan bata dengan sendirinya — tinggal bersiap saat ia turun kembali."
+      ]
+    },
+    {
+      "h": "Game arcade lainnya",
+      "p": [
+        "Mau klasik lain yang bikin ketagihan? Ketuk untuk mengepak melewati pipa di [[flying-bird]]. Kalau lebih suka membangun daripada menghancurkan, susun menara pelangi di [[stack]]. Semua game cepat yang bikin ingin main sekali lagi ada di [[cat:arcade|game arcade]]."
+      ]
+    },
+    {
+      "h": "Pertanyaan",
+      "faq": [
+        [
+          "Bagaimana cara menggerakkan papan?",
+          "Gerakkan mouse, geser jarimu di area permainan, atau pakai Panah Kiri dan Panah Kanan (atau A dan D). Di HP, geser jarimu di sepanjang bagian bawah layar."
+        ],
+        [
+          "Bagaimana cara meluncurkan bola?",
+          "Ketuk di mana saja di area permainan, klik, atau tekan Space saat bola masih di atas papan. Bola melesat dengan sudut acak, jadi bersiaplah menangkapnya."
+        ],
+        [
+          "Bagaimana cara mengatur arah bola?",
+          "Bola memantul dari papan dengan sudut yang bergantung pada titik jatuhnya: kena bagian tengah, bola naik lurus; kena dekat ujung, bola melesat dengan sudut tajam. Pakai ujung papan untuk menjangkau pojok-pojok tembok yang jauh."
+        ],
+        [
+          "Berapa poin setiap bata?",
+          "Baris teratas bernilai 50 poin, lalu 40, 30, 20, dan baris terbawah 10. Bata yang lebih tinggi bernilai lebih besar karena lebih sulit dijangkau."
+        ],
+        [
+          "Apa yang terjadi kalau semua bata sudah hancur?",
+          "Kamu naik ke level berikutnya: tembok baru muncul dan bola melesat sedikit lebih cepat. Kecepatannya terus naik di setiap level."
+        ],
+        [
+          "Berapa nyawa yang aku punya?",
+          "Tiga. Satu nyawa hilang setiap kali bola lolos melewati papan. Kalau ketiganya habis, permainan berakhir."
+        ],
+        [
+          "Apakah skor terbaikku disimpan?",
+          "Ya. Skor terbaikmu disimpan di browser ini pada perangkat ini, dan ditampilkan di bagian atas layar serta di kartu mulai."
+        ],
+        [
+          "Bisakah permainan dijeda?",
+          "Bisa. Pakai tombol jeda di bagian atas, dan permainan juga berhenti sendiri kalau kamu pindah ke tab atau aplikasi lain, jadi bola tidak akan jatuh saat kamu tidak melihat."
+        ],
+        [
+          "Apakah ini Breakout resmi?",
+          "Bukan. Pemecah Bata adalah game buatan kami sendiri untuk situs ini, terinspirasi dari genre klasik. Game ini tidak berafiliasi dengan maupun didukung oleh Atari. Breakout adalah merek dagang milik pemiliknya."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Pemecah Bata: padanan Indonesia dari \"brick breaker\"; portal Indonesia (Playgama, Poki Indonesia) umumnya memakai nama Inggris, jadi \"brick breaker\" dan \"game pecah bata\" masuk aka; Breakout adalah merek dagang."
+}

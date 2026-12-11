@@ -10,14 +10,14 @@
     ["Flecha izquierda / derecha o A / D", "Dirigir al saltarín en el aire"],
     ["Arrastra el dedo o el mouse", "Dirigirlo hacia tu dedo"],
     ["Botón de pausa arriba", "Pausar la subida (también se pausa sola si cambias de pestaña)"],
-    ["Botón para saltar de nuevo", "Empezar una subida nueva"]
+    ["Botón Saltar otra vez", "Empezar una subida nueva"]
   ],
   "sections": [
     {
       "h": "Cómo jugar a Salto al cielo",
       "p": [
         "Pulsa el botón para empezar y el saltarín se pone a rebotar en la plataforma más baja. Rebota solo: nunca tienes que pulsar nada para saltar. Dirígelo a izquierda y derecha con las flechas (o con A y D), o arrastra el dedo o el mouse por el juego y el saltarín irá hacia tu dedo. Cuando cae sobre una plataforma, vuelve a rebotar hacia arriba, así que tu trabajo es estar encima de la siguiente plataforma cuando baje.",
-        "La cámara te sigue hacia arriba y tu altura se cuenta en puntos: un punto por cada diez píxeles que subes. Si fallas una plataforma y caes por debajo del borde inferior de la pantalla, se acaba la subida. Tu mejor puntuación se guarda en este dispositivo, así que siempre hay un poco más de altura que superar."
+        "La cámara te sigue hacia arriba y tu altura se cuenta en puntos: un punto por cada diez píxeles que subes. Si fallas una plataforma y caes por debajo del borde inferior de la pantalla, se acaba la subida. Tu mejor puntuación se guarda en este dispositivo, así que siempre hay una puntuación más alta que superar."
       ]
     },
     { "controls": true, "h": "Controles" },

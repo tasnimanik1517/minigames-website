@@ -1,0 +1,140 @@
+{
+  "title": "Simon Says",
+  "aka": [
+    "game simon says",
+    "simon says online",
+    "game simon",
+    "game ingatan warna",
+    "game urutan warna",
+    "game mengingat pola",
+    "ikuti pola warna",
+    "simon berkata"
+  ],
+  "seoTitle": "Simon Says – Main Game Ingatan Klasik Online Gratis",
+  "description": "Main Simon Says gratis: lihat empat tombol warna menyala, lalu ulangi polanya. Tiap ronde bertambah satu langkah — sampai kapan kamu bisa mengikuti?",
+  "tagline": "Perhatikan polanya. Ulangi persis. Jangan sampai meleset.",
+  "time": "2 menit",
+  "lede": "Mainan meja klasik tahun 1978, kini di browsermu. Empat tombol besar warna-warni menyala membentuk pola, masing-masing dengan nadanya sendiri, dan tugasmu adalah mengulanginya dengan tepat. Ronde pertama cuma satu nyala. Setiap ronde menambah satu langkah lagi, dan polanya diputar sedikit lebih cepat seiring bertambah panjang. Salah tekan satu tombol saja dan polanya buyar — berapa ronde yang bisa kamu ulangi sebelum ingatanmu tergelincir?",
+  "controls": [
+    [
+      "Ketuk atau klik sebuah tombol warna",
+      "Menyalakannya dan membunyikan nadanya"
+    ],
+    [
+      "Tombol 1 sampai 4, atau tombol panah",
+      "Hijau, merah, kuning, dan biru secara berurutan"
+    ],
+    [
+      "Tombol jeda di bagian atas",
+      "Menjeda permainan (juga berhenti sendiri kalau kamu pindah tab)"
+    ],
+    [
+      "Tombol main lagi",
+      "Memulai pola baru dari ronde pertama"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cara main Simon Says",
+      "p": [
+        "Tekan tombol mulai dan tombol-tombol warna mulai menyala. Hijau, merah, kuning, dan biru menyala satu per satu, masing-masing dengan nadanya sendiri, membentuk pola yang harus kamu ingat. Setelah polanya selesai, pesan di layar berganti menjadi giliranmu: ketuk tombol-tombolnya dalam urutan yang persis sama.",
+        "Kalau benar, satu langkah baru ditambahkan di akhir pola, jadi ronde dua berisi dua nyala, ronde tiga berisi tiga, dan seterusnya. Kalau salah ketuk, permainan langsung berakhir di situ, dengan jumlah ronde yang berhasil kamu ulangi dan sebuah lencana untuk daya ingatmu. Rekor terbaikmu disimpan di perangkat ini."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kontrol"
+    },
+    {
+      "h": "Cara polanya bertambah",
+      "p": [
+        "Pola pertama hanya satu nyala, jadi semua orang pasti mulai dengan sukses. Setiap ronde menambah tepat satu langkah di akhir, artinya polanya tidak pernah mengejutkan: semuanya sudah pernah kamu ulangi, kecuali nyala yang paling baru.",
+        "Polanya juga diputar sedikit lebih cepat seiring bertambah panjang. Di awal, setiap nyala bertahan sedikit lebih dari setengah detik; di ronde-ronde akhir, tiap nyala mendekati sepertiga detik. Jeda antarnyala tetap sama, jadi iramanya stabil walaupun nadanya datang lebih cepat."
+      ]
+    },
+    {
+      "h": "Lencana Simon",
+      "table": {
+        "head": [
+          "Lencana",
+          "Ronde yang diulangi"
+        ],
+        "rows": [
+          [
+            "🌱 Langkah Pertama",
+            "Di bawah 3"
+          ],
+          [
+            "👀 Pengamat Pola",
+            "3 sampai 5"
+          ],
+          [
+            "🧠 Penjaga Ingatan",
+            "6 sampai 8"
+          ],
+          [
+            "🎵 Pelacak Nada",
+            "9 sampai 11"
+          ],
+          [
+            "⚡ Bintang Urutan",
+            "12 sampai 15"
+          ],
+          [
+            "👑 Juara Simon",
+            "16 atau lebih"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Mainan yang memulai semuanya",
+      "p": [
+        "Simon dirilis pada 1978 oleh Milton Bradley, dirancang oleh Ralph Baer — insinyur di balik konsol video game rumahan pertama — bersama Howard J. Morrison. Mainan meja itu punya empat tombol besar berwarna hijau, merah, kuning, dan biru, masing-masing memainkan nada berbeda, dan pemain diminta mengulangi urutan yang dimainkannya. Mainan itu langsung laris: produksi pertamanya habis terjual, dan sejak itu terus diproduksi dalam berbagai bentuk.",
+        "Empat nada di sini sama dengan yang dipakai versi aslinya: hijau memainkan nada tertinggi dan biru yang terendah. Para psikolog kemudian menemukan bahwa game ini adalah tes ingatan jangka pendek yang pas — kebanyakan orang bisa mengingat sekitar tujuh langkah dengan nyaman, dan di situlah polanya mulai terasa sulit. Mencapai sepuluh ronde berarti kamu mengingat lebih banyak daripada yang bisa diulangi kebanyakan orang setelah sekali dengar."
+      ]
+    },
+    {
+      "h": "Tips mengingat pola yang lebih panjang",
+      "ol": [
+        "Sebutkan warnanya saat menyala, keras-keras atau dalam hati: hijau, merah, kuning. Mendengar pola sebagai kata-kata memberi ingatanmu cara kedua untuk menyimpannya.",
+        "Lihat ke tengah papan, bukan ke tombol yang sedang menyala. Dari tengah kamu bisa melihat keempat tombol sekaligus, dan tidak akan kehilangan jejak karena mengejar cahaya.",
+        "Kelompokkan pola menjadi potongan berisi tiga atau empat, seperti saat mengingat nomor telepon. Pola dua belas langkah hanyalah tiga kelompok pendek.",
+        "Jangan terburu-buru saat giliranmu. Tombol-tombolnya menunggumu, jadi tarik napas, putar ulang polanya di kepala, baru ketuk.",
+        "Di HP, pegang perangkat dengan stabil dan ketuk pakai jari telunjuk. Tombol yang besar cukup memaafkan, tapi jempol yang menjangkau seberang papan tidak."
+      ]
+    },
+    {
+      "h": "Game ingatan lainnya",
+      "p": [
+        "Untuk uji ingatan lainnya, balik kartu di [[memory-match]] dan temukan semua pasangannya. Kalau lebih suka menguji refleks daripada ingatan, lihat seberapa cepat kamu bisa mengetuk di [[reaction-time-test]]. Semua game favorit lama ada di [[cat:classic|game klasik]]."
+      ]
+    },
+    {
+      "h": "Pertanyaan",
+      "faq": [
+        [
+          "Seberapa panjang pola pertama?",
+          "Satu nyala. Ronde satu hanya satu tombol, ronde dua menambah nyala kedua, dan setiap ronde sesudahnya menambah tepat satu langkah di akhir pola yang sudah kamu kenal."
+        ],
+        [
+          "Apakah polanya makin cepat?",
+          "Ya, sedikit. Di awal setiap nyala bertahan sedikit lebih dari setengah detik, dan di ronde-ronde akhir mendekati sepertiga detik. Jeda antarnyala tetap sama, jadi iramanya stabil."
+        ],
+        [
+          "Apa yang terjadi kalau aku salah ketuk?",
+          "Permainan langsung berakhir. Ronde yang sudah kamu ulangi tetap dihitung, dan kartu hasil menampilkan lencanamu serta skor terbaikmu sejauh ini."
+        ],
+        [
+          "Bisakah main pakai keyboard?",
+          "Bisa. Tombol 1 sampai 4 menyalakan hijau, merah, kuning, dan biru secara berurutan, dan tombol panah juga sama: atas untuk hijau, kanan untuk merah, bawah untuk kuning, dan kiri untuk biru."
+        ],
+        [
+          "Apakah skor terbaikku disimpan?",
+          "Ya. Jumlah ronde terbaikmu disimpan di browser ini pada perangkat ini, dan ditampilkan di bagian atas layar serta di kartu mulai."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Simon Says: nama ini sudah umum dipakai apa adanya di Indonesia (permainan kelas dan portal game Indonesia); padanan lokal seperti \"game urutan warna\" dimasukkan ke aka."
+}

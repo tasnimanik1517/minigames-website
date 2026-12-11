@@ -10,14 +10,14 @@
     ["Setas para a esquerda / direita ou A / D", "Guiar o saltador no ar"],
     ["Arraste o dedo ou o mouse", "O saltador vai na direção do seu dedo"],
     ["Botão de pausa, no alto", "Pausar a subida (ela também pausa sozinha se você trocar de aba)"],
-    ["Botão de pular de novo", "Começar uma subida nova"]
+    ["Botão Pular de novo", "Começar uma subida nova"]
   ],
   "sections": [
     {
       "h": "Como jogar Pulo nas Nuvens",
       "p": [
-        "Toque em Começar e o saltador começa a quicar na plataforma mais baixa. Ele pula sozinho — você nunca aperta nada para pular. Guie para a esquerda e para a direita com as setas (ou A e D), ou arraste o dedo ou o mouse pela tela, e o saltador vai na direção do seu dedo. Quando ele cai numa plataforma, quica de volta para cima, então o seu trabalho é estar em cima da próxima plataforma quando ele descer.",
-        "A câmera acompanha você para cima e a altura vira pontos: um ponto a cada dez pixels que você sobe. Se errar uma plataforma e cair abaixo do pé da tela, a subida acaba. O seu recorde fica salvo neste aparelho, então sempre tem mais um metrinho para bater."
+        "Toque em Começar a pular e o saltador começa a quicar na plataforma mais baixa. Ele pula sozinho — você nunca aperta nada para pular. Guie para a esquerda e para a direita com as setas (ou A e D), ou arraste o dedo ou o mouse pela tela, e o saltador vai na direção do seu dedo. Quando ele cai numa plataforma, quica de volta para cima, então o seu trabalho é estar em cima da próxima plataforma quando ele descer.",
+        "A câmera acompanha você para cima e a altura vira pontos: um ponto a cada dez pixels que você sobe. Se errar uma plataforma e cair abaixo do pé da tela, a subida acaba. O seu recorde fica salvo neste aparelho, então sempre tem uma pontuação mais alta para bater."
       ]
     },
     { "controls": true, "h": "Controles" },
@@ -69,9 +69,9 @@
       ]
     },
     {
-      "h": "Mais jogos de fliperama",
+      "h": "Mais jogos de arcade",
       "p": [
-        "Para outro clássico de só mais uma partida, toque para bater as asas entre os canos em [[flying-bird]]. Se prefere destruir em vez de subir, derrube a parede em [[brick-breaker]]. Todos os jogos rápidos de só mais uma partida estão em [[cat:arcade|jogos de fliperama]]."
+        "Para outro clássico de só mais uma partida, toque para bater as asas entre os canos em [[flying-bird]]. Se prefere destruir em vez de subir, derrube a parede em [[brick-breaker]]. Todos os jogos rápidos de só mais uma partida estão em [[cat:arcade|jogos de arcade]]."
       ]
     },
     {

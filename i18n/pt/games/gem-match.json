@@ -10,7 +10,7 @@
     ["Clique numa joia e depois numa vizinha", "Trocar as duas joias de lugar"],
     ["Arraste uma joia", "Trocá-la na direção em que você arrastar"],
     ["Setas", "Mover o cursor; Enter seleciona uma joia e depois uma seta faz a troca"],
-    ["Botão de dica", "Destaca uma troca que forma uma combinação"],
+    ["Botão Dica", "Destaca uma troca que forma uma combinação"],
     ["Botão de pausa, no alto", "Pausar o cronômetro de 60 segundos (ele também pausa sozinho se você trocar de aba)"]
   ],
   "sections": [

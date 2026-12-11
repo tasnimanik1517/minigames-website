@@ -1,0 +1,80 @@
+{
+  "title": "Ayam Menyeberang",
+  "aka": ["crossy road", "game ayam nyebrang", "ayam menyeberang jalan", "game ayam menyebrang jalan", "game nyebrang jalan", "cross the road", "game ayam lompat", "game menyeberang jalan"],
+  "seoTitle": "Ayam Menyeberang – Game Ayam Nyebrang Jalan Online Gratis",
+  "description": "Main Ayam Menyeberang gratis: bawa ayam melompati jalan ramai dan sungai. Hindari mobil, naiki kayu, ambil koin, dan lihat sejauh apa kamu bisa.",
+  "tagline": "Satu ayam. Lalu lintas tanpa henti. Seberapa jauh kamu bisa melompat?",
+  "time": "2 menit",
+  "lede": "Satu ayam, satu jalan tanpa ujung. Melompatlah maju melewati rumput, hindari mobil yang terus melintas di jalan, lalu naiki batang kayu untuk menyeberangi sungai — dan ulangi lagi, dan lagi, sampai akhirnya lalu lintas yang menang. Awalnya santai, mobilnya pelan dan celahnya lebar, tapi makin jauh kamu melompat, makin cepat dan ramai jalannya. Jarak terbaikmu disimpan, jadi selalu ada satu baris lagi untuk dikalahkan.",
+  "controls": [
+    ["Tombol panah atau WASD", "Melompat ke atas, bawah, kiri, atau kanan"],
+    ["Geser atau ketuk di sekitar ayam", "Melompat ke arah jarimu"],
+    ["Tombol jeda di bagian atas", "Menjeda penyeberangan (juga berhenti sendiri kalau kamu pindah tab)"],
+    ["Tombol main lagi", "Memulai penyeberangan baru"]
+  ],
+  "sections": [
+    {
+      "h": "Cara main Ayam Menyeberang",
+      "p": [
+        "Tekan Main dan lompatkan ayam ke depan dengan tombol panah, WASD, geseran, atau ketukan di sekitar ayam. Setiap lompatan bergerak satu kotak: melewati rumput, menyeberangi jalan, atau naik ke batang kayu di sungai. Skormu adalah baris terjauh yang kamu capai, ditambah 5 poin untuk setiap koin yang kamu ambil di jalan.",
+        "Tiga baris pertama adalah rumput yang aman, jadi kamu bisa belajar melompat sebelum ada yang bergerak. Setelah itu, dunianya campuran rumput, jalan, dan sungai yang dibuat baru di setiap permainan, jadi tidak ada dua penyeberangan yang sama."
+      ]
+    },
+    { "controls": true, "h": "Kontrol" },
+    {
+      "h": "Jalan, sungai, dan apa yang bikin kalah",
+      "p": [
+        "Di jalan, mobil dan truk melintas ke satu arah. Masuk ke lajur di saat yang salah dan kamu tergilas — jadi perhatikan celahnya, melompatlah di antara kendaraan, dan jangan berlama-lama di tengah jalan. Lalu lintas makin cepat dan celahnya makin sempit seiring makin jauhnya kamu berjalan.",
+        "Di sungai, airnya sendiri yang berbahaya: melompat ke air tanpa batang kayu dan kamu langsung tenggelam. Batang kayu hanyut di sepanjang sungai, dan berdiri di atasnya membuatmu ikut terbawa, jadi seberangi dengan cepat dan jangan sampai terbawa kayu keluar dari tepi layar. Pohon di baris rumput menghalangi lompatanmu, jadi lewati dari samping.",
+        "Koin tersebar di beberapa baris rumput. Lompat ke atasnya untuk mengambilnya dan dapat 5 poin bonus — tapi hanya kalau jalan memutarnya tidak membuatmu berdiri di depan truk."
+      ]
+    },
+    {
+      "h": "Skor dan koin",
+      "table": {
+        "head": ["Yang kamu lakukan", "Poin"],
+        "rows": [
+          ["Setiap baris yang dilewati", "1"],
+          ["Setiap koin yang diambil", "5"],
+          ["Jarak terbaikmu", "Disimpan di perangkat ini"]
+        ]
+      }
+    },
+    {
+      "h": "Dari Frogger ke si ayam",
+      "p": [
+        "Melompati lalu lintas adalah salah satu ide tertua di game arcade: Frogger, yang dirilis Konami pada 1981, menampilkan katak yang menyeberangi jalan dan sungai persis seperti ini, dan menjadi salah satu game arcade yang paling banyak ditiru.",
+        "Crossy Road, yang dirilis pada 2014 oleh studio Australia Hipster Whale, mengambil ide yang sama, mengganti katak dengan ayam, membuat penyeberangannya tanpa ujung, dan menambahkan koin untuk dikumpulkan. Game ini jadi hit di HP, diunduh lebih dari 100 juta kali, dan mengubah tebak-tebakan \"kenapa ayam menyeberang jalan?\" menjadi game yang benar-benar bisa dimainkan. Versi ini mempertahankan aturan yang sama: satu lompatan setiap kali, dan lalu lintasnya tak pernah berhenti."
+      ]
+    },
+    {
+      "h": "Tips menyeberang lebih jauh",
+      "ol": [
+        "Melompatlah sedikit-sedikit dan berhenti di rumput yang aman untuk membaca jalan di depan. Terburu-buru masuk ke lalu lintas adalah cara paling umum untuk tergilas.",
+        "Atur waktu lompatan supaya kamu mendarat tepat di belakang mobil, di celah yang ditinggalkannya, bukan mengejar celah di depannya.",
+        "Di sungai, lompat ke bagian tengah batang kayu dan seberangi dalam dua atau tiga lompatan cepat — kayu terus membawamu ke samping selama kamu berdiri di atasnya.",
+        "Koin layak dikejar di awal, saat lalu lintas masih pelan. Belakangan, 5 poin jarang sebanding dengan lompatan ke samping yang berisiko.",
+        "Di HP, geser daripada mengetuk: geseran selalu melompat ke arah yang kamu maksud, meskipun jarimu mendarat agak meleset dari tengah."
+      ]
+    },
+    {
+      "h": "Game arcade lainnya",
+      "p": [
+        "Kalau lebih suka mengarahkan daripada melompat, makan telur dan tumbuh makin panjang di [[snake]] klasik. Untuk lari tanpa ujung lainnya dengan loncatan alih-alih lompatan kotak, coba [[dino-runner]]. Semua game cepat bergaya pasar malam ada di [[cat:arcade|game arcade]]."
+      ]
+    },
+    {
+      "faq": [
+        ["Kenapa aku kalah di sungai?", "Airnya mematikan kecuali kamu berdiri di atas batang kayu. Lompat ke kayu, seberangi dengan lompatan cepat, dan jangan sampai terbawa kayu keluar dari tepi layar — kayu itu membawamu ikut serta."],
+        ["Apakah mobilnya makin cepat?", "Ya. Kecepatan dan kepadatan lalu lintas naik makin jauh kamu melompat, dan celah antarkendaraan menyempit, jadi penyeberangannya terus makin sulit selama kamu bertahan."],
+        ["Apa fungsi koin?", "Setiap koin bernilai 5 poin bonus yang ditambahkan ke skormu. Koin hanya muncul di baris rumput, dan mengambilnya tidak pernah mengubah lalu lintas."],
+        ["Bisakah aku melompat mundur?", "Bisa. Lompat ke bawah untuk kembali ke baris yang sudah kamu lewati — berguna saat jalan di depan penuh truk dan kamu butuh tempat aman untuk menunggu."],
+        ["Apakah skor terbaikku disimpan?", "Ya. Skor terbaikmu disimpan di browser ini pada perangkat ini, dan ditampilkan di bagian atas layar serta di kartu mulai."],
+        ["Bisakah permainan dijeda?", "Bisa. Pakai tombol jeda di bagian atas, dan permainan juga berhenti sendiri kalau kamu pindah ke tab atau aplikasi lain."],
+        ["Apakah ini Crossy Road resmi?", "Bukan. Ayam Menyeberang adalah game buatan kami sendiri untuk situs ini, terinspirasi dari genre klasik. Game ini tidak berafiliasi dengan maupun didukung oleh Hipster Whale. Crossy Road adalah merek dagang milik pemiliknya."]
+      ],
+      "h": "Pertanyaan"
+    }
+  ],
+  "nameNote": "Ayam Menyeberang: judul yang dipakai FRVR Indonesia untuk game sejenis (\"Ayam Menyeberang - Main Gratis Online\"); bentuk lisan \"nyebrang\" dan \"crossy road\" (merek dagang) masuk aka."
+}

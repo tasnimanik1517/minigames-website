@@ -1,0 +1,177 @@
+{
+  "title": "Game Dino",
+  "aka": [
+    "game dinosaurus",
+    "game dino chrome",
+    "game dinosaurus chrome",
+    "dino offline",
+    "game dino offline online",
+    "t rex game",
+    "game dino lari",
+    "dino runner"
+  ],
+  "seoTitle": "Game Dino – Main Game Dinosaurus Klasik Online",
+  "description": "Main Game Dino online gratis: lari melintasi gurun, lompati kaktus, merunduk dari pterodaktil. Mulai pelan lalu makin cepat — sejauh apa dinomu?",
+  "tagline": "Lompati kaktus, merunduk dari burung — sejauh apa dinomu bisa berlari?",
+  "time": "2 menit",
+  "lede": "Klasik pelari tanpa akhir, langsung di browsermu. Seekor dino hijau kecil berlari kencang melintasi gurun cerah yang tak pernah habis, dan kontrolnya cuma dua: lompat dan merunduk. Kaktus menghalangi jalan — lompati. Pterodaktil menukik setinggi kepala — merunduklah di bawah yang terbang rendah dan terus berlari di bawah yang terbang tinggi. Awalnya cuma jogging santai dan makin cepat setiap 100 poin, jadi lari ini pasti berakhir dengan tersandung. Pertanyaannya hanya seberapa jauh kamu bisa melaju sebelum itu terjadi.",
+  "controls": [
+    [
+      "Space, Panah Atas, atau ketuk area permainan",
+      "Melompati kaktus"
+    ],
+    [
+      "Panah Bawah atau S, atau tahan tombol MERUNDUK",
+      "Merunduk di bawah pterodaktil yang terbang rendah"
+    ],
+    [
+      "Tombol LOMPAT (kanan bawah)",
+      "Melompat di HP"
+    ],
+    [
+      "Tombol MERUNDUK (kiri bawah)",
+      "Merunduk di HP"
+    ],
+    [
+      "Tombol jeda di bagian atas",
+      "Menjeda permainan (juga berhenti sendiri kalau kamu pindah tab)"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cara main Game Dino",
+      "p": [
+        "Tekan tombol mulai dan dino langsung berlari sendiri — kamu tidak pernah mengarahkannya, kamu cuma melompat dan merunduk. Ketuk area permainan, tekan Space, atau tekan tombol besar LOMPAT untuk melompat. Satu lompatan cukup untuk melewati satu kaktus atau segerombol kaktus, tapi makin tinggi lompatannya, makin lama kamu di udara, jadi ketuk agak telat dan rendah untuk satu kaktus, dan lebih awal untuk gerombolan yang lebar.",
+        "Pterodaktil terbang di dua ketinggian. Yang rendah menukik setinggi kepala: tahan Panah Bawah atau tombol MERUNDUK dan dino akan merunduk rata sampai burungnya lewat. Yang tinggi terbang di atas kepala dino, jadi terus saja berlari di bawahnya. Skormu adalah jarak yang kamu tempuh, satu poin per meter, dengan bunyi meriah setiap 100 poin."
+      ]
+    },
+    {
+      "h": "Kontrol",
+      "controls": true
+    },
+    {
+      "h": "Poin dan kecepatan",
+      "p": [
+        "Setiap meter yang kamu tempuh bernilai satu poin, jadi skor 250 berarti 250 meter. Tidak ada koin atau power-up — satu-satunya hadiah adalah jarak, dan satu-satunya musuh adalah kecepatan. Dino mulai dengan jogging santai dan makin cepat seiring skormu: di 100 poin larinya sekitar 20% lebih cepat daripada di awal, dan di 700 poin ia sudah berlari sekencang-kencangnya, hampir dua setengah kali kecepatan awal.",
+        "Permainan langsung berakhir begitu kamu menyentuh kaktus atau burung. Tidak ada kesempatan kedua dan tidak ada perisai — tapi jarak terbaikmu disimpan di browser ini, jadi setiap lari adalah kesempatan untuk memecahkannya."
+      ],
+      "table": {
+        "head": [
+          "Skor",
+          "Kecepatan"
+        ],
+        "rows": [
+          [
+            "0 poin",
+            "1,0× — jogging santai"
+          ],
+          [
+            "100 poin",
+            "Sekitar 1,2×"
+          ],
+          [
+            "300 poin",
+            "Sekitar 1,6×"
+          ],
+          [
+            "500 poin",
+            "Sekitar 2,1×"
+          ],
+          [
+            "700 poin ke atas",
+            "2,5× — lari secepat-cepatnya"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Lencana dino",
+      "table": {
+        "head": [
+          "Lencana",
+          "Poin"
+        ],
+        "rows": [
+          [
+            "🦕 Baru Menetas",
+            "Di bawah 100"
+          ],
+          [
+            "🌵 Penghindar Kaktus",
+            "100 sampai 299"
+          ],
+          [
+            "🏃 Pelari Kilat",
+            "300 sampai 599"
+          ],
+          [
+            "💨 Penjelajah Gurun",
+            "600 sampai 999"
+          ],
+          [
+            "🏆 Juara Dino",
+            "1.000 sampai 1.499"
+          ],
+          [
+            "👑 Legenda T-Rex",
+            "1.500 atau lebih"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Dari browser ke gurun",
+      "p": [
+        "Dinosaurus yang berlari ini berawal dari game offline Chrome: saat browser Google kehilangan koneksi, seekor T-Rex piksel kecil muncul di halaman error, dan menekan Space membuatnya berlari melintasi gurun hitam-putih. Game itu ditambahkan pada 2014, dan pada 2018 Google menyebut game ini dimainkan 270 juta kali sebulan — kebanyakan oleh orang yang internetnya baru saja putus.",
+        "Idenya melekat karena aturannya muat dalam satu kalimat: lompati kaktus, merunduk dari burung. Tanpa tutorial, tanpa tombol yang harus dipelajari, tanpa nyawa yang harus dihitung — hanya soal timing. Versi ini mempertahankan aturan itu dan menambahkan warna: gurun yang cerah, kaktus hijau, pterodaktil ungu, dan dino yang merunduk, melompat, dan tersandung dengan sedikit lebih banyak kepribadian daripada versi pikselnya."
+      ]
+    },
+    {
+      "h": "Tips berlari lebih jauh",
+      "ol": [
+        "Lompat telat, jangan terlalu awal. Lompatan dari jarak terlalu jauh malah membuatmu mendarat di atas kaktus — tunggu sampai kaktusnya dekat, baru ketuk.",
+        "Merunduk, jangan melompat, saat ada burung rendah. Pterodaktil rendah terbang setinggi kepala: melompat ke arahnya adalah cara paling umum mengakhiri lari.",
+        "Berlarilah di bawah burung yang tinggi. Kalau burung terbang jauh di atas kepala dino, terus saja berlari — melompat di bawahnya cuma berisiko mendarat di kaktus berikutnya.",
+        "Perhatikan jarak setelah gerombolan. Rintangan datang berkelompok, dan kaktus kedua sering muncul lebih dekat daripada yang pertama — mendarat, lalu langsung lompat lagi.",
+        "Di HP, pakai dua jempol. Jempol kiri menahan MERUNDUK, jempol kanan mengetuk LOMPAT — dengan begitu burung rendah yang datang tepat setelah kaktus tidak akan merugikanmu.",
+        "Tetap tenang saat makin cepat. Permainannya makin kencang, tapi tinggi lompatan tetap sama — timing yang kamu pelajari di 1,0× masih berlaku di 2,0×, hanya datang lebih cepat."
+      ]
+    },
+    {
+      "h": "Game arcade lainnya",
+      "p": [
+        "Mau klasik lain yang bikin ketagihan? Kepakkan sayap melewati pipa di [[flying-bird]] atau memantul naik dari platform ke platform di [[sky-jump]]. Kalau lebih suka menguji bidikan daripada timing, tembak gelembung di [[bubble-pop]]. Semua game cepat yang bikin ingin main sekali lagi ada di [[cat:arcade|game arcade]]."
+      ]
+    },
+    {
+      "h": "Pertanyaan",
+      "faq": [
+        [
+          "Bagaimana cara melompat?",
+          "Tekan Space, Panah Atas, atau W di keyboard, ketuk area permainan, atau tekan tombol hijau besar LOMPAT di HP. Dino bisa melompat selama ia menapak di tanah — tidak ada lompatan ganda di udara."
+        ],
+        [
+          "Bagaimana cara merunduk di bawah burung?",
+          "Tahan Panah Bawah atau S di keyboard, atau tahan tombol MERUNDUK di HP. Dino merunduk rata sampai kamu melepasnya. Merunduk hanya berguna melawan pterodaktil yang terbang rendah — yang tinggi memang terbang di atas kepala dino."
+        ],
+        [
+          "Apakah burung yang tinggi harus dilompati?",
+          "Tidak. Pterodaktil yang tinggi terbang di atas kepala dino, jadi terus saja berlari di bawahnya. Hanya burung rendah yang perlu dihindari dengan merunduk, dan hanya kaktus yang perlu dilompati."
+        ],
+        [
+          "Seberapa cepat larinya nanti?",
+          "Dino mulai dengan jogging santai dan makin cepat seiring skormu — sekitar 20% lebih cepat di 100 poin, hingga dua setengah kali kecepatan awal setelah 700 poin. Tinggi lompatan tetap sama sepanjang permainan."
+        ],
+        [
+          "Apa yang terjadi kalau aku menabrak kaktus?",
+          "Lari langsung berakhir dan jarakmu ditampilkan di kartu hasil. Skor terbaikmu disimpan di browser ini, jadi kamu bisa mencoba memecahkannya di lari berikutnya."
+        ],
+        [
+          "Apakah skor terbaikku disimpan?",
+          "Ya. Skor terbaikmu disimpan di browser ini pada perangkat ini, dan ditampilkan di bagian atas layar serta di kartu mulai."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Game Dino: pemain Indonesia menyebut game dinosaurus Chrome ini \"game dino\" (ekstensi Chrome Web Store dan portal Indonesia); \"game dinosaurus\" dan \"dino chrome\" masuk aka."
+}

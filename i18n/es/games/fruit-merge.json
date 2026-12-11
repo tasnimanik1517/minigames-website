@@ -5,7 +5,7 @@
   "description": "Juega gratis al Juego de la sandía: suelta frutas en el frasco, junta dos iguales para crear una más grande y encadena fusiones hasta la sandía.",
   "tagline": "Suelta, choca, fusiona y haz crecer una sandía.",
   "time": "5–15 min",
-  "lede": "Un puzle jugoso y saltarín con física de verdad. Suelta frutas pequeñas en el frasco: cuando dos del mismo tipo se tocan, se aprietan y se convierten en la siguiente fruta más grande, y una fusión puede provocar la siguiente. Sube por la escalera desde un arándano diminuto hasta una sandía gigante antes de que el frasco se desborde.",
+  "lede": "Un puzzle jugoso y saltarín con física de verdad. Suelta frutas pequeñas en el frasco: cuando dos del mismo tipo se tocan, se aprietan y se convierten en la siguiente fruta más grande, y una fusión puede provocar la siguiente. Sube por la escalera desde un arándano diminuto hasta una sandía gigante antes de que el frasco se desborde.",
   "controls": [
     ["Mueve el mouse o el dedo", "Apuntar la fruta sobre el frasco"],
     ["Haz clic o levanta el dedo", "Soltar la fruta"],
@@ -73,7 +73,7 @@
     {
       "h": "Más juegos para probar",
       "p": [
-        "Si lo que más te gusta es fusionar, prueba [[2048]], donde las joyas iguales se unen en otras más grandes. Para un puzle sin física, completa líneas en [[block-puzzle]]. Tienes más juegos tranquilos en [[cat:casual|juegos casuales]]."
+        "Si lo que más te gusta es fusionar, prueba [[2048]], donde las joyas iguales se unen en otras más grandes. Para un puzzle sin física, completa líneas en [[block-puzzle]]. Tienes más juegos tranquilos en [[cat:casual|juegos casuales]]."
       ]
     },
     {

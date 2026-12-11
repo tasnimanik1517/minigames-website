@@ -5,7 +5,7 @@
   "description": "Combina joyas online gratis: intercambia joyas vecinas para juntar tres o más. 60 segundos de reloj; las reacciones en cadena multiplican los puntos.",
   "tagline": "Sesenta segundos. Seis joyas. ¿Cuántas podrás combinar?",
   "time": "1 min",
-  "lede": "Seis colores, seis formas, sesenta segundos. Intercambia dos joyas vecinas para alinear tres o más iguales y desaparecen: las de arriba caen y entran joyas nuevas, y si esas forman una combinación por su cuenta, los puntos se multiplican. Es la regla más sencilla de los juegos de puzle y la más difícil de soltar: un intercambio más, una cadena más, un récord más.",
+  "lede": "Seis colores, seis formas, sesenta segundos. Intercambia dos joyas vecinas para alinear tres o más iguales y desaparecen: las de arriba caen y entran joyas nuevas, y si esas forman una combinación por su cuenta, los puntos se multiplican. Es la regla más sencilla de los juegos de puzzle y la más difícil de soltar: un intercambio más, una cadena más, un récord más.",
   "controls": [
     ["Haz clic en una joya y luego en una vecina", "Intercambiar las dos joyas"],
     ["Arrastra una joya", "Intercambiarla en la dirección en que arrastras"],
@@ -41,7 +41,7 @@
     {
       "h": "De Bejeweled a Candy Crush",
       "p": [
-        "La idea de combinar tres es más antigua que el smartphone: Shariki, un juego para DOS de 1994, ya ponía a los jugadores a intercambiar gemas en una cuadrícula, pero fue Bejeweled, lanzado por PopCap Games en 2001, el que convirtió el intercambio de joyas en uno de los formatos de puzle más jugados del mundo. Su regla era exactamente esta: intercambia vecinas, junta tres y míralas desaparecer.",
+        "La idea de combinar tres es más antigua que el smartphone: Shariki, un juego para DOS de 1994, ya ponía a los jugadores a intercambiar gemas en una cuadrícula, pero fue Bejeweled, lanzado por PopCap Games en 2001, el que convirtió el intercambio de joyas en uno de los formatos de puzzle más jugados del mundo. Su regla era exactamente esta: intercambia vecinas, junta tres y míralas desaparecer.",
         "Candy Crush Saga, lanzado por King en 2012, llevó la misma idea a los teléfonos con un temporizador, un límite de movimientos y un mapa de cientos de niveles, y se convirtió en uno de los juegos para móvil más taquilleros de la historia. Esta versión conserva el espíritu original: un tablero, un minuto, y lo único que importa es la puntuación."
       ]
     },
@@ -56,9 +56,9 @@
       ]
     },
     {
-      "h": "Más juegos de puzle",
+      "h": "Más juegos de puzzle",
       "p": [
-        "Si prefieres deslizar fichas en lugar de intercambiar joyas, persigue la ficha 2048 en [[2048]]. Para un juego de parejas más tranquilo, sin reloj, da la vuelta a las cartas en [[memory-match]]. Todos los puzles están en [[cat:puzzle|juegos de puzle]]."
+        "Si prefieres deslizar fichas en lugar de intercambiar joyas, persigue la ficha 2048 en [[2048]]. Para un juego de parejas más tranquilo, sin reloj, da la vuelta a las cartas en [[memory-match]]. Todos los puzzles están en [[cat:puzzle|juegos de puzzle]]."
       ]
     },
     {

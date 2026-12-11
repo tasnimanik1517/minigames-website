@@ -10,7 +10,7 @@
     ["Toca, haz clic o pulsa Space", "Hacer que el pájaro aletee"],
     ["Flecha arriba o W", "Aletear también"],
     ["Botón de pausa arriba", "Pausar el vuelo (también se pausa solo si cambias de pestaña)"],
-    ["Botón para volver a volar", "Empezar un vuelo nuevo"]
+    ["Botón Volar otra vez", "Empezar un vuelo nuevo"]
   ],
   "sections": [
     {

@@ -17,7 +17,7 @@
     {
       "h": "Como jogar Atirador de Bolhas",
       "p": [
-        "Toque em Começar e aparece um tabuleiro de bolhas coloridas com cinco fileiras. Arraste o dedo ou o mouse pelo tabuleiro para mirar o canhão — uma linha pontilhada mostra para onde a bolha vai, incluindo uma tabelinha na parede lateral — e solte para atirar. A bolha gruda no tabuleiro onde parar.",
+        "Toque em Começar a estourar e aparece um tabuleiro de bolhas coloridas com cinco fileiras. Arraste o dedo ou o mouse pelo tabuleiro para mirar o canhão — uma linha pontilhada mostra para onde a bolha vai, incluindo uma tabelinha na parede lateral — e solte para atirar. A bolha gruda no tabuleiro onde parar.",
         "Junte três ou mais bolhas da mesma cor e elas estouram, valendo 10 pontos cada. As bolhas que ficam penduradas sem nada acima também caem, e cada uma vale outros 10 pontos. Limpe todas as bolhas do tabuleiro para fechar o nível: você ganha um bônus e aparece um tabuleiro novo, um pouco mais fundo e, a partir do nível três, com uma quinta cor. Mas a cada seis tiros sem estourar nada o teto inteiro desce uma fileira, e se alguma bolha passar da linha vermelha, é fim de jogo."
       ]
     },
@@ -71,9 +71,9 @@
       ]
     },
     {
-      "h": "Mais jogos de fliperama",
+      "h": "Mais jogos de arcade",
       "p": [
-        "Para outro clássico de só mais uma partida, destrua os tijolos em [[brick-breaker]] ou corte as frutas em [[fruit-slice]]. Se prefere testar a memória em vez da mira, repita a sequência em [[simon-says]]. Todos os jogos rápidos de só mais uma partida estão em [[cat:arcade|jogos de fliperama]]."
+        "Para outro clássico de só mais uma partida, destrua os tijolos em [[brick-breaker]] ou corte as frutas em [[fruit-slice]]. Se prefere testar a memória em vez da mira, repita a sequência em [[simon-says]]. Todos os jogos rápidos de só mais uma partida estão em [[cat:arcade|jogos de arcade]]."
       ]
     },
     {

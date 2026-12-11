@@ -11,7 +11,7 @@
     ["Flecha izquierda / derecha o A / D", "Mover la paleta también"],
     ["Toca, haz clic o pulsa Space", "Lanzar la bola"],
     ["Botón de pausa arriba", "Pausar la partida (también se pausa sola si cambias de pestaña)"],
-    ["Botón para volver a jugar", "Empezar una partida nueva"]
+    ["Botón Romper otra vez", "Empezar una partida nueva"]
   ],
   "sections": [
     {
@@ -69,6 +69,14 @@
     {
       "h": "Preguntas frecuentes",
       "faq": [
+        ["¿Cómo muevo la paleta?", "Mueve el mouse, arrastra el dedo por el juego o usa la flecha izquierda y la flecha derecha (o A y D). En el teléfono, arrastra el dedo por la parte de abajo de la pantalla."],
+        ["¿Cómo lanzo la bola?", "Toca en cualquier parte del juego, haz clic o pulsa Space cuando la bola esté sobre la paleta. La bola sale disparada en un ángulo aleatorio, así que prepárate para atraparla."],
+        ["¿Cómo controlo hacia dónde va la bola?", "La bola rebota en la paleta con un ángulo que depende de dónde cae: si la golpeas con el centro, sube recta; si la golpeas cerca de un extremo, sale con un ángulo muy cerrado. Usa los extremos para llegar a las esquinas más lejanas del muro."],
+        ["¿Cuántos puntos vale cada ladrillo?", "La fila de arriba vale 50 puntos, luego 40, 30, 20, y la fila de abajo 10. Los ladrillos más altos valen más porque cuesta más llegar a ellos."],
+        ["¿Qué pasa cuando rompo todos los ladrillos?", "Pasas al siguiente nivel: aparece un muro nuevo y la bola vuela un poco más rápido. La velocidad sigue subiendo con cada nivel."],
+        ["¿Cuántas vidas tengo?", "Tres. Pierdes una cada vez que la bola se te escapa por debajo de la paleta. Si pierdes las tres, se acaba la partida."],
+        ["¿Se guarda mi mejor puntuación?", "Sí. Tu mejor puntuación se guarda en este navegador, en este dispositivo, y aparece en la parte de arriba de la pantalla y en la tarjeta de inicio."],
+        ["¿Puedo pausar la partida?", "Sí. Usa el botón de pausa de arriba; además, el juego se pausa solo si cambias a otra pestaña o aplicación, así que la bola nunca cae mientras no estás mirando."],
         ["¿Es este el Breakout oficial?", "No. Rompeladrillos es un juego propio, creado para este sitio e inspirado en un género clásico. No está afiliado a Atari ni cuenta con su respaldo. Breakout es una marca registrada de su propietario."]
       ]
     }

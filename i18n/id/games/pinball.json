@@ -1,0 +1,145 @@
+{
+  "title": "Pinball",
+  "aka": [
+    "game pinball",
+    "pinball online",
+    "main pinball",
+    "mesin pinball",
+    "game pinball gratis",
+    "pinball arcade",
+    "game pinbal",
+    "game bola pantul flipper"
+  ],
+  "seoTitle": "Pinball – Main Pinball Arcade Klasik Online Gratis",
+  "description": "Main Pinball online gratis: ayunkan flipper, pantulkan bola ke bumper, jangan biarkan bola lolos. Tiga bola — nyalakan tiga bumper untuk jackpot 500.",
+  "tagline": "Tiga bola. Dua flipper. Jangan biarkan bola lolos.",
+  "time": "2 menit",
+  "lede": "Klasik arcade, diringkas ke satu meja yang menyala. Sebuah bola perak jatuh dari atas, memantul dari tiga bumper terang, menghantam slingshot, lalu meluncur ke celah di antara dua flipper-mu — dan tugasmu menjaganya tetap hidup. Setiap bumper bernilai 100 poin, setiap slingshot 10, dan kalau kamu menyalakan ketiga bumper dengan bola yang sama, kamu memenangkan jackpot 500 poin. Kamu punya tiga bola, dan meja ini tak pernah memaafkan flipper yang telat.",
+  "controls": [
+    [
+      "Panah Kiri atau tombol Z",
+      "Menggerakkan flipper kiri"
+    ],
+    [
+      "Panah Kanan atau tombol /",
+      "Menggerakkan flipper kanan"
+    ],
+    [
+      "Ketuk separuh kiri atau kanan meja",
+      "Menggerakkan flipper di sisi itu (tahan agar tetap terangkat)"
+    ],
+    [
+      "Space atau ketuk",
+      "Meluncurkan bola"
+    ],
+    [
+      "Tombol jeda di bagian atas",
+      "Menjeda permainan (juga berhenti sendiri kalau kamu pindah tab)"
+    ],
+    [
+      "Tombol main lagi",
+      "Memulai permainan baru dengan tiga bola"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cara main Pinball",
+      "p": [
+        "Tekan tombol mulai, lalu ketuk atau tekan Space untuk meluncurkan bola. Bola melesat ke atas melewati bumper dan turun kembali ke arah flipper-mu. Ayunkan flipper di saat yang tepat untuk mengirimnya lagi ke atas meja: flipper kiri pakai Panah Kiri atau tombol Z, flipper kanan pakai Panah Kanan atau tombol /, dan di HP kamu mengetuk separuh kiri atau kanan meja. Tahan flipper tetap terangkat untuk menahan bola dan biarkan bola tenang sebelum kamu menembak.",
+        "Bola lolos saat jatuh di antara kedua flipper, melewati pemandu yang miring. Kamu punya tiga bola per permainan. Saat bola ketiga lolos, permainan berakhir dan skormu final. Kalau kamu memecahkan skor terbaikmu, skor baru itu disimpan di perangkat ini."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kontrol"
+    },
+    {
+      "h": "Cara menghitung skor",
+      "p": [
+        "Setiap pantulan dari bumper bernilai 100 poin, dan bumper tetap menyala selama sisa bola itu begitu kamu mengenainya. Nyalakan ketiga bumper dengan bola yang sama dan kamu memenangkan jackpot 500 poin — lalu lampunya diatur ulang dan kamu bisa memenangkannya lagi. Setiap pantulan slingshot bernilai 10 poin, dan melewati jalur rollover menyalakan bintang senilai 50 poin; nyalakan kedua bintang dengan bola yang sama untuk bonus jalur 250 poin.",
+        "Tidak ada batas waktu dan tidak ada level: satu-satunya yang mengakhiri sebuah bola adalah saat bola lolos. Reli panjang jauh lebih berharga daripada pantulan untung-untungan, karena setiap pantulan bumper di perjalanan naik berarti tambahan 100 poin."
+      ],
+      "table": {
+        "head": [
+          "Kejadian",
+          "Poin"
+        ],
+        "rows": [
+          [
+            "Kena bumper",
+            "100"
+          ],
+          [
+            "Ketiga bumper menyala dengan satu bola",
+            "Jackpot 500"
+          ],
+          [
+            "Kena slingshot",
+            "10"
+          ],
+          [
+            "Jalur rollover",
+            "50"
+          ],
+          [
+            "Kedua jalur menyala dengan satu bola",
+            "Bonus 250"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Dari mesin pinball pertama ke tempat arcade",
+      "p": [
+        "Pinball berkembang dari bagatelle, permainan ruang tamu tempat pemain meluncurkan bola ke atas papan miring yang ditancapi paku. Mesin pinball koin pertama, Baffle Ball, muncul pada 1931, dan flipper yang menjadi ciri khas permainan ini baru ditambahkan pada 1947, di mesin Humpty Dumpty buatan Gottlieb — sebelumnya, pemain hanya bisa menonton bola jatuh.",
+        "Di era 1970-an dan 1980-an, pinball menjadi pemandangan wajib di setiap tempat arcade, dengan skor elektronik, lampu berkedip, dan efek suara, dan mesin seperti The Addams Family (1992) menjadi mesin pinball terlaris sepanjang masa. Meja ini mempertahankan jiwanya: dua flipper, tiga bumper, dan bola yang selalu ingin lolos."
+      ]
+    },
+    {
+      "h": "Tips mendapat skor lebih besar",
+      "ol": [
+        "Ayunkan flipper sepersekian detik lebih telat, jangan lebih awal. Bola sebaiknya sudah dekat dengan flipper saat flipper terayun, supaya pukulannya mengirim bola tinggi dan lurus, bukan ke samping.",
+        "Incar bumper, bukan dinding. Bola yang dikirim ke tengah meja akan jatuh kembali melewati bumper, dan setiap pantulan di sana bernilai 100 poin.",
+        "Tahan bola saat menggelinding pelan: angkat satu flipper, biarkan bola tenang, lalu ayunkan saat kamu siap membidik.",
+        "Perhatikan lampu bumper. Kalau dua sudah menyala, jackpot tinggal satu pukulan bagus lagi — arahkan tembakan berikutnya ke bumper yang masih gelap.",
+        "Di HP, pegang perangkat dengan dua tangan dan ketuk dengan jempol: jempol kiri untuk flipper kiri, jempol kanan untuk flipper kanan."
+      ]
+    },
+    {
+      "h": "Game arcade lainnya",
+      "p": [
+        "Kalau suka memantulkan bola di atas meja, gerakkan papan dan hancurkan bata di [[brick-breaker]]. Untuk uji refleks yang lebih cepat melawan armada alien, coba [[alien-attack]]. Semua game cepat ala pasar malam ada di [[cat:arcade|game arcade]]."
+      ]
+    },
+    {
+      "h": "Pertanyaan",
+      "faq": [
+        [
+          "Bagaimana cara menggerakkan flipper?",
+          "Panah Kiri atau Z menggerakkan flipper kiri, Panah Kanan atau / menggerakkan flipper kanan. Di HP, ketuk separuh kiri atau kanan meja. Tahan agar flipper tetap terangkat."
+        ],
+        [
+          "Berapa bola yang aku dapat?",
+          "Tiga bola per permainan. Satu bola berakhir saat lolos di antara flipper, dan permainan berakhir saat bola ketiga lolos."
+        ],
+        [
+          "Bagaimana cara memenangkan jackpot?",
+          "Kenai ketiga bumper dengan bola yang sama. Setiap bumper tetap menyala setelah kamu kenai, dan menyalakan yang ketiga memberi 500 poin sekaligus mengatur ulang lampunya."
+        ],
+        [
+          "Apa itu jalur rollover?",
+          "Dua lingkaran bintang di sisi kiri dan kanan meja. Lewatkan bola melalui salah satunya untuk menyalakannya senilai 50 poin; nyalakan keduanya dengan bola yang sama untuk bonus 250 poin."
+        ],
+        [
+          "Apakah skor terbaikku disimpan?",
+          "Ya. Skor terbaikmu disimpan di browser ini pada perangkat ini, dan ditampilkan di bagian atas layar serta di kartu mulai."
+        ],
+        [
+          "Bisakah permainan dijeda?",
+          "Bisa. Pakai tombol jeda di bagian atas, dan permainan juga berhenti sendiri kalau kamu pindah ke tab atau aplikasi lain, jadi bola tidak akan lolos saat kamu tidak melihat."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Pinball: istilah yang dipakai apa adanya oleh pemain dan portal game Indonesia (Poki Indonesia, toko aplikasi); ejaan serapan \"pinbal\" masuk aka."
+}

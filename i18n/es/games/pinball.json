@@ -12,7 +12,7 @@
     ["Toca la mitad izquierda o derecha de la mesa", "Mover el flipper de ese lado (mantén pulsado para dejarlo arriba)"],
     ["Space o toca", "Lanzar la bola"],
     ["Botón de pausa arriba", "Pausar la partida (también se pausa sola si cambias de pestaña)"],
-    ["Botón para volver a jugar", "Empezar una partida nueva con tres bolas"]
+    ["Botón Jugar otra vez", "Empezar una partida nueva con tres bolas"]
   ],
   "sections": [
     {

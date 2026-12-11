@@ -1,0 +1,182 @@
+{
+  "title": "Game Semangka",
+  "aka": [
+    "game gabung buah",
+    "gabungkan buah",
+    "game buah semangka",
+    "suika game",
+    "watermelon game",
+    "fruit merge",
+    "game jatuhkan buah",
+    "game merge buah"
+  ],
+  "seoTitle": "Game Semangka – Gabungkan Buah Online Gratis",
+  "description": "Main Game Semangka online gratis: jatuhkan buah ke stoples, satukan dua yang sejenis jadi buah lebih besar, dan terus gabungkan sampai jadi semangka.",
+  "tagline": "Jatuhkan, benturkan, gabungkan, tumbuhkan semangka.",
+  "time": "5–15 menit",
+  "lede": "Puzzle buah yang kenyal dan segar dengan fisika sungguhan. Jatuhkan buah-buah kecil ke dalam stoples; saat dua buah sejenis bersentuhan, keduanya menyatu menjadi buah berikutnya yang lebih besar, dan satu penggabungan bisa memicu penggabungan berikutnya. Naiki tangganya dari bluberi mungil sampai semangka raksasa sebelum stoplesnya meluap.",
+  "controls": [
+    [
+      "Gerakkan mouse atau jarimu",
+      "Membidik buah di atas stoples"
+    ],
+    [
+      "Klik, atau angkat jarimu",
+      "Menjatuhkan buah"
+    ],
+    [
+      "Tombol panah atau A dan D",
+      "Membidik dengan keyboard"
+    ],
+    [
+      "Space, Enter, atau Panah Bawah",
+      "Menjatuhkan"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cara main Game Semangka",
+      "p": [
+        "Bidik buah di bagian atas stoples lalu jatuhkan. Buah menggelinding, berbenturan, dan bertumpuk seperti benda sungguhan. Saat dua buah sejenis bersentuhan, keduanya bergabung menjadi satu buah dengan ukuran berikutnya, tepat di tempat mereka bertemu, dan stoples pun jadi lebih lega.",
+        "Hanya lima buah terkecil yang pernah dijatuhkan; semua yang lebih besar harus ditumbuhkan lewat penggabungan. Permainan berakhir saat tumpukan buah melewati garis putus-putus di bagian atas dan bertahan di sana sekitar dua detik. Sebelumnya, garis itu berkedip merah sebagai peringatan."
+      ]
+    },
+    {
+      "h": "Kontrol",
+      "controls": true
+    },
+    {
+      "h": "Tangga buah dan poin",
+      "p": [
+        "Setiap penggabungan memberi poin sesuai buah yang dihasilkannya. Strip di bawah stoples menampilkan seluruh tangga buah dan menyalakan setiap buah yang sudah kamu buat di permainan ini."
+      ],
+      "table": {
+        "head": [
+          "Tingkat",
+          "Buah",
+          "Poin saat dibuat"
+        ],
+        "rows": [
+          [
+            "1",
+            "Bluberi",
+            "Dijatuhkan"
+          ],
+          [
+            "2",
+            "Ceri",
+            "3"
+          ],
+          [
+            "3",
+            "Stroberi",
+            "6"
+          ],
+          [
+            "4",
+            "Jeruk nipis",
+            "10"
+          ],
+          [
+            "5",
+            "Plum",
+            "15"
+          ],
+          [
+            "6",
+            "Jeruk",
+            "21"
+          ],
+          [
+            "7",
+            "Apel",
+            "28"
+          ],
+          [
+            "8",
+            "Persik",
+            "36"
+          ],
+          [
+            "9",
+            "Mangga",
+            "45"
+          ],
+          [
+            "10",
+            "Kelapa",
+            "55"
+          ],
+          [
+            "11",
+            "Melon",
+            "66"
+          ],
+          [
+            "12",
+            "Semangka",
+            "78"
+          ],
+          [
+            "Dua semangka",
+            "Keduanya lenyap",
+            "200"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Rantai dan kombo",
+      "p": [
+        "Buah baru muncul di tempat kedua buah asalnya bertemu, dan ukurannya lebih besar dari keduanya, jadi sering kali ia langsung menempel ke buah lain yang seukuran dan bergabung lagi. Tiga penggabungan atau lebih dalam waktu sekitar satu detik dihitung sebagai kombo, dan setiap penggabungan dalam kombo mendapat poin dua kali lipat.",
+        "Buah berikutnya ditampilkan di bagian atas, jadi kamu selalu tahu apa yang akan datang. Bluberi dan ceri paling sering muncul; plum, buah terbesar yang bisa dijatuhkan, muncul kira-kira satu dari dua puluh kali."
+      ]
+    },
+    {
+      "h": "Tips mendapat skor besar",
+      "ol": [
+        "Bangun di satu sudut. Taruh buah terbesarmu di dasar salah satu sisi dan biarkan ukurannya mengecil makin jauh dari situ, seperti anak tangga.",
+        "Jangan kubur buah kecil di bawah buah besar. Bluberi yang terjebak di dasar tidak akan pernah bertemu pasangannya.",
+        "Jatuhkan setiap buah di sebelah pasangannya, bukan di puncak tumpukan. Buah meluncur dari puncak yang bulat dengan arah yang sulit ditebak.",
+        "Jaga bagian tengah stoples lebih rendah daripada sisi-sisinya, supaya buah baru menggelinding ke arah pasangan yang sedang kamu bangun.",
+        "Pakai pratinjau buah berikutnya untuk merencanakan dua jatuhan ke depan.",
+        "Saat garis mulai berkedip, jatuhkan buah kecil di tempat yang bisa langsung bergabung. Penggabungan cepat menurunkan tumpukan."
+      ]
+    },
+    {
+      "h": "Dibangun dengan fisikanya sendiri",
+      "p": [
+        "Setiap buah adalah lingkaran dalam simulasi fisika kecil yang berjalan delapan kali setiap layar diperbarui: gravitasi menarik, buah yang saling tumpang-tindih saling mendorong sebanding dengan ukurannya, dan dinding serta dasar stoples menahan semuanya di dalam. Buah besar lebih kuat mendorong buah kecil daripada sebaliknya, itulah sebabnya melon yang baru jadi bisa mengangkat separuh isi stoples.",
+        "Gambar buahnya juga dibuat lewat kode, lengkap dengan wajah masing-masing, dan dilukis sekali untuk setiap ukuran layar supaya permainan tetap mulus di HP."
+      ]
+    },
+    {
+      "h": "Game lain yang bisa dicoba",
+      "p": [
+        "Kalau bagian favoritmu adalah menggabungkan, coba [[2048]], tempat permata yang sama bergabung menjadi permata yang lebih besar. Untuk puzzle tanpa fisika, penuhi baris di [[block-puzzle]]. Game santai lainnya ada di [[cat:casual|game santai]]."
+      ]
+    },
+    {
+      "h": "Pertanyaan",
+      "faq": [
+        [
+          "Apakah semangka benar-benar bisa dibuat?",
+          "Bisa, walaupun butuh kesabaran. Dibutuhkan penggabungan senilai 2.048 bluberi, jadi perencanaan yang baik lebih penting daripada keberuntungan."
+        ],
+        [
+          "Apakah permainanku disimpan?",
+          "Ya. Posisi setiap buah dan skormu disimpan di perangkat ini setiap beberapa detik, jadi kamu bisa menutup halaman dan melanjutkannya nanti."
+        ],
+        [
+          "Kenapa aku kalah padahal buahnya cuma sebentar melewati garis?",
+          "Buah harus bertahan di atas garis sekitar dua detik, dan buah yang baru kamu jatuhkan tidak dihitung selama masih jatuh. Tumpukan yang mengendap di atas garis mengakhiri permainan."
+        ],
+        [
+          "Bisakah main pakai keyboard?",
+          "Bisa. Bidik dengan tombol panah atau A dan D, lalu jatuhkan dengan Space, Enter, atau Panah Bawah."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Game Semangka: Poki Indonesia menamai kategori game gabung buah ini \"Game Semangka\" (poki.com/id/semangka); Suika Game dan nama Inggris lainnya masuk aka."
+}

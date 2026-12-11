@@ -1,0 +1,88 @@
+{
+  "title": "Lingkaran Sempurna",
+  "aka": ["perfect circle", "gambar lingkaran sempurna", "game lingkaran sempurna", "tantangan lingkaran sempurna", "tes menggambar lingkaran", "seberapa bulat lingkaranmu", "draw perfect circle", "menggambar lingkaran tanpa jangka"],
+  "seoTitle": "Lingkaran Sempurna – Bisakah Kamu Gambar Lingkaran Bulat?",
+  "description": "Gambar lingkaran di sekeliling planet sekali tarik, cek bulatnya hingga 0,1%, raih lencana Kentang hingga O-nya Giotto, lalu lihat bulan mengorbit.",
+  "tagline": "Gambar orbit. Seberapa bulat hasilmu?",
+  "time": "1 menit",
+  "lede": "Bisakah kamu menggambar lingkaran sempurna tanpa jangka? Ini salah satu ujian tertua untuk tangan yang mantap, dan di sini kamu menggambarnya sebagai orbit: satu putaran mulus mengelilingi planet biru kecil, dalam sekali tarikan. Game ini mengukur kebulatannya sampai sepersepuluh persen, menunjukkan lingkaran sempurna yang kamu incar, dan menerbangkan bulan kecil di sepanjang orbitmu.",
+  "controls": [
+    ["Tekan dan tarik mengelilingi planet", "Menggambar lingkaran dengan mouse atau satu jari"],
+    ["Putari sampai penuh", "Game menilai lingkaranmu begitu kamu kembali ke titik awal"],
+    ["Angkat jari atau lepas tombol mouse", "Selesai lebih awal (poinnya sedikit dikurangi)"],
+    ["Gambar lagi", "Mulai percobaan baru kapan saja"]
+  ],
+  "sections": [
+    {
+      "h": "Cara main Lingkaran Sempurna",
+      "p": [
+        "Tekan di mana saja di langit dan gambar satu putaran mengelilingi planet tanpa mengangkat jari atau melepas tombol mouse. Garismu menyala hijau di bagian yang mengikuti lingkaran mulus, lalu berubah kuning, oranye, dan akhirnya merah di bagian yang melenceng. Angka besar di atas menunjukkan seberapa bulat lingkaranmu sejauh ini.",
+        "Begitu kamu sudah memutari penuh, game menilai lingkaranmu, menggambar lingkaran sempurna sebagai garis putus-putus, dan menerbangkan bulan di sepanjang orbitmu. Aturannya cuma tiga: kelilingi planet, jangan menembusnya; buat lingkaran lebih dari dua kali lebar planet; dan putari setidaknya sebagian besar jalannya. Kalau berhenti sedikit sebelum penuh, setiap derajat yang kurang dikurangi 0,15 poin."
+      ]
+    },
+    { "h": "Kontrol", "controls": true },
+    {
+      "h": "Cara penilaiannya",
+      "p": [
+        "Game mengukur jarak dari tengah planet ke titik-titik yang tersebar merata di sepanjang garismu. Rata-rata jarak itu adalah jari-jari lingkaranmu, dan skornya tergantung seberapa jauh garismu menyimpang dari jari-jari tersebut. Karena titiknya tersebar merata, bagian garis yang digambar pelan dan hati-hati tidak dihitung lebih banyak daripada bagian yang cepat.",
+        "Lingkaran yang tepat sama dengan jari-jarinya mendapat skor 100%. Setiap 1% goyangan rata-rata mengurangi 4,5 poin, jadi lingkaran yang jari-jarinya meleset rata-rata 2% mendapat skor sekitar 91%. Berhenti sebelum penuh dikurangi 0,15 poin untuk setiap derajat yang terlewat."
+      ]
+    },
+    {
+      "h": "Lencana orbit",
+      "table": {
+        "head": ["Lencana", "Skor"],
+        "rows": [
+          ["🥔 Kentang", "Di bawah 50%"],
+          ["🥚 Telur", "50% sampai 69,9%"],
+          ["🍪 Kue Kering", "70% sampai 79,9%"],
+          ["🍊 Jeruk", "80% sampai 87,9%"],
+          ["🌕 Bulan Purnama", "88% sampai 93,9%"],
+          ["🔮 Bola Kristal", "94% sampai 96,9%"],
+          ["⭕ O-nya Giotto", "97% atau lebih"]
+        ]
+      }
+    },
+    {
+      "h": "Kisah O-nya Giotto",
+      "p": [
+        "Lencana tertinggi dinamai dari kisah yang ditulis Giorgio Vasari dalam bukunya tentang riwayat para seniman, terbit pada 1550. Konon, Paus Benediktus XI mengutus seorang pegawai istana untuk mengumpulkan contoh gambar dari para pelukis, supaya ia bisa memilih siapa yang akan menghias Basilika Santo Petrus di Roma. Saat pegawai itu sampai di tempat Giotto di Firenze, sang pelukis mengambil selembar kertas dan pena yang dicelup tinta merah, menempelkan lengannya ke pinggang supaya berfungsi seperti jangka, lalu menggambar satu lingkaran.",
+        "Pegawai itu mengira dirinya sedang dipermainkan, tapi Paus dan para penasihatnya paham: lingkaran sebulat itu, digambar tanpa alat dalam satu goresan, menunjukkan keahlian yang lebih tinggi daripada lukisan mana pun. Kisah ini melahirkan ungkapan di Toskana, \"lebih bulat daripada O-nya Giotto\", yang menurut Vasari adalah lelucon, karena kata tondo berarti bulat sempurna sekaligus lamban berpikir."
+      ]
+    },
+    {
+      "h": "Tips supaya lingkaran lebih bulat",
+      "ol": [
+        "Gerakkan dari siku atau bahu, bukan pergelangan tangan, persis seperti Giotto mengunci lengannya ke pinggang.",
+        "Gambar dengan kecepatan sedang yang stabil. Terlalu pelan membuat garis bergetar, dan terburu-buru membuatnya gepeng jadi oval.",
+        "Lihat ke planet di tengah, bukan ke ujung jarimu, dan usahakan jaraknya tetap sama sepanjang putaran.",
+        "Buat lebih besar. Pada lingkaran kecil, goyangan sekecil apa pun jadi persentase yang besar.",
+        "Di HP, tumpukan sisi tanganmu di pinggir layar atau di meja supaya lebih stabil.",
+        "Tarik napas dan gambar dalam satu gerakan mulus. Ragu-ragu di awal akan terlihat sebagai benjolan."
+      ]
+    },
+    {
+      "h": "Kenapa lingkaran sulit digambar",
+      "p": [
+        "Lenganmu bekerja seperti serangkaian engsel. Untuk menggerakkan ujung jari membentuk lingkaran, bahu, siku, dan pergelangan tangan harus mempercepat dan memperlambat gerakan di saat yang tepat, dan sedikit saja tidak sinkron, lingkarannya berubah jadi bentuk telur atau oval. Kebanyakan orang juga menggambar sedikit lebih cepat ke arah tertentu, sehingga satu sisi lingkaran tertarik keluar.",
+        "Lingkaran juga istimewa dalam matematika: dari semua bentuk yang bisa digambar dengan garis sepanjang tertentu, lingkaranlah yang melingkupi luas terbesar. Gelembung sabun menunjukkan ide yang sama dalam tiga dimensi: gelembung bulat menampung udara paling banyak dengan lapisan sabun paling sedikit, itulah sebabnya gelembung melayang berbentuk bola."
+      ]
+    },
+    {
+      "h": "Tes keterampilan lainnya",
+      "p": [
+        "Tangan yang mantap adalah satu keterampilan; kecepatan adalah keterampilan lain. Cari tahu seberapa cepat reaksimu di [[reaction-time-test]], atau berapa kata per menit yang bisa kamu ketik di [[typing-speed-test]]. Untuk yang lebih santai, gabungkan berbagai hal jadi sesuatu yang baru di [[endless-craft]]. Semua tes ada di [[cat:skill|game keterampilan]]."
+      ]
+    },
+    {
+      "h": "Pertanyaan",
+      "faq": [
+        ["Dari mana aku harus mulai?", "Dari mana saja, dengan jarak berapa pun dari planet. Searah maupun berlawanan arah jarum jam sama-sama bisa."],
+        ["Kenapa lingkaranku tidak dapat skor?", "Lingkaran harus mengelilingi planet tanpa menyentuhnya, lebih dari dua kali lebar planet, dan diputari setidaknya sebagian besar jalannya. Pesan di bagian atas memberi tahu aturan mana yang terlewat."],
+        ["Lebih mudah pakai mouse atau jari?", "Keduanya bisa. Mouse biasanya lebih stabil, jari terasa lebih alami. Skor terbaikmu tetap disimpan, pakai yang mana pun."],
+        ["Apakah skor terbaikku disimpan?", "Ya. Skor terbaik dan jumlah percobaanmu disimpan di browser ini pada perangkat ini."]
+      ]
+    }
+  ],
+  "nameNote": "Lingkaran Sempurna: tidak ada nama lokal tetap; portal Indonesia (Playgama \"draw perfect circle\", TapTap Indonesia \"Perfect Circle\") memakai nama Inggris, jadi dipilih terjemahan jelasnya dan \"perfect circle\" masuk aka."
+}

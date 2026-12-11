@@ -1,0 +1,77 @@
+{
+  "title": "Empat Sebaris",
+  "aka": ["four in a row", "connect 4", "connect four", "game connect 4", "game 4 sebaris", "game empat sebaris", "susun 4 keping", "connect 4 online", "four in a row online"],
+  "seoTitle": "Empat Sebaris – Main Four in a Row Online Gratis",
+  "description": "Main Empat Sebaris gratis: jatuhkan keping merah dan kuning ke tujuh kolom, susun empat sebaris. Lawan komputer, atau teman online atau di satu layar.",
+  "tagline": "Jatuhkan keping. Susun empat. Kalahkan komputer.",
+  "time": "2 menit",
+  "lede": "Klasik permainan papan, langsung di browsermu. Kamu menjatuhkan keping merah, komputer menjatuhkan keping kuning, dan yang pertama menyusun empat sebaris — mendatar, menurun, atau diagonal — memenangkan permainan. Awalnya cuma papan kosong dan satu ide sederhana, tapi ujung-ujungnya kamu menghitung ancaman dari tiga arah sekaligus. Skormu melawan komputer disimpan, jadi selalu ada tanding ulang untuk dimenangkan.",
+  "controls": [
+    ["Ketuk panah kolom atau sebuah sel", "Menjatuhkan kepingmu ke kolom itu"],
+    ["Tombol 1 sampai 7", "Menjatuhkan keping ke kolom tersebut"],
+    ["Tombol opsi di bagian bawah", "Beralih antara Lawan Komputer dan 2 Pemain, atau mengganti tingkat kesulitan"],
+    ["Tombol main lagi", "Memulai permainan baru"]
+  ],
+  "sections": [
+    {
+      "h": "Cara main Empat Sebaris",
+      "p": [
+        "Ketuk panah di atas kolom — atau sel mana saja di kolom itu — dan keping merahmu jatuh ke slot kosong paling bawah di kolom tersebut. Komputer membalas dengan keping kuning, dan kalian bergantian sampai ada yang berhasil menyusun empat keping sebaris: mendatar, menurun, atau diagonal. Yang pertama berhasil, menang. Kalau ke-42 slot sudah penuh tanpa ada garis empat, permainan berakhir seri.",
+        "Kamu juga bisa melawan teman: ketuk Main online dan kirim link-nya, atau buka opsi dan pilih 2 Pemain untuk main di satu layar. Merah selalu jalan duluan. Komputer punya tiga tingkat kesulitan — Mudah mainnya santai dan sering lupa memblokir, Sedang memblokir sebagian besar ancaman, dan Sulit membaca beberapa langkah ke depan, jadi bersiaplah kena jebakan."
+      ]
+    },
+    { "controls": true, "h": "Kontrol" },
+    {
+      "h": "Empat cara untuk menang",
+      "p": [
+        "Ada 69 garis empat yang berbeda di papan Empat Sebaris: 24 mendatar, 21 menurun, dan 24 diagonal. Kebanyakan kemenangan itu dibangun, bukan ditemukan — kamu menaruh tiga keping dengan ujung terbuka dan memaksa lawan memilih ancaman mana yang mau diblokir. Empat menurun paling sederhana: jatuhkan empat keping di kolom yang sama sebelum lawan sadar. Empat mendatar butuh baris yang terbuka dan slot yang sudah terisi di bawah setiap keping. Empat diagonal-lah yang sering diam-diam menjebak orang, karena keping penentunya sering mendarat dua kolom dari awal garis."
+      ],
+      "table": {
+        "head": ["Garis", "Cara terbentuknya"],
+        "rows": [
+          ["↔ Mendatar", "Empat keping berjajar di satu baris"],
+          ["↕ Menurun", "Empat keping bertumpuk di satu kolom"],
+          ["↗ Diagonal naik", "Empat keping menanjak dari kiri ke kanan"],
+          ["↘ Diagonal turun", "Empat keping menurun dari kiri ke kanan"]
+        ]
+      }
+    },
+    {
+      "h": "Permainan yang sudah terpecahkan, dengan keuntungan bagi pemain pertama",
+      "p": [
+        "Connect Four pertama kali dijual oleh Milton Bradley pada 1974, tapi permainannya sendiri lebih tua: berasal dari permainan meja bernama The Captain's Mistress, yang dimainkan dengan bingkai berisi cincin dan bola berwarna. Papan plastik yang kita kenal, dengan keping merah dan kuning, nyaris tidak berubah sejak itu.",
+        "Pada 1988, ilmuwan komputer asal Belanda, Victor Allis, memecahkan Connect Four: kalau dimainkan sempurna, pemain pertama selalu menang. Langkah pertama yang menang adalah kolom tengah. Itu tidak membuat permainannya membosankan — justru pembukaannya jadi penting. Main di tengah, bangun ancaman ke dua arah sekaligus, dan jangan pernah memberi lawan tiga sebaris gratis dengan kedua ujung terbuka."
+      ]
+    },
+    {
+      "h": "Tips supaya lebih sering menang",
+      "ol": [
+        "Buka di kolom tengah. Kolom ini termasuk dalam lebih banyak garis kemenangan daripada kolom lain, dan dari sana pemain pertama menang kalau mainnya sempurna.",
+        "Bangun dua ancaman sekaligus. Kalau kamu punya dua cara berbeda untuk membuat empat, lawan cuma bisa memblokir satu.",
+        "Awasi diagonal. Kebanyakan pemain menyadari ancaman mendatar dan menurun; diagonal yang menang biasanya yang tidak diawasi siapa pun.",
+        "Jangan pernah menjatuhkan keping tepat di bawah tiga sebaris milik lawan, kecuali langkah itu membuatmu menang — kamu sama saja memberi mereka keping keempat.",
+        "Hitung ujung yang terbuka. Tiga sebaris dengan kedua ujung terbuka hampir mustahil dihentikan; tiga sebaris dengan satu ujung tertutup cuma ancaman yang bisa kamu abaikan satu langkah.",
+        "Di mode Sulit, jangan saling tukar langkah di tengah. Komputer membaca jebakan beberapa langkah ke depan, jadi incar dua ancaman, bukan satu."
+      ]
+    },
+    {
+      "h": "Game papan lainnya",
+      "p": [
+        "Untuk klasik lain yang bisa dimainkan melawan komputer atau teman, coba [[tic-tac-toe]] — atau papan yang lebih besar di [[tic-tac-toe-4x4-4-in-a-row]], di mana empat sebaris juga yang menang. Semua game papan ada di [[cat:board|game papan]]."
+      ]
+    },
+    {
+      "faq": [
+        ["Bagaimana cara menjatuhkan keping?", "Ketuk panah kolom di bagian atas papan, atau ketuk sel mana saja di kolom yang kamu mau. Keping jatuh ke slot kosong paling bawah di kolom itu. Tombol 1 sampai 7 menjatuhkan keping ke kolom 1 sampai 7."],
+        ["Siapa yang jalan duluan?", "Merah selalu jalan duluan. Di mode Lawan Komputer itu kamu; di mode 2 Pemain, pemain pertama adalah Merah. Pemain yang mulai berganti setiap permainan baru."],
+        ["Bisakah aku main melawan teman?", "Bisa, dengan dua cara. Untuk main online, ketuk Main online di bawah papan dan kirim link-nya ke temanmu: permainan dimulai begitu mereka membukanya. Untuk main di satu layar, buka opsi dan pilih 2 Pemain, lalu main bergantian: Merah, lalu Kuning."],
+        ["Seberapa jago komputernya?", "Ada tiga tingkat kesulitan. Mudah sering lupa memblokir dan mainnya santai, Sedang memblokir sebagian besar ancaman, dan Sulit membaca beberapa langkah ke depan serta memasang jebakan. Mulailah dari Sedang."],
+        ["Apa yang terjadi kalau papan penuh?", "Kalau ke-42 slot sudah penuh dan tidak ada yang punya empat sebaris, permainan berakhir seri dan papan skor menambah hitungan seri."],
+        ["Apakah skorku disimpan?", "Ya. Menang, seri, dan kalahmu melawan komputer disimpan di browser ini pada perangkat ini, terpisah untuk setiap tingkat kesulitan, dan ditampilkan di bagian atas layar."],
+        ["Apakah ini Connect Four resmi?", "Bukan. Empat Sebaris adalah game buatan kami sendiri untuk situs ini, terinspirasi dari genre klasik. Game ini tidak berafiliasi dengan maupun didukung oleh Hasbro. Connect Four adalah merek dagang milik pemiliknya."]
+      ],
+      "h": "Pertanyaan"
+    }
+  ],
+  "nameNote": "Empat Sebaris: Poki Indonesia menyebut game ini Four in a Row dan menjelaskannya sebagai \"susun empat keping sewarna\" / \"empat penanda sebaris\"; nama Indonesia dipilih karena Connect Four adalah merek dagang, dan \"four in a row\" serta \"connect 4\" masuk aka."
+}

@@ -1,11 +1,11 @@
 {
-  "title": "Puzle de bloques",
-  "aka": ["block puzzle", "puzzle de bloques", "rompecabezas de bloques", "juego de bloques", "block puzzle gratis", "bloques de gelatina", "juego de encajar bloques", "juego de bloques 10x10"],
-  "seoTitle": "Puzle de bloques – Block puzzle online gratis, sin tiempo",
-  "description": "Juega gratis a Puzle de bloques: arrastra bloques de gelatina, llena filas y columnas para borrarlas y encadena combos. Sin reloj ni descargas.",
+  "title": "Puzzle de bloques",
+  "aka": ["block puzzle", "puzle de bloques", "rompecabezas de bloques", "juego de bloques", "block puzzle gratis", "bloques de gelatina", "juego de encajar bloques", "juego de bloques 10x10"],
+  "seoTitle": "Puzzle de bloques – Block puzzle online gratis, sin tiempo",
+  "description": "Juega gratis a Puzzle de bloques: arrastra bloques de gelatina, llena filas y columnas para borrarlas y encadena combos. Sin reloj ni descargas.",
   "tagline": "Llena una línea, mira cómo explota y encadena el combo.",
   "time": "5–15 min",
-  "lede": "Un puzle tranquilo con un «pop» muy satisfactorio. Recibes tres piezas de gelatina cada vez; colócalas donde quepan, y cada fila o columna completa revienta y deja sitio. No hay reloj ni gravedad, así que puedes pensar cada jugada con calma.",
+  "lede": "Un puzzle tranquilo con un «pop» muy satisfactorio. Recibes tres piezas de gelatina cada vez; colócalas donde quepan, y cada fila o columna completa revienta y deja sitio. No hay reloj ni gravedad, así que puedes pensar cada jugada con calma.",
   "controls": [
     ["Arrastra una pieza", "Tomarla de la bandeja y soltarla en el tablero"],
     ["Toca una pieza y luego el tablero", "Colocarla sin arrastrar"],
@@ -15,7 +15,7 @@
   ],
   "sections": [
     {
-      "h": "Cómo jugar a Puzle de bloques",
+      "h": "Cómo jugar a Puzzle de bloques",
       "p": [
         "Tres piezas esperan en la bandeja bajo el tablero. Arrastra cada una a un espacio donde quepan todos sus bloques. Las piezas no se pueden girar, así que una esquina que se abre hacia la izquierda siempre se abrirá hacia la izquierda.",
         "Cuando una fila o una columna se llena por completo, se borra y esas casillas quedan libres otra vez. En cuanto colocas las tres piezas, recibes tres nuevas. La partida termina cuando ninguna de las piezas que tienes cabe en ningún sitio del tablero."
@@ -76,27 +76,27 @@
       ]
     },
     {
-      "h": "Un puzle hecho de poliominós",
+      "h": "Un puzzle hecho de poliominós",
       "p": [
         "Cada pieza de este juego es un poliominó: una figura hecha de cuadrados unidos lado con lado. El matemático Solomon Golomb les dio ese nombre en 1953 y más tarde escribió un libro entero sobre ellos. Los dominós tienen dos cuadrados, los triominós tres, los tetrominós cuatro y los pentominós cinco.",
-        "Los puzles en los que hay que llenar una cuadrícula con poliominós existen en papel desde hace mucho tiempo. Colocarlos de uno en uno y borrar líneas completas es una idea más reciente que se hizo popular en los teléfonos, porque la partida se puede pausar después de cualquier jugada y retomar más tarde."
+        "Los puzzles en los que hay que llenar una cuadrícula con poliominós existen en papel desde hace mucho tiempo. Colocarlos de uno en uno y borrar líneas completas es una idea más reciente que se hizo popular en los teléfonos, porque la partida se puede pausar después de cualquier jugada y retomar más tarde."
       ]
     },
     {
       "h": "Más juegos para probar",
       "p": [
-        "Si te gusta encajar cosas, prueba ahora [[2048]], u ordena tubos de colores en [[ball-sort]]. Si quieres algo más desenfadado, combina cosas nuevas en [[endless-craft]]. Hay más en [[cat:puzzle|juegos de puzle]]."
+        "Si te gusta encajar cosas, prueba ahora [[2048]], u ordena tubos de colores en [[ball-sort]]. Si quieres algo más desenfadado, combina cosas nuevas en [[endless-craft]]. Hay más en [[cat:puzzle|juegos de puzzle]]."
       ]
     },
     {
       "h": "Preguntas frecuentes",
       "faq": [
-        ["¿Puedo girar las piezas?", "No. Como en la mayoría de los juegos de este tipo, las piezas siempre mantienen la forma que ves en la bandeja. Planear teniendo eso en cuenta es parte del puzle."],
+        ["¿Puedo girar las piezas?", "No. Como en la mayoría de los juegos de este tipo, las piezas siempre mantienen la forma que ves en la bandeja. Planear teniendo eso en cuenta es parte del puzzle."],
         ["¿Hay límite de tiempo?", "No. Tómate el tiempo que quieras en cada jugada."],
         ["¿Por qué una de mis piezas está gris?", "Porque ahora mismo no cabe en ningún sitio del tablero. Vuelve a poder usarse cuando se borra una línea y se abre espacio."],
         ["¿Cómo juego en el teléfono?", "Arrastra la pieza con el dedo. Flota un poco por encima de la punta del dedo para que veas dónde va a caer, y las casillas se iluminan antes de que la sueltes."]
       ]
     }
   ],
-  "nameNote": "«Puzle de bloques»: traducción habitual del género «block puzzle» (las apps en español usan «Bloques: Juego de rompecabezas» y FRVR en español la etiqueta «block puzzle»); «puzzle», «rompecabezas» y «block puzzle» van en aka."
+  "nameNote": "«Puzzle de bloques»: traducción habitual del género «block puzzle» (las apps en español usan «Bloques: Juego de rompecabezas» y FRVR en español la etiqueta «block puzzle»); se escribe «puzzle», como lo buscan los jugadores y como se llama la categoría (juegos de puzzle); la grafía «puzle», «rompecabezas» y «block puzzle» van en aka."
 }

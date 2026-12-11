@@ -1,26 +1,50 @@
 {
   "title": "Torre de Blocos",
-  "aka": ["stack", "jogo de empilhar blocos", "empilhar blocos", "stack jogo", "jogo da torre", "construir torre", "jogo de empilhar", "stack tower"],
+  "aka": [
+    "stack",
+    "jogo de empilhar blocos",
+    "empilhar blocos",
+    "stack jogo",
+    "jogo da torre",
+    "construir torre",
+    "jogo de empilhar",
+    "stack tower"
+  ],
   "seoTitle": "Torre de Blocos – Jogo de Empilhar Blocos Online Grátis",
   "description": "Torre de Blocos online grátis: toque para soltar o bloco que balança e erga a torre o mais alto que puder. Encaixes perfeitos mantêm a torre larga.",
   "tagline": "Toque para soltar. Empilhe alto. Não erre.",
   "time": "1 min",
   "lede": "O construtor de torres de um toque só, direto no navegador. Um bloco balança de um lado para o outro acima da torre, e um toque solta ele. Caiu certinho, a torre cresce; caiu fora do centro, a sobra é cortada e você fica com uma torre mais estreita para continuar. Cada bloco muda de cor conforme a torre sobe, o balanço fica mais rápido, e um erro completo acaba com a partida. Leva cinco segundos para aprender e um encaixe perfeito para viciar.",
   "controls": [
-    ["Toque, clique ou aperte Space", "Soltar o bloco que balança em cima da torre"],
-    ["Seta para baixo ou Enter", "Também solta o bloco"],
-    ["Botão de pausa, no alto", "Pausar o jogo (ele também pausa sozinho se você trocar de aba)"],
-    ["Botão de empilhar de novo", "Começar uma torre nova"]
+    [
+      "Toque, clique ou aperte Space",
+      "Soltar o bloco que balança em cima da torre"
+    ],
+    [
+      "Seta para baixo ou Enter",
+      "Também solta o bloco"
+    ],
+    [
+      "Botão de pausa, no alto",
+      "Pausar o jogo (ele também pausa sozinho se você trocar de aba)"
+    ],
+    [
+      "Botão Empilhar de novo",
+      "Começar uma torre nova"
+    ]
   ],
   "sections": [
     {
       "h": "Como jogar Torre de Blocos",
       "p": [
-        "Toque em Começar e um bloco começa a balançar para a esquerda e para a direita acima da torre. Toque em qualquer lugar, clique ou aperte Space para soltá-lo. Se qualquer parte do bloco cair em cima da torre, ele fica: o pedaço que sobra para fora da borda é cortado e cai, e a torre fica só com a parte que encaixou.",
+        "Toque em Começar a empilhar e um bloco começa a balançar para a esquerda e para a direita acima da torre. Toque em qualquer lugar, clique ou aperte Space para soltá-lo. Se qualquer parte do bloco cair em cima da torre, ele fica: o pedaço que sobra para fora da borda é cortado e cai, e a torre fica só com a parte que encaixou.",
         "Cada bloco empilhado vale um ponto, mostrado em números grandes no alto da tela. Errou a torre por completo, a partida acaba: você vê quantos blocos empilhou, qual patente de construtor isso vale e se bateu a sua melhor torre, que fica salva neste aparelho."
       ]
     },
-    { "controls": true, "h": "Controles" },
+    {
+      "controls": true,
+      "h": "Controles"
+    },
     {
       "h": "Encaixes perfeitos e a torre que encolhe",
       "p": [
@@ -31,21 +55,42 @@
     {
       "h": "Patentes de construtor",
       "table": {
-        "head": ["Patente", "Blocos empilhados"],
+        "head": [
+          "Patente",
+          "Blocos empilhados"
+        ],
         "rows": [
-          ["🧱 Primeiro Tijolo", "Menos de 5"],
-          ["🏗️ Aprendiz de Construtor", "5 a 9"],
-          ["🏢 Construtor de Torres", "10 a 19"],
-          ["🌆 Criador de Horizontes", "20 a 29"],
-          ["🏙️ Mestre Empilhador", "30 a 39"],
-          ["👑 Campeão da Torre", "40 ou mais"]
+          [
+            "🧱 Primeiro Tijolo",
+            "Menos de 5"
+          ],
+          [
+            "🏗️ Aprendiz de Construtor",
+            "5 a 9"
+          ],
+          [
+            "🏢 Construtor de Torres",
+            "10 a 19"
+          ],
+          [
+            "🌆 Criador de Horizontes",
+            "20 a 29"
+          ],
+          [
+            "🏙️ Mestre Empilhador",
+            "30 a 39"
+          ],
+          [
+            "👑 Campeão da Torre",
+            "40 ou mais"
+          ]
         ]
       }
     },
     {
       "h": "O joguinho que empilhou sucesso",
       "p": [
-        "Empilhar blocos é uma das ideias de fliperama mais antigas: a versão de parque de diversões fazia os jogadores acertarem o tempo de um guindaste em movimento para soltar prêmios numa pilha. A versão de um toque que a maioria conhece veio do jogo de celular Stack, lançado pela Ketchapp em 2016. Ele pedia exatamente uma coisa — tocar na hora certa — e virou um dos jogos mais baixados do ano, copiado em dezenas de versões.",
+        "Empilhar blocos é uma ideia antiga dos fliperamas: em máquinas de prêmios como a Stacker, o jogador acerta o tempo de uma fileira de luzes que desliza para que ela pare bem em cima da fileira de baixo. A versão de um toque que a maioria conhece veio do jogo de celular Stack, lançado pela Ketchapp em 2016. Ele pedia exatamente uma coisa — tocar na hora certa — e virou um dos jogos mais baixados do ano, copiado em dezenas de versões.",
         "A ideia funciona porque a resposta é imediata: você vê a sobra ser cortada no instante em que erra o tempo, e vê um encaixe perfeito se acomodar com um brilho dourado. A versão daqui é a mesma ideia, grátis no seu navegador, com uma torre de arco-íris que vai subindo céu adentro enquanto você joga."
       ]
     },
@@ -60,9 +105,38 @@
       ]
     },
     {
-      "h": "Mais jogos de fliperama",
+      "h": "Mais jogos de arcade",
       "p": [
-        "Para outro clássico de um toque só, faça um passarinho bater as asas entre os canos em [[flying-bird]]. Se prefere limpar um tabuleiro em vez de erguer uma torre, deslize peças e corra atrás do 2048 em [[2048]]. Todos os jogos rápidos de só mais uma partida estão em [[cat:arcade|jogos de fliperama]]."
+        "Para outro clássico de um toque só, faça um passarinho bater as asas entre os canos em [[flying-bird]]. Se prefere limpar um tabuleiro em vez de erguer uma torre, deslize peças e corra atrás do 2048 em [[2048]]. Todos os jogos rápidos de só mais uma partida estão em [[cat:arcade|jogos de arcade]]."
+      ]
+    },
+    {
+      "h": "Perguntas frequentes",
+      "faq": [
+        [
+          "Como eu solto um bloco?",
+          "Toque em qualquer lugar do jogo, clique ou aperte Space, seta para baixo ou Enter. Cada toque solta o bloco que está balançando uma vez."
+        ],
+        [
+          "O que acontece se o bloco ficar para fora da borda?",
+          "A parte que sobra é cortada e cai. A torre fica só com a parte que pousou, então ela fica mais estreita a cada bloco solto fora do centro."
+        ],
+        [
+          "O que é um encaixe perfeito?",
+          "Um bloco que pousa quase exatamente em cima do bloco de baixo, com diferença de poucos pixels. Ele se encaixa no lugar, mantém a torre com a largura total e aumenta o seu combo de encaixes perfeitos."
+        ],
+        [
+          "O bloco balança mais rápido conforme eu jogo?",
+          "Sim. Ele começa a cerca de 150 pixels por segundo e acelera um pouco a cada bloco que você empilha, até cerca de 380 pixels por segundo."
+        ],
+        [
+          "A minha melhor torre fica salva?",
+          "Sim. O seu recorde fica salvo neste navegador, neste aparelho, e aparece no alto da tela e no cartão de início."
+        ],
+        [
+          "Dá para pausar o jogo?",
+          "Sim. Use o botão de pausa no alto, e o jogo também pausa sozinho se você trocar de aba ou de app, então o bloco nunca cai enquanto você não está olhando."
+        ]
       ]
     }
   ],

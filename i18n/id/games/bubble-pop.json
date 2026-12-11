@@ -1,0 +1,181 @@
+{
+  "title": "Tembak Gelembung",
+  "aka": [
+    "game tembak gelembung",
+    "game bubble",
+    "game bubble shooter",
+    "bubble shooter online",
+    "game tembak bola warna",
+    "penembak gelembung",
+    "game pecah gelembung",
+    "bubble pop"
+  ],
+  "seoTitle": "Tembak Gelembung – Main Game Bubble Online Gratis",
+  "description": "Main Tembak Gelembung gratis: bidik meriam, cocokkan tiga gelembung atau lebih yang sewarna, dan bersihkan papan sebelum melewati garis merah.",
+  "tagline": "Bidik. Tembak. Pecahkan tiga atau lebih — bersihkan papan sebelum turun.",
+  "time": "2 menit",
+  "lede": "Game santai klasik, langsung di browsermu. Papan penuh gelembung warna-warni yang mengilap menggantung dari atas layar, dan meriammu sudah siap tembak di bawah. Bidik, tembak, lalu cocokkan tiga gelembung atau lebih yang sewarna untuk memecahkannya — dan lihat gelembung yang tak lagi bergantungan ikut jatuh sebagai poin bonus. Bersihkan seluruh papan untuk naik ke level berikutnya, tapi hati-hati: setiap beberapa tembakan yang tidak memecahkan apa pun, langit-langit turun satu baris lebih dekat ke garis merah.",
+  "controls": [
+    [
+      "Geser di papan, atau gerakkan mouse",
+      "Membidik meriam"
+    ],
+    [
+      "Lepas jari, klik, atau tekan Space",
+      "Menembakkan gelembung"
+    ],
+    [
+      "Panah Kiri / Kanan",
+      "Juga untuk membidik meriam"
+    ],
+    [
+      "Tombol TEMBAK di bagian bawah",
+      "Menembak di HP"
+    ],
+    [
+      "Tombol jeda di bagian atas",
+      "Menjeda permainan (juga berhenti sendiri kalau kamu pindah tab)"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cara main Tembak Gelembung",
+      "p": [
+        "Tekan tombol mulai dan papan berisi gelembung warna-warni muncul, lima baris dalamnya. Geser jari atau mouse di papan untuk membidik meriam — garis titik-titik menunjukkan ke mana gelembungmu akan terbang, termasuk satu pantulan dari dinding samping — lalu lepaskan untuk menembak. Gelembungmu akan menempel di papan tempat ia mendarat.",
+        "Cocokkan tiga gelembung atau lebih yang sewarna dan semuanya pecah, masing-masing 10 poin. Gelembung yang tergantung tanpa apa-apa di atasnya ikut jatuh, juga bernilai 10 poin per gelembung. Bersihkan semua gelembung di papan untuk menyelesaikan level: kamu dapat bonus dan papan baru muncul, sedikit lebih dalam dan, mulai level tiga, dengan warna kelima. Tapi setiap enam tembakan yang tidak memecahkan apa pun membuat seluruh langit-langit turun satu baris, dan kalau ada gelembung yang melewati garis merah, permainan berakhir."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kontrol"
+    },
+    {
+      "h": "Poin dan level",
+      "p": [
+        "Setiap gelembung yang kamu pecahkan bernilai 10 poin, dan kelompok berisi lima gelembung atau lebih memberi bonus tambahan 50 poin. Gelembung yang jatuh karena kehilangan penyangga juga bernilai 10 poin per gelembung, jadi satu tembakan jitu yang memutus seluruh gerombolan bisa jauh lebih berharga daripada tiga gelembung yang dipecahkannya.",
+        "Menyelesaikan level memberi 150 poin plus 50 per level, jadi bonus level satu adalah 200. Level satu dimulai dengan lima baris dan empat warna; level tiga menambah baris keenam dan warna kelima, ungu. Langit-langit turun setiap enam tembakan yang tidak memecahkan apa pun, jadi rajin-rajinlah memecahkan gelembung agar papan tetap tinggi."
+      ],
+      "table": {
+        "head": [
+          "Kejadian",
+          "Poin"
+        ],
+        "rows": [
+          [
+            "Satu gelembung pecah",
+            "10"
+          ],
+          [
+            "Kelompok lima atau lebih",
+            "Bonus 50"
+          ],
+          [
+            "Satu gelembung jatuh",
+            "10"
+          ],
+          [
+            "Bonus selesai level",
+            "150 + 50 tiap level"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Lencana gelembung",
+      "table": {
+        "head": [
+          "Lencana",
+          "Poin"
+        ],
+        "rows": [
+          [
+            "🫧 Letupan Pertama",
+            "Di bawah 100"
+          ],
+          [
+            "🎯 Penembak Jitu",
+            "100 sampai 249"
+          ],
+          [
+            "💥 Ahli Pecah",
+            "250 sampai 499"
+          ],
+          [
+            "🌈 Master Gelembung",
+            "500 sampai 899"
+          ],
+          [
+            "🏆 Pembersih Papan",
+            "900 sampai 1.499"
+          ],
+          [
+            "👑 Juara Gelembung",
+            "1.500 atau lebih"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Dari mesin arcade ke browser",
+      "p": [
+        "Game tembak gelembung berawal dari Puzzle Bobble, yang dirilis Taito pada 1994 dan di luar Jepang dikenal sebagai Bust-A-Move. Dua naga gelembung kecil menembakkan gelembung warna-warni ke papan, dan mencocokkan tiga gelembung membuatnya pecah — aturan yang sama dengan game ini. Kedua naga itu, Bubblun dan Bobblun, sudah terkenal lebih dulu lewat Bubble Bobble milik Taito, game arcade tahun 1986 tempat mereka menjebak musuh dalam gelembung lalu memecahkannya.",
+        "Sepuluh tahun kemudian idenya pindah ke web, dan Bubble Shooter sederhana yang dibidik pakai mouse menjadi salah satu game santai paling banyak dimainkan di era 2000-an. Tanpa nyawa, tanpa batas waktu, cukup bidik dan pecahkan — rumusnya nyaris tak berubah sejak itu, karena memang tidak perlu diubah. Versi di sini mempertahankan aturan klasiknya: empat warna di awal, warna kelima mulai level tiga, dan langit-langit yang turun begitu kamu berhenti memecahkan gelembung."
+      ]
+    },
+    {
+      "h": "Tips memecahkan lebih banyak gelembung",
+      "ol": [
+        "Bidik bagian bawah gerombolan, bukan atasnya. Memecahkan gelembung paling bawah dalam satu kelompok membuat semua yang ada di atasnya lepas, dan gelembung yang jatuh nilainya sama dengan yang dipecahkan.",
+        "Manfaatkan dinding. Gelembung memantul sekali dari dinding samping, jadi tembakan miring bisa menjangkau warna yang bersembunyi di balik kolom yang tidak bisa kamu tembak lurus.",
+        "Ikuti garis titik-titik. Garis itu menunjukkan pantulan dan berhenti tepat di tempat gelembungmu akan mendarat, jadi kamu bisa mengecek tembakan sulit sebelum benar-benar menembak.",
+        "Hemat warnamu. Meriam selalu diisi warna yang masih ada di papan, dan gelembung berikutnya ditampilkan di samping meriam — rencanakan dua tembakan ke depan, bukan satu.",
+        "Habiskan satu warna sampai tuntas kalau bisa. Makin sedikit warna di papan, makin sering meriam diisi warna yang kamu butuhkan.",
+        "Di HP, geser dengan satu jempol untuk membidik dan ketuk TEMBAK dengan jempol lainnya. Meriam mengikuti jarimu, jadi kamu bisa terus menyesuaikan bidikan sampai detik terakhir."
+      ]
+    },
+    {
+      "h": "Game arcade lainnya",
+      "p": [
+        "Mau klasik lain yang bikin ketagihan? Hancurkan bata di [[brick-breaker]] atau iris buah di [[fruit-slice]]. Kalau lebih suka menguji ingatan daripada bidikan, ulangi polanya di [[simon-says]]. Semua game cepat yang bikin ingin main sekali lagi ada di [[cat:arcade|game arcade]]."
+      ]
+    },
+    {
+      "h": "Pertanyaan",
+      "faq": [
+        [
+          "Berapa gelembung yang harus dicocokkan?",
+          "Tiga atau lebih yang sewarna dan saling bersentuhan. Sepasang saja tidak akan pecah — gelembungnya cuma menempel di papan."
+        ],
+        [
+          "Apa yang terjadi pada gelembung yang tergantung?",
+          "Gelembung itu jatuh. Setiap gelembung yang tidak lagi terhubung ke langit-langit langsung jatuh dari papan begitu tembakanmu selesai, masing-masing bernilai 10 poin."
+        ],
+        [
+          "Kapan langit-langit turun?",
+          "Setelah setiap enam tembakan yang tidak memecahkan apa pun. Tembakan yang memecahkan gelembung mengatur ulang hitungannya, jadi rajin memecahkan gelembung membuat papan tetap tinggi. Hitung mundurnya ditampilkan di bagian atas layar."
+        ],
+        [
+          "Bisakah tembakan dipantulkan ke dinding?",
+          "Bisa. Gelembung memantul sekali dari dinding kiri dan kanan, dan garis bidik titik-titik menunjukkan pantulannya, jadi kamu bisa menjangkau warna yang tersembunyi di balik gelembung lain."
+        ],
+        [
+          "Apa yang terjadi kalau gelembung melewati garis merah?",
+          "Permainan langsung berakhir. Garis putus-putus merah di dekat bagian bawah adalah garis pertahanan terakhir — gelembung mana pun yang menyentuhnya mengakhiri permainan, bahkan di level yang hampir kamu selesaikan."
+        ],
+        [
+          "Ada berapa warna?",
+          "Empat di awal: merah, biru, hijau, dan kuning. Mulai level tiga, warna kelima, ungu, ikut masuk ke papan, dan papan dimulai satu baris lebih dalam."
+        ],
+        [
+          "Apakah skor terbaikku disimpan?",
+          "Ya. Skor terbaikmu disimpan di browser ini pada perangkat ini, dan ditampilkan di bagian atas layar serta di kartu mulai."
+        ],
+        [
+          "Apakah ini Bubble Shooter resmi?",
+          "Bukan. Tembak Gelembung adalah game buatan kami sendiri untuk situs ini, terinspirasi dari genre klasik. Game ini tidak berafiliasi dengan maupun didukung oleh pemiliknya. Bubble Shooter adalah merek dagang milik pemiliknya."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Tembak Gelembung: CrazyGames Indonesia memakai kategori \"Game Penembak Gelembung\" dan Poki Indonesia \"Game Bubble\"; nama deskriptif Indonesia dipilih karena Bubble Shooter adalah merek dagang."
+}

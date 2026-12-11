@@ -1,0 +1,98 @@
+{
+  "title": "Balok Jatuh",
+  "aka": ["game tetris", "tetris online", "main tetris gratis", "game balok", "game susun balok", "game balok jatuh", "tetris klasik", "game tetris balok"],
+  "seoTitle": "Balok Jatuh – Game Susun Balok Online Gratis",
+  "description": "Main Balok Jatuh gratis: geser dan putar balok yang jatuh, penuhi baris untuk menghapusnya, dan kejar Quad empat baris. Makin cepat tiap 10 baris.",
+  "tagline": "Susun balok yang jatuh, hapus baris penuh — empat sekaligus namanya Quad.",
+  "time": "5 menit",
+  "lede": "Klasik balok jatuh, langsung di browsermu. Tujuh bentuk — I, O, T, S, Z, J, dan L — jatuh satu per satu dari atas sumur selebar 10 kotak. Geser setiap balok ke kiri atau kanan, putar sampai pas, dan penuhi satu baris untuk menghapusnya. Kalau ada celah, tumpukan makin tinggi; hapus empat baris sekaligus dengan satu balok I dan kamu dapat Quad. Level satu sengaja dimulai pelan, lalu balok jatuh makin cepat setiap 10 baris.",
+  "controls": [
+    ["Panah Kiri / Kanan", "Menggeser balok yang jatuh"],
+    ["Panah Atas atau X", "Memutar balok"],
+    ["Panah Bawah", "Soft drop (jatuh lebih cepat, +1 poin per langkah)"],
+    ["Space", "Hard drop — hempaskan balok ke bawah (+2 poin per langkah)"],
+    ["Tombol di bawah papan", "Menggeser, memutar, dan menjatuhkan di HP"],
+    ["Tombol jeda di bagian atas", "Menjeda permainan (juga berhenti sendiri kalau kamu pindah tab)"]
+  ],
+  "sections": [
+    {
+      "h": "Cara main Balok Jatuh",
+      "p": [
+        "Tekan tombol mulai dan balok pertama mulai jatuh. Pakai tombol panah — atau tombol besar di bawah papan kalau main di HP — untuk menggesernya ke kiri atau kanan, memutarnya, dan menjatuhkannya. Setiap balok yang mendarat akan tetap di tempatnya, jadi pikirkan satu balok ke depan: kotak Berikutnya di sebelah kanan selalu menunjukkan balok yang akan datang.",
+        "Begitu satu baris terisi penuh, baris itu terhapus dan memberi poin, lalu semua yang di atasnya turun. Hapus satu baris untuk 100 poin, dua untuk 300, tiga untuk 500 — dan keempatnya sekaligus dengan satu balok I lurus untuk 800. Penghapusan empat baris itulah Quad, nilainya delapan kali satu baris, jadi sisakan satu kolom kosong di salah satu sisi untuk balok I.",
+        "Permainan berakhir kalau tumpukan sudah mencapai atas dan balok baru tidak punya tempat mendarat. Skor terbaikmu disimpan di browser ini, dan bayangan di bawah setiap balok yang jatuh menunjukkan persis di mana balok itu akan mendarat."
+      ]
+    },
+    { "controls": true, "h": "Kontrol" },
+    {
+      "h": "Poin dan level",
+      "p": [
+        "Poin didapat dari menghapus baris, dan nilai setiap baris naik sesuai levelmu: tabel di bawah adalah nilai dasarnya, dikalikan dengan level yang sedang kamu mainkan. Menjatuhkan balok dengan cepat juga memberi poin — satu poin per langkah untuk soft drop dengan Panah Bawah, dua per langkah untuk hard drop dengan Space.",
+        "Di level satu, balok turun kira-kira sekali per detik. Setiap kali kamu menghapus 10 baris, level naik dan balok jatuh makin cepat — di level 5 kira-kira dua kali lebih cepat, dan di level 10 sekitar tiga kali lebih cepat. Tidak ada level terakhir: pertanyaannya cuma seberapa lama kamu bisa bertahan."
+      ],
+      "table": {
+        "head": ["Kejadian", "Poin"],
+        "rows": [
+          ["Satu baris terhapus", "100 × level"],
+          ["Dua baris sekaligus", "300 × level"],
+          ["Tiga baris sekaligus", "500 × level"],
+          ["Empat baris — Quad", "800 × level"],
+          ["Soft drop, per langkah", "1"],
+          ["Hard drop, per langkah", "2"]
+        ]
+      }
+    },
+    {
+      "h": "Lencana balok",
+      "table": {
+        "head": ["Lencana", "Poin"],
+        "rows": [
+          ["🧱 Penyusun Balok", "Di bawah 500"],
+          ["🎯 Penghapus Baris", "500 sampai 1.499"],
+          ["💥 Raja Kombo", "1.500 sampai 2.999"],
+          ["🌈 Master Baris", "3.000 sampai 4.999"],
+          ["🏆 Juara Balok", "5.000 sampai 7.999"],
+          ["👑 Grand Master", "8.000 atau lebih"]
+        ]
+      }
+    },
+    {
+      "h": "Dari arcade ke browser",
+      "p": [
+        "Tetris diciptakan pada 1985 oleh Alexey Pajitnov, peneliti di Akademi Ilmu Pengetahuan Uni Soviet di Moskow. Namanya gabungan dari \"tetra\" — bahasa Yunani untuk empat, karena setiap balok terdiri dari empat kotak — dan tenis, olahraga favorit Pajitnov. Versi pertamanya berjalan di komputer Electronika 60, dan baloknya tersusun dari karakter teks.",
+        "Game ini mendunia lewat Nintendo Game Boy pada 1989, dijual satu paket dengan konsolnya, dan menjadi salah satu game terlaris sepanjang masa — lebih dari 100 juta kopi untuk versi itu saja. Balok jatuhnya dan perburuan Tetris empat baris sudah ditiru di ratusan game sejak itu, tapi aturan aslinya tidak pernah berubah: penuhi baris, hapus baris, jangan biarkan tumpukan sampai ke atas."
+      ]
+    },
+    {
+      "h": "Tips menyusun lebih tinggi",
+      "ol": [
+        "Siapkan sumur. Sisakan satu kolom kosong di salah satu sisi tumpukan supaya balok I lurus selalu bisa masuk untuk Quad — empat baris sekaligus bernilai sama dengan delapan baris tunggal.",
+        "Perhatikan kotak Berikutnya. Balok setelah yang sekarang ditampilkan di sebelah kanan; rencanakan tempat untuk keduanya sebelum menaruh yang pertama.",
+        "Main rata. Permukaan rata tanpa lubang dalam jauh lebih mudah diisi daripada permukaan yang bergerigi — lubang yang terkubur di bawah balok lain hanya bisa dibersihkan lewat baris di atasnya.",
+        "Manfaatkan bayangan balok. Garis samar di bawah balok yang jatuh menunjukkan persis tempat mendaratnya, jadi kamu bisa mengecek penempatan yang sulit sebelum memutuskan.",
+        "Jatuhkan cepat, putuskan lebih cepat. Soft drop memberi satu poin per langkah dan hard drop dua, tapi untung terbesarnya adalah waktu: menjatuhkan dengan cepat dan yakin menyisakan lebih banyak waktu berpikir untuk balok berikutnya.",
+        "Di HP, tahan tombol untuk terus bergerak. Tekan dan tahan ◀ atau ▶ untuk menggeser melintasi papan, dan ketuk ⟳ sekali untuk setiap seperempat putaran."
+      ]
+    },
+    {
+      "h": "Game puzzle lainnya",
+      "p": [
+        "Untuk puzzle yang lebih santai, geser dan gabungkan permata di [[2048]] atau masukkan potongan ke papan di [[block-puzzle]]. Kalau lebih suka menguji ingatan daripada kemampuan menyusun, buka kartu-kartu di [[memory-match]]. Semua game asah otak ada di [[cat:puzzle|game puzzle]]."
+      ]
+    },
+    {
+      "faq": [
+        ["Bagaimana cara memutar balok?", "Tekan Panah Atas atau X di keyboard, atau ketuk tombol ⟳ di bawah papan kalau main di HP. Balok berputar searah jarum jam, dan kalau mepet ke dinding atau balok lain, balok itu bergeser satu kotak ke samping supaya muat."],
+        ["Apa itu Quad?", "Menghapus empat baris dengan satu balok — hanya balok I lurus yang bisa, karena cuma balok itu yang tingginya atau lebarnya empat kotak. Nilainya 800 poin dikali levelmu, skor tunggal terbesar di game ini."],
+        ["Seberapa cepat balok jatuh?", "Di level satu kira-kira sekali per detik. Setiap kali kamu menghapus 10 baris, level naik dan kecepatannya bertambah, jadi di level 5 balok jatuh kira-kira dua kali lebih cepat daripada di awal."],
+        ["Apa itu bayangan balok?", "Garis samar di bawah balok yang jatuh menunjukkan persis tempat balok itu mendarat kalau kamu jatuhkan sekarang. Bayangan ini mengikuti balok saat kamu geser dan putar, jadi tidak ada kejutan."],
+        ["Bisakah aku menyimpan balok untuk nanti?", "Tidak di versi ini — tidak ada kotak simpan. Kotak Berikutnya menunjukkan balok yang akan datang, jadi kuncinya adalah merencanakan dua balok ke depan, bukan menyimpan satu."],
+        ["Apa yang terjadi kalau tumpukan sampai ke atas?", "Permainan berakhir begitu balok baru tidak punya tempat mendarat. Skor, jumlah baris, dan levelmu ditampilkan di kartu hasil, dan skor terbaikmu disimpan di browser ini."],
+        ["Apakah skor terbaikku disimpan?", "Ya. Skor terbaikmu disimpan di browser ini pada perangkat ini, dan ditampilkan di bagian atas layar serta di kartu mulai."],
+        ["Apakah ini Tetris resmi?", "Bukan. Balok Jatuh adalah game buatan kami sendiri untuk situs ini, terinspirasi dari genre klasik. Game ini tidak berafiliasi dengan maupun didukung oleh The Tetris Company. Tetris adalah merek dagang milik pemiliknya."]
+      ],
+      "h": "Pertanyaan"
+    }
+  ],
+  "nameNote": "Balok Jatuh: pemain Indonesia menyebut genre ini \"game Tetris\" atau \"game balok\" (tag \"Game Tetris\" di CrazyGames Indonesia, Poki Indonesia: \"susun setiap bentuk Tetris yang jatuh\"); karena Tetris merek dagang, dipilih nama deskriptif dan nama lain masuk aka."
+}

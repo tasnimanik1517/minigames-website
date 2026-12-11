@@ -1,0 +1,77 @@
+{
+  "title": "Cocokkan Permata",
+  "aka": ["game cocokkan 3", "game match 3", "game permata", "game cocok permata", "game berlian match 3", "game tukar permata", "game seperti candy crush", "gem match"],
+  "seoTitle": "Cocokkan Permata – Main Game Match 3 Online Gratis",
+  "description": "Main Cocokkan Permata gratis: tukar permata bersebelahan agar tiga atau lebih sejajar. Waktumu 60 detik — reaksi berantai melipatgandakan poin.",
+  "tagline": "Enam puluh detik. Enam permata. Berapa banyak yang bisa kamu cocokkan?",
+  "time": "1 menit",
+  "lede": "Enam warna, enam bentuk, enam puluh detik. Tukar dua permata yang bersebelahan agar tiga atau lebih yang sejenis sejajar, lalu mereka pecah, permata di atasnya turun, dan permata baru berjatuhan — dan kalau yang baru itu membentuk pasangan sendiri, poinnya berlipat. Inilah aturan paling sederhana di game puzzle sekaligus yang paling susah ditinggalkan: satu tukar lagi, satu rantai lagi, satu rekor lagi.",
+  "controls": [
+    ["Klik sebuah permata, lalu permata di sebelahnya", "Menukar kedua permata"],
+    ["Geser sebuah permata", "Menukarnya ke arah geseranmu"],
+    ["Tombol panah", "Menggerakkan kursor; Enter memilih permata, lalu tombol panah menukarnya"],
+    ["Tombol petunjuk", "Menyorot tukaran yang menghasilkan pasangan"],
+    ["Tombol jeda di bagian atas", "Menjeda waktu 60 detik (juga berhenti sendiri kalau kamu pindah tab)"]
+  ],
+  "sections": [
+    {
+      "h": "Cara main Cocokkan Permata",
+      "p": [
+        "Tekan Main dan waktu mulai berjalan: 60 detik. Klik sebuah permata, lalu klik permata di sebelahnya untuk menukarnya — atau cukup geser permata ke arah yang kamu mau. Kalau tukaran itu membuat tiga permata sewarna atau lebih sejajar dalam satu baris atau kolom, permata itu hilang dan kamu dapat skor. Kalau tidak menghasilkan pasangan, permatanya langsung kembali ke tempat semula, jadi tebakan yang salah cuma membuang sedikit waktu.",
+        "Permata yang cocok menghilang dan semua yang di atasnya turun, yang sering kali langsung membentuk pasangan kedua dengan sendirinya. Reaksi berantai ini — kaskade — melipatgandakan poinmu, jadi papan yang beruntung bisa mengubah satu tukaran menjadi rentetan pecahan. Begitu waktu mencapai nol, skormu final."
+      ]
+    },
+    { "controls": true, "h": "Kontrol" },
+    {
+      "h": "Cara menghitung skor",
+      "p": [
+        "Setiap permata yang kamu pecahkan bernilai 10 poin, dikalikan dengan kaskade tempatnya berada: pasangan pertama dari satu tukaran dihitung ×1, reaksi berantai berikutnya ×2, yang selanjutnya ×3, dan seterusnya. Pasangan yang lebih panjang memecahkan lebih banyak permata sekaligus, jadi empat sejajar bernilai lebih tinggi daripada tiga sejajar — dan menyiapkan kaskade jauh lebih menguntungkan daripada mengambil pasangan pertama yang kamu lihat.",
+        "Tidak ada hukuman untuk tukaran yang tidak menghasilkan pasangan, dan petunjuknya tidak terbatas: tombol petunjuk selalu menunjukkan tukaran yang berhasil. Satu-satunya yang habis adalah waktu, jadi pakai untuk mencocokkan, bukan untuk melamun."
+      ],
+      "table": {
+        "head": ["Kejadian", "Poin"],
+        "rows": [
+          ["Tiap permata pecah, pasangan pertama", "10"],
+          ["Tiap permata pecah, kaskade kedua", "20"],
+          ["Tiap permata pecah, kaskade ketiga", "30"],
+          ["Empat sejajar", "40 atau lebih, sebelum bonus kaskade"]
+        ]
+      }
+    },
+    {
+      "h": "Dari Bejeweled sampai Candy Crush",
+      "p": [
+        "Ide cocokkan tiga lebih tua daripada smartphone: Shariki, game DOS tahun 1994, sudah membuat pemain menukar permata di sebuah papan kotak, tapi Bejeweled, yang dirilis PopCap Games pada 2001, yang menjadikan tukar permata salah satu format puzzle paling banyak dimainkan di dunia. Aturannya persis seperti ini — tukar yang bersebelahan, cocokkan tiga, lihat mereka pecah.",
+        "Candy Crush Saga, yang diluncurkan King pada 2012, membawa ide yang sama ke HP dengan batas waktu, batas langkah, dan peta berisi ratusan level, lalu menjadi salah satu game mobile dengan pendapatan tertinggi sepanjang masa. Versi ini mempertahankan semangat aslinya: satu papan, satu menit, dan yang penting hanya skornya."
+      ]
+    },
+    {
+      "h": "Tips mendapat skor lebih besar",
+      "ol": [
+        "Cari kaskadenya, bukan sekadar pasangannya. Tukaran yang menjatuhkan permata ke pasangan kedua bernilai dua kali lipat, dan yang ketiga tiga kali lipat.",
+        "Cocokkan di bagian bawah papan lebih dulu. Permata jatuh dari atas, jadi pasangan di bawah mengguncang lebih banyak bagian papan daripada pasangan di atas.",
+        "Empat sejajar memecahkan empat permata dan sering memicu kaskade — hampir selalu lebih berharga daripada dua pasangan tiga yang terpisah.",
+        "Pakai tombol petunjuk saat papan terlihat buntu. Petunjuk menemukan tukaran yang berhasil dalam sekejap, dan tidak ada hukuman untuk memakainya.",
+        "Saat waktu tersisa kurang dari 15 detik, berhenti berburu kaskade dan ambil setiap pasangan yang kamu lihat — pasangan kecil yang sudah masuk lebih baik daripada pasangan besar yang tak pernah terjadi."
+      ]
+    },
+    {
+      "h": "Game puzzle lainnya",
+      "p": [
+        "Kalau lebih suka menggeser ubin daripada menukar permata, kejar ubin 2048 di [[2048]]. Untuk game mencocokkan yang lebih santai tanpa batas waktu sama sekali, buka pasangan kartu di [[memory-match]]. Semua puzzle ada di [[cat:puzzle|game puzzle]]."
+      ]
+    },
+    {
+      "h": "Pertanyaan",
+      "faq": [
+        ["Apa yang terjadi kalau tukaranku tidak menghasilkan pasangan?", "Tidak ada yang buruk. Kedua permata langsung kembali ke tempatnya, skormu tidak berubah, dan waktu terus berjalan. Tidak ada hukuman untuk tebakan yang salah."],
+        ["Apa itu kaskade?", "Saat permata yang pecah membuat permata baru turun ke tempatnya dan permata itu membentuk pasangan dengan sendirinya. Pasangan pertama dari satu tukaran dihitung ×1, kaskade berikutnya ×2, lalu ×3, dan seterusnya."],
+        ["Bagaimana kalau tidak ada langkah tersisa?", "Papan mengacak dirinya sendiri secara otomatis dan permainan berlanjut — kamu tidak akan pernah terjebak di papan buntu."],
+        ["Berapa lama satu ronde?", "60 detik. Jam di bagian atas menghitung mundur, berubah merah di sepuluh detik terakhir, dan ronde langsung berakhir begitu mencapai nol."],
+        ["Apakah skor terbaikku disimpan?", "Ya. Skor terbaikmu disimpan di browser ini pada perangkat ini, dan ditampilkan di bagian atas layar serta di kartu mulai."],
+        ["Bisakah waktunya dijeda?", "Bisa. Pakai tombol jeda di bagian atas, dan permainan juga berhenti sendiri kalau kamu pindah ke tab atau aplikasi lain, jadi waktu tidak berjalan saat kamu tidak melihat."]
+      ]
+    }
+  ],
+  "nameNote": "Cocokkan Permata: Poki Indonesia menamai genre ini \"Game Cocokkan 3\" dan CrazyGames Indonesia \"Game Mencocokkan 3\"; judul memakai kata kerja yang sama ditambah \"permata\"."
+}

@@ -10,13 +10,13 @@
     ["Toque ou clique num botão", "Acendê-lo e tocar a nota dele"],
     ["Teclas 1 a 4, ou as setas", "Verde, vermelho, amarelo e azul, nessa ordem"],
     ["Botão de pausa, no alto", "Pausar o jogo (ele também pausa sozinho se você trocar de aba)"],
-    ["Botão de jogar de novo", "Começar uma sequência nova desde a rodada um"]
+    ["Botão Jogar de novo", "Começar uma sequência nova desde a rodada um"]
   ],
   "sections": [
     {
       "h": "Como jogar Sequência de Cores",
       "p": [
-        "Toque em Começar e os botões entram em ação. Verde, vermelho, amarelo e azul acendem um de cada vez, cada um com a sua nota, numa sequência que você precisa decorar. Quando a sequência termina, o aviso muda para a sua vez: toque nos botões exatamente na mesma ordem.",
+        "Toque em Começar a observar e os botões entram em ação. Verde, vermelho, amarelo e azul acendem um de cada vez, cada um com a sua nota, numa sequência que você precisa decorar. Quando a sequência termina, o aviso muda para a sua vez: toque nos botões exatamente na mesma ordem.",
         "Acertou, e um passo novo entra no fim da sequência, então a rodada dois tem duas luzes, a rodada três tem três, e assim por diante. Tocou no botão errado, o jogo acaba ali mesmo, com o número de rodadas que você repetiu e uma medalha para a sua memória. O seu recorde fica salvo neste aparelho."
       ]
     },

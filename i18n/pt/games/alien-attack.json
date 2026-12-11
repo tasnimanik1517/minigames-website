@@ -15,7 +15,7 @@
     {
       "h": "Como jogar Ataque Alienígena",
       "p": [
-        "Toque em Começar e os invasores iniciam a marcha. Mova o canhão com as setas ou arrastando na tela, e aperte Space — ou toque no botão de atirar — para disparar. Cada tiro sobe e destrói um invasor. Os invasores andam de lado todos juntos, descem uma fileira sempre que chegam a uma borda e atiram de volta em você.",
+        "Toque em Começar a defender e os invasores iniciam a marcha. Mova o canhão com as setas ou arrastando na tela, e aperte Space — ou toque no botão de atirar — para disparar. Cada tiro sobe e destrói um invasor. Os invasores andam de lado todos juntos, descem uma fileira sempre que chegam a uma borda e atiram de volta em você.",
         "Você tem três vidas. Um tiro alienígena que acerta o canhão custa uma vida, e se qualquer invasor chegar à linha verde do chão, o jogo acaba na hora. Elimine todos os invasores para fechar a onda: você ganha 100 pontos de bônus e uma onda mais rápida entra no lugar."
       ]
     },
@@ -64,14 +64,14 @@
         "Fique embaixo de um buraco, não de uma coluna. Os tiros alienígenas saem do invasor mais baixo de cada coluna, então o lugar mais seguro é embaixo de uma coluna que você já limpou.",
         "Aproveite as bordas. Os invasores descem uma fileira quando chegam a uma borda, então deixe eles marcharem — cada virada traz o grupo mais para baixo, e os seus tiros ficam mais fáceis à medida que a formação encolhe.",
         "Fique de olho no OVNI. Ele cruza o topo rapidinho e vale 100 pontos, mais que três lulas — mas nunca corra tanto atrás dele a ponto de entrar na frente de um tiro alienígena.",
-        "Um tiro de cada vez, mirado. Você só pode ter três tiros seus na tela, então atirar a esmo desperdiça munição. Espere um invasor entrar na sua linha e aí dispare.",
+        "Mire em vez de sair atirando. Você só pode ter três tiros seus na tela, então atirar a esmo desperdiça munição. Espere um invasor entrar na sua linha e aí dispare.",
         "No celular, arraste com um polegar para mover e toque no botão de atirar com o outro. O canhão segue o seu dedo, então dá para continuar andando enquanto atira."
       ]
     },
     {
-      "h": "Mais jogos de fliperama",
+      "h": "Mais jogos de arcade",
       "p": [
-        "Para outro clássico rápido de só mais uma partida, destrua os tijolos em [[brick-breaker]] ou acerte as toupeiras em [[whack-a-mole]]. Se prefere voar em vez de atirar, bata as asas entre os canos em [[flying-bird]]. Todos os jogos rápidos de só mais uma partida estão em [[cat:arcade|jogos de fliperama]]."
+        "Para outro clássico rápido de só mais uma partida, destrua os tijolos em [[brick-breaker]] ou acerte as toupeiras em [[whack-a-mole]]. Se prefere voar em vez de atirar, bata as asas entre os canos em [[flying-bird]]. Todos os jogos rápidos de só mais uma partida estão em [[cat:arcade|jogos de arcade]]."
       ]
     },
     {

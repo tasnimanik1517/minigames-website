@@ -1,0 +1,99 @@
+{
+  "title": "Puzzle Balok",
+  "aka": ["block puzzle", "game block puzzle", "game puzzle balok", "teka-teki balok", "susun balok", "puzzle balok kayu", "game balok jeli", "block puzzle online"],
+  "seoTitle": "Puzzle Balok – Main Block Puzzle Online Gratis",
+  "description": "Main Puzzle Balok gratis: seret balok jeli ke papan, penuhi baris dan kolom untuk menghapusnya, rangkai kombo. Tanpa batas waktu, progres tersimpan.",
+  "tagline": "Penuhi satu garis, lihat meletus, rangkai kombonya.",
+  "time": "5–15 menit",
+  "lede": "Puzzle santai dengan letupan yang memuaskan. Kamu mendapat tiga balok jeli sekaligus; taruh di mana saja yang muat, dan setiap baris atau kolom yang penuh akan meletus dan memberi ruang. Tidak ada jam dan tidak ada gravitasi, jadi setiap langkah bisa kamu pikirkan baik-baik.",
+  "controls": [
+    ["Seret balok", "Mengambilnya dari baki lalu menaruhnya di papan"],
+    ["Ketuk balok, lalu ketuk papan", "Menaruhnya tanpa menyeret"],
+    ["1, 2, 3", "Memilih balok dengan keyboard"],
+    ["Tombol panah, lalu Enter", "Menggeser garis bantu lalu menaruh balok"],
+    ["Esc", "Mengembalikan balok yang dipilih"]
+  ],
+  "sections": [
+    {
+      "h": "Cara main Puzzle Balok",
+      "p": [
+        "Tiga balok menunggu di baki di bawah papan. Seret masing-masing ke ruang yang muat untuk semua kotaknya. Balok tidak bisa diputar, jadi balok siku yang terbuka ke kiri akan selalu terbuka ke kiri.",
+        "Begitu satu baris atau kolom terisi penuh, garis itu terhapus dan kotak-kotaknya kosong lagi. Setelah ketiga balok tertaruh, kamu mendapat tiga balok baru. Permainan berakhir kalau tidak ada satu pun balok di tanganmu yang muat di mana pun di papan."
+      ]
+    },
+    { "h": "Kontrol", "controls": true },
+    {
+      "h": "Penilaian",
+      "p": [
+        "Setiap kotak yang kamu taruh bernilai satu poin. Poin besarnya datang dari menghapus garis, dan menghapus beberapa garis sekaligus jauh lebih berharga daripada menghapusnya satu per satu."
+      ],
+      "table": {
+        "head": ["Yang kamu lakukan", "Papan 8×8", "Papan 10×10"],
+        "rows": [
+          ["Menaruh balok", "1 per kotak", "1 per kotak"],
+          ["Menghapus 1 garis", "80", "100"],
+          ["Menghapus 2 garis sekaligus", "240", "300"],
+          ["Menghapus 3 garis sekaligus", "480", "600"],
+          ["Menghapus 4 garis sekaligus", "800", "1.000"],
+          ["Mengosongkan seluruh papan", "Bonus +240", "Bonus +300"]
+        ]
+      }
+    },
+    {
+      "h": "Kombo",
+      "p": [
+        "Hapus garis di beberapa giliran berturut-turut dan kamu membangun kombo. Penghitung di samping skormu menunjukkannya, dan setiap langkahnya menambah setengah lagi pada poin garismu: penghapusan kedua berturut-turut dibayar 1,5 kali, yang ketiga dua kali, yang keempat dua setengah kali, dan seterusnya.",
+        "Kamu tidak harus menghapus garis di setiap penempatan. Kombo bertahan selama dua penempatan tanpa penghapusan, dan berakhir di penempatan ketiga. Jadi masih ada ruang untuk menyiapkan penghapusan besar berikutnya tanpa kehilangan rentetanmu."
+      ]
+    },
+    {
+      "h": "Tips supaya main lebih lama",
+      "ol": [
+        "Sisakan ruang 3×3 di suatu tempat. Balok persegi besar itulah yang paling sering mengakhiri permainan.",
+        "Sisakan juga ruang untuk balok panjang: satu baris atau kolom kosong sepanjang lima kotak membuat balok 1×5 tetap aman.",
+        "Hindari menyisakan kotak kosong tunggal yang dikelilingi balok. Hanya balok satu kotak yang bisa mengisinya.",
+        "Taruh balok yang paling merepotkan lebih dulu, selagi papan masih punya pilihan paling banyak.",
+        "Bangun garis di dekat pinggir dan pojok, dan biarkan bagian tengah tetap kosong, supaya setiap bentuk masih punya tempat.",
+        "Balok abu-abu di baki berarti tidak ada tempat untuknya di papan saat ini. Hapus satu garis sebelum kamu cuma memegang balok abu-abu.",
+        "Siapkan dua garis yang bisa dituntaskan oleh balok yang sama, lalu hapus keduanya sekaligus untuk bonus ganda."
+      ]
+    },
+    {
+      "h": "Dua ukuran papan",
+      "dl": [
+        ["8×8 Klasik", "Papan standar. Cukup sempit sehingga setiap penempatan berarti, dengan 80 poin untuk satu garis."],
+        ["10×10 Besar", "Lebih banyak ruang untuk merencanakan dan bangkit dari pembagian balok yang buruk. Garisnya lebih panjang, jadi setiap penghapusan bernilai lebih besar."]
+      ]
+    },
+    {
+      "h": "Pembagian yang adil dan permainan tersimpan",
+      "p": [
+        "Saat tiga balok baru dibagikan, game memeriksa bahwa setidaknya satu di antaranya muat, jadi kamu tidak akan pernah kalah karena pembagian yang mustahil dimainkan. Ke-37 bentuk, dari balok satu kotak sampai persegi 3×3, muncul dengan peluang berbeda; balok kecil dan sedang paling sering muncul.",
+        "Papan, balok, dan skormu disimpan di perangkat ini setelah setiap langkah, terpisah untuk setiap ukuran papan, bersama skor terbaikmu."
+      ]
+    },
+    {
+      "h": "Puzzle dari poliomino",
+      "p": [
+        "Setiap balok di game ini adalah poliomino: bentuk yang tersusun dari kotak-kotak yang bersambung sisi ke sisi. Matematikawan Solomon Golomb memberi nama itu pada 1953 dan kemudian menulis satu buku utuh tentangnya. Domino punya dua kotak, tromino tiga, tetromino empat, dan pentomino lima.",
+        "Puzzle mengisi papan dengan poliomino sudah lama muncul di media cetak. Menaruhnya satu per satu dan menghapus garis yang penuh adalah ide yang lebih baru, yang populer di HP karena permainan bisa dijeda setelah langkah mana pun dan dilanjutkan lagi nanti."
+      ]
+    },
+    {
+      "h": "Game lain yang bisa dicoba",
+      "p": [
+        "Kalau suka menyusun dan mencocokkan, coba [[2048]] berikutnya, atau urutkan tabung warna-warni di [[ball-sort]]. Kalau ingin yang lebih iseng, gabungkan berbagai hal jadi sesuatu yang baru di [[endless-craft]]. Lainnya ada di [[cat:puzzle|game puzzle]]."
+      ]
+    },
+    {
+      "h": "Pertanyaan",
+      "faq": [
+        ["Bisakah balok diputar?", "Tidak. Seperti kebanyakan game sejenis, balok selalu mempertahankan bentuk yang kamu lihat di baki. Menyiasati hal itu adalah bagian dari puzzle-nya."],
+        ["Apakah ada batas waktu?", "Tidak. Pikirkan setiap langkah selama yang kamu mau."],
+        ["Kenapa salah satu balokku berwarna abu-abu?", "Balok itu sedang tidak muat di mana pun di papan. Balok itu bisa dipakai lagi begitu ada garis yang terhapus dan membuka ruang."],
+        ["Bagaimana cara main di HP?", "Seret balok dengan jarimu. Balok melayang sedikit di atas ujung jari supaya kamu bisa melihat tempat mendaratnya, dan kotak-kotaknya menyala sebelum kamu melepaskannya."]
+      ]
+    }
+  ],
+  "nameNote": "Puzzle Balok: judul yang dipakai FRVR Indonesia (\"Teka-Teki Susun Balok - Main Puzzle Balok Gratis\"); nama Inggris \"block puzzle\" yang juga banyak dicari masuk aka."
+}

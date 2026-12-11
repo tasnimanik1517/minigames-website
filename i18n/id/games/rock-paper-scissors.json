@@ -1,0 +1,81 @@
+{
+  "title": "Batu Gunting Kertas",
+  "aka": [
+    "game batu gunting kertas",
+    "suit jepang",
+    "suit",
+    "suwit",
+    "gunting batu kertas",
+    "batu kertas gunting",
+    "janken",
+    "suit online lawan komputer"
+  ],
+  "seoTitle": "Batu Gunting Kertas – Main Suit Online Lawan Komputer",
+  "description": "Main Batu Gunting Kertas online melawan komputer yang mempelajari kebiasaanmu, atau bareng teman online maupun di satu perangkat. Gratis.",
+  "tagline": "Bisakah kamu mengakali komputer yang terus belajar?",
+  "time": "1–3 menit",
+  "lede": "Batu Gunting Kertas melawan komputer yang bisa mempelajari kebiasaanmu. Main ronde tanpa akhir atau pertandingan best-of, atau oper perangkatnya ke teman.",
+  "controls": [
+    [
+      "R, P, atau S",
+      "Memainkan Batu, Kertas, atau Gunting"
+    ],
+    [
+      "Klik atau ketuk",
+      "Memilih langkah"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Aturan",
+      "p": [
+        "Kamu dan lawanmu masing-masing memilih Batu, Gunting, atau Kertas, lalu kedua tangan diperlihatkan. Batu menghancurkan Gunting, Gunting memotong Kertas, dan Kertas membungkus Batu. Kalau pilihannya sama, hasilnya seri.",
+        "Main ronde tanpa akhir, atau pilih Best of 3 atau Best of 5 di pengaturan. Saat melawan komputer, rentetan kemenanganmu dan rekor rentetan terbaikmu dicatat."
+      ]
+    },
+    {
+      "h": "Kontrol",
+      "controls": true
+    },
+    {
+      "h": "Cara komputer memilih",
+      "dl": [
+        [
+          "Mudah",
+          "Memilih benar-benar acak, jadi setiap langkah punya peluang yang sama."
+        ],
+        [
+          "Normal",
+          "Setelah beberapa ronde, komputer menyadari langkah yang paling sering kamu pakai dan sering memainkan langkah yang mengalahkannya."
+        ],
+        [
+          "Sulit",
+          "Mengingat apa yang biasanya kamu mainkan setelah satu atau dua langkah terakhirmu, lalu memainkan penangkalnya. Komputer juga menambahkan sedikit unsur acak supaya dirinya sendiri tidak mudah ditebak."
+        ]
+      ],
+      "p": [
+        "Untuk mengalahkan level Sulit, hindari pola. Mengulang langkah setelah menang, atau selalu berganti ke langkah yang seharusnya mengalahkan langkah terakhirmu, adalah kebiasaan yang paling cepat dipelajarinya."
+      ]
+    },
+    {
+      "h": "Main bareng teman",
+      "p": [
+        "Untuk main online, ketuk tombol main online dan kirim tautannya ke temanmu. Kalian berdua memilih langkah, dan tidak ada yang bisa melihat pilihan lawan sampai keduanya selesai memilih. Lalu kedua tangan diperlihatkan bersamaan, dan skor dicatat untuk kalian berdua.",
+        "Untuk berbagi satu perangkat, pilih mode 2 pemain di pengaturan. Pemain 1 mengetuk sebuah langkah, yang tetap tersembunyi. Lalu Pemain 2 memilih, dan kedua tangan diperlihatkan bersamaan."
+      ]
+    },
+    {
+      "h": "Asal-usulnya",
+      "p": [
+        "Permainan tangan seperti ini sudah dimainkan di Asia Timur selama berabad-abad. Versi yang dikenal sebagian besar dunia menyebar dari Jepang, tempat permainan ini disebut janken, sepanjang abad ke-20 — itulah sebabnya di Indonesia sering disebut suit Jepang, untuk membedakannya dari suit gajah-orang-semut. Kini permainan ini dipakai di mana-mana untuk memutuskan sesuatu dengan cepat."
+      ]
+    },
+    {
+      "h": "Game lain yang bisa dicoba",
+      "p": [
+        "Kalau kamu senang menebak isi kepala komputer, satu ronde [[tic-tac-toe]] adalah langkah selanjutnya yang pas. Untuk uji kecepatan murni, lihat seberapa cepat reaksimu di [[reaction-time-test]]. Game dua pemain lainnya ada di [[cat:two-player|game 2 pemain]]."
+      ]
+    }
+  ],
+  "nameNote": "Batu Gunting Kertas: nama yang paling umum dipakai di Indonesia (artikel detikINET, RRI \"Indonesia's Suit tradition\", jurnal UMJ \"game gunting-batu-kertas\"); suit/suit Jepang/suwit dan urutan lain masuk aka."
+}

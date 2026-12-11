@@ -1,0 +1,87 @@
+{
+  "title": "Cocokkan Kartu",
+  "aka": ["game memori", "memory game", "game cocokkan kartu", "game mencocokkan gambar", "cari pasangan kartu", "game kartu berpasangan", "game ingatan", "memory match", "tebak pasangan gambar"],
+  "seoTitle": "Cocokkan Kartu – Game Memori Gratis untuk 1 atau 2 Pemain",
+  "description": "Main Cocokkan Kartu online gratis: buka dua kartu, temukan pasangannya, dan raih tiga bintang. Empat ukuran, empat set gambar, sendiri atau 2 pemain.",
+  "tagline": "Buka, ingat, cocokkan. Bisakah kamu dapat tiga bintang?",
+  "time": "1–4 menit",
+  "lede": "Game mencari pasangan klasik dengan tampilan yang ramah. Buka dua kartu sekaligus dan simpan setiap pasangan yang kamu temukan. Main sendiri melawan waktu dan jumlah langkahmu, atau bergantian dengan teman di layar yang sama, dengan gambar hewan, permen, makhluk laut, atau luar angkasa di kartunya.",
+  "controls": [
+    ["Klik atau ketuk kartu", "Membuka kartu"],
+    ["Tombol panah", "Pindah antarkartu"],
+    ["Enter atau Space", "Membuka kartu yang dipilih"]
+  ],
+  "sections": [
+    {
+      "h": "Cara main Cocokkan Kartu",
+      "p": [
+        "Semua kartu mulai dalam keadaan tertutup, dan setiap gambar ada di tepat dua kartu. Buka dua kartu mana saja. Kalau gambarnya cocok, pasangan itu tetap terbuka. Kalau tidak, kedua kartu tertutup lagi, dan tugasmu adalah mengingat letak masing-masing.",
+        "Dalam permainan sendiri, setiap dua kartu yang kamu buka dihitung satu langkah, dan waktu mulai berjalan sejak kartu pertamamu. Temukan semua pasangan dengan langkah sesedikit mungkin."
+      ]
+    },
+    { "h": "Kontrol", "controls": true },
+    {
+      "h": "Ukuran dan bintang",
+      "p": [
+        "Pilih jumlah kartu di opsi di bawah papan. Bintangmu tergantung pada berapa langkah yang kamu butuhkan, dibandingkan dengan jumlah pasangan."
+      ],
+      "table": {
+        "head": ["Ukuran", "Kartu", "Pasangan", "3 bintang", "2 bintang"],
+        "rows": [
+          ["Mudah", "12", "6", "9 langkah atau kurang", "14 atau kurang"],
+          ["Normal", "16", "8", "12 atau kurang", "18 atau kurang"],
+          ["Sulit", "20", "10", "15 atau kurang", "22 atau kurang"],
+          ["Ahli", "30", "15", "23 atau kurang", "33 atau kurang"]
+        ]
+      }
+    },
+    {
+      "h": "Dua pemain di satu layar",
+      "p": [
+        "Pilih 2 pemain dan oper perangkatnya bergantian. Label di bagian atas menyala untuk pemain yang sedang dapat giliran. Temukan pasangan dan kamu dapat satu poin serta jalan lagi; kalau meleset, giliran pindah ke pemain lain. Saat pasangan terakhir ditemukan, pemain dengan pasangan terbanyak menang, dan jumlah yang sama berarti seri.",
+        "Permainan berdua bukan cuma soal ingatanmu sendiri: setiap kartu yang dibuka lawan adalah informasi gratis untukmu, jadi perhatikan giliran mereka sama seriusnya dengan giliranmu."
+      ]
+    },
+    {
+      "h": "Set gambar",
+      "dl": [
+        ["Hewan", "Panda, rubah, burung hantu, katak, unicorn, dan lainnya — set paling mudah untuk pemain cilik karena setiap gambar punya nama yang sudah mereka kenal."],
+        ["Permen", "Donat, cupcake, lolipop, dan kue. Beberapa gambar punya warna yang sama, jadi set ini sedikit lebih menantang."],
+        ["Laut", "Ikan, gurita, kepiting, penyu, dan paus di kartu berwarna biru lembut."],
+        ["Luar angkasa", "Roket, planet, komet, dan astronaut di kartu gelap, dengan beberapa gambar yang sengaja dibuat mirip."]
+      ]
+    },
+    {
+      "h": "Cara mengingat lebih banyak kartu",
+      "ol": [
+        "Sebutkan nama gambarnya dalam hati saat kartu terbuka: \"rubah, kiri atas\". Kata-kata lebih mudah diingat daripada gambar saja.",
+        "Buka kartu dengan urutan tetap, misalnya baris demi baris, supaya kamu selalu tahu kartu mana yang sudah pernah dilihat.",
+        "Kalau kartu pertamamu menunjukkan gambar yang sudah pernah kamu lihat, buka pasangannya. Kalau gambarnya baru, buka kartu yang belum pernah kamu lihat: siapa tahu beruntung, dan kalau tidak, kamu jadi tahu satu kartu lagi.",
+        "Kelompokkan kartu yang sudah kamu ketahui jadi potongan kecil, seperti \"pasangan di pojok\" atau \"dua kucing di baris tengah\".",
+        "Jangan buang langkah untuk kartu yang sudah kamu tahu tidak cocok."
+      ]
+    },
+    {
+      "h": "Kenapa lebih sulit dari kelihatannya",
+      "p": [
+        "Memori kerjamu, bagian yang mencatat hal-hal saat ini, hanya bisa menampung sedikit item sekaligus. Para peneliti sudah lama memperdebatkan jumlahnya: makalah terkenal George Miller tahun 1956 menyebut sekitar tujuh, dan penelitian selanjutnya menunjukkan angka yang lebih dekat ke empat kelompok untuk kebanyakan orang. Papan berisi 30 kartu jauh melampaui itu, itulah sebabnya trik menyebut nama dan mengelompokkan di atas sangat membantu.",
+        "Permainannya sendiri sudah tua dan punya banyak nama. Sering disebut Concentration, yang juga nama kuis televisi Amerika yang dibuat berdasarkan permainan ini, dan di Inggris dikenal sebagai Pairs atau Pelmanism."
+      ]
+    },
+    {
+      "h": "Game lain yang bisa dicoba",
+      "p": [
+        "Latih keterampilan lain dengan [[reaction-time-test]], atau tantang teman main [[tic-tac-toe]]. Untuk permainan penemuan yang santai, coba [[endless-craft]]. Game untuk berdua lainnya ada di [[cat:two-player|game 2 pemain]]."
+      ]
+    },
+    {
+      "h": "Pertanyaan",
+      "faq": [
+        ["Apakah skor terbaikku disimpan?", "Ya. Hasil terbaikmu untuk setiap ukuran, dinilai dari langkah paling sedikit lalu waktu tercepat, disimpan di perangkat ini."],
+        ["Apakah cocok untuk anak-anak?", "Ya. Mode Mudah dengan set Hewan adalah awal yang ramah, dan tidak ada penghitung waktu yang mengakhiri permainan, jadi tidak ada yang kehabisan waktu."],
+        ["Apakah papannya berubah setiap permainan?", "Ya. Gambar dipilih secara acak dari set dan diacak ulang setiap kali."]
+      ]
+    }
+  ],
+  "nameNote": "Cocokkan Kartu: tidak ada satu nama lokal tetap; toko dan portal Indonesia memakai \"game mencocokkan\" (Tokopedia) dan \"cari pasangan\" (Playgama Indonesia), jadi dipilih nama deskriptif ini, dengan \"game memori\" dan \"memory game\" di aka."
+}

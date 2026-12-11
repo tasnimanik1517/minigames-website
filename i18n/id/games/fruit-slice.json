@@ -1,0 +1,90 @@
+{
+  "title": "Potong Buah",
+  "aka": ["game potong buah", "game iris buah", "fruit ninja", "game fruit ninja", "tebas buah", "fruit slice", "game belah buah", "potong buah online"],
+  "seoTitle": "Potong Buah – Main Game Iris Buah Online Gratis",
+  "description": "Main Potong Buah gratis: buah segar melayang dari talenan, geser untuk mengirisnya. Tiga nyawa, poin dobel untuk kombo, dan bom yang wajib dihindari.",
+  "tagline": "Geser. Iris. Jangan sentuh bomnya.",
+  "time": "1 menit",
+  "lede": "Game arcade paling segar di browsermu. Semangka, jeruk, apel, dan kiwi melayang dari talenan, dan jarimu adalah pisaunya. Geser menembus buah untuk membelahnya jadi dua — tiga buah atau lebih dalam satu sabetan adalah kombo dengan poin dobel. Tapi hati-hati: satu buah lolos, satu nyawa hilang, dan sekali menyentuh bom juga memakan satu nyawa. Kamu punya tiga nyawa, jadi buat setiap sabetan berarti.",
+  "controls": [
+    ["Geser atau seret melintasi buah", "Membelah buah jadi dua untuk dapat poin"],
+    ["Tombol jeda di bagian atas", "Menjeda ronde (juga berhenti sendiri kalau kamu pindah tab)"],
+    ["Tombol iris lagi", "Memulai ronde baru"]
+  ],
+  "sections": [
+    {
+      "h": "Cara main Potong Buah",
+      "p": [
+        "Tekan tombol mulai dan buah mulai melayang dari bagian bawah papan. Geser atau seret jari atau mouse melintasi buah untuk membelahnya jadi dua dan dapat 10 poin. Buah melambung naik lalu jatuh lagi karena gravitasi, jadi buah yang kamu abaikan akan jatuh keluar papan — dan setiap buah yang lolos memakan satu dari tiga nyawamu — kecuali di sepuluh detik pertama, masa pemanasan di mana buah yang lolos tidak dihitung, jadi kamu bisa belajar menggeser dulu.",
+        "Bom ikut melayang bercampur dengan buah. Bentuknya hitam, bulat, dan memercikkan api — jangan pernah menggeser menembusnya. Menyentuh bom juga memakan satu nyawa. Kalau ketiga nyawa habis, kamu melihat skor, jumlah buah yang terpotong, dan kombo terbaikmu."
+      ]
+    },
+    { "controls": true, "h": "Kontrol" },
+    {
+      "h": "Poin, kombo, dan nyawa",
+      "p": [
+        "Setiap buah bernilai 10 poin. Iris tiga buah atau lebih dalam satu sabetan dan masing-masing jadi bernilai 20 — begitulah skor besar tercipta. Satu sabetan panjang menembus gerombolan buah jauh lebih berharga daripada tiga potongan kecil yang hati-hati.",
+        "Kamu mulai dengan tiga nyawa. Buah yang jatuh keluar papan tanpa terpotong memakan satu nyawa, begitu juga bom yang tak sengaja kamu iris. Bom yang jatuh keluar papan dengan sendirinya tidak berpengaruh apa-apa, jadi kalau ragu, biarkan bomnya jatuh."
+      ],
+      "table": {
+        "head": ["Kejadian", "Akibatnya"],
+        "rows": [
+          ["🍉 Iris satu buah", "+10 poin"],
+          ["🔪 Iris 3+ dalam satu sabetan", "+20 per buah (kombo)"],
+          ["⬇️ Buah jatuh tanpa terpotong", "Nyawa berkurang satu (kecuali di 10 detik pemanasan)"],
+          ["💣 Bom jatuh tanpa terpotong", "Tidak apa-apa — biarkan jatuh"]
+        ]
+      }
+    },
+    {
+      "h": "Peringkat pemotong",
+      "table": {
+        "head": ["Peringkat", "Poin"],
+        "rows": [
+          ["🌱 Irisan Pertama", "Di bawah 100"],
+          ["🍊 Pencinta Buah", "100 sampai 249"],
+          ["🔪 Penebas Jitu", "250 sampai 499"],
+          ["🍉 Master Iris", "500 sampai 799"],
+          ["⚡ Master Pisau", "800 sampai 1.199"],
+          ["👑 Juara Iris", "1.200 atau lebih"]
+        ]
+      }
+    },
+    {
+      "h": "Dari mesin arcade ke layar sentuh",
+      "p": [
+        "Memotong buah dengan pisau menjadi demam game pada 2010, saat Fruit Ninja dirilis di HP dan mengubah ide sederhana — geser untuk memotong — menjadi salah satu game mobile yang paling banyak diunduh sepanjang masa. Rahasianya ada di rasanya: buah yang pecah jadi dua dengan cipratan jus terasa memuaskan, sesuatu yang tak pernah bisa diberikan oleh tekanan tombol.",
+        "Sejak itu idenya ditiru di banyak sekali game potong-potongan, karena sama sekali tidak butuh tutorial: siapa pun yang pernah memotong apel langsung paham. Versi di sini mempertahankan aturan satu gerakan itu, menambahkan kombo untuk mengiris beberapa buah dalam satu sabetan, dan tetap menjadikan bom sebagai satu-satunya yang tidak boleh kamu sentuh."
+      ]
+    },
+    {
+      "h": "Tips memotong lebih banyak buah",
+      "ol": [
+        "Tunggu buahnya bergerombol. Buah muncul bergelombang, dan satu sabetan menembus tiga buah sekaligus bernilai dua kali lipat per buah — sabar lebih menguntungkan daripada potongan kecil yang cepat.",
+        "Geser memotong lintasannya, bukan langsung ke buahnya. Satu sabetan diagonal panjang melintasi tengah layar bisa menangkap buah di ketinggian berbeda dalam satu gerakan.",
+        "Biarkan bom jatuh. Bom yang jatuh keluar papan tidak merugikanmu apa pun, jadi jangan kejar buah yang ada bom tepat di sebelahnya.",
+        "Iris di puncak lintasan. Buah melambat di titik tertinggi lompatannya, jadi melayang sesaat di sana — saat paling mudah untuk menangkap dua atau tiga sekaligus.",
+        "Di HP, pegang perangkat dengan satu tangan dan geser dengan jari tangan yang lain. Sentilan pendek lebih cepat dan lebih akurat daripada seretan panjang."
+      ]
+    },
+    {
+      "h": "Game arcade lainnya",
+      "p": [
+        "Untuk klasik lain yang bikin ingin main sekali lagi, pukul tikus tanahnya di [[whack-a-mole]]. Kalau lebih suka mendaki daripada memotong, memantul ke langit di [[sky-jump]]. Semua game cepat yang bikin ingin main sekali lagi ada di [[cat:arcade|game arcade]]."
+      ]
+    },
+    {
+      "h": "Pertanyaan",
+      "faq": [
+        ["Bagaimana cara memotong buah?", "Geser atau seret jari atau mouse melintasi buah. Jejak pisau putih menunjukkan arah sabetanmu — apa pun yang dilewati jejak itu akan terpotong."],
+        ["Berapa poin satu buah?", "10 poin kalau sendiri. Iris tiga buah atau lebih dalam satu sabetan dan masing-masing jadi bernilai 20 poin."],
+        ["Apa yang terjadi kalau aku melewatkan buah?", "Buah itu jatuh keluar papan dan kamu kehilangan satu dari tiga nyawa — kecuali di sepuluh detik pertama, masa pemanasan di mana buah yang lolos tidak dihitung. Bom yang jatuh keluar papan tidak pernah memakan nyawa."],
+        ["Apa yang terjadi kalau aku mengiris bom?", "Kamu kehilangan satu nyawa, layar berkedip merah, dan ronde tetap berlanjut. Kalau ketiga nyawa habis, ronde selesai."],
+        ["Berapa nyawa yang aku punya?", "Tiga. Satu nyawa hilang untuk setiap buah yang jatuh tanpa terpotong dan setiap bom yang kamu sentuh."],
+        ["Apakah skor terbaikku disimpan?", "Ya. Skor terbaikmu disimpan di browser ini pada perangkat ini, dan ditampilkan di bagian atas layar serta di kartu mulai."],
+        ["Bisakah permainan dijeda?", "Bisa. Pakai tombol jeda di bagian atas, dan ronde juga berhenti sendiri kalau kamu pindah ke tab atau aplikasi lain."]
+      ]
+    }
+  ],
+  "nameNote": "Potong Buah: judul yang dipakai FRVR Indonesia untuk game sejenis (\"Potong Buah - Main Gratis Online\"); \"fruit ninja\" (merek dagang) dan \"iris buah\" masuk aka."
+}

@@ -1,0 +1,172 @@
+{
+  "title": "Serangan Alien",
+  "aka": [
+    "game tembak alien",
+    "game serangan alien",
+    "game alien",
+    "space invaders",
+    "game space invaders online",
+    "game tembak pesawat luar angkasa",
+    "game tembak-tembakan retro",
+    "alien attack"
+  ],
+  "seoTitle": "Serangan Alien – Game Tembak Luar Angkasa Retro Gratis",
+  "description": "Main Serangan Alien gratis: gerakkan meriam, tembak alien yang turun, jangan biarkan mereka mendarat. Tiga nyawa, gelombang tanpa akhir, UFO bonus.",
+  "tagline": "Game tembak arcade retro — hancurkan alien sebelum mereka mendarat.",
+  "time": "2 menit",
+  "lede": "Klasik arcade tahun 1978, langsung di browsermu. Barisan penyerbu piksel berbaris turun dari atas layar, bergeser ke samping dan makin rendah di setiap langkah, dan meriam hijau kecilmu adalah satu-satunya penghalang antara mereka dan Bumi. Tembak semuanya untuk membersihkan gelombang — tapi gelombang berikutnya datang lebih cepat, dan sesekali UFO merah melesat di bagian atas dengan nilai 100 poin. Kamu punya tiga nyawa, jadi buat setiap tembakan berarti.",
+  "controls": [
+    [
+      "← → atau A / D, atau geser di papan",
+      "Menggerakkan meriammu"
+    ],
+    [
+      "Space, atau tombol TEMBAK",
+      "Menembak"
+    ],
+    [
+      "Tombol jeda di bagian atas",
+      "Menjeda permainan (juga berhenti sendiri kalau kamu pindah tab)"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cara main Serangan Alien",
+      "p": [
+        "Tekan tombol mulai dan para penyerbu mulai berbaris. Gerakkan meriammu dengan tombol panah atau dengan menggeser di papan, lalu tekan Space — atau ketuk tombol TEMBAK — untuk menembak. Pelurumu melesat ke atas dan masing-masing menghancurkan satu penyerbu. Para penyerbu bergeser ke samping bersama-sama, turun satu baris setiap kali mencapai tepi, dan balas menembakmu.",
+        "Kamu punya tiga nyawa. Peluru alien yang mengenai meriammu menghabiskan satu nyawa, dan kalau ada penyerbu yang mencapai garis tanah hijau, permainan langsung berakhir. Bersihkan semua penyerbu untuk menyelesaikan gelombang: kamu dapat bonus 100 poin dan gelombang yang lebih cepat menggantikannya."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kontrol"
+    },
+    {
+      "h": "Poin",
+      "p": [
+        "Tidak semua penyerbu bernilai sama. Cumi kecil di baris paling atas bernilai paling tinggi, kepiting di baris tengah bernilai 20, dan gurita besar di baris bawah bernilai 10. UFO merah yang sesekali melintas di bagian atas layar bernilai 100 poin — tembak setiap kali kamu melihatnya."
+      ],
+      "table": {
+        "head": [
+          "Sasaran",
+          "Poin"
+        ],
+        "rows": [
+          [
+            "👾 Cumi (baris atas)",
+            "30"
+          ],
+          [
+            "🦀 Kepiting (baris tengah)",
+            "20"
+          ],
+          [
+            "🐙 Gurita (baris bawah)",
+            "10"
+          ],
+          [
+            "🛸 UFO merah",
+            "100"
+          ],
+          [
+            "🏆 Bonus gelombang bersih",
+            "100"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Peringkat pembasmi penyerbu",
+      "table": {
+        "head": [
+          "Peringkat",
+          "Poin"
+        ],
+        "rows": [
+          [
+            "🚀 Tembakan Pertama",
+            "Di bawah 100"
+          ],
+          [
+            "👾 Pemburu Penyerbu",
+            "100 sampai 299"
+          ],
+          [
+            "🛡️ Pembela Bumi",
+            "300 sampai 599"
+          ],
+          [
+            "🏆 Jagoan Angkasa",
+            "600 sampai 999"
+          ],
+          [
+            "💎 Penjaga Galaksi",
+            "1.000 sampai 1.499"
+          ],
+          [
+            "👑 Juara Alien",
+            "1.500 atau lebih"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Game yang memicu demam",
+      "p": [
+        "Space Invaders dirilis di Jepang oleh Taito pada 1978, dirancang oleh Tomohiro Nishikado. Game ini termasuk game tembak pertama dengan layar tetap berisi musuh yang bergerak berkelompok, dan langsung menjadi fenomena: tempat-tempat arcade dipenuhi mesinnya, dan konon game ini sampai menyebabkan kelangkaan koin 100 yen di Jepang karena pemain terus memasukkannya ke mesin.",
+        "Nishikado membuat game ini di perangkat keras yang nyaris tak sanggup menggerakkan sprite sebanyak itu, dan percepatannya yang terkenal itu sebenarnya kebetulan: makin banyak penyerbu yang kamu tembak, makin sedikit sprite yang harus digambar prosesor, jadi yang tersisa bergerak makin cepat. Game di sini mempertahankan perilaku itu — beberapa penyerbu terakhir di setiap gelombang adalah yang tercepat, sekaligus yang paling berbahaya."
+      ]
+    },
+    {
+      "h": "Tips membela Bumi",
+      "ol": [
+        "Tembak baris bawah lebih dulu. Penyerbu di bawah adalah yang paling dekat untuk mendarat, dan membersihkan satu kolom membuka jalur ke baris di atasnya.",
+        "Berdirilah di bawah celah, bukan di bawah kolom. Peluru alien datang dari penyerbu paling bawah di setiap kolom, jadi tempat paling aman adalah di bawah kolom yang sudah kamu bersihkan.",
+        "Manfaatkan tepi. Para penyerbu turun satu baris saat mencapai tepi, jadi biarkan mereka berbaris — setiap belokan di tepi membuat mereka makin rendah, dan tembakanmu makin mudah saat formasinya menyempit.",
+        "Awasi UFO-nya. UFO melintas cepat di bagian atas dan bernilai 100 poin, lebih dari tiga cumi — tapi jangan mengejarnya terlalu jauh sampai kamu malah menabrak peluru alien.",
+        "Bidik, jangan asal tembak. Hanya tiga pelurumu yang bisa ada di layar sekaligus, jadi menembak membabi buta cuma membuang peluru. Tunggu sampai penyerbu ada di jalurmu, baru tembak.",
+        "Di HP, geser dengan satu jempol untuk bergerak dan ketuk TEMBAK dengan jempol lainnya. Meriam mengikuti jarimu, jadi kamu bisa terus bergerak sambil menembak."
+      ]
+    },
+    {
+      "h": "Game arcade lainnya",
+      "p": [
+        "Untuk klasik cepat lain yang bikin ketagihan, hancurkan bata di [[brick-breaker]] atau pukul tikus tanah di [[whack-a-mole]]. Kalau lebih suka terbang daripada menembak, kepakkan sayap melewati pipa di [[flying-bird]]. Semua game cepat yang bikin ingin main sekali lagi ada di [[cat:arcade|game arcade]]."
+      ]
+    },
+    {
+      "h": "Pertanyaan",
+      "faq": [
+        [
+          "Bagaimana cara bergerak dan menembak?",
+          "Bergeraklah dengan tombol panah Kiri dan Kanan atau A dan D, atau geser jarimu di papan. Tekan Space — atau ketuk tombol kuning TEMBAK — untuk menembak."
+        ],
+        [
+          "Berapa nyawa yang aku punya?",
+          "Tiga. Peluru alien yang mengenai meriammu menghabiskan satu nyawa, dan meriam muncul kembali dengan perlindungan sesaat supaya tidak bisa terkena dua kali sekaligus."
+        ],
+        [
+          "Apa yang terjadi kalau penyerbu mencapai bawah?",
+          "Permainan langsung berakhir, walaupun kamu masih punya nyawa. Garis hijau di bagian bawah adalah garis pertahanan terakhir."
+        ],
+        [
+          "Kenapa para penyerbu makin cepat?",
+          "Dari dulu memang begitu. Saat kamu menghancurkan penyerbu, jumlah yang harus bergerak makin sedikit, jadi yang tersisa melangkah makin cepat — dan setiap gelombang baru dimulai lebih cepat daripada sebelumnya."
+        ],
+        [
+          "Berapa nilai UFO merah?",
+          "100 poin. UFO melintas di bagian atas layar sesekali, bergerak cepat. Tembak setiap kali kamu punya jalur tembak yang bersih."
+        ],
+        [
+          "Apakah skor terbaikku disimpan?",
+          "Ya. Skor terbaikmu disimpan di browser ini pada perangkat ini, dan ditampilkan di bagian atas layar serta di kartu mulai."
+        ],
+        [
+          "Apakah ini Space Invaders resmi?",
+          "Bukan. Serangan Alien adalah game buatan kami sendiri untuk situs ini, terinspirasi dari genre klasik. Game ini tidak berafiliasi dengan maupun didukung oleh Taito. Space Invaders adalah merek dagang milik pemiliknya."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Serangan Alien: terjemahan langsung yang alami; pemain Indonesia mencari genre ini sebagai \"game tembak alien\" dan nama Space Invaders (merek dagang), keduanya di aka."
+}

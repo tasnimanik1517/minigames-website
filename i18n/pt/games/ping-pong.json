@@ -15,7 +15,7 @@
     {
       "h": "Como jogar Ping Pong",
       "p": [
-        "Toque em Começar e a bola sai do centro. Deslize a sua raquete até ela e rebata de volta para o lado do computador. Se a bola passar pela raquete do computador, o ponto é seu; se passar pela sua, o ponto é do computador. Quem fizer 7 pontos primeiro vence a partida.",
+        "Toque em Começar a partida e a bola sai do centro. Deslize a sua raquete até ela e rebata de volta para o lado do computador. Se a bola passar pela raquete do computador, o ponto é seu; se passar pela sua, o ponto é do computador. Quem fizer 7 pontos primeiro vence a partida.",
         "A bola fica mais rápida a cada rebatida, então as trocas começam tranquilas e terminam frenéticas. O ponto da raquete em que a bola bate decide para onde ela vai: acerte com o meio e ela vai reta, pegue com a ponta e ela sai num ângulo fechado. Use isso para mirar nos cantos que o computador não alcança."
       ]
     },
@@ -53,9 +53,9 @@
       ]
     },
     {
-      "h": "Mais jogos de fliperama",
+      "h": "Mais jogos de arcade",
       "p": [
-        "Se você curte fazer a bola quicar, derrube a parede em [[brick-breaker]] ou mantenha o passarinho no ar em [[flying-bird]]. Para um teste de reflexos mais rápido, jogue [[dino-runner]]. Todos os jogos de fliperama estão em [[cat:arcade|jogos de fliperama]]."
+        "Se você curte fazer a bola quicar, derrube a parede em [[brick-breaker]] ou mantenha o passarinho no ar em [[flying-bird]]. Para um teste de reflexos mais rápido, jogue [[dino-runner]]. Todos os jogos de fliperama estão em [[cat:arcade|jogos de arcade]]."
       ]
     },
     {

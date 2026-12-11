@@ -1,27 +1,54 @@
 {
   "title": "Quebra-Tijolos",
-  "aka": ["quebra tijolos", "breakout", "arkanoid", "jogo de quebrar tijolos", "brick breaker", "jogo da bolinha e tijolos", "quebra-tijolos online", "jogo de quebrar blocos"],
+  "aka": [
+    "quebra tijolos",
+    "breakout",
+    "arkanoid",
+    "jogo de quebrar tijolos",
+    "brick breaker",
+    "jogo da bolinha e tijolos",
+    "quebra-tijolos online",
+    "jogo de quebrar blocos"
+  ],
   "seoTitle": "Quebra-Tijolos – Jogo de Raquete e Bolinha Online Grátis",
   "description": "Jogue Quebra-Tijolos grátis: guie a raquete, rebata a bolinha e destrua os tijolos. Três vidas e bola mais rápida a cada nível. Quantos você quebra?",
   "tagline": "Guie a raquete. Destrua todos os tijolos. Não deixe a bolinha cair.",
   "time": "1 min",
   "lede": "O original do fliperama, direto no navegador. Uma parede de tijolos coloridos, uma bolinha quicando e uma raquete lá embaixo. Guie a raquete para manter a bolinha em jogo, destrua todos os tijolos para passar de nível e veja a bolinha voar mais rápido a cada parede derrubada. A fileira de cima vale mais pontos porque é a mais difícil de alcançar — e as pontas da raquete são o seu volante, mandando a bolinha em ângulos fechados para caçar os cantos mais distantes.",
   "controls": [
-    ["Mova o mouse ou arraste o dedo", "Guiar a raquete"],
-    ["Setas para a esquerda / direita ou A / D", "Também guiam a raquete"],
-    ["Toque, clique ou aperte Space", "Lançar a bolinha"],
-    ["Botão de pausa, no alto", "Pausar o jogo (ele também pausa sozinho se você trocar de aba)"],
-    ["Botão de jogar de novo", "Começar uma partida nova"]
+    [
+      "Mova o mouse ou arraste o dedo",
+      "Guiar a raquete"
+    ],
+    [
+      "Setas para a esquerda / direita ou A / D",
+      "Também guiam a raquete"
+    ],
+    [
+      "Toque, clique ou aperte Space",
+      "Lançar a bolinha"
+    ],
+    [
+      "Botão de pausa, no alto",
+      "Pausar o jogo (ele também pausa sozinho se você trocar de aba)"
+    ],
+    [
+      "Botão Quebrar de novo",
+      "Começar uma partida nova"
+    ]
   ],
   "sections": [
     {
       "h": "Como jogar Quebra-Tijolos",
       "p": [
-        "Toque em Começar e a bolinha fica parada na raquete, esperando. Toque em qualquer lugar, clique ou aperte Space para lançá-la. Ela sobe em direção à parede de tijolos, e cada tijolo em que encosta se despedaça e rende pontos. Guie a raquete com o mouse, o dedo ou as setas para pegar a bolinha quando ela voltar.",
+        "Toque em Começar a quebrar e a bolinha fica parada na raquete, esperando. Toque em qualquer lugar, clique ou aperte Space para lançá-la. Ela sobe em direção à parede de tijolos, e cada tijolo em que encosta se despedaça e rende pontos. Guie a raquete com o mouse, o dedo ou as setas para pegar a bolinha quando ela voltar.",
         "Se a bolinha passar pela raquete, você perde uma das suas três vidas. Destrua todos os tijolos e aparece uma parede nova no próximo nível, com uma bolinha mais rápida. Quando as três vidas acabam, você vê a sua pontuação, quantos tijolos quebrou e qual patente de quebrador isso vale."
       ]
     },
-    { "controls": true, "h": "Controles" },
+    {
+      "controls": true,
+      "h": "Controles"
+    },
     {
       "h": "Pontos, níveis e velocidade",
       "p": [
@@ -32,14 +59,35 @@
     {
       "h": "Patentes de quebrador",
       "table": {
-        "head": ["Patente", "Pontos"],
+        "head": [
+          "Patente",
+          "Pontos"
+        ],
         "rows": [
-          ["🥚 Primeira Rebatida", "Menos de 100"],
-          ["🧱 Quebra-Tijolos", "100 a 299"],
-          ["🔥 Especialista em Destruição", "300 a 599"],
-          ["🏆 Estrela dos Tijolos", "600 a 999"],
-          ["💎 Mestre dos Tijolos", "1.000 a 1.499"],
-          ["👑 Campeão dos Tijolos", "1.500 ou mais"]
+          [
+            "🥚 Primeira Rebatida",
+            "Menos de 100"
+          ],
+          [
+            "🧱 Quebra-Tijolos",
+            "100 a 299"
+          ],
+          [
+            "🔥 Especialista em Destruição",
+            "300 a 599"
+          ],
+          [
+            "🏆 Estrela dos Tijolos",
+            "600 a 999"
+          ],
+          [
+            "💎 Mestre dos Tijolos",
+            "1.000 a 1.499"
+          ],
+          [
+            "👑 Campeão dos Tijolos",
+            "1.500 ou mais"
+          ]
         ]
       }
     },
@@ -61,15 +109,50 @@
       ]
     },
     {
-      "h": "Mais jogos de fliperama",
+      "h": "Mais jogos de arcade",
       "p": [
-        "Para outro clássico de só mais uma partida, toque para bater as asas entre os canos em [[flying-bird]]. Se prefere construir em vez de destruir, empilhe uma torre colorida em [[stack]]. Todos os jogos rápidos de só mais uma partida estão em [[cat:arcade|jogos de fliperama]]."
+        "Para outro clássico de só mais uma partida, toque para bater as asas entre os canos em [[flying-bird]]. Se prefere construir em vez de destruir, empilhe uma torre colorida em [[stack]]. Todos os jogos rápidos de só mais uma partida estão em [[cat:arcade|jogos de arcade]]."
       ]
     },
     {
       "h": "Perguntas frequentes",
       "faq": [
-        ["Este é o Breakout oficial?", "Não. Quebra-Tijolos é um jogo nosso, feito para este site e inspirado num gênero clássico. Ele não tem ligação com a Atari nem é endossado por ela. Breakout é uma marca registrada do seu dono."]
+        [
+          "Como eu movo a raquete?",
+          "Mova o mouse, arraste o dedo pelo jogo ou use as setas para a esquerda e para a direita (ou A e D). No celular, arraste o dedo pela parte de baixo da tela."
+        ],
+        [
+          "Como eu lanço a bolinha?",
+          "Toque em qualquer lugar do jogo, clique ou aperte Space quando a bolinha estiver parada na raquete. Ela sai num ângulo aleatório, então fique pronto para pegá-la."
+        ],
+        [
+          "Como eu controlo para onde a bolinha vai?",
+          "A bolinha rebate na raquete num ângulo que depende de onde ela bate: acerte com o meio e ela sobe reta, acerte perto de uma ponta e ela sai num ângulo fechado. Use as pontas para alcançar os cantos mais distantes da parede."
+        ],
+        [
+          "Quantos pontos vale cada tijolo?",
+          "A fileira de cima vale 50 pontos, depois 40, 30, 20, e a fileira de baixo vale 10. Os tijolos mais altos valem mais porque são mais difíceis de alcançar."
+        ],
+        [
+          "O que acontece quando eu destruo todos os tijolos?",
+          "Você passa para o próximo nível: aparece uma parede nova e a bolinha voa um pouco mais rápido. A velocidade continua subindo a cada nível."
+        ],
+        [
+          "Quantas vidas eu tenho?",
+          "Três. Você perde uma cada vez que a bolinha passa pela raquete. Perdeu as três, fim de jogo."
+        ],
+        [
+          "O meu recorde fica salvo?",
+          "Sim. O seu recorde fica salvo neste navegador, neste aparelho, e aparece no alto da tela e no cartão de início."
+        ],
+        [
+          "Dá para pausar o jogo?",
+          "Sim. Use o botão de pausa no alto, e o jogo também pausa sozinho se você trocar de aba ou de app, então a bolinha nunca cai enquanto você não está olhando."
+        ],
+        [
+          "Este é o Breakout oficial?",
+          "Não. Quebra-Tijolos é um jogo nosso, feito para este site e inspirado num gênero clássico. Ele não tem ligação com a Atari nem é endossado por ela. Breakout é uma marca registrada do seu dono."
+        ]
       ]
     }
   ],

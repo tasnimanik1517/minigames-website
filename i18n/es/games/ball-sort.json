@@ -5,7 +5,7 @@
   "description": "Juega gratis a Ordenar bolas: pasa las bolas entre tubos hasta que cada uno tenga un solo color. Niveles infinitos con solución, pistas y deshacer.",
   "tagline": "Un color por tubo. Relajante, ingenioso e infinito.",
   "time": "2–5 min por nivel",
-  "lede": "Un puzle de ordenar relajante y con mucha más miga de lo que parece. Saca una bola de un tubo de cristal, déjala sobre una bola del mismo color o en un tubo vacío, y sigue hasta que cada tubo tenga un solo color. Los niveles no se acaban nunca, y un solucionador comprueba cada uno antes de que lo veas, así que siempre hay salida.",
+  "lede": "Un puzzle de ordenar relajante y con mucha más miga de lo que parece. Saca una bola de un tubo de cristal, déjala sobre una bola del mismo color o en un tubo vacío, y sigue hasta que cada tubo tenga un solo color. Los niveles no se acaban nunca, y un solucionador comprueba cada uno antes de que lo veas, así que siempre hay salida.",
   "controls": [
     ["Toca un tubo y luego otro", "Sacar la bola de arriba y soltarla en el segundo tubo"],
     ["Toca otra vez el mismo tubo", "Volver a dejar la bola"],
@@ -19,7 +19,7 @@
       "h": "Cómo jugar a Ordenar bolas",
       "p": [
         "Toca un tubo para sacar la bola de arriba y luego toca el tubo al que quieres moverla. Una bola puede caer en un tubo vacío o encima de una bola del mismo color, siempre que ese tubo no esté lleno. En cada tubo caben cuatro bolas.",
-        "Un tubo está terminado cuando tiene cuatro bolas de un mismo color; su borde se vuelve dorado. El nivel se resuelve cuando cada color tiene su propio tubo. Solo se puede mover la bola de arriba de cada tubo, así que casi todo el puzle consiste en desenterrar los colores que quedan escondidos debajo."
+        "Un tubo está terminado cuando tiene cuatro bolas de un mismo color; su borde se vuelve dorado. El nivel se resuelve cuando cada color tiene su propio tubo. Solo se puede mover la bola de arriba de cada tubo, así que casi todo el puzzle consiste en desenterrar los colores que quedan escondidos debajo."
       ]
     },
     {
@@ -50,7 +50,7 @@
     {
       "h": "Todos los niveles tienen solución",
       "p": [
-        "Los niveles no se diseñan a mano. Cada uno se genera a partir de su número: las bolas se mezclan en los tubos y luego un solucionador juega el nivel completo antes de que tú lo veas. Si el solucionador no consigue terminarlo, esa mezcla se descarta y se prueba otra. Por eso todos los niveles tienen al menos una solución, y el nivel 37 es el mismo puzle para todos los jugadores, así que puedes comparar jugadas con un amigo.",
+        "Los niveles no se diseñan a mano. Cada uno se genera a partir de su número: las bolas se mezclan en los tubos y luego un solucionador juega el nivel completo antes de que tú lo veas. Si el solucionador no consigue terminarlo, esa mezcla se descarta y se prueba otra. Por eso todos los niveles tienen al menos una solución, y el nivel 37 es el mismo puzzle para todos los jugadores, así que puedes comparar jugadas con un amigo.",
         "Las mezclas que empiezan demasiado ordenadas, con muchas bolas iguales ya apiladas juntas, también se descartan, así que los primeros niveles son fáciles porque son pequeños, no porque estén medio resueltos."
       ]
     },
@@ -76,19 +76,19 @@
     {
       "h": "Símbolos para daltónicos",
       "p": [
-        "Doce colores son muchos para distinguirlos, sobre todo para quienes tienen daltonismo. Activa los símbolos en las opciones bajo los tubos y cada bola llevará además una pequeña figura blanca: un círculo, un triángulo, un cuadrado, un rombo, una estrella, un corazón, etcétera. Así el puzle funciona sin necesidad de distinguir colores. La opción se recuerda en este dispositivo."
+        "Doce colores son muchos para distinguirlos, sobre todo para quienes tienen daltonismo. Activa los símbolos en las opciones bajo los tubos y cada bola llevará además una pequeña figura blanca: un círculo, un triángulo, un cuadrado, un rombo, una estrella, un corazón, etcétera. Así el puzzle funciona sin necesidad de distinguir colores. La opción se recuerda en este dispositivo."
       ]
     },
     {
       "h": "Más juegos para probar",
       "p": [
-        "Si quieres otro puzle tranquilo y colorido, prueba [[block-puzzle]] o fusiona gemas en [[2048]]. Si te gusta descubrir cosas paso a paso, [[endless-craft]] te deja mezclar elementos sin fin. Hay más en [[cat:puzzle|juegos de puzle]]."
+        "Si quieres otro puzzle tranquilo y colorido, prueba [[block-puzzle]] o fusiona gemas en [[2048]]. Si te gusta descubrir cosas paso a paso, [[endless-craft]] te deja mezclar elementos sin fin. Hay más en [[cat:puzzle|juegos de puzzle]]."
       ]
     },
     {
       "h": "Preguntas frecuentes",
       "faq": [
-        ["¿Puedo mover más de una bola a la vez?", "No. Se mueve una bola cada vez, y eso es lo que convierte los niveles avanzados en un verdadero puzle."],
+        ["¿Puedo mover más de una bola a la vez?", "No. Se mueve una bola cada vez, y eso es lo que convierte los niveles avanzados en un verdadero puzzle."],
         ["¿Se guarda mi progreso?", "Sí. Tu nivel, la posición de cada bola y tus movimientos se guardan en este dispositivo, así que puedes cerrar la página a mitad de un nivel."],
         ["¿Qué hago si me atasco?", "Usa Pista para recibir una sugerencia, deshaz unos cuantos movimientos, añade el tubo extra o reinicia el nivel. Nunca necesitas saltarte un nivel."],
         ["¿Puedo volver a jugar un nivel anterior?", "Puedes volver a empezar desde el nivel 1 en las opciones. Como los niveles salen de su número, serán exactamente iguales que antes."]

@@ -12,13 +12,13 @@
     ["Toque na metade esquerda ou direita da mesa", "Acionar o flipper daquele lado (segure para mantê-lo erguido)"],
     ["Space ou toque", "Lançar a bola"],
     ["Botão de pausa, no alto", "Pausar o jogo (ele também pausa sozinho se você trocar de aba)"],
-    ["Botão de jogar de novo", "Começar uma partida nova com três bolas"]
+    ["Botão Jogar de novo", "Começar uma partida nova com três bolas"]
   ],
   "sections": [
     {
       "h": "Como jogar Pinball",
       "p": [
-        "Toque em Começar e depois toque na tela ou aperte Space para lançar a bola. Ela sobe pelos bumpers e volta descendo em direção aos flippers. Acione na hora certa para mandá-la de volta para cima: o flipper esquerdo é a seta para a esquerda ou a tecla Z, o direito é a seta para a direita ou a tecla /, e no celular você toca na metade esquerda ou direita da mesa. Segure um flipper erguido para segurar a bola e deixá-la parar antes de dar a tacada.",
+        "Toque em Começar a jogar e depois toque na tela ou aperte Space para lançar a bola. Ela sobe pelos bumpers e volta descendo em direção aos flippers. Acione na hora certa para mandá-la de volta para cima: o flipper esquerdo é a seta para a esquerda ou a tecla Z, o direito é a seta para a direita ou a tecla /, e no celular você toca na metade esquerda ou direita da mesa. Segure um flipper erguido para segurar a bola e deixá-la parar antes de dar a tacada.",
         "A bola cai quando passa pelo vão entre os dois flippers, depois das guias inclinadas. Você tem três bolas por partida. Quando a terceira cai, o jogo acaba e a pontuação é final. Se você bater o seu recorde, o novo fica salvo neste aparelho."
       ]
     },
@@ -58,9 +58,9 @@
       ]
     },
     {
-      "h": "Mais jogos de fliperama",
+      "h": "Mais jogos de arcade",
       "p": [
-        "Se você curte fazer a bola quicar pela mesa, guie a raquete e destrua tijolos em [[brick-breaker]]. Para testar os reflexos contra uma frota alienígena, jogue [[alien-attack]]. Todos os jogos rápidos com cara de parque de diversões estão em [[cat:arcade|jogos de fliperama]]."
+        "Se você curte fazer a bola quicar pela mesa, guie a raquete e destrua tijolos em [[brick-breaker]]. Para testar os reflexos contra uma frota alienígena, jogue [[alien-attack]]. Todos os jogos rápidos com cara de parque de diversões estão em [[cat:arcade|jogos de arcade]]."
       ]
     },
     {
