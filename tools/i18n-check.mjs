@@ -78,7 +78,8 @@ for (const code of codes) {
     const enLinks = (JSON.stringify(en.sections) + en.lede).match(/\[\[[^\]|]+/g) || [];
     const trLinks = (JSON.stringify(x.sections) + x.lede).match(/\[\[[^\]|]+/g) || [];
     if (trLinks.length < enLinks.length) warn.push(`${w}: ${trLinks.length} [[links]], English has ${enLinks.length}`);
-    if (/\[\[[^\]]*$|\[\[[^\]]*\][^\]]/.test(text)) out.push(`${w}: a [[link]] is not closed`);
+    const texts = []; (function walk(o) { if (typeof o === 'string') texts.push(o); else if (o && typeof o === 'object') Object.values(o).forEach(walk); })(x);
+    if (texts.some(s => (s.match(/\[\[/g) || []).length !== (s.match(/\]\]/g) || []).length)) out.push(`${w}: a [[link]] is not closed`);
     // English sentences left in place
     const strings = []; (function walk(o) { if (typeof o === 'string') strings.push(o); else if (o && typeof o === 'object') Object.values(o).forEach(walk); })({ l: x.lede, s: x.sections, c: x.controls, d: x.description });
     const enStrings = new Set(); (function walk(o) { if (typeof o === 'string') enStrings.add(o); else if (o && typeof o === 'object') Object.values(o).forEach(walk); })({ l: en.lede, s: en.sections, c: en.controls, d: en.description });
