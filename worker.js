@@ -139,7 +139,18 @@ export default {
       if (request.method !== 'GET') return json({ error: 'bad_input' }, 400);
       return craft(url, env, ctx);
     }
-    return env.ASSETS.fetch(request);
+    const res = await env.ASSETS.fetch(request);
+    // Anything that is not a page of this site answers 410 Gone instead of 404. Search Console lists
+    // thousands of URLs left over from the domain's previous owner; 410 tells Google and Bing those
+    // pages are gone for good, so they drop out of the index sooner. Visitors still see the normal
+    // "page not found" page with links to games.
+    if (res.status === 404) {
+      const h = new Headers(res.headers);
+      h.set('X-Robots-Tag', 'noindex');
+      h.set('Cache-Control', 'public, max-age=3600');
+      return new Response(request.method === 'HEAD' ? null : res.body, { status: 410, statusText: 'Gone', headers: h });
+    }
+    return res;
   },
 };
 

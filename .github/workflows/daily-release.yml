@@ -1,0 +1,50 @@
+# Releases what is scheduled for today (Bangladesh time): new games (games/<slug>/meta.json "added")
+# and new languages (src/languages.mjs "release"). The site only shows what is live on the day it is
+# built, so on a release day this workflow pushes an empty commit to main; Cloudflare then rebuilds
+# and deploys the site. After the deploy it tells the IndexNow search engines (Bing, Yandex and
+# others) about the new pages.
+name: Daily release
+
+on:
+  schedule:
+    - cron: '5 18 * * *'   # 00:05 in Dhaka
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: What goes live today
+        id: due
+        run: node tools/due.mjs | tee -a "$GITHUB_OUTPUT"
+      - name: Rebuild the site
+        if: steps.due.outputs.title != '' || steps.due.outputs.languages != ''
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit --allow-empty -m "Release ${{ steps.due.outputs.date }}: ${{ steps.due.outputs.title }} ${{ steps.due.outputs.languages }}"
+          git push origin HEAD:main
+      - name: Wait for the new pages to be live
+        if: steps.due.outputs.languages != ''
+        run: |
+          code=$(echo "${{ steps.due.outputs.languages }}" | cut -d' ' -f1)
+          for i in $(seq 1 40); do
+            s=$(curl -s -o /dev/null -w '%{http_code}' "https://minigames.website/$code/")
+            [ "$s" = "200" ] && echo "live" && exit 0
+            sleep 30
+          done
+          echo "The new language is not live after 20 minutes; skipping IndexNow." && exit 1
+      - name: Tell IndexNow search engines
+        if: steps.due.outputs.languages != ''
+        run: |
+          node build.mjs
+          node tools/indexnow.mjs --languages "${{ steps.due.outputs.languages }}"

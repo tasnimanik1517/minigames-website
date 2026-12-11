@@ -1,6 +1,10 @@
-import { site, categories, categoryBySlug } from './site.mjs';
-import { esc, u, base, env, jsonld, fmtDate } from './lib.mjs';
+import { site } from './site.mjs';
+import { esc, u, lu, lpath, t, base, env, jsonld, fmtDate } from './lib.mjs';
 export { u as urlFor } from './lib.mjs';
+
+/* Every page is rendered for one language at a time. The build sets env.lang / env.ui / env.langGames
+ * and passes a ctx whose games, categories and titles are already in that language (English text for
+ * English, the translation in i18n/<code>/ for the others). */
 
 /* ------------------------------------------------------------------ icons */
 const I = {
@@ -18,6 +22,7 @@ const I = {
   shield: '<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 2 4 5v6.5c0 5 3.4 9 8 10.5 4.6-1.5 8-5.5 8-10.5V5l-8-3Zm-1.2 13.6-3.5-3.5 1.4-1.4 2.1 2.1 4.6-4.6 1.4 1.4-6 6Z"/></svg>',
   phone: '<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 2h8a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Zm0 3v13h8V5H8Zm4 14.2a1 1 0 1 0 0 2 1 1 0 0 0 0-2Z"/></svg>',
   user: '<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 12a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9Zm0 2c-4.4 0-8 2.2-8 5v2h16v-2c0-2.8-3.6-5-8-5Z"/></svg>',
+  globe: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3Z"/></svg>',
 };
 
 export function logo() {
@@ -30,13 +35,30 @@ export function logo() {
 </svg><span class="logo-word">MiniGames<span>.website</span></span>`;
 }
 
+
+/* ------------------------------------------------------------------ language helpers */
+let C = null; // the ctx of the page being rendered (set by every page function)
+const isEn = () => env.lang.code === 'en';
+function catOf(slug) { return C.catBy[slug]; }
+function catName(c) { return c.name; }
+function catGames(c) { return c.games; }
+
+/** <link rel="alternate" hreflang> set for a page. `alt` is a list of { hreflang, path }. */
+function alternates(alt) {
+  if (!alt || alt.length < 2) return '';
+  const en = alt.find(a => a.hreflang === 'en');
+  return alt.map(a => `<link rel="alternate" hreflang="${a.hreflang}" href="${site.url}${a.path}">`).join('\n')
+    + (en ? `\n<link rel="alternate" hreflang="x-default" href="${site.url}${en.path}">` : '') + '\n';
+}
+
 /* ------------------------------------------------------------------ head */
 export function head(p) {
   const canonical = site.url + (p.path || '/');
   const og = p.ogImage || site.url + '/og-default.jpg';
   const robots = p.noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large';
+  const L = env.lang;
   return `<!doctype html>
-<html lang="${site.lang}"${env.preview ? ` data-base="${base()}" data-preview="1"` : ''}>
+<html lang="${L.hreflang}"${L.dir ? ` dir="${L.dir}"` : ''}${isEn() ? '' : ` data-l="${L.code}"`}${env.preview ? ` data-base="${base()}" data-preview="1"` : ''}>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -44,7 +66,7 @@ export function head(p) {
 <meta name="description" content="${esc(p.description)}">
 <meta name="robots" content="${robots}">${p.noCanonical ? '' : `
 <link rel="canonical" href="${canonical}">`}
-<meta name="p:domain_verify" content="23fe3549e74ba12234c8f6850047ac23">
+${p.noindex ? '' : alternates(p.alternates)}<meta name="p:domain_verify" content="23fe3549e74ba12234c8f6850047ac23">
 <meta name="theme-color" content="#F3F4F8" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#10121C" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="${u('/favicon.ico')}" sizes="32x32">
@@ -60,7 +82,7 @@ ${p.noCanonical ? '' : `<meta property="og:url" content="${canonical}">`}
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="${esc(p.ogAlt || p.ogTitle || p.title)}">
-${p.published ? `<meta property="article:published_time" content="${p.published}">\n<meta property="article:modified_time" content="${p.modified || p.published}">\n` : ''}<meta name="twitter:card" content="summary_large_image">
+${isEn() ? '' : `<meta property="og:locale" content="${L.hreflang.replace('-', '_')}">\n`}${p.published ? `<meta property="article:published_time" content="${p.published}">\n<meta property="article:modified_time" content="${p.modified || p.published}">\n` : ''}<meta name="twitter:card" content="summary_large_image">
 <style>${p.css}</style>
 ${p.preload || ''}${env.preview ? '' : `<script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/cdn-cgi/*"}}]},"eagerness":"moderate"}]}</script>\n`}${(p.jsonld || []).map(jsonld).join('\n')}
 </head>`;
@@ -68,56 +90,70 @@ ${p.preload || ''}${env.preview ? '' : `<script type="speculationrules">{"prefet
 
 /* ------------------------------------------------------------------ header / footer */
 export function header({ cats = true, active = '' } = {}) {
-  return `<a class="skip" href="#main">Skip to games</a>
+  return `<a class="skip" href="#main">${esc(t('skip'))}</a>
 <header class="site-header">
   <div class="wrap header-row">
-    <a class="logo" href="${u('/')}" aria-label="${esc(site.name)} home">${logo()}</a>
-    <form class="search" role="search" action="${u('/all-games/')}" method="get" autocomplete="off">
-      <label class="sr" for="q">Search games</label>
+    <a class="logo" href="${lu('/')}" aria-label="${esc(t('home_aria', { site: site.name }))}">${logo()}</a>
+    <form class="search" role="search" action="${lu('/all-games/')}" method="get" autocomplete="off">
+      <label class="sr" for="q">${esc(t('search_label'))}</label>
       <span class="search-icon">${I.search}</span>
-      <input id="q" name="q" type="search" placeholder="Search games" enterkeyhint="search" spellcheck="false" aria-controls="search-results" aria-expanded="false" aria-autocomplete="list">
-      <button class="search-close icon-btn" type="button" aria-label="Close search">${I.close}</button>
-      <div class="search-results" id="search-results" role="listbox" aria-label="Search results" hidden></div>
+      <input id="q" name="q" type="search" placeholder="${esc(t('search_label'))}" enterkeyhint="search" spellcheck="false" aria-controls="search-results" aria-expanded="false" aria-autocomplete="list">
+      <button class="search-close icon-btn" type="button" aria-label="${esc(t('search_close'))}">${I.close}</button>
+      <div class="search-results" id="search-results" role="listbox" aria-label="${esc(t('search_results'))}" hidden></div>
     </form>
     <div class="header-actions">
-      <button class="icon-btn search-open" type="button" aria-label="Search games">${I.search}</button>
-    </div>
+      <button class="icon-btn search-open" type="button" aria-label="${esc(t('search_label'))}">${I.search}</button>
+${C.languages.length > 1 ? `      <a class="icon-btn lang-open" href="#languages" aria-label="${esc(t('footer_language'))}: ${esc(env.lang.name || 'English')}">${I.globe}</a>
+` : ''}    </div>
   </div>
 </header>
 ${cats ? catNav(active) : ''}`;
 }
 
 export function catNav(active) {
-  const list = categories.filter(c => c.count >= site.minNavCategory || c.slug === active);
-  return `<nav class="cats" aria-label="Game categories"><div class="wrap cats-row">
-<a class="chip${active === 'home' ? ' is-active' : ''}" href="${u('/')}"${active === 'home' ? ' aria-current="page"' : ''}>All games</a>
-${list.map(c => `<a class="chip${active === c.slug ? ' is-active' : ''}" href="${u('/' + c.slug + '-games/')}" style="--cc:${c.color}"${active === c.slug ? ' aria-current="page"' : ''}><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="${c.icon}"/></svg>${esc(c.name)}</a>`).join('\n')}
+  const list = C.cats.filter(c => c.count >= site.minNavCategory || c.slug === active);
+  return `<nav class="cats" aria-label="${esc(t('cats_aria'))}"><div class="wrap cats-row">
+<a class="chip${active === 'home' ? ' is-active' : ''}" href="${lu('/')}"${active === 'home' ? ' aria-current="page"' : ''}>${esc(t('all_games'))}</a>
+${list.map(c => `<a class="chip${active === c.slug ? ' is-active' : ''}" href="${lu('/' + c.slug + '-games/')}" style="--cc:${c.color}"${active === c.slug ? ' aria-current="page"' : ''}><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="${c.icon}"/></svg>${esc(catName(c))}</a>`).join('\n')}
 </div></nav>`;
 }
 
-export function footer() {
-  const list = categories.filter(c => c.count >= site.minNavCategory);
+/** Language list: each language links to this same page in that language (or its home page when the
+ * page has no version there). `alt` is the page's hreflang set. */
+function languageNav(alt) {
+  if (C.languages.length < 2) return '';
+  const byLang = Object.fromEntries((alt || []).map(a => [a.hreflang, a.path]));
+  return `<nav class="footer-langs" id="languages" aria-label="${esc(t('footer_language'))}"><h2>${I.globe}${esc(t('footer_language'))}</h2><ul>${C.languages.map(l => {
+    const path = byLang[l.hreflang] || (l.code === 'en' ? '/' : '/' + l.code + '/');
+    const cur = l.code === env.lang.code;
+    return `<li><a href="${u(path)}" hreflang="${l.hreflang}" lang="${l.hreflang}"${cur ? ' aria-current="true"' : ''}>${esc(l.name)}</a></li>`;
+  }).join('')}</ul></nav>`;
+}
+
+export function footer(alt) {
+  const list = C.cats.filter(c => c.count >= site.minNavCategory);
   return `<footer class="site-footer">
   <div class="wrap footer-grid">
     <div class="footer-brand">
-      <a class="logo" href="${u('/')}" aria-label="${esc(site.name)} home">${logo()}</a>
-      <p>${esc(site.name)} is a free collection of mini games that load in seconds and work on phones, tablets and computers. No downloads, no sign-up and no pop-ups.</p>
+      <a class="logo" href="${lu('/')}" aria-label="${esc(t('home_aria', { site: site.name }))}">${logo()}</a>
+      <p>${esc(t('footer_about', { site: site.name }))}</p>
     </div>
-    <nav aria-label="Categories"><h2>Categories</h2><ul>${list.map(c => `<li><a href="${u('/' + c.slug + '-games/')}">${esc(c.name)} games</a></li>`).join('')}<li><a href="${u('/all-games/')}">All games</a></li></ul></nav>
-    <nav aria-label="Site"><h2>${esc(site.shortName)}</h2><ul>
-      <li><a href="${u('/about/')}">About</a></li>
-      <li><a href="${u('/contact/')}">Contact</a></li>
-      <li><a href="${u('/privacy-policy/')}">Privacy Policy</a></li>
-      <li><a href="${u('/terms/')}">Terms of Use</a></li>
+    <nav aria-label="${esc(t('footer_categories'))}"><h2>${esc(t('footer_categories'))}</h2><ul>${list.map(c => `<li><a href="${lu('/' + c.slug + '-games/')}">${esc(catGames(c))}</a></li>`).join('')}<li><a href="${lu('/all-games/')}">${esc(t('all_games'))}</a></li></ul></nav>
+    <nav aria-label="${esc(t('site_nav'))}"><h2>${esc(site.shortName)}</h2><ul>
+      <li><a href="${u('/about/')}">${esc(t('about'))}</a></li>
+      <li><a href="${u('/contact/')}">${esc(t('contact'))}</a></li>
+      <li><a href="${u('/privacy-policy/')}">${esc(t('privacy'))}</a></li>
+      <li><a href="${u('/terms/')}">${esc(t('terms'))}</a></li>
     </ul></nav>
   </div>
-  <div class="wrap footer-base"><p>&copy; ${new Date().getUTCFullYear()} ${esc(site.name)}</p></div>
+${C.languages.length > 1 ? `  <div class="wrap">${languageNav(alt)}</div>
+` : ''}  <div class="wrap footer-base"><p>&copy; ${new Date().getUTCFullYear()} ${esc(site.name)}</p></div>
 </footer>`;
 }
 
 /* ------------------------------------------------------------------ tiles */
-function catLabel(g) { const c = categoryBySlug[g.categories[0]]; return c ? c.name : ''; }
-function playersLabel(g) { return g.players === '1' ? '1 player' : g.players.replace('–', '–') + ' players'; }
+function catLabel(g) { const c = catOf(g.categories[0]); return c ? catName(c) : ''; }
+function playersLabel(g) { return g.players === '1' ? t('players_1') : t('players_n', { n: g.players }); }
 
 export function picture(g, { sizes = '(min-width: 1280px) 200px, (min-width: 860px) 23vw, (min-width: 560px) 31vw, 46vw', eager = false, priority = false, cls = '' } = {}) {
   const b = '/' + g.slug + '/';
@@ -130,8 +166,8 @@ export function picture(g, { sizes = '(min-width: 1280px) 200px, (min-width: 860
 export function tile(g, { eager = false, priority = false, sizes } = {}) {
   // "New" for 14 days. The page can be served long after the build, so site.js re-checks the date in the browser.
   const isNew = (Date.now() - Date.parse(g.added)) / 864e5 < 14;
-  return `<a class="tile" href="${u('/' + g.slug + '/')}" style="--tc:${g.color}" data-title="${esc(g.title.toLowerCase())}" data-tags="${esc(g.categories.join(' '))}">
-<span class="tile-media">${picture(g, { eager, priority, sizes })}${isNew ? `<span class="badge" data-added="${g.added}">New</span>` : ''}</span>
+  return `<a class="tile" href="${lu('/' + g.slug + '/')}" style="--tc:${g.color}" data-title="${esc(g.title.toLowerCase())}" data-tags="${esc(g.categories.join(' '))}">
+<span class="tile-media">${picture(g, { eager, priority, sizes })}${isNew ? `<span class="badge" data-added="${g.added}">${esc(t('badge_new'))}</span>` : ''}</span>
 <span class="tile-info"><span class="tile-title">${esc(g.shortTitle || g.title)}</span><span class="tile-meta">${esc(catLabel(g))} · ${g.players === '1' ? '1P' : g.players + 'P'}</span></span>
 </a>`;
 }
@@ -155,30 +191,27 @@ export function adSlot(name) {
   return `<div class="ad-slot ad-${name}"><span class="ad-label">Advertisement</span><ins class="adsbygoogle" style="display:block" data-ad-client="${site.adsenseClient}" data-ad-slot="${site.adSlots[name]}" data-ad-format="auto" data-full-width-responsive="true"></ins></div>`;
 }
 
-/* One card per category for the homepage "Browse by category" section: the category's most
- * popular game provides the picture, the whole card links to the category page. */
-export function catCard(c, games, used = new Set()) {
-  const inCat = games.filter(g => g.categories.includes(c.slug)).sort((a, b) => b.popularity - a.popularity);
-  const top = inCat.find(g => !used.has(g.slug)) || inCat[0]; // no two cards with the same picture
-  used.add(top.slug);
-  return `<a class="cat-card" href="${u('/' + c.slug + '-games/')}" style="--cc:${c.color}">
-<span class="cat-card-media">${picture(top, { sizes: '(min-width: 1280px) 300px, (min-width: 860px) 23vw, (min-width: 560px) 31vw, 46vw' })}</span>
-<span class="cat-card-info"><span class="cat-card-name"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path fill="currentColor" d="${c.icon}"/></svg>${esc(c.name)} games</span><span class="cat-card-count">${c.count} games</span></span>
-</a>`;
+function scripts(ctx) {
+  // Strings the site script shows (search, share), for pages that are not in English.
+  const strings = isEn() ? '' : `<script>window.MG_T=${JSON.stringify(Object.fromEntries(['search_none', 'search_count_1', 'search_count_n', 'link_copied', 'copy_prompt', 'badge_new'].map(k => [k, t(k)]))).replace(/</g, '\\u003c')}</script>\n`;
+  return `${strings}<script src="${u(ctx.assets.js)}" defer></script>
+${site.adsenseClient ? `<script>window.MG_ADS=${JSON.stringify(site.adsenseClient)}</script>` : ''}`;
 }
 
-function scripts(ctx) {
-  return `<script src="${u(ctx.assets.js)}" defer></script>
-${site.adsenseClient ? `<script>window.MG_ADS=${JSON.stringify(site.adsenseClient)}</script>` : ''}`;
+function breadcrumbs(items) {
+  return {
+    '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+    itemListElement: items.map(([name, p], i) => ({ '@type': 'ListItem', position: i + 1, name, item: site.url + p })),
+  };
 }
 
 /* ------------------------------------------------------------------ pages */
 export function pageHome(ctx) {
+  C = ctx;
   const games = ctx.games;
   const popular = [...games].sort((a, b) => (b.featured - a.featured) || b.popularity - a.popularity);
   const fresh = [...games].sort((a, b) => b.added.localeCompare(a.added));
   const sectioned = games.length >= site.sectionedHomeAt;
-  const catsWithGames = categories.filter(c => c.count >= 3);
   // The hero shows the newest game while it is new, otherwise the most played one
   const heroIsNew = (Date.now() - Date.parse(fresh[0].added)) / 864e5 < 14;
   const hero = heroIsNew ? fresh[0] : popular[0];
@@ -189,30 +222,36 @@ export function pageHome(ctx) {
   const friends = take(popular.filter(g => g.categories.includes('two-player')), 8);
   const freshShelf = take(fresh, 8);
   const first = hero;
-  const catBy = Object.fromEntries(categories.map(c => [c.slug, c]));
+  const catBy = ctx.catBy;
   const moods = [
-    { cat: catBy['two-player'], emoji: '🤝', title: 'Play with a friend', sub: n => `${n} games · online too` },
-    { cat: catBy.puzzle, emoji: '🧩', title: 'Train your brain', sub: n => `${n} puzzles` },
-    { cat: catBy.arcade, emoji: '⚡', title: 'Quick reflexes', sub: n => `${n} arcade games` },
-    { cat: catBy.word, emoji: '🔤', title: 'Word games', sub: n => `${n} word games` },
+    { cat: catBy['two-player'], emoji: '🤝', title: t('mood_friend'), sub: n => t('mood_friend_sub', { n }) },
+    { cat: catBy.puzzle, emoji: '🧩', title: t('mood_brain'), sub: n => t('mood_brain_sub', { n }) },
+    { cat: catBy.arcade, emoji: '⚡', title: t('mood_quick'), sub: n => t('mood_quick_sub', { n }) },
+    catBy.word && catBy.word.count >= 3
+      ? { cat: catBy.word, emoji: '🔤', title: t('mood_word'), sub: n => t('mood_word_sub', { n }) }
+      : { cat: catBy.classic, emoji: '⭐', title: t('mood_classic'), sub: n => t('mood_classic_sub', { n }) },
   ].filter(m => m.cat && m.cat.count >= 3);
   const shelf = (id, title, list, more) => `<section class="wrap home-section" aria-labelledby="${id}-h">
-    <div class="section-head"><h2 id="${id}-h">${esc(title)}</h2><span class="shelf-tools">${more ? `<a class="see-all" href="${u(more)}">See all ${I.chevron}</a>` : ''}<button class="shelf-btn" type="button" data-dir="-1" aria-label="Scroll ${esc(title.toLowerCase())} back" hidden>${I.chevronLeft}</button><button class="shelf-btn" type="button" data-dir="1" aria-label="Scroll ${esc(title.toLowerCase())} forward" hidden>${I.chevron}</button></span></div>
+    <div class="section-head"><h2 id="${id}-h">${esc(title)}</h2><span class="shelf-tools">${more ? `<a class="see-all" href="${lu(more)}">${esc(t('see_all'))} ${I.chevron}</a>` : ''}<button class="shelf-btn" type="button" data-dir="-1" aria-label="${esc(t('scroll_back', { title: isEn() ? title.toLowerCase() : title }))}" hidden>${I.chevronLeft}</button><button class="shelf-btn" type="button" data-dir="1" aria-label="${esc(t('scroll_forward', { title: isEn() ? title.toLowerCase() : title }))}" hidden>${I.chevron}</button></span></div>
     <div class="recent-row shelf">${list.map((g, i) => tile(g, { eager: id === 'popular' && i < 4, sizes: '(min-width: 1100px) 310px, (min-width: 560px) 34vw, 62vw' })).join('\n')}</div>
   </section>`;
+  const T = s => ctx.titles[s] || s;
   const faq = [
-    ['What are mini games?', 'Mini games are short, simple browser games you can start in seconds — classics like Snake and Tic Tac Toe, puzzles, and quick two-player games. Every game on this site is free and runs in your browser.'],
-    ['Do I need to download anything or sign up?', 'No. Every game plays instantly in your browser on your phone or computer. There is nothing to download and no account to create.'],
-    ['Are the games free?', `Yes. All ${games.length} games are free to play, and new games are added regularly.`],
+    [t('home_faq_q1'), t('home_faq_a1', { a: T('snake'), b: T('tic-tac-toe') })],
+    [t('home_faq_q2'), t('home_faq_a2')],
+    [t('home_faq_q3'), t('home_faq_a3', { n: games.length })],
   ];
+  const path = lpath('/');
   return `${head({
-    css: ctx.css, path: '/',
-    title: `Play ${games.length} Mini Games Online Free – No Download`,
-    ogTitle: 'MiniGames.website – Free mini games, ready to play',
-    description: `Play ${games.length} free mini games online — Snake, 2048, Tic Tac Toe, Dino Runner and more. Instant play on phone or computer. No download, no sign-up.`,
+    css: ctx.css, path, alternates: ctx.alt('/'),
+    title: t('home_title', { n: games.length }),
+    ogTitle: t('home_og_title', { site: site.name }),
+    description: t('home_description', { n: games.length, examples: ['snake', '2048', 'tic-tac-toe', 'dino-runner'].map(T).join(', ') }),
     preload: `<link rel="preload" as="image" type="image/avif" imagesrcset="${u('/' + first.slug + '/thumb-400.avif')} 400w, ${u('/' + first.slug + '/thumb-800.avif')} 800w" imagesizes="(min-width: 1100px) 600px, (min-width: 760px) 50vw, 92vw" fetchpriority="high">\n`,
     jsonld: [
-      { '@context': 'https://schema.org', '@type': 'WebSite', '@id': site.url + '/#website', name: site.name, alternateName: ['MiniGames', 'Mini Games Website', 'minigames.website'], url: site.url + '/', inLanguage: 'en', publisher: { '@id': site.url + '/#org' } },
+      isEn()
+        ? { '@context': 'https://schema.org', '@type': 'WebSite', '@id': site.url + '/#website', name: site.name, alternateName: ['MiniGames', 'Mini Games Website', 'minigames.website'], url: site.url + '/', inLanguage: 'en', publisher: { '@id': site.url + '/#org' } }
+        : { '@context': 'https://schema.org', '@type': 'WebSite', '@id': site.url + path + '#website', name: site.name, url: site.url + path, inLanguage: env.lang.hreflang, publisher: { '@id': site.url + '/#org' } },
       { '@context': 'https://schema.org', '@type': 'Organization', '@id': site.url + '/#org', name: site.name, url: site.url + '/', logo: { '@type': 'ImageObject', url: site.url + '/icon-512.png', width: 512, height: 512 } },
       { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
     ],
@@ -223,117 +262,122 @@ ${header({ active: 'home' })}
   <section class="hero" aria-labelledby="hero-h">
     <div class="wrap hero-grid">
       <div class="hero-text">
-        <p class="hero-eyebrow">${games.length} free games · no download · no sign-up</p>
-        <h1 id="hero-h">Free mini games, <span>ready to play</span></h1>
-        <p class="hero-sub">Classics, puzzles and games for two that start in a second on your phone or computer.</p>
+        <p class="hero-eyebrow">${esc(t('home_eyebrow', { n: games.length }))}</p>
+        <h1 id="hero-h">${esc(t('home_h1_a'))} <span>${esc(t('home_h1_b'))}</span></h1>
+        <p class="hero-sub">${esc(t('home_sub'))}</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="${u('/' + hero.slug + '/')}">${I.play}<span>Play ${esc(hero.title)}</span></a>
-          <a class="btn btn-soft" href="${u('/all-games/')}" data-surprise="${esc(games.map(g => g.slug).join(' '))}">${I.dice}<span>Surprise me</span></a>
+          <a class="btn btn-primary" href="${lu('/' + hero.slug + '/')}">${I.play}<span>${esc(t('play_title', { title: hero.title }))}</span></a>
+          <a class="btn btn-soft" href="${lu('/all-games/')}" data-surprise="${esc(games.map(g => g.slug).join(' '))}">${I.dice}<span>${esc(t('surprise'))}</span></a>
         </div>
       </div>
-      <a class="hero-card" href="${u('/' + hero.slug + '/')}" style="--tc:${hero.color}" aria-label="Play ${esc(hero.title)}">
+      <a class="hero-card" href="${lu('/' + hero.slug + '/')}" style="--tc:${hero.color}" aria-label="${esc(t('play_title', { title: hero.title }))}">
         <span class="hero-card-media">${picture(hero, { eager: true, priority: true, sizes: '(min-width: 1100px) 600px, (min-width: 760px) 50vw, 92vw' })}</span>
-        <span class="hero-card-label"><span class="hero-card-kicker">${heroIsNew ? 'New game' : 'Most played'}</span><span class="hero-card-title">${esc(hero.title)}</span><span class="hero-card-play" aria-hidden="true">${I.play}</span></span>
+        <span class="hero-card-label"><span class="hero-card-kicker">${esc(heroIsNew ? t('hero_new') : t('hero_popular'))}</span><span class="hero-card-title">${esc(hero.title)}</span><span class="hero-card-play" aria-hidden="true">${I.play}</span></span>
       </a>
     </div>
   </section>
   <section class="wrap home-section recent" id="recent" hidden aria-labelledby="recent-h">
-    <div class="section-head"><h2 id="recent-h">Continue playing</h2></div>
+    <div class="section-head"><h2 id="recent-h">${esc(t('continue'))}</h2></div>
     <div class="recent-row shelf" id="recent-row"></div>
   </section>
   <script>${ctx.recentInline}</script>
   ${sectioned ? `<section class="wrap home-section" aria-labelledby="moods-h">
-    <div class="section-head"><h2 id="moods-h">What do you feel like?</h2></div>
-    <div class="moods">${moods.map(m => `<a class="mood" href="${u('/' + m.cat.slug + '-games/')}" style="--cc:${m.cat.color}"><span class="mood-emoji" aria-hidden="true">${m.emoji}</span><span class="mood-text"><span class="mood-title">${esc(m.title)}</span><span class="mood-sub">${esc(m.sub(m.cat.count))}</span></span></a>`).join('')}</div>
+    <div class="section-head"><h2 id="moods-h">${esc(t('moods_h'))}</h2></div>
+    <div class="moods">${moods.map(m => `<a class="mood" href="${lu('/' + m.cat.slug + '-games/')}" style="--cc:${m.cat.color}"><span class="mood-emoji" aria-hidden="true">${m.emoji}</span><span class="mood-text"><span class="mood-title">${esc(m.title)}</span><span class="mood-sub">${esc(m.sub(m.cat.count))}</span></span></a>`).join('')}</div>
   </section>` : ''}
-  ${shelf('popular', sectioned ? 'Popular games' : 'All games', popularShelf, '/all-games/')}
+  ${shelf('popular', sectioned ? t('popular') : t('all_games'), popularShelf, '/all-games/')}
   ${adSlot('home')}
-  ${sectioned && friends.length >= 3 ? shelf('friends', 'Play with a friend', friends, '/two-player-games/') : ''}
-  ${sectioned && freshShelf.length >= 3 ? shelf('new', 'More to try', freshShelf) : ''}
+  ${sectioned && friends.length >= 3 ? shelf('friends', t('play_friend'), friends, '/two-player-games/') : ''}
+  ${sectioned && freshShelf.length >= 3 ? shelf('new', t('more_to_try'), freshShelf) : ''}
   <section class="wrap home-section home-all">
-    <a class="btn btn-big" href="${u('/all-games/')}">Browse all ${games.length} games ${I.chevron}</a>
+    <a class="btn btn-big" href="${lu('/all-games/')}">${esc(t('browse_all', { n: games.length }))} ${I.chevron}</a>
   </section>
   <section class="wrap home-section home-about">
-    <p>MiniGames.website collects small, free browser games — classics, puzzles and quick two-player games — and adds new ones regularly. <a href="${u('/about/')}">More about this site</a></p>
+    <p>${esc(t('home_about', { site: site.name }))} <a href="${u('/about/')}">${esc(t('home_about_link'))}</a></p>
   </section>
   <section class="wrap home-section home-faq" aria-labelledby="faq-h">
-    <div class="section-head"><h2 id="faq-h">Questions</h2></div>
+    <div class="section-head"><h2 id="faq-h">${esc(t('questions'))}</h2></div>
     <div class="faq">${faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>
   </section>
 </main>
-${footer()}
+${footer(ctx.alt('/'))}
 ${scripts(ctx)}
 </body>
 </html>`;
 }
 
 export function pageCategory(ctx, cat) {
+  C = ctx;
   const list = ctx.games.filter(g => g.categories.includes(cat.slug)).sort((a, b) => b.popularity - a.popularity);
-  const path = '/' + cat.slug + '-games/';
+  const p0 = '/' + cat.slug + '-games/';
+  const path = lpath(p0);
+  const alt = ctx.alt(p0);
   return `${head({
-    css: ctx.css, path,
-    title: `${cat.name} Games – Play Free Online | ${site.name}`,
-    description: `Play free ${cat.name.toLowerCase()} games online at ${site.name}. ${cat.intro.split('. ')[0]}. No download, works on phone and computer.`,
+    css: ctx.css, path, alternates: alt,
+    title: t('cat_title', { cat: cat.title, site: site.name }),
+    description: cat.description,
     noindex: list.length < site.minIndexableCategory,
-    jsonld: [breadcrumbs([['Home', '/'], [cat.name + ' games', path]]), {
-      '@context': 'https://schema.org', '@type': 'CollectionPage', name: cat.name + ' games', url: site.url + path,
-      isPartOf: { '@id': site.url + '/#website' },
-      mainEntity: { '@type': 'ItemList', itemListElement: list.map((g, i) => ({ '@type': 'ListItem', position: i + 1, url: site.url + '/' + g.slug + '/', name: g.title })) },
+    jsonld: [breadcrumbs([[t('home'), lpath('/')], [catGames(cat), path]]), {
+      '@context': 'https://schema.org', '@type': 'CollectionPage', name: catGames(cat), url: site.url + path, inLanguage: env.lang.hreflang,
+      isPartOf: { '@id': site.url + lpath('/') + '#website' },
+      mainEntity: { '@type': 'ItemList', itemListElement: list.map((g, i) => ({ '@type': 'ListItem', position: i + 1, url: site.url + lpath('/' + g.slug + '/'), name: g.title })) },
     }],
   })}
 <body class="page-cat">
 ${header({ active: cat.slug })}
 <main id="main">
   <section class="wrap page-head" style="--cc:${cat.color}">
-    <h1>${esc(cat.name)} games</h1>
+    <h1>${esc(catGames(cat))}</h1>
     <p>${esc(cat.intro)}</p>
   </section>
-  <section class="wrap" aria-label="${esc(cat.name)} games">${grid(list, { eagerCount: 6 })}</section>
+  <section class="wrap" aria-label="${esc(catGames(cat))}">${grid(list, { eagerCount: 6 })}</section>
   ${adSlot('category')}
 </main>
-${footer()}
+${footer(alt)}
 ${scripts(ctx)}
 </body>
 </html>`;
 }
 
 export function pageAllGames(ctx) {
-  const list = [...ctx.games].sort((a, b) => a.title.localeCompare(b.title));
+  C = ctx;
+  const coll = new Intl.Collator(env.lang.hreflang);
+  const list = [...ctx.games].sort((a, b) => coll.compare(a.title, b.title));
+  const alt = ctx.alt('/all-games/');
   return `${head({
-    css: ctx.css, path: '/all-games/',
-    title: `All Games A–Z | ${site.name}`,
-    description: `Every free game on ${site.name}, from A to Z. Search or browse and start playing instantly on phone or computer.`,
-    jsonld: [breadcrumbs([['Home', '/'], ['All games', '/all-games/']])],
+    css: ctx.css, path: lpath('/all-games/'), alternates: alt,
+    title: t('all_title', { site: site.name }),
+    description: t('all_description', { site: site.name }),
+    jsonld: [breadcrumbs([[t('home'), lpath('/')], [t('all_games'), lpath('/all-games/')]])],
   })}
 <body class="page-all">
 ${header({ active: '' })}
 <main id="main">
   <section class="wrap page-head">
-    <h1>All games</h1>
-    <p id="all-count">${list.length} free games, A to Z.</p>
+    <h1>${esc(t('all_games'))}</h1>
+    <p id="all-count">${esc(t('all_count', { n: list.length }))}</p>
   </section>
-  <section class="wrap" aria-label="All games">${grid(list, { eagerCount: 6 })}<p class="empty" id="no-results" hidden>No games match your search. <a href="${u('/all-games/')}">Show all games</a></p></section>
+  <section class="wrap" aria-label="${esc(t('all_games'))}">${grid(list, { eagerCount: 6 })}<p class="empty" id="no-results" hidden>${esc(t('no_results'))} <a href="${lu('/all-games/')}">${esc(t('show_all'))}</a></p></section>
 </main>
-${footer()}
+${footer(alt)}
 ${scripts(ctx)}
 </body>
 </html>`;
 }
 
-/* In-text links written in meta.json: [[slug]] or [[slug|anchor text]] for a game, [[cat:skill|skill games]]
- * for a category. A link is only made when the target is live, so scheduled games appear as plain text
- * until their release day (pages are rebuilt every release day). */
-let LIVE = new Map(), TITLES = {};
-function rich(t) {
-  return esc(t).replace(/\[\[(cat:)?([a-z0-9-]+)(?:\|([^\]]+))?\]\]/g, (m, isCat, slug, label) => {
+/* In-text links written in meta.json and the translations: [[slug]] or [[slug|anchor text]] for a game,
+ * [[cat:skill|skill games]] for a category. A link is only made when the target is live in this language,
+ * so scheduled games appear as plain text until their release day (pages are rebuilt every release day). */
+function rich(t0) {
+  return esc(t0).replace(/\[\[(cat:)?([a-z0-9-]+)(?:\|([^\]]+))?\]\]/g, (m, isCat, slug, label) => {
     if (isCat) {
-      const c = categoryBySlug[slug];
-      const text = label || (c ? c.name + ' games' : slug);
-      return c && c.count > 0 ? `<a href="${u('/' + slug + '-games/')}">${text}</a>` : text;
+      const c = catOf(slug);
+      const text = label || (c ? catGames(c) : slug);
+      return c && c.count > 0 ? `<a href="${lu('/' + slug + '-games/')}">${text}</a>` : text;
     }
-    const g = LIVE.get(slug);
-    const text = label || esc(g ? g.title : TITLES[slug] || slug);
-    return g && g.slug !== env.currentGame ? `<a href="${u('/' + slug + '/')}">${text}</a>` : text;
+    const g = C.live.get(slug);
+    const text = label || esc(g ? g.title : C.titles[slug] || slug);
+    return g && g.slug !== env.currentGame ? `<a href="${lu('/' + slug + '/')}">${text}</a>` : text;
   });
 }
 
@@ -353,42 +397,40 @@ function renderSection(sec, g) {
   return out;
 }
 
-function breadcrumbs(items) {
-  return {
-    '@context': 'https://schema.org', '@type': 'BreadcrumbList',
-    itemListElement: items.map(([name, p], i) => ({ '@type': 'ListItem', position: i + 1, name, item: site.url + p })),
-  };
-}
-
 export function pageGame(ctx, g) {
-  LIVE = new Map(ctx.games.map(o => [o.slug, o])); TITLES = ctx.titles || {}; env.currentGame = g.slug;
-  const path = '/' + g.slug + '/';
-  const primary = categoryBySlug[g.categories[0]];
+  C = ctx; env.currentGame = g.slug;
+  const p0 = '/' + g.slug + '/';
+  const path = lpath(p0);
+  const alt = ctx.alt(p0);
+  const primary = catOf(g.categories[0]);
   const [aw, ah] = g.aspect.split('/').map(s => +s.trim());
   const [mw, mh] = (g.aspectMobile || g.aspect).split('/').map(s => +s.trim());
   const related = ctx.related[g.slug];
   const shown = new Set(related.slice(0, 8).map(o => o.slug).concat(g.slug));
   const side = [...ctx.games].sort((a, b) => b.popularity - a.popularity).filter(o => !shown.has(o.slug)).slice(0, 8);
   const og = site.url + '/' + g.slug + '/og.jpg';
-  const plain = t => t.replace(/\[\[(?:[^\]|]+\|)?([^\]]+)\]\]/g, '$1');
+  const plain = s => s.replace(/\[\[(?:cat:)?(?:[^\]|]+\|)?([^\]]+)\]\]/g, (m, x) => C.titles[x] || x);
   const faqItems = g.sections.flatMap(s => (s.faq || []).map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: plain(a) } })));
+  const frameSrc = env.preview ? u(p0 + 'game.html') + (isEn() ? '' : '?hl=' + env.lang.code) : p0 + 'game' + (isEn() ? '' : '?hl=' + env.lang.code);
+  const shareUrl = site.url + path;
+  const others = alt.filter(a => a.hreflang !== env.lang.hreflang);
   return `${head({
-    css: ctx.css, path,
-    title: `${g.seoTitle} | ${site.name}`,
-    ogTitle: `${g.title} – play free at ${site.name}`,
+    css: ctx.css, path, alternates: alt,
+    title: t('game_title_suffix', { seo: g.seoTitle, site: site.name }),
+    ogTitle: t('game_og_title', { title: g.title, site: site.name }),
     description: g.description,
-    ogImage: og, ogType: 'article', ogAlt: g.title + ' game',
+    ogImage: og, ogType: 'article', ogAlt: t('game_frame_title', { title: g.title }),
     published: g.added, modified: g.updated,
     jsonld: [
-      breadcrumbs([['Home', '/'], [primary.name + ' games', '/' + primary.slug + '-games/'], [g.title, path]]),
+      breadcrumbs([[t('home'), lpath('/')], [catGames(primary), lpath('/' + primary.slug + '-games/')], [g.title, path]]),
       {
         '@context': 'https://schema.org', '@type': 'WebPage', '@id': site.url + path, url: site.url + path, name: g.seoTitle,
-        description: g.description, inLanguage: 'en', isPartOf: { '@id': site.url + '/#website' },
+        description: g.description, inLanguage: env.lang.hreflang, isPartOf: { '@id': site.url + lpath('/') + '#website' },
         primaryImageOfPage: { '@type': 'ImageObject', url: og, width: 1200, height: 630 },
         datePublished: g.added, dateModified: g.updated,
         mainEntity: {
           '@type': 'Game', name: g.title, description: g.description, url: site.url + path, image: og,
-          genre: g.categories.map(c => categoryBySlug[c]?.name).filter(Boolean),
+          genre: g.categories.map(c => catOf(c)?.name).filter(Boolean),
           numberOfPlayers: { '@type': 'QuantitativeValue', minValue: 1, maxValue: g.players === '1' ? 1 : 2 },
           isAccessibleForFree: true, publisher: { '@id': site.url + '/#org' },
         },
@@ -402,52 +444,53 @@ ${header({ cats: false })}
   <div class="game-top">
     <div class="game-stage">
       <div class="game-frame" id="game-frame" style="--aw:${aw};--ah:${ah};--mw:${mw};--mh:${mh}" data-slug="${g.slug}" data-title="${esc(g.title)}" data-color="${g.color}">
-        <iframe src="${env.preview ? u(path + 'game.html') : path + 'game'}" title="${esc(g.title)} game" allow="fullscreen; autoplay; gamepad" allowfullscreen loading="eager"></iframe>
-        <button class="fs-exit" type="button" hidden>${I.close}<span>Exit full screen</span></button>
+        <iframe src="${frameSrc}" title="${esc(t('game_frame_title', { title: g.title }))}" allow="fullscreen; autoplay; gamepad" allowfullscreen loading="eager"></iframe>
+        <button class="fs-exit" type="button" hidden>${I.close}<span>${esc(t('exit_fullscreen'))}</span></button>
       </div>
     </div>
     <div class="wrap game-bar">
       <div class="game-id">
-        <img class="game-icon" src="${u(path + 'icon-96.webp')}" width="48" height="48" alt="" decoding="async">
-        <div><h1>${esc(g.title)}</h1><p class="game-sub"><a href="${u('/' + primary.slug + '-games/')}">${esc(primary.name)}</a> · ${esc(playersLabel(g))} · ${esc(g.time)}</p></div>
+        <img class="game-icon" src="${u(p0 + 'icon-96.webp')}" width="48" height="48" alt="" decoding="async">
+        <div><h1>${esc(g.title)}</h1><p class="game-sub"><a href="${lu('/' + primary.slug + '-games/')}">${esc(catName(primary))}</a> · ${esc(playersLabel(g))} · ${esc(g.time)}</p></div>
       </div>
       <div class="game-actions">
-        <button class="act" type="button" data-act="fullscreen" aria-label="Play full screen">${I.expand}<span>Full screen</span></button>
-        <button class="act" type="button" data-act="share" aria-label="Share this game">${I.share}<span>Share</span></button>
+        <button class="act" type="button" data-act="fullscreen" aria-label="${esc(t('fullscreen_aria'))}">${I.expand}<span>${esc(t('fullscreen'))}</span></button>
+        <button class="act" type="button" data-act="share" aria-label="${esc(t('share_aria'))}">${I.share}<span>${esc(t('share'))}</span></button>
       </div>
     </div>
   </div>
   <section class="wrap more-row" aria-labelledby="more-h">
-    <div class="section-head"><h2 id="more-h">More games</h2><a class="see-all" href="${u('/all-games/')}">All games ${I.chevron}</a></div>
+    <div class="section-head"><h2 id="more-h">${esc(t('more_games'))}</h2><a class="see-all" href="${lu('/all-games/')}">${esc(t('all_games'))} ${I.chevron}</a></div>
     <div class="recent-row">${related.slice(0, 8).map(r => tile(r)).join('\n')}</div>
   </section>
   <div class="wrap game-body">
   <article class="game-article prose">
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="${u('/')}">Home</a>${I.chevron}<a href="${u('/' + primary.slug + '-games/')}">${esc(primary.name)} games</a>${I.chevron}<span aria-current="page">${esc(g.title)}</span></nav>
+    <nav class="crumbs" aria-label="${esc(t('breadcrumb'))}"><a href="${lu('/')}">${esc(t('home'))}</a>${I.chevron}<a href="${lu('/' + primary.slug + '-games/')}">${esc(catGames(primary))}</a>${I.chevron}<span aria-current="page">${esc(g.title)}</span></nav>
     <p class="lede">${rich(g.lede)}</p>
     ${g.sections.map((sec, i) => renderSection(sec, g) + (i === 1 ? adSlot('gameContent') : '')).join('\n    ')}
-    <p class="updated">Updated ${fmtDate(g.updated)}</p>
+    <p class="updated">${esc(t('updated', { date: fmtDate(g.updated) }))}</p>
+    ${others.length ? `<nav class="game-langs" aria-labelledby="game-langs-h"><h2 id="game-langs-h">${esc(t('other_languages'))}</h2><ul>${others.map(a => `<li><a href="${u(a.path)}" hreflang="${a.hreflang}" lang="${a.hreflang}" title="${esc(a.title)}">${esc(a.name)}</a></li>`).join('')}</ul></nav>` : ''}
   </article>
   <aside class="game-side" aria-labelledby="side-h">
-    <div class="section-head"><h2 id="side-h">Popular games</h2></div>
-    <ul class="side-list">${side.map(o => `<li><a href="${u('/' + o.slug + '/')}">${picture(o, { sizes: '112px' })}<span><span class="side-title">${esc(o.shortTitle || o.title)}</span><span class="side-meta">${esc(catLabel(o))} · ${esc(playersLabel(o))}</span></span></a></li>`).join('')}</ul>
-    <a class="see-all side-all" href="${u('/all-games/')}">All ${ctx.games.length} games ${I.chevron}</a>
+    <div class="section-head"><h2 id="side-h">${esc(t('popular_side'))}</h2></div>
+    <ul class="side-list">${side.map(o => `<li><a href="${lu('/' + o.slug + '/')}">${picture(o, { sizes: '112px' })}<span><span class="side-title">${esc(o.shortTitle || o.title)}</span><span class="side-meta">${esc(catLabel(o))} · ${esc(playersLabel(o))}</span></span></a></li>`).join('')}</ul>
+    <a class="see-all side-all" href="${lu('/all-games/')}">${esc(t('all_n_games', { n: ctx.games.length }))} ${I.chevron}</a>
   </aside>
   </div>
   ${adSlot('gameBottom')}
 </main>
-${footer()}
+${footer(alt)}
 <div class="share-sheet" id="share-sheet" hidden>
   <div class="share-card" role="dialog" aria-modal="true" aria-labelledby="share-h">
-    <h2 id="share-h">Share ${esc(g.title)}</h2>
+    <h2 id="share-h">${esc(t('share_h', { title: g.title }))}</h2>
     <div class="share-links">
-      <a data-net="whatsapp" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(g.title + ' – play free: ' + site.url + path)}">WhatsApp</a>
-      <a data-net="facebook" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(site.url + path)}">Facebook</a>
-      <a data-net="pinterest" target="_blank" rel="noopener" href="https://www.pinterest.com/pin/create/button/?url=${encodeURIComponent(site.url + path)}&amp;media=${encodeURIComponent(site.url + '/' + g.slug + '/pin.jpg')}&amp;description=${encodeURIComponent(g.title + ' – ' + g.tagline + ' Play free online at ' + site.name)}">Pinterest</a>
-      <a data-net="x" target="_blank" rel="noopener" href="https://x.com/intent/post?text=${encodeURIComponent(g.title + ' – play free')}&amp;url=${encodeURIComponent(site.url + path)}">X</a>
+      <a data-net="whatsapp" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(t('share_text', { title: g.title }) + ': ' + shareUrl)}">WhatsApp</a>
+      <a data-net="facebook" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(shareUrl)}">Facebook</a>
+      <a data-net="pinterest" target="_blank" rel="noopener" href="https://www.pinterest.com/pin/create/button/?url=${encodeURIComponent(shareUrl)}&amp;media=${encodeURIComponent(site.url + '/' + g.slug + '/pin.jpg')}&amp;description=${encodeURIComponent(t('share_pin', { title: g.title, tagline: g.tagline, site: site.name }))}">Pinterest</a>
+      <a data-net="x" target="_blank" rel="noopener" href="https://x.com/intent/post?text=${encodeURIComponent(t('share_text', { title: g.title }))}&amp;url=${encodeURIComponent(shareUrl)}">X</a>
     </div>
-    <button class="btn-copy" type="button" data-url="${site.url + path}">Copy link</button>
-    <button class="share-close icon-btn" type="button" aria-label="Close">${I.close}</button>
+    <button class="btn-copy" type="button" data-url="${shareUrl}">${esc(t('copy_link'))}</button>
+    <button class="share-close icon-btn" type="button" aria-label="${esc(t('close'))}">${I.close}</button>
   </div>
 </div>
 ${scripts(ctx)}
@@ -456,6 +499,7 @@ ${scripts(ctx)}
 }
 
 export function pageStatic(ctx, pg) {
+  C = ctx;
   return `${head({ css: ctx.css, path: '/' + pg.slug + '/', title: pg.title + ' | ' + site.name, description: pg.description, jsonld: [breadcrumbs([['Home', '/'], [pg.h1, '/' + pg.slug + '/']])] })}
 <body class="page-static">
 ${header({ cats: false })}
@@ -470,12 +514,13 @@ ${scripts(ctx)}
 }
 
 export function page404(ctx) {
+  C = ctx;
   const top = [...ctx.games].sort((a, b) => b.popularity - a.popularity).slice(0, 6);
-  return `${head({ css: ctx.css, path: '/404', title: 'Page not found | ' + site.name, description: 'This page does not exist. Pick a game to play instead.', noindex: true, noCanonical: true })}
+  return `${head({ css: ctx.css, path: '/404', title: t('notfound_title', { site: site.name }), description: t('notfound_description'), noindex: true, noCanonical: true })}
 <body class="page-404">
 ${header({ cats: false })}
 <main id="main">
-  <section class="wrap page-head"><h1>That page isn’t here</h1><p>The link may be old or mistyped. These games are, though:</p></section>
+  <section class="wrap page-head"><h1>${esc(t('notfound_h1'))}</h1><p>${esc(t('notfound_sub'))}</p></section>
   <section class="wrap">${grid(top, { eagerCount: 6 })}</section>
 </main>
 ${footer()}
@@ -485,6 +530,8 @@ ${scripts(ctx)}
 }
 
 /* ------------------------------------------------------------------ game frame (iframe document) */
+/* One frame per game, shared by every language: a page in another language loads it as game?hl=<code>.
+ * The l10n script then loads /l10n/<code>.<hash>.js, which translates the game's buttons and messages. */
 export function gameFrame(ctx, g, parts) {
   return `<!doctype html>
 <html lang="en" data-slug="${g.slug}" data-aspect="${(([w, h]) => +(w / h).toFixed(3))(g.aspect.split('/').map(Number))}"${g.formerSlug ? ` data-former="${g.formerSlug}"` : ''}>
@@ -495,6 +542,7 @@ export function gameFrame(ctx, g, parts) {
 <title>${esc(g.title)}</title>
 <link rel="canonical" href="${site.url}/${g.slug}/">
 <style>${parts.css}</style>
+${ctx.l10nLoader || ''}
 </head>
 <body>
 <div id="game"></div>

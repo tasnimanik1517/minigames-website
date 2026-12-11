@@ -1,0 +1,38 @@
+# After each change to main is deployed, tells the IndexNow search engines (Bing, Yandex, Seznam,
+# Naver, Yep and others) which pages changed, so they recrawl them quickly. Only pages that are live
+# are sent: the list comes from the sitemaps of a fresh build.
+name: IndexNow
+
+on:
+  push:
+    branches: [main]
+    paths: ['games/**', 'i18n/**', 'src/languages.mjs']
+  workflow_dispatch:
+    inputs:
+      what:
+        description: 'Which pages: "all", or language codes such as "bn hi"'
+        required: true
+        default: all
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Build
+        run: node build.mjs
+      - name: Wait for Cloudflare to deploy
+        if: github.event_name == 'push'
+        run: sleep 300
+      - name: Send changed pages
+        if: github.event_name == 'push'
+        run: node tools/indexnow.mjs --changed "${{ github.event.before }}" "${{ github.sha }}"
+      - name: Send the chosen pages
+        if: github.event_name == 'workflow_dispatch'
+        run: |
+          if [ "${{ inputs.what }}" = "all" ]; then node tools/indexnow.mjs --all; else node tools/indexnow.mjs --languages "${{ inputs.what }}"; fi
