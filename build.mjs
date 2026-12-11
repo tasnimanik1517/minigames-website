@@ -197,18 +197,29 @@ if(h){document.getElementById('recent-row').innerHTML=h;document.getElementById(
 function compileIngame(dict) {
   const s = {}, p = [];
   const reEsc = x => x.replace(/[.*+?^$()|[\]\\]/g, '\\$&');
-  for (const [k, v] of Object.entries(dict)) {
+  const unesc = x => x.replace(/\\u([0-9a-fA-F]{4})/g, (_, h) => String.fromCharCode(parseInt(h, 16)));
+  for (let [k, v] of Object.entries(dict)) {
     if (k.startsWith('_') || typeof v !== 'string' || !v.trim() || v === k) continue;
+    k = unesc(k); v = unesc(v);
     if (!k.includes('{x}')) { s[k] = v; continue; }
     const parts = k.split('{x}');
     if (parts.length - 1 !== v.split('{x}').length - 1) continue; // translation lost a placeholder
+    if ((parts.join('').match(/\p{L}/gu) || []).length < 3) continue; // too little fixed text to match safely
     let i = 0;
-    p.push(['^' + parts.map(reEsc).join('(.+?)') + '$', v.replace(/\{x\}/g, () => '$' + (++i))]);
+    // A {x} at the very end may be empty ("Tap Start to begin.{x}" before any best score exists).
+    const re = '^' + parts.map(reEsc).map((x, j) => j === 0 ? x : (j === parts.length - 1 && !x && parts[0].length + parts.slice(1, -1).join('').length >= 4 ? '(.*?)' : '(.+?)') + x).join('') + '$';
+    p.push([re, v.replace(/\{x\}/g, () => '$' + (++i))]);
   }
   return { s, p };
 }
-const TRANSLATOR = `(function(D){var S=D.s,P=D.p.map(function(x){return[new RegExp(x[0]),x[1]]}),A=['aria-label','title','placeholder'];
-function tr(o){if(!o)return o;var k=o.replace(/\\s+/g,' ').trim();if(!k)return o;var v=S[k];if(v===undefined){for(var i=0;i<P.length;i++){var m=k.match(P[i][0]);if(m){v=P[i][1].replace(/\\$(\\d)/g,function(_,n){return m[n]});break}}}return v===undefined?o:o.replace(o.trim(),v)}
+/* The translator also catches text drawn on a game's canvas (fillText, strokeText, measureText), and
+ * translates the changing part of a pattern too when it is itself a known text ("Level: {x}" with
+ * {x} = "Hard"). Results are cached, so canvas games that redraw every frame stay fast. */
+const TRANSLATOR = `(function(D){var S=D.s,P=D.p.map(function(x){return[new RegExp(x[0]),x[1]]}),A=['aria-label','title','placeholder'],C={},CN=0;
+function look(k,d){var v=S[k];if(v!==undefined)return v;if(d>2)return;for(var i=0;i<P.length;i++){var m=k.match(P[i][0]);if(m)return P[i][1].replace(/\\$(\\d)/g,function(_,n){var g=m[n]||'',t=g.trim(),u=t&&look(t,d+1);return u===undefined||!t?g:g.replace(t,u)})}}
+function tr(o){if(!o)return o;var k=o.replace(/\\s+/g,' ').trim();if(!k||!/[A-Za-z]/.test(k))return o;var v=look(k,0);return v===undefined?o:o.replace(o.trim(),v)}
+function ct(o){if(typeof o!=='string'||!/[A-Za-z]/.test(o))return o;var v=C[o];if(v===undefined){if(CN>2000){C={};CN=0}v=C[o]=tr(o);CN++}return v}
+var X=window.CanvasRenderingContext2D&&CanvasRenderingContext2D.prototype;if(X)['fillText','strokeText','measureText'].forEach(function(f){var g=X[f];if(g)X[f]=function(t){var a=Array.prototype.slice.call(arguments);a[0]=ct(t);return g.apply(this,a)}});
 function at(n){for(var i=0;i<A.length;i++){var v=n.getAttribute(A[i]);if(v){var t=tr(v);if(t!==v)n.setAttribute(A[i],t)}}}
 function walk(n){if(n.nodeType===3){var o=n.nodeValue,t=tr(o);if(t!==o)n.nodeValue=t}else if(n.nodeType===1){if(n.tagName==='SCRIPT'||n.tagName==='STYLE')return;at(n);for(var c=n.firstChild;c;c=c.nextSibling)walk(c)}}
 new MutationObserver(function(ms){for(var i=0;i<ms.length;i++){var m=ms[i];if(m.type==='characterData')walk(m.target);else if(m.type==='attributes')at(m.target);else for(var j=0;j<m.addedNodes.length;j++)walk(m.addedNodes[j])}}).observe(document.documentElement,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:A});

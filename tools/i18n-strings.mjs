@@ -16,8 +16,14 @@ const files = ['sdk/mg.js', ...[...new Set(games.map(g => g.engine))].map(e => `
 
 const out = {};
 const CODEY = /^[a-z0-9]+([-_.][a-z0-9]+)*$|^[#.\[]|=>|\(\)|^(mg|ttt|c4|ludo)-|[{}<>;=]|^https?:|^\w+\(|\.(js|css|png|webp|svg|json)$|^(Arrow|Key|Digit)\w+$|^(Space|Enter|Escape|Backspace|Tab)$|^[A-Z]{2,}$|^[a-z]+[A-Z]\w*$|^\d|^rgba?\(|^#[0-9a-f]+$/;
+// Short all-capital labels that the games show as text (buttons, badges); other capitals are code.
+const CAPS = /^(SHOOT|NEXT|DUCK|JUMP|FIRE|CPU|VS|PERFECT!|JACKPOT!|BOOM!|PINBALL|LEVEL \{x\}|WAVE \{x\}|SPEED|⚠ DANGER LINE)$/;
+// Not shown to players: media queries, CSS class lists, selectors, fonts, "use strict".
+const NOTTEXT = /^\(.*:.*\)$|^use strict$|^[a-z0-9]+(-[a-z0-9{}]+)+( [a-z0-9{}-]+)*$|^[a-z]+ [a-z0-9]*\{x\}$|^[a-z]+(, [a-z]+)+$|px sans-serif$|^(Arrow|Slash)$/;
 function keep(s) {
   const t = s.trim();
+  if (NOTTEXT.test(t)) return false;
+  if (CAPS.test(t) || /^\d+ \p{L}{2}/u.test(t) && !/[{}<>;=]/.test(t)) return true;
   if (t.length < 2 || !/\p{L}{2}/u.test(t)) return false;
   if (CODEY.test(t)) return false;
   if (!/\s/.test(t) && !/^[A-Z][a-z’']+[!?.]?$/.test(t) && !/^[A-Z][a-z]+([A-Z][a-z]+)?$/.test(t)) return false;
@@ -25,16 +31,16 @@ function keep(s) {
 }
 for (const f of files) {
   const src = fs.readFileSync(path.join(ROOT, f), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').replace(/^\s*\/\/.*$/gm, '');
-  const add = s => { s = s.replace(/\s+/g, ' ').trim(); if (keep(s.replace(/\{x\}/g, ''))) (out[s] = out[s] || new Set()).add(f.split('/')[1].replace('.js', '')); };
+  const add = s => { s = s.replace(/\s+/g, ' ').trim(); if (keep(s) || keep(s.replace(/\{x\}/g, ''))) (out[s] = out[s] || new Set()).add(f.split('/')[1].replace('.js', '')); };
   // 'text' and "text", plus a following  + expr  as {x}, and a preceding  expr +  as {x}
-  const re = /(\+\s*)?(['"])((?:\\.|(?!\2).)*)\2(\s*\+\s*[\w.()[\]]+(?:\s*\+\s*(['"])((?:\\.|(?!\5).)*)\5)?)?/g;
+  const re = /(\+\s*)?(['"])((?:\\.|(?!\2).)*)\2(\s*\+\s*[\w.()[\]]+(?:\s*\+\s*(['"])((?:\\.|(?!\5).)*)\5(\s*\+\s*[\w.()[\]]+)?)?)?/g;
   let m;
   while ((m = re.exec(src))) {
-    let s = m[3].replace(/\\(['"\\])/g, '$1').replace(/\\u2019/g, '’').replace(/\\n/g, ' ');
+    let s = m[3].replace(/\\(['"\\])/g, '$1').replace(/\\u([0-9a-fA-F]{4})/g, (_, h) => String.fromCharCode(parseInt(h, 16))).replace(/\\n/g, ' ');
     if (/<[a-z]/i.test(s)) { // html: keep its text runs
       s.replace(/<[^>]+>/g, '\u0000').split('\u0000').forEach(add); continue;
     }
-    if (m[4]) { s = s + '{x}' + (m[6] ? m[6].replace(/\\(['"\\])/g, '$1') : ''); }
+    if (m[4]) { s = s + '{x}' + (m[6] ? m[6].replace(/\\(['"\\])/g, '$1') + (m[7] ? '{x}' : '') : ''); }
     if (m[1] && !m[4]) s = '{x}' + s;
     add(s);
   }
