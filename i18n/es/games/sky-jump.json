@@ -1,0 +1,92 @@
+{
+  "title": "Salto al cielo",
+  "aka": ["doodle jump", "doodle jump online", "juego de saltar plataformas", "juego de saltar hacia arriba", "juego de saltos", "saltar plataformas online", "juego de saltar y subir", "juego del muñequito que salta"],
+  "seoTitle": "Salto al cielo – Juego de saltar plataformas gratis",
+  "description": "Juega gratis a Salto al cielo: tu saltarín rebota solo y tú lo diriges. Sube por las plataformas entre las nubes y usa los resortes para subir más.",
+  "tagline": "Rebota más alto. Dirige al saltarín. No mires abajo.",
+  "time": "1 min",
+  "lede": "El clásico de bolsillo, en tu navegador. Tu pequeño saltarín verde rebota solo hacia arriba, por un cielo despejado lleno de nubes, y lo único que tienes que hacer es dirigirlo. Las plataformas verdes son seguras, las azules se deslizan de lado, las marrones se desmoronan bajo tus pies y un resorte te lanza el doble de alto. Empieza tranquilo, con plataformas anchas y muy juntas, y cuanto más subes, más se separan. Un solo aterrizaje fallido y gana la gravedad.",
+  "controls": [
+    ["Flecha izquierda / derecha o A / D", "Dirigir al saltarín en el aire"],
+    ["Arrastra el dedo o el mouse", "Dirigirlo hacia tu dedo"],
+    ["Botón de pausa arriba", "Pausar la subida (también se pausa sola si cambias de pestaña)"],
+    ["Botón para saltar de nuevo", "Empezar una subida nueva"]
+  ],
+  "sections": [
+    {
+      "h": "Cómo jugar a Salto al cielo",
+      "p": [
+        "Pulsa el botón para empezar y el saltarín se pone a rebotar en la plataforma más baja. Rebota solo: nunca tienes que pulsar nada para saltar. Dirígelo a izquierda y derecha con las flechas (o con A y D), o arrastra el dedo o el mouse por el juego y el saltarín irá hacia tu dedo. Cuando cae sobre una plataforma, vuelve a rebotar hacia arriba, así que tu trabajo es estar encima de la siguiente plataforma cuando baje.",
+        "La cámara te sigue hacia arriba y tu altura se cuenta en puntos: un punto por cada diez píxeles que subes. Si fallas una plataforma y caes por debajo del borde inferior de la pantalla, se acaba la subida. Tu mejor puntuación se guarda en este dispositivo, así que siempre hay un poco más de altura que superar."
+      ]
+    },
+    { "controls": true, "h": "Controles" },
+    {
+      "h": "Plataformas, resortes y colores",
+      "p": [
+        "Cada plataforma es de uno de tres tipos. Las verdes son firmes y seguras: son las que no te van a fallar. Las azules se deslizan de un lado a otro, así que tienes que calcular el aterrizaje y apuntar adonde va a estar la plataforma, no adonde está. Las marrones están agrietadas: se desmoronan en cuanto las tocas y caes a través de ellas, así que úsalas solo cuando no haya otro sitio donde caer.",
+        "Algunas plataformas verdes llevan un resorte. Si caes sobre el resorte, sales disparado más o menos el doble de alto que en un rebote normal, y así es como se cruzan los grandes huecos que aparecen más arriba. Los resortes solo aparecen cuando ya has subido un poco, y vale la pena ir por ellos aunque estén fuera de tu camino."
+      ],
+      "table": {
+        "head": ["Plataforma", "Qué hace"],
+        "rows": [
+          ["🟢 Verde", "Firme y segura: rebotas con normalidad"],
+          ["🔵 Azul", "Se desliza de lado: calcula bien el aterrizaje"],
+          ["🟤 Marrón", "Se desmorona al caer encima: la atraviesas"],
+          ["🌀 Resorte", "Te lanza más o menos el doble de alto"]
+        ]
+      }
+    },
+    {
+      "h": "Rangos de escalador",
+      "table": {
+        "head": ["Rango", "Puntos"],
+        "rows": [
+          ["🌱 Primer saltito", "Menos de 100"],
+          ["🐸 Pequeño saltarín", "De 100 a 299"],
+          ["☁️ Escalador de nubes", "De 300 a 599"],
+          ["🚀 Cohete celeste", "De 600 a 999"],
+          ["💎 Gran volador", "De 1000 a 1499"],
+          ["👑 Campeón del cielo", "1500 o más"]
+        ]
+      }
+    },
+    {
+      "h": "De un dibujo en el móvil a un fenómeno",
+      "p": [
+        "Doodle Jump salió en 2009, creado por el estudio croata Lima Sky, que fundaron los hermanos Igor y Marko Pušenjak. Fue uno de los primeros juegos que parecían hechos de verdad para el teléfono: el personaje rebota solo y lo diriges inclinando el aparato, así que se podía jugar con una mano en el autobús, sin ningún botón.",
+        "Se convirtió en uno de los juegos para móvil más vendidos de su época, con cientos de millones de descargas, y su idea sencilla (sube todo lo que puedas, rebote a rebote) se ha copiado desde entonces en un sinfín de juegos de saltos. Esta versión mantiene la misma idea: nada de botones para saltar, solo dirigir, resortes y un cielo cada vez más lejano."
+      ]
+    },
+    {
+      "h": "Trucos para subir más alto",
+      "ol": [
+        "Dirige con tiempo. El saltarín siempre está subiendo o bajando, así que decide dónde está la siguiente plataforma mientras todavía sube, no cuando ya va cayendo.",
+        "Aprovecha los bordes. El saltarín reaparece por el otro lado de la pantalla, así que a una plataforma que está justo pasando el borde izquierdo puedes llegar saliendo por la derecha.",
+        "Cae en el centro de las plataformas azules. Una plataforma que se desliza sigue moviéndose después de que aterrizas, y si caes cerca del borde puede dejarte en el aire.",
+        "Ve por el resorte aunque esté fuera de tu camino. Un rebote con resorte cubre más o menos el doble de altura que uno normal y te da tiempo para localizar la siguiente plataforma.",
+        "Fíjate en las marcas de altura discontinuas. Aparecen cada 500 puntos de subida y te dicen a qué altura vas, y cuánto se han separado ya las plataformas."
+      ]
+    },
+    {
+      "h": "Más juegos arcade",
+      "p": [
+        "Si quieres otro clásico de los de «una partida más», toca para aletear entre las tuberías en [[flying-bird]]. Si prefieres romper en lugar de subir, derriba el muro en [[brick-breaker]]. Todos los juegos rápidos y adictivos están en [[cat:arcade|juegos arcade]]."
+      ]
+    },
+    {
+      "h": "Preguntas frecuentes",
+      "faq": [
+        ["¿Cómo muevo al saltarín?", "Usa la flecha izquierda y la flecha derecha (o A y D), o arrastra el dedo o el mouse por el juego. El saltarín va hacia tu dedo y, si sale por un lado de la pantalla, aparece por el otro."],
+        ["¿Tengo que pulsar algo para saltar?", "No. El saltarín rebota solo cada vez que cae sobre una plataforma. Tu único trabajo es dirigirlo hacia la siguiente."],
+        ["¿Qué significan los colores de las plataformas?", "Las verdes son seguras y firmes. Las azules se deslizan de un lado a otro. Las marrones se desmoronan en cuanto caes sobre ellas, así que las atraviesas: úsalas solo como último recurso."],
+        ["¿Qué hace un resorte?", "Un resorte encima de una plataforma te lanza mucho más alto que un rebote normal, más o menos el doble. Busca uno cuando las plataformas de arriba estén muy separadas."],
+        ["¿Qué pasa si fallo una plataforma?", "Caes. Si caes por debajo del borde inferior de la pantalla, se acaba la subida y ves tu altura, tus puntos y tu rango de escalador."],
+        ["¿Cómo se calcula la puntuación?", "Un punto por cada diez píxeles que subes, así que 100 puntos son más o menos mil píxeles de altura. Tu mejor puntuación se guarda en este navegador, en este dispositivo."],
+        ["¿Puedo pausar el juego?", "Sí. Usa el botón de pausa de arriba; además, la subida se pausa sola si cambias a otra pestaña o aplicación, así que nunca te caes mientras no miras."],
+        ["¿Es este el Doodle Jump oficial?", "No. Salto al cielo es un juego propio, creado para este sitio e inspirado en un género clásico. No está afiliado a Lima Sky ni cuenta con su respaldo. Doodle Jump es una marca registrada de su propietario."]
+      ]
+    }
+  ],
+  "nameNote": "«Salto al cielo»: no hay nombre genérico en español aparte de la marca Doodle Jump; los portales en español hablan de «juegos de saltar» y «saltar plataformas», que van en aka."
+}

@@ -1,0 +1,79 @@
+{
+  "title": "Pinball",
+  "aka": ["pinball online", "pinball gratis", "máquina de pinball", "juego de pinball", "jugar pinball", "flipper", "pinball arcade", "petaco"],
+  "seoTitle": "Pinball – Juega al pinball clásico online gratis",
+  "description": "Pinball online gratis: usa los flippers, rebota la bola en los bumpers y que no se te escape. Tres bolas; enciende los tres bumpers para ganar 500.",
+  "tagline": "Tres bolas. Dos flippers. Que no se te escape.",
+  "time": "2 min",
+  "lede": "El clásico de los recreativos, en una sola mesa luminosa. Una bola plateada cae desde arriba, rebota en tres bumpers brillantes, hace sonar los tirachinas y baja hacia el hueco entre tus dos flippers, y tu trabajo es mantenerla en juego. Cada bumper vale 100 puntos, cada tirachinas 10, y si enciendes los tres bumpers con la misma bola ganas un premio gordo de 500 puntos. Tienes tres bolas, y la mesa nunca perdona un golpe tardío.",
+  "controls": [
+    ["Flecha izquierda o tecla Z", "Mover el flipper izquierdo"],
+    ["Flecha derecha o tecla /", "Mover el flipper derecho"],
+    ["Toca la mitad izquierda o derecha de la mesa", "Mover el flipper de ese lado (mantén pulsado para dejarlo arriba)"],
+    ["Space o toca", "Lanzar la bola"],
+    ["Botón de pausa arriba", "Pausar la partida (también se pausa sola si cambias de pestaña)"],
+    ["Botón para volver a jugar", "Empezar una partida nueva con tres bolas"]
+  ],
+  "sections": [
+    {
+      "h": "Cómo jugar al Pinball",
+      "p": [
+        "Pulsa el botón para empezar y luego toca o pulsa Space para lanzar la bola. Sube disparada entre los bumpers y vuelve a bajar hacia tus flippers. Golpéala en el momento justo para mandarla de nuevo hacia arriba: el flipper izquierdo es la flecha izquierda o la tecla Z, el derecho es la flecha derecha o la tecla /, y en el teléfono tocas la mitad izquierda o derecha de la mesa. Mantén un flipper arriba para atrapar la bola y dejar que se calme antes de tirar.",
+        "La bola se pierde cuando cae entre los dos flippers, más allá de las guías inclinadas. Tienes tres bolas por partida. Cuando se pierde la tercera, la partida termina y tu puntuación es definitiva. Si superas tu mejor puntuación, la nueva se guarda en este dispositivo."
+      ]
+    },
+    { "controls": true, "h": "Controles" },
+    {
+      "h": "Cómo se puntúa",
+      "p": [
+        "Cada golpe a un bumper vale 100 puntos, y el bumper se queda encendido el resto de la bola una vez que lo has golpeado. Enciende los tres bumpers con la misma bola y ganas un premio gordo de 500 puntos; después las luces se reinician y puedes volver a ganarlo. Cada golpe a un tirachinas vale 10 puntos, y pasar por un carril de rollover enciende una estrella por 50 puntos; enciende las dos estrellas con la misma bola y te llevas un bono de carriles de 250 puntos.",
+        "No hay cronómetro ni niveles: lo único que termina una bola es que se te escape. Una jugada larga vale mucho más que un rebote con suerte, porque cada golpe a un bumper en la subida son otros 100 puntos."
+      ],
+      "table": {
+        "head": ["Qué pasa", "Puntos"],
+        "rows": [
+          ["Golpe a un bumper", "100"],
+          ["Los tres bumpers encendidos con una bola", "500 de premio gordo"],
+          ["Golpe a un tirachinas", "10"],
+          ["Carril de rollover", "50"],
+          ["Los dos carriles encendidos con una bola", "250 de bono"]
+        ]
+      }
+    },
+    {
+      "h": "De la primera máquina de pinball a los recreativos",
+      "p": [
+        "El pinball nació de la bagatela, un juego de salón en el que se lanzaban bolas por un tablero inclinado lleno de clavos. La primera máquina de pinball de monedas, Baffle Ball, apareció en 1931, y los flippers que hoy definen el juego llegaron en 1947, con Humpty Dumpty de Gottlieb: hasta entonces, los jugadores solo podían ver caer la bola.",
+        "En los años setenta y ochenta el pinball era un fijo en todos los salones recreativos, con marcadores electrónicos, luces parpadeantes y efectos de sonido, y máquinas como The Addams Family (1992) se convirtieron en la máquina de pinball más vendida de la historia. Esta mesa conserva lo esencial: dos flippers, tres bumpers y una bola que siempre quiere escaparse."
+      ]
+    },
+    {
+      "h": "Trucos para sumar más puntos",
+      "ol": [
+        "Golpea un poquito tarde, no antes de tiempo. La bola debe estar cerca del flipper cuando sube, para que el golpe la mande alta y recta en lugar de hacia un lado.",
+        "Apunta a los bumpers, no a las paredes. Una bola que sube por el centro de la mesa vuelve a caer entre los bumpers, donde cada golpe son 100 puntos.",
+        "Atrapa la bola cuando ruede despacio: mantén un flipper arriba, deja que la bola se calme y golpea cuando estés listo para apuntar.",
+        "Fíjate en las luces de los bumpers. Si hay dos encendidos, el premio gordo está a un buen golpe: apunta el siguiente tiro al bumper apagado.",
+        "En el teléfono, sujétalo con las dos manos y toca con los pulgares: el izquierdo para el flipper izquierdo y el derecho para el derecho."
+      ]
+    },
+    {
+      "h": "Más juegos arcade",
+      "p": [
+        "Si te gusta hacer rebotar una bola por la mesa, mueve la paleta y rompe ladrillos en [[brick-breaker]]. Para una prueba de reflejos más rápida contra una flota alienígena, prueba [[alien-attack]]. Todos los juegos rápidos, con sabor a feria, están en [[cat:arcade|juegos arcade]]."
+      ]
+    },
+    {
+      "faq": [
+        ["¿Cómo muevo los flippers?", "La flecha izquierda o Z mueve el flipper izquierdo; la flecha derecha o / mueve el derecho. En el teléfono, toca la mitad izquierda o derecha de la mesa. Mantén pulsado para dejar un flipper arriba."],
+        ["¿Cuántas bolas tengo?", "Tres bolas por partida. Una bola termina cuando se escapa entre los flippers, y la partida termina cuando se escapa la tercera."],
+        ["¿Cómo gano el premio gordo?", "Golpea los tres bumpers con la misma bola. Cada bumper se queda encendido una vez que lo golpeas, y encender el tercero da 500 puntos y reinicia las luces."],
+        ["¿Qué son los carriles de rollover?", "Los dos círculos con estrella a la izquierda y a la derecha de la mesa. Pasa la bola por uno para encenderlo y ganar 50 puntos; enciende los dos con la misma bola para un bono de 250 puntos."],
+        ["¿Se guarda mi mejor puntuación?", "Sí. Tu mejor puntuación se guarda en este navegador, en este dispositivo, y aparece arriba en la pantalla y en la tarjeta de inicio."],
+        ["¿Puedo pausar el juego?", "Sí. Usa el botón de pausa de arriba; además, el juego se pausa solo si cambias a otra pestaña o aplicación, así que la bola nunca se escapa mientras no miras."]
+      ],
+      "h": "Preguntas frecuentes"
+    }
+  ],
+  "nameNote": "«Pinball»: es el nombre que se usa en todo el mundo hispanohablante (Wikipedia en español, portales de juegos); «flipper» (Argentina) y «petaco» (España, antiguo) van en aka."
+}

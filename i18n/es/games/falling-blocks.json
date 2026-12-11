@@ -1,0 +1,101 @@
+{
+  "title": "Bloques que caen",
+  "aka": ["juego de bloques que caen", "juego de tetris", "tetris online", "tetris gratis", "bloques cayendo", "juego de bloques", "apilar bloques", "juego de piezas que caen"],
+  "seoTitle": "Bloques que caen – Juego de bloques online gratis",
+  "description": "Juega gratis a Bloques que caen: mueve y gira las piezas, completa líneas para borrarlas y busca el Cuádruple. Acelera cada 10 líneas. Sin descargas.",
+  "tagline": "Apila los bloques, completa líneas… y si borras cuatro de golpe, es un Cuádruple.",
+  "time": "5 min",
+  "lede": "El clásico de los bloques que caen, en tu navegador. Siete formas (I, O, T, S, Z, J y L) bajan una a una desde arriba de un pozo de 10 casillas de ancho. Deslízalas a izquierda o derecha, gíralas hasta que encajen y completa una fila entera para borrarla. Si dejas huecos, la pila crece; si borras cuatro líneas con una sola pieza I, consigues un Cuádruple. El nivel uno empieza lento a propósito, y luego los bloques caen más rápido cada 10 líneas.",
+  "controls": [
+    ["Flecha izquierda / derecha", "Mover el bloque que cae"],
+    ["Flecha arriba o X", "Girar el bloque"],
+    ["Flecha abajo", "Caída suave (cae más rápido, +1 punto por casilla)"],
+    ["Space", "Caída rápida: el bloque baja de golpe (+2 puntos por casilla)"],
+    ["Los botones bajo el tablero", "Mover, girar y soltar en el teléfono"],
+    ["Botón de pausa arriba", "Pausar la partida (también se pausa sola si cambias de pestaña)"]
+  ],
+  "sections": [
+    {
+      "h": "Cómo jugar a Bloques que caen",
+      "p": [
+        "Pulsa Empezar y cae el primer bloque. Usa las flechas del teclado, o los botones grandes bajo el tablero en el teléfono, para moverlo a izquierda o derecha, girarlo y soltarlo. Cada bloque se queda donde aterriza, así que piensa una pieza por delante: el recuadro Siguiente, a la derecha, siempre muestra la que viene.",
+        "Cuando una fila está completamente llena, se borra y suma puntos, y todo lo que hay encima baja. Una línea vale 100 puntos, dos valen 300, tres valen 500, y las cuatro a la vez con una sola pieza I recta valen 800. Ese borrado de cuatro líneas es el Cuádruple y vale ocho veces una línea suelta, así que compensa dejar libre una columna en un lado para la pieza I.",
+        "La partida termina cuando la pila llega arriba y un bloque nuevo no tiene dónde caer. Tu mejor puntuación se guarda en este navegador, y la silueta fantasma bajo cada bloque te muestra exactamente dónde va a caer."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Controles"
+    },
+    {
+      "h": "Puntos y niveles",
+      "p": [
+        "Los puntos salen de borrar líneas, y el valor de cada línea crece con tu nivel: la tabla muestra el valor base, que se multiplica por el nivel en el que estás. Soltar un bloque rápido también suma: un punto por casilla en la caída suave con la flecha abajo y dos por casilla en la caída rápida con Space.",
+        "En el nivel uno cae un bloque más o menos cada segundo. Cada 10 líneas que borras, el nivel sube y los bloques caen más rápido: en el nivel 5 bajan aproximadamente el doble de rápido y en el nivel 10, unas tres veces más rápido. No hay nivel final: la única pregunta es cuánto aguantas el ritmo."
+      ],
+      "table": {
+        "head": ["Qué pasó", "Puntos"],
+        "rows": [
+          ["Una línea borrada", "100 × nivel"],
+          ["Dos líneas a la vez", "300 × nivel"],
+          ["Tres líneas a la vez", "500 × nivel"],
+          ["Cuatro líneas: un Cuádruple", "800 × nivel"],
+          ["Caída suave, por casilla", "1"],
+          ["Caída rápida, por casilla", "2"]
+        ]
+      }
+    },
+    {
+      "h": "Insignias de bloques",
+      "table": {
+        "head": ["Insignia", "Puntos"],
+        "rows": [
+          ["🧱 Apilador de bloques", "Menos de 500"],
+          ["🎯 Borralíneas", "De 500 a 1499"],
+          ["💥 Rompecombos", "De 1500 a 2999"],
+          ["🌈 Maestro de líneas", "De 3000 a 4999"],
+          ["🏆 Campeón de bloques", "De 5000 a 7999"],
+          ["👑 Gran maestro", "8000 o más"]
+        ]
+      }
+    },
+    {
+      "h": "De los recreativos al navegador",
+      "p": [
+        "Tetris lo creó en 1985 Alekséi Pázhitnov, investigador de la Academia de Ciencias soviética en Moscú. El nombre une «tetra», cuatro en griego, porque cada pieza está hecha de cuatro cuadrados, con el tenis, el deporte favorito de Pázhitnov. La primera versión funcionaba en una computadora Electronika 60 y las piezas estaban hechas con caracteres de texto.",
+        "El juego dio la vuelta al mundo con la Game Boy de Nintendo en 1989, incluido con la propia consola, y se convirtió en uno de los juegos más vendidos de la historia: más de 100 millones de copias solo de esa versión. Sus bloques que caen y la caza del Tetris de cuatro líneas se han copiado en cientos de juegos desde entonces, pero la regla original nunca ha cambiado: llena una línea, bórrala y no dejes que la pila llegue arriba."
+      ]
+    },
+    {
+      "h": "Trucos para apilar mejor",
+      "ol": [
+        "Deja un pozo. Mantén vacía una columna en un lado de la pila para que una pieza I recta siempre pueda caer ahí y hacer un Cuádruple: cuatro líneas a la vez valen lo mismo que ocho líneas sueltas.",
+        "Mira el recuadro Siguiente. La pieza que viene después se muestra a la derecha; planea dónde van las dos antes de soltar la primera.",
+        "Juega plano. Una superficie plana y sin agujeros profundos es mucho más fácil de llenar que un perfil lleno de picos: los huecos enterrados bajo otros bloques solo se despejan borrando la línea de encima.",
+        "Usa la pieza fantasma. La silueta tenue bajo el bloque que cae muestra exactamente dónde va a caer, así que puedes comprobar una jugada difícil antes de soltarlo.",
+        "Suelta rápido y decide más rápido. La caída suave da un punto por casilla y la rápida, dos, pero la verdadera ventaja es el tiempo: una caída rápida y segura te deja más tiempo para pensar la siguiente pieza.",
+        "En el teléfono, mantén pulsado un botón para seguir moviéndote. Deja pulsado ◀ o ▶ para cruzar el tablero y toca ⟳ una vez por cada cuarto de vuelta."
+      ]
+    },
+    {
+      "h": "Más juegos de puzle",
+      "p": [
+        "Si quieres otro reto de bloques, desliza las fichas numeradas en [[2048]] o encaja las piezas en el tablero de [[block-puzzle]]. Si prefieres poner a prueba tu memoria en vez de tu forma de apilar, da la vuelta a las cartas en [[memory-match]]. Todos los juegos para pensar están en [[cat:puzzle|juegos de puzle]]."
+      ]
+    },
+    {
+      "faq": [
+        ["¿Cómo giro un bloque?", "Pulsa la flecha arriba o X en el teclado, o toca el botón ⟳ bajo el tablero en el teléfono. El bloque gira en el sentido de las agujas del reloj, y si está pegado a una pared o a otro bloque, se desplaza una casilla hacia un lado para caber."],
+        ["¿Qué es un Cuádruple?", "Borrar cuatro líneas con una sola pieza. Solo la pieza I recta puede hacerlo, porque es la única que mide cuatro casillas de alto o de ancho. Vale 800 puntos multiplicados por tu nivel, la mayor puntuación de una sola jugada."],
+        ["¿A qué velocidad caen los bloques?", "En el nivel uno, más o menos uno por segundo. Cada 10 líneas que borras, el nivel sube y la velocidad aumenta, así que en el nivel 5 los bloques caen aproximadamente el doble de rápido que al principio."],
+        ["¿Qué es la pieza fantasma?", "La silueta tenue bajo el bloque que cae muestra exactamente dónde aterrizará si lo sueltas ahora. Sigue al bloque mientras lo mueves y lo giras, así que no hay sorpresas."],
+        ["¿Puedo guardar una pieza para después?", "En esta versión no: no hay recuadro de reserva. El recuadro Siguiente muestra la pieza que viene, así que la habilidad está en planear dos piezas por delante en lugar de guardar una."],
+        ["¿Qué pasa cuando la pila llega arriba?", "La partida termina en el momento en que un bloque nuevo no tiene dónde caer. Tu puntuación, tus líneas y tu nivel aparecen en la tarjeta de resultados, y tu mejor puntuación se guarda en este navegador."],
+        ["¿Se guarda mi mejor puntuación?", "Sí. Tu mejor puntuación se guarda en este navegador, en este dispositivo, y aparece arriba en la pantalla y en la tarjeta de inicio."],
+        ["¿Es este el Tetris oficial?", "No. Bloques que caen es un juego propio, creado para este sitio e inspirado en un género clásico. No está afiliado a The Tetris Company ni cuenta con su respaldo. Tetris es una marca registrada de su propietario."]
+      ],
+      "h": "Preguntas frecuentes"
+    }
+  ],
+  "nameNote": "«Bloques que caen»: nombre descriptivo, porque en español no hay nombre genérico aparte de la marca Tetris; Poki en español agrupa estos juegos como «Juegos de bloques» y los portales en español usan «bloques que caen»."
+}

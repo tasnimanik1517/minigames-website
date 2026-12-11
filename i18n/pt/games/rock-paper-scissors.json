@@ -1,0 +1,54 @@
+{
+  "title": "Pedra, Papel e Tesoura",
+  "aka": ["jokenpô", "joquempô", "jo ken po", "pedra papel tesoura", "pedra papel e tesoura online", "jokenpo online", "jogo de pedra papel e tesoura", "janken"],
+  "seoTitle": "Pedra, Papel e Tesoura – Jogue Online Contra o Computador",
+  "description": "Jogue Pedra, Papel e Tesoura online contra um computador que aprende os seus padrões, ou com um amigo online ou no mesmo aparelho. Grátis, sem baixar.",
+  "tagline": "Você consegue ser mais esperto que um computador que aprende?",
+  "time": "1–3 min",
+  "lede": "Pedra, Papel e Tesoura contra um computador que aprende as suas manias. Jogue rodadas sem fim ou uma melhor de, ou passe o aparelho para um amigo.",
+  "controls": [
+    ["R, P ou S", "Jogar Pedra (R), Papel (P) ou Tesoura (S)"],
+    ["Clique ou toque", "Escolher uma jogada"]
+  ],
+  "sections": [
+    {
+      "h": "Regras",
+      "p": [
+        "Você e o seu adversário escolhem Pedra, Papel ou Tesoura, e então as duas mãos são mostradas. A pedra quebra a tesoura, a tesoura corta o papel e o papel embrulha a pedra. A mesma jogada dos dois lados é empate.",
+        "Jogue rodadas sem fim, ou escolha Melhor de 3 ou Melhor de 5 nas opções. Contra o computador, a sua sequência de vitórias atual e a melhor sequência ficam registradas."
+      ]
+    },
+    { "h": "Controles", "controls": true },
+    {
+      "h": "Como o computador escolhe",
+      "dl": [
+        ["Fácil", "Escolhe totalmente ao acaso, então toda jogada tem a mesma chance."],
+        ["Normal", "Depois de algumas rodadas, percebe a jogada que você mais usa e muitas vezes joga o que ganha dela."],
+        ["Difícil", "Lembra o que você costuma jogar depois das suas uma ou duas últimas jogadas e joga o contra-ataque. Ele acrescenta um pouco de sorte para também não ficar previsível."]
+      ],
+      "p": [
+        "Para vencer o Difícil, evite padrões. Repetir a jogada depois de uma vitória, ou sempre trocar para a jogada que teria ganhado da sua última, são as manias que ele aprende mais rápido."
+      ]
+    },
+    {
+      "h": "Jogando com um amigo",
+      "p": [
+        "Para jogar online, toque em Jogar online e mande o link para o seu amigo. Cada um escolhe a sua jogada, e ninguém vê a escolha do outro até os dois terem escolhido. Aí as duas mãos são reveladas juntas, e o placar fica registrado para os dois.",
+        "Para jogar no mesmo aparelho, escolha 2 jogadores nas opções. O jogador 1 toca numa jogada, que fica escondida. Depois o jogador 2 escolhe, e as duas mãos são reveladas juntas."
+      ]
+    },
+    {
+      "h": "De onde vem",
+      "p": [
+        "Jogos de mão como este são jogados no Leste Asiático há séculos. A versão que a maior parte do mundo conhece se espalhou a partir do Japão, onde é chamada de janken, ao longo do século 20 — e é de lá que vem o nosso jokenpô. Hoje ele é usado no mundo todo para resolver decisões rápidas."
+      ]
+    },
+    {
+      "h": "Mais jogos para experimentar",
+      "p": [
+        "Se você curte adivinhar o que o computador vai fazer, uma partida de [[tic-tac-toe]] é o próximo passo natural. Para um teste puro de velocidade, veja o quanto você reage rápido no [[reaction-time-test]]. Mais jogos para dois estão em [[cat:two-player|jogos de 2 jogadores]]."
+      ]
+    }
+  ],
+  "nameNote": "Pedra, Papel e Tesoura: nome do artigo da Wikipédia em português e o mais buscado; 'jokenpô' (forma brasileira do japonês janken) e 'joquempô' no aka."
+}

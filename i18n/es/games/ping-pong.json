@@ -1,0 +1,75 @@
+{
+  "title": "Ping pong",
+  "aka": ["pong", "juego de pong", "pong online", "ping pong online", "tenis de mesa online", "ping pong contra la computadora", "ping pong contra el ordenador", "juego de ping pong retro"],
+  "seoTitle": "Ping pong – Juego retro de paletas contra la máquina",
+  "description": "Juega gratis al Ping pong: el duelo retro de paletas contra la computadora. Haz pasar la bola por la paleta rival; el primero en llegar a 7 gana.",
+  "tagline": "El duelo retro de paletas. El primero en llegar a 7 gana.",
+  "time": "2 min",
+  "lede": "El juego con el que empezó todo: una bola, dos paletas y una carrera hasta 7. Tú defiendes la parte de abajo de la mesa, la computadora defiende la de arriba, y cada peloteo va un poco más rápido. Arrastra tu paleta (o muévela con las flechas) y manda la bola adonde no está la computadora.",
+  "controls": [
+    ["Arrastra con el mouse o con el dedo", "Mover tu paleta a izquierda y derecha"],
+    ["Flechas o A / D", "Deslizar la paleta"],
+    ["Botón de pausa arriba", "Congelar el partido un momento"]
+  ],
+  "sections": [
+    {
+      "h": "Cómo jugar al Ping pong",
+      "p": [
+        "Pulsa el botón para empezar el partido y la bola sale desde el centro. Desliza tu paleta para alcanzarla y devuélvela hacia el lado de la computadora. Si la bola pasa la paleta de la computadora, sumas un punto; si pasa la tuya, el punto es para la computadora. El primero en llegar a 7 puntos gana el partido.",
+        "La bola va más rápido con cada golpe de paleta, así que los peloteos empiezan tranquilos y terminan frenéticos. El punto de la paleta donde golpea la bola decide adónde va después: si le das con el centro sale recta, y si la golpeas con el extremo sale disparada en un ángulo cerrado. Aprovéchalo para apuntar a las esquinas a las que la computadora no llega."
+      ]
+    },
+    { "controls": true, "h": "Controles" },
+    {
+      "h": "Cómo funciona la puntuación",
+      "p": [
+        "Cada peloteo termina con un punto para uno de los dos lados. No hay vidas ni segundas oportunidades: el partido es una carrera directa hasta 7, y el marcador en el centro de la mesa lleva la cuenta todo el tiempo."
+      ],
+      "table": {
+        "head": ["Qué pasa", "Puntos"],
+        "rows": [
+          ["La bola pasa la paleta de la computadora", "Sumas 1 punto"],
+          ["La bola pasa tu paleta", "La computadora suma 1 punto"],
+          ["El primero en llegar a 7 puntos", "Gana el partido"],
+          ["Tu peloteo más largo", "Aparece en la tarjeta de resultados"]
+        ]
+      }
+    },
+    {
+      "h": "El primer videojuego que jugó todo el mundo",
+      "p": [
+        "Pong lo lanzó Atari en 1972, y fue el primer videojuego que se convirtió en un éxito comercial. Nolan Bushnell y Allan Alcorn lo crearon como ejercicio de práctica (un sencillo juego de tenis de mesa con dos paletas y una bola cuadrada), y el primer prototipo, instalado en un bar de Sunnyvale, California, recaudó tantas monedas que el cajón de las monedas se atascó en cuestión de días.",
+        "Funcionó porque cualquiera lo entendía en cinco segundos: mueve la paleta, golpea la bola, no dejes que pase. Esa sencillez convirtió a Pong en el modelo de toda la era de los recreativos, y sigue siendo el juego de peloteo más puro que puedes jugar: sin potenciadores, sin niveles, solo tú, la bola y la paleta del otro lado."
+      ]
+    },
+    {
+      "h": "Trucos para ganarle a la computadora",
+      "ol": [
+        "Quédate cerca del centro cuando la bola esté en el lado de la computadora: desde el medio llegas a tiempo a cualquiera de las dos esquinas.",
+        "Apunta con el extremo de tu paleta. Una bola golpeada cerca del extremo sale en un ángulo pronunciado que a la computadora le cuesta cubrir.",
+        "No persigas la bola: muévete antes. Fíjate hacia dónde va la bola, no dónde está ahora.",
+        "Cuando el peloteo se acelere, haz ajustes pequeños. Los movimientos grandes se pasan de largo y dejan tu lado de la mesa desprotegido.",
+        "La computadora vuelve al centro mientras la bola viene hacia ti. Un tiro en ángulo cerrado justo después de tu devolución la sorprende fuera de sitio."
+      ]
+    },
+    {
+      "h": "Más juegos arcade",
+      "p": [
+        "Si te gusta hacer rebotar una bola, derriba el muro en [[brick-breaker]] o mantén al pájaro en el aire en [[flying-bird]]. Para una prueba de reflejos más rápida, prueba el [[dino-runner]]. Todos los juegos arcade están en [[cat:arcade|juegos arcade]]."
+      ]
+    },
+    {
+      "faq": [
+        ["¿Cómo muevo la paleta?", "Arrastra con el mouse o con el dedo en cualquier parte de la mesa, o usa las flechas izquierda y derecha (A y D también funcionan)."],
+        ["¿Cuántos puntos hacen falta para ganar el partido?", "7. No hay vidas: cada peloteo termina con un punto para uno de los dos lados."],
+        ["¿La bola se acelera?", "Sí. La bola va un poco más rápido con cada golpe de paleta, así que los peloteos largos se convierten en una auténtica prueba de reflejos."],
+        ["¿Puedo apuntar la bola?", "Sí. El punto de tu paleta donde golpea la bola marca su ángulo: el centro la manda recta y los extremos la lanzan en un ángulo cerrado."],
+        ["¿Se guarda mi número de victorias?", "Sí. Tus partidos ganados se guardan en este navegador, en este dispositivo, y aparecen arriba en la pantalla."],
+        ["¿Puedo pausar el partido?", "Sí. El botón de pausa congela la bola en pleno vuelo, y el juego también se pausa solo si cambias a otra pestaña o aplicación."],
+        ["¿Es este el Pong oficial?", "No. Ping pong es un juego propio, creado para este sitio e inspirado en un género clásico. No está afiliado a Atari ni cuenta con su respaldo. Pong es una marca registrada de su propietario."]
+      ],
+      "h": "Preguntas frecuentes"
+    }
+  ],
+  "nameNote": "«Ping pong»: en español se dice así en todos los países (Wikipedia en español: «tenis de mesa», conocido popularmente como ping-pong); «Pong» (marca) solo en aka."
+}

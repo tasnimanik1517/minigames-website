@@ -1,0 +1,102 @@
+{
+  "title": "Puzle de bloques",
+  "aka": ["block puzzle", "puzzle de bloques", "rompecabezas de bloques", "juego de bloques", "block puzzle gratis", "bloques de gelatina", "juego de encajar bloques", "juego de bloques 10x10"],
+  "seoTitle": "Puzle de bloques – Block puzzle online gratis, sin tiempo",
+  "description": "Juega gratis a Puzle de bloques: arrastra bloques de gelatina, llena filas y columnas para borrarlas y encadena combos. Sin reloj ni descargas.",
+  "tagline": "Llena una línea, mira cómo explota y encadena el combo.",
+  "time": "5–15 min",
+  "lede": "Un puzle tranquilo con un «pop» muy satisfactorio. Recibes tres piezas de gelatina cada vez; colócalas donde quepan, y cada fila o columna completa revienta y deja sitio. No hay reloj ni gravedad, así que puedes pensar cada jugada con calma.",
+  "controls": [
+    ["Arrastra una pieza", "Tomarla de la bandeja y soltarla en el tablero"],
+    ["Toca una pieza y luego el tablero", "Colocarla sin arrastrar"],
+    ["1, 2, 3", "Elegir una pieza con el teclado"],
+    ["Flechas y luego Enter", "Mover la silueta y colocar la pieza"],
+    ["Esc", "Devolver la pieza elegida"]
+  ],
+  "sections": [
+    {
+      "h": "Cómo jugar a Puzle de bloques",
+      "p": [
+        "Tres piezas esperan en la bandeja bajo el tablero. Arrastra cada una a un espacio donde quepan todos sus bloques. Las piezas no se pueden girar, así que una esquina que se abre hacia la izquierda siempre se abrirá hacia la izquierda.",
+        "Cuando una fila o una columna se llena por completo, se borra y esas casillas quedan libres otra vez. En cuanto colocas las tres piezas, recibes tres nuevas. La partida termina cuando ninguna de las piezas que tienes cabe en ningún sitio del tablero."
+      ]
+    },
+    {
+      "h": "Controles",
+      "controls": true
+    },
+    {
+      "h": "Puntuación",
+      "p": [
+        "Cada bloque que colocas vale un punto. Los puntos de verdad salen de borrar líneas, y borrar varias a la vez vale mucho más que borrarlas de una en una."
+      ],
+      "table": {
+        "head": ["Qué haces", "Tablero 8×8", "Tablero 10×10"],
+        "rows": [
+          ["Colocar una pieza", "1 por bloque", "1 por bloque"],
+          ["Borrar 1 línea", "80", "100"],
+          ["Borrar 2 líneas a la vez", "240", "300"],
+          ["Borrar 3 líneas a la vez", "480", "600"],
+          ["Borrar 4 líneas a la vez", "800", "1000"],
+          ["Vaciar el tablero entero", "+240 de bonificación", "+300 de bonificación"]
+        ]
+      }
+    },
+    {
+      "h": "Combos",
+      "p": [
+        "Si borras líneas en varios turnos seguidos, encadenas un combo. El contador junto a tu puntuación lo muestra, y cada paso suma la mitad más a los puntos de tus líneas: el segundo borrado seguido paga 1.5 veces, el tercero el doble, el cuarto dos veces y media, y así sucesivamente.",
+        "No hace falta borrar en cada colocación. El combo aguanta dos colocaciones sin borrar y se rompe en la tercera. Eso te deja margen para preparar el siguiente gran borrado sin perder la racha."
+      ]
+    },
+    {
+      "h": "Consejos para partidas largas",
+      "ol": [
+        "Deja libre un hueco de 3×3 en algún sitio. El cuadrado grande es la pieza que acaba con la mayoría de las partidas.",
+        "Deja sitio también para las piezas largas: una fila o columna libre de cinco casillas mantiene a salvo la barra de 1×5.",
+        "Evita dejar casillas sueltas vacías rodeadas de bloques. Solo la pieza de un bloque puede llenarlas.",
+        "Coloca primero la pieza más incómoda, mientras el tablero todavía tiene más opciones.",
+        "Forma líneas cerca de los bordes y las esquinas y deja el centro libre, para que cada forma siga teniendo dónde ir.",
+        "Una pieza gris en la bandeja no tiene sitio en el tablero en este momento. Borra una línea antes de quedarte solo con piezas grises.",
+        "Prepara dos líneas que se completen con la misma pieza y bórralas juntas para llevarte la bonificación doble."
+      ]
+    },
+    {
+      "h": "Dos tamaños de tablero",
+      "dl": [
+        ["8×8 Clásico", "El tablero estándar. Lo bastante ajustado para que cada colocación importe, con 80 puntos por una sola línea."],
+        ["10×10 Grande", "Más espacio para planear y para recuperarte de un mal reparto. Las líneas son más largas, así que cada borrado vale más."]
+      ]
+    },
+    {
+      "h": "Repartos justos y partidas guardadas",
+      "p": [
+        "Cuando se reparte un nuevo juego de tres piezas, el juego comprueba que al menos una quepa, así que nunca pierdes por un reparto imposible de jugar. Las 37 formas, desde el bloque suelto hasta el cuadrado de 3×3, salen con distinta frecuencia; las piezas pequeñas y medianas son las más habituales.",
+        "Tu tablero, tus piezas y tu puntuación se guardan en este dispositivo después de cada jugada, por separado para cada tamaño de tablero, junto con tu mejor puntuación."
+      ]
+    },
+    {
+      "h": "Un puzle hecho de poliominós",
+      "p": [
+        "Cada pieza de este juego es un poliominó: una figura hecha de cuadrados unidos lado con lado. El matemático Solomon Golomb les dio ese nombre en 1953 y más tarde escribió un libro entero sobre ellos. Los dominós tienen dos cuadrados, los triominós tres, los tetrominós cuatro y los pentominós cinco.",
+        "Los puzles en los que hay que llenar una cuadrícula con poliominós existen en papel desde hace mucho tiempo. Colocarlos de uno en uno y borrar líneas completas es una idea más reciente que se hizo popular en los teléfonos, porque la partida se puede pausar después de cualquier jugada y retomar más tarde."
+      ]
+    },
+    {
+      "h": "Más juegos para probar",
+      "p": [
+        "Si te gusta encajar cosas, prueba ahora [[2048]], u ordena tubos de colores en [[ball-sort]]. Si quieres algo más desenfadado, combina cosas nuevas en [[endless-craft]]. Hay más en [[cat:puzzle|juegos de puzle]]."
+      ]
+    },
+    {
+      "h": "Preguntas frecuentes",
+      "faq": [
+        ["¿Puedo girar las piezas?", "No. Como en la mayoría de los juegos de este tipo, las piezas siempre mantienen la forma que ves en la bandeja. Planear teniendo eso en cuenta es parte del puzle."],
+        ["¿Hay límite de tiempo?", "No. Tómate el tiempo que quieras en cada jugada."],
+        ["¿Por qué una de mis piezas está gris?", "Porque ahora mismo no cabe en ningún sitio del tablero. Vuelve a poder usarse cuando se borra una línea y se abre espacio."],
+        ["¿Cómo juego en el teléfono?", "Arrastra la pieza con el dedo. Flota un poco por encima de la punta del dedo para que veas dónde va a caer, y las casillas se iluminan antes de que la sueltes."]
+      ]
+    }
+  ],
+  "nameNote": "«Puzle de bloques»: traducción habitual del género «block puzzle» (las apps en español usan «Bloques: Juego de rompecabezas» y FRVR en español la etiqueta «block puzzle»); «puzzle», «rompecabezas» y «block puzzle» van en aka."
+}

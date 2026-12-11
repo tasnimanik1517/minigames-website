@@ -1,0 +1,75 @@
+{
+  "title": "Ping Pong",
+  "aka": ["pong", "pingue-pongue", "jogo de ping pong", "ping pong online", "tênis de mesa online", "jogo pong", "ping pong contra o computador", "jogo de raquete retrô"],
+  "seoTitle": "Ping Pong – Jogo Retrô Online Grátis Contra o Computador",
+  "description": "Jogue Ping Pong grátis: o duelo retrô de raquetes contra o computador. Passe a bola pela raquete da CPU — quem fizer 7 primeiro vence. Sem downloads.",
+  "tagline": "O duelo retrô de raquetes. Quem fizer 7 vence.",
+  "time": "2 min",
+  "lede": "O jogo que começou tudo: uma bola, duas raquetes e uma corrida até 7. Você defende a parte de baixo da mesa, o computador defende a de cima, e cada troca de bola fica um pouco mais rápida. Arraste a sua raquete — ou use as setas — e mande a bola para onde o computador não está.",
+  "controls": [
+    ["Arraste com o mouse ou o dedo", "Mover a raquete para a esquerda e para a direita"],
+    ["Setas ou A / D", "Deslizar a raquete"],
+    ["Botão de pausa, no alto", "Congelar a partida por um momento"]
+  ],
+  "sections": [
+    {
+      "h": "Como jogar Ping Pong",
+      "p": [
+        "Toque em Começar e a bola sai do centro. Deslize a sua raquete até ela e rebata de volta para o lado do computador. Se a bola passar pela raquete do computador, o ponto é seu; se passar pela sua, o ponto é do computador. Quem fizer 7 pontos primeiro vence a partida.",
+        "A bola fica mais rápida a cada rebatida, então as trocas começam tranquilas e terminam frenéticas. O ponto da raquete em que a bola bate decide para onde ela vai: acerte com o meio e ela vai reta, pegue com a ponta e ela sai num ângulo fechado. Use isso para mirar nos cantos que o computador não alcança."
+      ]
+    },
+    { "controls": true, "h": "Controles" },
+    {
+      "h": "Como funciona a pontuação",
+      "p": [
+        "Toda troca de bola termina num ponto para um dos lados. Não tem vidas nem segunda chance — a partida é uma corrida direta até 7, e o placar no meio da mesa acompanha tudo do começo ao fim."
+      ],
+      "table": {
+        "head": ["O que acontece", "Pontos"],
+        "rows": [
+          ["A bola passa pela raquete do computador", "Você faz 1 ponto"],
+          ["A bola passa pela sua raquete", "A CPU faz 1 ponto"],
+          ["Primeiro lado a fazer 7 pontos", "Vence a partida"],
+          ["A sua troca de bola mais longa", "Aparece no cartão de resultado"]
+        ]
+      }
+    },
+    {
+      "h": "O primeiro videogame que todo mundo jogou",
+      "p": [
+        "Pong foi lançado pela Atari em 1972 e foi o primeiro videogame a virar sucesso comercial. Nolan Bushnell e Allan Alcorn criaram o jogo como um exercício de treino — um tênis de mesa simples, com duas raquetes e uma bola quadrada — e o primeiro protótipo, instalado num bar em Sunnyvale, na Califórnia, recebeu tantas moedas que o cofrinho travou em poucos dias.",
+        "Funcionou porque qualquer pessoa entendia em cinco segundos: mova a raquete, rebata a bola, não deixe ela passar. Essa simplicidade transformou Pong no modelo de toda a era dos fliperamas, e ele continua sendo o jogo de troca de bola mais puro que existe — sem power-ups, sem níveis, só você, a bola e a raquete do outro lado."
+      ]
+    },
+    {
+      "h": "Dicas para vencer o computador",
+      "ol": [
+        "Fique perto do centro quando a bola estiver do lado do computador: do meio você alcança qualquer canto a tempo.",
+        "Mire com a ponta da raquete. Uma bola rebatida perto da ponta sai num ângulo fechado que o computador tem dificuldade de cobrir.",
+        "Não corra atrás da bola — antecipe. Olhe para onde a bola está indo, não para onde ela está agora.",
+        "Quando a troca de bola acelerar, faça ajustes pequenos. Movimentos grandes passam do ponto e deixam o seu lado da mesa aberto.",
+        "O computador volta para o centro enquanto a bola vem na sua direção. Uma rebatida em ângulo fechado logo em seguida pega ele fora de posição."
+      ]
+    },
+    {
+      "h": "Mais jogos de fliperama",
+      "p": [
+        "Se você curte fazer a bola quicar, derrube a parede em [[brick-breaker]] ou mantenha o passarinho no ar em [[flying-bird]]. Para um teste de reflexos mais rápido, jogue [[dino-runner]]. Todos os jogos de fliperama estão em [[cat:arcade|jogos de fliperama]]."
+      ]
+    },
+    {
+      "h": "Perguntas frequentes",
+      "faq": [
+        ["Como eu movo a raquete?", "Arraste com o mouse ou o dedo em qualquer lugar da mesa, ou use as setas para a esquerda e para a direita (A e D também funcionam)."],
+        ["Quantos pontos vencem a partida?", "Quem fizer 7 primeiro. Não tem vidas — toda troca de bola termina num ponto para um dos lados."],
+        ["A bola fica mais rápida?", "Sim. A bola acelera um pouco a cada rebatida, então trocas longas viram um teste de reflexos de verdade."],
+        ["Dá para mirar a bola?", "Sim. O ponto da raquete em que a bola bate define o ângulo: o meio manda reto, as pontas mandam num ângulo fechado."],
+        ["Minhas vitórias ficam salvas?", "Sim. As partidas que você venceu ficam salvas neste navegador, neste aparelho, e aparecem no alto da tela."],
+        ["Dá para pausar a partida?", "Sim. O botão de pausa congela a bola no ar, e o jogo também pausa sozinho se você trocar de aba ou de aplicativo."],
+        ["Este é o Pong oficial?", "Não. Ping Pong é um jogo nosso, feito para este site e inspirado num gênero clássico. Ele não tem ligação com a Atari nem é endossado por ela. Pong é uma marca registrada do seu dono."]
+      ]
+    }
+  ],
+  "nameNote": "Ping Pong: forma usada e buscada no Brasil (o dicionário registra 'pingue-pongue', que vai no aka com 'pong'); confirmado em portais como Poki BR e CrazyGames BR, que listam jogos de ping pong com esse nome."
+}

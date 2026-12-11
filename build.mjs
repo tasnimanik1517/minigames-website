@@ -53,7 +53,9 @@ function copyDir(src, dst) {
 // Release schedule: a game goes live on its "added" date, Bangladesh time. A daily GitHub Action
 // (.github/workflows/daily-release.yml) pushes an empty commit on release days so Cloudflare rebuilds.
 // `--all` (or MG_ALL=1, or a preview build) includes scheduled games too, for local testing.
-const ALL = PREVIEW || process.argv.includes('--all') || process.env.MG_ALL === '1';
+// Cloudflare branch builds (preview links on workers.dev, sent with noindex) show everything too.
+const BRANCH_BUILD = !!process.env.WORKERS_CI_BRANCH && process.env.WORKERS_CI_BRANCH !== 'main';
+const ALL = PREVIEW || BRANCH_BUILD || process.argv.includes('--all') || process.env.MG_ALL === '1';
 const TODAY = process.env.MG_TODAY || new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Dhaka', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
 const errors = [];
 const allGames = fs.readdirSync(path.join(ROOT, 'games'))

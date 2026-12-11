@@ -1,0 +1,115 @@
+{
+  "title": "Jogo da Cobrinha",
+  "aka": [
+    "jogo da cobrinha online",
+    "jogo da cobra",
+    "cobrinha do nokia",
+    "jogo da cobrinha do celular antigo",
+    "snake",
+    "snake game",
+    "jogo da minhoca",
+    "cobrinha clássico"
+  ],
+  "seoTitle": "Jogo da Cobrinha – Jogar Snake Clássico Online Grátis",
+  "description": "Jogue o Jogo da Cobrinha grátis: uma cobra realista no chão da floresta. Coma ovos, cresça e bata seu recorde deslizando o dedo ou com as setas.",
+  "tagline": "Coma os ovos, cresça e não morda o próprio rabo.",
+  "time": "1–5 min",
+  "lede": "O clássico jogo da cobrinha com uma cobra realista no seu habitat natural: o chão gramado de uma floresta, cercado de pedras. Deslize o dedo ou use as setas, coma os ovos e veja cada um descer pelo corpo da cobra. Seu recorde fica salvo no seu aparelho.",
+  "controls": [
+    [
+      "Setas ou WASD",
+      "Guiar a cobra"
+    ],
+    [
+      "Toque ou deslize",
+      "Guiar no celular ou tablet"
+    ],
+    [
+      "Space ou P",
+      "Pausar e continuar"
+    ],
+    [
+      "Enter",
+      "Começar uma partida nova"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Como jogar o Jogo da Cobrinha",
+      "p": [
+        "Guie a cobra até o ovo. Cada ovo vale um ponto e deixa a cobra um gomo mais comprida, e dá para ver o ovo descendo pelo corpo depois de engolido.",
+        "A cobra nunca para de andar e fica um pouquinho mais rápida a cada ovo. O jogo acaba quando ela bate nas pedras da borda ou no próprio corpo."
+      ]
+    },
+    {
+      "h": "Controles",
+      "controls": true
+    },
+    {
+      "h": "Clássico ou Sem paredes?",
+      "dl": [
+        [
+          "Clássico",
+          "O tabuleiro é cercado de pedras. Encostou nelas, fim de jogo. É o jeito original de jogar."
+        ],
+        [
+          "Sem paredes",
+          "Capim alto no lugar das pedras. Saia do tabuleiro por um lado e você volta pelo outro, então só o seu próprio rabo pode te parar. É um bom modo para treinar partidas longas."
+        ]
+      ],
+      "p": [
+        "Cada modo guarda o seu próprio recorde, então você pode jogar os dois sem perder nenhuma marca."
+      ]
+    },
+    {
+      "h": "O ovo dourado",
+      "p": [
+        "A cada sete ovos aparece um ovo dourado com um anel em volta. O anel se esvazia em uns cinco segundos. Chegue a tempo para ganhar 5 pontos de bônus. O ovo dourado não deixa a cobra mais comprida, então vale o desvio mesmo quando o tabuleiro está lotado."
+      ]
+    },
+    {
+      "h": "Dicas para fazer mais pontos",
+      "ul": [
+        "Planeje as curvas algumas casas antes. Na velocidade máxima você reage atrasado, então prepare cada curva cedo.",
+        "Quando a cobra ficar comprida, ande em voltas organizadas pelas bordas. Assim o meio fica livre para o próximo ovo.",
+        "Antes de entrar num corredor estreito, confira se tem saída.",
+        "Você pode apertar duas direções bem rápido, como para cima e depois para a direita, para fazer um retorno apertado. O jogo guarda as duas.",
+        "Se precisar de uma pausa, aperte Space. O jogo também pausa sozinho quando você troca de aba."
+      ]
+    },
+    {
+      "h": "De onde vem o jogo da cobrinha",
+      "p": [
+        "A ideia vem do jogo de fliperama Blockade, de 1976. A cobrinha virou febre no mundo todo em 1997, quando a Nokia colocou uma versão nos seus celulares, e desde então é um dos joguinhos rápidos favoritos de todo mundo."
+      ]
+    },
+    {
+      "h": "Mais jogos para experimentar",
+      "p": [
+        "Curte jogos de reflexo rápido? Descubra quão rápido você é de verdade no [[reaction-time-test]], ou encare um desafio mais tranquilo no [[block-puzzle]]. Há mais jogos rápidos em [[cat:arcade|jogos de arcade]] e [[cat:classic|jogos clássicos]]."
+      ]
+    },
+    {
+      "h": "Perguntas",
+      "faq": [
+        [
+          "Dá para jogar o Jogo da Cobrinha no celular?",
+          "Sim. Toque no tabuleiro na direção para onde quer ir, ou deslize o dedo em qualquer lugar do tabuleiro para virar. Funciona em qualquer navegador de celular atual."
+        ],
+        [
+          "Por que ovos em vez de maçãs?",
+          "Cobras de verdade não comem frutas, mas muitas comem ovos. Esta versão se passa no habitat natural de uma cobra, então usa a comida que uma cobra realmente iria buscar."
+        ],
+        [
+          "Meu recorde fica salvo?",
+          "Seu recorde fica salvo no seu navegador, neste aparelho, separado por modo. Apagar os dados do navegador zera o recorde."
+        ],
+        [
+          "Preciso baixar alguma coisa?",
+          "Não. O Jogo da Cobrinha roda no seu navegador, sem nada para instalar e sem criar conta."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Jogo da Cobrinha: nome popular no Brasil (\"jogo da cobrinha do Nokia\"; Wikipédia em português \"Snake (jogo eletrônico)\" cita o nome); \"snake\" e \"jogo da cobra\" no aka."
+}

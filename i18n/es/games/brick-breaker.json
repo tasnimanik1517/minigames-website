@@ -1,0 +1,77 @@
+{
+  "title": "Rompeladrillos",
+  "aka": ["rompe ladrillos", "juego de romper ladrillos", "rompeladrillos online", "breakout", "arkanoid", "arkanoid online", "juego de la pelota y los ladrillos", "rompebloques"],
+  "seoTitle": "Rompeladrillos – Juego de romper ladrillos online gratis",
+  "description": "Juega gratis a Rompeladrillos: mueve la paleta, rebota la bola y rompe todos los ladrillos. Tres vidas y una bola más rápida en cada nivel.",
+  "tagline": "Mueve la paleta. Rompe todos los ladrillos. Que no se te caiga la bola.",
+  "time": "1 min",
+  "lede": "El original de los recreativos, en tu navegador. Un muro de ladrillos brillantes, una bola que rebota y una paleta abajo. Mueve la paleta para mantener la bola en juego, rompe todos los ladrillos para superar el nivel y mira cómo la bola va cada vez más rápido con cada muro que derribas. La fila de arriba es la que más puntos da porque es la más difícil de alcanzar, y los extremos de la paleta son tu volante: lanzan la bola en ángulos cerrados para buscar las esquinas más lejanas.",
+  "controls": [
+    ["Mueve el mouse o arrastra el dedo", "Mover la paleta"],
+    ["Flecha izquierda / derecha o A / D", "Mover la paleta también"],
+    ["Toca, haz clic o pulsa Space", "Lanzar la bola"],
+    ["Botón de pausa arriba", "Pausar la partida (también se pausa sola si cambias de pestaña)"],
+    ["Botón para volver a jugar", "Empezar una partida nueva"]
+  ],
+  "sections": [
+    {
+      "h": "Cómo jugar a Rompeladrillos",
+      "p": [
+        "Pulsa el botón para empezar y la bola espera sobre la paleta. Toca en cualquier parte, haz clic o pulsa Space para lanzarla. Sale volando hacia el muro de ladrillos, y cada ladrillo que toca se hace añicos y te da puntos. Mueve la paleta con el mouse, con el dedo o con las flechas para atrapar la bola cuando vuelve a bajar.",
+        "Si la bola se te escapa por debajo de la paleta, pierdes una de tus tres vidas. Rompe todos los ladrillos y aparece un muro nuevo para el siguiente nivel, con una bola más rápida. Cuando se te acaban las tres vidas, ves tu puntuación, cuántos ladrillos rompiste y qué rango de rompeladrillos te corresponde."
+      ]
+    },
+    { "controls": true, "h": "Controles" },
+    {
+      "h": "Puntos, niveles y velocidad",
+      "p": [
+        "Cada fila de ladrillos vale un número distinto de puntos: la de arriba vale 50, luego 40, 30, 20, y la de abajo 10. Un muro completo de 40 ladrillos vale 1200 puntos, así que un nivel perfecto da una buena puntuación, pero las filas de arriba solo caen cuando ya no quedan las de abajo, y la bola tiene que recorrer más distancia para llegar a ellas.",
+        "La bola empieza a unos 265 píxeles por segundo y acelera 30 píxeles por segundo con cada nivel que superas, hasta unos 480 píxeles por segundo. La paleta nunca se encoge, así que el reto es puramente el ritmo: en el nivel cinco, la bola cruza la pantalla en menos de dos segundos."
+      ]
+    },
+    {
+      "h": "Rangos de rompeladrillos",
+      "table": {
+        "head": ["Rango", "Puntos"],
+        "rows": [
+          ["🥚 Primer rebote", "Menos de 100"],
+          ["🧱 Rompeladrillos", "De 100 a 299"],
+          ["🔥 Especialista en romper", "De 300 a 599"],
+          ["🏆 Estrella de los ladrillos", "De 600 a 999"],
+          ["💎 Maestro de los ladrillos", "De 1000 a 1499"],
+          ["👑 Campeón de los ladrillos", "1500 o más"]
+        ]
+      }
+    },
+    {
+      "h": "De una máquina de Atari a tu navegador",
+      "p": [
+        "Breakout lo lanzó Atari en 1976, como continuación de Pong. A Nolan Bushnell y Steve Bristow se les ocurrió la idea (un muro de ladrillos en lugar de un segundo jugador), y el prototipo lo construyó, según la famosa historia, un joven Steve Wozniak, con Steve Jobs trabajando a su lado, en cuatro días de trabajo casi sin descanso.",
+        "El juego se convirtió en una de las máquinas recreativas más emblemáticas de finales de los setenta, y su idea nunca ha desaparecido: todos los rompeladrillos que vinieron después, desde los juegos incluidos en las primeras computadoras domésticas hasta los juegos de paleta de los teléfonos de hoy, son una versión de aquel mismo muro. La versión de aquí es la misma idea, gratis en tu navegador, con una paleta luminosa y una bola que deja una estela de chispas."
+      ]
+    },
+    {
+      "h": "Trucos para romper más ladrillos",
+      "ol": [
+        "Atrapa la bola con el extremo de la paleta, no con el centro. Un rebote en ángulo llega a las filas de arriba y a las esquinas lejanas, adonde nunca llega un rebote recto.",
+        "Mantén la paleta en movimiento, no la dejes quieta. Movimientos pequeños y tempranos te colocan bajo la bola antes que una gran corrección en el último momento.",
+        "Despeja a propósito primero las filas de abajo: en cuanto se abre un hueco, la bola se cuela por él y destroza desde arriba las filas que más puntos valen.",
+        "En el teléfono, arrastra con un dedo y mira la bola, no la paleta. La paleta sigue a tu dedo, así que tus ojos tienen que estar en la bola.",
+        "Deja que la bola haga el trabajo en las filas de arriba. Una bola que rebota entre el techo y la fila superior rompe ladrillos ella sola; tú solo prepárate para cuando vuelva a bajar."
+      ]
+    },
+    {
+      "h": "Más juegos arcade",
+      "p": [
+        "Si quieres otro clásico de los de «una partida más», toca para aletear entre las tuberías en [[flying-bird]]. Si prefieres construir en lugar de romper, levanta una torre arcoíris en [[stack]]. Todos los juegos rápidos y adictivos están en [[cat:arcade|juegos arcade]]."
+      ]
+    },
+    {
+      "h": "Preguntas frecuentes",
+      "faq": [
+        ["¿Es este el Breakout oficial?", "No. Rompeladrillos es un juego propio, creado para este sitio e inspirado en un género clásico. No está afiliado a Atari ni cuenta con su respaldo. Breakout es una marca registrada de su propietario."]
+      ]
+    }
+  ],
+  "nameNote": "«Rompeladrillos»: nombre genérico con el que se conoce el género en español (portales como frvr.com/es y foony.com/es, tiendas de apps); «Breakout» y «Arkanoid» (marcas) solo en aka."
+}

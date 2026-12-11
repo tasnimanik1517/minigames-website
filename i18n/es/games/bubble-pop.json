@@ -1,0 +1,94 @@
+{
+  "title": "Revienta burbujas",
+  "aka": ["juego de burbujas", "juegos de burbujas", "bubble shooter", "bubble shooter gratis", "lanzador de burbujas", "explotar burbujas", "reventar burbujas online", "juego de burbujas de colores"],
+  "seoTitle": "Revienta burbujas – Juego de burbujas online gratis",
+  "description": "Juega gratis a Revienta burbujas: apunta el cañón, junta tres o más burbujas del mismo color y limpia el tablero antes de que cruce la línea roja.",
+  "tagline": "Apunta. Dispara. Junta tres o más y limpia el tablero antes de que baje.",
+  "time": "2 min",
+  "lede": "El clásico de siempre, en tu navegador. Un tablero lleno de burbujas brillantes de colores cuelga de la parte de arriba y tu cañón espera abajo, cargado y listo. Apunta, dispara y junta tres o más del mismo color para reventarlas, y mira cómo caen las que se quedan colgando, que te dan puntos extra. Limpia todo el tablero para pasar al siguiente nivel, pero cuidado: cada pocos disparos sin reventar nada, el techo baja una fila más hacia la línea roja.",
+  "controls": [
+    ["Arrastra sobre el tablero o mueve el mouse", "Apuntar el cañón"],
+    ["Suelta el dedo, haz clic o pulsa Space", "Disparar una burbuja"],
+    ["Flecha izquierda / derecha", "Apuntar el cañón también"],
+    ["Botón SHOOT abajo", "Disparar en el teléfono"],
+    ["Botón de pausa arriba", "Pausar la partida (también se pausa sola si cambias de pestaña)"]
+  ],
+  "sections": [
+    {
+      "h": "Cómo jugar a Revienta burbujas",
+      "p": [
+        "Pulsa el botón para empezar y aparece un tablero de burbujas de colores de cinco filas. Arrastra el dedo o el mouse sobre el tablero para apuntar el cañón (una línea de puntos te muestra por dónde irá la burbuja, incluido un rebote en la pared lateral) y suelta para disparar. La burbuja se queda pegada al tablero donde cae.",
+        "Si juntas tres o más burbujas del mismo color, revientan y cada una vale 10 puntos. Las que se quedan colgando sin nada que las sujete por arriba también caen, y valen otros 10 puntos cada una. Revienta todas las burbujas del tablero para terminar el nivel: ganas un bono y aparece un tablero nuevo, un poco más profundo y, a partir del nivel tres, con un quinto color. Pero cada seis disparos que no revientan nada, todo el techo baja una fila, y si alguna burbuja cruza la línea roja, se acaba la partida."
+      ]
+    },
+    { "controls": true, "h": "Controles" },
+    {
+      "h": "Puntos y niveles",
+      "p": [
+        "Cada burbuja que revientas vale 10 puntos, y un grupo de cinco o más suma además un bono de 50 puntos. Las burbujas que caen porque se quedaron sin apoyo también valen 10 puntos cada una, así que un disparo bien colocado que suelta un racimo entero puede valer mucho más que las tres burbujas que reventó.",
+        "Completar un nivel da 150 puntos más 50 por cada nivel, así que el bono del nivel uno es de 200. El nivel uno empieza con cinco filas y cuatro colores; el nivel tres añade una sexta fila y un quinto color, el morado. El techo baja cada seis disparos sin reventar nada, así que si revientas sin parar, el tablero se mantiene arriba."
+      ],
+      "table": {
+        "head": ["Qué pasó", "Puntos"],
+        "rows": [
+          ["Una burbuja reventada", "10"],
+          ["Grupo de cinco o más", "50 de bono"],
+          ["Una burbuja que cae", "10"],
+          ["Bono por completar el nivel", "150 + 50 por nivel"]
+        ]
+      }
+    },
+    {
+      "h": "Insignias de burbujas",
+      "table": {
+        "head": ["Insignia", "Puntos"],
+        "rows": [
+          ["🫧 Primera burbuja", "Menos de 100"],
+          ["🎯 Puntería fina", "De 100 a 249"],
+          ["💥 Experto en burbujas", "De 250 a 499"],
+          ["🌈 Maestro de las burbujas", "De 500 a 899"],
+          ["🏆 Limpiatableros", "De 900 a 1499"],
+          ["👑 Campeón de las burbujas", "1500 o más"]
+        ]
+      }
+    },
+    {
+      "h": "De los recreativos al navegador",
+      "p": [
+        "Los juegos de disparar burbujas nacieron con Puzzle Bobble, que Taito lanzó en 1994 y que fuera de Japón se llamó Bust-A-Move. Dos dragoncitos lanzaban burbujas de colores contra un tablero, y al juntar tres reventaban: la misma regla que usa este juego. Los dragones, Bubblun y Bobblun, ya eran famosos por Bubble Bobble, el juego de recreativa de Taito de 1986 en el que atrapaban a los enemigos dentro de burbujas y las hacían estallar.",
+        "Una década después la idea saltó a la web, donde un sencillo Bubble Shooter que se apuntaba con el mouse se convirtió en uno de los juegos casuales más jugados de los años 2000. Sin vidas ni cronómetro, solo apuntar y reventar: la fórmula apenas ha cambiado desde entonces, porque nunca le hizo falta. Esta versión mantiene las reglas clásicas: cuatro colores al principio, un quinto desde el nivel tres y un techo que baja cuando dejas de reventar burbujas."
+      ]
+    },
+    {
+      "h": "Trucos para reventar más burbujas",
+      "ol": [
+        "Apunta a la parte de abajo de un racimo, no a la de arriba. Si revientas las burbujas más bajas de un grupo, todo lo que cuelga encima se suelta, y las burbujas que caen dan tantos puntos como las que revientas.",
+        "Usa las paredes. La burbuja rebota una vez en la pared lateral, así que un tiro en diagonal puede llegar a un color escondido detrás de una columna que no alcanzas de frente.",
+        "Sigue la línea de puntos. Muestra el rebote y se detiene donde va a caer la burbuja, así que puedes comprobar un tiro difícil antes de lanzarlo.",
+        "Administra tus colores. El cañón siempre carga un color que todavía está en el tablero, y la siguiente burbuja aparece junto al cañón: piensa dos tiros por delante, no uno.",
+        "Elimina un color por completo cuando puedas. Con menos colores en el tablero, el cañón carga más a menudo los que necesitas.",
+        "En el teléfono, arrastra con un pulgar para apuntar y toca SHOOT con el otro. El cañón sigue a tu dedo, así que puedes seguir ajustando hasta el último momento."
+      ]
+    },
+    {
+      "h": "Más juegos arcade",
+      "p": [
+        "Si quieres otro clásico de los de «una partida más», rompe los ladrillos en [[brick-breaker]] o corta la fruta en [[fruit-slice]]. Si prefieres poner a prueba tu memoria en lugar de tu puntería, repite la secuencia en [[simon-says]]. Todos los juegos rápidos y adictivos están en [[cat:arcade|juegos arcade]]."
+      ]
+    },
+    {
+      "faq": [
+        ["¿Cuántas burbujas tengo que juntar?", "Tres o más del mismo color, tocándose entre sí. Una pareja no revienta: la burbuja simplemente se queda pegada al tablero."],
+        ["¿Qué pasa con las burbujas que se quedan colgando?", "Caen. Cualquier burbuja que ya no esté unida al techo se cae del tablero en cuanto se resuelve tu disparo, y vale 10 puntos."],
+        ["¿Cuándo baja el techo?", "Cada seis disparos que no revientan nada. Los disparos que revientan burbujas reinician la cuenta, así que si revientas sin parar el tablero se mantiene arriba. La cuenta atrás aparece en la parte de arriba de la pantalla."],
+        ["¿Puedo rebotar los disparos en las paredes?", "Sí. La burbuja rebota una vez en las paredes izquierda y derecha, y la línea de puntos muestra el rebote, así que puedes alcanzar colores escondidos detrás de otras burbujas."],
+        ["¿Qué pasa si las burbujas cruzan la línea roja?", "La partida termina en el acto. La línea roja discontinua de abajo es la última línea de defensa: cualquier burbuja que la toque acaba la partida, aunque estuvieras a punto de completar el nivel."],
+        ["¿Cuántos colores hay?", "Cuatro al principio: rojo, azul, verde y amarillo. A partir del nivel tres se suma un quinto color, el morado, y el tablero empieza con una fila más."],
+        ["¿Se guarda mi mejor puntuación?", "Sí. Tu mejor puntuación se guarda en este navegador, en este dispositivo, y aparece arriba en la pantalla y en la tarjeta de inicio."],
+        ["¿Es este el Bubble Shooter oficial?", "No. Revienta burbujas es un juego propio, creado para este sitio e inspirado en un género clásico. No está afiliado a sus propietarios ni cuenta con su respaldo. Bubble Shooter es una marca registrada de su propietario."]
+      ],
+      "h": "Preguntas frecuentes"
+    }
+  ],
+  "nameNote": "«Revienta burbujas»: nombre descriptivo sin marca; Poki en español agrupa estos juegos como «Juegos de burbujas» y «Lanzador de burbujas» (poki.com/es/burbujas), que van en aka junto a la marca Bubble Shooter."
+}

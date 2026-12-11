@@ -1,0 +1,94 @@
+{
+  "title": "Atirador de Bolhas",
+  "aka": ["bubble shooter", "jogo de bolhas", "jogo das bolinhas", "estourar bolhas", "atirador de bolhas online", "bubble shooter grátis", "jogo de bolinhas coloridas", "jogo de estourar bolinhas"],
+  "seoTitle": "Atirador de Bolhas – Jogo de Bolhas Online Grátis",
+  "description": "Jogue Atirador de Bolhas grátis: mire o canhão, junte 3 ou mais bolhas da mesma cor para estourar e limpe o tabuleiro antes da linha vermelha.",
+  "tagline": "Mire. Atire. Estoure três ou mais e limpe o tabuleiro antes que ele desça.",
+  "time": "2 min",
+  "lede": "O clássico casual, direto no navegador. Um tabuleiro cheio de bolhas coloridas e brilhantes fica pendurado no alto da tela, e o seu canhão espera lá embaixo, carregado e pronto. Mire, atire e junte três ou mais bolhas da mesma cor para estourá-las — e veja as bolhas que ficaram soltas despencarem para render pontos extras. Limpe o tabuleiro inteiro para passar de nível, mas cuidado: a cada tantos tiros sem estourar nada, o teto desce uma fileira em direção à linha vermelha.",
+  "controls": [
+    ["Arraste no tabuleiro ou mova o mouse", "Mirar o canhão"],
+    ["Solte o dedo, clique ou aperte Space", "Atirar uma bolha"],
+    ["Setas para a esquerda / direita", "Também miram o canhão"],
+    ["Botão de atirar, embaixo", "Atirar no celular"],
+    ["Botão de pausa, no alto", "Pausar o jogo (ele também pausa sozinho se você trocar de aba)"]
+  ],
+  "sections": [
+    {
+      "h": "Como jogar Atirador de Bolhas",
+      "p": [
+        "Toque em Começar e aparece um tabuleiro de bolhas coloridas com cinco fileiras. Arraste o dedo ou o mouse pelo tabuleiro para mirar o canhão — uma linha pontilhada mostra para onde a bolha vai, incluindo uma tabelinha na parede lateral — e solte para atirar. A bolha gruda no tabuleiro onde parar.",
+        "Junte três ou mais bolhas da mesma cor e elas estouram, valendo 10 pontos cada. As bolhas que ficam penduradas sem nada acima também caem, e cada uma vale outros 10 pontos. Limpe todas as bolhas do tabuleiro para fechar o nível: você ganha um bônus e aparece um tabuleiro novo, um pouco mais fundo e, a partir do nível três, com uma quinta cor. Mas a cada seis tiros sem estourar nada o teto inteiro desce uma fileira, e se alguma bolha passar da linha vermelha, é fim de jogo."
+      ]
+    },
+    { "controls": true, "h": "Controles" },
+    {
+      "h": "Pontos e níveis",
+      "p": [
+        "Cada bolha estourada vale 10 pontos, e um grupo de cinco ou mais rende mais 50 pontos de bônus. As bolhas que caem por perder o apoio também valem 10 pontos cada, então um tiro bem colocado que solta um cacho inteiro pode valer muito mais do que as três bolhas que ele estourou.",
+        "Limpar um nível paga 150 pontos mais 50 por nível, então o bônus do nível um é 200. O nível um começa com cinco fileiras e quatro cores; o nível três acrescenta uma sexta fileira e uma quinta cor, o roxo. O teto desce a cada seis tiros sem estourar nada, então quem estoura sem parar mantém o tabuleiro lá no alto."
+      ],
+      "table": {
+        "head": ["O que aconteceu", "Pontos"],
+        "rows": [
+          ["Uma bolha estourada", "10"],
+          ["Grupo de cinco ou mais", "50 de bônus"],
+          ["Uma bolha que caiu", "10"],
+          ["Bônus por limpar o nível", "150 + 50 por nível"]
+        ]
+      }
+    },
+    {
+      "h": "Medalhas de bolhas",
+      "table": {
+        "head": ["Medalha", "Pontos"],
+        "rows": [
+          ["🫧 Primeiro Estouro", "Menos de 100"],
+          ["🎯 Mira Certeira", "100 a 249"],
+          ["💥 Especialista em Estourar", "250 a 499"],
+          ["🌈 Mestre das Bolhas", "500 a 899"],
+          ["🏆 Limpa-Tabuleiro", "900 a 1.499"],
+          ["👑 Campeão das Bolhas", "1.500 ou mais"]
+        ]
+      }
+    },
+    {
+      "h": "Do fliperama para o navegador",
+      "p": [
+        "Os jogos de atirar bolhas começaram com Puzzle Bobble, lançado pela Taito em 1994 e conhecido fora do Japão como Bust-A-Move. Dois dragõezinhos disparavam bolhas coloridas num tabuleiro, e juntar três fazia elas estourarem — a mesma regra deste jogo. Os dragões, Bubblun e Bobblun, já eram famosos por Bubble Bobble, o jogo de fliperama da Taito de 1986 em que eles prendiam inimigos em bolhas e as estouravam.",
+        "Uma década depois a ideia chegou à web, onde um Bubble Shooter simples, com mira no mouse, virou um dos jogos casuais mais jogados dos anos 2000. Sem vidas, sem cronômetro, só mirar e estourar — a fórmula quase não mudou desde então, porque nunca precisou. Esta versão mantém as regras clássicas: quatro cores no começo, uma quinta a partir do nível três e um teto que desce quando você para de estourar."
+      ]
+    },
+    {
+      "h": "Dicas para estourar mais bolhas",
+      "ol": [
+        "Mire na parte de baixo de um cacho, não no topo. Estourar as bolhas mais baixas de um grupo solta tudo o que está acima, e bolha que cai vale tanto quanto bolha estourada.",
+        "Use as paredes. A bolha bate uma vez na parede lateral e volta, então um tiro em ângulo alcança uma cor escondida atrás de uma coluna que você não acerta em linha reta.",
+        "Siga a linha pontilhada. Ela mostra a tabela e termina onde a bolha vai parar, então dá para conferir um tiro difícil antes de arriscar.",
+        "Pense nas cores. O canhão sempre carrega uma cor que ainda está no tabuleiro, e a próxima bolha aparece ao lado dele — planeje dois tiros à frente, não um.",
+        "Quando der, elimine uma cor por completo. Com menos cores no tabuleiro, o canhão carrega com mais frequência as cores de que você precisa.",
+        "No celular, arraste com um polegar para mirar e toque no botão de atirar com o outro. O canhão segue o seu dedo, então dá para ajustar a mira até a hora do tiro."
+      ]
+    },
+    {
+      "h": "Mais jogos de fliperama",
+      "p": [
+        "Para outro clássico de só mais uma partida, destrua os tijolos em [[brick-breaker]] ou corte as frutas em [[fruit-slice]]. Se prefere testar a memória em vez da mira, repita a sequência em [[simon-says]]. Todos os jogos rápidos de só mais uma partida estão em [[cat:arcade|jogos de fliperama]]."
+      ]
+    },
+    {
+      "h": "Perguntas frequentes",
+      "faq": [
+        ["Quantas bolhas eu preciso juntar?", "Três ou mais da mesma cor, encostadas umas nas outras. Um par não estoura — a bolha só gruda no tabuleiro."],
+        ["O que acontece com as bolhas que ficam penduradas?", "Elas caem. Qualquer bolha que não esteja mais ligada ao teto despenca do tabuleiro, valendo 10 pontos cada, assim que o seu tiro termina."],
+        ["Quando o teto desce?", "A cada seis tiros sem estourar nada. Tiros que estouram bolhas zeram a contagem, então estourar sem parar mantém o tabuleiro no alto. A contagem regressiva aparece no topo da tela."],
+        ["Dá para fazer tabela nas paredes?", "Sim. A bolha bate uma vez nas paredes da esquerda e da direita, e a linha pontilhada de mira mostra a tabela, então você alcança cores escondidas atrás de outras bolhas."],
+        ["E se as bolhas passarem da linha vermelha?", "O jogo acaba na hora. A linha vermelha tracejada perto do fundo é a última linha de defesa — qualquer bolha que encostar nela encerra a partida, mesmo num nível que você estava quase limpando."],
+        ["Quantas cores existem?", "Quatro no começo: vermelho, azul, verde e amarelo. A partir do nível três entra uma quinta cor, o roxo, e o tabuleiro começa uma fileira mais fundo."],
+        ["Meu recorde fica salvo?", "Sim. O seu recorde fica salvo neste navegador, neste aparelho, e aparece no alto da tela e no cartão inicial."],
+        ["Este é o Bubble Shooter oficial?", "Não. Atirador de Bolhas é um jogo nosso, feito para este site e inspirado num gênero clássico. Ele não tem ligação com os donos da marca nem é endossado por eles. Bubble Shooter é uma marca registrada do seu dono."]
+      ]
+    }
+  ],
+  "nameNote": "Atirador de Bolhas: nome usado pelo Poki Brasil (poki.com/br/atirador-de-bolhas, categoria Jogos de Bolhas); 'bubble shooter' e 'jogo das bolinhas' ficam no aka."
+}

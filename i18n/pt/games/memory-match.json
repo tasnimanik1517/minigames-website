@@ -1,0 +1,159 @@
+{
+  "title": "Jogo da Memória",
+  "aka": [
+    "jogo da memória online",
+    "jogo da memória grátis",
+    "jogo de memória",
+    "jogo de pares",
+    "jogo da memória infantil",
+    "jogo da memória para 2 jogadores",
+    "encontre os pares",
+    "memory game"
+  ],
+  "seoTitle": "Jogo da Memória – Online Grátis para 1 ou 2 Jogadores",
+  "description": "Jogue o Jogo da Memória online grátis: vire duas cartas, encontre os pares e ganhe três estrelas. Quatro tamanhos, quatro temas, sozinho ou a dois.",
+  "tagline": "Vire, lembre, combine. Consegue as três estrelas?",
+  "time": "1–4 min",
+  "lede": "O clássico jogo de pares, com uma carinha simpática. Vire duas cartas por vez e fique com cada par que encontrar. Jogue sozinho contra o relógio e o número de jogadas, ou reveze com um amigo na mesma tela, com bichinhos, doces, animais marinhos ou figuras do espaço nas cartas.",
+  "controls": [
+    [
+      "Clique ou toque numa carta",
+      "Virar a carta"
+    ],
+    [
+      "Setas",
+      "Andar entre as cartas"
+    ],
+    [
+      "Enter ou Space",
+      "Virar a carta selecionada"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Como jogar o Jogo da Memória",
+      "p": [
+        "Todas as cartas começam viradas para baixo, e cada figura aparece em exatamente duas delas. Vire duas cartas quaisquer. Se as figuras forem iguais, o par fica virado para cima. Se não forem, as duas cartas voltam a ficar viradas para baixo, e o seu trabalho é lembrar o que estava onde.",
+        "No jogo solo, cada par de cartas que você vira conta como uma jogada, e o relógio começa com a sua primeira carta. Encontre todos os pares com o menor número de jogadas possível."
+      ]
+    },
+    {
+      "h": "Controles",
+      "controls": true
+    },
+    {
+      "h": "Tamanhos e estrelas",
+      "p": [
+        "Escolha com quantas cartas jogar nas opções embaixo do tabuleiro. Suas estrelas dependem de quantas jogadas você precisou, em comparação com o número de pares."
+      ],
+      "table": {
+        "head": [
+          "Tamanho",
+          "Cartas",
+          "Pares",
+          "3 estrelas",
+          "2 estrelas"
+        ],
+        "rows": [
+          [
+            "Fácil",
+            "12",
+            "6",
+            "9 jogadas ou menos",
+            "14 ou menos"
+          ],
+          [
+            "Normal",
+            "16",
+            "8",
+            "12 ou menos",
+            "18 ou menos"
+          ],
+          [
+            "Difícil",
+            "20",
+            "10",
+            "15 ou menos",
+            "22 ou menos"
+          ],
+          [
+            "Especialista",
+            "30",
+            "15",
+            "23 ou menos",
+            "33 ou menos"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Dois jogadores na mesma tela",
+      "p": [
+        "Mude para 2 jogadores e passe o aparelho de um para o outro. A etiqueta no topo acende para quem está na vez. Achou um par, você marca um ponto e joga de novo; errou, a vez passa para o outro jogador. Quando o último par é encontrado, vence quem tiver mais pares, e se a quantidade for igual, dá empate.",
+        "No jogo a dois, não vale só a sua memória: cada carta que o adversário vira é informação de graça para você, então preste tanta atenção nas jogadas dele quanto nas suas."
+      ]
+    },
+    {
+      "h": "Temas das cartas",
+      "dl": [
+        [
+          "Bichinhos",
+          "Pandas, raposas, corujas, sapos, unicórnios e muito mais, o tema mais fácil para os pequenos, porque toda figura tem um nome que eles conhecem."
+        ],
+        [
+          "Doces",
+          "Rosquinhas, cupcakes, pirulitos e bolos. Várias figuras têm cores parecidas, o que deixa esse tema um pouco mais complicado."
+        ],
+        [
+          "Oceano",
+          "Peixes, polvos, caranguejos, tartarugas e baleias em cartas azul-claras."
+        ],
+        [
+          "Espaço",
+          "Foguetes, planetas, cometas e astronautas em cartas escuras, com algumas figuras parecidas de propósito."
+        ]
+      ]
+    },
+    {
+      "h": "Como lembrar de mais cartas",
+      "ol": [
+        "Fale o nome da figura na sua cabeça quando a carta virar: \"raposa, canto de cima à esquerda\". Palavras ficam na memória melhor do que só imagens.",
+        "Vire as cartas numa ordem fixa, por exemplo fileira por fileira, para sempre saber quais cartas você já viu.",
+        "Quando a primeira carta mostrar uma figura que você já viu, vire o par dela. Quando for nova, vire uma carta que você ainda não viu: pode ser que dê sorte, e se não der, você conheceu mais uma carta.",
+        "Agrupe as cartas que você já conhece em blocos pequenos, como \"o par do canto\" ou \"os dois gatos da fileira do meio\".",
+        "Não desperdice jogadas com cartas que você já sabe que não combinam."
+      ]
+    },
+    {
+      "h": "Por que é mais difícil do que parece",
+      "p": [
+        "Sua memória de trabalho, a parte que guarda o que está acontecendo agora, só segura um punhado de itens de cada vez. Os pesquisadores discutem esse número há muito tempo: o famoso artigo de George Miller, de 1956, sugeriu cerca de sete, e estudos posteriores apontam algo mais perto de quatro blocos para a maioria das pessoas. Um tabuleiro de 30 cartas está muito além disso, e é por isso que os truques de dar nome e agrupar, aí em cima, fazem tanta diferença.",
+        "O jogo em si é antigo e tem muitos nomes. Em inglês ele costuma ser chamado de Concentration, que também foi o nome de um programa de perguntas da TV americana baseado nele, e na Grã-Bretanha é conhecido como Pairs ou Pelmanism."
+      ]
+    },
+    {
+      "h": "Mais jogos para experimentar",
+      "p": [
+        "Treine outra habilidade no [[reaction-time-test]], ou desafie um amigo no [[tic-tac-toe]]. Para um jogo de descobertas sem pressa, experimente o [[endless-craft]]. Há mais jogos para dois em [[cat:two-player|jogos de 2 jogadores]]."
+      ]
+    },
+    {
+      "h": "Perguntas",
+      "faq": [
+        [
+          "Meus melhores resultados ficam salvos?",
+          "Sim. Seu melhor resultado em cada tamanho, primeiro pelo menor número de jogadas e depois pelo menor tempo, fica salvo neste aparelho."
+        ],
+        [
+          "É bom para crianças?",
+          "Sim. O modo Fácil com o tema Bichinhos é um começo tranquilo, e não tem relógio que encerra o jogo, então ninguém fica sem tempo."
+        ],
+        [
+          "O tabuleiro muda a cada partida?",
+          "Sim. As figuras são escolhidas ao acaso dentro do tema e embaralhadas toda vez."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Jogo da Memória: nome tradicional no Brasil (Wikipédia em português \"Jogo da memória\"; nome dos jogos vendidos em lojas de brinquedos)."
+}

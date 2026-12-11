@@ -1,0 +1,90 @@
+{
+  "title": "Jogo da Melancia",
+  "aka": ["fusão de frutas", "juntar frutas", "jogo de juntar frutas", "suika game", "jogo da melancia online", "fruit merge", "jogo de fundir frutas", "jogo das frutas que juntam"],
+  "seoTitle": "Jogo da Melancia – Junte Frutas Online Grátis",
+  "description": "Jogue o Jogo da Melancia online grátis: solte frutas no pote, junte duas iguais para formar uma maior e encadeie fusões até chegar à melancia.",
+  "tagline": "Solte, encoste, junte e faça crescer uma melancia.",
+  "time": "5–15 min",
+  "lede": "Um quebra-cabeça fofo e suculento com física de verdade. Solte frutinhas no pote; quando duas do mesmo tipo se encostam, elas se espremem e viram a próxima fruta maior, e uma fusão pode puxar a seguinte. Suba a escada do mirtilo minúsculo até a melancia gigante antes que o pote transborde.",
+  "controls": [
+    ["Mova o mouse ou o dedo", "Mirar a fruta em cima do pote"],
+    ["Clique ou tire o dedo da tela", "Soltar a fruta"],
+    ["Setas ou A e D", "Mirar com o teclado"],
+    ["Space, Enter ou seta para baixo", "Soltar"]
+  ],
+  "sections": [
+    {
+      "h": "Como jogar o Jogo da Melancia",
+      "p": [
+        "Mire a fruta no alto do pote e solte. As frutas rolam, quicam e se empilham como objetos de verdade. Quando duas frutas do mesmo tipo se encostam, elas se fundem numa fruta do tamanho seguinte, bem onde se encontraram, e abre espaço no pote.",
+        "Só as cinco frutas menores caem no pote; todas as maiores precisam ser criadas com fusões. O jogo acaba quando a pilha passa da linha tracejada no alto e fica lá por uns dois segundos. Antes disso, a linha pisca em vermelho como aviso."
+      ]
+    },
+    { "h": "Controles", "controls": true },
+    {
+      "h": "A escada das frutas e os pontos",
+      "p": [
+        "Cada fusão vale os pontos da fruta que ela cria. A faixa embaixo do pote mostra a escada inteira e acende cada fruta que você já fez nesta partida."
+      ],
+      "table": {
+        "head": ["Degrau", "Fruta", "Pontos por criar"],
+        "rows": [
+          ["1", "Mirtilo", "Cai no pote"],
+          ["2", "Cereja", "3"],
+          ["3", "Morango", "6"],
+          ["4", "Limão", "10"],
+          ["5", "Ameixa", "15"],
+          ["6", "Laranja", "21"],
+          ["7", "Maçã", "28"],
+          ["8", "Pêssego", "36"],
+          ["9", "Manga", "45"],
+          ["10", "Coco", "55"],
+          ["11", "Melão", "66"],
+          ["12", "Melancia", "78"],
+          ["Duas melancias", "As duas somem", "200"]
+        ]
+      }
+    },
+    {
+      "h": "Reações em cadeia e combos",
+      "p": [
+        "A fruta nova aparece onde as duas que a formaram se encontraram, e ela é maior que as duas, então muitas vezes encosta em outra fruta do mesmo tamanho e se funde de novo. Três ou mais fusões em mais ou menos um segundo contam como combo, e cada fusão de um combo vale o dobro.",
+        "A próxima fruta aparece no alto, então você sempre sabe o que vem por aí. Mirtilos e cerejas são os que mais aparecem; a ameixa, a maior fruta que pode cair no pote, surge mais ou menos uma vez a cada vinte."
+      ]
+    },
+    {
+      "h": "Dicas para fazer muitos pontos",
+      "ol": [
+        "Monte num canto. Deixe a sua maior fruta no fundo de um dos lados e vá diminuindo os tamanhos conforme se afasta dela, como uma escadinha.",
+        "Não enterre frutas pequenas embaixo das grandes. Um mirtilo preso lá no fundo nunca vai encontrar o par dele.",
+        "Solte cada fruta do lado do par dela, não em cima da pilha. As frutas escorregam dos topos redondos de um jeito difícil de prever.",
+        "Mantenha o meio do pote mais baixo que as laterais, para as frutas novas rolarem na direção dos pares que você está montando.",
+        "Use a prévia da próxima fruta para planejar duas jogadas à frente.",
+        "Quando a linha começar a piscar, solte frutas pequenas onde elas possam se fundir na hora. Uma fusão rápida abaixa a pilha."
+      ]
+    },
+    {
+      "h": "Feito com física própria",
+      "p": [
+        "Cada fruta é um círculo numa pequena simulação de física que roda oito vezes a cada atualização da tela: a gravidade puxa, frutas sobrepostas se empurram para longe na proporção do seu tamanho, e as paredes e o fundo do pote seguram tudo lá dentro. Frutas grandes empurram as pequenas muito mais do que o contrário, e é por isso que um melão recém-formado consegue levantar meio pote.",
+        "Os desenhos das frutas também são feitos em código, com carinhas próprias, e pintados uma vez para cada tamanho de tela, para o jogo rodar liso no celular."
+      ]
+    },
+    {
+      "h": "Mais jogos para experimentar",
+      "p": [
+        "Se juntar coisas é a sua parte favorita, experimente o [[2048]], onde joias iguais se juntam em joias maiores. Para um quebra-cabeça sem física, complete linhas em [[block-puzzle]]. Mais jogos tranquilos estão em [[cat:casual|jogos casuais]]."
+      ]
+    },
+    {
+      "h": "Perguntas frequentes",
+      "faq": [
+        ["Dá mesmo para fazer uma melancia?", "Dá, mas exige paciência. São necessárias fusões que somam 2.048 mirtilos, então um bom planejamento conta mais do que a sorte."],
+        ["Minha partida fica salva?", "Sim. A posição de cada fruta e a sua pontuação ficam salvas neste aparelho a cada dois segundos, mais ou menos, então você pode fechar a página e continuar depois."],
+        ["Por que eu perdi se a fruta só passou da linha por um instante?", "Ela precisa ficar acima da linha por uns dois segundos, e a fruta que você acabou de soltar não conta enquanto está caindo. Uma pilha que se assenta acima da linha encerra o jogo."],
+        ["Dá para jogar com o teclado?", "Sim. Mire com as setas ou com A e D e solte com Space, Enter ou a seta para baixo."]
+      ]
+    }
+  ],
+  "nameNote": "Jogo da Melancia: nome popular no Brasil para esse tipo de jogo (apps 'Fusão Frutas: Jogo da melancia' na App Store BR, categoria 'melancia' na Playgama BR); 'fusão de frutas' e 'suika game' no aka."
+}

@@ -1,0 +1,191 @@
+{
+  "title": "Ordenar Bolas",
+  "aka": [
+    "ball sort",
+    "ball sort puzzle",
+    "jogo de organizar bolinhas",
+    "organizar bolas por cor",
+    "classificação de bolas",
+    "separar bolinhas nos tubos",
+    "jogo das bolinhas coloridas no tubo",
+    "puzzle de ordenar bolas"
+  ],
+  "seoTitle": "Ordenar Bolas – Ball Sort Online Grátis, Fases Infinitas",
+  "description": "Jogue Ordenar Bolas grátis: passe as bolinhas entre tubos até cada um ter uma só cor. Fases infinitas, dicas, desfazer e símbolos para daltônicos.",
+  "tagline": "Uma cor por tubo. Tranquilo, inteligente, infinito.",
+  "time": "2–5 min por fase",
+  "lede": "Um quebra-cabeça de organizar relaxante, mas com profundidade de verdade. Tire uma bolinha de um tubo de vidro, solte em cima de uma bolinha da mesma cor ou num tubo vazio e continue até cada tubo ter uma só cor. As fases nunca acabam, e cada uma é testada por um resolvedor antes de chegar até você, então sempre existe uma saída.",
+  "controls": [
+    [
+      "Toque num tubo e depois em outro",
+      "Levantar a bolinha de cima e soltar no segundo tubo"
+    ],
+    [
+      "Toque no mesmo tubo de novo",
+      "Colocar a bolinha de volta"
+    ],
+    [
+      "1 a 9, 0, Q, W, E, R",
+      "Escolher os tubos 1 a 14 pelo teclado"
+    ],
+    [
+      "U ou Ctrl+Z",
+      "Desfazer uma jogada"
+    ],
+    [
+      "H",
+      "Mostrar uma dica"
+    ],
+    [
+      "Shift+R",
+      "Recomeçar a fase"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Como jogar Ordenar Bolas",
+      "p": [
+        "Toque num tubo para levantar a bolinha de cima e depois toque no tubo para onde quer levá-la. A bolinha pode cair num tubo vazio ou em cima de uma bolinha da mesma cor, desde que esse tubo ainda não esteja cheio. Cada tubo comporta quatro bolinhas.",
+        "Um tubo está pronto quando tem quatro bolinhas da mesma cor; a borda dele fica dourada. A fase está resolvida quando cada cor tem seu próprio tubo. Só a bolinha de cima de cada tubo pode se mexer, então a maior parte do desafio é desenterrar as cores que estão presas lá embaixo."
+      ]
+    },
+    {
+      "h": "Controles",
+      "controls": true
+    },
+    {
+      "h": "Como as fases ficam mais difíceis",
+      "p": [
+        "As fases vão ganhando cores com o tempo, enquanto o número de tubos sobrando continua em dois, então você tem menos espaço de manobra conforme o tabuleiro cresce. Da fase 22 em diante, toda fase tem o conjunto completo de doze cores."
+      ],
+      "table": {
+        "head": [
+          "Fases",
+          "Cores",
+          "Tubos"
+        ],
+        "rows": [
+          [
+            "1–2",
+            "3",
+            "5"
+          ],
+          [
+            "3–4",
+            "4",
+            "6"
+          ],
+          [
+            "5–7",
+            "5",
+            "7"
+          ],
+          [
+            "8–9",
+            "6",
+            "8"
+          ],
+          [
+            "10–12",
+            "7",
+            "9"
+          ],
+          [
+            "13–14",
+            "8",
+            "10"
+          ],
+          [
+            "15–16",
+            "9",
+            "11"
+          ],
+          [
+            "17–19",
+            "10",
+            "12"
+          ],
+          [
+            "20–21",
+            "11",
+            "13"
+          ],
+          [
+            "22 em diante",
+            "12",
+            "14"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Toda fase tem solução",
+      "p": [
+        "As fases não são desenhadas à mão. Cada uma é montada a partir do seu número: as bolinhas são embaralhadas nos tubos e um resolvedor joga a fase inteira antes de você vê-la. Se o resolvedor não conseguir terminar, o embaralhamento é descartado e outro é testado. Isso quer dizer que toda fase tem pelo menos uma solução, e a fase 37 é o mesmo quebra-cabeça para todo mundo, então dá para trocar ideias com um amigo.",
+        "Embaralhamentos que já começam arrumados demais, com muitas bolinhas iguais empilhadas juntas, também são descartados, então as primeiras fases são fáceis porque são pequenas, e não porque já vêm meio resolvidas."
+      ]
+    },
+    {
+      "h": "Dicas, desfazer e o tubo extra",
+      "dl": [
+        [
+          "Dica",
+          "Pede ao resolvedor uma boa próxima jogada a partir de onde você está e acende os dois tubos. Se a sua posição atual não tiver saída, ele avisa para você desfazer."
+        ],
+        [
+          "Desfazer",
+          "Volta as jogadas uma de cada vez, quantas você quiser. Desfazer conta como jogada no seu total, então uma solução limpa mostra um número menor."
+        ],
+        [
+          "Tubo extra",
+          "Acrescenta mais um tubo vazio, uma vez por fase. Útil quando você está totalmente travado; a tela de resultado mostra que você usou."
+        ]
+      ]
+    },
+    {
+      "h": "Estratégia",
+      "ol": [
+        "Use os tubos vazios como sua área de trabalho. Evite encher os dois com cores diferentes ao mesmo tempo, senão você fica sem espaço.",
+        "Antes de mexer, procure uma bolinha que possa ir para cima de uma da mesma cor. Essas jogadas não custam nada.",
+        "Concentre-se em desenterrar uma cor de cada vez, em vez de ficar mexendo bolinhas ao acaso.",
+        "Quando um tubo tiver só uma cor, continue empilhando essa cor ali até completar. Um tubo completo pode ser esquecido pelo resto da fase.",
+        "Conte quantas bolinhas de uma cor ainda estão enterradas. Uma cor com as quatro perto do topo é vitória rápida.",
+        "Se estiver andando em círculos, desfaça várias jogadas e tente outra primeira jogada. O desfazer é ilimitado."
+      ]
+    },
+    {
+      "h": "Símbolos para daltônicos",
+      "p": [
+        "Doze cores é muita coisa para diferenciar, principalmente para quem tem daltonismo. Ative os símbolos nas opções embaixo dos tubos e cada bolinha ganha também uma pequena forma branca: um círculo, um triângulo, um quadrado, um losango, uma estrela, um coração e assim por diante. Aí o quebra-cabeça funciona sem precisar diferenciar cores. A escolha fica salva neste aparelho."
+      ]
+    },
+    {
+      "h": "Mais jogos para experimentar",
+      "p": [
+        "Para outro quebra-cabeça tranquilo e colorido, experimente o [[block-puzzle]] ou junte joias no [[2048]]. Se você gosta de descobrir coisas passo a passo, o [[endless-craft]] deixa você misturar elementos sem fim. Há mais em [[cat:puzzle|jogos de quebra-cabeça]]."
+      ]
+    },
+    {
+      "h": "Perguntas",
+      "faq": [
+        [
+          "Dá para mover mais de uma bolinha de uma vez?",
+          "Não. Uma bolinha se move por vez, e é isso que transforma as fases mais avançadas num quebra-cabeça de verdade."
+        ],
+        [
+          "Meu progresso fica salvo?",
+          "Sim. Sua fase, a posição de cada bolinha e suas jogadas ficam salvas neste aparelho, então você pode fechar a página no meio de uma fase."
+        ],
+        [
+          "E se eu travar?",
+          "Use a Dica para receber uma sugestão, desfaça algumas jogadas, acrescente o tubo extra ou recomece a fase. Você nunca precisa pular uma fase."
+        ],
+        [
+          "Dá para jogar uma fase anterior de novo?",
+          "Você pode recomeçar da fase 1 nas opções. Como as fases vêm do número delas, vão ser exatamente iguais às de antes."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Ordenar Bolas: forma usada em listagens brasileiras de apps (App Store pt-BR \"Puzzle de Ordenar Bolas\"; também \"Classificação de Bolas\"); \"ball sort\" é muito buscado e fica no aka."
+}

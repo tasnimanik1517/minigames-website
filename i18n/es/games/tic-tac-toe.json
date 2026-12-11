@@ -1,0 +1,73 @@
+{
+  "title": "Tres en raya",
+  "aka": ["tres en línea", "3 en raya", "3 en línea", "gato", "juego del gato", "ta-te-ti", "tateti", "triqui", "michi", "tic tac toe"],
+  "seoTitle": "Tres en raya – Juega online contra la computadora o a 2",
+  "description": "Juega gratis al Tres en raya contra la computadora (Fácil, Medio o un Difícil imbatible) o con un amigo, online o en un dispositivo.",
+  "tagline": "Tres en línea gana. ¿Puedes con el modo Difícil?",
+  "time": "1 min",
+  "lede": "El tres en raya de toda la vida, contra la computadora con tres niveles de dificultad o contra un amigo en la misma pantalla. El modo Difícil nunca pierde, así que un empate es una victoria.",
+  "controls": [
+    ["Haz clic o toca", "Poner tu símbolo"],
+    ["1 a 9", "Poner en una casilla (1 es arriba a la izquierda)"],
+    ["Flechas y luego Enter", "Moverte entre las casillas y poner"]
+  ],
+  "sections": [
+    {
+      "h": "Reglas",
+      "p": [
+        "Los jugadores ponen por turnos su símbolo, X u O, en una cuadrícula de 3×3. Gana el primero que consigue tres en línea, en horizontal, en vertical o en diagonal. Si las nueve casillas se llenan sin ninguna línea, la ronda acaba en empate.",
+        "En esta versión tú eres la X contra la computadora. El primer turno cambia en cada ronda, así que a veces empieza la computadora."
+      ]
+    },
+    {
+      "h": "Controles",
+      "controls": true
+    },
+    {
+      "h": "Cómo no perder nunca",
+      "p": [
+        "Una partida perfecta de tres en raya siempre acaba en empate. Para jugar a la perfección, repasa esta lista en cada jugada y haz la primera que se pueda:"
+      ],
+      "ol": [
+        "Ganar: si tienes dos en línea y la tercera casilla está libre, ocúpala.",
+        "Bloquear: si tu rival tiene dos en línea, ocupa la tercera casilla.",
+        "Doble amenaza: haz una jugada que cree a la vez dos líneas de dos. Solo se puede bloquear una.",
+        "Bloquear una doble amenaza: si tu rival puede hacer una en su próximo turno, impídelo, a ser posible poniendo tú dos en línea para que tenga que responder.",
+        "Ocupa el centro.",
+        "Si tu rival está en una esquina, ocupa la esquina opuesta.",
+        "Ocupa cualquier esquina libre.",
+        "Ocupa cualquier casilla lateral libre."
+      ]
+    },
+    {
+      "h": "Niveles de dificultad",
+      "dl": [
+        ["Fácil", "Juega casi al azar. A veces ve una jugada ganadora y rara vez bloquea las tuyas. Ideal para aprender o para los más pequeños."],
+        ["Medio", "Gana cuando ve la ocasión y suele bloquear tus líneas, pero una doble amenaza puede sorprenderlo."],
+        ["Difícil", "Analiza todas las partidas posibles antes de mover, así que nunca pierde. Tu objetivo es el empate."]
+      ]
+    },
+    {
+      "h": "Un juego muy antiguo",
+      "p": [
+        "Los juegos de tres en línea se juegan desde hace muchísimo tiempo. En el Imperio romano se jugaba una versión llamada terni lapilli, y en Gran Bretaña el juego todavía se llama noughts and crosses («ceros y cruces»).",
+        "En 1952 se programó una versión llamada OXO en la computadora EDSAC de la Universidad de Cambridge. Es uno de los primeros videojuegos de la historia."
+      ]
+    },
+    {
+      "h": "Más juegos para probar",
+      "p": [
+        "¿Listo para un tablero más grande? [[tic-tac-toe-4x4-4-in-a-row]] es el mismo juego en una cuadrícula de 4×4, donde gana quien hace cuatro en línea. Si quieres otro juego para jugar con un amigo en una pantalla, prueba [[rock-paper-scissors]] o juega por turnos al [[memory-match]]. Hay más juegos para dos en [[cat:two-player|juegos de 2 jugadores]] y más juegos para pensar en [[cat:strategy|juegos de estrategia]]."
+      ]
+    },
+    {
+      "h": "Preguntas frecuentes",
+      "faq": [
+        ["¿Cómo juego con un amigo?", "De dos formas. Para jugar online, toca Jugar online bajo el tablero y envíale el enlace a tu amigo: la partida empieza en cuanto lo abre, y podrás seguir jugando rondas con tu amigo. Para compartir un dispositivo, abre las opciones y elige 2 jugadores. Empieza la X y luego la O."],
+        ["¿Cuál es la mejor primera jugada?", "El centro, seguido de una esquina. Las dos te dan el mayor número de formas de hacer tres en línea."],
+        ["¿Se guarda mi marcador?", "Sí. Las victorias, derrotas y empates se cuentan en tu dispositivo, por separado para cada modo y dificultad."]
+      ]
+    }
+  ],
+  "nameNote": "«Tres en raya»: nombre general en España y título de apps en la App Store de México («Tres en Raya (3 en Línea)»); los nombres locales tres en línea, gato (México), ta-te-ti (Argentina), triqui (Colombia) y michi (Perú) van en aka."
+}

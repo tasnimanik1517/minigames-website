@@ -1,0 +1,137 @@
+{
+  "title": "Atravesse a Rua",
+  "aka": [
+    "jogo da galinha atravessando a rua",
+    "galinha atravessando a rua",
+    "jogo de atravessar a rua",
+    "atravessar a rua",
+    "crossy road",
+    "crossy road online",
+    "jogo da galinha",
+    "jogo tipo frogger"
+  ],
+  "seoTitle": "Atravesse a Rua – Jogo da Galinha Online Grátis",
+  "description": "Jogue Atravesse a Rua grátis: leve a galinha pulando por ruas e rios. Desvie dos carros, suba nos troncos, pegue moedas e vá o mais longe possível.",
+  "tagline": "Uma galinha. Trânsito sem fim. Até onde você vai pular?",
+  "time": "2 min",
+  "lede": "Uma galinha, uma estrada sem fim. Pule para a frente pela grama, desvie dos carros que passam voando pela rua, depois pegue carona num tronco para atravessar o rio — e de novo, e de novo, até o trânsito finalmente ganhar. Começa tranquilo, com carros lentos e espaços largos, e quanto mais longe você pula, mais rápido e movimentado fica. Sua melhor distância fica salva, então sempre tem mais uma fileira para superar.",
+  "controls": [
+    [
+      "Setas ou WASD",
+      "Pular para cima, para baixo, para a esquerda ou para a direita"
+    ],
+    [
+      "Deslize ou toque em volta da galinha",
+      "Pular na direção do seu dedo"
+    ],
+    [
+      "Botão de pausa no topo",
+      "Pausar a travessia (ela também pausa sozinha se você trocar de aba)"
+    ],
+    [
+      "Botão Jogar de novo",
+      "Começar uma travessia nova"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Como jogar Atravesse a Rua",
+      "p": [
+        "Toque em Jogar e faça a galinha pular para a frente com as setas, WASD, deslizando o dedo ou tocando em volta dela. Cada pulo avança uma casa: pela grama, pela rua ou para cima de um tronco no rio. Sua pontuação é a fileira mais distante que você alcançar, mais 5 pontos por moeda que pegar no caminho.",
+        "As três primeiras fileiras são de grama, sem perigo, para você aprender a pular antes de qualquer coisa se mexer. Depois disso o mundo vira uma mistura de grama, rua e rio, gerada do zero a cada partida, então nenhuma travessia é igual à outra."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Controles"
+    },
+    {
+      "h": "Ruas, rios e o que te derruba",
+      "p": [
+        "Na rua, carros e caminhões passam em fila numa só direção. Entre numa faixa na hora errada e você vira panqueca — então observe os espaços, pule entre os veículos e nunca fique parado no meio da rua. O trânsito fica mais rápido e os espaços ficam menores quanto mais longe você vai.",
+        "No rio, o perigo é a própria água: pule nela sem um tronco e você afunda na hora. Os troncos descem o rio, e ficar em cima de um te leva junto, então atravesse rápido e nunca deixe um tronco te levar para fora da tela. Uma árvore numa fileira de grama bloqueia o pulo, então dê a volta nela.",
+        "Algumas fileiras de grama têm moedas. Pule em cima de uma para pegá-la e ganhar 5 pontos de bônus — mas só se o desvio não te colocar na frente de um caminhão."
+      ]
+    },
+    {
+      "h": "Pontos e moedas",
+      "table": {
+        "head": [
+          "O que você faz",
+          "Pontos"
+        ],
+        "rows": [
+          [
+            "Cada fileira atravessada",
+            "1"
+          ],
+          [
+            "Cada moeda coletada",
+            "5"
+          ],
+          [
+            "Sua melhor distância",
+            "Salva neste aparelho"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Do Frogger à galinha",
+      "p": [
+        "Atravessar o trânsito pulando é uma das ideias mais antigas dos jogos de arcade: o Frogger, lançado pela Konami em 1981, tinha um sapo atravessando ruas e rios exatamente assim, e virou um dos jogos de fliperama mais copiados de todos os tempos.",
+        "O Crossy Road, lançado em 2014 pelo estúdio australiano Hipster Whale, pegou a mesma ideia, trocou o sapo por uma galinha, deixou a travessia sem fim e colocou moedas para coletar. Virou sucesso nos celulares, passou de 100 milhões de downloads e transformou o \"por que a galinha atravessou a rua?\" num jogo que dá para jogar de verdade. Esta versão mantém a mesma regra: um pulo de cada vez, e o trânsito nunca para."
+      ]
+    },
+    {
+      "h": "Dicas para ir mais longe",
+      "ol": [
+        "Pule em sequências curtas e pare na grama segura para ler a rua à frente. Sair correndo no meio do trânsito é o jeito mais comum de ser atropelado.",
+        "Calcule o pulo para cair logo atrás de um carro, no espaço que ele deixa, em vez de correr atrás do espaço na frente dele.",
+        "Nos rios, pule perto do meio do tronco e atravesse em dois ou três pulos rápidos — o tronco te leva de lado o tempo todo em que você está em cima dele.",
+        "No começo, quando o trânsito é lento, vale a pena desviar pelas moedas. Mais para a frente, os 5 pontos raramente compensam um pulo arriscado para o lado.",
+        "No celular, deslize em vez de tocar: deslizar sempre faz a galinha pular na direção que você queria, mesmo que o dedo caia fora do centro."
+      ]
+    },
+    {
+      "h": "Mais jogos de arcade",
+      "p": [
+        "Se você curte mais guiar do que pular, coma ovos e cresça no clássico [[snake]]. Para outra corrida sem fim, com saltos em vez de pulinhos, experimente o [[dino-runner]]. Todos os jogos rápidos com cara de parque de diversões estão em [[cat:arcade|jogos de arcade]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Por que eu morri no rio?",
+          "A água é mortal, a não ser que você esteja em cima de um tronco. Pule num tronco, atravesse com pulos rápidos e nunca deixe o tronco te levar para fora da tela — ele te carrega junto."
+        ],
+        [
+          "Os carros ficam mais rápidos?",
+          "Sim. A velocidade e a quantidade de carros aumentam quanto mais longe você pula, e os espaços entre os veículos diminuem, então a travessia fica cada vez mais difícil quanto mais você sobrevive."
+        ],
+        [
+          "Para que servem as moedas?",
+          "Cada moeda vale 5 pontos de bônus somados à sua pontuação. As moedas só aparecem nas fileiras de grama, e pegar uma nunca muda o trânsito."
+        ],
+        [
+          "Dá para pular para trás?",
+          "Sim. Pule para baixo para voltar a uma fileira que você já atravessou — útil quando a rua à frente está cheia de caminhões e você precisa de um lugar seguro para esperar."
+        ],
+        [
+          "Meu recorde fica salvo?",
+          "Sim. Seu recorde fica salvo neste navegador, neste aparelho, e aparece no topo da tela e no cartão inicial."
+        ],
+        [
+          "Dá para pausar o jogo?",
+          "Sim. Use o botão de pausa no topo; o jogo também pausa sozinho se você trocar para outra aba ou outro aplicativo."
+        ],
+        [
+          "Este é o Crossy Road oficial?",
+          "Não. Atravesse a Rua é um jogo nosso, feito para este site e inspirado num gênero clássico. Ele não tem ligação com a Hipster Whale nem é endossado por ela. Crossy Road é uma marca registrada do seu dono."
+        ]
+      ],
+      "h": "Perguntas"
+    }
+  ],
+  "nameNote": "Atravesse a Rua: descrição natural em pt-BR (buscas \"jogo da galinha atravessando a rua\", \"atravessar a rua\"); Crossy Road é marca, fica só no aka."
+}

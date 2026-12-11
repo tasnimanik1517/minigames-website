@@ -1,0 +1,80 @@
+{
+  "title": "Passarinho Voador",
+  "aka": ["flappy bird", "jogo do passarinho", "jogo do passarinho voador", "flappy bird online", "jogo do pássaro", "pássaro voador", "jogo do passarinho e os canos", "flappy"],
+  "seoTitle": "Passarinho Voador – Jogo do Passarinho Online Grátis",
+  "description": "Jogue Passarinho Voador grátis: toque para o passarinho amarelo bater as asas e passar pelos canos verdes. Cada cano vale um ponto. Até onde você voa?",
+  "tagline": "Toque para voar. Passe pelos canos. Até onde você chega?",
+  "time": "1 min",
+  "lede": "O clássico de um toque só, direto no navegador. Um passarinho amarelo, uma fileira de canos verdes e um único comando: toque para bater as asas. Cada cano que você atravessa é um ponto, cada toque a mais é uma batida, e os canos vêm cada vez mais rápido quanto mais longe você voa. Leva dez segundos para aprender e muito mais para dominar, e o seu melhor voo fica salvo, então sempre tem mais um cano para superar.",
+  "controls": [
+    ["Toque, clique ou aperte Space", "Bater as asas do passarinho"],
+    ["Seta para cima ou W", "Também bate as asas"],
+    ["Botão de pausa, no alto", "Pausar o voo (ele também pausa sozinho se você trocar de aba)"],
+    ["Botão de voar de novo", "Começar um voo novo"]
+  ],
+  "sections": [
+    {
+      "h": "Como jogar Passarinho Voador",
+      "p": [
+        "Toque em Começar e o passarinho já está no ar. Toque em qualquer lugar, clique ou aperte Space para ele bater as asas e subir um pouquinho; entre uma batida e outra a gravidade puxa ele para baixo. Guie o passarinho pelo vão de cada cano verde. Cada cano que você passa vale um ponto, mostrado em números grandes no alto da tela.",
+        "Encostou num cano ou no chão, o voo acaba. Você vê quantos canos passou, qual medalha isso vale e se bateu o seu melhor voo, que fica salvo neste aparelho."
+      ]
+    },
+    { "controls": true, "h": "Controles" },
+    {
+      "h": "Como os canos aceleram",
+      "p": [
+        "Os canos começam vindo na direção do passarinho a uns 132 pixels por segundo, com um vão de 205 pixels para atravessar, e chega um cano novo a cada 265 pixels. Cada cano que você passa deixa os próximos um pouco mais rápidos, até uns 200 pixels por segundo, então um voo que parecia tranquilo no quinto cano vira um borrão lá pelo trigésimo.",
+        "O vão entre os canos nunca diminui: o desafio é a velocidade, não um aperto maior. O passarinho cai a até 700 pixels por segundo, então, lá pelo fim do voo, um único toque perdido derruba ele mais do que você espera."
+      ]
+    },
+    {
+      "h": "Medalhas de voo",
+      "table": {
+        "head": ["Medalha", "Canos passados"],
+        "rows": [
+          ["🥚 Ovo", "Menos de 10"],
+          ["🥉 Voador de Bronze", "10 a 19"],
+          ["🥈 Voador de Prata", "20 a 29"],
+          ["🥇 Voador de Ouro", "30 a 39"],
+          ["💎 Voador de Platina", "40 ou mais"]
+        ]
+      }
+    },
+    {
+      "h": "O passarinho que parou a internet",
+      "p": [
+        "Flappy Bird foi criado por Dong Nguyen, um desenvolvedor vietnamita que trabalhava com o nome .GEARS. Ele lançou o jogo em maio de 2013, e durante meses quase ninguém percebeu. Aí, no começo de 2014, o jogo disparou para o topo dos gratuitos: segundo as notícias, passou de 50 milhões de downloads, e no auge dizia-se que faturava uns US$ 50.000 por dia com anúncios.",
+        "Em fevereiro de 2014, no auge da fama, Nguyen tirou o jogo do ar, dizendo que o sucesso tinha ficado demais para ele. A remoção só deixou o jogo mais famoso: celulares com o jogo ainda instalado foram anunciados à venda na internet, e uma onda de cópias tomou conta das lojas. A versão daqui é a mesma ideia, grátis no seu navegador: um toque, um passarinho e canos que não perdoam."
+      ]
+    },
+    {
+      "h": "Dicas para voar mais longe",
+      "ol": [
+        "Bata as asas num ritmo constante em vez de tocar feito louco. Toques curtos e regulares mantêm o passarinho perto do meio do vão.",
+        "Mire no meio de cada vão, não no alto. O passarinho cai rápido entre os toques, então voar alto demais não deixa espaço para descer.",
+        "Olhe para o próximo cano, não para o passarinho. O seu dedo já sabe o ritmo; os seus olhos têm que estar um cano à frente.",
+        "Não toque duas vezes seguidas a não ser que o passarinho esteja caindo. Uma batida dupla joga ele no cano de cima mais vezes do que salva.",
+        "No celular, segure o aparelho com as duas mãos e toque com o polegar. Com uma mão só a tela balança na pior hora."
+      ]
+    },
+    {
+      "h": "Mais jogos de fliperama",
+      "p": [
+        "Para outro teste de reflexos, veja o quanto você é rápido quando o sinal aparece no [[reaction-time-test]]. Se prefere guiar em vez de voar, coma ovos e cresça no clássico [[snake]]. Todos os jogos rápidos com cara de parque de diversões estão em [[cat:arcade|jogos de fliperama]]."
+      ]
+    },
+    {
+      "h": "Perguntas frequentes",
+      "faq": [
+        ["Como eu faço o passarinho voar?", "Toque em qualquer lugar do jogo, clique ou aperte Space, a seta para cima ou W. Cada toque bate as asas uma vez e levanta o passarinho um pouco; entre os toques a gravidade puxa ele para baixo."],
+        ["Até que velocidade os canos chegam?", "Eles começam a uns 132 pixels por segundo e aceleram 2 pixels por segundo a cada cano que você passa, até uns 200 pixels por segundo. O vão continua do mesmo tamanho."],
+        ["Quantos pontos valem uma medalha?", "10 canos valem o Bronze, 20 valem a Prata, 30 valem o Ouro e 40 ou mais valem a Platina. Menos de 10 canos vale a medalha Ovo."],
+        ["Meu recorde fica salvo?", "Sim. O seu melhor voo fica salvo neste navegador, neste aparelho, e aparece no alto da tela e no cartão inicial."],
+        ["Dá para pausar o jogo?", "Sim. Use o botão de pausa no alto, e o jogo também pausa sozinho se você trocar de aba ou de aplicativo, então o passarinho nunca bate enquanto você não está olhando."],
+        ["Este é o Flappy Bird oficial?", "Não. Passarinho Voador é um jogo nosso, feito para este site e inspirado num gênero clássico. Ele não tem ligação com os donos da marca nem é endossado por eles. Flappy Bird é uma marca registrada do seu dono."]
+      ]
+    }
+  ],
+  "nameNote": "Passarinho Voador: no Brasil se busca 'jogo do passarinho' e 'jogo do passarinho voador' (visu.network, valorfinal.com.br 'pássaro voador'); 'flappy bird' (marca) só no aka."
+}

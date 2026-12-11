@@ -1,0 +1,83 @@
+{
+  "title": "Cruza la calle",
+  "aka": ["crossy road", "juego de cruzar la calle", "la gallina cruza la calle", "gallina cruza la carretera", "cruzar la carretera", "pollito cruza la calle", "juego tipo frogger", "cruza el camino"],
+  "seoTitle": "Cruza la calle – Juego de la gallina online gratis",
+  "description": "Juega gratis a Cruza la calle: haz saltar a una gallina por calles y ríos llenos de peligro. Esquiva los autos, sube a los troncos y recoge monedas.",
+  "tagline": "Una gallina. Tráfico sin fin. ¿Hasta dónde llegarás?",
+  "time": "2 min",
+  "lede": "Una gallina y un camino sin fin. Salta hacia delante por el césped, esquiva los autos que pasan zumbando por la calle, súbete a un tronco para cruzar el río… y vuelve a hacerlo, una y otra vez, hasta que el tráfico gane por fin. Empieza tranquilo, con autos lentos y huecos amplios, y cuanto más avanzas, más rápido y más denso se vuelve. Tu mejor distancia se guarda, así que siempre hay una fila más que superar.",
+  "controls": [
+    ["Flechas o WASD", "Saltar arriba, abajo, a la izquierda o a la derecha"],
+    ["Desliza o toca alrededor de la gallina", "Saltar hacia tu dedo"],
+    ["Botón de pausa arriba", "Pausar el cruce (también se pausa solo si cambias de pestaña)"],
+    ["Botón Jugar otra vez", "Empezar un cruce nuevo"]
+  ],
+  "sections": [
+    {
+      "h": "Cómo jugar a Cruza la calle",
+      "p": [
+        "Pulsa Jugar y haz saltar a la gallina hacia delante con las flechas, WASD, deslizando el dedo o tocando alrededor de la gallina. Cada salto avanza una casilla: por el césped, por la calle o sobre un tronco en el río. Tu puntuación es la fila más lejana a la que llegas, más 5 puntos por cada moneda que recoges por el camino.",
+        "Las tres primeras filas son césped seguro, para que aprendas a saltar antes de que nada se mueva. A partir de ahí, el mundo es una mezcla de césped, calles y ríos que se genera de nuevo en cada partida, así que nunca hay dos cruces iguales."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Controles"
+    },
+    {
+      "h": "Calles, ríos y lo que te elimina",
+      "p": [
+        "En la calle, los autos y los camiones pasan en una sola dirección. Si entras en un carril en el momento equivocado, te aplastan: fíjate en los huecos, salta entre los vehículos y nunca te quedes en medio de la calle. El tráfico va más rápido y los huecos se hacen más pequeños cuanto más lejos llegas.",
+        "En el río, el peligro es el agua: si saltas sin un tronco debajo, te hundes al instante. Los troncos flotan río abajo y, si estás encima de uno, te lleva con él, así que cruza rápido y nunca dejes que un tronco te saque por el borde de la pantalla. Un árbol en una fila de césped bloquea tu salto, así que rodéalo.",
+        "En algunas filas de césped hay monedas. Salta sobre una para recogerla y sumar 5 puntos extra, pero solo si el desvío no te deja delante de un camión."
+      ]
+    },
+    {
+      "h": "Puntuación y monedas",
+      "table": {
+        "head": ["Qué haces", "Puntos"],
+        "rows": [
+          ["Cada fila cruzada", "1"],
+          ["Cada moneda recogida", "5"],
+          ["Tu mejor distancia", "Se guarda en este dispositivo"]
+        ]
+      }
+    },
+    {
+      "h": "De Frogger a la gallina",
+      "p": [
+        "Saltar entre el tráfico es una de las ideas más antiguas de los juegos arcade: en Frogger, lanzado por Konami en 1981, una rana cruzaba calles y ríos exactamente así, y se convirtió en uno de los juegos arcade más copiados de la historia.",
+        "Crossy Road, lanzado en 2014 por el estudio australiano Hipster Whale, tomó la misma idea, cambió la rana por una gallina, hizo el cruce infinito y añadió monedas para recoger. Fue un éxito en los teléfonos, superó los 100 millones de descargas y convirtió el viejo chiste de «¿por qué la gallina cruzó la calle?» en un juego de verdad. Esta versión mantiene la misma regla: un salto cada vez, y el tráfico nunca se detiene."
+      ]
+    },
+    {
+      "h": "Consejos para llegar más lejos",
+      "ol": [
+        "Salta en tandas cortas y para en el césped seguro para leer la calle que tienes delante. Lanzarse al tráfico con prisas es la forma más común de acabar aplastado.",
+        "Calcula el salto para caer justo detrás de un auto, en el hueco que deja, en lugar de perseguir el hueco que tiene delante.",
+        "En los ríos, salta a un tronco cerca de su centro y cruza en dos o tres saltos rápidos: el tronco te arrastra hacia un lado todo el tiempo que estés encima.",
+        "Al principio, cuando el tráfico es lento, las monedas compensan el desvío. Más adelante, 5 puntos rara vez valen un salto lateral arriesgado.",
+        "En el teléfono, desliza en vez de tocar: un deslizamiento siempre salta en la dirección que querías, aunque el dedo no caiga justo en el centro."
+      ]
+    },
+    {
+      "h": "Más juegos arcade",
+      "p": [
+        "Si te gusta más guiar que saltar, come huevos y crece en el clásico [[snake]]. Si quieres otra carrera sin fin con saltos de verdad, prueba el [[dino-runner]]. Todos los juegos rápidos y de feria están en [[cat:arcade|juegos arcade]]."
+      ]
+    },
+    {
+      "faq": [
+        ["¿Por qué me eliminaron en el río?", "El agua es mortal salvo que estés sobre un tronco. Súbete a uno, cruza con saltos rápidos y nunca dejes que un tronco te saque por el borde de la pantalla: te lleva con él."],
+        ["¿Los autos van cada vez más rápido?", "Sí. La velocidad y la cantidad de tráfico aumentan cuanto más lejos saltas, y los huecos entre vehículos se reducen, así que el cruce se complica cuanto más tiempo sobrevives."],
+        ["¿Para qué sirven las monedas?", "Cada moneda suma 5 puntos extra a tu puntuación. Las monedas solo aparecen en las filas de césped, y recoger una nunca cambia el tráfico."],
+        ["¿Puedo saltar hacia atrás?", "Sí. Salta hacia abajo para volver a una fila que ya cruzaste: es útil cuando la calle de delante está llena de camiones y necesitas un sitio seguro donde esperar."],
+        ["¿Se guarda mi mejor puntuación?", "Sí. Tu mejor puntuación se guarda en este navegador, en este dispositivo, y aparece arriba en la pantalla y en la tarjeta de inicio."],
+        ["¿Puedo pausar el juego?", "Sí. Usa el botón de pausa de arriba; el juego también se pausa solo si cambias a otra pestaña o aplicación."],
+        ["¿Es este el Crossy Road oficial?", "No. Cruza la calle es un juego propio, creado para este sitio e inspirado en un género clásico. No está afiliado a Hipster Whale ni cuenta con su respaldo. Crossy Road es una marca registrada de su propietario."]
+      ],
+      "h": "Preguntas frecuentes"
+    }
+  ],
+  "nameNote": "«Cruza la calle»: en Latinoamérica el chiste es «¿por qué la gallina cruzó la calle?» y en España «la carretera»; se eligió «calle» por ser la forma más extendida y se dejan las variantes y la marca Crossy Road en aka."
+}

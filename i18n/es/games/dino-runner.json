@@ -1,0 +1,93 @@
+{
+  "title": "Juego del dinosaurio",
+  "aka": ["dinosaurio de google", "juego del dinosaurio de chrome", "dinosaurio sin internet", "t rex juego", "dino runner", "chrome dino", "juego del dinosaurio online", "dinosaurio que salta cactus"],
+  "seoTitle": "Juego del dinosaurio – Juega gratis online",
+  "description": "Juego del dinosaurio online gratis: corre por el desierto, salta los cactus y esquiva los pterodáctilos. Cada vez va más rápido: ¿hasta dónde llegas?",
+  "tagline": "Salta los cactus, esquiva los pájaros: ¿hasta dónde llegará tu dino?",
+  "time": "2 min",
+  "lede": "El clásico de correr sin fin, en tu navegador. Un pequeño dino verde corre por un desierto soleado que nunca se acaba, y los únicos controles son saltar y agacharse. Los cactus cortan el camino: sáltalos. Los pterodáctilos vuelan a la altura de la cabeza: agáchate bajo los bajos y sigue corriendo bajo los altos. Empieza a trote suave y acelera cada 100 puntos, así que la carrera siempre termina con un tropiezo. La única pregunta es hasta dónde llegas antes.",
+  "controls": [
+    ["Space, flecha arriba o toca el juego", "Saltar los cactus"],
+    ["Flecha abajo o S, o mantén pulsado el botón DUCK", "Agacharse bajo los pterodáctilos bajos"],
+    ["Botón JUMP (abajo a la derecha)", "Saltar en el teléfono"],
+    ["Botón DUCK (abajo a la izquierda)", "Agacharse en el teléfono"],
+    ["Botón de pausa arriba", "Pausar la partida (también se pausa sola si cambias de pestaña)"]
+  ],
+  "sections": [
+    {
+      "h": "Cómo jugar al Juego del dinosaurio",
+      "p": [
+        "Pulsa el botón para empezar y el dino sale corriendo solo: nunca lo diriges, solo saltas y te agachas. Toca el juego, pulsa Space o el botón grande JUMP para saltar. Un salto supera un cactus o un grupo de cactus, pero cuanto más alto saltas, más tiempo pasas en el aire, así que salta tarde y bajo para un cactus suelto y antes para un grupo ancho.",
+        "Los pterodáctilos vuelan a dos alturas. Uno bajo pasa a la altura de la cabeza: mantén pulsada la flecha abajo o el botón DUCK y el dino se agacha hasta que pase el pájaro. Uno alto vuela por encima de la cabeza del dino, así que sigue corriendo por debajo. Tu puntuación es la distancia recorrida, un punto por metro, con una fanfarria cada 100 puntos."
+      ]
+    },
+    { "h": "Controles", "controls": true },
+    {
+      "h": "Puntos y velocidad",
+      "p": [
+        "Cada metro que corres es un punto, así que una puntuación de 250 son 250 metros. No hay monedas ni potenciadores: la única recompensa es la distancia y el único enemigo es la velocidad. El dino empieza a trote suave y acelera con tu puntuación: a los 100 puntos corre un 20 % más rápido que al principio, y a los 700 puntos va a toda velocidad, casi dos veces y media más rápido que al empezar.",
+        "La partida termina en el momento en que tocas un cactus o un pájaro. No hay segunda oportunidad ni escudo, pero tu mejor distancia se guarda en este navegador, así que cada carrera es una oportunidad de superarla."
+      ],
+      "table": {
+        "head": ["Puntuación", "Velocidad"],
+        "rows": [
+          ["0 puntos", "1,0×: trote suave"],
+          ["100 puntos", "Unos 1,2×"],
+          ["300 puntos", "Unos 1,6×"],
+          ["500 puntos", "Unos 2,1×"],
+          ["700 puntos o más", "2,5×: a toda velocidad"]
+        ]
+      }
+    },
+    {
+      "h": "Insignias del dino",
+      "table": {
+        "head": ["Insignia", "Puntos"],
+        "rows": [
+          ["🦕 Recién salido del huevo", "Menos de 100"],
+          ["🌵 Esquivacactus", "De 100 a 299"],
+          ["🏃 Corredor veloz", "De 300 a 599"],
+          ["💨 Rayo del desierto", "De 600 a 999"],
+          ["🏆 Campeón dino", "De 1000 a 1499"],
+          ["👑 Leyenda T-Rex", "1500 o más"]
+        ]
+      }
+    },
+    {
+      "h": "Del navegador al desierto",
+      "p": [
+        "El dinosaurio corredor nació como el juego sin conexión de Chrome: cuando el navegador de Google se quedaba sin internet, en la página de error aparecía un pequeño T-Rex pixelado, y al pulsar Space echaba a correr por un desierto en blanco y negro. Se añadió en 2014, y en 2018 Google dijo que se jugaba 270 millones de veces al mes, sobre todo por gente a la que se le acababa de caer internet.",
+        "La idea triunfó porque la regla cabe en una frase: salta los cactus, agáchate ante los pájaros. Sin tutorial, sin botones que aprender, sin vidas que contar: solo sincronización. Esta versión mantiene esa regla y le añade color: un desierto soleado, cactus verdes, pterodáctilos morados y un dino que se agacha, salta y tropieza con un poco más de personalidad que el original pixelado."
+      ]
+    },
+    {
+      "h": "Trucos para llegar más lejos",
+      "ol": [
+        "Salta tarde, no pronto. Si saltas desde demasiado lejos, caes encima del cactus: espera a que esté cerca y entonces toca.",
+        "A los pájaros bajos, agáchate; no saltes. Un pterodáctilo bajo vuela a la altura de la cabeza, y saltar contra él es la forma más común de terminar una carrera.",
+        "Pasa por debajo de los pájaros altos. Si un pájaro vuela bien por encima de la cabeza del dino, sigue corriendo: saltar bajo él solo te arriesga a caer sobre el siguiente cactus.",
+        "Ojo con el hueco después de un grupo. Los obstáculos vienen en grupos y el segundo cactus suele llegar más pegado que el primero: aterriza y vuelve a saltar enseguida.",
+        "En el teléfono, usa los dos pulgares. El izquierdo mantiene DUCK y el derecho toca JUMP: así, un pájaro bajo justo después de un cactus no te cuesta nada.",
+        "Mantén la calma cuando acelera. El juego va más rápido, pero los saltos siguen teniendo la misma altura: el ritmo que aprendiste a 1,0× sigue sirviendo a 2,0×, solo que llega antes."
+      ]
+    },
+    {
+      "h": "Más juegos arcade",
+      "p": [
+        "Si quieres otro clásico de los de «una partida más», aletea entre las tuberías en [[flying-bird]] o rebota por las plataformas hacia arriba en [[sky-jump]]. Si prefieres poner a prueba tu puntería en lugar de tus reflejos, revienta las burbujas en [[bubble-pop]]. Todos los juegos rápidos y adictivos están en [[cat:arcade|juegos arcade]]."
+      ]
+    },
+    {
+      "faq": [
+        ["¿Cómo salto?", "Pulsa Space, la flecha arriba o W en el teclado, toca la zona de juego o pulsa el botón verde grande JUMP en el teléfono. El dino salta siempre que esté en el suelo: no puedes hacer doble salto en el aire."],
+        ["¿Cómo me agacho bajo un pájaro?", "Mantén pulsada la flecha abajo o S en el teclado, o mantén pulsado el botón DUCK en el teléfono. El dino se queda agachado hasta que sueltas. Agacharse solo sirve contra los pterodáctilos bajos: los altos ya vuelan por encima de la cabeza del dino."],
+        ["¿Hay que saltar los pájaros altos?", "No. Un pterodáctilo alto vuela por encima de la cabeza del dino, así que sigue corriendo por debajo. Solo los pájaros bajos exigen agacharse, y solo los cactus exigen saltar."],
+        ["¿Cuánto acelera?", "El dino empieza a trote suave y acelera con tu puntuación: un 20 % más rápido a los 100 puntos, y hasta dos veces y media la velocidad inicial a partir de los 700 puntos. Los saltos tienen siempre la misma altura."],
+        ["¿Qué pasa cuando choco con un cactus?", "La carrera termina en el acto y tu distancia aparece en la tarjeta de resultados. Tu mejor puntuación se guarda en este navegador, así que puedes intentar superarla en la siguiente carrera."],
+        ["¿Se guarda mi mejor puntuación?", "Sí. Tu mejor puntuación se guarda en este navegador, en este dispositivo, y aparece arriba en la pantalla y en la tarjeta de inicio."]
+      ],
+      "h": "Preguntas frecuentes"
+    }
+  ],
+  "nameNote": "«Juego del dinosaurio»: así lo llaman y lo buscan en español (Genbeta, freeCodeCamp en español, prensa argentina: «el juego del dinosaurio de Google/Chrome»); «Dino Runner» y «chrome dino» van en aka."
+}

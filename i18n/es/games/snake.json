@@ -1,0 +1,76 @@
+{
+  "title": "Juego de la serpiente",
+  "aka": ["snake", "snake online", "juego de la viborita", "la viborita", "la culebrita", "snake nokia", "juego de la serpiente clásico", "serpiente que come"],
+  "seoTitle": "Juego de la serpiente – Snake clásico online gratis",
+  "description": "Juega gratis al Juego de la serpiente: una serpiente realista en el suelo del bosque. Come huevos, crece y bate tu récord con el dedo o las flechas.",
+  "tagline": "Come los huevos, crece y no te muerdas la cola.",
+  "time": "1–5 min",
+  "lede": "El clásico Snake con una serpiente realista en su hábitat natural: el suelo herboso de un bosque rodeado de piedras. Desliza el dedo o usa las flechas, cómete los huevos y mira cómo cada uno baja por el cuerpo de la serpiente. Tu mejor puntuación se guarda en tu dispositivo.",
+  "controls": [
+    ["Flechas o WASD", "Guiar la serpiente"],
+    ["Toca o desliza", "Guiar en un teléfono o una tableta"],
+    ["Space o P", "Pausar y seguir"],
+    ["Enter", "Empezar una partida nueva"]
+  ],
+  "sections": [
+    {
+      "h": "Cómo jugar al Juego de la serpiente",
+      "p": [
+        "Lleva la serpiente hasta el huevo. Cada huevo vale un punto y alarga la serpiente un segmento, y puedes ver cómo baja por su cuerpo después de tragárselo.",
+        "La serpiente nunca deja de moverse y va un poco más rápido con cada huevo. La partida termina cuando choca contra las piedras del borde o contra su propio cuerpo."
+      ]
+    },
+    {
+      "h": "Controles",
+      "controls": true
+    },
+    {
+      "h": "¿Clásico o Sin paredes?",
+      "dl": [
+        ["Clásico", "El tablero está rodeado de piedras. Si las tocas, se acaba la partida. Es la forma original de jugar."],
+        ["Sin paredes", "La hierba alta sustituye a las piedras. Si sales del tablero por un lado, vuelves a entrar por el otro, así que solo tu propia cola puede detenerte. Es un buen modo para practicar partidas largas."]
+      ],
+      "p": [
+        "Cada modo guarda su propio récord, así que puedes probar los dos sin perder ninguna marca."
+      ]
+    },
+    {
+      "h": "El huevo de oro",
+      "p": [
+        "Cada séptimo huevo trae un huevo de oro rodeado por un anillo. El anillo se vacía en unos cinco segundos. Llega a tiempo y te llevas 5 puntos extra. El huevo de oro no alarga la serpiente, así que vale la pena desviarse aunque el tablero esté lleno."
+      ]
+    },
+    {
+      "h": "Consejos para hacer más puntos",
+      "ul": [
+        "Planea tus giros unas casillas por delante. A máxima velocidad reaccionas tarde, así que prepara cada giro con antelación.",
+        "Cuando la serpiente sea larga, muévete en vueltas ordenadas a lo largo de los bordes. Así el centro queda libre para el siguiente huevo.",
+        "Antes de meterte en un hueco estrecho, asegúrate de que tiene salida.",
+        "Puedes pulsar dos direcciones seguidas muy rápido, por ejemplo arriba y luego derecha, para dar un giro en U cerrado. El juego recuerda las dos.",
+        "Si necesitas un descanso, pulsa Space. El juego también se pausa solo cuando cambias de pestaña."
+      ]
+    },
+    {
+      "h": "De dónde viene el juego de la serpiente",
+      "p": [
+        "La idea se remonta al juego arcade Blockade, de 1976. Snake se convirtió en un éxito mundial en 1997, cuando Nokia incluyó una versión en sus teléfonos móviles, y desde entonces es uno de los juegos rápidos favoritos."
+      ]
+    },
+    {
+      "h": "Más juegos para probar",
+      "p": [
+        "¿Te gustan los juegos de reflejos? Descubre lo rápido que eres de verdad en el [[reaction-time-test]], o prueba un reto más tranquilo con [[block-puzzle]]. Hay más juegos rápidos en [[cat:arcade|juegos arcade]] y [[cat:classic|juegos clásicos]]."
+      ]
+    },
+    {
+      "h": "Preguntas frecuentes",
+      "faq": [
+        ["¿Puedo jugar al Juego de la serpiente en el teléfono?", "Sí. Toca el tablero en la dirección a la que quieres ir, o desliza el dedo en cualquier parte del tablero para girar. Funciona en cualquier navegador móvil moderno."],
+        ["¿Por qué huevos y no manzanas?", "Las serpientes de verdad no comen fruta, pero muchas sí comen huevos. Esta versión está ambientada en el hábitat natural de una serpiente, así que usa la comida que una serpiente buscaría de verdad."],
+        ["¿Se guarda mi récord?", "Tu mejor puntuación se guarda en tu navegador, en este dispositivo, por separado para cada modo. Si borras los datos del navegador, se reinicia."],
+        ["¿Tengo que descargar algo?", "No. El Juego de la serpiente funciona en tu navegador, sin nada que instalar y sin crear ninguna cuenta."]
+      ]
+    }
+  ],
+  "nameNote": "«Juego de la serpiente»: así lo titulan en español Softonic («juego de la serpiente») y extensiones de Chrome Web Store; «snake», «la viborita» (Argentina) y «la culebrita» van en aka."
+}

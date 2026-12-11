@@ -1,0 +1,54 @@
+{
+  "title": "Piedra, papel o tijera",
+  "aka": ["piedra papel tijera", "piedra, papel y tijera", "piedra papel o tijeras", "cachipún", "yan ken po", "jankenpón", "chin chan pu", "piedra papel tijera online"],
+  "seoTitle": "Piedra, papel o tijera – Juega online contra la máquina",
+  "description": "Juega a Piedra, papel o tijera online contra una computadora que aprende tus patrones, o con un amigo en línea o en el mismo dispositivo. Gratis.",
+  "tagline": "¿Puedes ser más listo que una computadora que aprende?",
+  "time": "1–3 min",
+  "lede": "Piedra, papel o tijera contra una computadora capaz de aprender tus costumbres. Juega rondas sin fin o una partida al mejor de varias, o pásale el dispositivo a un amigo.",
+  "controls": [
+    ["R, P o S", "Jugar piedra (R, de rock), papel (P) o tijera (S, de scissors)"],
+    ["Haz clic o toca", "Elegir una jugada"]
+  ],
+  "sections": [
+    {
+      "h": "Reglas",
+      "p": [
+        "Cada jugador elige piedra, papel o tijera, y luego se muestran las dos manos. La piedra rompe la tijera, la tijera corta el papel y el papel envuelve la piedra. Si los dos sacan lo mismo, es empate.",
+        "Juega rondas sin fin, o elige al mejor de 3 o al mejor de 5 en las opciones. Contra la computadora se registran tu racha de victorias y tu mejor racha."
+      ]
+    },
+    { "h": "Controles", "controls": true },
+    {
+      "h": "Cómo elige la computadora",
+      "dl": [
+        ["Fácil", "Elige completamente al azar, así que cada jugada tiene las mismas probabilidades."],
+        ["Normal", "Tras unas cuantas rondas, detecta la jugada que más usas y a menudo saca la que la vence."],
+        ["Difícil", "Recuerda lo que sueles jugar después de tus últimas una o dos jugadas y saca la que te gana. Añade un poco de azar para no ser predecible tampoco."]
+      ],
+      "p": [
+        "Para ganarle en Difícil, evita los patrones. Repetir después de ganar, o cambiar siempre a la jugada que habría vencido a tu última, son las costumbres que aprende más rápido."
+      ]
+    },
+    {
+      "h": "Jugar con un amigo",
+      "p": [
+        "Para jugar en línea, toca el botón de jugar en línea y envíale el enlace a tu amigo. Cada uno elige una jugada, y ninguno puede ver la elección del otro hasta que los dos han elegido. Entonces se muestran las dos manos a la vez, y el marcador se lleva para los dos.",
+        "Para compartir un mismo dispositivo, elige 2 jugadores en las opciones. El jugador 1 toca una jugada, que queda oculta. Después elige el jugador 2, y se muestran las dos manos a la vez."
+      ]
+    },
+    {
+      "h": "De dónde viene",
+      "p": [
+        "En el este de Asia se juega desde hace siglos a juegos de manos como este. La versión que conoce casi todo el mundo se extendió desde Japón, donde se llama janken, durante el siglo XX. Hoy se usa en todas partes para zanjar decisiones rápidas."
+      ]
+    },
+    {
+      "h": "Más juegos para probar",
+      "p": [
+        "Si te gusta adivinar lo que hará la computadora, una partida de [[tic-tac-toe]] es el siguiente paso natural. Para una prueba pura de velocidad, mira lo rápido que reaccionas en el [[reaction-time-test]]. Tienes más juegos para dos en [[cat:two-player|juegos de 2 jugadores]]."
+      ]
+    }
+  ],
+  "nameNote": "«Piedra, papel o tijera»: título del artículo de Wikipedia en español y forma más buscada; variantes regionales como «cachipún» (Chile), «yan ken po» (Perú, Bolivia), «jankenpón» y «chin chan pu» van en aka."
+}

@@ -1,0 +1,103 @@
+{
+  "title": "2048",
+  "aka": ["jogo 2048", "2048 online", "2048 grátis", "jogo dos números", "jogo de juntar números", "quebra-cabeça 2048", "jogo 2048 de deslizar", "dois mil e quarenta e oito"],
+  "seoTitle": "2048 – Jogue o Quebra-Cabeça de Números Online Grátis",
+  "description": "Jogue 2048 online grátis: deslize as joias, junte números iguais e forje o diamante 2048. Tabuleiros 3×3, 4×4 e 5×5, desfazer e jogo salvo.",
+  "tagline": "Deslize, junte e forje a joia 2048.",
+  "time": "5–20 min",
+  "lede": "O quebra-cabeça de deslizar números, refeito com joias. Cada fusão transforma duas joias iguais numa mais rara, até você forjar o diamante arco-íris de 2048. Escolha um tabuleiro 3×3, 4×4 ou 5×5, guarde três desfazer na manga e volte para a sua partida quando quiser.",
+  "controls": [
+    ["Setas ou WASD", "Deslizar todas as joias naquela direção"],
+    ["Deslize o dedo", "Deslizar no celular ou tablet"],
+    ["Arraste com o mouse", "Deslizar no computador sem usar o teclado"],
+    ["U ou Ctrl+Z", "Desfazer a última jogada (três por partida)"],
+    ["N", "Começar uma partida nova"]
+  ],
+  "sections": [
+    {
+      "h": "Como jogar 2048",
+      "p": [
+        "Cada jogada desliza todas as joias do tabuleiro o máximo possível numa direção. Quando duas joias com o mesmo número se encontram, elas se fundem numa só, que vale a soma das duas: dois 8 viram um 16, e dois 16 viram um 32.",
+        "Depois de cada jogada aparece uma joia nova numa casa livre. Normalmente é um 2, e uma vez em cada dez é um 4. O tabuleiro vai enchendo aos poucos, então o jogo é abrir espaço mais rápido do que ele acaba. Quando não dá mais para deslizar nem juntar nada, é fim de jogo."
+      ]
+    },
+    { "h": "Controles", "controls": true },
+    {
+      "h": "A escada das joias",
+      "p": [
+        "Nesta versão cada número tem a sua pedra, então dá para ler o tabuleiro pela cor antes de ler os números. Quanto maior o número, mais forte o brilho."
+      ],
+      "table": {
+        "head": ["Número", "Joia"],
+        "rows": [
+          ["2", "Água-marinha clara"],
+          ["4", "Menta"],
+          ["8", "Topázio"],
+          ["16", "Âmbar"],
+          ["32", "Rubi"],
+          ["64", "Espinélio rosa"],
+          ["128", "Ouro"],
+          ["256", "Esmeralda"],
+          ["512", "Safira"],
+          ["1024", "Ametista"],
+          ["2048", "Diamante arco-íris"],
+          ["4096 ou mais", "Ônix com números dourados"]
+        ]
+      }
+    },
+    {
+      "h": "Três tamanhos de tabuleiro",
+      "dl": [
+        ["3×3 Pequeno", "Só nove casas, então cada jogada conta. O objetivo aqui é a safira de 512; chegar a 1024 já é uma conquista e tanto."],
+        ["4×4 Clássico", "O desafio original. Forje o diamante de 2048 e depois continue rumo ao 4096."],
+        ["5×5 Grande", "Vinte e cinco casas dão espaço para se recuperar dos erros. Um jeito tranquilo de chegar ao 2048 e um bom tabuleiro para aprender o método do canto."]
+      ]
+    },
+    {
+      "h": "A estratégia que funciona de verdade",
+      "p": [
+        "A maioria das partidas vencedoras segue o mesmo plano: deixe a sua maior joia num canto e nunca deixe ela sair de lá."
+      ],
+      "ol": [
+        "Escolha um canto, por exemplo o de baixo à esquerda, e deslize principalmente para baixo e para a esquerda, para a sua maior joia ficar ali.",
+        "Monte uma fileira em escada na linha de baixo: a maior no canto, a segunda maior do lado, e assim por diante. Aí as fusões vão rolando pela fileira como dominó.",
+        "Mantenha a linha de baixo cheia. Se tiver um buraco, um deslize para a direita pode tirar a joia do canto do lugar.",
+        "Use a terceira direção (direita, neste exemplo) quando precisar, e evite a quarta (para cima) a não ser que não haja outra jogada.",
+        "Junte as joias pequenas cedo. Um tabuleiro cheio de 2 e 4 espalhados enche rapidinho.",
+        "Pense uma jogada à frente: depois que você desliza, uma joia nova cai numa casa vazia qualquer, e pode parar justo onde você menos quer.",
+        "Guarde os seus três desfazer para emergências de verdade, como uma joia caindo no seu canto."
+      ]
+    },
+    {
+      "h": "Quantas jogadas e pontos custa um 2048",
+      "p": [
+        "As joias novas chegam como 2 e 4, valendo 2,2 em média, e cada jogada acrescenta exatamente uma. Juntar o valor de 2048 numa única joia exige, portanto, pelo menos umas 930 jogadas, e uma partida real leva mais, porque sempre tem outras joias no tabuleiro.",
+        "Cada fusão soma o número da joia nova à sua pontuação. Se uma joia de 2048 for montada só com 2, todas as fusões pelo caminho somam exatamente 20.480 pontos, e é por isso que uma pontuação perto de 20.000 normalmente quer dizer que o diamante está perto."
+      ]
+    },
+    {
+      "h": "De onde veio o 2048",
+      "p": [
+        "O 2048 original foi criado pelo desenvolvedor italiano Gabriele Cirulli e lançado de graça em março de 2014. Ele fez o jogo num fim de semana, e a ideia de deslizar e juntar veio do jogo de celular Threes!, passando por uma versão anterior chamada 1024.",
+        "Em poucas semanas milhões de pessoas estavam jogando, e o código aberto deu origem a incontáveis versões. Esta mantém as regras clássicas e acrescenta a sua própria arte de joias, três tamanhos de tabuleiro, desfazer e partidas salvas."
+      ]
+    },
+    {
+      "h": "Mais jogos para experimentar",
+      "p": [
+        "Curte juntar coisas? Jogue frutas num pote e faça crescer uma melancia em [[fruit-merge]], ou complete linhas e colunas em [[block-puzzle]]. Para um quebra-cabeça sem pressa nenhuma, organize bolinhas coloridas em [[ball-sort]]. Mais desafios para a cabeça estão em [[cat:puzzle|jogos de quebra-cabeça]]."
+      ]
+    },
+    {
+      "h": "Perguntas frequentes",
+      "faq": [
+        ["O jogo acaba no 2048?", "Não. Quando você forja o diamante de 2048, dá para continuar no mesmo tabuleiro e mirar no 4096 e além."],
+        ["Minha partida fica salva?", "Sim. A partida atual e o recorde ficam salvos neste aparelho para cada tamanho de tabuleiro, então você pode fechar a página e continuar depois."],
+        ["Como funciona o desfazer?", "Você tem três desfazer por partida. Cada um volta a sua última jogada, incluindo os pontos que ela fez. Não dá para desfazer duas vezes seguidas."],
+        ["Por que apareceu um 4 em vez de um 2?", "Uma em cada dez joias novas é um 4. É aleatório, então conte com isso."],
+        ["Dá para jogar sem teclado?", "Sim. Deslize o dedo no celular ou tablet, ou arraste pelo tabuleiro com o mouse."]
+      ]
+    }
+  ],
+  "nameNote": "2048: o jogo é conhecido no Brasil pelo mesmo nome (Wikipédia pt '2048 (jogo eletrônico)', Poki BR); variações de busca no aka."
+}

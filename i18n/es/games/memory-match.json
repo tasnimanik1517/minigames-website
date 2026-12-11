@@ -1,0 +1,90 @@
+{
+  "title": "Juego de memoria",
+  "aka": ["memorama", "memotest", "juego de parejas", "encontrar parejas", "memoria de cartas", "juego de memoria online", "memory", "parejas de cartas", "concentración"],
+  "seoTitle": "Juego de memoria – Memorama de parejas online gratis",
+  "description": "Juega gratis al Juego de memoria: gira dos cartas, encuentra las parejas y gana tres estrellas. Cuatro tamaños y cuatro temas, solo o para dos.",
+  "tagline": "Gira, recuerda, empareja. ¿Conseguirás tres estrellas?",
+  "time": "1–4 min",
+  "lede": "El clásico juego de parejas, con una cara amable. Da la vuelta a dos cartas cada vez y quédate con cada pareja que encuentres. Juega solo contra el reloj y tu número de movimientos, o por turnos con un amigo en la misma pantalla, con animales, dulces, criaturas marinas o imágenes del espacio en las cartas.",
+  "controls": [
+    ["Haz clic o toca una carta", "Darle la vuelta"],
+    ["Flechas", "Moverte entre las cartas"],
+    ["Enter o Space", "Dar la vuelta a la carta seleccionada"]
+  ],
+  "sections": [
+    {
+      "h": "Cómo jugar al Juego de memoria",
+      "p": [
+        "Todas las cartas empiezan boca abajo, y cada imagen aparece exactamente en dos de ellas. Da la vuelta a dos cartas cualesquiera. Si las imágenes coinciden, la pareja se queda boca arriba. Si no, las dos cartas vuelven a girarse, y tu trabajo es recordar qué había en cada sitio.",
+        "En una partida en solitario, cada par de cartas que giras cuenta como un movimiento, y el reloj empieza con tu primera carta. Encuentra todas las parejas en el menor número de movimientos posible."
+      ]
+    },
+    {
+      "h": "Controles",
+      "controls": true
+    },
+    {
+      "h": "Tamaños y estrellas",
+      "p": [
+        "Elige con cuántas cartas quieres jugar en las opciones bajo el tablero. Tus estrellas dependen de cuántos movimientos necesitaste en comparación con el número de parejas."
+      ],
+      "table": {
+        "head": ["Tamaño", "Cartas", "Parejas", "3 estrellas", "2 estrellas"],
+        "rows": [
+          ["Fácil", "12", "6", "9 movimientos o menos", "14 o menos"],
+          ["Normal", "16", "8", "12 o menos", "18 o menos"],
+          ["Difícil", "20", "10", "15 o menos", "22 o menos"],
+          ["Experto", "30", "15", "23 o menos", "33 o menos"]
+        ]
+      }
+    },
+    {
+      "h": "Dos jugadores en una pantalla",
+      "p": [
+        "Cambia a 2 jugadores y el dispositivo irá pasando de mano en mano. La etiqueta de arriba se ilumina para el jugador al que le toca. Si encuentras una pareja, sumas un punto y vuelves a jugar; si fallas, el turno pasa al otro jugador. Cuando se encuentra la última pareja, gana el jugador con más parejas, y si hay las mismas, es empate.",
+        "En las partidas a dos no solo cuenta tu propia memoria: cada carta que gira tu rival es información gratis para ti, así que fíjate en sus turnos tanto como en los tuyos."
+      ]
+    },
+    {
+      "h": "Temas de imágenes",
+      "dl": [
+        ["Animales", "Pandas, zorros, búhos, ranas, unicornios y más: el tema más fácil para los más pequeños, porque conocen el nombre de cada imagen."],
+        ["Dulces", "Donas, magdalenas, piruletas y pasteles. Varias imágenes comparten colores, lo que hace este tema un poco más complicado."],
+        ["Océano", "Peces, pulpos, cangrejos, tortugas y ballenas sobre cartas de un azul suave."],
+        ["Espacio", "Cohetes, planetas, cometas y astronautas sobre cartas oscuras, con algunas imágenes que se parecen a propósito."]
+      ]
+    },
+    {
+      "h": "Cómo recordar más cartas",
+      "ol": [
+        "Di mentalmente el nombre de la imagen cuando se gira una carta: «zorro, arriba a la izquierda». Las palabras se quedan mejor que las imágenes solas.",
+        "Da la vuelta a las cartas en un orden fijo, por ejemplo fila por fila, para saber siempre qué cartas ya viste.",
+        "Si tu primera carta muestra una imagen que ya viste antes, gira su pareja. Si es nueva, gira una carta que todavía no hayas visto: puede que tengas suerte y, si no, habrás aprendido una carta más.",
+        "Agrupa las cartas que conoces en pequeños bloques, como «la pareja de la esquina» o «los dos gatos de la fila del medio».",
+        "No malgastes movimientos en cartas que ya sabes que no coinciden."
+      ]
+    },
+    {
+      "h": "Por qué es más difícil de lo que parece",
+      "p": [
+        "Tu memoria de trabajo, la parte que lleva la cuenta de las cosas en este momento, solo retiene unos pocos elementos a la vez. Los investigadores llevan mucho tiempo debatiendo la cifra: el famoso artículo de George Miller de 1956 hablaba de unos siete, y estudios posteriores apuntan más bien a unos cuatro bloques en la mayoría de las personas. Un tablero de 30 cartas supera con creces esa cifra, y por eso los trucos de nombrar y agrupar de arriba marcan tanta diferencia.",
+        "El juego en sí es antiguo y tiene muchos nombres. En inglés se le suele llamar Concentration, que también fue el nombre de un concurso de la televisión estadounidense basado en él, y en Gran Bretaña se conoce como Pairs o Pelmanism. En español es el memorama, el memotest o, sencillamente, el juego de las parejas."
+      ]
+    },
+    {
+      "h": "Más juegos para probar",
+      "p": [
+        "Entrena otra habilidad con el [[reaction-time-test]] o juega contra un amigo al [[tic-tac-toe]]. Si quieres un juego relajado de descubrir cosas, prueba [[endless-craft]]. Hay más juegos para dos en [[cat:two-player|juegos de 2 jugadores]]."
+      ]
+    },
+    {
+      "h": "Preguntas frecuentes",
+      "faq": [
+        ["¿Se guardan mis mejores resultados?", "Sí. Tu mejor resultado en cada tamaño, primero por menos movimientos y luego por el tiempo más rápido, se guarda en este dispositivo."],
+        ["¿Es bueno para niños?", "Sí. El modo Fácil con el tema Animales es un comienzo suave, y no hay temporizadores que terminen la partida, así que a nadie se le acaba el tiempo."],
+        ["¿El tablero cambia en cada partida?", "Sí. Las imágenes se eligen al azar del tema y se barajan cada vez."]
+      ]
+    }
+  ],
+  "nameNote": "«Juego de memoria»: nombre neutro que entienden todos los países (Wikipedia en español: «Memoria (juego)»); los nombres locales memorama (México) y memotest (Argentina, p. ej. La Nación) van en seoTitle y aka."
+}

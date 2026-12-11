@@ -1,0 +1,80 @@
+{
+  "title": "Pájaro volador",
+  "aka": ["flappy bird", "flappy bird online", "flappy bird gratis", "juego del pajarito", "pajarito que vuela", "juego del pájaro y los tubos", "juego del pájaro que aletea", "pájaro saltarín"],
+  "seoTitle": "Pájaro volador – Juego del pajarito online gratis",
+  "description": "Juega gratis a Pájaro volador: toca para que un pajarito amarillo aletee entre las tuberías verdes. Cada tubería es un punto. ¿Hasta dónde volarás?",
+  "tagline": "Toca para aletear. Pasa entre las tuberías. ¿Hasta dónde volarás?",
+  "time": "1 min",
+  "lede": "El clásico de un solo toque, en tu navegador. Un pajarito amarillo, una fila de tuberías verdes y un solo botón: toca para aletear. Cada tubería que superas es un punto, cada toque de más es un choque, y las tuberías llegan cada vez más rápido cuanto más lejos vuelas. Se aprende en diez segundos y se tarda mucho más en dominarlo, y tu mejor vuelo se guarda, así que siempre hay una tubería más que superar.",
+  "controls": [
+    ["Toca, haz clic o pulsa Space", "Hacer que el pájaro aletee"],
+    ["Flecha arriba o W", "Aletear también"],
+    ["Botón de pausa arriba", "Pausar el vuelo (también se pausa solo si cambias de pestaña)"],
+    ["Botón para volver a volar", "Empezar un vuelo nuevo"]
+  ],
+  "sections": [
+    {
+      "h": "Cómo jugar a Pájaro volador",
+      "p": [
+        "Pulsa el botón para empezar y el pájaro ya está en el aire. Toca en cualquier parte, haz clic o pulsa Space para que bata las alas y suba un poco; entre aleteo y aleteo, la gravedad tira de él hacia abajo. Guía al pájaro por el hueco de cada tubería verde. Cada tubería que superas es un punto, y aparece en números grandes en la parte de arriba de la pantalla.",
+        "Si tocas una tubería o el suelo, se acaba el vuelo. Ves cuántas tuberías superaste, qué medalla te da eso y si batiste tu mejor vuelo, que se guarda en este dispositivo."
+      ]
+    },
+    { "controls": true, "h": "Controles" },
+    {
+      "h": "Cómo se aceleran las tuberías",
+      "p": [
+        "Las tuberías empiezan avanzando hacia el pájaro a unos 132 píxeles por segundo, con un hueco de 205 píxeles para pasar, y llega una tubería nueva cada 265 píxeles. Cada tubería que superas hace que las siguientes vayan un poco más rápido, hasta unos 200 píxeles por segundo, así que un vuelo que parecía tranquilo en la tubería cinco se vuelve vertiginoso en la treinta.",
+        "El hueco entre las tuberías nunca se estrecha: el reto es la velocidad, no pasar más apretado. El pájaro cae a un máximo de 700 píxeles por segundo, así que al final de un vuelo un solo toque fallado lo hace caer más de lo que esperas."
+      ]
+    },
+    {
+      "h": "Medallas de vuelo",
+      "table": {
+        "head": ["Medalla", "Tuberías superadas"],
+        "rows": [
+          ["🥚 Huevo", "Menos de 10"],
+          ["🥉 Aleteador de bronce", "De 10 a 19"],
+          ["🥈 Aleteador de plata", "De 20 a 29"],
+          ["🥇 Aleteador de oro", "De 30 a 39"],
+          ["💎 Aleteador de platino", "40 o más"]
+        ]
+      }
+    },
+    {
+      "h": "El pájaro que revolucionó internet",
+      "p": [
+        "Flappy Bird lo creó Dong Nguyen, un desarrollador vietnamita que trabajaba con el nombre de .GEARS. Lo publicó en mayo de 2013 y durante meses casi nadie se fijó en él. Luego, a principios de 2014, se disparó a lo más alto de las listas de juegos gratis: se dijo que se había descargado más de 50 millones de veces y que, en su mejor momento, ganaba unos 50 000 dólares al día con la publicidad.",
+        "En febrero de 2014, en pleno auge, Nguyen retiró el juego y dijo que su éxito se le había ido de las manos. La retirada solo lo hizo más famoso: se pusieron a la venta en internet teléfonos que aún lo tenían instalado, y una oleada de clones llenó las tiendas. La versión de aquí es la misma idea, gratis en tu navegador: un toque, un pájaro y unas tuberías que no perdonan."
+      ]
+    },
+    {
+      "h": "Trucos para volar más lejos",
+      "ol": [
+        "Aletea con un ritmo constante en lugar de tocar como loco. Toques cortos y regulares mantienen al pájaro cerca del centro del hueco.",
+        "Apunta al centro de cada hueco, no a la parte de arriba. El pájaro cae rápido entre toques, así que si vuelas alto no te queda margen para caer.",
+        "Mira la siguiente tubería, no al pájaro. Tu dedo ya se sabe el ritmo; tus ojos tienen que ir una tubería por delante.",
+        "No aletees dos veces seguidas a menos que el pájaro esté cayendo. Un doble aleteo lo estrella contra la tubería de arriba más veces de las que lo salva.",
+        "En el teléfono, sujétalo con las dos manos y toca con un pulgar. Con una sola mano la pantalla se tambalea en el peor momento."
+      ]
+    },
+    {
+      "h": "Más juegos arcade",
+      "p": [
+        "Para otra prueba de reflejos rápidos, mira lo rápido que tocas cuando llega la señal en el [[reaction-time-test]]. Si prefieres dirigir en lugar de aletear, come huevos y crece en [[snake]], el clásico de siempre. Todos los juegos rápidos, con sabor a feria, están en [[cat:arcade|juegos arcade]]."
+      ]
+    },
+    {
+      "faq": [
+        ["¿Cómo hago volar al pájaro?", "Toca en cualquier parte del juego, haz clic o pulsa Space, la flecha arriba o W. Cada toque le hace batir las alas una vez y lo eleva un poco; entre toques, la gravedad tira de él hacia abajo."],
+        ["¿Cuánto se aceleran las tuberías?", "Empiezan a unos 132 píxeles por segundo y aceleran 2 píxeles por segundo por cada tubería que superas, hasta unos 200 píxeles por segundo. El hueco mantiene siempre el mismo tamaño."],
+        ["¿Qué puntuación da medalla?", "10 tuberías dan el bronce, 20 la plata, 30 el oro, y 40 o más el platino. Con menos de 10 tuberías te llevas la medalla del huevo."],
+        ["¿Se guarda mi mejor puntuación?", "Sí. Tu mejor vuelo se guarda en este navegador, en este dispositivo, y aparece arriba en la pantalla y en la tarjeta de inicio."],
+        ["¿Puedo pausar el juego?", "Sí. Usa el botón de pausa de arriba; además, el juego se pausa solo si cambias a otra pestaña o aplicación, así que el pájaro nunca se estrella mientras no miras."],
+        ["¿Es este el Flappy Bird oficial?", "No. Pájaro volador es un juego propio, creado para este sitio e inspirado en un género clásico. No está afiliado a sus propietarios ni cuenta con su respaldo. Flappy Bird es una marca registrada de su propietario."]
+      ],
+      "h": "Preguntas frecuentes"
+    }
+  ],
+  "nameNote": "«Pájaro volador»: nombre descriptivo sin marca; en español estos juegos se buscan como «Flappy Bird» o «el juego del pajarito», que van en aka."
+}

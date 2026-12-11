@@ -1,0 +1,84 @@
+{
+  "title": "Ludo",
+  "aka": ["ludo online", "juego de ludo", "parchís", "parchís online", "parqués", "ludo king", "ludo con amigos", "ludo contra la computadora", "ludo gratis"],
+  "seoTitle": "Ludo online gratis – Contra la computadora o con amigos",
+  "description": "Juega gratis a Ludo online: tira el dado, lleva tus cuatro fichas a casa y come las de tus rivales. Contra la computadora o de 2 a 4 en un dispositivo.",
+  "tagline": "Saca un seis, da la vuelta al tablero y lleva tus cuatro fichas a casa.",
+  "time": "10–20 min",
+  "lede": "El juego de mesa familiar con el que todos crecimos, gratis en tu navegador. Tira el dado, saca tus fichas con un seis, hazlas correr por el tablero y lleva las cuatro a la meta antes que nadie. Cae sobre un rival y mándalo de vuelta a su casa, o refúgiate en una estrella donde nadie puede tocarte. Juega contra la computadora, contra uno o tres rivales, o pásate el teléfono entre dos, tres o cuatro amigos en un mismo dispositivo.",
+  "controls": [
+    ["Toca el dado o pulsa Space", "Tirar el dado"],
+    ["Toca una ficha que brille", "Mover esa ficha"],
+    ["Teclas 1 a 4", "Elegir una ficha con el teclado"],
+    ["P o Esc", "Pausar la partida"]
+  ],
+  "sections": [
+    {
+      "h": "Cómo jugar a Ludo",
+      "p": [
+        "Cada jugador tiene cuatro fichas esperando en su casa de color, en una esquina del tablero. En tu turno tiras el dado. Necesitas un 6 para sacar una ficha a tu casilla de salida de color; a partir de ahí, cada tirada hace avanzar una ficha ese número de casillas, en el sentido de las agujas del reloj alrededor del tablero.",
+        "Cuando una ficha ha dado la vuelta completa, entra en el pasillo de su color que lleva al centro del tablero. Gana el primer jugador que consigue meter sus cuatro fichas en el triángulo de meta del centro."
+      ]
+    },
+    {
+      "h": "Controles",
+      "controls": true
+    },
+    {
+      "h": "Las reglas de este juego",
+      "ul": [
+        "Un 6 saca una ficha de casa, y un 6 siempre te da otra tirada.",
+        "Si sacas tres 6 seguidos, tu turno termina en el acto.",
+        "Cae exactamente sobre una ficha rival para comértela: vuelve a su casa y tú ganas una tirada extra.",
+        "Las casillas de salida de color y las estrellas grises son casillas seguras. Ahí no se puede comer a nadie.",
+        "Necesitas el número exacto para llegar a la meta. Si una tirada llevaría una ficha más allá del centro, esa ficha no se puede mover.",
+        "Llevar una ficha a la meta también te da una tirada extra.",
+        "Si no tienes ningún movimiento válido, el turno pasa al siguiente jugador."
+      ]
+    },
+    {
+      "h": "Modos de juego",
+      "dl": [
+        ["Tú contra la computadora", "Juegas con el rojo contra un jugador de la computadora con el amarillo, sentado enfrente. La computadora juega con cabeza: come cuando puede y mantiene sus fichas a salvo."],
+        ["Tú contra 3 computadoras", "Una partida completa a cuatro colores contra tres jugadores de la computadora. Más fichas en el tablero significa más capturas y más caos."],
+        ["2, 3 o 4 jugadores", "Todos juegan en el mismo teléfono, tableta o computadora y tiran por turnos. El color del punto junto al mensaje indica a quién le toca."]
+      ]
+    },
+    {
+      "h": "Consejos para ganar al Ludo",
+      "ol": [
+        "Saca fichas pronto. Con más fichas en el tablero, tienes más opciones en cada tirada.",
+        "No te pares justo delante de un rival. Una ficha que está de una a seis casillas por delante de un rival puede ser comida en su siguiente tirada.",
+        "Usa las casillas seguras. Las estrellas y las casillas de salida son lugares perfectos para esperar.",
+        "Reparte el riesgo. Si llevas una sola ficha hasta el final, las demás se quedan atascadas en casa cuando sacas un 6.",
+        "Come siempre que puedas, sobre todo una ficha que casi ha dado la vuelta entera. Es la que más le cuesta a tu rival.",
+        "Cerca de la meta, piensa en las cuentas exactas. Deja una ficha a pocas casillas del centro para que las tiradas bajas sigan siendo útiles."
+      ]
+    },
+    {
+      "h": "De dónde viene el Ludo",
+      "p": [
+        "El Ludo viene del pachisi, un juego de carreras que se juega en la India desde hace muchos siglos, famoso por jugarse en tableros gigantes en patios reales con personas como fichas. Una versión simplificada con un dado y un tablero cuadrado se patentó en Inglaterra en 1896 con el nombre de Ludo, del latín «yo juego».",
+        "Hoy es uno de los juegos de mesa más jugados del mundo, sobre todo en el sur de Asia, donde es uno de los favoritos de familias y amigos y mucha gente lo conoce como Ludu."
+      ]
+    },
+    {
+      "h": "Más juegos para probar",
+      "p": [
+        "Si quieres otro juego de mesa para jugar con un amigo en una sola pantalla, prueba [[four-in-a-row]] o [[tic-tac-toe]]. Hay más juegos para dos personas en [[cat:two-player|juegos de 2 jugadores]] y más clásicos en [[cat:board|juegos de mesa]]."
+      ]
+    },
+    {
+      "h": "Preguntas frecuentes",
+      "faq": [
+        ["¿Puedo jugar al Ludo con amigos?", "Sí. Elige 2, 3 o 4 jugadores y se juega por turnos en el mismo dispositivo. Cada jugador toca el dado en su turno y luego la ficha que quiere mover."],
+        ["¿Puedo jugar al Ludo contra la computadora?", "Sí. Elige jugar contra uno o tres jugadores de la computadora. La computadora se come tus fichas cuando puede, así que ten cuidado."],
+        ["¿Necesito un 6 para empezar?", "Sí. Una ficha solo puede salir de casa con un 6, y cada 6 te da otra tirada."],
+        ["¿Qué casillas son seguras?", "Las casillas de salida de color y las marcadas con una estrella gris. Una ficha en una casilla segura no se puede comer."],
+        ["¿El Ludo es gratis aquí?", "Sí. El Ludo es gratis en tu navegador, en cualquier teléfono, tableta o computadora, sin nada que descargar y sin crear ninguna cuenta."],
+        ["¿Es este el juego oficial Ludo King?", "No. Es nuestra propia versión del juego de mesa tradicional, creada para este sitio. No tiene relación con ninguna app de Ludo."]
+      ]
+    }
+  ],
+  "nameNote": "«Ludo»: es el nombre del juego en buena parte de Latinoamérica y en las tiendas de apps en español; en España su pariente es el parchís y en Colombia el parqués, ambos en aka. La marca Ludo King solo en aka."
+}

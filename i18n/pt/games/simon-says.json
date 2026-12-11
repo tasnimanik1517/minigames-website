@@ -1,0 +1,80 @@
+{
+  "title": "Sequência de Cores",
+  "aka": ["jogo genius", "genius online", "jogo estilo genius", "simon says", "jogo de memória de cores", "memória das cores", "repita a sequência", "jogo de sequência de cores"],
+  "seoTitle": "Sequência de Cores – Jogo de Memória Online Grátis",
+  "description": "Sequência de Cores online grátis: veja quatro botões coloridos acenderem e repita a sequência. Cada rodada ganha um passo — até onde você aguenta?",
+  "tagline": "Veja a sequência. Repita. Não erre.",
+  "time": "2 min",
+  "lede": "O clássico de mesa de 1978, direto no navegador. Quatro grandes botões coloridos acendem numa sequência, cada um com a sua nota, e a sua missão é repetir tudo direitinho. A rodada um é uma luz só. Cada rodada acrescenta mais um passo, e a sequência toca um pouco mais rápido conforme cresce. Um botão errado e a sequência se perde — quantas rodadas você consegue repetir antes que ela escape?",
+  "controls": [
+    ["Toque ou clique num botão", "Acendê-lo e tocar a nota dele"],
+    ["Teclas 1 a 4, ou as setas", "Verde, vermelho, amarelo e azul, nessa ordem"],
+    ["Botão de pausa, no alto", "Pausar o jogo (ele também pausa sozinho se você trocar de aba)"],
+    ["Botão de jogar de novo", "Começar uma sequência nova desde a rodada um"]
+  ],
+  "sections": [
+    {
+      "h": "Como jogar Sequência de Cores",
+      "p": [
+        "Toque em Começar e os botões entram em ação. Verde, vermelho, amarelo e azul acendem um de cada vez, cada um com a sua nota, numa sequência que você precisa decorar. Quando a sequência termina, o aviso muda para a sua vez: toque nos botões exatamente na mesma ordem.",
+        "Acertou, e um passo novo entra no fim da sequência, então a rodada dois tem duas luzes, a rodada três tem três, e assim por diante. Tocou no botão errado, o jogo acaba ali mesmo, com o número de rodadas que você repetiu e uma medalha para a sua memória. O seu recorde fica salvo neste aparelho."
+      ]
+    },
+    { "controls": true, "h": "Controles" },
+    {
+      "h": "Como a sequência cresce",
+      "p": [
+        "A primeira sequência é uma luz só, então todo mundo começa acertando. Cada rodada acrescenta exatamente um passo no fim, o que quer dizer que a sequência nunca é surpresa: você já repetiu tudo, menos a luz mais nova.",
+        "A sequência também toca um pouco mais rápido conforme cresce. As primeiras luzes ficam acesas por pouco mais de meio segundo; nas rodadas mais avançadas cada luz chega perto de um terço de segundo. O intervalo entre as luzes continua o mesmo, então o ritmo fica estável mesmo quando as notas vêm mais depressa."
+      ]
+    },
+    {
+      "h": "Medalhas da memória",
+      "table": {
+        "head": ["Medalha", "Rodadas repetidas"],
+        "rows": [
+          ["🌱 Primeiro Passo", "Menos de 3"],
+          ["👀 Olho na Sequência", "3 a 5"],
+          ["🧠 Guardião da Memória", "6 a 8"],
+          ["🎵 Ouvido Afiado", "9 a 11"],
+          ["⚡ Estrela da Sequência", "12 a 15"],
+          ["👑 Campeão da Memória", "16 ou mais"]
+        ]
+      }
+    },
+    {
+      "h": "O brinquedo que começou tudo",
+      "p": [
+        "Simon foi lançado em 1978 pela Milton Bradley, criado por Ralph Baer — o engenheiro por trás do primeiro console de videogame doméstico — e Howard J. Morrison. O brinquedo de mesa tinha quatro botões grandes e coloridos, verde, vermelho, amarelo e azul, cada um tocando uma nota diferente, e pedia que os jogadores repetissem a sequência que ele tocava. Foi um sucesso imediato: a primeira leva esgotou, e o brinquedo continua sendo fabricado, de uma forma ou de outra, até hoje.",
+        "As quatro notas daqui são as mesmas do original: o verde toca a nota mais aguda e o azul a mais grave. Psicólogos descobriram depois que o jogo é um ótimo teste de memória de curto prazo — a maioria das pessoas guarda uns sete passos com tranquilidade, que é justamente onde a sequência começa a ficar difícil. Chegar a dez rodadas quer dizer que você lembra mais do que a maioria das pessoas consegue repetir depois de ouvir uma vez só."
+      ]
+    },
+    {
+      "h": "Dicas para lembrar sequências maiores",
+      "ol": [
+        "Fale as cores em voz alta enquanto acendem, ou de cabeça: verde, vermelho, amarelo. Ouvir a sequência como palavras dá à sua memória um segundo jeito de guardá-la.",
+        "Olhe para o centro do tabuleiro, não para o botão que está acendendo. Do meio você vê os quatro botões ao mesmo tempo e não perde o fio correndo atrás da luz.",
+        "Divida a sequência em blocos de três ou quatro, do jeito que você decora um número de telefone. Uma sequência de doze passos são só três grupinhos.",
+        "Não tenha pressa na sua vez. Os botões esperam por você, então respire, repasse a sequência de cabeça e só então toque.",
+        "No celular, segure o aparelho firme e toque com o indicador. Botões grandes perdoam, mas um polegar esticado pelo tabuleiro não."
+      ]
+    },
+    {
+      "h": "Mais jogos de memória",
+      "p": [
+        "Para outro teste de memória, vire as cartas em [[memory-match]] e encontre todos os pares. Se prefere testar os reflexos em vez da memória, veja o quanto você é rápido no [[reaction-time-test]]. Todos os velhos favoritos estão em [[cat:classic|jogos clássicos]]."
+      ]
+    },
+    {
+      "h": "Perguntas frequentes",
+      "faq": [
+        ["Qual é o tamanho da primeira sequência?", "Uma luz. A rodada um é um botão só, a rodada dois acrescenta uma segunda luz, e cada rodada depois disso acrescenta exatamente mais um passo no fim da sequência que você já conhece."],
+        ["A sequência fica mais rápida?", "Sim, um pouco. No começo cada luz fica acesa por pouco mais de meio segundo, e nas rodadas mais avançadas chega perto de um terço de segundo. O intervalo entre as luzes continua o mesmo, então o ritmo fica estável."],
+        ["O que acontece se eu tocar no botão errado?", "O jogo acaba na hora. Você fica com as rodadas que já repetiu, e o cartão de resultado mostra a sua medalha e o seu recorde até agora."],
+        ["Dá para jogar com o teclado?", "Sim. As teclas 1 a 4 acendem verde, vermelho, amarelo e azul, nessa ordem, e as setas fazem o mesmo: para cima é verde, para a direita é vermelho, para baixo é amarelo e para a esquerda é azul."],
+        ["Meu recorde fica salvo?", "Sim. O seu maior número de rodadas fica salvo neste navegador, neste aparelho, e aparece no alto da tela e no cartão inicial."]
+      ]
+    }
+  ],
+  "nameNote": "Sequência de Cores: no Brasil o brinquedo Simon é conhecido como Genius (marca da Estrela), então 'genius'/'jogo estilo genius' ficam só no aka; o título descreve o jogo, como em portais brasileiros (valorfinal.com.br 'sequência de cores', itch.io 'memória das cores')."
+}

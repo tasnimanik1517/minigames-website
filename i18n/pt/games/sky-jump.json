@@ -1,0 +1,92 @@
+{
+  "title": "Pulo nas Nuvens",
+  "aka": ["doodle jump", "jogo de pular", "jogo de pular plataformas", "jogo de subir pulando", "pula pula", "jogo de pular infinito", "jogo de pulo online", "pular nas nuvens"],
+  "seoTitle": "Pulo nas Nuvens – Jogo de Pular Plataformas Grátis",
+  "description": "Jogue Pulo nas Nuvens grátis: o bonequinho pula sozinho, você só guia. Suba pelas plataformas, pegue as molas e veja até onde consegue chegar.",
+  "tagline": "Pule mais alto. Guie o saltador. Não olhe para baixo.",
+  "time": "1 min",
+  "lede": "O clássico de bolso, direto no navegador. O seu saltador verdinho pula sozinho, subindo por um céu azul cheio de nuvens — e tudo o que você precisa fazer é guiar. As plataformas verdes são seguras, as azuis deslizam de lado, as marrons desmancham debaixo dos seus pés e uma mola te joga duas vezes mais alto. Começa tranquilo, com plataformas largas e pertinho umas das outras, e quanto mais você sobe, mais elas se afastam. Errou uma aterrissagem, a gravidade venceu.",
+  "controls": [
+    ["Setas para a esquerda / direita ou A / D", "Guiar o saltador no ar"],
+    ["Arraste o dedo ou o mouse", "O saltador vai na direção do seu dedo"],
+    ["Botão de pausa, no alto", "Pausar a subida (ela também pausa sozinha se você trocar de aba)"],
+    ["Botão de pular de novo", "Começar uma subida nova"]
+  ],
+  "sections": [
+    {
+      "h": "Como jogar Pulo nas Nuvens",
+      "p": [
+        "Toque em Começar e o saltador começa a quicar na plataforma mais baixa. Ele pula sozinho — você nunca aperta nada para pular. Guie para a esquerda e para a direita com as setas (ou A e D), ou arraste o dedo ou o mouse pela tela, e o saltador vai na direção do seu dedo. Quando ele cai numa plataforma, quica de volta para cima, então o seu trabalho é estar em cima da próxima plataforma quando ele descer.",
+        "A câmera acompanha você para cima e a altura vira pontos: um ponto a cada dez pixels que você sobe. Se errar uma plataforma e cair abaixo do pé da tela, a subida acaba. O seu recorde fica salvo neste aparelho, então sempre tem mais um metrinho para bater."
+      ]
+    },
+    { "controls": true, "h": "Controles" },
+    {
+      "h": "Plataformas, molas e cores",
+      "p": [
+        "Toda plataforma é de um de três tipos. As verdes são firmes e seguras — são nelas que você pode confiar. As azuis deslizam de um lado para o outro, então você precisa acertar o tempo e mirar onde a plataforma vai estar, não onde ela está. As marrons são rachadas: desmancham no instante em que você encosta e você cai direto, então só use uma quando não tiver mais onde pousar.",
+        "Algumas plataformas verdes têm uma mola. Pouse na mola e você sobe mais ou menos o dobro de um pulo normal, e é assim que se atravessa os buracos grandes que aparecem lá no alto do céu. As molas só aparecem depois que você já subiu um pouco, e vale a pena desviar o caminho para pegar uma."
+      ],
+      "table": {
+        "head": ["Plataforma", "O que faz"],
+        "rows": [
+          ["🟢 Verde", "Firme e segura — pulo normal"],
+          ["🔵 Azul", "Desliza de lado — acerte o tempo da aterrissagem"],
+          ["🟤 Marrom", "Desmancha quando você pousa — você cai direto"],
+          ["🌀 Mola", "Te lança mais ou menos duas vezes mais alto"]
+        ]
+      }
+    },
+    {
+      "h": "Níveis de escalador",
+      "table": {
+        "head": ["Nível", "Pontos"],
+        "rows": [
+          ["🌱 Primeiro Pulinho", "Menos de 100"],
+          ["🐸 Saltador Mirim", "100 a 299"],
+          ["☁️ Escalador de Nuvens", "300 a 599"],
+          ["🚀 Foguete do Céu", "600 a 999"],
+          ["💎 Voo Alto", "1.000 a 1.499"],
+          ["👑 Campeão do Céu", "1.500 ou mais"]
+        ]
+      }
+    },
+    {
+      "h": "De um rabisco no celular a um fenômeno",
+      "p": [
+        "Doodle Jump foi lançado em 2009 pelo estúdio croata Lima Sky, fundado pelos irmãos Igor e Marko Pušenjak. Foi um dos primeiros jogos que pareciam feitos para o celular: o personagem pula sozinho e você guia inclinando o aparelho, então dava para jogar com uma mão só, dentro do ônibus, sem botão nenhum.",
+        "Virou um dos jogos de celular mais vendidos da época, com centenas de milhões de downloads, e a ideia simples — subir o mais alto possível, um pulo de cada vez — foi copiada em incontáveis jogos de pular desde então. Esta versão mantém a mesma ideia: nada de botão para pular, só guiar, molas e um céu que fica cada vez mais longe."
+      ]
+    },
+    {
+      "h": "Dicas para subir mais alto",
+      "ol": [
+        "Guie cedo. O saltador está sempre subindo ou descendo, então decida onde está a próxima plataforma enquanto ainda está subindo, não na descida.",
+        "Use a volta pelas bordas. O saltador reaparece do outro lado da tela, então uma plataforma logo depois da borda esquerda dá para alcançar saindo pela direita.",
+        "Pouse no meio das plataformas azuis. Uma plataforma que desliza continua se movendo depois que você pousa, então pousar perto da ponta pode te jogar para fora dela.",
+        "Pegue a mola mesmo fora do caminho. Um pulo de mola cobre mais ou menos o dobro da altura de um pulo normal e te dá tempo para achar a próxima plataforma.",
+        "Repare nas marcas de altura tracejadas. Elas aparecem a cada 500 pontos de subida e mostram até onde você chegou — e o quanto as plataformas já se afastaram."
+      ]
+    },
+    {
+      "h": "Mais jogos de fliperama",
+      "p": [
+        "Para outro clássico de só mais uma partida, toque para bater as asas entre os canos em [[flying-bird]]. Se prefere destruir em vez de subir, derrube a parede em [[brick-breaker]]. Todos os jogos rápidos de só mais uma partida estão em [[cat:arcade|jogos de fliperama]]."
+      ]
+    },
+    {
+      "h": "Perguntas frequentes",
+      "faq": [
+        ["Como eu movo o saltador?", "Use as setas para a esquerda e para a direita (ou A e D), ou arraste o dedo ou o mouse pela tela. O saltador vai na direção do seu dedo e atravessa as laterais da tela, saindo de um lado e voltando pelo outro."],
+        ["Preciso apertar alguma coisa para pular?", "Não. O saltador quica sozinho toda vez que pousa numa plataforma. O seu único trabalho é guiá-lo até a próxima."],
+        ["O que significam as cores das plataformas?", "As verdes são firmes e seguras. As azuis deslizam de um lado para o outro. As marrons desmancham no instante em que você pousa, então você cai direto — use só como último recurso."],
+        ["O que a mola faz?", "Uma mola em cima da plataforma te lança muito mais alto que um pulo normal — mais ou menos o dobro. Pouse numa quando as plataformas de cima estiverem longe."],
+        ["O que acontece se eu errar uma plataforma?", "Você cai. Se cair abaixo do pé da tela, a subida acaba e você vê a sua altura, os seus pontos e o seu nível de escalador."],
+        ["Como os pontos são calculados?", "Um ponto a cada dez pixels de subida, então 100 pontos são uns mil pixels para cima. O seu recorde fica salvo neste navegador, neste aparelho."],
+        ["Dá para pausar o jogo?", "Sim. Use o botão de pausa no alto, e a subida também pausa sozinha se você trocar de aba ou de aplicativo, então você nunca cai enquanto não está olhando."],
+        ["Este é o Doodle Jump oficial?", "Não. Pulo nas Nuvens é um jogo nosso, feito para este site e inspirado num gênero clássico. Ele não tem ligação com a Lima Sky nem é endossado por ela. Doodle Jump é uma marca registrada do seu dono."]
+      ]
+    }
+  ],
+  "nameNote": "Pulo nas Nuvens: não há nome local para o gênero; portais brasileiros (Poki BR, CrazyGames BR) usam o nome em inglês ou descrevem como 'jogo de pular plataformas', que vai no aka com 'doodle jump'."
+}
