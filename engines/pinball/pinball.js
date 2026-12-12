@@ -150,7 +150,7 @@
     overlay.append(h('div', { class: 'mg-card pb-card', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Game over' },
       h('div', { class: 'pb-badge', 'aria-hidden': 'true', text: r[1] }),
       h('div', null, h('small', { class: 'mg-label', text: 'Your pinball rank' }), h('h2', { class: 'mg-title', text: r[2] })),
-      h('div', { class: 'pb-score' }, h('span', { class: 'mg-big', text: score }), h('span', { text: bumpersHit + ' bumper hits · ' + drains + (drains === 1 ? ' ball' : ' balls') + ' drained' })),
+      h('div', { class: 'pb-score' }, h('span', { class: 'mg-big', text: score }), h('span', { text: drains === 1 ? bumpersHit + ' bumper hits · 1 ball drained' : bumpersHit + ' bumper hits · ' + drains + ' balls drained' })),
       isBest && prev ? h('span', { class: 'mg-badge', text: 'New best!' }) : null,
       h('p', { class: 'mg-sub', text: (prev && !isBest ? 'Your best is ' + prev + '. ' : '') + 'Light all three bumpers in one ball for a ' + JACKPOT + '-point jackpot, and pass through both rollover lanes for a bonus.' }),
       h('div', { class: 'mg-row' }, again)));

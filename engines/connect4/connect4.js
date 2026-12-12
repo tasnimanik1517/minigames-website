@@ -302,7 +302,7 @@
       el.classList.toggle('is-win', !!(winLine && winLine.indexOf(i) >= 0));
       el.classList.remove('is-preview'); // a dropped disc must never keep the ghost preview
       el.setAttribute('aria-label', 'Row ' + (((i / COLS) | 0) + 1) + ', column ' + (i % COLS + 1) + ': ' +
-        (v === RED ? 'red' : v === YEL ? 'yellow' : 'empty'));
+        (v === RED ? 'Red disc' : v === YEL ? 'Yellow disc' : 'Empty'));
     }
     if (hoverCol >= 0 && !myTurnLocked()) {
       var pr = lowestEmpty(board, hoverCol);

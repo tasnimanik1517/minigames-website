@@ -341,7 +341,7 @@
       el.classList.toggle('is-fading-next', fading[i] === 'next');
       el.classList.toggle('is-win', !!(winLine && winLine.indexOf(i) >= 0));
       el.setAttribute('aria-label', 'Row ' + (((i / N) | 0) + 1) + ', column ' + (i % N + 1) + ': ' +
-        (v === 1 ? 'X' : v === 2 ? 'O' : 'empty') + (fading[i] ? ', vanishes soon' : ''));
+        (v === 1 ? 'X' : v === 2 ? 'O' : 'Empty') + (fading[i] ? ', vanishes soon' : ''));
       el.setAttribute('aria-disabled', String(!!(v || locked)));
     }
     rootEl.setAttribute('data-turn', turn === 1 ? 'x' : 'o');

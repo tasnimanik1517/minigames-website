@@ -157,7 +157,7 @@
     if (streak >= 2) text = 'Combo ×' + streak + ' · ' + text;
     say(text, k >= 3 || streak >= 4 ? 'is-gold' : '');
     burst(cleared);
-    live.textContent = (k === 1 ? '1 line' : k + ' lines') + ' cleared. Score ' + score;
+    live.textContent = k === 1 ? '1 line cleared. Score ' + score : k + ' lines cleared. Score ' + score;
   }
   function say(text, extra) {
     banner.className = 'bp-banner ' + (extra || '');

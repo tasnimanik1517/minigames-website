@@ -215,7 +215,8 @@ function compileIngame(dict) {
   }
   return { s, p };
 }
-/* The translator also catches text drawn on a game's canvas (fillText, strokeText, measureText), and
+/* For right-to-left languages each translated text gets dir="auto" on its element, so its full stop and
+ * question mark land on the correct side. The translator also catches text drawn on a game's canvas (fillText, strokeText, measureText), and
  * translates the changing part of a pattern too when it is itself a known text ("Level: {x}" with
  * {x} = "Hard"). Results are cached, so canvas games that redraw every frame stay fast. */
 const TRANSLATOR = `(function(D){var S=D.s,P=D.p.map(function(x){return[new RegExp(x[0]),x[1]]}),A=['aria-label','title','placeholder'],C={},CN=0;
@@ -224,12 +225,12 @@ function tr(o){if(!o)return o;var k=o.replace(/\\s+/g,' ').trim();if(!k||!/[A-Za
 function ct(o){if(typeof o!=='string'||!/[A-Za-z]/.test(o))return o;var v=C[o];if(v===undefined){if(CN>2000){C={};CN=0}v=C[o]=tr(o);CN++}return v}
 var X=window.CanvasRenderingContext2D&&CanvasRenderingContext2D.prototype;if(X)['fillText','strokeText','measureText'].forEach(function(f){var g=X[f];if(g)X[f]=function(t){var a=Array.prototype.slice.call(arguments);a[0]=ct(t);return g.apply(this,a)}});
 function at(n){for(var i=0;i<A.length;i++){var v=n.getAttribute(A[i]);if(v){var t=tr(v);if(t!==v)n.setAttribute(A[i],t)}}}
-function walk(n){if(n.nodeType===3){var o=n.nodeValue,t=tr(o);if(t!==o)n.nodeValue=t}else if(n.nodeType===1){if(n.tagName==='SCRIPT'||n.tagName==='STYLE')return;at(n);for(var c=n.firstChild;c;c=c.nextSibling)walk(c)}}
+function walk(n){if(n.nodeType===3){var o=n.nodeValue,t=tr(o);if(t!==o){n.nodeValue=t;var e=n.parentNode;if(D.rtl&&e&&e.nodeType===1&&!e.hasAttribute('dir'))e.setAttribute('dir','auto')}}else if(n.nodeType===1){if(n.tagName==='SCRIPT'||n.tagName==='STYLE')return;at(n);for(var c=n.firstChild;c;c=c.nextSibling)walk(c)}}
 new MutationObserver(function(ms){for(var i=0;i<ms.length;i++){var m=ms[i];if(m.type==='characterData')walk(m.target);else if(m.type==='attributes')at(m.target);else for(var j=0;j<m.addedNodes.length;j++)walk(m.addedNodes[j])}}).observe(document.documentElement,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:A});
 document.documentElement.lang=D.lang;if(document.body)walk(document.body)})`;
 const l10nFiles = {};
 for (const L of langData) {
-  const body = minJs(`${TRANSLATOR}(${JSON.stringify({ lang: L.hreflang, ...compileIngame(L.ingame) })});`);
+  const body = minJs(`${TRANSLATOR}(${JSON.stringify({ lang: L.hreflang, rtl: L.dir === 'rtl' ? 1 : 0, ...compileIngame(L.ingame) })});`);
   const f = `/l10n/${L.code}.${hash(body)}.js`;
   write(f, body);
   l10nFiles[L.code] = f;
