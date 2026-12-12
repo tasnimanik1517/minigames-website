@@ -17,7 +17,7 @@
       "h": "Jak grać w Cztery w rzędzie",
       "p": [
         "Stuknij strzałkę nad kolumną – albo dowolne pole w kolumnie – a twój czerwony żeton spadnie na najniższe wolne miejsce w tej kolumnie. Komputer odpowiada żółtym żetonem i gracie na zmianę, aż ktoś ułoży cztery żetony w linii: poziomo, pionowo albo po skosie. Kto zrobi to pierwszy, wygrywa. Jeśli wszystkie 42 miejsca się zapełnią, a nikt nie ułoży czwórki, jest remis.",
-        "Możesz też zagrać ze znajomym: stuknij Graj online i wyślij mu link albo otwórz opcje i przełącz na tryb 2 graczy, żeby grać na jednym ekranie. Czerwony zawsze zaczyna. Komputer ma trzy poziomy trudności – Łatwy gra swobodnie i przegapia blokady, Średni blokuje większość zagrożeń, a Trudny przewiduje kilka ruchów naprzód, więc spodziewaj się pułapek."
+        "Możesz też zagrać ze znajomym: stuknij Graj online i wyślij mu link albo otwórz opcje i przełącz na tryb 2 graczy, żeby grać na jednym ekranie. Czerwony zaczyna pierwszą partię, a potem pierwszy ruch przechodzi na zmianę. Komputer ma trzy poziomy trudności – Łatwy gra swobodnie i przegapia blokady, Średni blokuje większość zagrożeń, a Trudny przewiduje kilka ruchów naprzód, więc spodziewaj się pułapek."
       ]
     },
     { "h": "Sterowanie", "controls": true },
@@ -50,7 +50,7 @@
         "Buduj dwa zagrożenia naraz. Jeśli masz dwa różne sposoby na czwórkę, przeciwnik zablokuje tylko jeden.",
         "Pilnuj skosów. Większość graczy widzi zagrożenia poziome i pionowe; zwycięski skos to zwykle ten, którego nikt nie pilnował.",
         "Nigdy nie wrzucaj żetonu tuż pod trójką przeciwnika, chyba że to daje ci wygraną – podajesz mu czwarty żeton na tacy.",
-        "Licz otwarte końce. Trójka z oboma otwartymi końcami jest prawie nie do zatrzymania; trójka z jednym zablokowanym końcem to tylko zagrożenie, które możesz na jeden ruch zignorować.",
+        "Licz otwarte końce. Trójka z oboma otwartymi końcami jest prawie nie do zatrzymania; trójka z jednym zablokowanym końcem nadal grozi wygraną na otwartym końcu, więc zablokuj to pole, gdy tylko może na nim wylądować żeton.",
         "Na poziomie Trudnym nie wymieniaj ruchów w środku. Komputer widzi pułapki kilka ruchów naprzód, więc graj na dwa zagrożenia zamiast jednego."
       ]
     },
@@ -64,7 +64,7 @@
       "h": "Pytania",
       "faq": [
         ["Jak wrzucić żeton?", "Stuknij strzałkę nad kolumną u góry planszy albo dowolne pole w wybranej kolumnie. Żeton spada na najniższe wolne miejsce w tej kolumnie. Klawisze od 1 do 7 wrzucają żeton do kolumn od 1 do 7."],
-        ["Kto zaczyna?", "Czerwony zawsze zaczyna. W grze z komputerem to ty; w trybie 2 graczy pierwszy gracz ma kolor czerwony. Zaczynający zmienia się w każdej nowej partii."],
+        ["Kto zaczyna?", "Czerwony zaczyna pierwszą partię. W grze z komputerem to ty; w trybie 2 graczy pierwszy gracz ma kolor czerwony. Potem zaczynający zmienia się w każdej nowej partii."],
         ["Czy mogę zagrać ze znajomym?", "Tak, na dwa sposoby. Żeby zagrać online, stuknij Graj online pod planszą i wyślij link znajomemu: gra zaczyna się, gdy tylko go otworzy. Żeby grać na jednym ekranie, otwórz opcje, przełącz na tryb 2 graczy i grajcie na zmianę: najpierw Czerwony, potem Żółty."],
         ["Jak mocny jest komputer?", "Są trzy poziomy trudności. Łatwy przegapia blokady i gra swobodnie, Średni blokuje większość zagrożeń, a Trudny przewiduje kilka ruchów naprzód i zastawia pułapki. Zacznij od Średniego."],
         ["Co się dzieje, gdy plansza się zapełni?", "Jeśli wszystkie 42 miejsca są zajęte, a nikt nie ma czterech w rzędzie, partia kończy się remisem, a licznik remisów rośnie."],

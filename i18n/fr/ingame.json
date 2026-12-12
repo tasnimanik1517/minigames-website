@@ -2,6 +2,13 @@
  "_skip": [
   "ghost k{x}"
  ],
+ "1 line cleared. Score {x}": "1 ligne effacée. Score {x}",
+ "{x} lines cleared. Score {x}": "{x} lignes effacées. Score {x}",
+ "Accuracy {x}% · 1 mole got away.{x}": "Précision {x} % · 1 taupe s'est échappée.{x}",
+ "Accuracy {x}% · {x} moles got away.{x}": "Précision {x} % · {x} taupes se sont échappées.{x}",
+ "{x} bumper hits · 1 ball drained": "{x} coups de bumper · 1 bille perdue",
+ "{x} bumper hits · {x} balls drained": "{x} coups de bumper · {x} billes perdues",
+ "Find all {x} pairs": "Trouvez les {x} paires",
  "Level {x} clear! +{x}": "Niveau {x} terminé ! +{x}",
  "Level {x}!": "Niveau {x} !",
  "Level {x}": "Niveau {x}",
@@ -689,5 +696,22 @@
  "👂 Sound": "👂 Son",
  "💡 Hint": "💡 Indice",
  "🚦 Start lights": "🚦 Feux de départ",
- "🟢 Colour": "🟢 Couleur"
+ "🟢 Colour": "🟢 Couleur",
+ "All four red tokens made it home first.": "Les quatre pions rouges sont arrivés les premiers.",
+ "All four green tokens made it home first.": "Les quatre pions verts sont arrivés les premiers.",
+ "All four yellow tokens made it home first.": "Les quatre pions jaunes sont arrivés les premiers.",
+ "All four blue tokens made it home first.": "Les quatre pions bleus sont arrivés les premiers.",
+ "Empty": "Vide",
+ "Red disc": "Jeton rouge",
+ "Yellow disc": "Jeton jaune",
+ "Rock crushes Scissors.": "La pierre écrase les ciseaux.",
+ "Rock crushes Lizard.": "La pierre écrase le lézard.",
+ "Paper covers Rock.": "La feuille recouvre la pierre.",
+ "Paper disproves Spock.": "La feuille réfute Spock.",
+ "Scissors cuts Paper.": "Les ciseaux coupent la feuille.",
+ "Scissors decapitates Lizard.": "Les ciseaux décapitent le lézard.",
+ "Lizard eats Paper.": "Le lézard mange la feuille.",
+ "Lizard poisons Spock.": "Le lézard empoisonne Spock.",
+ "Spock smashes Scissors.": "Spock casse les ciseaux.",
+ "Spock vaporizes Rock.": "Spock vaporise la pierre."
 }

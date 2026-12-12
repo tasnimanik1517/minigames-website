@@ -22,9 +22,9 @@
     },
     { "h": "Sterowanie", "controls": true },
     {
-      "h": "Klasyczny czy Bez ścian?",
+      "h": "Klasyczna czy Bez ścian?",
       "dl": [
-        ["Klasyczny", "Plansza jest otoczona kamieniami. Dotknij ich, a gra się kończy. Tak grało się w oryginale."],
+        ["Klasyczna", "Plansza jest otoczona kamieniami. Dotknij ich, a gra się kończy. Tak grało się w oryginale."],
         ["Bez ścian", "Kamienie zastępuje wysoka trawa. Wyjdź z planszy z jednej strony, a wrócisz z drugiej, więc zatrzymać cię może tylko własny ogon. To dobry tryb do ćwiczenia długich partii."]
       ],
       "p": [

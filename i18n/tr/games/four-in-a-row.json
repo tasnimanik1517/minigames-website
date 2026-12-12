@@ -17,7 +17,7 @@
       "h": "Dörtlü Sıra nasıl oynanır?",
       "p": [
         "Bir sütun okuna — ya da bir sütundaki herhangi bir kareye — dokun; kırmızı pulun o sütundaki en alttaki boş yuvaya düşer. Bilgisayar sarı bir pulla karşılık verir ve biri dört pulu yatay, dikey ya da çapraz olarak yan yana dizene kadar sırayla oynarsınız. Bunu ilk yapan kazanır. 42 yuvanın tamamı dörtlü bir sıra oluşmadan dolarsa oyun berabere biter.",
-        "Bir arkadaşınla da oynayabilirsin: Online oyna'ya dokunup bağlantıyı ona gönder ya da seçenekleri açıp 2 Oyuncu'ya geçerek aynı ekranı paylaşın. İlk hamleyi her zaman kırmızı yapar. Bilgisayarın üç zorluk seviyesi var — Kolay gevşek oynar ve engellemeleri kaçırır, Orta tehditlerin çoğunu engeller, Zor ise birkaç hamle ilerisini okur; tuzak kurmasını bekle."
+        "Bir arkadaşınla da oynayabilirsin: Online oyna'ya dokunup bağlantıyı ona gönder ya da seçenekleri açıp 2 Oyuncu'ya geçerek aynı ekranı paylaşın. İlk oyunda kırmızı başlar, sonrasında ilk hamle sırayla değişir. Bilgisayarın üç zorluk seviyesi var — Kolay gevşek oynar ve engellemeleri kaçırır, Orta tehditlerin çoğunu engeller, Zor ise birkaç hamle ilerisini okur; tuzak kurmasını bekle."
       ]
     },
     {
@@ -53,7 +53,7 @@
         "Aynı anda iki tehdit kur. Dörtlü yapmanın iki farklı yolu varsa rakibin yalnızca birini engelleyebilir.",
         "Çaprazları izle. Çoğu oyuncu yatay ve dikey tehditleri fark eder; kazandıran çapraz genellikle kimsenin izlemediğidir.",
         "Oyunu kazandırmıyorsa rakibinin üçlüsünün hemen altındaki yuvaya asla pul bırakma — dördüncüyü ona sen vermiş olursun.",
-        "Açık uçları say. İki ucu da açık bir üçlü neredeyse durdurulamaz; bir ucu kapalı bir üçlü ise bir hamle boyunca görmezden gelebileceğin bir tehdittir.",
+        "Açık uçları say. İki ucu da açık bir üçlü neredeyse durdurulamaz; bir ucu kapalı bir üçlü ise açık ucundan hâlâ kazanma tehdidi taşır; o kareye pul düşebilir hâle gelir gelmez orayı kapat.",
         "Zor seviyede ortada hamle takası yapma. Bilgisayar tuzakları birkaç hamle ilerisinden okur; tek tehdit yerine iki tehdit için oyna."
       ]
     },
@@ -66,7 +66,7 @@
     {
       "faq": [
         ["Pulu nasıl bırakırım?", "Tahtanın üstündeki bir sütun okuna ya da istediğin sütundaki herhangi bir kareye dokun. Pul o sütundaki en alttaki boş yuvaya düşer. 1'den 7'ye tuşlar, 1'den 7'ye kadar sütunlara pul bırakır."],
-        ["İlk kim başlar?", "İlk hamleyi her zaman kırmızı yapar. Bilgisayara karşı modda kırmızı sensin; 2 Oyuncu modunda ilk oyuncu kırmızıdır. Başlayan oyuncu her yeni oyunda değişir."],
+        ["İlk kim başlar?", "İlk oyunda ilk hamleyi kırmızı yapar. Bilgisayara karşı modda kırmızı sensin; 2 Oyuncu modunda ilk oyuncu kırmızıdır. Sonrasında başlayan oyuncu her yeni oyunda değişir."],
         ["Bir arkadaşıma karşı oynayabilir miyim?", "Evet, iki şekilde. Online oynamak için tahtanın altındaki Online oyna'ya dokun ve bağlantıyı arkadaşına gönder: o açar açmaz oyun başlar. Aynı ekranı paylaşmak için seçenekleri aç, 2 Oyuncu'ya geç ve sırayla oynayın: önce Kırmızı, sonra Sarı."],
         ["Bilgisayar ne kadar zor?", "Üç zorluk seviyesi var. Kolay engellemeleri kaçırır ve gevşek oynar, Orta tehditlerin çoğunu engeller, Zor ise birkaç hamle ilerisini okur ve tuzak kurar. Orta ile başla."],
         ["Tahta dolarsa ne olur?", "42 yuvanın hepsi dolduğunda kimse dörtlü sıra yapmamışsa oyun berabere biter ve skor tablosu beraberliği de sayar."],

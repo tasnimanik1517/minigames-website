@@ -16,7 +16,7 @@
     {
       "h": "Jak grać w Wieżę z klocków",
       "p": [
-        "Naciśnij Zacznij budować, a nad wieżą zacznie huśtać się w lewo i w prawo klocek. Stuknij w dowolnym miejscu, kliknij albo naciśnij Space, żeby go zrzucić. Jeśli jakakolwiek część klocka wyląduje na wieży, zostaje: część wystająca poza krawędź zostaje odcięta i spada, a wieża zachowuje tylko to, co wylądowało.",
+        "Naciśnij Zacznij układać, a nad wieżą zacznie huśtać się w lewo i w prawo klocek. Stuknij w dowolnym miejscu, kliknij albo naciśnij Space, żeby go zrzucić. Jeśli jakakolwiek część klocka wyląduje na wieży, zostaje: część wystająca poza krawędź zostaje odcięta i spada, a wieża zachowuje tylko to, co wylądowało.",
         "Każdy ułożony klocek to jeden punkt, widoczny dużymi cyframi u góry ekranu. Chybisz wieży całkowicie, a gra się kończy: zobaczysz, ile klocków ułożyłeś, jaką rangę budowniczego za to dostajesz i czy pobiłeś swoją najlepszą wieżę, która zapisuje się na tym urządzeniu."
       ]
     },
@@ -24,7 +24,7 @@
     {
       "h": "Idealne zrzuty i kurcząca się wieża",
       "p": [
-        "Zrzuć klocek niemal dokładnie na ten pod spodem – z dokładnością do kilku pikseli – a wskoczy na miejsce jako idealny zrzut. Idealny zrzut zachowuje pełną szerokość wieży, a kilka idealnych zrzutów z rzędu buduje combo, oznaczone złotą plakietką IDEALNIE. Im więcej idealnych zrzutów połączysz, tym wyżej może urosnąć twoja wieża.",
+        "Zrzuć klocek niemal dokładnie na ten pod spodem – z dokładnością do kilku pikseli – a wskoczy na miejsce jako idealny zrzut. Idealny zrzut zachowuje pełną szerokość wieży, a kilka idealnych zrzutów z rzędu buduje kombo, oznaczone złotą plakietką IDEALNIE. Im więcej idealnych zrzutów połączysz, tym wyżej może urosnąć twoja wieża.",
         "Każdy zrzut, który nie jest idealny, przycina wieżę: wystająca część zostaje odcięta, a każdy klocek wyżej jest węższy. Wieża, która zaczyna się od szerokości 240 pikseli, może skończyć jako cienki pasek, więc prawdziwa gra nie polega na szybkim zrzucaniu, tylko na równym. Klocek zaczyna huśtać się z prędkością około 150 pikseli na sekundę i trochę przyspiesza z każdym ułożonym klockiem, maksymalnie do około 380 pikseli na sekundę."
       ]
     },
@@ -70,7 +70,7 @@
       "faq": [
         ["Jak zrzucić klocek?", "Stuknij w dowolnym miejscu gry, kliknij albo naciśnij Space, strzałkę w dół lub Enter. Każde stuknięcie zrzuca huśtający się klocek jeden raz."],
         ["Co się stanie, gdy klocek wystaje poza krawędź?", "Wystająca część zostaje odcięta i spada. Wieża zachowuje tylko to, co wylądowało, więc z każdym krzywym zrzutem robi się węższa."],
-        ["Co to jest idealny zrzut?", "Zrzut, który ląduje niemal dokładnie na klocku pod spodem, z dokładnością do kilku pikseli. Wskakuje na miejsce, zachowuje pełną szerokość wieży i buduje combo idealnych zrzutów."],
+        ["Co to jest idealny zrzut?", "Zrzut, który ląduje niemal dokładnie na klocku pod spodem, z dokładnością do kilku pikseli. Wskakuje na miejsce, zachowuje pełną szerokość wieży i buduje kombo idealnych zrzutów."],
         ["Czy klocek huśta się coraz szybciej?", "Tak. Zaczyna od około 150 pikseli na sekundę i trochę przyspiesza z każdym ułożonym klockiem, maksymalnie do około 380 pikseli na sekundę."],
         ["Czy moja najlepsza wieża się zapisuje?", "Tak. Twój najlepszy wynik zapisuje się w tej przeglądarce na tym urządzeniu i jest widoczny u góry ekranu oraz na karcie startowej."],
         ["Czy mogę zatrzymać grę?", "Tak. Użyj przycisku pauzy u góry, a gra zatrzyma się też sama, gdy przełączysz się na inną kartę lub aplikację, więc klocek nigdy nie spadnie, gdy nie patrzysz."]
