@@ -1,0 +1,103 @@
+{
+  "title": "2048",
+  "aka": ["2048 spiel", "2048 online", "2048 spielen", "2048 kostenlos", "2048 zahlenspiel", "zahlen zusammenschieben", "zahlenpuzzle", "schiebepuzzle zahlen", "zweitausendachtundvierzig"],
+  "seoTitle": "2048 – Das Zahlenpuzzle kostenlos online spielen",
+  "description": "Spiel 2048 online gratis: Schieb die Edelsteine, verbinde gleiche Zahlen und schmiede den 2048-Diamanten. 3×3, 4×4 und 5×5, Rückgängig, ohne Download.",
+  "tagline": "Schieben, verbinden und den 2048-Edelstein schmieden.",
+  "time": "5–20 min",
+  "lede": "Das Zahlen-Schiebepuzzle, neu gebaut mit Juwelen. Jedes Verbinden macht aus zwei gleichen Edelsteinen einen selteneren, bis du den Regenbogen-Diamanten 2048 schmiedest. Wähl ein Spielfeld mit 3×3, 4×4 oder 5×5 Feldern, behalte drei Rückgängig-Züge in der Hinterhand und spiel weiter, wann immer du willst.",
+  "controls": [
+    ["Pfeiltasten oder WASD", "Alle Steine in diese Richtung schieben"],
+    ["Wischen", "Auf Handy oder Tablet schieben"],
+    ["Mit der Maus ziehen", "Am Computer ohne Tasten schieben"],
+    ["U oder Strg+Z", "Den letzten Zug rückgängig machen (drei pro Spiel)"],
+    ["N", "Ein neues Spiel starten"]
+  ],
+  "sections": [
+    {
+      "h": "So spielst du 2048",
+      "p": [
+        "Bei jedem Zug rutschen alle Steine auf dem Spielfeld so weit wie möglich in eine Richtung. Stoßen zwei Steine mit derselben Zahl zusammen, verschmelzen sie zu einem Stein mit ihrer Summe: Aus zwei 8ern wird eine 16, aus zwei 16ern eine 32.",
+        "Nach jedem Zug erscheint ein neuer Stein auf einem freien Feld. Meist ist es eine 2, in einem von zehn Fällen eine 4. Das Spielfeld füllt sich langsam, es geht also darum, schneller Platz zu schaffen, als er verloren geht. Ist kein Schieben und kein Verbinden mehr möglich, ist das Spiel vorbei."
+      ]
+    },
+    { "h": "Steuerung", "controls": true },
+    {
+      "h": "Die Edelstein-Leiter",
+      "p": [
+        "In dieser Version hat jede Zahl ihren eigenen Stein, du kannst das Spielfeld also an den Farben ablesen, bevor du die Ziffern liest. Je höher die Zahl, desto heller das Leuchten."
+      ],
+      "table": {
+        "head": ["Zahl", "Edelstein"],
+        "rows": [
+          ["2", "Blasser Aquamarin"],
+          ["4", "Mint"],
+          ["8", "Topas"],
+          ["16", "Bernstein"],
+          ["32", "Rubin"],
+          ["64", "Rosa Spinell"],
+          ["128", "Gold"],
+          ["256", "Smaragd"],
+          ["512", "Saphir"],
+          ["1024", "Amethyst"],
+          ["2048", "Regenbogen-Diamant"],
+          ["4096 und mehr", "Onyx mit goldenen Zahlen"]
+        ]
+      }
+    },
+    {
+      "h": "Drei Spielfeldgrößen",
+      "dl": [
+        ["3×3 Klein", "Nur neun Felder, da zählt jeder Zug. Das Ziel ist hier der 512-Saphir; 1024 ist eine echte Leistung."],
+        ["4×4 Klassisch", "Die ursprüngliche Herausforderung. Schmiede den 2048-Diamanten und mach dann weiter bis 4096."],
+        ["5×5 Groß", "Fünfundzwanzig Felder lassen dir Raum, um Fehler auszubügeln. Eine entspannte Art, 2048 zu erreichen, und ein gutes Spielfeld, um die Ecken-Methode zu lernen."]
+      ]
+    },
+    {
+      "h": "Eine Strategie, die wirklich funktioniert",
+      "p": [
+        "Die meisten gewonnenen Spiele folgen demselben Plan: Park deinen größten Stein in einer Ecke und lass ihn nie wieder raus."
+      ],
+      "ol": [
+        "Wähl eine Ecke, zum Beispiel unten links, und schieb vor allem nach unten und links, damit dein größter Stein dort bleibt.",
+        "Bau eine absteigende Kette entlang der unteren Reihe: der größte Stein in der Ecke, daneben der nächstgrößte und so weiter. Das Verbinden rollt dann wie Dominosteine die Kette entlang.",
+        "Halte die untere Reihe voll. Hat sie eine Lücke, kann ein Schub nach rechts deinen Eckstein aus seiner Position ziehen.",
+        "Nutze die dritte Richtung (in diesem Beispiel rechts), wenn es sein muss, und vermeide die vierte (oben), außer es gibt keinen anderen Zug.",
+        "Verbinde kleine Steine früh. Ein Spielfeld voller verstreuter 2er und 4er ist schnell voll.",
+        "Denk einen Zug voraus: Nach dem Schieben fällt ein neuer Stein auf ein zufälliges freies Feld, und er kann genau dort landen, wo du ihn am wenigsten willst.",
+        "Heb dir deine drei Rückgängig-Züge für echte Notfälle auf, etwa wenn ein Stein in deiner Ecke landet."
+      ]
+    },
+    {
+      "h": "Wie viele Züge und Punkte eine 2048 kostet",
+      "p": [
+        "Neue Steine kommen als 2er und 4er, im Schnitt 2,2 wert, und jeder Zug bringt genau einen dazu. Um den Wert von 2048 in einem einzigen Stein zu sammeln, brauchst du also mindestens etwa 930 Züge, und ein echtes Spiel braucht mehr, weil immer noch andere Steine auf dem Spielfeld liegen.",
+        "Jedes Verbinden addiert die Zahl des neuen Steins zu deiner Punktzahl. Wird ein 2048-Stein komplett aus 2ern gebaut, ergeben alle Verbindungen auf dem Weg genau 20.480 Punkte. Darum heißt eine Punktzahl um die 20.000 meistens, dass der Diamant nah ist."
+      ]
+    },
+    {
+      "h": "Woher 2048 kommt",
+      "p": [
+        "Das ursprüngliche 2048 stammt vom italienischen Entwickler Gabriele Cirulli und erschien im März 2014 kostenlos. Er baute es an einem Wochenende, und die Idee mit dem Schieben und Verbinden kam vom Handyspiel Threes!, über einen früheren Ableger namens 1024.",
+        "Innerhalb weniger Wochen spielten es Millionen Menschen, und sein offener Quellcode führte zu unzähligen Versionen. Diese hier behält die klassischen Regeln bei und bringt ihre eigene Edelstein-Grafik, drei Spielfeldgrößen, Rückgängig und gespeicherte Spielstände mit."
+      ]
+    },
+    {
+      "h": "Weitere Spiele zum Ausprobieren",
+      "p": [
+        "Du verbindest gern? Lass in [[fruit-merge]] Obst in ein Glas fallen und züchte eine Wassermelone, oder füll in [[block-puzzle]] Reihen und Spalten. Für ein Puzzle ganz ohne Zeitdruck sortierst du in [[ball-sort]] bunte Kugeln. Noch mehr Denksportaufgaben findest du unter [[cat:puzzle|Puzzlespiele]]."
+      ]
+    },
+    {
+      "h": "Fragen",
+      "faq": [
+        ["Endet das Spiel bei 2048?", "Nein. Hast du den 2048-Diamanten geschmiedet, kannst du auf demselben Spielfeld weitermachen und 4096 und mehr anpeilen."],
+        ["Wird mein Spiel gespeichert?", "Ja. Dein aktuelles Spiel und dein Rekord werden für jede Spielfeldgröße auf diesem Gerät gespeichert, du kannst die Seite also schließen und später weiterspielen."],
+        ["Wie funktioniert Rückgängig?", "Du hast drei Rückgängig-Züge pro Spiel. Jeder nimmt deinen letzten Zug zurück, samt der Punkte, die er gebracht hat. Zweimal hintereinander rückgängig machen geht nicht."],
+        ["Warum ist eine 4 statt einer 2 erschienen?", "Einer von zehn neuen Steinen ist eine 4. Das ist Zufall, also plan es ein."],
+        ["Kann ich ohne Tastatur spielen?", "Ja. Wisch auf Handy oder Tablet, oder zieh mit der Maus über das Spielfeld."]
+      ]
+    }
+  ],
+  "nameNote": "„2048“: Der Name ist international gleich und wird auch im Deutschen so gesucht (de.wikipedia „2048 (Computerspiel)“); deutsche Umschreibungen in aka."
+}

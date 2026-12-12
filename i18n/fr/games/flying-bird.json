@@ -1,0 +1,80 @@
+{
+  "title": "Oiseau volant",
+  "aka": ["jeu de l'oiseau", "jeu de l'oiseau qui vole", "oiseau et tuyaux", "jeu de l'oiseau entre les tuyaux", "flappy bird", "flappy bird en ligne", "flappy bird gratuit", "jeu d'oiseau à une touche"],
+  "seoTitle": "Oiseau volant – Jeu de l'oiseau à une touche gratuit",
+  "description": "Jouez à Oiseau volant : touchez l'écran pour faire voler un petit oiseau jaune entre les tuyaux verts. Un tuyau passé, un point. Jusqu'où ?",
+  "tagline": "Touchez pour voler. Passez les tuyaux. Jusqu'où irez-vous ?",
+  "time": "1 min",
+  "lede": "Le classique à une seule touche, directement dans votre navigateur. Un petit oiseau jaune, une rangée de tuyaux verts et un seul geste : touchez pour battre des ailes. Chaque tuyau franchi rapporte un point, chaque touche de trop vous fait vous écraser, et les tuyaux arrivent de plus en plus vite à mesure que vous avancez. Dix secondes pour comprendre, bien plus pour maîtriser, et votre meilleur vol est enregistré : il y a toujours un tuyau de plus à battre.",
+  "controls": [
+    ["Touchez, cliquez ou appuyez sur Espace", "Faire battre des ailes à l'oiseau"],
+    ["Flèche haut ou W", "Battre des ailes aussi"],
+    ["Bouton pause en haut", "Mettre le vol en pause (il se met aussi en pause tout seul si vous changez d'onglet)"],
+    ["Bouton Rejouer", "Recommencer un nouveau vol"]
+  ],
+  "sections": [
+    {
+      "h": "Comment jouer à Oiseau volant",
+      "p": [
+        "Appuyez sur Commencer et l'oiseau s'envole. Touchez n'importe où, cliquez ou appuyez sur Espace pour lui faire battre des ailes et le faire monter un peu ; entre deux battements, la gravité le fait redescendre. Faites-le passer par l'ouverture de chaque tuyau vert. Chaque tuyau franchi vaut un point, affiché en gros chiffres en haut de l'écran.",
+        "Touchez un tuyau ou le sol, et le vol est terminé. Vous voyez combien de tuyaux vous avez franchis, la médaille obtenue et si vous avez battu votre meilleur vol, qui est enregistré sur cet appareil."
+      ]
+    },
+    { "h": "Commandes", "controls": true },
+    {
+      "h": "Comment les tuyaux accélèrent",
+      "p": [
+        "Au début, les tuyaux avancent vers l'oiseau à environ 132 pixels par seconde, avec une ouverture de 205 pixels à franchir, et un nouveau tuyau arrive tous les 265 pixels. Chaque tuyau franchi rend les suivants un peu plus rapides, jusqu'à environ 200 pixels par seconde : un vol qui semblait tranquille au cinquième tuyau devient un vrai tourbillon au trentième.",
+        "L'ouverture entre les tuyaux ne rétrécit jamais : le défi, c'est la vitesse, pas un passage plus étroit. L'oiseau tombe à une vitesse pouvant atteindre 700 pixels par seconde : en fin de vol, une seule touche manquée le fait descendre plus bas que vous ne le pensez."
+      ]
+    },
+    {
+      "h": "Médailles de vol",
+      "table": {
+        "head": ["Médaille", "Tuyaux franchis"],
+        "rows": [
+          ["🥚 Œuf", "Moins de 10"],
+          ["🥉 Battant de bronze", "De 10 à 19"],
+          ["🥈 Battant d'argent", "De 20 à 29"],
+          ["🥇 Battant d'or", "De 30 à 39"],
+          ["💎 Battant de platine", "40 ou plus"]
+        ]
+      }
+    },
+    {
+      "h": "L'oiseau qui a fait exploser Internet",
+      "p": [
+        "Flappy Bird a été créé par Dong Nguyen, un développeur vietnamien qui travaillait sous le nom de .GEARS. Il l'a publié en mai 2013, et pendant des mois presque personne ne l'a remarqué. Puis, début 2014, le jeu a grimpé en tête des classements des applis gratuites : il aurait été téléchargé plus de 50 millions de fois, et à son apogée il aurait rapporté environ 50 000 dollars par jour grâce à la publicité.",
+        "En février 2014, au sommet de sa gloire, Nguyen a retiré le jeu des magasins d'applis, expliquant que son succès était devenu trop lourd à porter. Ce retrait l'a rendu encore plus célèbre : des téléphones sur lesquels le jeu était encore installé ont été mis en vente en ligne, et une vague de clones a envahi les magasins. La version proposée ici reprend la même idée, gratuite dans votre navigateur : une touche, un oiseau et des tuyaux qui ne pardonnent rien."
+      ]
+    },
+    {
+      "h": "Astuces pour voler plus loin",
+      "ol": [
+        "Battez des ailes à un rythme régulier au lieu de tapoter frénétiquement. Des touches courtes et régulières maintiennent l'oiseau au milieu de l'ouverture.",
+        "Visez le milieu de chaque ouverture, pas le haut. L'oiseau tombe vite entre deux touches : voler trop haut ne laisse aucune marge pour redescendre.",
+        "Regardez le tuyau suivant, pas l'oiseau. Votre doigt connaît déjà le rythme ; vos yeux doivent avoir un tuyau d'avance.",
+        "Ne touchez pas deux fois de suite, sauf si l'oiseau est en train de tomber. Un double battement l'envoie dans le tuyau du haut plus souvent qu'il ne le sauve.",
+        "Sur téléphone, tenez l'appareil à deux mains et touchez avec un pouce. D'une seule main, l'écran tremble au pire moment."
+      ]
+    },
+    {
+      "h": "Plus de jeux d'arcade",
+      "p": [
+        "Pour un autre test de réflexes, voyez à quelle vitesse vous réagissez au signal dans le [[reaction-time-test]]. Si vous préférez diriger plutôt que battre des ailes, mangez des œufs et grandissez dans le classique [[snake]]. Retrouvez tous les jeux rapides façon fête foraine dans [[cat:arcade|jeux d'arcade]]."
+      ]
+    },
+    {
+      "h": "Questions",
+      "faq": [
+        ["Comment faire voler l'oiseau ?", "Touchez n'importe où sur le jeu, cliquez ou appuyez sur Espace, flèche haut ou W. Chaque touche fait battre les ailes une fois et fait monter l'oiseau un peu ; entre deux touches, la gravité le fait redescendre."],
+        ["Jusqu'à quelle vitesse vont les tuyaux ?", "Ils démarrent à environ 132 pixels par seconde et accélèrent de 2 pixels par seconde à chaque tuyau franchi, jusqu'à environ 200 pixels par seconde. L'ouverture garde la même taille."],
+        ["Quel score faut-il pour une médaille ?", "10 tuyaux donnent le bronze, 20 l'argent, 30 l'or, et 40 ou plus le platine. En dessous de 10 tuyaux, vous obtenez la médaille Œuf."],
+        ["Mon meilleur score est-il enregistré ?", "Oui. Votre meilleur vol est enregistré dans ce navigateur, sur cet appareil, et il est affiché en haut de l'écran et sur l'écran de départ."],
+        ["Peut-on mettre le jeu en pause ?", "Oui. Utilisez le bouton pause en haut. Le jeu se met aussi en pause tout seul si vous passez à un autre onglet ou à une autre appli : l'oiseau ne s'écrase jamais pendant que vous ne regardez pas."],
+        ["Est-ce le Flappy Bird officiel ?", "Non. Oiseau volant est notre propre jeu, créé pour ce site et inspiré d'un genre classique. Il n'est ni affilié à ses propriétaires ni approuvé par eux. Flappy Bird est une marque de son propriétaire."]
+      ]
+    }
+  ],
+  "nameNote": "« Oiseau volant » : nom descriptif sans marque ; en français ces jeux se cherchent sous la marque Flappy Bird (Poki FR : poki.com/fr/flappy-bird « Jeux de Flappy Bird ») ou comme « jeu de l'oiseau » ; ces formes vont dans aka."
+}

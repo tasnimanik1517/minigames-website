@@ -2,6 +2,7 @@
 /* Lists the in-game texts a language has not translated yet (and has not marked as skipped).
  *   node tools/i18n-missing.mjs <code>   -> prints { "English": "" } for the missing texts */
 import fs from 'node:fs';
+process.chdir(new URL('..', import.meta.url).pathname);
 const code = process.argv[2];
 const src = JSON.parse(fs.readFileSync('i18n/_source/ingame.json', 'utf8'));
 const f = `i18n/${code}/ingame.json`;

@@ -1,0 +1,81 @@
+{
+  "title": "Tour de blocs",
+  "aka": ["empiler des blocs", "jeu d'empilement", "jeu de tour à empiler", "empiler les blocs", "jeu pour construire une tour", "stack", "stack jeu", "stacker"],
+  "seoTitle": "Tour de blocs – Jeu pour empiler des blocs en ligne",
+  "description": "Tour de blocs gratuit : touchez pour lâcher le bloc qui oscille et montez la tour le plus haut possible. Les lâchers parfaits gardent la tour large.",
+  "tagline": "Touchez pour lâcher. Empilez haut. Ne ratez pas.",
+  "time": "1 min",
+  "lede": "Le jeu de construction à une seule touche, directement dans votre navigateur. Un bloc va et vient au-dessus de votre tour, et une touche le lâche. Posez-le bien droit et la tour grandit ; posez-le de travers et ce qui dépasse est tranché net, laissant une tour plus étroite pour la suite. Chaque bloc change de couleur à mesure que la tour monte, le balancement s'accélère, et un seul bloc complètement raté met fin à la partie. Cinq secondes pour comprendre, et un seul lâcher parfait pour devenir accro.",
+  "controls": [
+    ["Touchez, cliquez ou appuyez sur Espace", "Lâcher le bloc qui oscille sur la tour"],
+    ["Flèche bas ou Entrée", "Lâcher le bloc aussi"],
+    ["Bouton pause en haut", "Mettre le jeu en pause (il se met aussi en pause tout seul si vous changez d'onglet)"],
+    ["Bouton Rejouer", "Recommencer une nouvelle tour"]
+  ],
+  "sections": [
+    {
+      "h": "Comment jouer à Tour de blocs",
+      "p": [
+        "Appuyez sur Commencer et un bloc se met à osciller de gauche à droite au-dessus de la tour. Touchez n'importe où, cliquez ou appuyez sur Espace pour le lâcher. Si une partie du bloc tombe sur la tour, il reste : ce qui dépasse du bord est tranché et tombe dans le vide, et la tour ne garde que la partie posée.",
+        "Chaque bloc empilé vaut un point, affiché en gros chiffres en haut de l'écran. Ratez complètement la tour et la partie est terminée : vous voyez combien de blocs vous avez empilés, le rang de bâtisseur obtenu et si vous avez battu votre meilleure tour, qui est enregistrée sur cet appareil."
+      ]
+    },
+    { "h": "Commandes", "controls": true },
+    {
+      "h": "Lâchers parfaits et tour qui rétrécit",
+      "p": [
+        "Lâchez un bloc presque exactement sur celui du dessous, à quelques pixels près, et il s'emboîte parfaitement : c'est un lâcher parfait. Un lâcher parfait garde la tour à sa largeur maximale, et plusieurs à la suite forment un combo, signalé par un badge doré PARFAIT. Plus vous enchaînez de lâchers parfaits, plus votre tour peut monter haut.",
+        "Tout lâcher qui n'est pas parfait rogne la tour : ce qui dépasse est coupé, et chaque bloc au-dessus est plus étroit. Une tour qui commence à 240 pixels de large peut finir en fine lamelle : le vrai défi n'est pas de lâcher vite, mais de lâcher droit. Le bloc commence à osciller à environ 150 pixels par seconde et accélère un peu à chaque bloc empilé, jusqu'à environ 380 pixels par seconde."
+      ]
+    },
+    {
+      "h": "Rangs de bâtisseur",
+      "table": {
+        "head": ["Rang", "Blocs empilés"],
+        "rows": [
+          ["🧱 Première brique", "Moins de 5"],
+          ["🏗️ Apprenti bâtisseur", "De 5 à 9"],
+          ["🏢 Bâtisseur de tours", "De 10 à 19"],
+          ["🌆 Créateur de gratte-ciel", "De 20 à 29"],
+          ["🏙️ Maître empileur", "De 30 à 39"],
+          ["👑 Champion de l'empilement", "40 ou plus"]
+        ]
+      }
+    },
+    {
+      "h": "Le petit jeu qui a grimpé dans les classements",
+      "p": [
+        "Empiler des blocs est une vieille idée des salles d'arcade : dans les machines à lots comme Stacker, les joueurs doivent arrêter une rangée de lumières qui glisse pile au-dessus de la rangée du dessous. La version à une touche que la plupart des gens connaissent vient du jeu mobile Stack, sorti par Ketchapp en 2016. Il ne demandait qu'une chose, toucher au bon moment, et il est devenu l'un des jeux les plus téléchargés de l'année, copié dans des dizaines de versions.",
+        "L'idée fonctionne parce que la réponse est immédiate : vous voyez le surplus tranché dès que vous ratez votre timing, et vous voyez un lâcher parfait s'emboîter avec un éclair doré. La version proposée ici reprend la même idée, gratuite dans votre navigateur, avec une tour arc-en-ciel qui monte vers le ciel pendant que vous jouez."
+      ]
+    },
+    {
+      "h": "Astuces pour monter plus haut",
+      "ol": [
+        "Regardez le bloc, pas la tour. Lâchez quand le bloc qui oscille est aligné avec celui du dessous, pas quand il arrive au bord.",
+        "Lâchez une fraction de seconde trop tôt plutôt que trop tard : le bloc va le plus vite au milieu de son trajet, et une touche tardive le fait dépasser plus loin qu'une touche anticipée.",
+        "Après un lâcher rogné, ralentissez. Une tour étroite ne pardonne rien : attendez que le bloc revienne au centre avant de lâcher.",
+        "Visez les lâchers parfaits, pas la vitesse. Un lâcher parfait garde votre tour large, et une tour large vaut bien plus que deux blocs posés à la hâte.",
+        "Sur téléphone, tenez l'appareil à deux mains et touchez avec un pouce. Toute la partie tient dans cette touche : gardez le pouce prêt au-dessus de l'écran."
+      ]
+    },
+    {
+      "h": "Plus de jeux d'arcade",
+      "p": [
+        "Pour un autre classique à une seule touche, faites passer un petit oiseau entre les tuyaux dans [[flying-bird]]. Si vous préférez vider un plateau plutôt que construire une tour, faites glisser les tuiles jusqu'à 2048 dans [[2048]]. Retrouvez tous les jeux rapides et addictifs dans [[cat:arcade|jeux d'arcade]]."
+      ]
+    },
+    {
+      "h": "Questions",
+      "faq": [
+        ["Comment lâcher un bloc ?", "Touchez n'importe où sur le jeu, cliquez ou appuyez sur Espace, flèche bas ou Entrée. Chaque touche lâche une fois le bloc qui oscille."],
+        ["Que se passe-t-il si le bloc dépasse du bord ?", "La partie qui dépasse est tranchée et tombe. La tour ne garde que la partie posée : elle devient plus étroite à chaque lâcher décentré."],
+        ["Qu'est-ce qu'un lâcher parfait ?", "Un lâcher qui tombe presque exactement sur le bloc du dessous, à quelques pixels près. Le bloc s'emboîte, la tour garde toute sa largeur et votre combo de lâchers parfaits augmente."],
+        ["Le bloc oscille-t-il plus vite au fil de la partie ?", "Oui. Il démarre à environ 150 pixels par seconde et accélère un peu à chaque bloc empilé, jusqu'à environ 380 pixels par seconde."],
+        ["Ma meilleure tour est-elle enregistrée ?", "Oui. Votre meilleure tour est enregistrée dans ce navigateur, sur cet appareil, et elle est affichée en haut de l'écran et sur l'écran de départ."],
+        ["Peut-on mettre le jeu en pause ?", "Oui. Utilisez le bouton pause en haut. Le jeu se met aussi en pause tout seul si vous passez à un autre onglet ou à une autre appli : le bloc ne tombe jamais pendant que vous ne regardez pas."]
+      ]
+    }
+  ],
+  "nameNote": "« Tour de blocs » : nom descriptif ; « Stack » est le nom du jeu de Ketchapp, et en français ces jeux se décrivent comme « empiler des blocs » et « jeu d'empilement » dans les magasins d'applis et sur les portails, formes qui vont dans aka."
+}

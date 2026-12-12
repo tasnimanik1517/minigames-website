@@ -1,0 +1,103 @@
+{
+  "title": "2048",
+  "aka": ["jeu 2048", "2048 gratuit", "2048 en ligne", "jeu de fusion de nombres", "puzzle de nombres", "jeu des chiffres à fusionner", "2048 puzzle", "deux mille quarante-huit"],
+  "seoTitle": "2048 – Jouez au casse-tête des nombres en ligne gratuit",
+  "description": "Jouez à 2048 gratuitement : faites glisser les gemmes, fusionnez les nombres identiques et créez le diamant 2048. Grilles 3×3, 4×4 et 5×5.",
+  "tagline": "Glissez, fusionnez et forgez la gemme 2048.",
+  "time": "5–20 min",
+  "lede": "Le casse-tête des nombres qui glissent, revisité avec des pierres précieuses. Chaque fusion transforme deux gemmes identiques en une gemme plus rare, jusqu'au diamant arc-en-ciel du 2048. Choisissez une grille 3×3, 4×4 ou 5×5, gardez trois retours arrière sous le coude et reprenez votre partie quand vous voulez.",
+  "controls": [
+    ["Flèches ou WASD", "Faire glisser toutes les gemmes dans cette direction"],
+    ["Balayez l'écran", "Faire glisser sur téléphone ou tablette"],
+    ["Faites glisser avec la souris", "Faire glisser sur ordinateur sans le clavier"],
+    ["U ou Ctrl+Z", "Annuler le dernier coup (trois fois par partie)"],
+    ["N", "Commencer une nouvelle partie"]
+  ],
+  "sections": [
+    {
+      "h": "Comment jouer à 2048",
+      "p": [
+        "À chaque coup, toutes les gemmes du plateau glissent aussi loin que possible dans une direction. Quand deux gemmes portant le même nombre se rencontrent, elles fusionnent en une seule gemme qui vaut leur somme : deux 8 donnent un 16, et deux 16 un 32.",
+        "Après chaque coup, une nouvelle gemme apparaît sur une case libre. C'est généralement un 2, et une fois sur dix un 4. Le plateau se remplit petit à petit : tout l'enjeu est de faire de la place plus vite qu'il ne se remplit. Quand plus aucun glissement ni aucune fusion n'est possible, la partie est terminée."
+      ]
+    },
+    { "h": "Commandes", "controls": true },
+    {
+      "h": "L'échelle des gemmes",
+      "p": [
+        "Dans cette version, chaque nombre a sa propre pierre : vous pouvez lire le plateau par la couleur avant même de lire les chiffres. Plus le nombre est élevé, plus la gemme brille."
+      ],
+      "table": {
+        "head": ["Nombre", "Gemme"],
+        "rows": [
+          ["2", "Aigue-marine pâle"],
+          ["4", "Menthe"],
+          ["8", "Topaze"],
+          ["16", "Ambre"],
+          ["32", "Rubis"],
+          ["64", "Spinelle rose"],
+          ["128", "Or"],
+          ["256", "Émeraude"],
+          ["512", "Saphir"],
+          ["1024", "Améthyste"],
+          ["2048", "Diamant arc-en-ciel"],
+          ["4096 et plus", "Onyx aux chiffres dorés"]
+        ]
+      }
+    },
+    {
+      "h": "Trois tailles de grille",
+      "dl": [
+        ["3×3 Petite", "Seulement neuf cases : chaque coup compte. L'objectif ici est le saphir 512 ; atteindre 1024 est un vrai exploit."],
+        ["4×4 Classique", "Le défi d'origine. Forgez le diamant 2048, puis continuez vers 4096."],
+        ["5×5 Grande", "Vingt-cinq cases vous laissent le temps de rattraper vos erreurs. Une façon détendue d'atteindre 2048 et une bonne grille pour apprendre la méthode du coin."]
+      ]
+    },
+    {
+      "h": "La stratégie qui marche vraiment",
+      "p": [
+        "La plupart des parties gagnées suivent le même plan : placez votre plus grosse gemme dans un coin et ne la laissez jamais en sortir."
+      ],
+      "ol": [
+        "Choisissez un coin, par exemple en bas à gauche, et faites glisser surtout vers le bas et vers la gauche pour que votre plus grosse gemme y reste.",
+        "Construisez une chaîne décroissante le long de la rangée du bas : la plus grosse dans le coin, puis la suivante juste à côté, et ainsi de suite. Les fusions s'enchaînent alors le long de la chaîne comme des dominos.",
+        "Gardez la rangée du bas pleine. S'il y a un trou, un glissement vers la droite peut faire sortir votre gemme du coin.",
+        "Utilisez la troisième direction (la droite, dans cet exemple) quand vous y êtes obligé, et évitez la quatrième (le haut) sauf s'il n'y a aucun autre coup possible.",
+        "Fusionnez tôt les petites gemmes. Un plateau couvert de 2 et de 4 éparpillés se remplit très vite.",
+        "Anticipez d'un coup : après votre glissement, une nouvelle gemme tombe sur une case vide au hasard, et elle peut atterrir exactement là où vous ne la voulez pas.",
+        "Gardez vos trois retours arrière pour les vraies urgences, comme une gemme qui atterrit dans votre coin."
+      ]
+    },
+    {
+      "h": "Combien de coups et de points pour un 2048",
+      "p": [
+        "Les nouvelles gemmes arrivent sous forme de 2 et de 4, soit 2,2 en moyenne, et chaque coup en ajoute exactement une. Réunir la valeur de 2048 dans une seule gemme demande donc au moins 930 coups environ, et une vraie partie en demande plus, car d'autres gemmes occupent toujours le plateau.",
+        "Chaque fusion ajoute à votre score le nombre de la nouvelle gemme. Si une gemme 2048 est construite uniquement à partir de 2, toutes les fusions intermédiaires totalisent exactement 20 480 points : voilà pourquoi un score d'environ 20 000 signifie en général que le diamant n'est plus très loin."
+      ]
+    },
+    {
+      "h": "D'où vient 2048",
+      "p": [
+        "Le 2048 original a été créé par le développeur italien Gabriele Cirulli et publié gratuitement en mars 2014. Il l'a conçu en un week-end, et son principe de glisser-fusionner venait du jeu mobile Threes!, en passant par une première adaptation appelée 1024.",
+        "En quelques semaines, des millions de personnes y jouaient, et son code open source a donné naissance à d'innombrables versions. Celle-ci garde les règles classiques et ajoute ses propres gemmes, trois tailles de grille, le retour arrière et la sauvegarde des parties."
+      ]
+    },
+    {
+      "h": "Plus de jeux à essayer",
+      "p": [
+        "Vous aimez fusionner ? Faites tomber des fruits dans un bocal jusqu'à obtenir une pastèque dans [[fruit-merge]], ou remplissez lignes et colonnes dans [[block-puzzle]]. Pour un casse-tête sans aucune pression du temps, triez des boules de couleur dans [[ball-sort]]. D'autres casse-têtes vous attendent dans [[cat:puzzle|jeux de réflexion]]."
+      ]
+    },
+    {
+      "h": "Questions",
+      "faq": [
+        ["La partie s'arrête-t-elle à 2048 ?", "Non. Quand vous avez forgé le diamant 2048, vous pouvez continuer sur le même plateau et viser 4096 et au-delà."],
+        ["Ma partie est-elle sauvegardée ?", "Oui. Votre partie en cours et votre meilleur score sont enregistrés sur cet appareil pour chaque taille de grille : vous pouvez fermer la page et reprendre plus tard."],
+        ["Comment fonctionne le retour arrière ?", "Vous avez droit à trois retours arrière par partie. Chacun annule votre dernier coup, y compris les points qu'il a rapportés. Vous ne pouvez pas annuler deux fois de suite."],
+        ["Pourquoi un 4 est-il apparu au lieu d'un 2 ?", "Une nouvelle gemme sur dix est un 4. C'est le hasard : prévoyez-le."],
+        ["Peut-on jouer sans clavier ?", "Oui. Balayez l'écran sur téléphone ou tablette, ou faites glisser la souris sur le plateau."]
+      ]
+    }
+  ],
+  "nameNote": "« 2048 » : le jeu porte le même nom dans toutes les langues (article « 2048 (jeu vidéo) » de Wikipédia en français) ; les recherches françaises comme « jeu 2048 » et « jeu de fusion de nombres » vont dans aka."
+}

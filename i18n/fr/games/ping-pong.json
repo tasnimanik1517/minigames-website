@@ -1,0 +1,75 @@
+{
+  "title": "Ping-pong",
+  "aka": ["ping pong", "jeu de ping-pong", "ping-pong en ligne", "jeu de tennis de table", "ping-pong contre l'ordinateur", "pong", "jeu pong", "pong en ligne"],
+  "seoTitle": "Ping-pong – Jeu de raquettes rétro contre l'ordinateur",
+  "description": "Jouez au ping-pong gratuitement : le duel de raquettes rétro contre l'ordinateur. Faites passer la balle derrière sa raquette, le premier à 7 gagne.",
+  "tagline": "Le duel de raquettes rétro. Le premier à 7 gagne.",
+  "time": "2 min",
+  "lede": "Le jeu par lequel tout a commencé : une balle, deux raquettes et une course jusqu'à 7. Vous défendez le bas de la table, l'ordinateur défend le haut, et chaque échange va un peu plus vite. Faites glisser votre raquette, ou dirigez-la avec les flèches, et envoyez la balle là où l'ordinateur n'est pas.",
+  "controls": [
+    ["Faites glisser la souris ou le doigt", "Déplacer votre raquette à gauche et à droite"],
+    ["Flèches ou A / D", "Faire glisser la raquette"],
+    ["Bouton pause en haut", "Figer le match un instant"]
+  ],
+  "sections": [
+    {
+      "h": "Comment jouer au ping-pong",
+      "p": [
+        "Appuyez sur Commencer le match et la balle part du centre. Déplacez votre raquette pour la renvoyer vers le côté de l'ordinateur. Si la balle passe derrière la raquette de l'ordinateur, vous marquez ; si elle passe derrière la vôtre, c'est l'ordinateur qui marque. Le premier à 7 points gagne le match.",
+        "La balle accélère à chaque coup de raquette : les échanges commencent tranquillement et finissent à toute allure. L'endroit où la balle touche votre raquette décide de sa direction : au milieu, elle part tout droit ; sur le bord, elle file en angle aigu. Servez-vous-en pour viser les coins que l'ordinateur ne peut pas atteindre."
+      ]
+    },
+    { "h": "Commandes", "controls": true },
+    {
+      "h": "Comment fonctionne le score",
+      "p": [
+        "Chaque échange se termine par un point pour l'un des deux côtés. Pas de vies ni de deuxième chance : le match est une simple course jusqu'à 7, et le tableau des scores au milieu de la table tient le compte du début à la fin."
+      ],
+      "table": {
+        "head": ["Ce qui se passe", "Points"],
+        "rows": [
+          ["La balle passe derrière la raquette de l'ordinateur", "Vous marquez 1 point"],
+          ["La balle passe derrière votre raquette", "L'ordinateur marque 1 point"],
+          ["Premier côté à 7 points", "Gagne le match"],
+          ["Votre plus long échange", "Affiché sur l'écran de résultat"]
+        ]
+      }
+    },
+    {
+      "h": "Le premier jeu vidéo auquel tout le monde a joué",
+      "p": [
+        "Pong est sorti chez Atari en 1972, et c'est le premier jeu vidéo à avoir connu un succès commercial. Nolan Bushnell et Allan Alcorn l'ont conçu comme un exercice d'entraînement, un simple jeu de tennis de table avec deux raquettes et une balle carrée, et le premier prototype, installé dans un bar de Sunnyvale, en Californie, a avalé tellement de pièces que le monnayeur s'est bloqué en quelques jours.",
+        "Il a marché parce que tout le monde pouvait le comprendre en cinq secondes : déplacer la raquette, toucher la balle, ne pas la laisser passer. Cette simplicité a fait de Pong le modèle de toute l'ère des salles d'arcade, et il reste le jeu d'échanges le plus pur qui soit : pas de bonus, pas de niveaux, juste vous, la balle et la raquette d'en face."
+      ]
+    },
+    {
+      "h": "Astuces pour battre l'ordinateur",
+      "ol": [
+        "Restez près du centre quand la balle est du côté de l'ordinateur : depuis le milieu, vous pouvez atteindre l'un ou l'autre coin à temps.",
+        "Visez avec le bord de votre raquette. Une balle touchée près du bord part dans un angle prononcé que l'ordinateur a du mal à couvrir.",
+        "Ne courez pas après la balle : anticipez. Regardez où va la balle, pas où elle est.",
+        "Quand l'échange s'accélère, faites de petits ajustements. Les grands mouvements vous font dépasser la balle et laissent votre côté de la table ouvert.",
+        "L'ordinateur revient vers le centre pendant que la balle arrive vers vous. Un coup bien angulé juste après votre renvoi le prend à contre-pied."
+      ]
+    },
+    {
+      "h": "Plus de jeux d'arcade",
+      "p": [
+        "Si vous aimez faire rebondir une balle, détruisez le mur dans [[brick-breaker]] ou gardez l'oiseau en l'air dans [[flying-bird]]. Pour un test de réflexes encore plus rapide, essayez [[dino-runner]]. Retrouvez tous les jeux d'arcade dans [[cat:arcade|jeux d'arcade]]."
+      ]
+    },
+    {
+      "h": "Questions",
+      "faq": [
+        ["Comment déplacer la raquette ?", "Faites glisser la souris ou le doigt n'importe où sur la table, ou utilisez les flèches gauche et droite (A et D marchent aussi)."],
+        ["Combien de points pour gagner le match ?", "Le premier à 7. Il n'y a pas de vies : chaque échange se termine par un point pour l'un des deux côtés."],
+        ["La balle accélère-t-elle ?", "Oui. La balle va un peu plus vite à chaque coup de raquette : les longs échanges deviennent un vrai test de réflexes."],
+        ["Peut-on viser ?", "Oui. L'endroit où la balle touche votre raquette détermine son angle : le milieu l'envoie tout droit, les bords l'envoient en angle aigu."],
+        ["Mes victoires sont-elles enregistrées ?", "Oui. Vos matchs gagnés sont enregistrés dans ce navigateur, sur cet appareil, et affichés en haut de l'écran."],
+        ["Peut-on mettre le match en pause ?", "Oui. Le bouton pause fige la balle en plein vol, et le jeu se met aussi en pause tout seul si vous passez à un autre onglet ou à une autre appli."],
+        ["Est-ce le Pong officiel ?", "Non. Ping-pong est notre propre jeu, créé pour ce site et inspiré d'un genre classique. Il n'est ni affilié à Atari ni approuvé par Atari. Pong est une marque de son propriétaire."]
+      ]
+    }
+  ],
+  "nameNote": "« Ping-pong » : nom courant en français, avec trait d'union (Wikipédia en français : « tennis de table », couramment appelé ping-pong) ; la marque Pong va seulement dans aka."
+}

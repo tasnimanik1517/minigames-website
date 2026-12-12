@@ -1,0 +1,80 @@
+{
+  "title": "Simon sagt",
+  "aka": ["senso spiel", "senso online", "simon spiel", "simon merkspiel", "simon spiel online", "farben merken spiel", "farbfolge merken", "merkspiel online", "gedächtnisspiel farben", "töne und farben nachspielen"],
+  "seoTitle": "Simon sagt – Das klassische Merkspiel online spielen",
+  "description": "Simon sagt online gratis: Schau zu, wie vier Farbfelder aufleuchten, und spiel die Folge nach. Jede Runde kommt ein Schritt dazu. Hältst du mit?",
+  "tagline": "Folge anschauen. Nachspielen. Bloß nicht vertun.",
+  "time": "2 min",
+  "lede": "Der Tischspiel-Klassiker von 1978, jetzt im Browser. Vier große Farbfelder leuchten in einer Folge auf, jedes mit seinem eigenen Ton, und deine Aufgabe ist es, sie genau nachzuspielen. In Runde eins ist es ein einzelnes Licht. Jede Runde kommt ein Schritt dazu, und je länger die Folge wird, desto schneller wird sie abgespielt. Ein falsches Feld, und die Kette reißt. Wie viele Runden schaffst du, bevor sie dir entgleitet?",
+  "controls": [
+    ["Ein Feld antippen oder anklicken", "Es aufleuchten lassen und seinen Ton spielen"],
+    ["Tasten 1 bis 4 oder die Pfeiltasten", "Grün, Rot, Gelb und Blau der Reihe nach"],
+    ["Pause-Taste oben", "Das Spiel pausieren (pausiert auch von selbst, wenn du den Tab wechselst)"],
+    ["Taste Nochmal spielen", "Eine neue Folge ab Runde eins starten"]
+  ],
+  "sections": [
+    {
+      "h": "So spielst du Simon sagt",
+      "p": [
+        "Drück auf Start und die Felder legen los. Grün, Rot, Gelb und Blau leuchten nacheinander auf, jedes mit seinem eigenen Ton, in einer Folge, die du dir merken musst. Ist die Folge zu Ende, zeigt die Anzeige, dass du dran bist: Tipp die Felder in genau derselben Reihenfolge nach.",
+        "Liegst du richtig, kommt am Ende der Folge ein neuer Schritt dazu. Runde zwei hat also zwei Lichter, Runde drei drei und so weiter. Tippst du auf ein falsches Feld, endet das Spiel genau dort, mit der Zahl der Runden, die du geschafft hast, und einem Abzeichen für dein Gedächtnis. Dein Rekord wird auf diesem Gerät gespeichert."
+      ]
+    },
+    { "controls": true, "h": "Steuerung" },
+    {
+      "h": "So wächst die Folge",
+      "p": [
+        "Die erste Folge ist ein einzelnes Licht, jeder startet also mit einem Erfolg. Jede Runde hängt genau einen Schritt hinten an, die Folge ist also nie eine Überraschung: Alles außer dem neuesten Licht hast du schon einmal nachgespielt.",
+        "Je länger die Folge wird, desto schneller wird sie auch abgespielt. Die ersten Lichter leuchten etwas länger als eine halbe Sekunde, in den späteren Runden ist jedes Licht eher eine Drittelsekunde an. Die Pause zwischen den Lichtern bleibt gleich, der Rhythmus bleibt also gleichmäßig, auch wenn die Töne schneller kommen."
+      ]
+    },
+    {
+      "h": "Simon-Abzeichen",
+      "table": {
+        "head": ["Abzeichen", "Geschaffte Runden"],
+        "rows": [
+          ["🌱 Erster Schritt", "Unter 3"],
+          ["👀 Musterbeobachter", "3 bis 5"],
+          ["🧠 Gedächtnishüter", "6 bis 8"],
+          ["🎵 Melodienjäger", "9 bis 11"],
+          ["⚡ Folgen-Star", "12 bis 15"],
+          ["👑 Simon-Champion", "16 oder mehr"]
+        ]
+      }
+    },
+    {
+      "h": "Das Spielzeug, mit dem alles anfing",
+      "p": [
+        "Simon kam 1978 bei Milton Bradley heraus, entworfen von Ralph Baer, dem Ingenieur hinter der ersten Heimvideospielkonsole, und Howard J. Morrison. Das Tischspielzeug hatte vier große farbige Tasten, Grün, Rot, Gelb und Blau, jede mit einem anderen Ton, und die Spieler mussten die gespielte Folge wiederholen. Es war sofort ein Hit: Die erste Auflage war ausverkauft, und das Spielzeug wird seitdem in der einen oder anderen Form immer noch hergestellt.",
+        "Die vier Töne hier sind dieselben wie beim Original: Grün spielt den höchsten Ton und Blau den tiefsten. Psychologen stellten später fest, dass das Spiel ein schöner Test für das Kurzzeitgedächtnis ist: Die meisten Menschen können sich bequem etwa sieben Schritte merken, und genau dort fängt die Folge an, schwer zu werden. Wer zehn Runden schafft, merkt sich mehr, als die meisten Menschen nach einmaligem Hören wiederholen können."
+      ]
+    },
+    {
+      "h": "Tipps, um dir längere Folgen zu merken",
+      "ol": [
+        "Sag die Farben laut mit, während sie aufleuchten, oder im Kopf: Grün, Rot, Gelb. Wenn du die Folge als Wörter hörst, hat dein Gedächtnis einen zweiten Weg, sie festzuhalten.",
+        "Schau auf die Mitte des Spielfelds, nicht auf das Feld, das gerade leuchtet. Von der Mitte aus siehst du alle vier Felder gleichzeitig und verlierst nicht den Faden, weil du dem Licht hinterherjagst.",
+        "Teil die Folge in Häppchen von drei oder vier, so wie du dir eine Telefonnummer merkst. Eine Folge mit zwölf Schritten ist dann nur noch drei kurze Gruppen.",
+        "Hetz dich nicht, wenn du dran bist. Die Felder warten auf dich, also atme durch, spiel die Folge im Kopf ab und tipp sie dann nach.",
+        "Halte das Handy ruhig und tipp mit dem Zeigefinger. Die großen Felder verzeihen viel, ein quer übers Spielfeld gestreckter Daumen aber nicht."
+      ]
+    },
+    {
+      "h": "Mehr Gedächtnisspiele",
+      "p": [
+        "Für einen weiteren Gedächtnistest deckst du in [[memory-match]] Karten auf und findest jedes Paar. Wenn du lieber deine Reflexe testest statt deines Gedächtnisses, schau im [[reaction-time-test]], wie schnell du tippen kannst. Alle alten Lieblinge findest du unter [[cat:classic|Klassiker]]."
+      ]
+    },
+    {
+      "faq": [
+        ["Wie lang ist die erste Folge?", "Ein Licht. Runde eins ist ein einzelnes Feld, Runde zwei fügt ein zweites Licht hinzu, und jede weitere Runde hängt genau einen Schritt an die Folge an, die du schon kennst."],
+        ["Wird die Folge schneller?", "Ja, ein bisschen. Jedes Licht leuchtet anfangs etwas länger als eine halbe Sekunde und in den späteren Runden eher eine Drittelsekunde. Die Pause zwischen den Lichtern bleibt gleich, der Rhythmus also auch."],
+        ["Was passiert, wenn ich ein falsches Feld antippe?", "Das Spiel endet sofort. Die Runden, die du schon geschafft hast, bleiben dir, und die Ergebniskarte zeigt dein Abzeichen und deinen bisherigen Rekord."],
+        ["Kann ich mit der Tastatur spielen?", "Ja. Die Tasten 1 bis 4 lassen der Reihe nach Grün, Rot, Gelb und Blau aufleuchten, und die Pfeiltasten machen dasselbe: hoch für Grün, rechts für Rot, runter für Gelb und links für Blau."],
+        ["Wird mein Rekord gespeichert?", "Ja. Deine beste Rundenzahl wird in diesem Browser auf diesem Gerät gespeichert und oben auf dem Bildschirm sowie auf der Startkarte angezeigt."]
+      ],
+      "h": "Fragen"
+    }
+  ],
+  "nameNote": "„Simon sagt“: deutscher Name des Spiels, der „Simon“ aufgreift, wie Hasbro das Merkspiel im deutschen Handel verkauft (alternate.de, Smyths Toys AT: „Simon Merkspiel“); „Senso“, der alte deutsche MB-Name, nur in aka."
+}

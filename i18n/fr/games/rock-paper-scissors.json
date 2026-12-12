@@ -1,0 +1,54 @@
+{
+  "title": "Pierre-feuille-ciseaux",
+  "aka": ["pierre feuille ciseaux", "chifoumi", "pierre papier ciseaux", "roche papier ciseaux", "shifumi", "pierre-papier-ciseaux en ligne", "chifoumi en ligne", "jeu pierre feuille ciseaux"],
+  "seoTitle": "Pierre-feuille-ciseaux – Jouez en ligne contre l'ordinateur",
+  "description": "Jouez à Pierre-feuille-ciseaux en ligne contre un ordinateur qui apprend vos habitudes, ou avec un ami en ligne ou sur le même appareil. Gratuit.",
+  "tagline": "Saurez-vous déjouer un ordinateur qui apprend ?",
+  "time": "1–3 min",
+  "lede": "Pierre-feuille-ciseaux contre un ordinateur capable d'apprendre vos habitudes. Jouez des manches à l'infini ou un match en plusieurs manches gagnantes, ou passez l'appareil à un ami.",
+  "controls": [
+    ["R, P ou S", "Jouer pierre (R, de rock), feuille (P, de paper) ou ciseaux (S, de scissors)"],
+    ["Cliquez ou touchez", "Choisir un coup"]
+  ],
+  "sections": [
+    {
+      "h": "Règles",
+      "p": [
+        "Chaque joueur choisit pierre, feuille ou ciseaux, puis les deux mains sont révélées. La pierre casse les ciseaux, les ciseaux coupent la feuille et la feuille enveloppe la pierre. Si les deux joueurs font le même coup, c'est une égalité.",
+        "Jouez des manches à l'infini, ou choisissez un match en 2 manches gagnantes sur 3 ou en 3 sur 5 dans les options. Contre l'ordinateur, votre série de victoires et votre meilleure série sont comptabilisées."
+      ]
+    },
+    { "h": "Commandes", "controls": true },
+    {
+      "h": "Comment l'ordinateur choisit",
+      "dl": [
+        ["Facile", "Il choisit complètement au hasard : chaque coup a exactement la même chance."],
+        ["Normal", "Après quelques manches, il repère le coup que vous jouez le plus et joue souvent celui qui le bat."],
+        ["Difficile", "Il retient ce que vous avez tendance à jouer après vos un ou deux derniers coups et joue la parade. Il ajoute un peu de hasard pour ne pas être prévisible non plus."]
+      ],
+      "p": [
+        "Pour battre le niveau Difficile, évitez les schémas. Rejouer le même coup après une victoire, ou passer systématiquement au coup qui aurait battu votre dernier, sont les habitudes qu'il apprend le plus vite."
+      ]
+    },
+    {
+      "h": "Jouer avec un ami",
+      "p": [
+        "Pour jouer en ligne, touchez Jouer en ligne et envoyez le lien à votre ami. Chacun choisit un coup, et personne ne voit le choix de l'autre tant que les deux n'ont pas joué. Les deux mains sont alors révélées en même temps, et le score est tenu pour vous deux.",
+        "Pour jouer sur le même appareil, choisissez 2 joueurs dans les options. Le joueur 1 touche un coup, qui reste caché. Le joueur 2 choisit à son tour, et les deux mains sont révélées en même temps."
+      ]
+    },
+    {
+      "h": "D'où vient ce jeu",
+      "p": [
+        "En Asie de l'Est, on joue depuis des siècles à des jeux de mains comme celui-ci. La version que presque tout le monde connaît s'est répandue depuis le Japon, où elle s'appelle janken, au cours du XXe siècle. Aujourd'hui, on y joue partout pour trancher une petite décision en un instant."
+      ]
+    },
+    {
+      "h": "Plus de jeux à essayer",
+      "p": [
+        "Si vous aimez deviner les intentions de l'ordinateur, une partie de [[tic-tac-toe]] est l'étape suivante toute trouvée. Pour un pur test de vitesse, mesurez vos réflexes dans le [[reaction-time-test]]. D'autres jeux à deux vous attendent dans [[cat:two-player|jeux à 2 joueurs]]."
+      ]
+    }
+  ],
+  "nameNote": "« Pierre-feuille-ciseaux » : forme la plus répandue et la plus cherchée en France et en Belgique (le titre de l'article de Wikipédia en français est « Pierre-papier-ciseaux ») ; « chifoumi »/« shifumi » (France), « roche-papier-ciseaux » (Québec) et « pierre-papier-ciseaux » vont dans aka."
+}

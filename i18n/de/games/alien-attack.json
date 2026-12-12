@@ -1,0 +1,91 @@
+{
+  "title": "Alien-Angriff",
+  "aka": ["space invaders", "space invaders online", "space invaders spielen", "alien spiel", "aliens abschießen", "weltraum ballerspiel", "weltraum shooter", "invaders spiel", "retro arcade shooter"],
+  "seoTitle": "Alien-Angriff – Retro-Weltraum-Shooter kostenlos online",
+  "description": "Spiel Alien-Angriff gratis: Beweg die Kanone, schieß die Aliens ab, bevor sie landen. Drei Leben, endlose Wellen, ein Bonus-UFO. Ohne Download.",
+  "tagline": "Ein Retro-Arcade-Shooter – knall die Aliens ab, bevor sie landen.",
+  "time": "2 min",
+  "lede": "Der Arcade-Klassiker von 1978, jetzt im Browser. Reihen von Pixel-Invasoren marschieren von oben heran, rücken seitwärts und mit jedem Schritt ein Stück tiefer, und deine kleine grüne Kanone ist das Einzige, was zwischen ihnen und der Erde steht. Schieß sie alle ab, um die Welle zu besiegen. Doch die nächste Welle kommt schneller zurück, und manchmal saust ein rotes UFO oben über den Bildschirm, das 100 Punkte wert ist. Du hast drei Leben, also lass jeden Schuss zählen.",
+  "controls": [
+    ["← → oder A / D, oder auf dem Spielfeld ziehen", "Deine Kanone bewegen"],
+    ["Space oder die Taste FEUER", "Schießen"],
+    ["Pause-Taste oben", "Das Spiel pausieren (pausiert auch von selbst, wenn du den Tab wechselst)"]
+  ],
+  "sections": [
+    {
+      "h": "So spielst du Alien-Angriff",
+      "p": [
+        "Drück auf Start und die Invasoren beginnen ihren Marsch. Beweg deine Kanone mit den Pfeiltasten oder indem du auf dem Spielfeld ziehst, und drück Space oder tipp auf die Taste FEUER, um zu schießen. Deine Schüsse fliegen nach oben und zerstören je einen Invasor. Die Invasoren rücken gemeinsam seitwärts, sinken eine Reihe tiefer, sobald sie einen Rand erreichen, und schießen zurück.",
+        "Du hast drei Leben. Ein Alien-Schuss, der deine Kanone trifft, kostet ein Leben, und erreicht ein Invasor die grüne Bodenlinie, ist das Spiel sofort vorbei. Schieß alle Invasoren ab, um die Welle zu beenden: Du bekommst 100 Bonuspunkte, und eine schnellere Welle rückt nach."
+      ]
+    },
+    { "controls": true, "h": "Steuerung" },
+    {
+      "h": "Punkte",
+      "p": [
+        "Nicht jeder Invasor ist gleich viel wert. Der kleine Tintenfisch ganz oben bringt am meisten, die Krabben in der Mitte sind 20 Punkte wert und die großen Kraken unten 10. Das rote UFO, das ab und zu oben über den Bildschirm fliegt, ist 100 Punkte wert: Schieß es ab, wann immer du es siehst."
+      ],
+      "table": {
+        "head": ["Ziel", "Punkte"],
+        "rows": [
+          ["👾 Tintenfisch (oberste Reihe)", "30"],
+          ["🦀 Krabbe (mittlere Reihen)", "20"],
+          ["🐙 Krake (untere Reihen)", "10"],
+          ["🛸 Rotes UFO", "100"],
+          ["🏆 Bonus für eine besiegte Welle", "100"]
+        ]
+      }
+    },
+    {
+      "h": "Invasoren-Ränge",
+      "table": {
+        "head": ["Rang", "Punkte"],
+        "rows": [
+          ["🚀 Erster Schuss", "Unter 100"],
+          ["👾 Invasorenjäger", "100 bis 299"],
+          ["🛡️ Erdverteidiger", "300 bis 599"],
+          ["🏆 Weltraum-Ass", "600 bis 999"],
+          ["💎 Galaxiewächter", "1.000 bis 1.499"],
+          ["👑 Alien-Champion", "1.500 oder mehr"]
+        ]
+      }
+    },
+    {
+      "h": "Das Spiel, das einen Hype auslöste",
+      "p": [
+        "Space Invaders erschien 1978 in Japan bei Taito, entworfen von Tomohiro Nishikado. Es war eines der ersten Ballerspiele mit einem festen Bildschirm voller Gegner, die sich als Gruppe bewegten, und es wurde zum Phänomen: Spielhallen füllten sich mit seinen Automaten, und angeblich wurden in Japan sogar die 100-Yen-Münzen knapp, weil Spieler sie massenhaft in die Geräte warfen.",
+        "Nishikado baute das Spiel auf Hardware, die kaum so viele Sprites gleichzeitig bewegen konnte, und das berühmte Schnellerwerden war ein Zufall: Je mehr Invasoren du abschießt, desto weniger Sprites muss der Prozessor zeichnen, und desto schneller bewegen sich die Überlebenden. Dieses Verhalten bleibt hier erhalten: Die letzten Invasoren einer Welle sind die schnellsten und die gefährlichsten."
+      ]
+    },
+    {
+      "h": "Tipps, um die Erde zu verteidigen",
+      "ol": [
+        "Schieß zuerst die unteren Reihen ab. Die Invasoren unten sind der Landung am nächsten, und eine leergeräumte Spalte öffnet dir eine Schussbahn zu den Reihen darüber.",
+        "Bleib unter einer Lücke, nicht unter einer Spalte. Alien-Schüsse kommen vom untersten Invasor jeder Spalte, der sicherste Platz ist also unter einer Spalte, die du schon geräumt hast.",
+        "Nutze die Ränder. Die Invasoren sinken eine Reihe, wenn sie einen Rand erreichen, also lass sie marschieren: Jede Wende bringt sie tiefer, und deine Schüsse werden leichter, je schmaler die Formation wird.",
+        "Halt Ausschau nach dem UFO. Es flitzt schnell oben vorbei und ist 100 Punkte wert, mehr als drei Tintenfische. Jag ihm aber nie so weit hinterher, dass du in einen Alien-Schuss läufst.",
+        "Ziel, statt wild zu ballern. Es können nur drei deiner Schüsse gleichzeitig auf dem Bildschirm sein, wildes Feuern verschwendet also Schüsse. Warte, bis ein Invasor in deiner Schusslinie ist, dann drück ab.",
+        "Zieh auf dem Handy mit einem Daumen zum Lenken und tipp mit dem anderen auf FEUER. Die Kanone folgt deinem Finger, du kannst also in Bewegung bleiben, während du schießt."
+      ]
+    },
+    {
+      "h": "Mehr Arcade-Spiele",
+      "p": [
+        "Für einen weiteren schnellen Klassiker nach dem Motto „nur noch eine Runde“ zerschlägst du in [[brick-breaker]] die Steine oder haust in [[whack-a-mole]] die Maulwürfe. Wenn du lieber fliegst statt schießt, flatter in [[flying-bird]] durch die Röhren. Alle schnellen Spiele für zwischendurch findest du unter [[cat:arcade|Arcade-Spiele]]."
+      ]
+    },
+    {
+      "faq": [
+        ["Wie bewege ich mich und wie schieße ich?", "Beweg dich mit den Pfeiltasten links und rechts oder mit A und D, oder zieh den Finger über das Spielfeld. Drück Space oder tipp auf die gelbe Taste FEUER, um zu schießen."],
+        ["Wie viele Leben habe ich?", "Drei. Ein Alien-Schuss, der deine Kanone trifft, kostet ein Leben, und die Kanone kommt mit einem kurzen Schutz zurück, damit du nicht zweimal auf einmal getroffen wirst."],
+        ["Was passiert, wenn die Invasoren unten ankommen?", "Das Spiel endet sofort, auch wenn du noch Leben übrig hast. Die grüne Linie unten ist die letzte Verteidigungslinie."],
+        ["Warum werden die Invasoren schneller?", "Das war schon immer so. Je mehr Invasoren du zerstörst, desto weniger müssen sich bewegen, also rücken die Überlebenden schneller vor, und jede neue Welle startet schneller als die letzte."],
+        ["Wie viel ist das rote UFO wert?", "100 Punkte. Es fliegt ab und zu schnell oben über den Bildschirm. Schieß es ab, sobald du freie Schussbahn hast."],
+        ["Wird mein Rekord gespeichert?", "Ja. Dein Rekord wird in diesem Browser auf diesem Gerät gespeichert und oben auf dem Bildschirm sowie auf der Startkarte angezeigt."],
+        ["Ist das das offizielle Space Invaders?", "Nein. Alien-Angriff ist unser eigenes Spiel, für diese Seite gemacht und von einem klassischen Genre inspiriert. Es steht in keiner Verbindung zu Taito und wird nicht von Taito unterstützt. Space Invaders ist eine Marke des jeweiligen Inhabers."]
+      ],
+      "h": "Fragen"
+    }
+  ],
+  "nameNote": "„Alien-Angriff“: beschreibender, markenfreier Name; deutsche Portale führen das Genre als Ballerspiele/Weltraum-Shooter (Poki DE Kategorie „Ballerspiele“), Space Invaders nur in aka."
+}

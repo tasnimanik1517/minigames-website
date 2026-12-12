@@ -1,0 +1,79 @@
+{
+  "title": "Flipper",
+  "aka": ["jeu de flipper", "flipper gratuit", "flipper en ligne", "jouer au flipper", "flipper arcade", "pinball", "machine à flipper", "jeu de flipper gratuit"],
+  "seoTitle": "Flipper – Jouez au flipper d'arcade en ligne gratuit",
+  "description": "Flipper gratuit en ligne : actionnez les batteurs, faites rebondir la bille sur les bumpers et ne la perdez pas. 3 billes et un jackpot de 500 points.",
+  "tagline": "Trois billes. Deux batteurs. Ne la laissez pas filer.",
+  "time": "2 min",
+  "lede": "Le classique des salles d'arcade, réduit à une seule table lumineuse. Une bille argentée tombe du haut, rebondit sur trois bumpers éclatants, fait claquer les lance-pierres et retombe vers l'espace entre vos deux batteurs : à vous de la garder en jeu. Chaque bumper vaut 100 points, chaque lance-pierre 10, et si vous allumez les trois bumpers avec la même bille, vous décrochez un jackpot de 500 points. Vous avez trois billes, et la table ne pardonne jamais un coup de batteur trop tardif.",
+  "controls": [
+    ["Flèche gauche ou touche Z", "Actionner le batteur gauche"],
+    ["Flèche droite ou touche /", "Actionner le batteur droit"],
+    ["Touchez la moitié gauche ou droite de la table", "Actionner le batteur de ce côté (maintenez pour le garder levé)"],
+    ["Espace ou touchez l'écran", "Lancer la bille"],
+    ["Bouton pause en haut", "Mettre le jeu en pause (il se met aussi en pause tout seul si vous changez d'onglet)"],
+    ["Bouton Rejouer", "Recommencer une partie avec trois billes"]
+  ],
+  "sections": [
+    {
+      "h": "Comment jouer au flipper",
+      "p": [
+        "Appuyez sur Commencer, puis touchez l'écran ou appuyez sur Espace pour lancer la bille. Elle file vers le haut à travers les bumpers et redescend vers vos batteurs. Actionnez-les au bon moment pour la renvoyer en haut de la table : le batteur gauche, c'est la flèche gauche ou la touche Z, le batteur droit, la flèche droite ou la touche /, et sur téléphone vous touchez la moitié gauche ou droite de la table. Maintenez un batteur levé pour bloquer la bille et la laisser se stabiliser avant de tirer.",
+        "La bille est perdue quand elle tombe entre les deux batteurs, au-delà des guides inclinés. Vous avez trois billes par partie. Quand la troisième est perdue, la partie est terminée et votre score est définitif. Si vous battez votre record, le nouveau est enregistré sur cet appareil."
+      ]
+    },
+    { "h": "Commandes", "controls": true },
+    {
+      "h": "Comment marquer des points",
+      "p": [
+        "Chaque coup sur un bumper vaut 100 points, et un bumper touché reste allumé jusqu'à la fin de la bille. Allumez les trois bumpers avec la même bille et vous décrochez un jackpot de 500 points, puis les lumières s'éteignent et vous pouvez le gagner à nouveau. Chaque coup sur un lance-pierre vaut 10 points, et passer dans un couloir allume une étoile pour 50 points ; allumez les deux étoiles avec la même bille pour un bonus couloirs de 250 points.",
+        "Pas de chrono ni de niveaux : la seule chose qui met fin à une bille, c'est de la perdre. Un long échange rapporte bien plus qu'un rebond chanceux, car chaque bumper touché en montant, ce sont 100 points de plus."
+      ],
+      "table": {
+        "head": ["Ce qui se passe", "Points"],
+        "rows": [
+          ["Coup sur un bumper", "100"],
+          ["Les trois bumpers allumés avec une bille", "Jackpot de 500"],
+          ["Coup sur un lance-pierre", "10"],
+          ["Couloir", "50"],
+          ["Les deux couloirs allumés avec une bille", "Bonus de 250"]
+        ]
+      }
+    },
+    {
+      "h": "Du premier flipper aux salles d'arcade",
+      "p": [
+        "Le flipper est né du jeu de bagatelle, un jeu de salon où l'on propulsait des billes sur une planche inclinée hérissée de clous. La première machine à pièces, Baffle Ball, est apparue en 1931, et les batteurs qui définissent le jeu aujourd'hui ont été ajoutés en 1947 sur le Humpty Dumpty de Gottlieb : avant, les joueurs ne pouvaient que regarder la bille tomber.",
+        "Dans les années 1970 et 1980, le flipper était incontournable dans toutes les salles d'arcade, avec scores électroniques, lumières clignotantes et effets sonores, et The Addams Family (1992) est devenu le flipper le plus vendu de tous les temps. Cette table en garde l'essentiel : deux batteurs, trois bumpers et une bille qui ne demande qu'à filer."
+      ]
+    },
+    {
+      "h": "Astuces pour un plus gros score",
+      "ol": [
+        "Actionnez le batteur une fraction de seconde en retard plutôt qu'en avance. La bille doit être près du batteur quand il se lève, pour partir haut et droit plutôt que sur le côté.",
+        "Visez les bumpers, pas les murs. Une bille envoyée au milieu de la table retombe à travers les bumpers, où chaque coup vaut 100 points.",
+        "Bloquez la bille quand elle roule lentement : levez un batteur, laissez-la se poser, puis tirez quand vous êtes prêt à viser.",
+        "Surveillez les lumières des bumpers. S'il y en a deux allumées, le jackpot n'est plus qu'à un bon coup : visez le bumper éteint.",
+        "Sur téléphone, tenez l'appareil à deux mains et touchez avec les pouces : pouce gauche pour le batteur gauche, pouce droit pour le droit."
+      ]
+    },
+    {
+      "h": "Plus de jeux d'arcade",
+      "p": [
+        "Si vous aimez faire rebondir une balle sur une table, dirigez la raquette et cassez des briques dans [[brick-breaker]]. Pour tester vos réflexes plus vite face à une flotte extraterrestre, essayez [[alien-attack]]. Retrouvez tous les jeux rapides façon fête foraine dans [[cat:arcade|jeux d'arcade]]."
+      ]
+    },
+    {
+      "h": "Questions",
+      "faq": [
+        ["Comment actionner les batteurs ?", "La flèche gauche ou Z actionne le batteur gauche, la flèche droite ou / le batteur droit. Sur téléphone, touchez la moitié gauche ou droite de la table. Maintenez pour garder un batteur levé."],
+        ["Combien de billes ai-je ?", "Trois billes par partie. Une bille est terminée quand elle tombe entre les batteurs, et la partie se termine quand la troisième est perdue."],
+        ["Comment gagner le jackpot ?", "Touchez les trois bumpers avec la même bille. Chaque bumper reste allumé une fois touché, et allumer le troisième rapporte 500 points et éteint les lumières."],
+        ["Que sont les couloirs ?", "Les deux cercles à étoile à gauche et à droite de la table. Faites passer la bille dans l'un d'eux pour l'allumer et gagner 50 points ; allumez les deux avec la même bille pour un bonus de 250 points."],
+        ["Mon meilleur score est-il enregistré ?", "Oui. Votre meilleur score est enregistré dans ce navigateur, sur cet appareil, et il est affiché en haut de l'écran et sur l'écran de départ."],
+        ["Peut-on mettre le jeu en pause ?", "Oui. Utilisez le bouton pause en haut. Le jeu se met aussi en pause tout seul si vous passez à un autre onglet ou à une autre appli : la bille ne file jamais pendant que vous ne regardez pas."]
+      ]
+    }
+  ],
+  "nameNote": "« Flipper » : le nom du jeu en français (article « Flipper » de Wikipédia en français, portails de jeux) ; « pinball » et « machine à flipper » vont dans aka. Les flippers (palettes) s'appellent « batteurs » chez les joueurs francophones."
+}

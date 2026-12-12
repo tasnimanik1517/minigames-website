@@ -1,0 +1,91 @@
+{
+  "title": "Attaque extraterrestre",
+  "aka": ["jeu d'extraterrestres", "jeu de tir spatial", "envahisseurs de l'espace", "jeu de vaisseau spatial", "shoot them up rétro", "space invaders", "space invaders en ligne", "jeu d'arcade de tir"],
+  "seoTitle": "Attaque extraterrestre – Jeu de tir spatial rétro gratuit",
+  "description": "Jouez à Attaque extraterrestre : déplacez votre canon, abattez les aliens qui descendent et empêchez-les d'atterrir. 3 vies et un OVNI bonus.",
+  "tagline": "Un jeu de tir d'arcade rétro : pulvérisez les aliens avant qu'ils n'atterrissent.",
+  "time": "2 min",
+  "lede": "Le classique d'arcade de 1978, directement dans votre navigateur. Des rangées d'envahisseurs en pixels descendent du haut de l'écran, avançant de côté et se rapprochant à chaque pas, et votre petit canon vert est la seule chose qui les sépare de la Terre. Abattez-les tous pour terminer la vague, mais la suivante revient plus vite, et un OVNI rouge traverse parfois le haut de l'écran pour 100 points. Vous avez trois vies : que chaque tir compte.",
+  "controls": [
+    ["← → ou A / D, ou glissez sur le plateau", "Déplacer votre canon"],
+    ["Espace, ou le bouton FEU", "Tirer"],
+    ["Bouton pause en haut", "Mettre le jeu en pause (il se met aussi en pause tout seul si vous changez d'onglet)"]
+  ],
+  "sections": [
+    {
+      "h": "Comment jouer à Attaque extraterrestre",
+      "p": [
+        "Appuyez sur Commencer et les envahisseurs entament leur marche. Déplacez votre canon avec les flèches ou en faisant glisser le doigt sur le plateau, et appuyez sur Espace, ou touchez le bouton FEU, pour tirer. Vos projectiles montent et détruisent chacun un envahisseur. Les envahisseurs se déplacent ensemble sur le côté, descendent d'une rangée chaque fois qu'ils atteignent un bord, et vous tirent dessus.",
+        "Vous avez trois vies. Un tir alien qui touche votre canon vous coûte une vie, et si un envahisseur atteint la ligne verte du sol, la partie s'arrête aussitôt. Détruisez tous les envahisseurs pour terminer la vague : vous gagnez un bonus de 100 points et une vague plus rapide prend sa place."
+      ]
+    },
+    { "h": "Commandes", "controls": true },
+    {
+      "h": "Points",
+      "p": [
+        "Tous les envahisseurs ne se valent pas. Le petit calmar du haut rapporte le plus, les crabes du milieu valent 20 et les grosses pieuvres du bas valent 10. L'OVNI rouge qui traverse parfois le haut de l'écran vaut 100 points : tirez dessus dès que vous le voyez."
+      ],
+      "table": {
+        "head": ["Cible", "Points"],
+        "rows": [
+          ["👾 Calmar (rangée du haut)", "30"],
+          ["🦀 Crabe (rangées du milieu)", "20"],
+          ["🐙 Pieuvre (rangées du bas)", "10"],
+          ["🛸 OVNI rouge", "100"],
+          ["🏆 Bonus de fin de vague", "100"]
+        ]
+      }
+    },
+    {
+      "h": "Rangs de défenseur",
+      "table": {
+        "head": ["Rang", "Points"],
+        "rows": [
+          ["🚀 Premier tir", "Moins de 100"],
+          ["👾 Chasseur d'envahisseurs", "De 100 à 299"],
+          ["🛡️ Défenseur de la Terre", "De 300 à 599"],
+          ["🏆 As de l'espace", "De 600 à 999"],
+          ["💎 Gardien de la galaxie", "De 1 000 à 1 499"],
+          ["👑 Champion anti-aliens", "1 500 ou plus"]
+        ]
+      }
+    },
+    {
+      "h": "Le jeu qui a déclenché une folie",
+      "p": [
+        "Space Invaders est sorti au Japon en 1978, édité par Taito et conçu par Tomohiro Nishikado. C'était l'un des premiers jeux de tir avec un écran fixe d'ennemis se déplaçant en groupe, et il est devenu un phénomène : les salles d'arcade se sont remplies de ses bornes, et on raconte qu'il aurait provoqué une pénurie de pièces de 100 yens au Japon, tant les joueurs en glissaient dans les machines.",
+        "Nishikado a conçu le jeu sur un matériel qui arrivait à peine à déplacer autant de sprites, et la fameuse accélération était un accident : plus vous abattez d'envahisseurs, moins le processeur a de sprites à afficher, et plus les survivants vont vite. Le jeu garde ce comportement ici : les derniers envahisseurs d'une vague sont les plus rapides, et les plus dangereux."
+      ]
+    },
+    {
+      "h": "Astuces pour défendre la Terre",
+      "ol": [
+        "Visez d'abord les rangées du bas. Ce sont les envahisseurs les plus proches de l'atterrissage, et vider une colonne ouvre un couloir vers les rangées du dessus.",
+        "Restez sous un trou, pas sous une colonne. Les tirs aliens partent de l'envahisseur le plus bas de chaque colonne : l'endroit le plus sûr est sous une colonne que vous avez déjà vidée.",
+        "Profitez des bords. Les envahisseurs descendent d'une rangée quand ils touchent un bord : laissez-les avancer. Chaque demi-tour les rapproche, et vos tirs deviennent plus faciles à mesure que la formation se resserre.",
+        "Guettez l'OVNI. Il traverse le haut de l'écran très vite et vaut 100 points, plus que trois calmars, mais ne le poursuivez jamais au point de foncer dans un tir alien.",
+        "Visez, ne mitraillez pas. Vous ne pouvez avoir que trois de vos projectiles à l'écran : tirer au hasard gaspille des tirs. Attendez qu'un envahisseur soit dans votre ligne de mire, puis tirez.",
+        "Sur téléphone, déplacez le canon avec un pouce et touchez FEU avec l'autre. Le canon suit votre doigt : vous pouvez bouger tout en tirant."
+      ]
+    },
+    {
+      "h": "Plus de jeux d'arcade",
+      "p": [
+        "Pour un autre classique rapide dont on relance toujours une partie, cassez les briques dans [[brick-breaker]] ou tapez les taupes dans [[whack-a-mole]]. Si vous préférez voler plutôt que tirer, battez des ailes entre les tuyaux dans [[flying-bird]]. Retrouvez tous les jeux rapides et addictifs dans [[cat:arcade|jeux d'arcade]]."
+      ]
+    },
+    {
+      "h": "Questions",
+      "faq": [
+        ["Comment se déplacer et tirer ?", "Déplacez-vous avec les flèches gauche et droite ou A et D, ou faites glisser le doigt sur le plateau. Appuyez sur Espace, ou touchez le bouton jaune FEU, pour tirer."],
+        ["Combien de vies ai-je ?", "Trois. Un tir alien qui touche votre canon vous coûte une vie, et le canon revient avec un court instant de protection, pour ne pas être touché deux fois d'un coup."],
+        ["Que se passe-t-il si les envahisseurs atteignent le bas ?", "La partie s'arrête aussitôt, même s'il vous reste des vies. La ligne verte en bas est la dernière ligne de défense."],
+        ["Pourquoi les envahisseurs accélèrent-ils ?", "Ils l'ont toujours fait. Plus vous en détruisez, moins il y en a à déplacer, et plus les survivants avancent vite. En plus, chaque nouvelle vague démarre plus vite que la précédente."],
+        ["Combien vaut l'OVNI rouge ?", "100 points. Il traverse le haut de l'écran de temps en temps, à toute vitesse. Tirez dessus dès que vous avez la voie libre."],
+        ["Mon meilleur score est-il enregistré ?", "Oui. Votre meilleur score est enregistré dans ce navigateur, sur cet appareil, et il est affiché en haut de l'écran et sur l'écran de départ."],
+        ["Est-ce le Space Invaders officiel ?", "Non. Attaque extraterrestre est notre propre jeu, créé pour ce site et inspiré d'un genre classique. Il n'est ni affilié à Taito ni approuvé par Taito. Space Invaders est une marque de son propriétaire."]
+      ]
+    }
+  ],
+  "nameNote": "« Attaque extraterrestre » : traduction naturelle du nom original, sans marque ; en français ce genre se cherche sous la marque Space Invaders et sous « jeu de tir spatial » ou « shoot them up » ; ces formes vont dans aka."
+}

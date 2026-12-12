@@ -1,0 +1,94 @@
+{
+  "title": "Éclate-bulles",
+  "aka": ["jeu de bulles", "jeux de bulles gratuit", "jeu de tir à bulles", "éclater des bulles", "bubble shooter", "bubble shooter gratuit", "bubble shooter en ligne", "jeu de boules de couleur"],
+  "seoTitle": "Éclate-bulles – Jeu de bulles gratuit en ligne",
+  "description": "Jouez à Éclate-bulles gratuitement : visez avec le canon, associez 3 bulles de même couleur ou plus et videz le plateau avant la ligne rouge.",
+  "tagline": "Visez. Tirez. Éclatez-en trois ou plus, avant que tout ne descende.",
+  "time": "2 min",
+  "lede": "Le grand classique du jeu détente, directement dans votre navigateur. Un plafond de bulles colorées et brillantes pend en haut de l'écran, et votre canon attend en bas, chargé et prêt à tirer. Visez, tirez et réunissez au moins trois bulles de la même couleur pour les faire éclater, puis regardez celles qui restent suspendues dans le vide tomber pour des points bonus. Videz tout le plateau pour passer au niveau suivant, mais attention : chaque série de tirs qui n'éclatent rien fait descendre le plafond d'une rangée vers la ligne rouge.",
+  "controls": [
+    ["Faites glisser le doigt sur le plateau ou bougez la souris", "Viser avec le canon"],
+    ["Relâchez le doigt, cliquez ou appuyez sur Espace", "Tirer une bulle"],
+    ["Flèches gauche / droite", "Viser aussi"],
+    ["Bouton TIRER en bas", "Tirer sur téléphone"],
+    ["Bouton pause en haut", "Mettre le jeu en pause (il se met aussi en pause tout seul si vous changez d'onglet)"]
+  ],
+  "sections": [
+    {
+      "h": "Comment jouer à Éclate-bulles",
+      "p": [
+        "Appuyez sur Commencer et un plateau de bulles colorées apparaît, sur cinq rangées. Faites glisser le doigt ou la souris sur le plateau pour orienter le canon : une ligne pointillée montre la trajectoire de votre bulle, rebond sur la paroi compris. Relâchez pour tirer. La bulle se colle au plateau là où elle arrive.",
+        "Réunissez au moins trois bulles de la même couleur et elles éclatent, pour 10 points chacune. Les bulles qui se retrouvent suspendues sans rien au-dessus tombent aussi, et rapportent elles aussi 10 points chacune. Videz le plateau pour terminer le niveau : vous gagnez un bonus et un nouveau plateau apparaît, un peu plus profond et, à partir du niveau 3, avec une cinquième couleur. Mais tous les six tirs qui n'éclatent rien, le plafond entier descend d'une rangée, et si une bulle franchit la ligne rouge, la partie est terminée."
+      ]
+    },
+    { "h": "Commandes", "controls": true },
+    {
+      "h": "Points et niveaux",
+      "p": [
+        "Chaque bulle éclatée vaut 10 points, et un groupe de cinq bulles ou plus rapporte en plus un bonus de 50 points. Les bulles qui tombent parce qu'elles ont perdu leur appui valent aussi 10 points chacune : un tir bien placé qui décroche toute une grappe peut donc rapporter bien plus que les trois bulles qu'il a éclatées.",
+        "Terminer un niveau rapporte 150 points plus 50 par niveau : le bonus du niveau 1 est donc de 200. Le niveau 1 commence avec cinq rangées et quatre couleurs ; le niveau 3 ajoute une sixième rangée et une cinquième couleur, le violet. Le plafond descend tous les six tirs sans bulle éclatée, alors éclatez régulièrement pour le garder en hauteur."
+      ],
+      "table": {
+        "head": ["Ce qui se passe", "Points"],
+        "rows": [
+          ["Une bulle éclatée", "10"],
+          ["Groupe de cinq bulles ou plus", "50 de bonus"],
+          ["Une bulle tombée", "10"],
+          ["Bonus de fin de niveau", "150 + 50 par niveau"]
+        ]
+      }
+    },
+    {
+      "h": "Badges de bulles",
+      "table": {
+        "head": ["Badge", "Points"],
+        "rows": [
+          ["🫧 Première bulle", "Moins de 100"],
+          ["🎯 Fine gâchette", "De 100 à 249"],
+          ["💥 Expert de l'éclat", "De 250 à 499"],
+          ["🌈 Maître des bulles", "De 500 à 899"],
+          ["🏆 Nettoyeur de plateau", "De 900 à 1 499"],
+          ["👑 Champion des bulles", "1 500 ou plus"]
+        ]
+      }
+    },
+    {
+      "h": "De la salle d'arcade au navigateur",
+      "p": [
+        "Les jeux de tir à bulles sont nés avec Puzzle Bobble, sorti par Taito en 1994 et appelé Bust-A-Move hors du Japon. Deux petits dragons y lançaient des bulles colorées sur un plateau, et en réunir trois les faisait éclater : exactement la règle de ce jeu. Ces dragons, Bub et Bob (Bubblun et Bobblun au Japon), étaient déjà célèbres grâce à Bubble Bobble, le jeu d'arcade de Taito sorti en 1986, où ils enfermaient leurs ennemis dans des bulles avant de les éclater.",
+        "Une dizaine d'années plus tard, l'idée est passée sur le Web, où un simple Bubble Shooter joué à la souris est devenu l'un des jeux détente les plus joués des années 2000. Pas de vies, pas de chrono, juste viser et éclater : la formule n'a presque pas changé depuis, parce qu'elle n'en a jamais eu besoin. La version proposée ici garde les règles classiques : quatre couleurs au départ, une cinquième à partir du niveau 3, et un plafond qui descend quand vous n'éclatez plus rien."
+      ]
+    },
+    {
+      "h": "Astuces pour éclater plus de bulles",
+      "ol": [
+        "Visez le bas d'une grappe, pas le haut. En éclatant les bulles les plus basses d'un groupe, vous décrochez tout ce qui se trouve au-dessus, et les bulles qui tombent rapportent autant que celles qui éclatent.",
+        "Servez-vous des parois. Une bulle rebondit une fois sur la paroi latérale : un tir en biais peut atteindre une couleur cachée derrière une colonne que vous ne pouvez pas toucher en ligne droite.",
+        "Suivez la ligne pointillée. Elle montre le rebond et s'arrête là où votre bulle va se poser : vérifiez un tir délicat avant de vous lancer.",
+        "Gérez vos couleurs. Le canon charge toujours une couleur encore présente sur le plateau, et la bulle suivante est affichée à côté du canon : prévoyez deux tirs à l'avance, pas un seul.",
+        "Éliminez complètement une couleur quand c'est possible. Avec moins de couleurs sur le plateau, le canon charge plus souvent celles dont vous avez besoin.",
+        "Sur téléphone, visez avec un pouce et appuyez sur TIRER avec l'autre. Le canon suit votre doigt : vous pouvez ajuster jusqu'au dernier moment."
+      ]
+    },
+    {
+      "h": "Plus de jeux d'arcade",
+      "p": [
+        "Pour un autre classique dont on relance toujours une partie, cassez les briques dans [[brick-breaker]] ou tranchez les fruits dans [[fruit-slice]]. Si vous préférez tester votre mémoire plutôt que votre visée, répétez la séquence dans [[simon-says]]. Retrouvez tous les jeux rapides et addictifs dans [[cat:arcade|jeux d'arcade]]."
+      ]
+    },
+    {
+      "h": "Questions",
+      "faq": [
+        ["Combien de bulles faut-il réunir ?", "Au moins trois de la même couleur, qui se touchent. Une paire n'éclate pas : la bulle reste simplement collée au plateau."],
+        ["Que deviennent les bulles suspendues dans le vide ?", "Elles tombent. Dès que votre tir est résolu, toute bulle qui n'est plus reliée au plafond quitte le plateau et rapporte 10 points."],
+        ["Quand le plafond descend-il ?", "Après chaque série de six tirs qui n'éclatent rien. Un tir qui éclate des bulles remet le compteur à zéro, donc en éclatant régulièrement vous gardez le plateau en hauteur. Le compte à rebours est affiché en haut, à côté de « Descente dans »."],
+        ["Peut-on faire rebondir les tirs sur les parois ?", "Oui. Une bulle rebondit une fois sur les parois gauche et droite, et la ligne de visée pointillée montre ce rebond : vous pouvez atteindre des couleurs cachées derrière d'autres bulles."],
+        ["Que se passe-t-il si les bulles franchissent la ligne rouge ?", "La partie s'arrête immédiatement. La ligne rouge en pointillés près du bas est la dernière ligne de défense : toute bulle qui la touche met fin à la partie, même si vous étiez sur le point de terminer le niveau."],
+        ["Combien y a-t-il de couleurs ?", "Quatre au départ : rouge, bleu, vert et jaune. À partir du niveau 3, une cinquième couleur, le violet, arrive sur le plateau, qui commence aussi une rangée plus bas."],
+        ["Mon meilleur score est-il enregistré ?", "Oui. Votre meilleur score est enregistré dans ce navigateur, sur cet appareil, et il est affiché en haut de l'écran et sur l'écran de départ."],
+        ["Est-ce le Bubble Shooter officiel ?", "Non. Éclate-bulles est notre propre jeu, créé pour ce site et inspiré d'un genre classique. Il n'est ni affilié à ses propriétaires ni approuvé par eux. Bubble Shooter est une marque de son propriétaire."]
+      ]
+    }
+  ],
+  "nameNote": "« Éclate-bulles » : nom descriptif sans marque, sur le modèle de « casse-briques ». En français, ce genre se cherche surtout sous la marque Bubble Shooter (Poki FR : poki.com/fr/bulles « Jeux de Bubble Shooter ») et sous « jeu de tir à bulles » (App Store FR), qui vont dans aka."
+}

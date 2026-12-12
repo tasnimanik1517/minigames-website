@@ -1,0 +1,54 @@
+{
+  "title": "Schere, Stein, Papier",
+  "aka": ["schere stein papier", "schnick schnack schnuck", "stein schere papier", "ching chang chong", "schere stein papier online", "schere stein papier gegen computer", "schere stein papier zu zweit", "janken"],
+  "seoTitle": "Schere, Stein, Papier – Online gegen den Computer spielen",
+  "description": "Spiel Schere, Stein, Papier online gegen einen Computer, der deine Muster lernt, oder mit Freunden online oder an einem Gerät. Gratis, ohne Download.",
+  "tagline": "Kannst du einen Computer austricksen, der dazulernt?",
+  "time": "1–3 min",
+  "lede": "Schere, Stein, Papier gegen einen Computer, der deine Gewohnheiten lernen kann. Spiel endlos viele Runden oder ein Match über mehrere Gewinnrunden, oder gib das Gerät an einen Freund weiter.",
+  "controls": [
+    ["R, P oder S", "Stein (R), Papier (P) oder Schere (S) spielen"],
+    ["Klicken oder tippen", "Ein Symbol wählen"]
+  ],
+  "sections": [
+    {
+      "h": "Regeln",
+      "p": [
+        "Du und dein Gegner wählt jeweils Schere, Stein oder Papier, dann werden beide Hände gezeigt. Stein schleift Schere, Schere schneidet Papier, und Papier wickelt Stein ein. Zweimal dasselbe Symbol ist ein Unentschieden.",
+        "Spiel endlos viele Runden oder wähl in den Optionen ein Match über drei oder fünf Runden (Best of 3 oder Best of 5). Gegen den Computer werden deine aktuelle Siegesserie und deine beste Serie mitgezählt."
+      ]
+    },
+    { "h": "Steuerung", "controls": true },
+    {
+      "h": "So wählt der Computer",
+      "dl": [
+        ["Leicht", "Wählt völlig zufällig, jedes Symbol hat also dieselbe Chance."],
+        ["Normal", "Merkt sich nach ein paar Runden, welches Symbol du am häufigsten nimmst, und spielt oft das, was es schlägt."],
+        ["Schwer", "Merkt sich, was du nach deinen letzten ein oder zwei Zügen gern spielst, und kontert. Dazu kommt etwas Zufall, damit auch er nicht berechenbar ist."]
+      ],
+      "p": [
+        "Um Schwer zu schlagen, vermeide Muster. Nach einem Sieg dasselbe noch mal zu spielen oder immer zu dem Symbol zu wechseln, das deinen letzten Zug geschlagen hätte, sind die Gewohnheiten, die er am schnellsten lernt."
+      ]
+    },
+    {
+      "h": "Mit Freunden spielen",
+      "p": [
+        "Um online zu spielen, tipp auf „Online spielen“ und schick den Link an deinen Freund. Ihr wählt beide ein Symbol, und keiner von euch sieht die Wahl des anderen, bevor beide gewählt haben. Dann werden beide Hände gleichzeitig aufgedeckt, und der Punktestand wird für euch beide geführt.",
+        "Um an einem Gerät zu spielen, wähl in den Optionen „2 Spieler“. Spieler 1 tippt auf ein Symbol, das verdeckt bleibt. Dann wählt Spieler 2, und beide Hände werden gleichzeitig aufgedeckt."
+      ]
+    },
+    {
+      "h": "Woher das Spiel kommt",
+      "p": [
+        "Handspiele wie dieses werden in Ostasien seit Jahrhunderten gespielt. Die Version, die heute fast die ganze Welt kennt, verbreitete sich im 20. Jahrhundert von Japan aus, wo sie Janken heißt. Heute wird damit überall auf der Welt im Handumdrehen entschieden, wenn eine schnelle Entscheidung her muss."
+      ]
+    },
+    {
+      "h": "Weitere Spiele zum Ausprobieren",
+      "p": [
+        "Wenn es dir Spaß macht, den Computer zu durchschauen, ist eine Runde [[tic-tac-toe]] der logische nächste Schritt. Für einen reinen Geschwindigkeitstest schau im [[reaction-time-test]], wie schnell du reagierst. Noch mehr Spiele für zwei findest du unter [[cat:two-player|Spiele für 2 Spieler]]."
+      ]
+    }
+  ],
+  "nameNote": "„Schere, Stein, Papier“: übliche Reihenfolge im deutschen Sprachraum (de.wikipedia „Schere, Stein, Papier“; Varianten „Schnick, Schnack, Schnuck“ und „Ching, Chang, Chong“ laut de-academic/Berliner Kurier) – Varianten in aka."
+}

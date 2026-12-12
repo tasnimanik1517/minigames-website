@@ -1,0 +1,77 @@
+{
+  "title": "Jeu de bijoux",
+  "aka": ["jeux de bijoux", "match 3", "jeux de match 3", "aligner 3 bijoux", "jeu de diamants", "jeu de gemmes", "bejeweled", "jeu comme candy crush"],
+  "seoTitle": "Jeu de bijoux – Match 3 gratuit en ligne",
+  "description": "Jeu de bijoux gratuit : échangez deux bijoux voisins pour en aligner 3 ou plus. 60 secondes au chrono, et les cascades multiplient les points.",
+  "tagline": "Soixante secondes. Six bijoux. Combien d'alignements ?",
+  "time": "1 min",
+  "lede": "Six couleurs, six formes, soixante secondes. Échangez deux bijoux voisins pour en aligner au moins trois identiques : ils éclatent, les bijoux du dessus descendent et de nouveaux tombent du haut. Et si ceux-là forment à leur tour un alignement, les points se multiplient. C'est la règle la plus simple des jeux de réflexion, et la plus difficile à lâcher : encore un échange, encore une chaîne, encore un record.",
+  "controls": [
+    ["Cliquez sur un bijou, puis sur un voisin", "Échanger les deux bijoux"],
+    ["Faites glisser un bijou", "L'échanger dans la direction du glissement"],
+    ["Flèches", "Déplacer le curseur ; Entrée sélectionne un bijou, puis une flèche l'échange"],
+    ["Bouton Indice", "Montre un échange qui forme un alignement"],
+    ["Bouton pause en haut", "Mettre en pause le chrono de 60 secondes (il se met aussi en pause tout seul si vous changez d'onglet)"]
+  ],
+  "sections": [
+    {
+      "h": "Comment jouer au jeu de bijoux",
+      "p": [
+        "Appuyez sur Jouer et le chrono démarre : 60 secondes. Cliquez sur un bijou, puis sur un voisin pour les échanger, ou faites simplement glisser un bijou dans la direction voulue. Si l'échange aligne au moins trois bijoux de la même couleur sur une ligne ou une colonne, ils disparaissent et vous marquez des points. S'il ne forme aucun alignement, les bijoux reprennent aussitôt leur place : une erreur ne vous coûte qu'un instant.",
+        "Les bijoux alignés disparaissent et tout ce qui est au-dessus descend, ce qui forme souvent un deuxième alignement tout seul. Ces réactions en chaîne, les cascades, multiplient vos points : un plateau chanceux peut transformer un seul échange en une série d'éliminations. Quand le chrono arrive à zéro, votre score est définitif."
+      ]
+    },
+    { "h": "Commandes", "controls": true },
+    {
+      "h": "Comment marquer des points",
+      "p": [
+        "Chaque bijou éliminé vaut 10 points, multipliés par la cascade dont il fait partie : le premier alignement d'un échange compte ×1, la réaction en chaîne qui suit compte ×2, la suivante ×3, et ainsi de suite. Les alignements plus longs éliminent plus de bijoux d'un coup : un alignement de quatre rapporte donc plus qu'un alignement de trois, et préparer une cascade vaut bien plus que de prendre le premier alignement venu.",
+        "Aucune pénalité pour un échange qui n'aligne rien, et aucune limite d'indices : le bouton Indice montre toujours un échange qui fonctionne. La seule chose qui s'épuise, c'est le temps : passez-le à aligner, pas à contempler le plateau."
+      ],
+      "table": {
+        "head": ["Ce qui se passe", "Points"],
+        "rows": [
+          ["Chaque bijou éliminé, premier alignement", "10"],
+          ["Chaque bijou éliminé, deuxième cascade", "20"],
+          ["Chaque bijou éliminé, troisième cascade", "30"],
+          ["Un alignement de quatre", "40 ou plus, avant le bonus de cascade"]
+        ]
+      }
+    },
+    {
+      "h": "De Bejeweled à Candy Crush",
+      "p": [
+        "L'idée du match 3 est plus ancienne que le smartphone : dans Shariki, un jeu DOS de 1994, on échangeait déjà des pierres sur une grille, mais c'est Bejeweled, sorti par PopCap Games en 2001, qui a fait de l'échange de bijoux l'un des formats de jeu de réflexion les plus joués au monde. Sa règle était exactement celle-ci : échanger deux voisins, en aligner trois, les regarder éclater.",
+        "Candy Crush Saga, lancé par King en 2012, a porté la même idée sur téléphone avec un chrono, une limite de coups et une carte de centaines de niveaux, et il est devenu l'un des jeux mobiles les plus rentables de l'histoire. Cette version garde l'esprit d'origine : un plateau, une minute, et seul le score compte."
+      ]
+    },
+    {
+      "h": "Astuces pour un plus gros score",
+      "ol": [
+        "Cherchez la cascade, pas l'alignement. Un échange qui fait tomber des bijoux dans un deuxième alignement rapporte le double, et un troisième le triple.",
+        "Alignez d'abord en bas du plateau. Les bijoux tombent du haut : un alignement bas remue une plus grande partie du plateau qu'un alignement haut.",
+        "Un alignement de quatre élimine quatre bijoux et déclenche souvent une cascade : il rapporte presque toujours plus que deux alignements de trois séparés.",
+        "Utilisez le bouton Indice quand le plateau semble bloqué. Il trouve un échange valable en un clin d'œil, sans aucune pénalité.",
+        "Quand il reste moins de 15 secondes, arrêtez de chercher les cascades et prenez tous les alignements que vous voyez : un petit alignement encaissé vaut mieux qu'un gros que vous ne ferez jamais."
+      ]
+    },
+    {
+      "h": "Plus de jeux de réflexion",
+      "p": [
+        "Si vous préférez faire glisser des tuiles plutôt qu'échanger des bijoux, visez la tuile 2048 dans [[2048]]. Pour un jeu d'association plus calme, sans aucun chrono, retournez des paires dans [[memory-match]]. Retrouvez tous les casse-têtes dans [[cat:puzzle|jeux de réflexion]]."
+      ]
+    },
+    {
+      "h": "Questions",
+      "faq": [
+        ["Que se passe-t-il si mon échange n'aligne rien ?", "Rien de grave. Les deux bijoux reprennent leur place, votre score ne bouge pas et le chrono continue. Aucune pénalité pour une erreur."],
+        ["Qu'est-ce qu'une cascade ?", "C'est quand les bijoux éliminés en font descendre d'autres qui forment un alignement tout seuls. Le premier alignement d'un échange compte ×1, la cascade qui suit ×2, puis ×3, et ainsi de suite."],
+        ["Et s'il n'y a plus de coups possibles ?", "Le plateau se mélange automatiquement et la partie continue : vous ne restez jamais bloqué."],
+        ["Combien de temps dure une partie ?", "60 secondes. Le chrono en haut fait le compte à rebours, devient rouge pendant les dix dernières secondes, et la partie s'arrête net quand il arrive à zéro."],
+        ["Mon meilleur score est-il enregistré ?", "Oui. Votre meilleur score est enregistré dans ce navigateur, sur cet appareil, et il est affiché en haut de l'écran et sur l'écran de départ."],
+        ["Peut-on mettre le chrono en pause ?", "Oui. Utilisez le bouton pause en haut. Le jeu se met aussi en pause tout seul si vous passez à un autre onglet ou à une autre appli : le chrono ne tourne jamais quand vous ne regardez pas."]
+      ]
+    }
+  ],
+  "nameNote": "« Jeu de bijoux » : nom descriptif sans marque ; les portails francophones parlent de « jeux de bijoux » et de « Match 3 » (Poki FR : poki.com/fr/match-3 « Jeux de Match 3 »), qui vont dans aka avec Bejeweled et Candy Crush."
+}

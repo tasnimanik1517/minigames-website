@@ -1,0 +1,88 @@
+{
+  "title": "Vẽ Vòng Tròn Hoàn Hảo",
+  "aka": ["vẽ hình tròn hoàn hảo", "thử thách vẽ vòng tròn", "game vẽ vòng tròn", "vẽ vòng tròn tay không", "vòng tròn hoàn hảo", "perfect circle", "draw a perfect circle", "vẽ tròn bao nhiêu phần trăm"],
+  "seoTitle": "Vẽ Vòng Tròn Hoàn Hảo – Thử Thách Vẽ Hình Tròn Online",
+  "description": "Vẽ một vòng tròn quanh hành tinh chỉ bằng một nét và xem nó tròn đến đâu, chính xác tới 0,1%. Giành huy hiệu từ Củ Khoai đến Chữ O của Giotto.",
+  "tagline": "Vẽ một quỹ đạo. Bạn vẽ tròn được đến đâu?",
+  "time": "1 phút",
+  "lede": "Bạn có vẽ tay được một vòng tròn hoàn hảo không? Đây là một trong những bài thử độ vững tay lâu đời nhất, và ở đây bạn vẽ nó như một quỹ đạo: một vòng mượt mà quanh hành tinh xanh nhỏ, chỉ bằng một nét. Game đo độ tròn chính xác tới một phần mười phần trăm, hiện vòng tròn hoàn hảo mà bạn nhắm tới và cho một mặt trăng nhỏ bay dọc theo quỹ đạo của bạn.",
+  "controls": [
+    ["Nhấn và kéo quanh hành tinh", "Vẽ vòng tròn bằng chuột hoặc một ngón tay"],
+    ["Vẽ trọn một vòng", "Game chấm điểm khi bạn quay về điểm xuất phát"],
+    ["Nhấc ngón tay hoặc thả nút chuột", "Kết thúc sớm (bị trừ vài điểm)"],
+    ["Vẽ lại", "Bắt đầu lượt mới bất cứ lúc nào"]
+  ],
+  "sections": [
+    {
+      "h": "Cách chơi Vẽ Vòng Tròn Hoàn Hảo",
+      "p": [
+        "Nhấn vào bất kỳ đâu trên bầu trời và vẽ một vòng quanh hành tinh mà không nhấc ngón tay hay thả nút chuột. Nét vẽ phát sáng màu xanh lá ở chỗ bám theo một vòng tròn mượt, và chuyển sang vàng, cam rồi đỏ ở chỗ bị lệch ra. Con số lớn ở phía trên cho biết vòng tròn của bạn tròn đến đâu tính tới lúc đó.",
+        "Ngay khi bạn vẽ hết một vòng, game sẽ chấm điểm, vẽ vòng tròn hoàn hảo bằng nét đứt và cho một mặt trăng bay dọc quỹ đạo của bạn. Chỉ có ba luật: vẽ vòng quanh hành tinh, không cắt qua nó; vòng tròn phải rộng hơn gấp đôi hành tinh; và vẽ được ít nhất gần trọn vòng. Nếu dừng hơi sớm, mỗi độ còn thiếu bị trừ 0,15 điểm."
+      ]
+    },
+    { "h": "Cách điều khiển", "controls": true },
+    {
+      "h": "Cách tính điểm",
+      "p": [
+        "Game đo khoảng cách từ tâm hành tinh đến các điểm cách đều nhau trên nét vẽ của bạn. Trung bình các khoảng cách đó là bán kính vòng tròn, và điểm số phụ thuộc vào việc nét vẽ lệch khỏi bán kính đó bao nhiêu. Nhờ lấy điểm cách đều, những đoạn vẽ chậm, cẩn thận không được tính nặng hơn những đoạn vẽ nhanh.",
+        "Một vòng tròn khớp hoàn toàn với bán kính được 100%. Mỗi 1% độ lệch trung bình bị trừ 4,5 điểm, nên vòng tròn có bán kính dao động trung bình 2% được khoảng 91%. Dừng sớm thì mỗi độ bỏ lỡ bị trừ 0,15 điểm."
+      ]
+    },
+    {
+      "h": "Huy hiệu quỹ đạo",
+      "table": {
+        "head": ["Huy hiệu", "Điểm"],
+        "rows": [
+          ["🥔 Củ Khoai", "Dưới 50%"],
+          ["🥚 Quả Trứng", "50% đến 69,9%"],
+          ["🍪 Bánh Quy", "70% đến 79,9%"],
+          ["🍊 Quả Cam", "80% đến 87,9%"],
+          ["🌕 Trăng Rằm", "88% đến 93,9%"],
+          ["🔮 Quả Cầu Pha Lê", "94% đến 96,9%"],
+          ["⭕ Chữ O của Giotto", "97% trở lên"]
+        ]
+      }
+    },
+    {
+      "h": "Câu chuyện về chữ O của Giotto",
+      "p": [
+        "Huy hiệu cao nhất được đặt theo một câu chuyện do Giorgio Vasari kể trong cuốn Cuộc đời các nghệ sĩ, xuất bản năm 1550. Chuyện kể rằng Giáo hoàng Benedict XI cử một cận thần đi thu thập tranh mẫu của các họa sĩ, để chọn người trang trí nhà thờ Thánh Phêrô ở Rome. Khi cận thần tìm đến Giotto ở Florence, người họa sĩ lấy một tờ giấy và cây bút chấm mực đỏ, ép cánh tay vào sườn để biến nó thành một chiếc compa, rồi vẽ đúng một vòng tròn.",
+        "Viên cận thần tưởng mình bị trêu, nhưng Giáo hoàng và các cố vấn thì hiểu: một vòng tròn tròn đến thế, vẽ tay chỉ bằng một nét, thể hiện tài năng hơn bất kỳ bức tranh nào. Câu chuyện để lại cho vùng Tuscany câu thành ngữ \"tròn hơn chữ O của Giotto\", mà Vasari giải thích là một câu đùa, vì chữ tondo vừa có nghĩa là tròn hoàn hảo, vừa có nghĩa là chậm hiểu."
+      ]
+    },
+    {
+      "h": "Mẹo để vẽ tròn hơn",
+      "ol": [
+        "Di chuyển từ khuỷu tay hoặc vai, không phải từ cổ tay, giống như Giotto ghì cánh tay vào sườn.",
+        "Vẽ với tốc độ vừa phải và đều. Vẽ quá chậm làm nét bị run, còn vẽ vội thì vòng tròn bị dẹt thành hình bầu dục.",
+        "Nhìn vào hành tinh ở giữa thay vì nhìn đầu ngón tay, và nghĩ tới việc giữ khoảng cách đến nó như nhau suốt cả vòng.",
+        "Vẽ to hơn. Vòng tròn nhỏ biến mỗi chút run tay thành một tỷ lệ phần trăm lớn.",
+        "Trên điện thoại, tì cạnh bàn tay lên mép màn hình hoặc mặt bàn cho chắc.",
+        "Hít một hơi rồi vẽ bằng một động tác liền mạch. Ngập ngừng lúc bắt đầu sẽ để lại một chỗ lồi."
+      ]
+    },
+    {
+      "h": "Vì sao vẽ vòng tròn lại khó đến vậy",
+      "p": [
+        "Cánh tay bạn hoạt động như một bộ bản lề. Để đầu ngón tay đi thành vòng tròn, vai, khuỷu tay và cổ tay đều phải tăng tốc và giảm tốc đúng lúc, và chỉ cần lệch nhịp một chút là vòng tròn thành quả trứng hay hình bầu dục. Hầu hết mọi người cũng vẽ nhanh hơn một chút ở một số hướng, khiến một bên vòng tròn bị kéo phình ra.",
+        "Hình tròn cũng đặc biệt trong toán học: trong mọi hình bạn có thể vẽ bằng một đường có độ dài cho trước, hình tròn bao được diện tích lớn nhất. Bong bóng xà phòng thể hiện cùng ý tưởng đó trong không gian ba chiều: bong bóng tròn chứa được nhiều không khí nhất với ít màng xà phòng nhất, nên bong bóng bay lơ lửng thành hình cầu."
+      ]
+    },
+    {
+      "h": "Thêm bài kiểm tra kỹ năng",
+      "p": [
+        "Tay vững là một kỹ năng; tốc độ là một kỹ năng khác. Xem bạn phản ứng nhanh cỡ nào trong [[reaction-time-test]], hoặc gõ được bao nhiêu từ mỗi phút trong [[typing-speed-test]]. Muốn thư giãn hơn thì kết hợp các thứ mới trong [[endless-craft]]. Mọi bài kiểm tra đều có trong [[cat:skill|game kỹ năng]]."
+      ]
+    },
+    {
+      "h": "Câu hỏi thường gặp",
+      "faq": [
+        ["Tôi phải bắt đầu vẽ từ đâu?", "Từ bất cứ đâu bạn thích, ở bất kỳ khoảng cách nào so với hành tinh. Vẽ theo chiều kim đồng hồ hay ngược chiều đều được."],
+        ["Sao vòng tròn của tôi không được chấm điểm?", "Vòng tròn phải đi quanh hành tinh mà không chạm vào nó, rộng hơn gấp đôi hành tinh và vẽ được ít nhất gần trọn vòng. Thông báo ở phía trên sẽ cho bạn biết bạn đã phạm luật nào."],
+        ["Vẽ bằng chuột hay ngón tay dễ hơn?", "Cả hai đều được. Chuột thường vững hơn, ngón tay thì cảm giác tự nhiên hơn. Điểm cao nhất được giữ lại dù bạn dùng cách nào."],
+        ["Điểm cao nhất có được lưu không?", "Có. Điểm cao nhất và số lượt vẽ được lưu trong trình duyệt này trên thiết bị này."]
+      ]
+    }
+  ],
+  "nameNote": "Vẽ Vòng Tròn Hoàn Hảo: không có tên riêng tiếng Việt cho trào lưu \"perfect circle\"; người chơi tìm bằng mô tả \"vẽ vòng tròn hoàn hảo\" (tìm kiếm thử thách vẽ vòng tròn; các app Perfect Circle trên TapTap VN), nên dùng mô tả rõ nhất và để \"perfect circle\" trong aka."
+}

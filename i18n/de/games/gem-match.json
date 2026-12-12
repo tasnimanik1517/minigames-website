@@ -1,0 +1,77 @@
+{
+  "title": "Juwelen 3 Gewinnt",
+  "aka": ["3 gewinnt", "3 gewinnt spiele", "drei gewinnt juwelen", "juwelen spiel", "jewels spiel", "edelsteine tauschen", "match 3", "match 3 spiel kostenlos", "juwelen spielen online", "candy crush ähnliches spiel"],
+  "seoTitle": "Juwelen 3 Gewinnt – Match-3-Spiel kostenlos online",
+  "description": "Juwelen 3 Gewinnt gratis: Tausch benachbarte Steine und bring drei oder mehr in eine Reihe. 60 Sekunden Zeit, Kettenreaktionen bringen Extrapunkte.",
+  "tagline": "Sechzig Sekunden. Sechs Juwelen. Wie viele bringst du zusammen?",
+  "time": "1 min",
+  "lede": "Sechs Farben, sechs Formen, sechzig Sekunden. Tausch zwei benachbarte Juwelen, um drei oder mehr gleiche in eine Reihe zu bringen, dann verschwinden sie, die Steine darüber rutschen nach und neue fallen herein. Bilden die dann selbst eine Reihe, vervielfachen sich die Punkte. Es ist die einfachste Regel der Puzzlespiele und die, von der man am schwersten loskommt: noch ein Tausch, noch eine Kette, noch ein Rekord.",
+  "controls": [
+    ["Ein Juwel anklicken, dann ein Nachbarfeld", "Die beiden Juwelen tauschen"],
+    ["Ein Juwel ziehen", "Es in die gezogene Richtung tauschen"],
+    ["Pfeiltasten", "Den Cursor bewegen; Enter wählt ein Juwel aus, dann tauscht eine Pfeiltaste es"],
+    ["Tipp-Taste", "Zeigt einen Tausch, der eine Reihe ergibt"],
+    ["Pause-Taste oben", "Den 60-Sekunden-Timer anhalten (pausiert auch von selbst, wenn du den Tab wechselst)"]
+  ],
+  "sections": [
+    {
+      "h": "So spielst du Juwelen 3 Gewinnt",
+      "p": [
+        "Drück auf Start und die Uhr läuft: 60 Sekunden. Klick ein Juwel an und dann ein Nachbarfeld, um die beiden zu tauschen, oder zieh ein Juwel einfach in die Richtung, in die es soll. Bringt der Tausch drei oder mehr gleichfarbige Juwelen in eine Reihe oder Spalte, verschwinden sie und du bekommst Punkte. Ergibt er keine Reihe, tauschen die Steine sofort zurück, ein Fehlversuch kostet dich also nur einen Augenblick.",
+        "Abgeräumte Juwelen verschwinden und alles darüber rutscht nach, was oft ganz von allein eine zweite Reihe ergibt. Diese Kettenreaktionen, auch Kaskaden genannt, vervielfachen deine Punkte, und auf einem glücklichen Spielfeld wird aus einem einzigen Tausch eine ganze Serie. Steht der Timer auf null, ist deine Punktzahl endgültig."
+      ]
+    },
+    { "controls": true, "h": "Steuerung" },
+    {
+      "h": "So funktioniert die Punktewertung",
+      "p": [
+        "Jedes abgeräumte Juwel bringt 10 Punkte, multipliziert mit der Stufe der Kaskade: Die erste Reihe eines Tauschs zählt ×1, die Kettenreaktion danach ×2, die nächste ×3 und so weiter. Längere Reihen räumen mehr Juwelen auf einmal ab, eine Viererreihe bringt also mehr als eine Dreierreihe. Eine Kaskade vorzubereiten ist viel mehr wert, als die erstbeste Reihe zu schnappen.",
+        "Es gibt keine Strafe für einen Tausch ohne Treffer und keine Begrenzung für Tipps: Die Tipp-Taste zeigt immer einen Tausch, der funktioniert. Das Einzige, was knapp wird, ist die Zeit, also nutze sie zum Abräumen, nicht zum Grübeln."
+      ],
+      "table": {
+        "head": ["Was passiert", "Punkte"],
+        "rows": [
+          ["Jedes abgeräumte Juwel, erste Reihe", "10"],
+          ["Jedes abgeräumte Juwel, zweite Kaskade", "20"],
+          ["Jedes abgeräumte Juwel, dritte Kaskade", "30"],
+          ["Eine Viererreihe", "40 oder mehr, vor dem Kaskadenbonus"]
+        ]
+      }
+    },
+    {
+      "h": "Von Bejeweled bis Candy Crush",
+      "p": [
+        "Die Idee mit den drei Gleichen ist älter als das Smartphone: Schon in Shariki, einem DOS-Spiel von 1994, wurden Steine auf einem Raster getauscht. Doch erst Bejeweled, 2001 von PopCap Games veröffentlicht, machte das Juwelentauschen zu einem der meistgespielten Puzzleformate der Welt. Seine Regel war genau diese: Nachbarn tauschen, drei gleiche bilden, zusehen, wie sie verschwinden.",
+        "Candy Crush Saga, 2012 von King gestartet, brachte dieselbe Idee mit Timer, Zuglimit und einer Karte mit Hunderten Levels aufs Handy und wurde zu einem der umsatzstärksten Handyspiele aller Zeiten. Diese Version bleibt beim ursprünglichen Gedanken: ein Spielfeld, eine Minute, und nur die Punktzahl zählt."
+      ]
+    },
+    {
+      "h": "Tipps für mehr Punkte",
+      "ol": [
+        "Such nach der Kaskade, nicht nach der Reihe. Ein Tausch, der Juwelen in eine zweite Reihe fallen lässt, zählt doppelt, eine dritte dreifach.",
+        "Räum zuerst unten auf dem Spielfeld ab. Juwelen fallen von oben nach, eine Reihe weit unten bringt also mehr vom Spielfeld in Bewegung als eine weit oben.",
+        "Eine Viererreihe räumt vier Juwelen ab und startet oft eine Kaskade. Sie ist fast immer mehr wert als zwei einzelne Dreierreihen.",
+        "Nutze die Tipp-Taste, wenn das Spielfeld festgefahren aussieht. Sie findet blitzschnell einen funktionierenden Tausch, und es gibt keine Strafe dafür.",
+        "Wenn weniger als 15 Sekunden übrig sind, hör auf, nach Kaskaden zu suchen, und schnapp dir jede Reihe, die du siehst. Eine kleine Reihe auf dem Konto schlägt eine große, die du nie machst."
+      ]
+    },
+    {
+      "h": "Mehr Puzzlespiele",
+      "p": [
+        "Wenn du lieber Kacheln schiebst statt Juwelen zu tauschen, jag in [[2048]] der 2048-Kachel hinterher. Für ein ruhigeres Paarespiel ganz ohne Timer deckst du in [[memory-match]] Pärchen auf. Alle Puzzles findest du unter [[cat:puzzle|Puzzlespiele]]."
+      ]
+    },
+    {
+      "faq": [
+        ["Was passiert, wenn mein Tausch keine Reihe ergibt?", "Nichts Schlimmes. Die beiden Juwelen tauschen sofort zurück, deine Punktzahl ändert sich nicht, und die Uhr läuft weiter. Für einen Fehlversuch gibt es keine Strafe."],
+        ["Was ist eine Kaskade?", "Wenn abgeräumte Juwelen neue nachrutschen lassen und diese von selbst eine Reihe bilden. Die erste Reihe eines Tauschs zählt ×1, die Kaskade danach ×2, dann ×3 und so weiter."],
+        ["Was, wenn keine Züge mehr möglich sind?", "Das Spielfeld mischt sich automatisch neu und es geht weiter. Du steckst nie mit einem festgefahrenen Spielfeld fest."],
+        ["Wie lange dauert eine Runde?", "60 Sekunden. Die Uhr oben zählt herunter, wird in den letzten zehn Sekunden rot, und bei null endet die Runde genau dort, wo sie steht."],
+        ["Wird mein Rekord gespeichert?", "Ja. Dein Rekord wird in diesem Browser auf diesem Gerät gespeichert und oben auf dem Bildschirm sowie auf der Startkarte angezeigt."],
+        ["Kann ich den Timer anhalten?", "Ja. Nutze die Pause-Taste oben. Das Spiel pausiert auch von selbst, wenn du zu einem anderen Tab oder einer anderen App wechselst, die Uhr läuft also nie, während du nicht hinschaust."]
+      ],
+      "h": "Fragen"
+    }
+  ],
+  "nameNote": "„Juwelen 3 Gewinnt“: Im Deutschen heißen Match-3-Spiele „3 Gewinnt“, Juwelen-Varianten „Jewels“/„Juwelen“ (t-online.de Spiele: „3 Gewinnt“ und „Jewels“-Reihe, playgama/frvr DE); „Match 3“ in aka."
+}

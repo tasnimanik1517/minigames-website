@@ -1,0 +1,92 @@
+{
+  "title": "Himmelssprung",
+  "aka": ["sprungspiel", "hüpfspiel", "doodle jump", "doodle jump online", "jump spiel", "hüpfen nach oben spiel", "plattform sprungspiel", "springen spiel kostenlos", "kletterspiel"],
+  "seoTitle": "Himmelssprung – Endloses Sprungspiel kostenlos online",
+  "description": "Spiel Himmelssprung gratis: Dein Springer hüpft von allein, du lenkst nur. Hüpf über Plattformen durch die Wolken, nimm Federn mit, klettere hoch.",
+  "tagline": "Höher hüpfen. Springer lenken. Bloß nicht nach unten schauen.",
+  "time": "1 min",
+  "lede": "Der Klassiker für die Hosentasche, jetzt im Browser. Dein kleiner grüner Springer hüpft ganz von allein nach oben, durch einen strahlend blauen Himmel voller Wolken, und du musst ihn nur lenken. Grüne Plattformen sind sicher, blaue gleiten seitwärts, braune zerbröseln unter deinen Füßen, und eine Feder katapultiert dich doppelt so hoch. Am Anfang ist es entspannt, mit breiten Plattformen dicht beieinander, doch je höher du kommst, desto weiter rücken sie auseinander. Eine verpasste Landung, und die Schwerkraft gewinnt.",
+  "controls": [
+    ["Pfeiltaste links / rechts oder A / D", "Den Springer in der Luft lenken"],
+    ["Finger oder Maus ziehen", "In Richtung deines Fingers lenken"],
+    ["Pause-Taste oben", "Den Aufstieg pausieren (pausiert auch von selbst, wenn du den Tab wechselst)"],
+    ["Taste Nochmal springen", "Einen neuen Aufstieg starten"]
+  ],
+  "sections": [
+    {
+      "h": "So spielst du Himmelssprung",
+      "p": [
+        "Drück auf Start und der Springer beginnt auf der untersten Plattform zu hüpfen. Er springt von allein, du drückst nie eine Taste zum Springen. Lenk ihn mit den Pfeiltasten (oder A und D) nach links und rechts, oder zieh Finger oder Maus über das Spielfeld, dann steuert der Springer auf deinen Finger zu. Landet er auf einer Plattform, federt er sofort wieder nach oben. Deine Aufgabe ist also, über der nächsten Plattform zu sein, wenn er wieder herunterkommt.",
+        "Die Kamera folgt dir nach oben, und deine Höhe zählt als Punkte: ein Punkt pro zehn Pixel, die du hochkletterst. Verfehlst du eine Plattform und fällst unten aus dem Bildschirm, ist der Aufstieg vorbei. Dein Rekord wird auf diesem Gerät gespeichert, es gibt also immer einen höheren Punktestand zu knacken."
+      ]
+    },
+    { "controls": true, "h": "Steuerung" },
+    {
+      "h": "Plattformen, Federn und Farben",
+      "p": [
+        "Jede Plattform gehört zu einer von drei Sorten. Grüne Plattformen sind stabil und sicher, auf sie kannst du dich verlassen. Blaue Plattformen gleiten hin und her, du musst deine Landung also timen und dorthin zielen, wo die Plattform gleich sein wird, nicht wo sie gerade ist. Braune Plattformen haben Risse: Sie zerbröseln, sobald du sie berührst, und du fällst direkt hindurch. Nutze sie also nur, wenn es nichts anderes zum Landen gibt.",
+        "Auf manchen grünen Plattformen sitzt eine Feder. Landest du darauf, schießt du etwa doppelt so hoch wie bei einem normalen Sprung, und genau so überwindest du die großen Lücken weiter oben am Himmel. Federn tauchen erst auf, wenn du schon ein Stück geklettert bist, und es lohnt sich, auf sie zuzusteuern, auch wenn sie nicht auf deinem Weg liegen."
+      ],
+      "table": {
+        "head": ["Plattform", "Was sie macht"],
+        "rows": [
+          ["🟢 Grün", "Stabil und sicher, ganz normal abspringen"],
+          ["🔵 Blau", "Gleitet seitwärts, Landung gut timen"],
+          ["🟤 Braun", "Zerbröselt bei der Landung, du fällst durch"],
+          ["🌀 Feder", "Schleudert dich etwa doppelt so hoch"]
+        ]
+      }
+    },
+    {
+      "h": "Kletter-Ränge",
+      "table": {
+        "head": ["Rang", "Punkte"],
+        "rows": [
+          ["🌱 Erster Hüpfer", "Unter 100"],
+          ["🐸 Kleiner Springer", "100 bis 299"],
+          ["☁️ Wolkenkletterer", "300 bis 599"],
+          ["🚀 Himmelsrakete", "600 bis 999"],
+          ["💎 Höhenflieger", "1.000 bis 1.499"],
+          ["👑 Himmelschampion", "1.500 oder mehr"]
+        ]
+      }
+    },
+    {
+      "h": "Von der Handy-Skizze zum Phänomen",
+      "p": [
+        "Doodle Jump erschien 2009 beim kroatischen Studio Lima Sky, gegründet von den Brüdern Igor und Marko Pušenjak. Es war eines der ersten Spiele, das sich wirklich wie fürs Handy gemacht anfühlte: Die Figur springt von allein, und du lenkst, indem du das Gerät neigst. So ließ es sich im Bus mit einer Hand spielen, ganz ohne Tasten.",
+        "Es wurde eines der meistverkauften Handyspiele seiner Zeit, mit Hunderten Millionen Downloads, und seine einfache Idee, so hoch wie möglich zu klettern, ein Sprung nach dem anderen, wurde seitdem in unzähligen Sprungspielen kopiert. Die Version hier bleibt bei dieser Idee: keine Taste zum Springen, nur Lenken, Federn und ein Himmel, der immer weiter weg rückt."
+      ]
+    },
+    {
+      "h": "Tipps, um höher zu klettern",
+      "ol": [
+        "Lenk früh. Der Springer ist immer auf dem Weg nach oben oder unten, also entscheide schon beim Steigen, wo die nächste Plattform ist, nicht erst beim Fallen.",
+        "Nutze den Bildschirmrand. Der Springer taucht auf der anderen Seite wieder auf, eine Plattform knapp hinter dem linken Rand erreichst du also, indem du nach rechts über den Rand hinaus lenkst.",
+        "Lande in der Mitte blauer Plattformen. Eine gleitende Plattform bewegt sich nach deiner Landung weiter, und eine Landung nah am Rand kann dich direkt herunterbefördern.",
+        "Nimm die Feder mit, auch wenn sie nicht auf deinem Weg liegt. Ein Federsprung bringt dich ungefähr doppelt so hoch wie ein normaler Sprung und verschafft dir Zeit, die nächste Plattform zu entdecken.",
+        "Achte auf die gestrichelten Höhenmarken. Sie erscheinen alle 500 Punkte und zeigen dir, wie hoch du schon bist, und wie viel weiter die Plattformen inzwischen auseinanderliegen."
+      ]
+    },
+    {
+      "h": "Mehr Arcade-Spiele",
+      "p": [
+        "Für einen weiteren Klassiker nach dem Motto „nur noch eine Runde“ flatterst du in [[flying-bird]] durch die Röhren. Wenn du lieber zertrümmerst statt kletterst, räum in [[brick-breaker]] die Mauer ab. Alle schnellen Spiele für zwischendurch findest du unter [[cat:arcade|Arcade-Spiele]]."
+      ]
+    },
+    {
+      "h": "Fragen",
+      "faq": [
+        ["Wie bewege ich den Springer?", "Mit Pfeiltaste links und Pfeiltaste rechts (oder A und D), oder indem du Finger oder Maus über das Spielfeld ziehst. Der Springer lenkt auf deinen Finger zu und taucht am anderen Bildschirmrand wieder auf."],
+        ["Muss ich etwas drücken, um zu springen?", "Nein. Der Springer hüpft jedes Mal von allein ab, wenn er auf einer Plattform landet. Du musst ihn nur auf die nächste Plattform lenken."],
+        ["Was bedeuten die verschiedenen Plattformfarben?", "Grüne Plattformen sind sicher und stabil. Blaue Plattformen gleiten hin und her. Braune Plattformen zerbröseln, sobald du darauf landest, und du fällst direkt hindurch. Nutze sie nur als letzten Ausweg."],
+        ["Was macht eine Feder?", "Eine Feder auf einer Plattform schleudert dich viel höher als ein normaler Sprung, ungefähr doppelt so hoch. Lande darauf, wenn die Plattformen über dir weit auseinanderliegen."],
+        ["Was passiert, wenn ich eine Plattform verpasse?", "Du fällst. Fällst du unten aus dem Bildschirm, ist der Aufstieg vorbei, und du siehst deine Höhe, deine Punkte und deinen Kletter-Rang."],
+        ["Wie wird die Punktzahl berechnet?", "Ein Punkt für alle zehn Pixel, die du hochkletterst, 100 Punkte sind also ungefähr tausend Pixel. Dein Rekord wird in diesem Browser auf diesem Gerät gespeichert."],
+        ["Kann ich das Spiel pausieren?", "Ja. Nutze die Pause-Taste oben. Der Aufstieg pausiert auch von selbst, wenn du zu einem anderen Tab oder einer anderen App wechselst, du fällst also nie, während du nicht hinschaust."],
+        ["Ist das das offizielle Doodle Jump?", "Nein. Himmelssprung ist unser eigenes Spiel, für diese Seite gemacht und von einem klassischen Genre inspiriert. Es steht in keiner Verbindung zu Lima Sky und wird nicht von Lima Sky unterstützt. Doodle Jump ist eine Marke des jeweiligen Inhabers."]
+      ]
+    }
+  ],
+  "nameNote": "„Himmelssprung“: beschreibender, markenfreier Name; im Deutschen heißen solche Spiele „Sprungspiele“/„Hüpfspiele“ (Poki DE führt sie unter Plattform- und Geschicklichkeitsspielen), Doodle Jump nur in aka."
+}
