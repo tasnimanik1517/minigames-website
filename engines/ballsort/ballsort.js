@@ -162,7 +162,7 @@
       var balls = el.firstChild.children;
       for (var k = 0; k < balls.length; k++) { balls[k].classList.toggle('up', i === selected && k === balls.length - 1); balls[k].style.setProperty('--i', k); }
       var desc = t.length ? t.map(function (c) { return NAMES[c]; }).join(', ') + ' (bottom to top)' : 'empty';
-      el.setAttribute('aria-label', 'Tube ' + (i + 1) + ': ' + desc + (done ? ', complete' : '') + (i === selected ? ', selected' : ''));
+      el.setAttribute('aria-label', (done ? 'Tube ' + (i + 1) + ', complete: ' : i === selected ? 'Tube ' + (i + 1) + ', selected: ' : 'Tube ' + (i + 1) + ': ') + desc);
     });
   }
 
@@ -300,7 +300,7 @@
     var sw = h('div', { class: 'bs-swatches', 'aria-hidden': 'true' });
     for (var c = 1; c <= colorsFor(level); c++) sw.append(ballEl(c));
     card('win', [h('span', { class: 'mg-badge', text: 'Level ' + level }), h('h2', { class: 'mg-title', text: 'Sorted!' }), sw,
-      h('p', { class: 'mg-sub', text: 'Solved in ' + moves + ' moves' + (extraUsed ? ' with the extra tube.' : '.') + ' Levels finished: ' + solvedCount + '.' }), next]);
+      h('p', { class: 'mg-sub', text: extraUsed ? 'Solved in ' + moves + ' moves with the extra tube. Levels finished: ' + solvedCount + '.' : 'Solved in ' + moves + ' moves. Levels finished: ' + solvedCount + '.' }), next]);
     MG.focusSafe(next);
   }
   function renderSound() { soundBtn.innerHTML = MG.sound.muted ? ICON.soundOff : ICON.soundOn; soundBtn.setAttribute('aria-label', MG.sound.muted ? 'Turn sound on' : 'Turn sound off'); }

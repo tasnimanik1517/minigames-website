@@ -163,10 +163,10 @@
       }
       var need = n - api.players.length;
       card([h('div', { class: 'mg-net-emoji', 'aria-hidden': 'true', text: '🔗' }),
-        h('h2', { class: 'mg-title', text: 'Play with ' + (n > 2 ? 'friends' : 'a friend') }),
-        h('p', { class: 'mg-sub', text: 'Send this link' + (n > 2 ? ' to your friends' : ' to a friend') + '. The game starts as soon as ' + (n > 2 ? 'everyone has' : 'they have') + ' opened it.' }),
+        h('h2', { class: 'mg-title', text: n > 2 ? 'Play with friends' : 'Play with a friend' }),
+        h('p', { class: 'mg-sub', text: n > 2 ? 'Send this link to your friends. The game starts as soon as everyone has opened it.' : 'Send this link to a friend. The game starts as soon as they have opened it.' }),
         field, row,
-        waitLine(n > 2 && api.players.length > 1 ? 'Waiting for ' + need + ' more player' + (need === 1 ? '' : 's') + '…' : 'Waiting for your friend…'),
+        waitLine(n > 2 && api.players.length > 1 ? (need === 1 ? 'Waiting for 1 more player…' : 'Waiting for ' + need + ' more players…') : 'Waiting for your friend…'),
         stopBtn()]);
       MG.focusSafe(copy);
     }
@@ -189,7 +189,7 @@
       var quit = awayList.some(function (p) { return gone[p.seat]; });
       bar.hidden = !away;
       bar.textContent = !away ? '' : quit ? (n > 2 ? 'A player left the game.' : 'Your friend left the game.') :
-        n > 2 ? away + ' player' + (away > 1 ? 's are' : ' is') + ' offline. Waiting for them to come back…' : 'Your friend is offline. Waiting for them to come back…';
+        n > 2 ? (away > 1 ? away + ' players are offline. Waiting for them to come back…' : 'A player is offline. Waiting for them to come back…') : 'Your friend is offline. Waiting for them to come back…';
     }
 
     /* the connection */

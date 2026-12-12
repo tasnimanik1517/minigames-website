@@ -206,8 +206,11 @@ function compileIngame(dict) {
     if (parts.length - 1 !== v.split('{x}').length - 1) continue; // translation lost a placeholder
     if ((parts.join('').match(/\p{L}/gu) || []).length < 3) continue; // too little fixed text to match safely
     let i = 0;
-    // A {x} at the very end may be empty ("Tap Start to begin.{x}" before any best score exists).
-    const re = '^' + parts.map(reEsc).map((x, j) => j === 0 ? x : (j === parts.length - 1 && !x && parts[0].length + parts.slice(1, -1).join('').length >= 4 ? '(.*?)' : '(.+?)') + x).join('') + '$';
+    // A {x} at the very end may be empty ("Tap Start to begin.{x}" before any best score exists), and
+    // so may one at the very start that runs straight into a word ("{x}Wins against the computer: {x}").
+    const fixed = parts.join('').length;
+    const empty = j => j === parts.length - 1 && !parts[j] && fixed >= 4 || j === 1 && !parts[0] && /^\S/.test(parts[1]) && fixed >= 4;
+    const re = '^' + parts.map(reEsc).map((x, j) => j === 0 ? x : (empty(j) ? '(.*?)' : '(.+?)') + x).join('') + '$';
     p.push([re, v.replace(/\{x\}/g, () => '$' + (++i))]);
   }
   return { s, p };

@@ -332,7 +332,7 @@
     } else if (!msg) MG.sfx.place();
     placeAll();
     if (pl.finished === 4) { busy = false; return win(pl); }
-    if (msg) setStatus(msg + (bonus ? ' Extra roll.' : ''));
+    if (msg) setStatus(bonus ? msg + ' Extra roll.' : msg);
     later(function () {
       busy = false;
       if (dice === 6 || bonus) { if (dice !== 6) sixes = 0; beginTurn(); } else nextTurn();

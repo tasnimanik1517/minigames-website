@@ -94,7 +94,7 @@
     deck.forEach(function (c, i) {
       c.el.classList.toggle('is-up', c.up || c.done);
       c.el.classList.toggle('is-done', c.done);
-      c.el.setAttribute('aria-label', 'Card ' + (i + 1) + (c.up || c.done ? ': ' + c.pic : ', face down') + (c.done ? ', matched' : ''));
+      c.el.setAttribute('aria-label', (c.done ? 'Card ' + (i + 1) + ', matched: ' + c.pic : c.up ? 'Card ' + (i + 1) + ': ' + c.pic : 'Card ' + (i + 1) + ', face down'));
     });
   }
   function hud() {

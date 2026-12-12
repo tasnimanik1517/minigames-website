@@ -32,16 +32,24 @@ function keep(s) {
 for (const f of files) {
   const src = fs.readFileSync(path.join(ROOT, f), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').replace(/^\s*\/\/.*$/gm, '');
   const add = s => { s = s.replace(/\s+/g, ' ').trim(); if (keep(s) || keep(s.replace(/\{x\}/g, ''))) (out[s] = out[s] || new Set()).add(f.split('/')[1].replace('.js', '')); };
-  // 'text' and "text", plus a following  + expr  as {x}, and a preceding  expr +  as {x}
-  const re = /(\+\s*)?(['"])((?:\\.|(?!\2).)*)\2(\s*\+\s*[\w.()[\]]+(?:\s*\+\s*(['"])((?:\\.|(?!\5).)*)\5(\s*\+\s*[\w.()[\]]+)?)?)?/g;
+  // A text and the pieces joined to it with +:  'Best: ' + n + ' moves'  ->  "Best: {x} moves".
+  // Each expression (a name, a call, a bracket without quotes) becomes {x}.
+  const LIT = String.raw`'(?:\\.|[^'\\\n])*'|"(?:\\.|[^"\\\n])*"`;
+  const EXPR = String.raw`(?:\((?:[^()'"\n]|\([^()'"\n]*\))*\)|[\w.\[\]])+`;
+  const re = new RegExp(`(?:(${EXPR})\\s*\\+\\s*)?(${LIT})((?:\\s*\\+\\s*(?:${LIT}|${EXPR}))*)`, 'g');
+  const piece = new RegExp(`\\s*\\+\\s*(?:(${LIT})|(${EXPR}))`, 'y');
+  const unq = l => l.slice(1, -1).replace(/\\(['"\\])/g, '$1').replace(/\\u([0-9a-fA-F]{4})/g, (_, h) => String.fromCharCode(parseInt(h, 16))).replace(/\\n/g, ' ');
   let m;
   while ((m = re.exec(src))) {
-    let s = m[3].replace(/\\(['"\\])/g, '$1').replace(/\\u([0-9a-fA-F]{4})/g, (_, h) => String.fromCharCode(parseInt(h, 16))).replace(/\\n/g, ' ');
-    if (/<[a-z]/i.test(s)) { // html: keep its text runs
-      s.replace(/<[^>]+>/g, '\u0000').split('\u0000').forEach(add); continue;
-    }
-    if (m[4]) { s = s + '{x}' + (m[6] ? m[6].replace(/\\(['"\\])/g, '$1') + (m[7] ? '{x}' : '') : ''); }
-    if (m[1] && !m[4]) s = '{x}' + s;
+    // joined to something more (a bracket with quotes inside, a ternary) before or after: that part is {x} too
+    const before = !m[1] && /[\w)\]]\s*\+\s*$/.test(src.slice(Math.max(0, m.index - 40), m.index));
+    const after = /^\s*\+/.test(src.slice(re.lastIndex, re.lastIndex + 10));
+    let s = (m[1] || before ? '{x}' : '') + unq(m[2]);
+    piece.lastIndex = 0; let q;
+    while ((q = piece.exec(m[3]))) s += q[1] ? unq(q[1]) : '{x}';
+    if (after) s += '{x}';
+    s = s.replace(/(\{x\})+/g, '{x}');
+    if (/<[a-z]/i.test(s)) { s.replace(/<[^>]+>/g, '\u0000').split('\u0000').forEach(add); continue; } // html: keep its text runs
     add(s);
   }
   // template literals: `Level ${n}` -> "Level {x}"

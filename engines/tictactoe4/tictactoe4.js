@@ -202,7 +202,7 @@
     cb.addEventListener('click', onCell);
     cells.push(cb); grid.append(cb);
   }
-  var rule = MAXP ? h('p', { class: 'ttt-rule', html: 'You can only keep <b>' + MAXP + '</b> pieces. Your faded piece vanishes when you place the next one.' }) : null;
+  var rule = MAXP ? h('p', { class: 'ttt-rule', text: 'You can only keep ' + MAXP + ' pieces. Your faded piece vanishes when you place the next one.' }) : null;
   var rootEl = h('div', { class: 'mg-root ttt ttt-' + N },
     h('div', { class: 'mg-hud' },
       h('span', { class: 'mg-pill ttt-x' }, xLabel, xScore),
