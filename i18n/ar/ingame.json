@@ -1,7 +1,9 @@
 {
  "_skip": [
   "ghost k{x}",
-  "s are"
+  "s are",
+  "{x} ms",
+  "{x} vs {x}"
  ],
  ", empty": "، فارغ",
  ", vanishes soon": "، ستختفي قريبًا",
@@ -714,5 +716,14 @@
  "{x}, column {x}: {x}": "{x}، العمود {x}: {x}",
  "{x}: {x} vs {x}": "{x}: {x} ضد {x}",
  "{x}Light all three bumpers in one ball for a {x}-point jackpot, and pass through both rollover lanes for a bonus.": "{x}أضئ المصدّات الثلاثة بكرة واحدة لتربح الجائزة الكبرى ({x} نقطة)، ومرّ عبر الممرّين العلويين لتربح مكافأة.",
- "{x}Wins against the computer: {x} of {x}.": "{x}الانتصارات على الكمبيوتر: {x} من {x}."
+ "{x}Wins against the computer: {x} of {x}.": "{x}الانتصارات على الكمبيوتر: {x} من {x}.",
+ "Best: {x}": "الأفضل: {x}",
+ "or": "أو",
+ "pause": "إيقاف مؤقت",
+ "try {x}": "المحاولة {x}",
+ "{x} pad": "زر {x}",
+ "{x} points!": "{x} نقطة!",
+ "{x} token {x}": "قطعة {x} {x}",
+ "{x} wins": "فاز {x}",
+ "{x} wins!": "فاز {x}!"
 }

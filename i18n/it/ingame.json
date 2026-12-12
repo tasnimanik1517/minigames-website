@@ -14,7 +14,9 @@
   "Snake",
   "Spock",
   "VS",
-  "ghost k{x}"
+  "ghost k{x}",
+  "{x} ms",
+  "{x} vs {x}"
  ],
  "Accuracy {x}% · 1 mole got away.{x}": "Precisione {x}% · 1 talpa è scappata.{x}",
  "Accuracy {x}% · {x} moles got away.{x}": "Precisione {x}% · {x} talpe sono scappate.{x}",
@@ -713,5 +715,14 @@
  "Hole {x}": "Buca {x}",
  "Play {x}": "Gioca a {x}",
  "WAVE {x}": "ONDATA {x}",
- "Row {x}": "Riga {x}"
+ "Row {x}": "Riga {x}",
+ "Best: {x}": "Record: {x}",
+ "or": "o",
+ "pause": "pausa",
+ "try {x}": "tentativo {x}",
+ "{x} pad": "Tasto {x}",
+ "{x} points!": "{x} punti!",
+ "{x} token {x}": "Pedina {x} {x}",
+ "{x} wins": "Vince {x}",
+ "{x} wins!": "Vince {x}!"
 }

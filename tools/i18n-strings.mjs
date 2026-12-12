@@ -31,7 +31,10 @@ function keep(s) {
 }
 for (const f of files) {
   const src = fs.readFileSync(path.join(ROOT, f), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').replace(/^\s*\/\/.*$/gm, '');
-  const add = s => { s = s.replace(/\s+/g, ' ').trim(); if (keep(s) || keep(s.replace(/\{x\}/g, ''))) (out[s] = out[s] || new Set()).add(f.split('/')[1].replace('.js', '')); };
+  const put = s => (out[s] = out[s] || new Set()).add(f.split('/')[1].replace('.js', ''));
+  const add = s => { s = s.replace(/\s+/g, ' ').trim(); if (keep(s) || keep(s.replace(/\{x\}/g, '')) || /\{x\}/.test(s) && keep(s.replace(/\{x\}/g, '0'))) put(s); };
+  // a run of text between html tags ("or", "pause" around <kbd> keys) is shown even when it is one small word
+  const addRun = s => { const t = s.replace(/\s+/g, ' ').trim(); if (/^\p{Ll}{2,}[.!]?$/u.test(t) && !/^(px|em|rem|ms|vh|vw|auto|none|true|false|null)$/.test(t)) put(t); else add(s); };
   // A text and the pieces joined to it with +:  'Best: ' + n + ' moves'  ->  "Best: {x} moves".
   // Each expression (a name, a call, a bracket without quotes) becomes {x}.
   const LIT = String.raw`'(?:\\.|[^'\\\n])*'|"(?:\\.|[^"\\\n])*"`;
@@ -49,14 +52,14 @@ for (const f of files) {
     while ((q = piece.exec(m[3]))) s += q[1] ? unq(q[1]) : '{x}';
     if (after) s += '{x}';
     s = s.replace(/(\{x\})+/g, '{x}');
-    if (/<[a-z]/i.test(s)) { s.replace(/<[^>]+>/g, '\u0000').split('\u0000').forEach(add); continue; } // html: keep its text runs
+    if (/<[a-z]/i.test(s)) { s.replace(/<[^>]+>/g, '\u0000').split('\u0000').forEach(addRun); continue; } // html: keep its text runs
     add(s);
   }
   // template literals: `Level ${n}` -> "Level {x}"
   const tl = /`((?:\\.|[^`\\])*)`/g;
   while ((m = tl.exec(src))) {
     const s = m[1].replace(/\$\{[^}]*\}/g, '{x}');
-    if (/<[a-z]/i.test(s)) { s.replace(/<[^>]+>/g, '\u0000').split('\u0000').forEach(add); continue; }
+    if (/<[a-z]/i.test(s)) { s.replace(/<[^>]+>/g, '\u0000').split('\u0000').forEach(addRun); continue; }
     add(s);
   }
 }

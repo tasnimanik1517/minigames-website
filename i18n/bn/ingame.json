@@ -711,5 +711,18 @@
  "You reached round {x} and the pattern slipped away there.{x}": "আপনি রাউন্ড {x} পর্যন্ত পৌঁছেছিলেন, সেখানেই ক্রমটা ভুলে গেলেন।{x}",
  "Your dino ran {x} metres before tripping.{x}": "হোঁচট খাওয়ার আগে আপনার ডাইনো {x} মিটার দৌড়েছে।{x}",
  "vs CPU · {x}": "বনাম কম্পিউটার · {x}",
- "vs Computer · {x}": "বনাম কম্পিউটার · {x}"
+ "vs Computer · {x}": "বনাম কম্পিউটার · {x}",
+ "Best: {x}": "সেরা: {x}",
+ "or": "অথবা",
+ "pause": "বিরতি",
+ "try {x}": "চেষ্টা {x}",
+ "{x} pad": "{x} প্যাড",
+ "{x} points!": "{x} পয়েন্ট!",
+ "{x} token {x}": "{x} গুটি {x}",
+ "{x} wins": "{x} জিতেছে",
+ "{x} wins!": "{x} জিতেছে!",
+ "_skip": [
+  "{x} ms",
+  "{x} vs {x}"
+ ]
 }

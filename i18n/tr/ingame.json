@@ -10,7 +10,9 @@
   "{x} opened it.",
   "{x} with me!",
   "Play {x}",
-  "a game"
+  "a game",
+  "{x} ms",
+  "{x} vs {x}"
  ],
  ", empty": ", boş",
  ", vanishes soon": ", yakında kaybolacak",
@@ -720,5 +722,14 @@
  "{x}: {x} vs {x}": "{x}: {x} - {x}",
  "{x}Light all three bumpers in one ball for a {x}-point jackpot, and pass through both rollover lanes for a bonus.": "{x}Tek topla üç tamponu da yak, {x} puanlık jackpotu kazan; iki geçiş şeridinden de geçersen bonus alırsın.",
  "{x}Wins against the computer: {x} of {x}.": "{x}Bilgisayara karşı galibiyet: {x}/{x}.",
- "You made the {x} gem in {x} moves. Keep going for an even bigger one.": "{x} mücevherini {x} hamlede yaptın. Daha da büyüğü için devam et."
+ "You made the {x} gem in {x} moves. Keep going for an even bigger one.": "{x} mücevherini {x} hamlede yaptın. Daha da büyüğü için devam et.",
+ "Best: {x}": "En iyi: {x}",
+ "or": "veya",
+ "pause": "duraklat",
+ "try {x}": "deneme {x}",
+ "{x} pad": "{x} düğme",
+ "{x} points!": "{x} puan!",
+ "{x} token {x}": "{x} piyon {x}",
+ "{x} wins": "Kazanan: {x}",
+ "{x} wins!": "Kazanan: {x}!"
 }

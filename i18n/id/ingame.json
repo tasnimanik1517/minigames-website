@@ -711,5 +711,18 @@
  "Lizard eats Paper.": "Kadal memakan Kertas.",
  "Lizard poisons Spock.": "Kadal meracuni Spock.",
  "Spock smashes Scissors.": "Spock mematahkan Gunting.",
- "Spock vaporizes Rock.": "Spock menguapkan Batu."
+ "Spock vaporizes Rock.": "Spock menguapkan Batu.",
+ "Best: {x}": "Terbaik: {x}",
+ "or": "atau",
+ "pause": "jeda",
+ "try {x}": "percobaan {x}",
+ "{x} pad": "Tombol {x}",
+ "{x} points!": "{x} poin!",
+ "{x} token {x}": "Bidak {x} {x}",
+ "{x} wins": "{x} menang",
+ "{x} wins!": "{x} menang!",
+ "_skip": [
+  "{x} ms",
+  "{x} vs {x}"
+ ]
 }

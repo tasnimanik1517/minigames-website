@@ -1,6 +1,8 @@
 {
  "_skip": [
-  "ghost k{x}"
+  "ghost k{x}",
+  "{x} ms",
+  "{x} vs {x}"
  ],
  "Accuracy {x}% · 1 mole got away.{x}": "درستگی {x}% · 1 چھچھوندر بچ نکلا۔{x}",
  "Accuracy {x}% · {x} moles got away.{x}": "درستگی {x}% · {x} چھچھوندر بچ نکلے۔{x}",
@@ -713,5 +715,14 @@
  "👂 Sound": "👂 آواز",
  "💡 Hint": "💡 اشارہ",
  "🚦 Start lights": "🚦 اسٹارٹ لائٹس",
- "🟢 Colour": "🟢 رنگ"
+ "🟢 Colour": "🟢 رنگ",
+ "Best: {x}": "بہترین: {x}",
+ "or": "یا",
+ "pause": "روکیں",
+ "try {x}": "کوشش {x}",
+ "{x} pad": "{x} بٹن",
+ "{x} points!": "{x} پوائنٹس!",
+ "{x} token {x}": "{x} گوٹی {x}",
+ "{x} wins": "{x} جیت گیا",
+ "{x} wins!": "{x} جیت گیا!"
 }

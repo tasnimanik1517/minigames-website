@@ -1,6 +1,8 @@
 {
  "_skip": [
-  "ghost k{x}"
+  "ghost k{x}",
+  "{x} ms",
+  "{x} vs {x}"
  ],
  "Accuracy {x}% · 1 mole got away.{x}": "Độ chính xác {x}% · 1 con chuột chạy thoát.{x}",
  "Accuracy {x}% · {x} moles got away.{x}": "Độ chính xác {x}% · {x} con chuột chạy thoát.{x}",
@@ -713,5 +715,14 @@
  "👂 Sound": "👂 Âm thanh",
  "💡 Hint": "💡 Gợi ý",
  "🚦 Start lights": "🚦 Đèn xuất phát",
- "🟢 Colour": "🟢 Màu sắc"
+ "🟢 Colour": "🟢 Màu sắc",
+ "Best: {x}": "Kỷ lục: {x}",
+ "or": "hoặc",
+ "pause": "tạm dừng",
+ "try {x}": "lần {x}",
+ "{x} pad": "Nút {x}",
+ "{x} points!": "{x} điểm!",
+ "{x} token {x}": "Quân {x} {x}",
+ "{x} wins": "{x} thắng",
+ "{x} wins!": "{x} thắng!"
 }
