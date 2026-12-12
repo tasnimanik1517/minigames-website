@@ -1,0 +1,96 @@
+{
+  "title": "Bälle sortieren",
+  "aka": ["ball sort", "ball sort puzzle", "kugeln sortieren", "murmeln sortieren", "farben sortieren spiel", "bälle sortieren puzzle", "color sort", "sortierspiel röhrchen", "ball sort online kostenlos"],
+  "seoTitle": "Bälle sortieren – Farben-Sortierpuzzle gratis online",
+  "description": "Spiel Bälle sortieren gratis: Verteil Murmeln auf Glasröhrchen, bis jedes nur eine Farbe hat. Endlos lösbare Level, Tipps, Rückgängig, Farbsymbole.",
+  "tagline": "Eine Farbe pro Röhrchen. Ruhig, clever, endlos.",
+  "time": "2–5 min pro Level",
+  "lede": "Ein entspannendes Sortierpuzzle mit echtem Tiefgang. Nimm eine Murmel aus einem Glasröhrchen, leg sie auf eine Murmel derselben Farbe oder in ein leeres Röhrchen und mach weiter, bis jedes Röhrchen nur noch eine Farbe enthält. Die Level gehen nie aus, und jedes wird von einem Löser geprüft, bevor du es siehst, es gibt also immer einen Weg.",
+  "controls": [
+    ["Auf ein Röhrchen tippen, dann auf ein anderes", "Die oberste Murmel anheben und in das zweite Röhrchen legen"],
+    ["Noch einmal auf dasselbe Röhrchen tippen", "Die Murmel wieder ablegen"],
+    ["1 bis 9, 0, Q, W, E, R", "Röhrchen 1 bis 14 mit der Tastatur wählen"],
+    ["U oder Strg+Z", "Einen Zug rückgängig machen"],
+    ["H", "Einen Tipp anzeigen"],
+    ["Shift+R", "Das Level neu starten"]
+  ],
+  "sections": [
+    {
+      "h": "So spielst du Bälle sortieren",
+      "p": [
+        "Tipp auf ein Röhrchen, um die oberste Murmel anzuheben, und dann auf das Röhrchen, in das sie soll. Eine Murmel darf in ein leeres Röhrchen oder auf eine Murmel derselben Farbe, solange das Röhrchen noch nicht voll ist. Jedes Röhrchen fasst vier Murmeln.",
+        "Ein Röhrchen ist fertig, wenn es vier Murmeln einer Farbe enthält; sein Rand wird dann golden. Das Level ist gelöst, wenn jede Farbe ihr eigenes Röhrchen hat. Nur die oberste Murmel eines Röhrchens lässt sich bewegen, beim Puzzle geht es also vor allem darum, die Farben auszugraben, die weiter unten stecken."
+      ]
+    },
+    { "h": "Steuerung", "controls": true },
+    {
+      "h": "So werden die Level schwerer",
+      "p": [
+        "Mit der Zeit kommen pro Level Farben dazu, während es immer bei zwei freien Röhrchen bleibt, du hast also weniger Spielraum, je größer das Spielfeld wird. Ab Level 22 hat jedes Level alle zwölf Farben."
+      ],
+      "table": {
+        "head": ["Level", "Farben", "Röhrchen"],
+        "rows": [
+          ["1–2", "3", "5"],
+          ["3–4", "4", "6"],
+          ["5–7", "5", "7"],
+          ["8–9", "6", "8"],
+          ["10–12", "7", "9"],
+          ["13–14", "8", "10"],
+          ["15–16", "9", "11"],
+          ["17–19", "10", "12"],
+          ["20–21", "11", "13"],
+          ["Ab 22", "12", "14"]
+        ]
+      }
+    },
+    {
+      "h": "Jedes Level ist lösbar",
+      "p": [
+        "Die Level werden nicht von Hand gezeichnet. Jedes entsteht aus seiner Levelnummer: Die Murmeln werden auf die Röhrchen verteilt, und ein Löser spielt das Level durch, bevor du es überhaupt zu sehen bekommst. Schafft der Löser es nicht, wird die Mischung verworfen und eine neue probiert. Jedes Level hat also mindestens eine Lösung, und Level 37 ist für alle Spieler dasselbe Puzzle, du kannst dich also mit Freunden austauschen.",
+        "Mischungen, die zu ordentlich anfangen, mit vielen gleichfarbigen Murmeln schon übereinander, werden ebenfalls verworfen. Die ersten Level sind also leicht, weil sie klein sind, nicht weil sie schon halb gelöst sind."
+      ]
+    },
+    {
+      "h": "Tipps, Rückgängig und das Extra-Röhrchen",
+      "dl": [
+        ["Tipp", "Fragt den Löser nach einem guten nächsten Zug von deiner aktuellen Stellung aus und lässt die beiden Röhrchen aufleuchten. Gibt es aus deiner Stellung keinen Ausweg mehr, rät er dir stattdessen zum Rückgängigmachen."],
+        ["Rückgängig", "Nimmt Züge einzeln zurück, so viele du willst. Rückgängigmachen zählt als Zug in deiner Gesamtzahl, eine saubere Lösung zeigt also eine niedrigere Zahl."],
+        ["Extra-Röhrchen", "Fügt einmal pro Level ein zusätzliches leeres Röhrchen hinzu. Praktisch, wenn du völlig festsitzt; der Ergebnisbildschirm vermerkt, dass du es benutzt hast."]
+      ]
+    },
+    {
+      "h": "Strategie",
+      "ol": [
+        "Sieh die leeren Röhrchen als deine Arbeitsfläche. Versuch, nicht beide gleichzeitig mit verschiedenen Farben zu füllen, sonst geht dir der Platz aus.",
+        "Schau vor jedem Zug, ob eine Murmel auf eine passende Farbe kann. Solche Züge kosten nichts.",
+        "Grab eine verschüttete Farbe nach der anderen aus, statt Murmeln planlos hin und her zu schieben.",
+        "Enthält ein Röhrchen nur eine Farbe, staple diese Farbe weiter dort und mach es fertig. Ein fertiges Röhrchen kannst du für den Rest des Levels vergessen.",
+        "Zähl, wie viele Murmeln einer Farbe noch verschüttet sind. Eine Farbe, deren vier Murmeln alle weit oben liegen, ist ein schneller Erfolg.",
+        "Drehst du dich im Kreis, mach mehrere Züge rückgängig und probier einen anderen ersten Zug. Rückgängig ist unbegrenzt."
+      ]
+    },
+    {
+      "h": "Symbole bei Farbenblindheit",
+      "p": [
+        "Zwölf Farben auseinanderzuhalten ist viel, besonders für Spieler mit einer Farbsehschwäche. Schalte in den Optionen unter den Röhrchen die Symbole ein, und jede Murmel bekommt zusätzlich eine kleine weiße Form: einen Kreis, ein Dreieck, ein Quadrat, eine Raute, einen Stern, ein Herz und so weiter. Dann funktioniert das Puzzle ganz ohne Farben zu unterscheiden. Die Einstellung wird auf diesem Gerät gespeichert."
+      ]
+    },
+    {
+      "h": "Weitere Spiele zum Ausprobieren",
+      "p": [
+        "Für ein weiteres ruhiges, buntes Puzzle probier [[block-puzzle]] oder verbinde Edelsteine in [[2048]]. Wenn du gern Schritt für Schritt Neues entdeckst, kannst du in [[endless-craft]] endlos Elemente mischen. Mehr findest du unter [[cat:puzzle|Puzzlespiele]]."
+      ]
+    },
+    {
+      "h": "Fragen",
+      "faq": [
+        ["Kann ich mehrere Murmeln auf einmal bewegen?", "Nein. Es bewegt sich immer nur eine Murmel, und genau das macht die späteren Level zu einem echten Puzzle."],
+        ["Wird mein Fortschritt gespeichert?", "Ja. Dein Level, die Position jeder Murmel und deine Züge werden auf diesem Gerät gespeichert, du kannst die Seite also mitten im Level schließen."],
+        ["Was mache ich, wenn ich festsitze?", "Hol dir mit „Tipp“ einen Vorschlag, mach ein paar Züge rückgängig, nimm das Extra-Röhrchen dazu oder starte das Level neu. Ein Level überspringen musst du nie."],
+        ["Kann ich ein früheres Level noch einmal spielen?", "Du kannst in den Optionen wieder bei Level 1 anfangen. Da die Level aus ihrer Nummer entstehen, sind sie genau dieselben wie vorher."]
+      ]
+    }
+  ],
+  "nameNote": "„Bälle sortieren“: deutscher Name des Spielprinzips (App Store DE „Bälle Sortieren-Puzzle“; Playgama DE führt die Spiele als „Ball Sort Puzzle“) – englischer Name und „Kugeln/Murmeln sortieren“ in aka."
+}

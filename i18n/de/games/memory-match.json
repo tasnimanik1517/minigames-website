@@ -1,0 +1,87 @@
+{
+  "title": "Paare finden",
+  "aka": ["paare finden", "gedächtnisspiel", "memory online", "memo spiel", "merkspiel", "karten aufdecken spiel", "paare suchen", "pairs", "memory spiel kostenlos", "gedächtnistraining spiel"],
+  "seoTitle": "Paare finden – Gedächtnisspiel gratis für 1 oder 2 Spieler",
+  "description": "Spiel Paare finden gratis online: Deck zwei Karten auf, finde die Paare und hol dir drei Sterne. Vier Größen, vier Bildersets, allein oder zu zweit.",
+  "tagline": "Aufdecken, merken, Paare finden. Schaffst du drei Sterne?",
+  "time": "1–4 min",
+  "lede": "Das klassische Gedächtnisspiel, freundlich gestaltet. Deck immer zwei Karten auf und behalte jedes Paar, das du findest. Spiel allein gegen die Uhr und deine Zuganzahl, oder abwechselnd mit einem Freund am selben Bildschirm, mit Tieren, Süßigkeiten, Meerestieren oder Weltraumbildern auf den Karten.",
+  "controls": [
+    ["Karte anklicken oder antippen", "Sie aufdecken"],
+    ["Pfeiltasten", "Zwischen den Karten wechseln"],
+    ["Enter oder Space", "Die ausgewählte Karte aufdecken"]
+  ],
+  "sections": [
+    {
+      "h": "So spielst du Paare finden",
+      "p": [
+        "Zu Beginn liegen alle Karten verdeckt, und jedes Bild ist auf genau zwei Karten zu sehen. Deck zwei beliebige Karten auf. Passen die Bilder zusammen, bleibt das Paar offen liegen. Wenn nicht, werden beide Karten wieder umgedreht, und deine Aufgabe ist es, dir zu merken, was wo lag.",
+        "Im Einzelspiel zählt jedes aufgedeckte Kartenpaar als ein Zug, und die Uhr startet mit deiner ersten Karte. Finde alle Paare mit so wenigen Zügen wie möglich."
+      ]
+    },
+    { "h": "Steuerung", "controls": true },
+    {
+      "h": "Größen und Sterne",
+      "p": [
+        "In den Optionen unter dem Spielfeld wählst du, mit wie vielen Karten du spielst. Wie viele Sterne du bekommst, hängt davon ab, wie viele Züge du gebraucht hast, gemessen an der Anzahl der Paare."
+      ],
+      "table": {
+        "head": ["Größe", "Karten", "Paare", "3 Sterne", "2 Sterne"],
+        "rows": [
+          ["Leicht", "12", "6", "9 Züge oder weniger", "14 oder weniger"],
+          ["Normal", "16", "8", "12 oder weniger", "18 oder weniger"],
+          ["Schwer", "20", "10", "15 oder weniger", "22 oder weniger"],
+          ["Experte", "30", "15", "23 oder weniger", "33 oder weniger"]
+        ]
+      }
+    },
+    {
+      "h": "Zu zweit an einem Bildschirm",
+      "p": [
+        "Stell auf 2 Spieler um und reicht das Gerät hin und her. Die Anzeige oben leuchtet für den, der gerade dran ist. Findest du ein Paar, bekommst du einen Punkt und bist noch einmal dran; daneben getippt, und der andere Spieler ist am Zug. Ist das letzte Paar gefunden, gewinnt, wer mehr Paare hat, bei Gleichstand ist es unentschieden.",
+        "Zu zweit geht es um mehr als dein eigenes Gedächtnis: Jede Karte, die dein Gegner aufdeckt, ist eine kostenlose Information für dich, also schau bei seinen Zügen genauso genau hin wie bei deinen eigenen."
+      ]
+    },
+    {
+      "h": "Bildersets",
+      "dl": [
+        ["Tiere", "Pandas, Füchse, Eulen, Frösche, Einhörner und mehr. Das einfachste Set für junge Spieler, weil sie zu jedem Bild einen Namen kennen."],
+        ["Süßigkeiten", "Donuts, Cupcakes, Lutscher und Kuchen. Mehrere Bilder haben ähnliche Farben, das macht dieses Set etwas kniffliger."],
+        ["Ozean", "Fische, Kraken, Krebse, Schildkröten und Wale auf zartblauen Karten."],
+        ["Weltraum", "Raketen, Planeten, Kometen und Astronauten auf dunklen Karten, wobei sich manche Bilder absichtlich ähneln."]
+      ]
+    },
+    {
+      "h": "So merkst du dir mehr Karten",
+      "ol": [
+        "Sag dir den Namen des Bildes im Kopf, wenn eine Karte aufgedeckt wird: „Fuchs, oben links“. Wörter bleiben besser hängen als Bilder allein.",
+        "Deck Karten in einer festen Reihenfolge auf, zum Beispiel Reihe für Reihe, damit du immer weißt, welche Karten du schon gesehen hast.",
+        "Zeigt deine erste Karte ein Bild, das du schon kennst, deck sein Gegenstück auf. Ist es neu, deck eine Karte auf, die du noch nicht gesehen hast: Vielleicht hast du Glück, und wenn nicht, kennst du eine Karte mehr.",
+        "Fass die Karten, die du kennst, zu kleinen Gruppen zusammen, etwa „das Paar in der Ecke“ oder „die zwei Katzen in der mittleren Reihe“.",
+        "Verschwende keine Züge mit Karten, von denen du schon weißt, dass sie nicht zusammenpassen."
+      ]
+    },
+    {
+      "h": "Warum es schwerer ist, als es aussieht",
+      "p": [
+        "Dein Arbeitsgedächtnis, der Teil, der gerade aktuelle Dinge festhält, fasst nur eine Handvoll Elemente auf einmal. Über die genaue Zahl wird in der Forschung lange gestritten: George Millers berühmter Aufsatz von 1956 nannte etwa sieben, spätere Arbeiten kommen bei den meisten Menschen eher auf vier Einheiten. Ein Spielfeld mit 30 Karten liegt weit darüber, deshalb machen die Tricks mit dem Benennen und Gruppieren so einen großen Unterschied.",
+        "Das Spiel selbst ist alt und hat viele Namen. Im Englischen heißt es oft Concentration, so hieß auch eine amerikanische Quizshow, die darauf aufbaute, und in Großbritannien kennt man es als Pairs oder Pelmanism."
+      ]
+    },
+    {
+      "h": "Weitere Spiele zum Ausprobieren",
+      "p": [
+        "Trainier eine andere Fähigkeit im [[reaction-time-test]], oder spiel gegen einen Freund [[tic-tac-toe]]. Für ein entspanntes Entdeckerspiel probier [[endless-craft]]. Mehr Spiele für zwei findest du unter [[cat:two-player|Spiele für 2 Spieler]]."
+      ]
+    },
+    {
+      "h": "Fragen",
+      "faq": [
+        ["Werden meine Bestleistungen gespeichert?", "Ja. Dein bestes Ergebnis für jede Größe, zuerst nach den wenigsten Zügen und dann nach der schnellsten Zeit, wird auf diesem Gerät gespeichert."],
+        ["Ist das Spiel gut für Kinder?", "Ja. Leicht mit dem Tiere-Set ist ein sanfter Einstieg, und es gibt keine Uhr, die das Spiel beendet, niemandem läuft also die Zeit davon."],
+        ["Ändert sich das Spielfeld jedes Mal?", "Ja. Die Bilder werden jedes Mal zufällig aus dem Set gewählt und gemischt."]
+      ]
+    }
+  ],
+  "nameNote": "„Paare finden“: markenfreie Bezeichnung; „memory“ ist eine Marke von Ravensburger, die selbst den Gattungsbegriff „Gedächtnisspiel“ verwendet (ravensburger.de, Händler wie alternate.de) – „memory online“ nur in aka."
+}

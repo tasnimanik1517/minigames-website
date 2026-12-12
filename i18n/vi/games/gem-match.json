@@ -1,0 +1,77 @@
+{
+  "title": "Xếp Kim Cương",
+  "aka": ["game kim cương", "kim cương cổ điển", "game xếp kim cương", "ghép 3 kim cương", "game ghép 3", "xếp đá quý", "đổi chỗ kim cương", "bejeweled", "game kiểu candy crush"],
+  "seoTitle": "Xếp Kim Cương – Chơi Game Ghép 3 Online Miễn Phí",
+  "description": "Chơi Xếp Kim Cương miễn phí: đổi chỗ hai viên cạnh nhau để xếp từ 3 viên cùng màu thành hàng. 60 giây đồng hồ – mỗi chuỗi nổ dây chuyền nhân điểm.",
+  "tagline": "Sáu mươi giây. Sáu loại đá quý. Bạn ghép được bao nhiêu?",
+  "time": "1 phút",
+  "lede": "Sáu màu, sáu hình dạng, sáu mươi giây. Đổi chỗ hai viên đá quý cạnh nhau để xếp từ ba viên cùng loại trở lên thành hàng là chúng nổ, những viên phía trên rơi xuống và viên mới lại rơi vào – nếu chúng tự tạo thành một hàng nữa, điểm sẽ được nhân lên. Đây là luật đơn giản nhất trong các game giải đố và cũng khó dứt ra nhất: thêm một lần đổi, thêm một chuỗi, thêm một kỷ lục.",
+  "controls": [
+    ["Nhấp vào một viên, rồi một viên bên cạnh", "Đổi chỗ hai viên"],
+    ["Kéo một viên", "Đổi chỗ theo hướng bạn kéo"],
+    ["Phím mũi tên", "Di chuyển con trỏ; Enter chọn một viên, rồi phím mũi tên để đổi chỗ"],
+    ["Nút gợi ý", "Đánh dấu một nước đổi tạo được hàng"],
+    ["Nút tạm dừng ở phía trên", "Tạm dừng đồng hồ 60 giây (game cũng tự dừng khi bạn chuyển tab)"]
+  ],
+  "sections": [
+    {
+      "h": "Cách chơi Xếp Kim Cương",
+      "p": [
+        "Nhấn Chơi và đồng hồ bắt đầu chạy: 60 giây. Nhấp vào một viên, rồi nhấp vào viên bên cạnh để đổi chỗ – hoặc chỉ cần kéo viên đó theo hướng bạn muốn. Nếu nước đổi xếp được từ ba viên cùng màu trở lên thành một hàng ngang hoặc hàng dọc, chúng biến mất và bạn ghi điểm. Nếu không tạo được hàng nào, hai viên lập tức đổi lại, nên đoán sai chỉ tốn của bạn một chút thời gian.",
+        "Những viên đã ghép biến mất và mọi thứ phía trên rơi xuống, thường tự xếp thành hàng thứ hai. Những chuỗi nổ dây chuyền đó – gọi là combo – nhân điểm của bạn lên, nên một bảng may mắn có thể biến một lần đổi thành cả loạt hàng nổ. Khi đồng hồ về không, điểm được chốt."
+      ]
+    },
+    { "controls": true, "h": "Cách điều khiển" },
+    {
+      "h": "Cách tính điểm",
+      "p": [
+        "Mỗi viên bạn xóa được 10 điểm, nhân với lượt dây chuyền của nó: hàng đầu tiên của một lần đổi tính ×1, chuỗi nổ dây chuyền theo sau tính ×2, chuỗi tiếp theo ×3, cứ thế tiếp tục. Hàng càng dài thì xóa càng nhiều viên một lúc, nên hàng bốn được nhiều điểm hơn hàng ba – và tạo ra một chuỗi dây chuyền đáng giá hơn nhiều so với vồ lấy hàng đầu tiên bạn thấy.",
+        "Đổi chỗ không tạo hàng thì không bị phạt, và gợi ý thì không giới hạn: nút gợi ý luôn chỉ ra một nước đổi được. Thứ duy nhất cạn dần là thời gian, nên hãy dùng nó để ghép, đừng để ngồi nhìn."
+      ],
+      "table": {
+        "head": ["Điều xảy ra", "Điểm"],
+        "rows": [
+          ["Mỗi viên xóa ở hàng đầu tiên", "10"],
+          ["Mỗi viên xóa ở lượt dây chuyền thứ hai", "20"],
+          ["Mỗi viên xóa ở lượt dây chuyền thứ ba", "30"],
+          ["Một hàng bốn", "40 trở lên, chưa tính thưởng dây chuyền"]
+        ]
+      }
+    },
+    {
+      "h": "Từ Bejeweled đến Candy Crush",
+      "p": [
+        "Ý tưởng ghép ba còn có trước cả điện thoại thông minh: Shariki, một game DOS năm 1994, đã cho người chơi đổi chỗ đá quý trên lưới, nhưng phải đến Bejeweled, do PopCap Games phát hành năm 2001, việc đổi chỗ đá quý mới trở thành một trong những kiểu game giải đố được chơi nhiều nhất thế giới. Luật của nó y hệt luật ở đây – đổi chỗ hai viên cạnh nhau, ghép ba, nhìn chúng nổ.",
+        "Candy Crush Saga, do King ra mắt năm 2012, đưa cùng ý tưởng đó lên điện thoại với đồng hồ, giới hạn lượt đi và một bản đồ hàng trăm màn, và trở thành một trong những game di động có doanh thu cao nhất từng được làm ra. Phiên bản này giữ tinh thần gốc: một bảng, một phút, và điểm số là tất cả."
+      ]
+    },
+    {
+      "h": "Mẹo ghi điểm cao hơn",
+      "ol": [
+        "Tìm chuỗi dây chuyền, đừng chỉ tìm hàng. Một nước đổi khiến đá rơi xuống tạo thêm hàng thứ hai được nhân đôi điểm, và hàng thứ ba được nhân ba.",
+        "Ghép ở đáy bảng trước. Đá rơi từ trên xuống, nên một hàng ở thấp làm xáo trộn nhiều phần bảng hơn một hàng ở cao.",
+        "Hàng bốn xóa bốn viên và thường khởi động một chuỗi dây chuyền – hầu như lúc nào cũng đáng giá hơn hai hàng ba rời rạc.",
+        "Dùng nút gợi ý khi bảng trông như hết nước. Nó tìm ra một nước đổi được trong nháy mắt, và dùng thì không bị phạt.",
+        "Khi chỉ còn dưới 15 giây, thôi săn chuỗi dây chuyền mà vồ lấy mọi hàng bạn thấy – một hàng nhỏ ăn chắc còn hơn một hàng lớn không bao giờ làm được."
+      ]
+    },
+    {
+      "h": "Thêm game giải đố",
+      "p": [
+        "Nếu bạn thích trượt ô hơn đổi chỗ đá quý, hãy săn ô 2048 trong [[2048]]. Muốn một game ghép cặp nhẹ nhàng hơn, không có đồng hồ, hãy lật tìm các cặp trong [[memory-match]]. Mọi game giải đố đều có trong [[cat:puzzle|game giải đố]]."
+      ]
+    },
+    {
+      "faq": [
+        ["Nếu nước đổi không tạo được hàng thì sao?", "Chẳng sao cả. Hai viên đổi lại ngay, điểm không thay đổi và đồng hồ vẫn chạy. Đoán sai không bị phạt."],
+        ["Chuỗi dây chuyền là gì?", "Là khi những viên bị xóa làm đá mới rơi vào chỗ trống và chúng tự tạo thành một hàng. Hàng đầu tiên của một lần đổi tính ×1, chuỗi dây chuyền theo sau tính ×2, rồi ×3, cứ thế tiếp tục."],
+        ["Nếu hết nước đi thì sao?", "Bảng tự động xáo lại và trò chơi tiếp tục – bạn không bao giờ bị kẹt với một bảng chết."],
+        ["Một ván dài bao lâu?", "60 giây. Đồng hồ ở phía trên đếm ngược, chuyển sang màu đỏ trong mười giây cuối, và ván kết thúc ngay khi về không."],
+        ["Điểm cao nhất có được lưu không?", "Có. Điểm cao nhất được lưu trong trình duyệt này trên thiết bị này, và hiện ở phía trên màn hình cũng như trên thẻ bắt đầu."],
+        ["Có tạm dừng đồng hồ được không?", "Được. Dùng nút tạm dừng ở phía trên, và game cũng tự dừng khi bạn chuyển sang tab hay ứng dụng khác, nên đồng hồ không bao giờ chạy lúc bạn không nhìn."]
+      ],
+      "h": "Câu hỏi thường gặp"
+    }
+  ],
+  "nameNote": "Xếp Kim Cương: người Việt gọi thể loại ghép 3 đá quý là \"game kim cương\" (thegioididong.com \"Kim Cương Cổ Điển\", app store \"Vương Quốc Kim Cương\", FRVR tiếng Việt tag gems); \"kim cương cổ điển\", \"ghép 3\" để trong aka."
+}

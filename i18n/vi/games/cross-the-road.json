@@ -1,0 +1,80 @@
+{
+  "title": "Gà Qua Đường",
+  "aka": ["game gà qua đường", "gà băng qua đường", "con gà qua đường", "game qua đường", "chơi gà qua đường online", "băng qua đường", "crossy road", "game ếch qua đường"],
+  "seoTitle": "Gà Qua Đường – Chơi Game Gà Băng Qua Đường Online Miễn Phí",
+  "description": "Chơi Gà Qua Đường miễn phí: nhảy chú gà qua đường đông xe và sông. Né ô tô, cưỡi khúc gỗ, nhặt xu và xem bạn đi được bao xa.",
+  "tagline": "Một chú gà. Xe cộ không ngớt. Bạn nhảy được bao xa?",
+  "time": "2 phút",
+  "lede": "Một chú gà, một con đường bất tận. Nhảy qua bãi cỏ, né dòng xe đang lao vun vút trên đường, rồi cưỡi khúc gỗ qua sông – cứ thế, hết lần này đến lần khác, cho đến khi dòng xe thắng. Lúc đầu khá nhẹ nhàng, xe chạy chậm và khoảng trống rộng, nhưng càng nhảy xa thì xe càng nhanh và càng đông. Quãng đường xa nhất được lưu lại, nên lúc nào cũng còn một hàng nữa để vượt qua.",
+  "controls": [
+    ["Phím mũi tên hoặc WASD", "Nhảy lên, xuống, sang trái hoặc sang phải"],
+    ["Vuốt hoặc chạm quanh chú gà", "Nhảy về phía ngón tay bạn"],
+    ["Nút Tạm dừng ở phía trên", "Tạm dừng lượt qua đường (game cũng tự dừng khi bạn chuyển tab)"],
+    ["Nút Chơi lại", "Bắt đầu lượt qua đường mới"]
+  ],
+  "sections": [
+    {
+      "h": "Cách chơi Gà Qua Đường",
+      "p": [
+        "Nhấn Chơi và cho chú gà nhảy về phía trước bằng phím mũi tên, WASD, một cú vuốt hoặc chạm quanh chú gà. Mỗi bước nhảy đi đúng một ô: qua bãi cỏ, qua đường hoặc lên một khúc gỗ trên sông. Điểm của bạn là hàng xa nhất bạn đến được, cộng 5 điểm cho mỗi đồng xu nhặt được trên đường đi.",
+        "Ba hàng đầu tiên là bãi cỏ an toàn, nên bạn có thể tập nhảy trước khi có gì chuyển động. Sau đó là sự pha trộn giữa cỏ, đường và sông, được tạo mới mỗi lượt chơi, nên không có hai lần qua đường nào giống nhau."
+      ]
+    },
+    { "controls": true, "h": "Cách điều khiển" },
+    {
+      "h": "Đường, sông và những thứ có thể hạ gục bạn",
+      "p": [
+        "Trên đường, ô tô và xe tải chạy nối đuôi nhau theo một chiều. Bước vào làn xe sai thời điểm là bị cán bẹp – nên hãy canh khoảng trống, nhảy giữa các xe và đừng bao giờ đứng lại giữa đường. Càng đi xa, xe càng chạy nhanh và khoảng trống càng hẹp.",
+        "Trên sông, chính dòng nước là mối nguy: nhảy xuống mà không có khúc gỗ là chìm nghỉm ngay. Các khúc gỗ trôi dọc theo dòng sông, đứng trên đó bạn sẽ bị cuốn theo, nên hãy nhảy qua thật nhanh và đừng bao giờ để khúc gỗ chở bạn ra khỏi mép màn hình. Cây trên bãi cỏ sẽ chắn đường nhảy, nên hãy đi vòng qua.",
+        "Một số hàng cỏ có đồng xu. Nhảy lên để nhặt và được thêm 5 điểm – nhưng chỉ khi đường vòng đó không đưa bạn ra trước mũi một chiếc xe tải."
+      ]
+    },
+    {
+      "h": "Điểm và đồng xu",
+      "table": {
+        "head": ["Bạn làm gì", "Điểm"],
+        "rows": [
+          ["Mỗi hàng vượt qua", "1"],
+          ["Mỗi đồng xu nhặt được", "5"],
+          ["Quãng đường xa nhất", "Được lưu trên thiết bị này"]
+        ]
+      }
+    },
+    {
+      "h": "Từ chú ếch Frogger đến chú gà",
+      "p": [
+        "Nhảy qua dòng xe là một trong những ý tưởng lâu đời nhất của game arcade: Frogger, do Konami phát hành năm 1981, cho một chú ếch băng qua đường và sông theo đúng cách này, và trở thành một trong những game arcade bị bắt chước nhiều nhất từng được làm ra.",
+        "Crossy Road, ra mắt năm 2014 bởi studio Hipster Whale của Úc, lấy cùng ý tưởng đó, thay chú ếch bằng một chú gà, làm cho đường đi bất tận và thêm đồng xu để thu thập. Game trở thành hiện tượng trên điện thoại, vượt mốc 100 triệu lượt tải và biến câu đố vui 'vì sao con gà qua đường?' thành một trò chơi thực thụ. Phiên bản này giữ nguyên luật đó: nhảy từng bước một, và dòng xe không bao giờ dừng."
+      ]
+    },
+    {
+      "h": "Mẹo để đi được xa hơn",
+      "ol": [
+        "Nhảy từng đợt ngắn và dừng lại trên bãi cỏ an toàn để quan sát đường phía trước. Lao vội vào dòng xe là cách phổ biến nhất để bị cán bẹp.",
+        "Canh nhịp để đáp ngay sau đuôi một chiếc xe, vào khoảng trống nó để lại, thay vì đuổi theo khoảng trống phía trước nó.",
+        "Trên sông, nhảy lên khúc gỗ ở gần giữa và qua sông bằng hai ba bước nhảy nhanh – khúc gỗ cuốn bạn sang ngang suốt thời gian bạn đứng trên đó.",
+        "Lúc đầu, khi xe còn chậm, đồng xu rất đáng để đi vòng. Về sau, 5 điểm hiếm khi đáng với một bước nhảy ngang mạo hiểm.",
+        "Trên điện thoại, hãy vuốt thay vì chạm: vuốt luôn nhảy đúng hướng bạn muốn, kể cả khi ngón tay chạm lệch."
+      ]
+    },
+    {
+      "h": "Thêm game arcade",
+      "p": [
+        "Nếu bạn thích lái hơn là nhảy, hãy ăn trứng và dài ra trong [[snake]] kinh điển. Muốn thêm một màn chạy bất tận với những cú nhảy, hãy thử [[dino-runner]]. Mọi game nhanh, đậm chất hội chợ đều có trong [[cat:arcade|game arcade]]."
+      ]
+    },
+    {
+      "faq": [
+        ["Sao tôi lại chết ở sông?", "Nước rất nguy hiểm trừ khi bạn đứng trên một khúc gỗ. Nhảy lên khúc gỗ, qua sông bằng những bước nhảy nhanh và đừng bao giờ để khúc gỗ chở bạn ra khỏi mép màn hình – nó cuốn bạn theo."],
+        ["Xe có chạy nhanh dần không?", "Có. Tốc độ và mật độ xe tăng dần khi bạn càng nhảy xa, khoảng trống giữa các xe hẹp lại, nên càng sống sót lâu thì càng khó."],
+        ["Đồng xu để làm gì?", "Mỗi đồng xu cộng thêm 5 điểm vào điểm số. Đồng xu chỉ xuất hiện trên các hàng cỏ, và nhặt xu không bao giờ làm thay đổi dòng xe."],
+        ["Có nhảy lùi được không?", "Được. Nhảy xuống để lùi về một hàng bạn đã đi qua – rất có ích khi đường phía trước đầy xe tải và bạn cần chỗ an toàn để chờ."],
+        ["Điểm cao nhất có được lưu không?", "Có. Điểm cao nhất được lưu trong trình duyệt này trên thiết bị này, và hiện ở đầu màn hình cũng như trên thẻ bắt đầu."],
+        ["Có tạm dừng được không?", "Được. Dùng nút Tạm dừng ở phía trên, và game cũng tự dừng khi bạn chuyển sang tab hoặc ứng dụng khác."],
+        ["Đây có phải Crossy Road chính thức không?", "Không. Gà Qua Đường là game của riêng chúng tôi, làm cho trang này và lấy cảm hứng từ một thể loại kinh điển. Game không liên kết với và không được Hipster Whale bảo trợ. Crossy Road là nhãn hiệu của chủ sở hữu."]
+      ],
+      "h": "Câu hỏi thường gặp"
+    }
+  ],
+  "nameNote": "Gà Qua Đường: tên FRVR dùng cho trang tiếng Việt của game qua đường với chú gà (frvr.com/vi); \"gà băng qua đường\" và \"game qua đường\" để trong aka."
+}

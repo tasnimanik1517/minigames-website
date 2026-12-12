@@ -1,0 +1,77 @@
+{
+  "title": "4 in einer Reihe",
+  "aka": ["4 gewinnt", "vier gewinnt", "4 gewinnt online", "vier in einer reihe", "4 in einer reihe spielen", "connect four", "connect 4", "4 gewinnt gegen computer", "4 gewinnt zu zweit", "viererreihe"],
+  "seoTitle": "4 in einer Reihe – Gratis online gegen Computer oder Freunde",
+  "description": "Spiel 4 in einer Reihe gratis: Wirf rote und gelbe Scheiben in sieben Spalten und bilde eine Viererreihe. Gegen den Computer oder mit Freunden online.",
+  "tagline": "Scheibe einwerfen. Vier in eine Reihe. Den Computer schlagen.",
+  "time": "2 min",
+  "lede": "Der Brettspiel-Klassiker in deinem Browser. Du wirfst rote Scheiben ein, der Computer gelbe, und wer zuerst vier in einer Reihe hat, waagerecht, senkrecht oder diagonal, gewinnt die Partie. Es beginnt mit einem leeren Spielfeld und einer einzigen naheliegenden Idee, und es endet damit, dass du Drohungen in drei Richtungen gleichzeitig zählst. Dein Punktestand gegen den Computer wird gespeichert, eine Revanche wartet also immer.",
+  "controls": [
+    ["Auf einen Spaltenpfeil oder ein Feld tippen", "Deine Scheibe in diese Spalte werfen"],
+    ["Tasten 1 bis 7", "Eine Scheibe in diese Spalte werfen"],
+    ["Optionen-Button unten", "Zwischen „Gegen Computer“ und „2 Spieler“ wechseln oder die Schwierigkeit ändern"],
+    ["Button „Nochmal spielen“", "Ein neues Spiel starten"]
+  ],
+  "sections": [
+    {
+      "h": "So spielst du 4 in einer Reihe",
+      "p": [
+        "Tipp auf einen Spaltenpfeil oder auf irgendein Feld einer Spalte, und deine rote Scheibe fällt in das unterste freie Feld dieser Spalte. Der Computer antwortet mit einer gelben Scheibe, und ihr seid abwechselnd dran, bis jemand vier Scheiben in eine Reihe bringt: waagerecht, senkrecht oder diagonal. Wer das zuerst schafft, gewinnt. Sind alle 42 Felder voll, ohne dass es eine Viererreihe gibt, endet das Spiel unentschieden.",
+        "Du kannst auch gegen einen Freund spielen: Tipp auf „Online spielen“ und schick ihm den Link, oder öffne die Optionen und wechsle zu „2 Spieler“, um euch einen Bildschirm zu teilen. Rot fängt immer an. Der Computer hat drei Schwierigkeitsstufen: Leicht spielt locker und verpasst Blocks, Mittel blockt die meisten Drohungen, und Schwer denkt mehrere Züge voraus, rechne also mit Fallen."
+      ]
+    },
+    { "h": "Steuerung", "controls": true },
+    {
+      "h": "Die vier Arten zu gewinnen",
+      "p": [
+        "Auf einem 4-in-einer-Reihe-Spielfeld gibt es 69 verschiedene Viererreihen: 24 waagerechte, 21 senkrechte und 24 diagonale. Die meisten Siege werden gebaut, nicht gefunden: Du legst drei Scheiben mit einem offenen Ende und zwingst deinen Gegner zu entscheiden, welche Drohung er blockt. Eine senkrechte Vier ist am einfachsten: vier Scheiben in dieselbe Spalte, bevor dein Gegner es merkt. Eine waagerechte Vier braucht eine offene Reihe und ein besetztes Feld unter jeder Scheibe. Diagonale Vierer sind die, die sich heranschleichen, weil die Gewinnscheibe oft zwei Spalten von der Stelle entfernt landet, an der die Reihe begann."
+      ],
+      "table": {
+        "head": ["Reihe", "So entsteht sie"],
+        "rows": [
+          ["↔ Waagerecht", "Vier Scheiben nebeneinander in einer Zeile"],
+          ["↕ Senkrecht", "Vier Scheiben übereinander in einer Spalte"],
+          ["↗ Diagonal aufwärts", "Vier Scheiben, die von links nach rechts ansteigen"],
+          ["↘ Diagonal abwärts", "Vier Scheiben, die von links nach rechts abfallen"]
+        ]
+      }
+    },
+    {
+      "h": "Ein gelöstes Spiel mit Vorteil für den Anziehenden",
+      "p": [
+        "Connect Four kam 1974 bei Milton Bradley auf den Markt, aber das Spiel selbst ist älter: Es stammt von einem Tischspiel namens The Captain's Mistress ab, das mit einem Rahmen aus Ringen und farbigen Kugeln gespielt wurde. Das bekannte Plastikgitter mit roten und gelben Steinen hat sich seitdem kaum verändert.",
+        "1988 löste der niederländische Informatiker Victor Allis das Spiel: Bei perfektem Spiel gewinnt immer der Spieler, der anfängt. Der Gewinnzug zum Start ist die mittlere Spalte. Langweilig wird das Spiel dadurch nicht, aber die Eröffnung zählt. Spiel in die Mitte, bau Drohungen in zwei Richtungen gleichzeitig auf und lass deinem Gegner nie eine kostenlose Dreierreihe mit zwei offenen Enden."
+      ]
+    },
+    {
+      "h": "Tipps für mehr Siege",
+      "ol": [
+        "Eröffne in der mittleren Spalte. Sie gehört zu mehr Gewinnreihen als jede andere Spalte, und von dort gewinnt der Anziehende bei perfektem Spiel.",
+        "Bau zwei Drohungen gleichzeitig. Hast du zwei verschiedene Wege zu einer Vier, kann dein Gegner nur einen davon blocken.",
+        "Achte auf die Diagonalen. Waagerechte und senkrechte Drohungen sehen die meisten; die Diagonale, die gewinnt, ist meistens die, auf die niemand geachtet hat.",
+        "Wirf nie eine Scheibe direkt unter die Dreierreihe deines Gegners, außer sie bringt dir den Sieg, denn damit gibst du ihm die vierte.",
+        "Zähl die offenen Enden. Eine Dreierreihe mit zwei offenen Enden ist kaum aufzuhalten; eine mit einem blockierten Ende ist nur eine Drohung, die du einen Zug lang ignorieren kannst.",
+        "Auf Schwer solltest du in der Mitte nicht einfach Zug um Zug tauschen. Der Computer sieht Fallen mehrere Züge voraus, also spiel auf zwei Drohungen statt auf eine."
+      ]
+    },
+    {
+      "h": "Weitere Brettspiele",
+      "p": [
+        "Für einen weiteren Klassiker gegen den Computer oder einen Freund probier [[tic-tac-toe]] oder das größere Spielfeld von [[tic-tac-toe-4x4-4-in-a-row]], auf dem ebenfalls vier in einer Reihe gewinnen. Alle Brettspiele findest du unter [[cat:board|Brettspiele]]."
+      ]
+    },
+    {
+      "h": "Fragen",
+      "faq": [
+        ["Wie werfe ich eine Scheibe ein?", "Tipp oben am Spielfeld auf einen Spaltenpfeil oder auf irgendein Feld der gewünschten Spalte. Die Scheibe fällt in das unterste freie Feld dieser Spalte. Mit den Tasten 1 bis 7 wirfst du eine Scheibe in die Spalten 1 bis 7."],
+        ["Wer fängt an?", "Rot fängt immer an. Im Modus „Gegen Computer“ bist das du; im Modus „2 Spieler“ ist der erste Spieler Rot. Wer beginnt, wechselt mit jedem neuen Spiel."],
+        ["Kann ich gegen einen Freund spielen?", "Ja, auf zwei Arten. Um online zu spielen, tipp unter dem Spielfeld auf „Online spielen“ und schick den Link an deinen Freund: Das Spiel startet, sobald er ihn öffnet. Um euch einen Bildschirm zu teilen, öffne die Optionen, wechsle zu „2 Spieler“ und spielt abwechselnd: erst Rot, dann Gelb."],
+        ["Wie stark ist der Computer?", "Es gibt drei Schwierigkeitsstufen. Leicht verpasst Blocks und spielt locker, Mittel blockt die meisten Drohungen, und Schwer denkt mehrere Züge voraus und stellt Fallen. Fang mit Mittel an."],
+        ["Was passiert, wenn das Spielfeld voll ist?", "Sind alle 42 Felder belegt und hat niemand vier in einer Reihe, endet das Spiel unentschieden, und der Punktestand zählt es als Unentschieden."],
+        ["Wird mein Punktestand gespeichert?", "Ja. Deine Siege, Unentschieden und Niederlagen gegen den Computer werden in diesem Browser auf diesem Gerät gespeichert, getrennt für jede Schwierigkeitsstufe, und oben auf dem Bildschirm angezeigt."],
+        ["Ist das das offizielle „Vier gewinnt“ bzw. Connect Four?", "Nein. 4 in einer Reihe ist unser eigenes Spiel, gemacht für diese Seite und inspiriert von einem klassischen Spielprinzip. Es steht in keiner Verbindung zu Hasbro und wird nicht von Hasbro unterstützt. Connect Four und Vier gewinnt sind Marken ihres Inhabers."]
+      ]
+    }
+  ],
+  "nameNote": "„4 in einer Reihe“: markenfreie Bezeichnung, die deutsche Portale nutzen (u. a. itch.io „4 in einer Reihe“, KDE „Vier gewinnt“-Klon); gesucht wird meist „4 gewinnt“/„Vier gewinnt“ (Marke von Hasbro) – nur in aka und in der Marken-Antwort."
+}

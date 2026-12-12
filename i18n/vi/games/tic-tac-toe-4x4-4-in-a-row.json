@@ -1,0 +1,69 @@
+{
+  "title": "Cờ Ca-rô 4x4",
+  "aka": ["cờ caro 4x4", "caro 4x4", "tic tac toe 4x4", "cờ ca rô 4 quân", "caro 4 quân thẳng hàng", "cờ x o 4x4", "tic tac toe 4 in a row", "google tic tac toe 4x4"],
+  "seoTitle": "Cờ Ca-rô 4x4 – Chơi Caro 4 Quân Thẳng Hàng Online Miễn Phí",
+  "description": "Chơi Cờ Ca-rô 4x4 miễn phí: bốn quân thẳng hàng là thắng trên bàn 4×4 lớn hơn. Đấu với máy, hoặc với bạn qua mạng hay trên một màn hình.",
+  "tagline": "Bàn cờ lớn hơn. Bốn quân thẳng hàng là thắng.",
+  "time": "1 phút",
+  "lede": "Cờ ca-rô trên bàn 4×4, cần bốn quân thẳng hàng mới thắng. Bản kinh điển (trong [[tic-tac-toe]]) luôn hòa nếu hai người chơi giỏi; bàn cờ lớn hơn có đủ chỗ cho những đòn tấn công, cạm bẫy và màn lội ngược dòng thực sự.",
+  "controls": [
+    ["Nhấp hoặc chạm", "Đánh quân của bạn"],
+    ["Phím mũi tên, rồi Enter", "Di chuyển giữa các ô và đánh quân"]
+  ],
+  "sections": [
+    {
+      "h": "Luật chơi",
+      "p": [
+        "Hai người lần lượt đánh quân của mình, X hoặc O, lên bàn 4×4. Ai xếp được bốn quân thẳng hàng trước – theo hàng ngang, hàng dọc hoặc đường chéo – sẽ thắng. Chỉ có mười đường thắng: bốn hàng ngang, bốn hàng dọc và hai đường chéo dài. Nếu cả mười sáu ô đều kín mà không có hàng bốn nào, ván đó hòa.",
+        "Trong phiên bản này bạn cầm X đấu với máy. Người đi trước được đổi luân phiên mỗi ván, nên có lúc máy đi trước."
+      ]
+    },
+    { "controls": true, "h": "Cách điều khiển" },
+    {
+      "h": "Bàn cờ lớn hơn chơi thế nào",
+      "ol": [
+        "Thắng: nếu bạn có ba quân thẳng hàng và ô thứ tư còn trống, hãy đánh vào đó.",
+        "Chặn: nếu đối thủ có ba quân thẳng hàng, hãy đánh vào ô thứ tư. Lượt đó không có gì quan trọng hơn.",
+        "Chiếm những ô nằm trên ba đường: bốn ô giữa và bốn ô góc, mỗi ô thuộc ba trong mười đường thắng. Ô cạnh chỉ thuộc hai đường.",
+        "Tạo đòn đôi: nhắm tới một nước tạo ba quân thẳng hàng trên hai đường cùng lúc. Đối thủ chỉ chặn được một.",
+        "Để ý đường chéo từ sớm. Chỉ có hai đường chéo, nên một đường chéo lặng lẽ đầy dần rất dễ bị bỏ sót."
+      ],
+      "p": [
+        "Trên bàn 3×3, chơi hoàn hảo thì luôn hòa. Trên bàn 4×4, một sai lầm chưa phải là chết, nhưng một hàng ba với ô thứ tư còn trống là mối đe dọa đã lên nòng: phải chặn ngay lập tức. Vài thói quen giúp thắng ván ở đây:"
+      ]
+    },
+    {
+      "dl": [
+        ["Dễ", "Đi gần như ngẫu nhiên. Thỉnh thoảng nhận ra nước thắng và hiếm khi chặn hàng của bạn. Hợp để làm quen với bàn cờ lớn hơn."],
+        ["Trung bình", "Thấy nước thắng là đánh và thường chặn hàng của bạn, nhưng chỉ tính trước vài nước, nên một đòn đôi có thể bắt bài nó."],
+        ["Khó", "Tính trước hàng nghìn thế cờ trước mỗi nước đi, trong một giới hạn thời gian chặt chẽ. Rất mạnh, nhưng trên bàn 4×4 nó không hoàn hảo như bản 3×3, nên vẫn có thể bị đánh bại."]
+      ],
+      "h": "Mức độ khó"
+    },
+    {
+      "h": "Vì sao lại là bốn quân?",
+      "p": [
+        "Ba quân thẳng hàng trên bàn nhỏ là trò chơi đã được giải: hai người chơi cẩn thận luôn hòa. Nâng mục tiêu lên bốn quân thẳng hàng trên bàn 4×4 vẫn giữ luật chơi đơn giản như cũ nhưng mở rộng ván cờ, phần nào giống cách Connect Four (1974) làm với các game thả quân, và giống Qubic, trò xếp bốn quân thẳng hàng trên khối 4×4×4 từ những năm 1960.",
+        "Nếu bạn thích bản gốc hơn, bàn 3×3 kinh điển là [[tic-tac-toe]]."
+      ]
+    },
+    {
+      "h": "Thêm game để thử",
+      "p": [
+        "Bắt đầu với bản gốc [[tic-tac-toe]], hoặc chơi [[rock-paper-scissors]] và [[memory-match]] với bạn trên một màn hình. Còn nhiều game cho hai người trong [[cat:two-player|game 2 người]], và nhiều game đấu trí khác trong [[cat:strategy|game chiến thuật]]."
+      ]
+    },
+    {
+      "faq": [
+        ["Làm sao để thắng Cờ Ca-rô 4x4?", "Xếp bốn quân của bạn thẳng hàng – theo hàng ngang, hàng dọc hoặc đường chéo. Bàn cờ có mười đường thắng: bốn hàng ngang, bốn hàng dọc và hai đường chéo dài. Nếu cả mười sáu ô đều kín mà không có hàng bốn nào, ván đó hòa."],
+        ["Bàn cờ ca-rô 4x4 là gì?", "Một lưới 4×4 với mười sáu ô, nhiều hơn bàn 3×3 kinh điển bảy ô. Bạn cần bốn quân thẳng hàng thay vì ba mới thắng, nên có đủ chỗ cho những đòn tấn công, cạm bẫy và màn lội ngược dòng thực sự."],
+        ["Khác gì so với cờ ca-rô 3x3 thông thường?", "Bàn cờ là 4×4 thay vì 3×3 và bạn cần bốn quân thẳng hàng thay vì ba mới thắng. Mọi thứ khác (lượt đi, hòa, chế độ chơi) đều giống hệt."],
+        ["Chơi với bạn bè thế nào?", "Có hai cách. Để chơi trực tuyến, chạm Chơi trực tuyến dưới bàn cờ và gửi đường link cho bạn: ván cờ bắt đầu ngay khi họ mở link, và hai bạn có thể chơi tiếp nhiều ván với nhau. Để dùng chung một thiết bị, mở tùy chọn và chọn 2 người chơi. X đi trước, rồi đến O."],
+        ["Mức Khó có thắng được không?", "Có. Trên bàn lớn, máy tìm sâu đến mức giới hạn thời gian cho phép chứ không giải trọn ván cờ, nên một đòn đôi được dựng khéo có thể hạ được nó. Trên bàn 3×3, mức Khó không bao giờ thua."],
+        ["Điểm có được lưu không?", "Có. Số trận thắng, thua và hòa được đếm trên thiết bị của bạn, riêng cho từng chế độ và mức độ khó."]
+      ],
+      "h": "Câu hỏi thường gặp"
+    }
+  ],
+  "nameNote": "Cờ Ca-rô 4x4: theo cách gọi \"cờ caro 3x3\" quen thuộc cho tic tac toe, bản bàn 4×4 được tìm là \"caro 4x4\" / \"tic tac toe 4x4\" (app và trang game tiếng Việt); các biến thể để trong aka."
+}

@@ -1,0 +1,81 @@
+{
+  "title": "Cờ Cá Ngựa",
+  "aka": ["cờ cá ngựa online", "chơi cờ cá ngựa", "cờ cá ngựa với máy", "cờ cá ngựa 4 người", "ludo", "ludo online", "ludo king", "cờ ludo"],
+  "seoTitle": "Cờ Cá Ngựa – Chơi Ludo Online Miễn Phí với Máy hoặc Bạn Bè",
+  "description": "Chơi Cờ Cá Ngựa miễn phí: gieo xúc xắc, đưa bốn quân về chuồng và đá quân đối thủ. Đấu với máy hoặc 2–4 bạn trên một máy. Không cần tải.",
+  "tagline": "Gieo được 6, chạy quanh bàn cờ, đưa cả bốn quân về đích.",
+  "time": "10–20 phút",
+  "lede": "Trò chơi bàn cờ gia đình mà ai cũng từng chơi hồi nhỏ, miễn phí ngay trên trình duyệt. Gieo xúc xắc, ra quân bằng một con 6, chạy vòng quanh bàn cờ và đưa cả bốn quân về đích trước mọi người. Đứng đúng ô quân đối thủ là đá nó về chuồng, hoặc nấp trên ô ngôi sao nơi không ai đụng được bạn. Đấu với máy, một hoặc ba đối thủ, hoặc chuyền điện thoại cho hai, ba hay bốn người bạn trên cùng một thiết bị.",
+  "controls": [
+    ["Chạm vào xúc xắc, hoặc nhấn Space", "Gieo xúc xắc"],
+    ["Chạm vào quân đang phát sáng", "Di chuyển quân đó"],
+    ["Phím 1 đến 4", "Chọn quân bằng bàn phím"],
+    ["P hoặc Esc", "Tạm dừng game"]
+  ],
+  "sections": [
+    {
+      "h": "Cách chơi Cờ Cá Ngựa",
+      "p": [
+        "Mỗi người có bốn quân chờ trong chuồng cùng màu ở một góc bàn cờ. Đến lượt, bạn gieo xúc xắc. Bạn cần một con 6 để đưa quân ra ô xuất phát cùng màu; sau đó, mỗi lần gieo sẽ đưa một quân đi tới đúng bấy nhiêu ô, theo chiều kim đồng hồ quanh bàn cờ.",
+        "Khi một quân đã đi hết một vòng, nó rẽ vào đường màu dẫn vào giữa bàn cờ. Người đầu tiên đưa được cả bốn quân vào tam giác đích ở giữa sẽ thắng."
+      ]
+    },
+    { "h": "Cách điều khiển", "controls": true },
+    {
+      "h": "Luật chơi trong game này",
+      "ul": [
+        "Con 6 đưa một quân ra khỏi chuồng, và gieo được 6 luôn được gieo thêm một lần.",
+        "Gieo ba con 6 liên tiếp thì mất lượt ngay lập tức.",
+        "Đi đúng vào ô có quân đối thủ là đá được quân đó: nó bị đưa về chuồng, và bạn được gieo thêm một lần.",
+        "Ô xuất phát có màu và các ô ngôi sao xám là ô an toàn. Không ai bị đá ở đó.",
+        "Bạn cần gieo đúng số để về đích. Nếu lần gieo đưa quân vượt quá ô giữa, quân đó không đi được.",
+        "Đưa một quân về đích cũng được gieo thêm một lần.",
+        "Nếu không có nước đi hợp lệ nào, lượt chuyển sang người kế tiếp."
+      ]
+    },
+    {
+      "h": "Chế độ chơi",
+      "dl": [
+        ["Bạn đấu với máy", "Bạn cầm quân đỏ đấu với một người chơi máy cầm quân vàng, ngồi đối diện. Máy chơi khá hợp lý: đá quân khi có thể và giữ quân của mình an toàn."],
+        ["Bạn đấu với 3 máy", "Một ván đủ bốn màu với ba người chơi máy. Càng nhiều quân trên bàn thì càng nhiều lần đá quân và càng hỗn loạn."],
+        ["2, 3 hoặc 4 người chơi", "Mọi người chơi chung trên một điện thoại, máy tính bảng hay máy tính và thay phiên nhau gieo. Màu của chấm tròn cạnh dòng thông báo cho biết đang đến lượt ai."]
+      ]
+    },
+    {
+      "h": "Mẹo để thắng Cờ Cá Ngựa",
+      "ol": [
+        "Ra quân sớm. Càng nhiều quân trên bàn, bạn càng có nhiều lựa chọn cho mỗi lần gieo.",
+        "Đừng dừng ngay trước mặt đối thủ. Quân nằm phía trước đối thủ từ một đến sáu ô có thể bị đá ở lần gieo tiếp theo của họ.",
+        "Tận dụng ô an toàn. Ô ngôi sao và ô xuất phát là chỗ chờ lý tưởng.",
+        "Chia đều rủi ro. Chỉ đẩy một quân chạy hết vòng sẽ khiến các quân khác kẹt trong chuồng khi bạn gieo được 6.",
+        "Có cơ hội đá quân là đá, nhất là quân đã gần đi hết một vòng. Đối thủ sẽ thiệt nhiều nhất.",
+        "Gần đích, hãy tính đúng số ô. Giữ một quân cách ô giữa vài ô để những lần gieo nhỏ vẫn có ích."
+      ]
+    },
+    {
+      "h": "Cờ Cá Ngựa từ đâu mà có",
+      "p": [
+        "Ludo – trò mà người Việt quen gọi là cờ cá ngựa – bắt nguồn từ Pachisi, một trò chơi đua quân đã có ở Ấn Độ hàng thế kỷ, nổi tiếng với những bàn cờ khổng lồ trong sân cung điện, nơi người thật đóng vai quân cờ. Một phiên bản đơn giản hơn với xúc xắc và bàn cờ vuông được cấp bằng sáng chế ở Anh năm 1896 với tên Ludo, theo tiếng La-tinh nghĩa là \"tôi chơi\".",
+        "Ngày nay đây là một trong những trò chơi bàn cờ được chơi nhiều nhất thế giới, đặc biệt ở Nam Á, nơi nó được các gia đình và nhóm bạn yêu thích, và nhiều người ở đó gọi nó là Ludu."
+      ]
+    },
+    {
+      "h": "Thêm game để thử",
+      "p": [
+        "Muốn thêm một game cờ chơi cùng bạn trên một màn hình, hãy thử [[four-in-a-row]] hoặc [[tic-tac-toe]]. Còn nhiều game cho hai người trong [[cat:two-player|game 2 người]] và nhiều game kinh điển khác trong [[cat:board|game cờ]]."
+      ]
+    },
+    {
+      "h": "Câu hỏi thường gặp",
+      "faq": [
+        ["Có chơi Cờ Cá Ngựa với bạn bè được không?", "Được. Chọn 2, 3 hoặc 4 người chơi và thay phiên nhau trên cùng một thiết bị. Đến lượt ai thì người đó chạm vào xúc xắc rồi chạm vào quân muốn đi."],
+        ["Có chơi Cờ Cá Ngựa với máy được không?", "Được. Chọn đấu với một hoặc ba người chơi máy. Máy sẽ đá quân bạn khi có thể, nên hãy cẩn thận."],
+        ["Có cần con 6 để ra quân không?", "Có. Quân chỉ rời chuồng khi gieo được 6, và mỗi lần ra 6 bạn được gieo thêm một lần."],
+        ["Ô nào là ô an toàn?", "Các ô xuất phát có màu và các ô có ngôi sao xám. Quân đứng trên ô an toàn không thể bị đá."],
+        ["Cờ Cá Ngựa ở đây có miễn phí không?", "Có. Cờ Cá Ngựa chơi miễn phí trên trình duyệt ở mọi điện thoại, máy tính bảng hay máy tính, không cần tải gì và không cần tạo tài khoản."],
+        ["Đây có phải game Ludo King chính thức không?", "Không. Đây là phiên bản riêng của chúng tôi cho trò chơi bàn cờ truyền thống, làm cho trang này. Game không liên quan đến bất kỳ ứng dụng Ludo nào."]
+      ]
+    }
+  ],
+  "nameNote": "Cờ Cá Ngựa: tên tiếng Việt của Ludo (Wikipedia tiếng Việt và các trang game Việt gọi Ludo là cờ cá ngựa); \"ludo\" để trong aka."
+}

@@ -1,0 +1,70 @@
+{
+  "title": "Cờ Ca-rô 3x3",
+  "aka": ["cờ caro 3x3", "caro 3x3", "tic tac toe", "cờ x o", "xo", "cờ ca rô với máy", "chơi caro 3x3 online", "tic tac toe 3x3"],
+  "seoTitle": "Cờ Ca-rô 3x3 – Chơi Tic Tac Toe Online với Máy hoặc 2 Người",
+  "description": "Chơi Cờ Ca-rô 3x3 miễn phí với máy (Dễ, Trung bình hoặc Khó bất bại), hoặc với bạn qua đường link hay trên một máy. Không cần tải.",
+  "tagline": "Ba quân thẳng hàng là thắng. Bạn có hạ được mức Khó?",
+  "time": "1 phút",
+  "lede": "Cờ ca-rô X O đấu với máy có ba mức độ khó, hoặc với bạn bè trên cùng một màn hình. Mức Khó không bao giờ thua, nên hòa đã là thắng.",
+  "controls": [
+    ["Nhấp hoặc chạm", "Đánh quân của bạn"],
+    ["1 đến 9", "Đánh vào một ô (1 là ô trên cùng bên trái)"],
+    ["Phím mũi tên, rồi Enter", "Di chuyển giữa các ô và đánh quân"]
+  ],
+  "sections": [
+    {
+      "h": "Luật chơi",
+      "p": [
+        "Hai người lần lượt đánh quân của mình, X hoặc O, lên bàn 3×3. Ai xếp được ba quân thẳng hàng trước – theo hàng ngang, hàng dọc hoặc đường chéo – sẽ thắng. Nếu cả chín ô đều kín mà không có hàng nào, ván đó hòa.",
+        "Trong phiên bản này bạn cầm X đấu với máy. Người đi trước được đổi luân phiên mỗi ván, nên có lúc máy đi trước."
+      ]
+    },
+    { "h": "Cách điều khiển", "controls": true },
+    {
+      "h": "Cách để không bao giờ thua",
+      "p": [
+        "Cờ ca-rô 3x3 chơi hoàn hảo thì luôn hòa. Để chơi hoàn hảo, mỗi nước hãy dò theo danh sách này và chọn điều đầu tiên áp dụng được:"
+      ],
+      "ol": [
+        "Thắng: nếu bạn có hai quân thẳng hàng và ô thứ ba còn trống, hãy đánh vào đó.",
+        "Chặn: nếu đối thủ có hai quân thẳng hàng, hãy đánh vào ô thứ ba.",
+        "Đánh đôi: đi một nước tạo ra hai hàng hai quân cùng lúc. Đối thủ chỉ chặn được một.",
+        "Chặn nước đôi: nếu đối thủ có thể đánh đôi ở lượt sau, hãy ngăn lại, tốt nhất là tự tạo hai quân thẳng hàng để họ buộc phải chặn.",
+        "Chiếm ô giữa.",
+        "Nếu đối thủ ở một góc, hãy chiếm góc đối diện.",
+        "Chiếm một góc bất kỳ còn trống.",
+        "Chiếm một ô cạnh bất kỳ còn trống."
+      ]
+    },
+    {
+      "h": "Mức độ khó",
+      "dl": [
+        ["Dễ", "Đi gần như ngẫu nhiên. Thỉnh thoảng nhận ra nước thắng và hiếm khi chặn hàng của bạn. Hợp để tập chơi hoặc cho các bé."],
+        ["Trung bình", "Thấy nước thắng là đánh và thường chặn hàng của bạn, nhưng vẫn có thể dính nước đôi."],
+        ["Khó", "Xét mọi ván cờ có thể xảy ra trước khi đi, nên không bao giờ thua. Mục tiêu của bạn là hòa."]
+      ]
+    },
+    {
+      "h": "Một trò chơi rất lâu đời",
+      "p": [
+        "Các trò xếp ba quân thẳng hàng đã có từ rất lâu. Người La Mã cổ đại chơi một phiên bản gọi là terni lapilli, và ở Anh trò này đến nay vẫn được gọi là noughts and crosses.",
+        "Năm 1952, một phiên bản tên OXO được lập trình trên máy tính EDSAC tại Đại học Cambridge. Đây là một trong những trò chơi điện tử đầu tiên."
+      ]
+    },
+    {
+      "h": "Thêm game để thử",
+      "p": [
+        "Sẵn sàng cho bàn cờ lớn hơn? [[tic-tac-toe-4x4-4-in-a-row]] là cùng trò chơi trên bàn 4×4, xếp bốn quân thẳng hàng mới thắng. Muốn thêm game chơi với bạn trên một màn hình, hãy thử [[rock-paper-scissors]] hoặc thay phiên nhau ở [[memory-match]]. Còn nhiều game cho hai người trong [[cat:two-player|game 2 người]], và nhiều game đấu trí khác trong [[cat:strategy|game chiến thuật]]."
+      ]
+    },
+    {
+      "h": "Câu hỏi thường gặp",
+      "faq": [
+        ["Chơi với bạn bè thế nào?", "Có hai cách. Để chơi trực tuyến, chạm Chơi trực tuyến dưới bàn cờ và gửi đường link cho bạn: ván cờ bắt đầu ngay khi họ mở link, và hai bạn có thể chơi tiếp nhiều ván với nhau. Để dùng chung một thiết bị, mở tùy chọn và chọn 2 người chơi. X đi trước, rồi đến O."],
+        ["Nước đi đầu tiên tốt nhất là gì?", "Ô giữa, sau đó là một góc. Cả hai cho bạn nhiều cách nhất để xếp ba quân thẳng hàng."],
+        ["Điểm có được lưu không?", "Có. Số trận thắng, thua và hòa được đếm trên thiết bị của bạn, riêng cho từng chế độ và mức độ khó."]
+      ]
+    }
+  ],
+  "nameNote": "Cờ Ca-rô 3x3: cách người Việt gọi tic tac toe (\"cờ caro 3x3\", \"cờ X O\" trên các trang game và app tiếng Việt; \"cờ caro\" thường chỉ bản bàn lớn 5 quân nên thêm 3x3); \"tic tac toe\" và \"xo\" để trong aka."
+}

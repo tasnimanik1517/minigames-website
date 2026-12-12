@@ -1,0 +1,80 @@
+{
+  "title": "Trí Nhớ Màu Sắc",
+  "aka": ["game trí nhớ màu sắc", "game nhớ màu", "lặp lại chuỗi màu", "game ghi nhớ thứ tự", "trò chơi rèn trí nhớ", "simon says", "simon nói", "game simon"],
+  "seoTitle": "Trí Nhớ Màu Sắc – Game Rèn Trí Nhớ Online Miễn Phí",
+  "description": "Chơi Trí Nhớ Màu Sắc miễn phí: xem bốn ô màu sáng lên rồi lặp lại đúng thứ tự. Mỗi vòng thêm một bước – bạn theo kịp được bao lâu?",
+  "tagline": "Nhìn chuỗi màu. Lặp lại y hệt. Đừng sai.",
+  "time": "2 phút",
+  "lede": "Món đồ chơi để bàn kinh điển năm 1978, chơi ngay trên trình duyệt. Bốn ô màu lớn sáng lên theo một chuỗi, mỗi ô một nốt nhạc riêng, và việc của bạn là chơi lại đúng y như vậy. Vòng một chỉ có một ô sáng. Mỗi vòng thêm một bước nữa, và chuỗi phát nhanh dần khi dài ra. Chỉ một ô sai là đứt chuỗi – bạn lặp lại được bao nhiêu vòng trước khi nó tuột khỏi trí nhớ?",
+  "controls": [
+    ["Chạm hoặc nhấp vào một ô", "Làm ô sáng lên và phát nốt nhạc của nó"],
+    ["Phím 1 đến 4, hoặc các phím mũi tên", "Lần lượt là xanh lá, đỏ, vàng và xanh dương"],
+    ["Nút tạm dừng ở phía trên", "Tạm dừng game (game cũng tự dừng khi bạn chuyển tab)"],
+    ["Nút chơi lại", "Bắt đầu chuỗi mới từ vòng một"]
+  ],
+  "sections": [
+    {
+      "h": "Cách chơi Trí Nhớ Màu Sắc",
+      "p": [
+        "Nhấn nút bắt đầu và các ô bắt đầu sáng. Xanh lá, đỏ, vàng và xanh dương lần lượt sáng lên từng ô một, mỗi ô một nốt nhạc riêng, theo một chuỗi bạn phải ghi nhớ. Khi chuỗi phát xong, dòng thông báo chuyển sang lượt của bạn: chạm lại các ô theo đúng thứ tự đó.",
+        "Làm đúng thì một bước mới được thêm vào cuối chuỗi, nên vòng hai có hai ô sáng, vòng ba có ba, cứ thế tiếp tục. Chạm sai một ô là game kết thúc ngay tại đó, kèm số vòng bạn đã lặp lại và một huy hiệu cho trí nhớ của bạn. Kỷ lục được lưu trên thiết bị này."
+      ]
+    },
+    { "controls": true, "h": "Cách điều khiển" },
+    {
+      "h": "Chuỗi màu dài ra thế nào",
+      "p": [
+        "Chuỗi đầu tiên chỉ có một ô sáng, nên ai cũng khởi đầu thành công. Mỗi vòng thêm đúng một bước vào cuối, nghĩa là chuỗi không bao giờ bất ngờ: bạn đã lặp lại mọi thứ rồi, chỉ trừ ô mới nhất.",
+        "Chuỗi cũng phát nhanh dần khi dài ra. Những ô đầu sáng trong hơn nửa giây một chút; tới các vòng sau, mỗi ô chỉ sáng gần một phần ba giây. Khoảng nghỉ giữa các ô vẫn giữ nguyên, nên nhịp vẫn đều kể cả khi các nốt đến nhanh hơn."
+      ]
+    },
+    {
+      "h": "Huy hiệu trí nhớ",
+      "table": {
+        "head": ["Huy hiệu", "Số vòng lặp lại"],
+        "rows": [
+          ["🌱 Bước Đầu Tiên", "Dưới 3"],
+          ["👀 Người Quan Sát", "3 đến 5"],
+          ["🧠 Người Giữ Trí Nhớ", "6 đến 8"],
+          ["🎵 Đôi Tai Bắt Nhịp", "9 đến 11"],
+          ["⚡ Ngôi Sao Chuỗi Màu", "12 đến 15"],
+          ["👑 Vua Trí Nhớ", "16 trở lên"]
+        ]
+      }
+    },
+    {
+      "h": "Món đồ chơi khởi đầu tất cả",
+      "p": [
+        "Simon được Milton Bradley phát hành năm 1978, do Ralph Baer – kỹ sư đứng sau máy chơi game gia đình đầu tiên – và Howard J. Morrison thiết kế. Món đồ chơi để bàn này có bốn nút màu lớn, xanh lá, đỏ, vàng và xanh dương, mỗi nút phát một nốt khác nhau, và yêu cầu người chơi lặp lại chuỗi mà nó phát ra. Nó thành công ngay lập tức: lô hàng đầu tiên bán hết sạch, và món đồ chơi vẫn được sản xuất dưới hình thức này hay hình thức khác cho tới tận bây giờ.",
+        "Bốn nốt nhạc ở đây giống hệt bản gốc: xanh lá phát nốt cao nhất và xanh dương nốt thấp nhất. Sau này các nhà tâm lý học nhận ra trò chơi là một bài kiểm tra trí nhớ ngắn hạn rất gọn – phần lớn mọi người nhớ thoải mái khoảng bảy bước, cũng chính là lúc chuỗi bắt đầu thấy khó. Đạt tới vòng mười nghĩa là bạn đang nhớ nhiều hơn những gì phần lớn mọi người lặp lại được sau một lần nghe."
+      ]
+    },
+    {
+      "h": "Mẹo nhớ chuỗi dài hơn",
+      "ol": [
+        "Đọc to tên màu khi chúng sáng lên, hoặc đọc thầm trong đầu: xanh lá, đỏ, vàng. Nghe chuỗi thành lời cho trí nhớ của bạn thêm một cách để giữ nó.",
+        "Nhìn vào giữa bảng, đừng nhìn vào ô đang sáng. Từ chính giữa bạn thấy được cả bốn ô cùng lúc, và sẽ không bị lạc nhịp vì mải đuổi theo ánh sáng.",
+        "Chia chuỗi thành từng cụm ba hoặc bốn, giống như cách bạn nhớ số điện thoại. Một chuỗi mười hai bước chỉ là ba cụm ngắn.",
+        "Đừng vội vàng ở lượt của mình. Các ô sẽ đợi bạn, nên hãy hít một hơi, phát lại chuỗi trong đầu rồi mới chạm.",
+        "Trên điện thoại, cầm máy cho chắc và chạm bằng ngón trỏ. Ô lớn thì dễ trúng, nhưng một ngón cái phải với ngang cả bảng thì không."
+      ]
+    },
+    {
+      "h": "Thêm game trí nhớ",
+      "p": [
+        "Muốn thử trí nhớ thêm nữa, hãy lật bài trong [[memory-match]] và tìm hết các cặp. Nếu thích thử phản xạ hơn trí nhớ, hãy xem bạn chạm nhanh tới đâu trong [[reaction-time-test]]. Mọi trò chơi quen thuộc đều có trong [[cat:classic|game cổ điển]]."
+      ]
+    },
+    {
+      "faq": [
+        ["Chuỗi đầu tiên dài bao nhiêu?", "Một ô sáng. Vòng một là một ô, vòng hai thêm ô thứ hai, và mỗi vòng sau đó thêm đúng một bước vào cuối chuỗi bạn đã biết."],
+        ["Chuỗi có nhanh dần không?", "Có, một chút. Lúc đầu mỗi ô sáng hơn nửa giây một chút, tới các vòng sau thì gần một phần ba giây. Khoảng nghỉ giữa các ô giữ nguyên, nên nhịp vẫn đều."],
+        ["Nếu chạm sai ô thì sao?", "Game kết thúc ngay. Bạn giữ được số vòng đã lặp lại, và thẻ kết quả hiện huy hiệu cùng kỷ lục của bạn tới thời điểm đó."],
+        ["Có chơi bằng bàn phím được không?", "Được. Phím 1 đến 4 lần lượt làm sáng xanh lá, đỏ, vàng và xanh dương, và các phím mũi tên cũng vậy: lên là xanh lá, phải là đỏ, xuống là vàng và trái là xanh dương."],
+        ["Kỷ lục có được lưu không?", "Có. Số vòng cao nhất của bạn được lưu trong trình duyệt này trên thiết bị này, và hiện ở phía trên màn hình cũng như trên thẻ bắt đầu."]
+      ],
+      "h": "Câu hỏi thường gặp"
+    }
+  ],
+  "nameNote": "Trí Nhớ Màu Sắc: không có tên tiếng Việt phổ biến cho trò Simon (bài viết tiếng Việt như viblo.asia vẫn gọi \"Simon Says\"), nên chọn mô tả rõ nhất; \"simon says\", \"simon nói\" để trong aka."
+}

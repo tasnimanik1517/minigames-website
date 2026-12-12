@@ -1,0 +1,97 @@
+{
+  "title": "Reaktionstest",
+  "aka": ["reaktionstest", "reaktionszeit test", "reaktionszeit testen", "reaktionstest online", "reflextest", "reaktionsgeschwindigkeit testen", "reaktionstest ampel", "reaktionstest formel 1", "klick reaktionstest"],
+  "seoTitle": "Reaktionstest – Wie schnell sind deine Reflexe?",
+  "description": "Gratis Reaktionstest: Warte auf den grünen Bildschirm, fünf rote Startlichter oder einen Piepton und tipp so schnell du kannst. Fünf Versuche, Schnitt in ms.",
+  "tagline": "Warten… warten… jetzt tippen!",
+  "time": "1 min",
+  "lede": "Dieser kostenlose Reaktionstest misst in Millisekunden, wie schnell du reagierst. Warte auf das Signal und tipp in dem Moment, in dem es kommt. Mach das fünfmal und bekomm deinen Durchschnitt, dazu ein Abzeichen von „Schläfriges Faultier“ bis „Blitz“. Teste dich mit einem Farbwechsel, einer Reihe roter Startlichter oder einem Piepton und finde heraus, ob deine Augen oder deine Ohren schneller sind.",
+  "controls": [
+    ["Auf das große Feld tippen oder klicken", "Einen Versuch starten, dann auf das Signal reagieren"],
+    ["Space oder Enter", "Funktioniert genau wie ein Tippen"],
+    ["Signal-Button oben", "Zwischen Farbe, Startlichtern und Ton wechseln"]
+  ],
+  "sections": [
+    {
+      "h": "So funktioniert der Reaktionstest",
+      "p": [
+        "Tipp auf das Feld, um einen Versuch zu starten. Es wird rot, und du wartest. Nach einer zufälligen Pause kommt das Signal, und du tippst so schnell du kannst. Die Zeit zwischen Signal und Tippen ist deine Reaktionszeit für diesen Versuch, gemessen in Millisekunden, also Tausendstelsekunden.",
+        "Tippst du zu früh, zählt der Versuch nicht: Du bekommst die Meldung „Zu früh“ und versuchst es einfach noch einmal. Auch ein Tippen weniger als eine Zehntelsekunde nach dem Signal zählt nicht, denn so schnell reagiert niemand, es muss also geraten gewesen sein. Nach fünf gültigen Versuchen siehst du deinen Durchschnitt, deinen schnellsten Versuch und dein Abzeichen. Die Wartezeit ändert sich bei jedem Versuch, zwischen etwa anderthalb und fast fünf Sekunden, Raten hilft also nicht."
+      ]
+    },
+    { "h": "Steuerung", "controls": true },
+    {
+      "h": "Drei Arten, dich zu testen",
+      "dl": [
+        ["🟢 Farbe", "Der klassische Test. Das rote Feld wird knallgrün, und du tippst. Die Farbe wechselt innerhalb eines einzigen Bildschirmbilds, ohne Überblenden, der Wechsel ist also so plötzlich wie möglich."],
+        ["🚦 Startlichter", "Fünf Paare roter Lichter gehen nacheinander an und nach einer zufälligen Pause alle gleichzeitig aus. Reagier auf das Ausgehen der Lichter, genau wie Fahrer beim Start eines Autorennens."],
+        ["👂 Ton", "Das Feld bleibt gleich, und du horchst auf einen Piepton. Schalte vorher den Ton ein. Dieser Modus zeigt, wie dein Gehör im Vergleich zu deinen Augen abschneidet."]
+      ]
+    },
+    {
+      "h": "Reaktions-Abzeichen",
+      "p": [
+        "Dein Abzeichen hängt vom Durchschnitt deiner fünf Versuche ab. Jedes Signal hat seine eigene Bestleistung, du kannst also bei allen dreien versuchen, ein besseres Abzeichen zu holen."
+      ],
+      "table": {
+        "head": ["Abzeichen", "Durchschnittliche Reaktionszeit"],
+        "rows": [
+          ["⚡ Blitz", "Unter 170 ms"],
+          ["🐍 Zuschnappende Schlange", "170 bis 199 ms"],
+          ["🐸 Fliegenfangender Frosch", "200 bis 239 ms"],
+          ["🐱 Sprungbereite Katze", "240 bis 279 ms"],
+          ["🐶 Verspielter Welpe", "280 bis 329 ms"],
+          ["🐨 Gemütlicher Koala", "330 bis 399 ms"],
+          ["🦥 Schläfriges Faultier", "400 ms oder mehr"]
+        ]
+      }
+    },
+    {
+      "h": "Was ist eine gute Reaktionszeit?",
+      "p": [
+        "Laborstudien zur einfachen Reaktionszeit, bei der man auf ein erwartetes Signal mit einer Bewegung reagiert, finden bei jungen Erwachsenen, die auf ein Licht reagieren, meist Durchschnittswerte um 200 bis 250 Millisekunden. Auf einen Ton reagieren die meisten Menschen etwas schneller als auf ein Licht, das kannst du mit dem Ton-Modus selbst überprüfen.",
+        "Am schnellsten sind Reaktionen meist in den späten Teenagerjahren und mit Anfang bis Ende zwanzig, danach werden sie mit dem Alter allmählich langsamer. Müdigkeit bremst alle aus, ebenso der Versuch, zwei Dinge gleichzeitig zu tun. Deshalb kann sich dein Ergebnis von einem Tag auf den anderen ändern, oder sogar von einer Stunde auf die nächste."
+      ]
+    },
+    {
+      "h": "Warum dein Gerät eine Rolle spielt",
+      "p": [
+        "Jedes Gerät fügt eine kleine Verzögerung zwischen der echten Welt und dem Spiel ein. Ein typischer Bildschirm zeigt 60 neue Bilder pro Sekunde, also etwa alle 17 Millisekunden eins, und Touchscreens und Mäuse brauchen einen Moment, um dein Tippen zu melden. Kabellose und Bluetooth-Kopfhörer können den Ton um eine Zehntelsekunde oder mehr verzögern, nimm für den Ton-Test also Lautsprecher oder Kopfhörer mit Kabel.",
+        "Dieser Test tut auf seiner Seite, was er kann: Er ändert den Bildschirm und startet die Uhr im selben Bild, und er misst dein Tippen ab dem Moment, in dem dein Finger oder die Taste unten war, nicht erst, wenn das Spiel dazu kommt, es zu verarbeiten. Für einen fairen Vergleich mit früheren Ergebnissen nimm jedes Mal dasselbe Gerät."
+      ]
+    },
+    {
+      "h": "Tipps für schnellere Reaktionen",
+      "ol": [
+        "Mach es dir bequem, bevor du anfängst: Halte den Finger knapp über dem Bildschirm oder lass ihn auf der Maustaste oder der Leertaste liegen.",
+        "Schau auf die Mitte des Felds und entspann dich. Angespannte Muskeln kommen langsamer in Bewegung.",
+        "Versuch nicht zu erraten, wann das Signal kommt. Die Pause ist zufällig, und ein Frühstart kostet dich mehr Zeit, als er spart.",
+        "Spiel ein paar Runden. Die meisten werden beim Aufwärmen ein bisschen schneller.",
+        "Vergleich die Signale. Ist dein Ton-Ergebnis viel langsamer als dein Farb-Ergebnis, prüf, ob deine Kopfhörer kabellos sind."
+      ]
+    },
+    {
+      "h": "Reaktionszeit im Sport",
+      "p": [
+        "Im Sprint messen Startblöcke, wie schnell sich jeder Läufer nach dem Startschuss abdrückt. Nach den Regeln von World Athletics gilt eine Reaktion schneller als eine Zehntelsekunde als Fehlstart, weil sie als zu schnell gilt, um eine Reaktion auf den Schuss statt geraten zu sein. Im Motorsport starten die Autos, wenn eine Reihe roter Lichter nach einer zufälligen Pause ausgeht, damit die Fahrer den genauen Moment nicht vorhersagen können – die Idee hinter dem Startlichter-Modus hier."
+      ]
+    },
+    {
+      "h": "Weitere Geschicklichkeitstests",
+      "p": [
+        "Schnelle Reaktionen helfen in vielen Spielen. Schau im [[typing-speed-test]], wie sie sich auf die Tastatur übertragen, oder tausch Tempo gegen Präzision und zeichne in [[perfect-circle]] den rundesten Kreis, den du schaffst. Mehr kurze Herausforderungen findest du unter [[cat:skill|Geschicklichkeitsspiele]]."
+      ]
+    },
+    {
+      "h": "Fragen",
+      "faq": [
+        ["Warum ist meine Reaktionszeit am Handy langsamer?", "Touchscreens brauchen etwas länger, um ein Tippen zu registrieren, als eine Maustaste oder eine Taste, und viele Handys fügen noch eine eigene kleine Verzögerung hinzu. Vergleich Ergebnisse vom selben Gerät."],
+        ["Zählt ein Frühstart gegen mich?", "Nein. Ein Tippen vor dem Signal zeigt nur die Meldung „Zu früh“, und du wiederholst diesen Versuch."],
+        ["Warum ist mein Ton-Ergebnis so anders?", "Manche Menschen sind mit Ton schneller, wie Studien nahelegen, aber kabellose Kopfhörer und manche Handylautsprecher verzögern den Piepton. Probier es mit Lautsprechern oder Kopfhörern mit Kabel."],
+        ["Was bedeutet ms?", "Millisekunden, also Tausendstelsekunden. 250 ms sind eine Viertelsekunde."],
+        ["Wird meine Bestleistung gespeichert?", "Ja. Dein bester Durchschnitt für jedes Signal wird in diesem Browser auf diesem Gerät gespeichert."]
+      ]
+    }
+  ],
+  "nameNote": "„Reaktionstest“: der übliche deutsche Suchbegriff für solche Tests (de.wikipedia „Reaktionszeit“, zahlreiche deutsche Online-Tests unter diesem Namen) – Varianten in aka."
+}

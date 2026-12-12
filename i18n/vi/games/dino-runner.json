@@ -1,0 +1,93 @@
+{
+  "title": "Khủng Long Nhảy",
+  "aka": ["game khủng long", "game khủng long nhảy", "khủng long chạy", "trò chơi khủng long", "khủng long chrome", "game khủng long mất mạng", "t rex", "dino game"],
+  "seoTitle": "Khủng Long Nhảy – Chơi Game Khủng Long Online Miễn Phí",
+  "description": "Chơi Khủng Long Nhảy miễn phí: chạy băng qua sa mạc, nhảy qua xương rồng, cúi né thằn lằn bay. Càng chạy càng nhanh – khủng long của bạn đi được bao xa?",
+  "tagline": "Nhảy qua xương rồng, cúi né chim bay – khủng long chạy được bao xa?",
+  "time": "2 phút",
+  "lede": "Game chạy vô tận kinh điển, chơi ngay trên trình duyệt. Một chú khủng long nhỏ màu xanh chạy băng qua sa mạc nắng chói không có điểm cuối, và chỉ có hai thao tác: nhảy và cúi. Xương rồng chắn đường – nhảy qua. Thằn lằn bay lao tới ngang tầm đầu – cúi xuống với con bay thấp, cứ chạy dưới con bay cao. Lúc đầu chạy chậm rãi rồi nhanh dần sau mỗi 100 điểm, nên lượt chạy nào rồi cũng kết thúc bằng một cú vấp. Câu hỏi chỉ là bạn chạy được bao xa trước đó.",
+  "controls": [
+    ["Space, phím mũi tên Lên hoặc chạm vào màn chơi", "Nhảy qua xương rồng"],
+    ["Phím mũi tên Xuống hoặc S, hoặc giữ nút CÚI", "Cúi né thằn lằn bay thấp"],
+    ["Nút NHẢY (góc dưới bên phải)", "Nhảy trên điện thoại"],
+    ["Nút CÚI (góc dưới bên trái)", "Cúi trên điện thoại"],
+    ["Nút tạm dừng ở phía trên", "Tạm dừng game (game cũng tự dừng khi bạn chuyển tab)"]
+  ],
+  "sections": [
+    {
+      "h": "Cách chơi Khủng Long Nhảy",
+      "p": [
+        "Nhấn nút bắt đầu và chú khủng long tự lao đi – bạn không bao giờ phải lái, chỉ nhảy và cúi. Chạm vào màn chơi, nhấn Space hoặc nút NHẢY to để bật lên. Một cú nhảy vượt qua một cây xương rồng hoặc cả một cụm, nhưng nhảy càng cao thì ở trên không càng lâu, nên với một cây đơn hãy chạm muộn và thấp, còn với cụm rộng thì chạm sớm.",
+        "Thằn lằn bay ở hai độ cao. Con bay thấp lao tới ngang tầm đầu: giữ phím mũi tên Xuống hoặc nút CÚI và khủng long nằm rạp xuống cho tới khi nó bay qua. Con bay cao lượn phía trên đầu khủng long, nên cứ chạy bên dưới. Điểm của bạn là quãng đường đã chạy, mỗi mét một điểm, và cứ mỗi 100 điểm lại có tiếng nhạc mừng."
+      ]
+    },
+    { "h": "Cách điều khiển", "controls": true },
+    {
+      "h": "Điểm và tốc độ",
+      "p": [
+        "Mỗi mét bạn chạy là một điểm, nên 250 điểm nghĩa là 250 mét. Không có xu hay vật phẩm hỗ trợ – phần thưởng duy nhất là quãng đường, và kẻ thù duy nhất là tốc độ. Khủng long bắt đầu chạy chậm rãi và nhanh dần theo điểm: ở 100 điểm nó chạy nhanh hơn lúc đầu khoảng 20%, và tới 700 điểm thì chạy hết tốc lực, nhanh gần gấp hai lần rưỡi lúc xuất phát.",
+        "Game kết thúc ngay khi bạn chạm vào xương rồng hoặc chim. Không có cơ hội thứ hai, không có khiên – nhưng quãng đường xa nhất được lưu trong trình duyệt này, nên lượt chạy nào cũng là một cơ hội phá kỷ lục."
+      ],
+      "table": {
+        "head": ["Điểm", "Tốc độ"],
+        "rows": [
+          ["0 điểm", "1.0× – chạy chậm rãi"],
+          ["100 điểm", "Khoảng 1.2×"],
+          ["300 điểm", "Khoảng 1.6×"],
+          ["500 điểm", "Khoảng 2.1×"],
+          ["700 điểm trở lên", "2.5× – hết tốc lực"]
+        ]
+      }
+    },
+    {
+      "h": "Huy hiệu khủng long",
+      "table": {
+        "head": ["Huy hiệu", "Điểm"],
+        "rows": [
+          ["🦕 Khủng Long Con", "Dưới 100"],
+          ["🌵 Né Xương Rồng", "100 đến 299"],
+          ["🏃 Chân Chạy Thần Tốc", "300 đến 599"],
+          ["💨 Lốc Xoáy Sa Mạc", "600 đến 999"],
+          ["🏆 Nhà Vô Địch Khủng Long", "1.000 đến 1.499"],
+          ["👑 Huyền Thoại T-Rex", "1.500 trở lên"]
+        ]
+      }
+    },
+    {
+      "h": "Từ trình duyệt ra sa mạc",
+      "p": [
+        "Chú khủng long chạy bắt đầu là trò chơi ngoại tuyến của Chrome: khi trình duyệt của Google mất kết nối, một chú T-Rex pixel nhỏ hiện lên trên trang báo lỗi, và nhấn Space là nó chạy băng qua một sa mạc đen trắng. Game được thêm vào năm 2014, và tới năm 2018 Google cho biết nó được chơi 270 triệu lần mỗi tháng – phần lớn bởi những người vừa bị rớt mạng.",
+        "Ý tưởng này sống mãi vì luật chơi gói gọn trong một câu: nhảy qua xương rồng, cúi né chim. Không hướng dẫn, không nút nào phải học, không mạng nào phải đếm – chỉ có canh thời điểm. Phiên bản này giữ luật đó và thêm màu sắc: sa mạc đầy nắng, xương rồng xanh, thằn lằn bay tím, và một chú khủng long biết cúi, nhảy và vấp ngã có cá tính hơn bản pixel gốc một chút."
+      ]
+    },
+    {
+      "h": "Mẹo chạy xa hơn",
+      "ol": [
+        "Nhảy muộn, đừng nhảy sớm. Nhảy từ quá xa sẽ đáp ngay lên xương rồng – đợi nó tới gần rồi mới chạm.",
+        "Với chim bay thấp thì cúi, đừng nhảy. Thằn lằn bay thấp ở ngang tầm đầu: nhảy thẳng vào nó là cách thua phổ biến nhất.",
+        "Chạy bên dưới chim bay cao. Nếu chim bay cao hẳn trên đầu khủng long, cứ chạy tiếp – nhảy lên dưới nó chỉ có nguy cơ đáp trúng cây xương rồng kế tiếp.",
+        "Để ý khoảng trống sau một cụm. Chướng ngại vật đến theo nhóm, và cây xương rồng thứ hai thường tới gần hơn cây đầu tiên – đáp xuống rồi nhảy lại ngay.",
+        "Trên điện thoại, dùng cả hai ngón cái. Ngón trái giữ CÚI, ngón phải chạm NHẢY – như vậy một con chim bay thấp ngay sau cây xương rồng chẳng làm khó được bạn.",
+        "Bình tĩnh khi tốc độ tăng. Game nhanh hơn nhưng cú nhảy vẫn cao như cũ – cách canh thời điểm bạn học ở 1.0× vẫn đúng ở 2.0×, chỉ là đến sớm hơn."
+      ]
+    },
+    {
+      "h": "Thêm game arcade",
+      "p": [
+        "Muốn thêm một game kinh điển chơi mãi không chán, hãy vỗ cánh bay qua các ống trong [[flying-bird]] hoặc bật nhảy lên các bậc trong [[sky-jump]]. Nếu thích thử tài ngắm bắn hơn canh thời điểm, hãy bắn bóng trong [[bubble-pop]]. Mọi game nhanh, chơi thêm ván nữa đều có trong [[cat:arcade|game arcade]]."
+      ]
+    },
+    {
+      "faq": [
+        ["Nhảy thế nào?", "Nhấn Space, phím mũi tên Lên hoặc W trên bàn phím, chạm vào màn chơi, hoặc bấm nút NHẢY màu xanh to trên điện thoại. Khủng long nhảy được khi đang ở trên mặt đất – không thể nhảy thêm lần nữa giữa không trung."],
+        ["Cúi né chim thế nào?", "Giữ phím mũi tên Xuống hoặc S trên bàn phím, hoặc giữ nút CÚI trên điện thoại. Khủng long nằm rạp xuống cho tới khi bạn thả ra. Cúi chỉ có tác dụng với thằn lằn bay thấp – con bay cao vốn đã bay trên đầu khủng long rồi."],
+        ["Chim bay cao có cần nhảy không?", "Không. Thằn lằn bay cao lượn trên đầu khủng long, nên cứ chạy bên dưới. Chỉ chim bay thấp mới cần cúi, và chỉ xương rồng mới cần nhảy."],
+        ["Game nhanh đến mức nào?", "Khủng long bắt đầu chạy chậm rãi và nhanh dần theo điểm – nhanh hơn khoảng 20% ở 100 điểm, và lên tới gấp hai lần rưỡi tốc độ ban đầu sau 700 điểm. Cú nhảy vẫn cao như cũ suốt cả game."],
+        ["Đụng xương rồng thì sao?", "Lượt chạy kết thúc ngay và quãng đường của bạn hiện trên thẻ kết quả. Điểm cao nhất được lưu trong trình duyệt này, nên bạn có thể thử phá nó ở lượt sau."],
+        ["Điểm cao nhất có được lưu không?", "Có. Điểm cao nhất được lưu trong trình duyệt này trên thiết bị này, và hiện ở phía trên màn hình cũng như trên thẻ bắt đầu."]
+      ],
+      "h": "Câu hỏi thường gặp"
+    }
+  ],
+  "nameNote": "Khủng Long Nhảy: tên người Việt hay gọi trò khủng long khi mất mạng (viettelstore.vn \"game khủng long nhảy\", hoanghamobile.com \"trò chơi khủng long\"); \"khủng long chạy\" và \"khủng long chrome\" để trong aka."
+}

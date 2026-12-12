@@ -1,0 +1,80 @@
+{
+  "title": "Đập Chuột",
+  "aka": ["game đập chuột", "đập chuột chũi", "trò chơi đập chuột", "đập chuột online", "game đập chuột chũi", "đập chuột hội chợ", "whack a mole", "whac-a-mole"],
+  "seoTitle": "Đập Chuột – Chơi Game Đập Chuột Chũi Online Miễn Phí",
+  "description": "Chơi Đập Chuột miễn phí: chuột chũi thò lên từ chín cái hố trong 30 giây. Chạm trước khi chúng thụt xuống và phá kỷ lục khi chúng nhanh dần.",
+  "tagline": "Ba mươi giây. Chín cái hố. Bạn đập được bao nhiêu con?",
+  "time": "1 phút",
+  "lede": "Trò chơi hội chợ kinh điển, ngay trên trình duyệt. Những chú chuột chũi thò lên từ chín cái hố, nhe răng cười với bạn rồi lại thụt xuống, và bạn có 30 giây để đập trúng càng nhiều càng tốt. Lúc đầu khá nhẹ nhàng nhưng kết thúc thì nhanh như chớp: trong mấy giây cuối, mỗi con chỉ ló lên chưa đến nửa giây, và có thể có hai con cùng lúc. Điểm cao nhất được lưu lại, nên lúc nào cũng còn một con chuột nữa để vượt qua.",
+  "controls": [
+    ["Chạm hoặc nhấp vào một con chuột", "Đập trúng, được một điểm"],
+    ["Chạm hoặc nhấp vào hố trống", "Không bị phạt gì, chỉ tính là một lần trượt"],
+    ["Nút Tạm dừng ở phía trên", "Tạm dừng ván chơi (game cũng tự dừng khi bạn chuyển tab)"],
+    ["Nút Chơi lại", "Bắt đầu một ván 30 giây mới"]
+  ],
+  "sections": [
+    {
+      "h": "Cách chơi Đập Chuột",
+      "p": [
+        "Nhấn Bắt đầu đập và để mắt đến các cái hố. Một chú chuột chũi thò lên từ một hố ngẫu nhiên và ở trên đó trong chốc lát, lúc đầu chưa đến một giây. Chạm hoặc nhấp vào nó trước khi nó thụt xuống để ghi một điểm. Chạm vào hố trống cũng không sao: không bị phạt, không mất thời gian, chỉ tính là một lần trượt khi tính độ chính xác lúc cuối ván.",
+        "Mỗi ván kéo dài 30 giây, hiện ở đầu màn hình. Khi hết giờ, bạn sẽ thấy số chuột đã đập, độ chính xác, số con thoát được và một huy hiệu theo điểm số. Nếu phá kỷ lục, điểm mới sẽ được lưu trên thiết bị này."
+      ]
+    },
+    { "controls": true, "h": "Cách điều khiển" },
+    {
+      "h": "Ván chơi nhanh dần thế nào",
+      "p": [
+        "Lúc đầu, mỗi con chuột ở trên khoảng 950 mili giây, gần trọn một giây, và lúc nào cũng chỉ có một con thò lên. Ván càng kéo dài, khoảnh khắc đó càng ngắn lại, giảm đều cho đến khi gần cuối mỗi con chỉ ở trên chưa đến 500 mili giây, và chỉ nghỉ một chút trước khi con tiếp theo thò lên.",
+        "Khoảng giây thứ 12, chuột không còn thay phiên nhau nữa: hai con có thể thò lên cùng lúc ở hai hố khác nhau, và bạn phải chọn đập con nào trước. Năm giây cuối được báo bằng đồng hồ chuyển sang màu đỏ, và ba giây cuối có tiếng đếm tích tắc, nên hãy giữ ngón tay sẵn sàng và để mắt vào các hố ở giữa, từ đó với tới các góc nhanh nhất."
+      ]
+    },
+    {
+      "h": "Huy hiệu đập chuột",
+      "table": {
+        "head": ["Huy hiệu", "Số chuột đập được"],
+        "rows": [
+          ["🌱 Mầm Non", "Dưới 10"],
+          ["🐾 Thợ Săn Chuột", "10 đến 14"],
+          ["🔨 Tay Búa Khéo", "15 đến 19"],
+          ["⚡ Tay Nhanh Như Chớp", "20 đến 24"],
+          ["🏆 Cao Thủ Đập Chuột", "25 đến 29"],
+          ["👑 Vua Đập Chuột", "30 trở lên"]
+        ]
+      }
+    },
+    {
+      "h": "Từ hội chợ đến trình duyệt",
+      "p": [
+        "Đập Chuột khởi đầu là một máy chơi ở hội chợ và khu trò chơi điện tử. Nhật Bản đã có máy đập chuột từ giữa thập niên 1970, và năm 1976 Aaron Fechter của Creative Engineering ở Florida chế tạo phiên bản Mỹ. Cỗ máy của ông, với chiếc búa mềm và những chú chuột chũi thò lên từ một hàng lỗ, đã lan khắp các hội chợ và khu trò chơi trên toàn thế giới.",
+        "Trò chơi này còn để lại cho tiếng Anh một thành ngữ: người ta nói một vấn đề giống whack-a-mole khi sửa chỗ này thì nó lại mọc ra chỗ khác. Chuột chũi ở đây làm bằng điểm ảnh chứ không phải máy móc, và ngón tay bạn là chiếc búa, nhưng cảm giác thì vẫn y như cảm giác mà người chơi đã theo đuổi từ năm 1976."
+      ]
+    },
+    {
+      "h": "Mẹo để đập được nhiều chuột hơn",
+      "ol": [
+        "Đặt mắt vào hố ở giữa và quan sát cả sân cùng lúc. Bạn nhận ra chuyển động ở rìa nhanh hơn bằng tầm nhìn ngoại vi so với việc dán mắt vào một hố.",
+        "Giữ ngón tay hoặc chuột ngay phía trên sân chơi, sẵn sàng di chuyển, thay vì đặt lên màn hình hay mặt bàn.",
+        "Di chuyển theo đường thẳng từ hố này sang hố kia và chạm dứt khoát. Vuốt loạn xạ sẽ trượt quá con chuột và lãng phí khoảnh khắc nó ló lên.",
+        "Khi có hai con cùng ló lên, hãy đập con xuất hiện trước: đó là con sắp thụt xuống.",
+        "Trên điện thoại, cầm máy bằng một tay và chạm bằng ngón tay của tay kia. Chỉ dùng một ngón cái thì phải với quá xa trên sân chơi."
+      ]
+    },
+    {
+      "h": "Thêm game arcade",
+      "p": [
+        "Muốn thêm một bài thử phản xạ, hãy xem bạn chạm nhanh đến đâu khi có tín hiệu trong [[reaction-time-test]]. Nếu bạn thích lái hơn là đập, hãy ăn trứng và dài ra trong [[snake]] kinh điển. Mọi game nhanh, đậm chất hội chợ đều có trong [[cat:arcade|game arcade]]."
+      ]
+    },
+    {
+      "faq": [
+        ["Chạm vào hố trống thì sao?", "Không sao cả. Không bị phạt và đồng hồ vẫn chạy bình thường. Lần chạm đó tính là một lần trượt, chỉ ảnh hưởng đến con số độ chính xác ở màn hình kết quả."],
+        ["Một ván dài bao lâu?", "30 giây. Đồng hồ ở trên đếm ngược, chuyển đỏ trong năm giây cuối, và ván kết thúc ngay khi về 0."],
+        ["Chuột có thật sự nhanh dần không?", "Có. Lúc đầu mỗi con ở trên khoảng 950 mili giây, gần cuối chưa đến 500 mili giây, và sau khoảng 12 giây có thể có hai con thò lên cùng lúc."],
+        ["Điểm cao nhất có được lưu không?", "Có. Điểm cao nhất được lưu trong trình duyệt này trên thiết bị này, và hiện ở đầu màn hình cũng như trên thẻ bắt đầu."],
+        ["Có tạm dừng được không?", "Được. Dùng nút Tạm dừng ở phía trên, và ván chơi cũng tự dừng khi bạn chuyển sang tab hoặc ứng dụng khác, nên đồng hồ không bao giờ chạy khi bạn không nhìn."]
+      ],
+      "h": "Câu hỏi thường gặp"
+    }
+  ],
+  "nameNote": "Đập Chuột: tên thường gọi của trò chơi hội chợ này ở Việt Nam (máy \"đập chuột\" ở khu vui chơi, các trang game tiếng Việt); \"đập chuột chũi\" để trong aka."
+}

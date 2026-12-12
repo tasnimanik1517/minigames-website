@@ -1,0 +1,70 @@
+{
+  "title": "Tic Tac Toe",
+  "aka": ["tic tac toe", "tic-tac-toe", "drei gewinnt", "kreis und kreuz", "x und o", "xxo", "dodelschach", "tic tac toe online", "tic tac toe gegen computer", "tic tac toe zu zweit"],
+  "seoTitle": "Tic Tac Toe – Online gegen Computer oder zu zweit",
+  "description": "Spiel Tic Tac Toe gratis gegen den Computer (Leicht, Mittel oder unschlagbar Schwer) oder mit Freunden online per Link oder an einem Gerät. Ohne Download.",
+  "tagline": "Drei in einer Reihe gewinnt. Schaffst du Schwer?",
+  "time": "1 min",
+  "lede": "Kreis und Kreuz gegen einen Computer mit drei Schwierigkeitsstufen oder gegen einen Freund am selben Bildschirm. Auf Schwer verliert der Computer nie, ein Unentschieden ist also schon ein Sieg.",
+  "controls": [
+    ["Klicken oder tippen", "Dein Zeichen setzen"],
+    ["1 bis 9", "Auf ein Feld setzen (1 ist oben links)"],
+    ["Pfeiltasten, dann Enter", "Zwischen den Feldern wechseln und setzen"]
+  ],
+  "sections": [
+    {
+      "h": "Regeln",
+      "p": [
+        "Die Spieler setzen abwechselnd ihr Zeichen, X oder O, in ein Raster aus 3×3 Feldern. Wer zuerst drei in einer Reihe hat, waagerecht, senkrecht oder diagonal, gewinnt. Sind alle neun Felder voll, ohne dass jemand eine Reihe hat, endet die Runde unentschieden.",
+        "In dieser Version spielst du X gegen den Computer. Wer anfängt, wechselt jede Runde, manchmal beginnt also der Computer."
+      ]
+    },
+    { "h": "Steuerung", "controls": true },
+    {
+      "h": "So verlierst du nie",
+      "p": [
+        "Perfekt gespieltes Tic Tac Toe endet immer unentschieden. Um perfekt zu spielen, geh bei jedem Zug diese Liste durch und nimm den ersten Punkt, der passt:"
+      ],
+      "ol": [
+        "Gewinnen: Hast du zwei in einer Reihe und ist das dritte Feld frei, nimm es.",
+        "Blocken: Hat dein Gegner zwei in einer Reihe, besetz das dritte Feld.",
+        "Gabel: Mach einen Zug, der auf einen Schlag zwei Zweierreihen schafft. Nur eine davon kann geblockt werden.",
+        "Gabel verhindern: Kann dein Gegner im nächsten Zug eine Gabel bauen, verhindere sie, am besten, indem du selbst zwei in eine Reihe setzt, sodass er reagieren muss.",
+        "Nimm die Mitte.",
+        "Steht dein Gegner in einer Ecke, nimm die gegenüberliegende Ecke.",
+        "Nimm eine freie Ecke.",
+        "Nimm ein freies Randfeld."
+      ]
+    },
+    {
+      "h": "Schwierigkeitsstufen",
+      "dl": [
+        ["Leicht", "Spielt meist zufällig. Erkennt manchmal einen Gewinnzug und blockt deine Reihen nur selten. Gut zum Lernen oder für junge Spieler."],
+        ["Mittel", "Nutzt jeden Gewinnzug, den er sieht, und blockt meistens deine Reihen, fällt aber auf eine Gabel herein."],
+        ["Schwer", "Rechnet vor jedem Zug jede mögliche Partie durch und verliert deshalb nie. Dein Ziel ist ein Unentschieden."]
+      ]
+    },
+    {
+      "h": "Ein uraltes Spiel",
+      "p": [
+        "Spiele mit drei in einer Reihe gibt es schon sehr lange. Im Römischen Reich spielte man eine Variante namens Terni Lapilli, und in Großbritannien heißt das Spiel bis heute Noughts and Crosses.",
+        "1952 wurde an der Universität Cambridge eine Version namens OXO auf dem Computer EDSAC programmiert. Sie gilt als eines der frühesten Videospiele."
+      ]
+    },
+    {
+      "h": "Weitere Spiele zum Ausprobieren",
+      "p": [
+        "Lust auf ein größeres Spielfeld? [[tic-tac-toe-4x4-4-in-a-row]] ist dasselbe Spiel auf 4×4 Feldern, bei dem vier in einer Reihe gewinnen. Für ein weiteres Spiel mit einem Freund am selben Bildschirm probier [[rock-paper-scissors]] oder spielt abwechselnd [[memory-match]]. Mehr Spiele für zwei findest du unter [[cat:two-player|Spiele für 2 Spieler]], mehr zum Nachdenken unter [[cat:strategy|Strategiespiele]]."
+      ]
+    },
+    {
+      "h": "Fragen",
+      "faq": [
+        ["Wie spiele ich mit einem Freund?", "Auf zwei Arten. Um online zu spielen, tipp unter dem Spielfeld auf „Online spielen“ und schick den Link an deinen Freund: Das Spiel startet, sobald er ihn öffnet, und ihr könnt beliebig viele Runden zusammen spielen. Um an einem Gerät zu spielen, öffne die Optionen und wähl „2 Spieler“. X beginnt, dann ist O dran."],
+        ["Was ist der beste erste Zug?", "Die Mitte, danach eine Ecke. Beide geben dir die meisten Möglichkeiten für drei in einer Reihe."],
+        ["Wird mein Punktestand gespeichert?", "Ja. Siege, Niederlagen und Unentschieden werden auf deinem Gerät gezählt, getrennt für jeden Modus und jede Schwierigkeitsstufe."]
+      ]
+    }
+  ],
+  "nameNote": "„Tic Tac Toe“: so heißt das Spiel auch im Deutschen (de.wikipedia „Tic-Tac-Toe“, nennt auch „Drei gewinnt“, „Kreis und Kreuz“, „XXO“, „Dodelschach“) – Varianten in aka."
+}

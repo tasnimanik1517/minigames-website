@@ -1,0 +1,73 @@
+{
+  "title": "Snake",
+  "aka": ["snake", "snake spiel", "snake online", "schlangenspiel", "schlange spiel", "nokia snake", "snake klassisch", "snake kostenlos", "wurmspiel"],
+  "seoTitle": "Snake – Das klassische Schlangenspiel gratis online",
+  "description": "Spiel Snake gratis online: eine echte Schlange auf dem Waldboden. Friss Eier, wachse und knack deinen Rekord per Wischen oder Pfeiltasten. Ohne Download.",
+  "tagline": "Friss die Eier, wachse und beiß dir nicht in den Schwanz.",
+  "time": "1–5 min",
+  "lede": "Das klassische Snake mit einer echten Schlange in ihrem natürlichen Lebensraum: einem grasigen Waldboden, umgeben von Steinen. Wisch oder nimm die Pfeiltasten, friss die Eier und sieh zu, wie jedes davon durch den Schlangenkörper wandert. Dein Rekord wird auf deinem Gerät gespeichert.",
+  "controls": [
+    ["Pfeiltasten oder WASD", "Die Schlange lenken"],
+    ["Tippen oder wischen", "Auf Handy oder Tablet lenken"],
+    ["Space oder P", "Pause und weiter"],
+    ["Enter", "Ein neues Spiel starten"]
+  ],
+  "sections": [
+    {
+      "h": "So spielst du Snake",
+      "p": [
+        "Lenk die Schlange zum Ei. Jedes Ei bringt einen Punkt und macht die Schlange um ein Glied länger, und nach dem Verschlucken siehst du es durch den Körper rutschen.",
+        "Die Schlange bleibt nie stehen und wird mit jedem Ei ein bisschen schneller. Das Spiel endet, wenn sie gegen die Steine am Rand oder in ihren eigenen Körper kriecht."
+      ]
+    },
+    { "h": "Steuerung", "controls": true },
+    {
+      "h": "Klassisch oder Ohne Wände?",
+      "dl": [
+        ["Klassisch", "Das Spielfeld ist von Steinen umgeben. Berührst du sie, ist das Spiel vorbei. So wird traditionell gespielt."],
+        ["Ohne Wände", "Hohes Gras ersetzt die Steine. Verlässt du das Spielfeld auf einer Seite, kommst du auf der anderen wieder herein, nur dein eigener Schwanz kann dich also stoppen. Ein guter Modus, um lange Läufe zu üben."]
+      ],
+      "p": [
+        "Jeder Modus hat seinen eigenen Rekord, du kannst also beide ausprobieren, ohne eine Bestmarke zu verlieren."
+      ]
+    },
+    {
+      "h": "Das goldene Ei",
+      "p": [
+        "Mit jedem siebten Ei erscheint ein goldenes Ei mit einem Ring drumherum. Der Ring leert sich in etwa fünf Sekunden. Erreichst du es rechtzeitig, gibt es 5 Bonuspunkte. Das goldene Ei macht die Schlange nicht länger, ein Umweg lohnt sich also selbst dann, wenn das Spielfeld schon voll ist."
+      ]
+    },
+    {
+      "h": "Tipps für mehr Punkte",
+      "ul": [
+        "Plan deine Kurven ein paar Felder im Voraus. Bei Höchsttempo reagierst du spät, also bereite jede Kurve früh vor.",
+        "Wird die Schlange lang, zieh ordentliche Schleifen entlang der Ränder. So bleibt die Mitte frei für das nächste Ei.",
+        "Bevor du in eine enge Lücke abbiegst, sorg dafür, dass es einen Weg hinaus gibt.",
+        "Du kannst schnell zwei Richtungen drücken, etwa hoch und dann rechts, um eine enge Kehrtwende zu machen. Das Spiel merkt sich beide.",
+        "Brauchst du eine Pause, drück Space. Das Spiel pausiert auch von selbst, wenn du den Tab wechselst."
+      ]
+    },
+    {
+      "h": "Woher Snake kommt",
+      "p": [
+        "Die Idee geht auf das Arcade-Spiel Blockade von 1976 zurück. Weltweit bekannt wurde Snake 1997, als Nokia eine Version auf seine Handys brachte, und seitdem ist es ein beliebtes Spiel für zwischendurch."
+      ]
+    },
+    {
+      "h": "Weitere Spiele zum Ausprobieren",
+      "p": [
+        "Du magst schnelle Reflexspiele? Finde im [[reaction-time-test]] heraus, wie schnell du wirklich bist, oder probier mit [[block-puzzle]] eine ruhigere Herausforderung. Mehr schnelle Spiele findest du unter [[cat:arcade|Arcade-Spiele]] und [[cat:classic|Klassiker]]."
+      ]
+    },
+    {
+      "h": "Fragen",
+      "faq": [
+        ["Kann ich Snake auf dem Handy spielen?", "Ja. Tipp auf das Spielfeld in der Richtung, in die du willst, oder wisch irgendwo auf dem Spielfeld, um abzubiegen. Es läuft in jedem modernen mobilen Browser."],
+        ["Warum Eier statt Äpfel?", "Echte Schlangen fressen kein Obst, aber viele fressen Eier. Diese Version spielt im natürlichen Lebensraum einer Schlange, also gibt es das Futter, auf das eine Schlange wirklich aus ist."],
+        ["Wird mein Rekord gespeichert?", "Dein Rekord wird in deinem Browser auf diesem Gerät gespeichert, getrennt für jeden Modus. Wenn du deine Browserdaten löschst, wird er zurückgesetzt."],
+        ["Muss ich etwas herunterladen?", "Nein. Snake läuft in deinem Browser, ohne Installation und ohne Konto."]
+      ]
+    }
+  ],
+  "nameNote": "„Snake“: Auch im Deutschen heißt das Spiel so (de.wikipedia „Snake (Computerspiel)“, deutsche Portale wie netzwelt.de); „Schlangenspiel“ in aka."
+}

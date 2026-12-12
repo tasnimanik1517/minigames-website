@@ -1,0 +1,103 @@
+{
+  "title": "2048",
+  "aka": ["game 2048", "chơi 2048 online", "trò chơi 2048", "2048 ghép số", "game ghép số", "game cộng số 2048", "trượt ô số", "2048 kim cương"],
+  "seoTitle": "2048 – Chơi Game Ghép Số Online Miễn Phí",
+  "description": "Chơi 2048 miễn phí: trượt đá quý, gộp các số giống nhau và tạo viên kim cương 2048. Bảng 3×3, 4×4 và 5×5, có hoàn tác, lưu ván, không cần tải.",
+  "tagline": "Trượt, gộp và tạo viên đá quý 2048.",
+  "time": "5–20 phút",
+  "lede": "Trò ghép số trượt ô quen thuộc, làm lại bằng đá quý. Mỗi lần gộp biến hai viên giống nhau thành một viên quý hiếm hơn, cho tới khi bạn tạo ra viên kim cương cầu vồng 2048. Chọn bảng 3×3, 4×4 hoặc 5×5, giữ sẵn ba lượt hoàn tác trong tay, và quay lại ván của mình bất cứ lúc nào.",
+  "controls": [
+    ["Phím mũi tên hoặc WASD", "Trượt mọi viên đá theo hướng đó"],
+    ["Vuốt", "Trượt trên điện thoại hoặc máy tính bảng"],
+    ["Kéo bằng chuột", "Trượt trên máy tính mà không cần bàn phím"],
+    ["U hoặc Ctrl+Z", "Hoàn tác nước vừa đi (ba lần mỗi ván)"],
+    ["N", "Bắt đầu ván mới"]
+  ],
+  "sections": [
+    {
+      "h": "Cách chơi 2048",
+      "p": [
+        "Mỗi nước đi trượt mọi viên đá trên bảng về một hướng, xa nhất có thể. Khi hai viên cùng số va vào nhau, chúng gộp thành một viên có giá trị bằng tổng hai viên, nên hai viên 8 thành 16, và hai viên 16 thành 32.",
+        "Sau mỗi nước đi, một viên mới xuất hiện ở một ô trống. Thường đó là số 2, và cứ mười lần thì có một lần là số 4. Bảng đầy dần, nên trò chơi là cuộc đua dọn chỗ nhanh hơn tốc độ nó bị lấp. Khi không còn cách trượt hay gộp nào, ván kết thúc."
+      ]
+    },
+    { "h": "Cách điều khiển", "controls": true },
+    {
+      "h": "Bậc thang đá quý",
+      "p": [
+        "Trong phiên bản này mỗi con số có một loại đá riêng, nên bạn đọc được bảng bằng màu sắc trước cả khi nhìn số. Số càng lớn, ánh sáng càng rực."
+      ],
+      "table": {
+        "head": ["Số", "Đá quý"],
+        "rows": [
+          ["2", "Ngọc xanh biển nhạt"],
+          ["4", "Xanh bạc hà"],
+          ["8", "Hoàng ngọc"],
+          ["16", "Hổ phách"],
+          ["32", "Hồng ngọc"],
+          ["64", "Spinel hồng"],
+          ["128", "Vàng"],
+          ["256", "Ngọc lục bảo"],
+          ["512", "Lam ngọc"],
+          ["1024", "Thạch anh tím"],
+          ["2048", "Kim cương cầu vồng"],
+          ["4096 trở lên", "Mã não đen với số màu vàng"]
+        ]
+      }
+    },
+    {
+      "h": "Ba kích thước bảng",
+      "dl": [
+        ["3×3 Nhỏ", "Chỉ có chín ô, nên nước nào cũng quan trọng. Mục tiêu ở đây là viên lam ngọc 512; đạt 1024 đã là thành tích thật sự."],
+        ["4×4 Cổ điển", "Thử thách gốc. Tạo viên kim cương 2048, rồi chơi tiếp tới 4096."],
+        ["5×5 Lớn", "Hai mươi lăm ô cho bạn chỗ để gỡ lại sai lầm. Một cách thoải mái để đạt 2048 và là bảng tốt để học chiến thuật góc."]
+      ]
+    },
+    {
+      "h": "Chiến thuật thật sự hiệu quả",
+      "p": [
+        "Hầu hết các ván thắng đều theo cùng một kế hoạch: đặt viên lớn nhất vào một góc và không bao giờ để nó rời đi."
+      ],
+      "ol": [
+        "Chọn một góc, ví dụ góc dưới bên trái, và chủ yếu trượt xuống và sang trái để viên lớn nhất luôn nằm ở đó.",
+        "Xây một chuỗi giảm dần dọc hàng dưới cùng: viên lớn nhất ở góc, viên lớn thứ hai ngay cạnh, cứ thế tiếp tục. Khi đó các lần gộp sẽ lăn dọc chuỗi như hiệu ứng domino.",
+        "Giữ hàng dưới cùng luôn đầy. Nếu có một ô trống, một lần trượt sang phải có thể kéo viên ở góc ra khỏi chỗ.",
+        "Dùng hướng thứ ba (sang phải, trong ví dụ này) khi bắt buộc, và tránh hướng thứ tư (lên trên) trừ khi không còn nước nào khác.",
+        "Gộp các viên nhỏ sớm. Một bảng đầy số 2 và số 4 rải rác sẽ kín rất nhanh.",
+        "Nhìn trước một nước: sau khi bạn trượt, một viên mới rơi vào một ô trống ngẫu nhiên, và nó có thể xuất hiện đúng chỗ bạn không muốn nhất.",
+        "Để dành ba lượt hoàn tác cho lúc thật sự nguy cấp, chẳng hạn khi một viên mới rơi vào góc của bạn."
+      ]
+    },
+    {
+      "h": "Cần bao nhiêu nước và bao nhiêu điểm để có 2048",
+      "p": [
+        "Viên mới xuất hiện là số 2 và số 4, trung bình 2,2 mỗi viên, và mỗi nước đi thêm đúng một viên. Vì vậy để gom đủ giá trị 2048 vào một viên duy nhất cần ít nhất khoảng 930 nước đi, và một ván thật còn tốn hơn vì trên bảng lúc nào cũng có những viên khác.",
+        "Mỗi lần gộp cộng giá trị của viên mới vào điểm của bạn. Nếu viên 2048 được tạo hoàn toàn từ số 2, tổng điểm của mọi lần gộp trên đường đi đúng bằng 20.480 điểm – vì thế điểm số khoảng 20.000 thường có nghĩa là viên kim cương đã ở rất gần."
+      ]
+    },
+    {
+      "h": "2048 đến từ đâu",
+      "p": [
+        "Bản 2048 gốc do lập trình viên người Ý Gabriele Cirulli làm và phát hành miễn phí vào tháng 3 năm 2014. Anh làm nó trong một dịp cuối tuần, và ý tưởng trượt rồi gộp bắt nguồn từ game di động Threes!, thông qua một phiên bản trước đó tên là 1024.",
+        "Chỉ trong vài tuần, hàng triệu người đã chơi nó, và mã nguồn mở của game đã sinh ra vô số phiên bản. Bản này giữ luật cổ điển và thêm hình đá quý riêng, ba kích thước bảng, hoàn tác và lưu ván."
+      ]
+    },
+    {
+      "h": "Thêm game để thử",
+      "p": [
+        "Thích gộp? Hãy thả trái cây vào lọ và nuôi một quả dưa hấu trong [[fruit-merge]], hoặc lấp đầy hàng và cột trong [[block-puzzle]]. Muốn một game giải đố hoàn toàn không áp lực thời gian, hãy xếp bóng màu trong [[ball-sort]]. Thêm nhiều trò rèn trí não trong [[cat:puzzle|game giải đố]]."
+      ]
+    },
+    {
+      "h": "Câu hỏi thường gặp",
+      "faq": [
+        ["Game có kết thúc ở 2048 không?", "Không. Khi tạo được viên kim cương 2048, bạn có thể chơi tiếp trên cùng bảng đó và nhắm tới 4096 hoặc hơn nữa."],
+        ["Ván chơi có được lưu không?", "Có. Ván đang chơi và điểm cao nhất được lưu trên thiết bị này cho từng kích thước bảng, nên bạn có thể đóng trang và chơi tiếp sau."],
+        ["Hoàn tác hoạt động thế nào?", "Mỗi ván bạn có ba lần hoàn tác. Mỗi lần lấy lại nước vừa đi, kể cả số điểm nước đó ghi được. Không thể hoàn tác hai lần liên tiếp."],
+        ["Vì sao lại ra số 4 chứ không phải số 2?", "Cứ mười viên mới thì có một viên là số 4. Điều đó là ngẫu nhiên, nên hãy tính trước."],
+        ["Có chơi không cần bàn phím được không?", "Được. Vuốt trên điện thoại hoặc máy tính bảng, hoặc kéo chuột trên bảng."]
+      ]
+    }
+  ],
+  "nameNote": "2048: tên game giữ nguyên trong tiếng Việt (\"game 2048\", Wikipedia tiếng Việt và các trang tin công nghệ đều dùng 2048)."
+}

@@ -1,0 +1,69 @@
+{
+  "title": "Tic Tac Toe 4x4",
+  "aka": ["tic tac toe 4x4", "4x4 tic tac toe", "tic tac toe 4 in einer reihe", "tic tac toe vier gewinnt", "großes tic tac toe", "tic tac toe 4x4 spielfeld", "google tic tac toe 4x4", "kreis und kreuz 4x4"],
+  "seoTitle": "Tic Tac Toe 4x4 – 4 in einer Reihe gratis online",
+  "description": "Spiel Tic Tac Toe 4x4 gratis online: Vier in einer Reihe gewinnen auf dem größeren Feld. Gegen den Computer oder mit Freunden online oder an einem Gerät.",
+  "tagline": "Das größere Spielfeld. Vier in einer Reihe gewinnen.",
+  "time": "1 min",
+  "lede": "Tic Tac Toe auf einem 4×4-Spielfeld, auf dem du vier in einer Reihe zum Sieg brauchst. Das klassische Spiel (in [[tic-tac-toe]]) endet zwischen guten Spielern zwangsläufig unentschieden; das größere Feld lässt Platz für echte Angriffe, Fallen und Aufholjagden.",
+  "controls": [
+    ["Klicken oder tippen", "Dein Zeichen setzen"],
+    ["Pfeiltasten, dann Enter", "Zwischen den Feldern wechseln und setzen"]
+  ],
+  "sections": [
+    {
+      "h": "Regeln",
+      "p": [
+        "Die Spieler setzen abwechselnd ihr Zeichen, X oder O, in ein Raster aus 4×4 Feldern. Wer zuerst vier in einer Reihe hat, waagerecht, senkrecht oder diagonal, gewinnt. Es gibt nur zehn Gewinnreihen: vier Zeilen, vier Spalten und die beiden langen Diagonalen. Sind alle sechzehn Felder voll, ohne dass jemand vier in einer Reihe hat, endet die Runde unentschieden.",
+        "In dieser Version spielst du X gegen den Computer. Wer anfängt, wechselt jede Runde, manchmal beginnt also der Computer."
+      ]
+    },
+    { "h": "Steuerung", "controls": true },
+    {
+      "h": "So spielt sich das größere Feld",
+      "p": [
+        "Auf einem 3×3-Feld endet perfektes Spiel immer unentschieden. Auf 4×4 ist ein einzelner Fehler nicht gleich tödlich, aber eine Dreierreihe mit freiem viertem Feld ist eine scharfe Drohung: Auf sie musst du sofort antworten. Ein paar Gewohnheiten gewinnen hier Partien:"
+      ],
+      "ol": [
+        "Gewinnen: Hast du drei in einer Reihe und ist das vierte Feld frei, nimm es.",
+        "Blocken: Hat dein Gegner drei in einer Reihe, besetz das vierte Feld. Alles andere ist in diesem Zug egal.",
+        "Nimm Felder, die auf drei Reihen liegen: Die vier mittleren Felder und die vier Ecken gehören jeweils zu drei der zehn Reihen. Randfelder gehören nur zu zwei.",
+        "Bau eine Doppeldrohung: Such einen Zug, der auf einen Schlag in zwei Reihen drei in einer Reihe macht. Nur eine davon kann geblockt werden.",
+        "Behalte die Diagonalen früh im Blick. Es gibt nur zwei, und eine Diagonale, die sich still und leise füllt, übersieht man leicht."
+      ]
+    },
+    {
+      "h": "Schwierigkeitsstufen",
+      "dl": [
+        ["Leicht", "Spielt meist zufällig. Erkennt manchmal einen Gewinnzug und blockt deine Reihen nur selten. Gut, um das größere Feld kennenzulernen."],
+        ["Mittel", "Nutzt jeden Gewinnzug, den er sieht, und blockt meistens deine Reihen, schaut aber nur ein paar Züge voraus, sodass ihn eine Doppeldrohung erwischen kann."],
+        ["Schwer", "Durchsucht vor jedem Zug Tausende Stellungen im Voraus, innerhalb eines strengen Zeitlimits. Sehr stark, aber auf dem 4×4-Feld nicht perfekt wie die 3×3-Version, er ist also schlagbar."]
+      ]
+    },
+    {
+      "h": "Warum vier in einer Reihe?",
+      "p": [
+        "Drei in einer Reihe auf einem kleinen Feld ist gelöst: Zwei sorgfältige Spieler spielen immer unentschieden. Wird das Ziel auf vier in einer Reihe auf einem 4×4-Feld erweitert, bleiben die Regeln genauso einfach, aber das Spiel öffnet sich, ein wenig so, wie es Connect Four (1974) für Stapelspiele tat, und wie Qubic, das Vier-in-einer-Reihe-Spiel auf 4×4×4 aus den 1960er-Jahren.",
+        "Wenn dir das Original lieber ist: Das klassische 3×3-Spiel ist [[tic-tac-toe]]."
+      ]
+    },
+    {
+      "h": "Weitere Spiele zum Ausprobieren",
+      "p": [
+        "Fang mit dem Original [[tic-tac-toe]] an, oder spiel [[rock-paper-scissors]] und [[memory-match]] mit einem Freund am selben Bildschirm. Mehr Spiele für zwei findest du unter [[cat:two-player|Spiele für 2 Spieler]], mehr zum Nachdenken unter [[cat:strategy|Strategiespiele]]."
+      ]
+    },
+    {
+      "h": "Fragen",
+      "faq": [
+        ["Wie gewinnt man Tic Tac Toe 4x4?", "Bring vier deiner Zeichen in eine Reihe, waagerecht, senkrecht oder diagonal. Das Spielfeld hat zehn Gewinnreihen: vier Zeilen, vier Spalten und die beiden langen Diagonalen. Sind alle sechzehn Felder voll, ohne dass jemand vier in einer Reihe hat, endet die Runde unentschieden."],
+        ["Was ist ein 4x4-Tic-Tac-Toe-Spielfeld?", "Ein Raster aus 4×4 Feldern mit sechzehn Feldern, sieben mehr als das klassische 3×3-Feld. Du brauchst vier Zeichen in einer Reihe statt drei, und das lässt Platz für echte Angriffe, Fallen und Aufholjagden."],
+        ["Was ist anders als beim normalen Tic Tac Toe?", "Das Spielfeld hat 4×4 statt 3×3 Felder, und du brauchst vier Zeichen in einer Reihe statt drei. Alles andere (Züge, Unentschieden, Modi) funktioniert genauso."],
+        ["Wie spiele ich mit einem Freund?", "Auf zwei Arten. Um online zu spielen, tipp unter dem Spielfeld auf „Online spielen“ und schick den Link an deinen Freund: Das Spiel startet, sobald er ihn öffnet, und ihr könnt beliebig viele Runden zusammen spielen. Um an einem Gerät zu spielen, öffne die Optionen und wähl „2 Spieler“. X beginnt, dann ist O dran."],
+        ["Kann man Schwer schlagen?", "Ja. Auf dem großen Feld rechnet der Computer so tief, wie sein Zeitlimit es erlaubt, statt das ganze Spiel zu lösen, eine gut aufgebaute Doppeldrohung kann ihn also schlagen. Auf dem 3×3-Feld verliert Schwer nie."],
+        ["Wird mein Punktestand gespeichert?", "Ja. Siege, Niederlagen und Unentschieden werden auf deinem Gerät gezählt, getrennt für jeden Modus und jede Schwierigkeitsstufe."]
+      ]
+    }
+  ],
+  "nameNote": "„Tic Tac Toe 4x4“: Variante des auch im Deutschen so genannten Tic Tac Toe (de.wikipedia „Tic-Tac-Toe“); deutsche Portale führen 4x4-Versionen unter diesem Namen – Umschreibungen in aka."
+}
