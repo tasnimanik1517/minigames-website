@@ -1,6 +1,8 @@
 {
  "_skip": [
-  "ghost k{x}"
+  "ghost k{x}",
+  "{x} ms",
+  "{x} vs {x}"
  ],
  "1 line cleared. Score {x}": "1 Reihe abgeräumt. Punkte: {x}",
  "{x} lines cleared. Score {x}": "{x} Reihen abgeräumt. Punkte: {x}",
@@ -713,5 +715,14 @@
  "Lizard eats Paper.": "Echse frisst Papier.",
  "Lizard poisons Spock.": "Echse vergiftet Spock.",
  "Spock smashes Scissors.": "Spock zertrümmert Schere.",
- "Spock vaporizes Rock.": "Spock verdampft Stein."
+ "Spock vaporizes Rock.": "Spock verdampft Stein.",
+ "Best: {x}": "Rekord: {x}",
+ "or": "oder",
+ "pause": "Pause",
+ "try {x}": "Versuch {x}",
+ "{x} pad": "Feld {x}",
+ "{x} points!": "{x} Punkte!",
+ "{x} token {x}": "Figur {x} {x}",
+ "{x} wins": "{x} gewinnt",
+ "{x} wins!": "{x} gewinnt!"
 }

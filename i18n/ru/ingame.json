@@ -1,6 +1,8 @@
 {
  "_skip": [
-  "ghost k{x}"
+  "ghost k{x}",
+  "{x} ms",
+  "{x} vs {x}"
  ],
  ", empty": ", пусто",
  ", vanishes soon": ", скоро исчезнет",
@@ -713,5 +715,14 @@
  "{x}, column {x}: {x}": "{x}, столбец {x}: {x}",
  "{x}: {x} vs {x}": "{x}: {x} против {x}",
  "{x}Light all three bumpers in one ball for a {x}-point jackpot, and pass through both rollover lanes for a bonus.": "{x}Зажгите все три бампера одним шариком — получите джекпот в {x} очков, а за проход по обеим верхним дорожкам дают бонус.",
- "{x}Wins against the computer: {x} of {x}.": "{x}Побед над компьютером: {x} из {x}."
+ "{x}Wins against the computer: {x} of {x}.": "{x}Побед над компьютером: {x} из {x}.",
+ "Best: {x}": "Рекорд: {x}",
+ "or": "или",
+ "pause": "пауза",
+ "try {x}": "попытка {x}",
+ "{x} pad": "Кнопка: {x}",
+ "{x} points!": "Очки: {x}!",
+ "{x} token {x}": "Фишка ({x}) {x}",
+ "{x} wins": "Победа: {x}",
+ "{x} wins!": "Победа: {x}!"
 }

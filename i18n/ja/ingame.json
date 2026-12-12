@@ -712,5 +712,18 @@
  "Lizard eats Paper.": "トカゲがパーを食べる。",
  "Lizard poisons Spock.": "トカゲがスポックに毒を盛る。",
  "Spock smashes Scissors.": "スポックがチョキを壊す。",
- "Spock vaporizes Rock.": "スポックがグーを蒸発させる。"
+ "Spock vaporizes Rock.": "スポックがグーを蒸発させる。",
+ "Best: {x}": "ベスト: {x}",
+ "or": "または",
+ "pause": "一時停止",
+ "try {x}": "{x}回目",
+ "{x} pad": "{x}のパッド",
+ "{x} points!": "{x}点！",
+ "{x} token {x}": "{x}のコマ {x}",
+ "{x} wins": "{x}の勝ち",
+ "{x} wins!": "{x}の勝ち！",
+ "_skip": [
+  "{x} ms",
+  "{x} vs {x}"
+ ]
 }

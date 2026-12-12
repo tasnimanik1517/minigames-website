@@ -711,5 +711,18 @@
  "You reached round {x} and the pattern slipped away there.{x}": "Você chegou à rodada {x} e ali a sequência escapou.{x}",
  "Your dino ran {x} metres before tripping.{x}": "Seu dino correu {x} metros antes de tropeçar.{x}",
  "vs CPU · {x}": "contra a CPU · {x}",
- "vs Computer · {x}": "contra o computador · {x}"
+ "vs Computer · {x}": "contra o computador · {x}",
+ "Best: {x}": "Recorde: {x}",
+ "or": "ou",
+ "pause": "pausar",
+ "try {x}": "tentativa {x}",
+ "{x} pad": "Botão {x}",
+ "{x} points!": "{x} pontos!",
+ "{x} token {x}": "Peão {x} {x}",
+ "{x} wins": "{x} venceu",
+ "{x} wins!": "{x} venceu!",
+ "_skip": [
+  "{x} ms",
+  "{x} vs {x}"
+ ]
 }

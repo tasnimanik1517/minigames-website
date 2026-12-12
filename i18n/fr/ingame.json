@@ -1,6 +1,8 @@
 {
  "_skip": [
-  "ghost k{x}"
+  "ghost k{x}",
+  "{x} ms",
+  "{x} vs {x}"
  ],
  "1 line cleared. Score {x}": "1 ligne effacée. Score {x}",
  "{x} lines cleared. Score {x}": "{x} lignes effacées. Score {x}",
@@ -713,5 +715,14 @@
  "Lizard eats Paper.": "Le lézard mange la feuille.",
  "Lizard poisons Spock.": "Le lézard empoisonne Spock.",
  "Spock smashes Scissors.": "Spock casse les ciseaux.",
- "Spock vaporizes Rock.": "Spock vaporise la pierre."
+ "Spock vaporizes Rock.": "Spock vaporise la pierre.",
+ "Best: {x}": "Record: {x}",
+ "or": "ou",
+ "pause": "pause",
+ "try {x}": "essai {x}",
+ "{x} pad": "Touche {x}",
+ "{x} points!": "{x} points !",
+ "{x} token {x}": "Pion {x} {x}",
+ "{x} wins": "{x} gagne",
+ "{x} wins!": "{x} gagne !"
 }
