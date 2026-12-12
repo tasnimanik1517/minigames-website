@@ -17,7 +17,7 @@
       "h": "Come si gioca a Quattro in fila",
       "p": [
         "Tocca la freccia di una colonna – o una qualsiasi casella della colonna – e il tuo gettone rosso scende nel posto libero più in basso di quella colonna. Il computer risponde con un gettone giallo, e si va avanti a turno finché qualcuno non allinea quattro gettoni: in orizzontale, in verticale o in diagonale. Chi ci riesce per primo vince. Se tutte le 42 caselle si riempiono senza nessuna fila da quattro, la partita è patta.",
-        "Puoi anche sfidare un amico: tocca Gioca online e mandagli il link, oppure apri le opzioni e passa a 2 giocatori per giocare sullo stesso schermo. Il rosso inizia sempre. Il computer ha tre livelli di difficoltà: Facile gioca alla leggera e si dimentica di bloccare, Medio blocca quasi tutte le minacce e Difficile legge diverse mosse in anticipo, quindi aspettati delle trappole."
+        "Puoi anche sfidare un amico: tocca Gioca online e mandagli il link, oppure apri le opzioni e passa a 2 giocatori per giocare sullo stesso schermo. Il rosso inizia la prima partita, poi la prima mossa si alterna. Il computer ha tre livelli di difficoltà: Facile gioca alla leggera e si dimentica di bloccare, Medio blocca quasi tutte le minacce e Difficile legge diverse mosse in anticipo, quindi aspettati delle trappole."
       ]
     },
     {
@@ -53,7 +53,7 @@
         "Costruisci due minacce insieme. Se hai due modi diversi per fare quattro, l'avversario può bloccarne solo uno.",
         "Tieni d'occhio le diagonali. Quasi tutti vedono le minacce orizzontali e verticali; la diagonale vincente di solito è quella che nessuno guardava.",
         "Non mettere mai un gettone proprio sotto i tre in fila dell'avversario, a meno che non ti faccia vincere: gli staresti servendo il quarto.",
-        "Conta le estremità libere. Tre in fila con entrambe le estremità libere è quasi impossibile da fermare; tre in fila con un'estremità bloccata è solo una minaccia che puoi ignorare per una mossa.",
+        "Conta le estremità libere. Tre in fila con entrambe le estremità libere è quasi impossibile da fermare; tre in fila con un'estremità bloccata minaccia comunque di vincere dall'estremità libera, quindi blocca quella casella appena un gettone può arrivarci.",
         "A livello Difficile non scambiare mosse al centro. Il computer vede le trappole con diverse mosse di anticipo, quindi punta a due minacce invece che a una."
       ]
     },
@@ -66,7 +66,7 @@
     {
       "faq": [
         ["Come faccio cadere un gettone?", "Tocca la freccia di una colonna in cima alla griglia, oppure una qualsiasi casella della colonna che vuoi. Il gettone scende nel posto libero più in basso di quella colonna. I tasti da 1 a 7 fanno cadere un gettone nelle colonne da 1 a 7."],
-        ["Chi inizia?", "Inizia sempre il rosso. Nella modalità Contro il computer sei tu; nella modalità 2 giocatori il primo giocatore è il rosso. Chi inizia si alterna a ogni nuova partita."],
+        ["Chi inizia?", "Nella prima partita inizia il rosso. Nella modalità Contro il computer sei tu; nella modalità 2 giocatori il primo giocatore è il rosso. Poi chi inizia si alterna a ogni nuova partita."],
         ["Posso giocare contro un amico?", "Sì, in due modi. Per giocare online, tocca Gioca online sotto la griglia e manda il link al tuo amico: la partita inizia appena lo apre. Per giocare sullo stesso schermo, apri le opzioni e passa a 2 giocatori, poi giocate a turno: prima il rosso, poi il giallo."],
         ["Quanto è forte il computer?", "Ci sono tre livelli di difficoltà. Facile si dimentica di bloccare e gioca alla leggera, Medio blocca quasi tutte le minacce, Difficile legge diverse mosse in anticipo e prepara trappole. Inizia da Medio."],
         ["Cosa succede se la griglia si riempie?", "Se tutte le 42 caselle sono piene e nessuno ha fatto quattro in fila, la partita è patta e il punteggio conta anche i pareggi."],

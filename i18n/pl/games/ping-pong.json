@@ -1,0 +1,75 @@
+{
+  "title": "Ping-pong",
+  "aka": ["ping pong", "ping pong online", "pong", "gra pong", "tenis stołowy gra", "ping-pong z komputerem", "gra w paletki", "retro ping-pong", "pong za darmo"],
+  "seoTitle": "Ping-pong – retro gra z paletkami online za darmo",
+  "description": "Ping-pong za darmo: retro pojedynek na paletki z komputerem. Przebij piłeczkę obok paletki komputera – kto pierwszy zdobędzie 7 punktów, wygrywa mecz.",
+  "tagline": "Retro pojedynek na paletki. Kto pierwszy do 7, wygrywa.",
+  "time": "2 min",
+  "lede": "Gra, od której wszystko się zaczęło: jedna piłeczka, dwie paletki i wyścig do 7 punktów. Ty pilnujesz dołu stołu, komputer – góry, a każda wymiana jest odrobinę szybsza. Przeciągaj paletkę – albo steruj strzałkami – i posyłaj piłeczkę tam, gdzie komputera nie ma.",
+  "controls": [
+    ["Przeciągnij myszą lub palcem", "Ruch paletki w lewo i w prawo"],
+    ["Strzałki lub A / D", "Przesuwanie paletki"],
+    ["Przycisk pauzy u góry", "Zatrzymanie meczu na chwilę"]
+  ],
+  "sections": [
+    {
+      "h": "Jak grać w Ping-ponga",
+      "p": [
+        "Naciśnij Zacznij mecz, a piłeczka wyleci ze środka. Przesuń paletkę pod piłeczkę i odbij ją na stronę komputera. Jeśli piłeczka prześlizgnie się obok paletki komputera, zdobywasz punkt; jeśli obok twojej – punkt dostaje komputer. Kto pierwszy zdobędzie 7 punktów, wygrywa mecz.",
+        "Piłeczka przyspiesza z każdym odbiciem od paletki, więc wymiany zaczynają się spokojnie, a kończą gorączkowo. Miejsce, w którym piłeczka trafi w paletkę, decyduje, dokąd poleci: odbij ją środkiem, a poleci prosto, złap ją krawędzią, a wystrzeli pod ostrym kątem. Wykorzystaj to, żeby celować w rogi, do których komputer nie sięga."
+      ]
+    },
+    { "h": "Sterowanie", "controls": true },
+    {
+      "h": "Jak liczą się punkty",
+      "p": [
+        "Każda wymiana kończy się punktem dla jednej ze stron. Nie ma żyć ani drugiej szansy – mecz to prosty wyścig do 7, a tablica wyników na środku stołu liczy punkty przez cały czas."
+      ],
+      "table": {
+        "head": ["Co się dzieje", "Punkty"],
+        "rows": [
+          ["Piłeczka mija paletkę komputera", "Zdobywasz 1 punkt"],
+          ["Piłeczka mija twoją paletkę", "Komputer zdobywa 1 punkt"],
+          ["Pierwsza strona z 7 punktami", "Wygrywa mecz"],
+          ["Twoja najdłuższa wymiana", "Widoczna na karcie z wynikiem"]
+        ]
+      }
+    },
+    {
+      "h": "Pierwsza gra wideo, w którą zagrał każdy",
+      "p": [
+        "Pong wydało Atari w 1972 roku i była to pierwsza gra wideo, która odniosła sukces komercyjny. Nolan Bushnell i Allan Alcorn zbudowali ją jako ćwiczenie – prostą grę w tenisa stołowego z dwiema paletkami i kwadratową piłeczką – a pierwszy prototyp, postawiony w barze w Sunnyvale w Kalifornii, zebrał tyle ćwierćdolarówek, że w ciągu kilku dni zablokowała się skrzynka na monety.",
+        "Gra się sprawdziła, bo każdy rozumiał ją w pięć sekund: ruszaj paletką, odbijaj piłeczkę, nie przepuść jej. Ta prostota zrobiła z Ponga wzór dla całej ery automatów, a to wciąż najczystsza gra w wymiany, w jaką możesz zagrać – bez bonusów, bez poziomów, tylko ty, piłeczka i paletka po drugiej stronie."
+      ]
+    },
+    {
+      "h": "Porady, jak pokonać komputer",
+      "ol": [
+        "Trzymaj się blisko środka, gdy piłeczka jest po stronie komputera: ze środka zdążysz do każdego rogu.",
+        "Celuj krawędzią paletki. Piłeczka odbita blisko krawędzi leci pod ostrym kątem, który komputerowi trudno pokryć.",
+        "Nie goń piłeczki – ruszaj się wcześnie. Patrz, dokąd piłeczka leci, a nie gdzie jest teraz.",
+        "Gdy wymiana przyspiesza, rób małe poprawki. Duże, zamaszyste ruchy przestrzeliwują i zostawiają twoją stronę stołu odsłoniętą.",
+        "Komputer wraca na środek, gdy piłeczka leci w twoją stronę. Odbicie pod ostrym kątem tuż po twoim odbiorze łapie go poza pozycją."
+      ]
+    },
+    {
+      "h": "Więcej gier arkadowych",
+      "p": [
+        "Jeśli lubisz odbijać piłeczkę, zburz mur w grze [[brick-breaker]] albo utrzymaj ptaka w powietrzu w grze [[flying-bird]]. Jeśli chcesz szybszego testu refleksu, spróbuj gry [[dino-runner]]. Wszystkie gry arkadowe znajdziesz w dziale [[cat:arcade|gry arkadowe]]."
+      ]
+    },
+    {
+      "h": "Pytania",
+      "faq": [
+        ["Jak poruszać paletką?", "Przeciągnij myszą lub palcem w dowolnym miejscu stołu albo użyj strzałek w lewo i w prawo (A i D też działają)."],
+        ["Ile punktów wygrywa mecz?", "Kto pierwszy do 7. Nie ma żyć – każda wymiana kończy się punktem dla jednej ze stron."],
+        ["Czy piłeczka przyspiesza?", "Tak. Piłeczka jest odrobinę szybsza po każdym odbiciu od paletki, więc długie wymiany stają się prawdziwym testem refleksu."],
+        ["Czy mogę celować piłeczką?", "Tak. Miejsce, w którym piłeczka trafi w paletkę, ustala jej kąt: środek posyła ją prosto, krawędzie pod ostrym kątem."],
+        ["Czy liczba moich wygranych się zapisuje?", "Tak. Twoje wygrane mecze zapisują się w tej przeglądarce na tym urządzeniu i są widoczne u góry ekranu."],
+        ["Czy mogę zatrzymać mecz?", "Tak. Przycisk pauzy zatrzymuje piłeczkę w locie, a gra zatrzymuje się też sama, gdy przełączysz się na inną kartę lub aplikację."],
+        ["Czy to oficjalny Pong?", "Nie. Ping-pong to nasza własna gra, stworzona dla tej strony i zainspirowana klasycznym gatunkiem. Nie jest powiązana z Atari ani przez nie popierana. Pong jest znakiem towarowym swojego właściciela."]
+      ]
+    }
+  ],
+  "nameNote": "„Ping-pong”: polska pisownia słownikowa z łącznikiem; tak opisywane są te gry w Polsce (gry-online.pl: „darmowa gra internetowa ping-pong”, Poki pl „Ping Pong Go”); „pong” tylko w aka i w odpowiedzi o oficjalnej grze."
+}

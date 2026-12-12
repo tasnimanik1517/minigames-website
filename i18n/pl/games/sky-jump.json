@@ -1,0 +1,92 @@
+{
+  "title": "Podniebny skoczek",
+  "aka": ["doodle jump", "doodle jump online", "gra w skakanie", "skakanie po platformach", "skoki w górę gra", "skakanie w górę online", "gra platformowa skakanie", "skoki po chmurach", "skoczek gra za darmo"],
+  "seoTitle": "Podniebny skoczek – gra w skakanie online za darmo",
+  "description": "Podniebny skoczek za darmo: ludzik skacze sam, a ty tylko sterujesz. Wspinaj się po platformach przez chmury, łap sprężyny i bij rekord wysokości.",
+  "tagline": "Skacz wyżej. Steruj skoczkiem. Nie patrz w dół.",
+  "time": "1 min",
+  "lede": "Kieszonkowa klasyka, teraz w twojej przeglądarce. Twój mały zielony skoczek sam odbija się w górę przez jasne niebo pełne chmur – a ty musisz tylko sterować. Zielone platformy są bezpieczne, niebieskie suną na boki, brązowe kruszą się pod nogami, a sprężyna wyrzuca cię dwa razy wyżej. Na początku jest łagodnie, szerokie platformy leżą blisko siebie, ale im wyżej się wspinasz, tym bardziej się od siebie oddalają. Jedno nietrafione lądowanie i grawitacja wygrywa.",
+  "controls": [
+    ["Strzałka w lewo / w prawo lub A / D", "Sterowanie skoczkiem w powietrzu"],
+    ["Przeciągnij palcem lub myszą", "Skoczek leci w stronę palca"],
+    ["Przycisk pauzy u góry", "Pauza we wspinaczce (gra zatrzymuje się też sama, gdy przełączysz kartę)"],
+    ["Przycisk Skacz jeszcze raz", "Nowa wspinaczka od początku"]
+  ],
+  "sections": [
+    {
+      "h": "Jak grać w Podniebnego skoczka",
+      "p": [
+        "Naciśnij Zacznij skakać, a skoczek zacznie odbijać się od najniższej platformy. Skacze sam – nigdy nie naciskasz niczego, żeby skoczyć. Sterujesz w lewo i w prawo strzałkami (albo A i D) lub przeciągasz palcem czy myszą po grze, a skoczek leci w stronę palca. Gdy wyląduje na platformie, od razu odbija się w górę, więc twoim zadaniem jest znaleźć się nad następną platformą, zanim zacznie spadać.",
+        "Kamera podąża za tobą w górę, a wysokość liczy się w punktach: jeden punkt za każde dziesięć pikseli wspinaczki. Jeśli nie trafisz na platformę i spadniesz poniżej dolnej krawędzi ekranu, wspinaczka się kończy. Twój rekord zapisuje się na tym urządzeniu, więc zawsze jest wyższy wynik do pobicia."
+      ]
+    },
+    { "h": "Sterowanie", "controls": true },
+    {
+      "h": "Platformy, sprężyny i kolory",
+      "p": [
+        "Każda platforma jest jednego z trzech rodzajów. Zielone są solidne i bezpieczne – na nich zawsze możesz polegać. Niebieskie suną z boku na bok, więc musisz zgrać lądowanie w czasie i celować tam, gdzie platforma będzie, a nie tam, gdzie jest. Brązowe są popękane: kruszą się w chwili, gdy ich dotkniesz, i spadasz prosto w dół, więc korzystaj z nich tylko wtedy, gdy nie ma na czym innym wylądować.",
+        "Na niektórych zielonych platformach leży sprężyna. Wyląduj na niej, a wystrzelisz mniej więcej dwa razy wyżej niż przy zwykłym odbiciu – właśnie tak pokonuje się wielkie przerwy, które otwierają się wyżej na niebie. Sprężyny pojawiają się dopiero, gdy trochę się wspniesz, i warto do nich skręcić, nawet jeśli leżą z boku twojej drogi."
+      ],
+      "table": {
+        "head": ["Platforma", "Co robi"],
+        "rows": [
+          ["🟢 Zielona", "Solidna i bezpieczna – zwykłe odbicie"],
+          ["🔵 Niebieska", "Sunie na boki – zgraj lądowanie"],
+          ["🟤 Brązowa", "Kruszy się przy lądowaniu – spadasz w dół"],
+          ["🌀 Sprężyna", "Wyrzuca cię mniej więcej dwa razy wyżej"]
+        ]
+      }
+    },
+    {
+      "h": "Rangi wspinacza",
+      "table": {
+        "head": ["Ranga", "Punkty"],
+        "rows": [
+          ["🌱 Pierwszy podskok", "Poniżej 100"],
+          ["🐸 Mały skoczek", "100 do 299"],
+          ["☁️ Zdobywca chmur", "300 do 599"],
+          ["🚀 Podniebna rakieta", "600 do 999"],
+          ["💎 Wysoki lot", "1000 do 1499"],
+          ["👑 Władca przestworzy", "1500 lub więcej"]
+        ]
+      }
+    },
+    {
+      "h": "Od szkicu na telefonie do fenomenu",
+      "p": [
+        "Doodle Jump wydało w 2009 roku chorwackie studio Lima Sky, założone przez braci Igora i Marka Pušenjaków. Była to jedna z pierwszych gier, które naprawdę wydawały się stworzone na telefon: postać skacze sama, a sterujesz, przechylając urządzenie, więc dało się grać jedną ręką w autobusie, bez żadnych przycisków.",
+        "Stała się jedną z najlepiej sprzedających się gier mobilnych swoich czasów, a jej prosty pomysł – wspinaj się jak najwyżej, odbicie po odbiciu – skopiowały od tamtej pory niezliczone gry w skakanie. Ta wersja trzyma się tego samego pomysłu: żadnych przycisków do skakania, tylko sterowanie, sprężyny i niebo, które ucieka coraz dalej."
+      ]
+    },
+    {
+      "h": "Porady, jak wspiąć się wyżej",
+      "ol": [
+        "Steruj wcześnie. Skoczek ciągle leci w górę albo w dół, więc wybierz następną platformę, jeszcze gdy się wznosisz, a nie dopiero podczas spadania.",
+        "Korzystaj z przechodzenia przez krawędź. Skoczek pojawia się po drugiej stronie ekranu, więc do platformy tuż za lewą krawędzią dotrzesz, wylatując za prawą.",
+        "Ląduj na środku niebieskich platform. Ruchoma platforma sunie dalej po twoim lądowaniu, więc lądowanie przy jej krawędzi może cię z niej zrzucić.",
+        "Bierz sprężynę, nawet jeśli leży z boku twojej drogi. Odbicie od sprężyny to mniej więcej dwa razy większa wysokość niż zwykle i chwila na wypatrzenie następnej platformy.",
+        "Obserwuj przerywane znaczniki wysokości. Pojawiają się co 500 punktów wspinaczki i pokazują, jak wysoko jesteś – i o ile bardziej rozjechały się już platformy."
+      ]
+    },
+    {
+      "h": "Więcej gier arkadowych",
+      "p": [
+        "Jeśli szukasz kolejnej klasyki na „jeszcze jedną rundę”, stukaj i przelatuj między rurami w grze [[flying-bird]]. Jeśli wolisz rozbijać niż się wspinać, zburz mur w grze [[brick-breaker]]. Wszystkie szybkie gry na jeszcze jedną rundę znajdziesz w dziale [[cat:arcade|gry arkadowe]]."
+      ]
+    },
+    {
+      "h": "Pytania",
+      "faq": [
+        ["Jak poruszać skoczkiem?", "Użyj strzałek w lewo i w prawo (albo A i D) lub przeciągnij palcem czy myszą po grze. Skoczek leci w stronę palca i przechodzi przez boczne krawędzie ekranu na drugą stronę."],
+        ["Czy muszę coś naciskać, żeby skoczyć?", "Nie. Skoczek odbija się sam za każdym razem, gdy wyląduje na platformie. Twoje jedyne zadanie to sterować nim na następną platformę."],
+        ["Co oznaczają kolory platform?", "Zielone platformy są bezpieczne i solidne. Niebieskie suną z boku na bok. Brązowe kruszą się w chwili lądowania, więc spadasz prosto w dół – używaj ich tylko w ostateczności."],
+        ["Do czego służy sprężyna?", "Sprężyna na platformie wyrzuca cię dużo wyżej niż zwykłe odbicie – mniej więcej dwa razy wyżej. Ląduj na niej, gdy platformy nad tobą są daleko od siebie."],
+        ["Co się stanie, gdy nie trafię na platformę?", "Spadasz. Jeśli spadniesz poniżej dolnej krawędzi ekranu, wspinaczka się kończy i widzisz swoją wysokość, punkty i rangę wspinacza."],
+        ["Jak liczy się wynik?", "Jeden punkt za każde dziesięć pikseli wspinaczki, więc 100 punktów to mniej więcej tysiąc pikseli w górę. Twój rekord zapisuje się w tej przeglądarce na tym urządzeniu."],
+        ["Czy mogę zatrzymać grę?", "Tak. Użyj przycisku pauzy u góry, a wspinaczka zatrzyma się też sama, gdy przełączysz się na inną kartę lub aplikację, więc nigdy nie spadniesz, gdy nie patrzysz."],
+        ["Czy to oficjalny Doodle Jump?", "Nie. Podniebny skoczek to nasza własna gra, stworzona dla tej strony i zainspirowana klasycznym gatunkiem. Nie jest powiązana z Lima Sky ani przez nią popierana. Doodle Jump jest znakiem towarowym swojego właściciela."]
+      ]
+    }
+  ],
+  "nameNote": "„Podniebny skoczek”: polskie portale nie mają jednej nazwy gatunku (CrazyGames pl: tagi „Skakanie” i „Platforma”, opis „gra platformowa”), więc wybrano opisową nazwę; „gra w skakanie” w seoTitle, „doodle jump” tylko w aka i w odpowiedzi o oficjalnej grze."
+}

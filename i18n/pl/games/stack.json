@@ -1,0 +1,81 @@
+{
+  "title": "Wieża z klocków",
+  "aka": ["stack", "stack gra", "stack tower", "układanie wieży", "budowanie wieży gra", "gra w układanie klocków", "układanie stosów", "wieża z bloków", "wieża z klocków online"],
+  "seoTitle": "Wieża z klocków – gra w układanie wieży online",
+  "description": "Wieża z klocków za darmo: stuknij, by zrzucić klocek, i buduj wieżę jak najwyżej. Idealne zrzuty trzymają ją szeroką – jedno pudło i koniec.",
+  "tagline": "Stuknij, by zrzucić. Buduj wysoko. Nie chybiaj.",
+  "time": "1 min",
+  "lede": "Budowanie wieży na jedno stuknięcie, teraz w twojej przeglądarce. Nad wieżą huśta się klocek, a jedno stuknięcie go zrzuca. Połóż go równo, a wieża urośnie; połóż go krzywo, a wystająca część zostanie odcięta i dalej budujesz na węższej wieży. Z każdym piętrem klocki zmieniają kolor, huśtają się szybciej, a jedno czyste pudło kończy grę. Nauczysz się w pięć sekund, a wciągnie cię jeden idealny zrzut.",
+  "controls": [
+    ["Stuknij, kliknij lub naciśnij Space", "Zrzucenie huśtającego się klocka na wieżę"],
+    ["Strzałka w dół lub Enter", "Też zrzucenie klocka"],
+    ["Przycisk pauzy u góry", "Pauza (gra zatrzymuje się też sama, gdy przełączysz kartę)"],
+    ["Przycisk Buduj jeszcze raz", "Nowa wieża od początku"]
+  ],
+  "sections": [
+    {
+      "h": "Jak grać w Wieżę z klocków",
+      "p": [
+        "Naciśnij Zacznij budować, a nad wieżą zacznie huśtać się w lewo i w prawo klocek. Stuknij w dowolnym miejscu, kliknij albo naciśnij Space, żeby go zrzucić. Jeśli jakakolwiek część klocka wyląduje na wieży, zostaje: część wystająca poza krawędź zostaje odcięta i spada, a wieża zachowuje tylko to, co wylądowało.",
+        "Każdy ułożony klocek to jeden punkt, widoczny dużymi cyframi u góry ekranu. Chybisz wieży całkowicie, a gra się kończy: zobaczysz, ile klocków ułożyłeś, jaką rangę budowniczego za to dostajesz i czy pobiłeś swoją najlepszą wieżę, która zapisuje się na tym urządzeniu."
+      ]
+    },
+    { "h": "Sterowanie", "controls": true },
+    {
+      "h": "Idealne zrzuty i kurcząca się wieża",
+      "p": [
+        "Zrzuć klocek niemal dokładnie na ten pod spodem – z dokładnością do kilku pikseli – a wskoczy na miejsce jako idealny zrzut. Idealny zrzut zachowuje pełną szerokość wieży, a kilka idealnych zrzutów z rzędu buduje combo, oznaczone złotą plakietką IDEALNIE. Im więcej idealnych zrzutów połączysz, tym wyżej może urosnąć twoja wieża.",
+        "Każdy zrzut, który nie jest idealny, przycina wieżę: wystająca część zostaje odcięta, a każdy klocek wyżej jest węższy. Wieża, która zaczyna się od szerokości 240 pikseli, może skończyć jako cienki pasek, więc prawdziwa gra nie polega na szybkim zrzucaniu, tylko na równym. Klocek zaczyna huśtać się z prędkością około 150 pikseli na sekundę i trochę przyspiesza z każdym ułożonym klockiem, maksymalnie do około 380 pikseli na sekundę."
+      ]
+    },
+    {
+      "h": "Rangi budowniczego",
+      "table": {
+        "head": ["Ranga", "Ułożone klocki"],
+        "rows": [
+          ["🧱 Pierwsza cegła", "Poniżej 5"],
+          ["🏗️ Czeladnik", "5 do 9"],
+          ["🏢 Budowniczy wież", "10 do 19"],
+          ["🌆 Twórca panoramy", "20 do 29"],
+          ["🏙️ Mistrz układania", "30 do 39"],
+          ["👑 Czempion wieży", "40 lub więcej"]
+        ]
+      }
+    },
+    {
+      "h": "Mała gra, która podbiła listy przebojów",
+      "p": [
+        "Układanie klocków to stary pomysł z salonów gier: w automatach z nagrodami, takich jak Stacker, gracze zatrzymują przesuwający się rząd świateł tak, by stanął na rzędzie poniżej. Wersja na jedno stuknięcie, którą zna większość ludzi, pochodzi z mobilnej gry Stack, wydanej przez Ketchapp w 2016 roku. Wymagała dokładnie jednego – stuknięcia we właściwym momencie – i stała się jedną z najczęściej pobieranych gier roku, skopiowaną w dziesiątkach wersji.",
+        "Pomysł działa, bo odpowiedź jest natychmiastowa: widzisz, jak wystająca część odpada w chwili, gdy źle trafisz z czasem, i widzisz, jak idealny zrzut wskakuje na miejsce ze złotym błyskiem. Ta wersja to ten sam pomysł, za darmo w przeglądarce, z tęczową wieżą, która podczas gry wspina się w niebo."
+      ]
+    },
+    {
+      "h": "Porady, jak budować wyżej",
+      "ol": [
+        "Patrz na klocek, nie na wieżę. Zrzucaj, gdy huśtający się klocek zrówna się z tym pod spodem, a nie gdy dojdzie do krawędzi.",
+        "Zrzucaj ułamek sekundy za wcześnie, a nie za późno: klocek porusza się najszybciej w środku wahnięcia, a spóźnione stuknięcie przestrzeliwuje bardziej niż przedwczesne.",
+        "Po przyciętym zrzucie zwolnij. Wąska wieża niczego nie wybacza, więc poczekaj, aż klocek wróci na środek, i dopiero wtedy zrzucaj.",
+        "Goń idealne zrzuty, nie tempo. Idealny zrzut trzyma wieżę szeroką, a szeroka wieża jest warta dużo więcej niż dwa pospieszne klocki.",
+        "Na telefonie trzymaj urządzenie oburącz i stukaj kciukiem. Całą grą jest stuknięcie, więc trzymaj kciuk tuż nad ekranem."
+      ]
+    },
+    {
+      "h": "Więcej gier arkadowych",
+      "p": [
+        "Jeśli szukasz kolejnej klasyki na jedno stuknięcie, przeprowadź małego ptaka między rurami w grze [[flying-bird]]. Jeśli wolisz porządkować planszę niż budować wieżę, przesuwaj kafelki i goń 2048 w grze [[2048]]. Wszystkie szybkie gry na jeszcze jedną rundę znajdziesz w dziale [[cat:arcade|gry arkadowe]]."
+      ]
+    },
+    {
+      "h": "Pytania",
+      "faq": [
+        ["Jak zrzucić klocek?", "Stuknij w dowolnym miejscu gry, kliknij albo naciśnij Space, strzałkę w dół lub Enter. Każde stuknięcie zrzuca huśtający się klocek jeden raz."],
+        ["Co się stanie, gdy klocek wystaje poza krawędź?", "Wystająca część zostaje odcięta i spada. Wieża zachowuje tylko to, co wylądowało, więc z każdym krzywym zrzutem robi się węższa."],
+        ["Co to jest idealny zrzut?", "Zrzut, który ląduje niemal dokładnie na klocku pod spodem, z dokładnością do kilku pikseli. Wskakuje na miejsce, zachowuje pełną szerokość wieży i buduje combo idealnych zrzutów."],
+        ["Czy klocek huśta się coraz szybciej?", "Tak. Zaczyna od około 150 pikseli na sekundę i trochę przyspiesza z każdym ułożonym klockiem, maksymalnie do około 380 pikseli na sekundę."],
+        ["Czy moja najlepsza wieża się zapisuje?", "Tak. Twój najlepszy wynik zapisuje się w tej przeglądarce na tym urządzeniu i jest widoczny u góry ekranu oraz na karcie startowej."],
+        ["Czy mogę zatrzymać grę?", "Tak. Użyj przycisku pauzy u góry, a gra zatrzyma się też sama, gdy przełączysz się na inną kartę lub aplikację, więc klocek nigdy nie spadnie, gdy nie patrzysz."]
+      ]
+    }
+  ],
+  "nameNote": "„Wieża z klocków”: opisowa polska nazwa (FRVR pl: „Gry w układanie stosów”, Playgama pl „Stack Tower”, seeles.ai/pl „gra w układanie bloków”); „stack” w aka (nazwa gry Ketchapp)."
+}

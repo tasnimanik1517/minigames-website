@@ -16,7 +16,7 @@
     {
       "h": "So spielst du Simon sagt",
       "p": [
-        "Drück auf Start und die Felder legen los. Grün, Rot, Gelb und Blau leuchten nacheinander auf, jedes mit seinem eigenen Ton, in einer Folge, die du dir merken musst. Ist die Folge zu Ende, zeigt die Anzeige, dass du dran bist: Tipp die Felder in genau derselben Reihenfolge nach.",
+        "Drück auf „Loslegen“ und die Felder legen los. Grün, Rot, Gelb und Blau leuchten nacheinander auf, jedes mit seinem eigenen Ton, in einer Folge, die du dir merken musst. Ist die Folge zu Ende, zeigt die Anzeige, dass du dran bist: Tipp die Felder in genau derselben Reihenfolge nach.",
         "Liegst du richtig, kommt am Ende der Folge ein neuer Schritt dazu. Runde zwei hat also zwei Lichter, Runde drei drei und so weiter. Tippst du auf ein falsches Feld, endet das Spiel genau dort, mit der Zahl der Runden, die du geschafft hast, und einem Abzeichen für dein Gedächtnis. Dein Rekord wird auf diesem Gerät gespeichert."
       ]
     },
@@ -62,7 +62,7 @@
     {
       "h": "Mehr Gedächtnisspiele",
       "p": [
-        "Für einen weiteren Gedächtnistest deckst du in [[memory-match]] Karten auf und findest jedes Paar. Wenn du lieber deine Reflexe testest statt deines Gedächtnisses, schau im [[reaction-time-test]], wie schnell du tippen kannst. Alle alten Lieblinge findest du unter [[cat:classic|Klassiker]]."
+        "Für einen weiteren Gedächtnistest deckst du in [[memory-match]] Karten auf und findest jedes Paar. Wenn du lieber deine Reflexe testest statt deines Gedächtnisses, schau im [[reaction-time-test]], wie schnell du tippen kannst. Alle alten Lieblinge findest du unter [[cat:classic|Spieleklassiker]]."
       ]
     },
     {

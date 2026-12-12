@@ -1,0 +1,77 @@
+{
+  "title": "Klejnoty",
+  "aka": ["gra w klejnoty", "diamenty gra", "trzy w rzędzie", "dopasuj 3", "match 3", "łączenie klejnotów", "kamienie szlachetne gra", "bejeweled", "gra jak candy crush"],
+  "seoTitle": "Klejnoty – gra trzy w rzędzie online za darmo",
+  "description": "Klejnoty online za darmo: zamieniaj sąsiednie klejnoty, by ułożyć trzy lub więcej w rzędzie. 60 sekund na zegarze – reakcje łańcuchowe mnożą punkty.",
+  "tagline": "Sześćdziesiąt sekund. Sześć klejnotów. Ile dopasujesz?",
+  "time": "1 min",
+  "lede": "Sześć kolorów, sześć kształtów, sześćdziesiąt sekund. Zamień miejscami dwa sąsiednie klejnoty, żeby ustawić w linii trzy lub więcej takich samych, a znikną, klejnoty nad nimi opadną, a z góry wpadną nowe – a jeśli te same ułożą się w dopasowanie, punkty się mnożą. To najprostsza zasada w grach logicznych i zarazem najtrudniej się od niej oderwać: jeszcze jedna zamiana, jeszcze jeden łańcuch, jeszcze jeden rekord.",
+  "controls": [
+    ["Kliknij klejnot, a potem sąsiedni", "Zamiana dwóch klejnotów"],
+    ["Przeciągnij klejnot", "Zamiana w kierunku przeciągnięcia"],
+    ["Strzałki", "Ruch kursora; Enter wybiera klejnot, a potem strzałka go zamienia"],
+    ["Przycisk podpowiedzi", "Podświetla zamianę, która daje dopasowanie"],
+    ["Przycisk pauzy u góry", "Pauza 60-sekundowego zegara (gra zatrzymuje się też sama, gdy przełączysz kartę)"]
+  ],
+  "sections": [
+    {
+      "h": "Jak grać w Klejnoty",
+      "p": [
+        "Naciśnij Graj, a zegar ruszy: 60 sekund. Kliknij klejnot, a potem sąsiedni, żeby zamienić je miejscami – albo po prostu przeciągnij klejnot w wybranym kierunku. Jeśli zamiana ustawi trzy lub więcej klejnotów w tym samym kolorze w rzędzie albo w kolumnie, znikają, a ty zdobywasz punkty. Jeśli nie powstanie żadne dopasowanie, klejnoty od razu wracają na miejsce, więc zły pomysł kosztuje cię tylko chwilę.",
+        "Dopasowane klejnoty znikają, a wszystko nad nimi opada, co często samo układa drugie dopasowanie. Te reakcje łańcuchowe – kaskady – mnożą punkty, więc szczęśliwa plansza może zamienić jedną zamianę w serię zbić. Gdy zegar dojdzie do zera, twój wynik jest ostateczny."
+      ]
+    },
+    { "h": "Sterowanie", "controls": true },
+    {
+      "h": "Jak liczą się punkty",
+      "p": [
+        "Każdy zbity klejnot jest wart 10 punktów, pomnożonych przez kaskadę, do której należy: pierwsze dopasowanie po zamianie liczy się ×1, reakcja łańcuchowa, która po nim następuje, ×2, kolejna ×3 i tak dalej. Dłuższe dopasowania zbijają więcej klejnotów naraz, więc czwórka w rzędzie daje więcej niż trójka – a przygotowanie kaskady jest warte dużo więcej niż złapanie pierwszego dopasowania, jakie zobaczysz.",
+        "Nie ma kary za zamianę, która niczego nie dopasuje, ani limitu podpowiedzi: przycisk podpowiedzi zawsze pokazuje działającą zamianę. Jedyne, co się kończy, to czas, więc wykorzystaj go na dopasowywanie, a nie na wpatrywanie się w planszę."
+      ],
+      "table": {
+        "head": ["Co się dzieje", "Punkty"],
+        "rows": [
+          ["Każdy zbity klejnot, pierwsze dopasowanie", "10"],
+          ["Każdy zbity klejnot, druga kaskada", "20"],
+          ["Każdy zbity klejnot, trzecia kaskada", "30"],
+          ["Czwórka w rzędzie", "40 lub więcej, przed premią za kaskadę"]
+        ]
+      }
+    },
+    {
+      "h": "Od Bejeweled do Candy Crush",
+      "p": [
+        "Pomysł na trzy w rzędzie jest starszy od smartfonów: w Shariki, grze na DOS z 1994 roku, gracze zamieniali klejnoty na siatce, ale dopiero Bejeweled, wydane przez PopCap Games w 2001 roku, zrobiło z zamieniania klejnotów jeden z najpopularniejszych formatów gier logicznych na świecie. Jego zasada była dokładnie taka jak tutaj – zamień sąsiadów, dopasuj trzy, patrz, jak znikają.",
+        "Candy Crush Saga, wydane przez King w 2012 roku, przeniosło ten sam pomysł na telefony z zegarem, limitem ruchów i mapą setek poziomów i stało się jedną z najbardziej dochodowych gier mobilnych w historii. Ta wersja zachowuje ducha oryginału: jedna plansza, jedna minuta i liczy się tylko wynik."
+      ]
+    },
+    {
+      "h": "Porady na wyższy wynik",
+      "ol": [
+        "Szukaj kaskady, nie samego dopasowania. Zamiana, po której klejnoty spadają w drugie dopasowanie, jest warta podwójnie, a trzecie potrójnie.",
+        "Dopasowuj najpierw na dole planszy. Klejnoty spadają z góry, więc dopasowanie nisko porusza większą część planszy niż wysoko.",
+        "Czwórka w rzędzie zbija cztery klejnoty i często rozpoczyna kaskadę – prawie zawsze jest warta więcej niż dwie osobne trójki.",
+        "Używaj przycisku podpowiedzi, gdy plansza wygląda na martwą. W mgnieniu oka znajduje działającą zamianę, a za korzystanie z niej nie ma kary.",
+        "Gdy zostaje mniej niż 15 sekund, przestań polować na kaskady i łap każde dopasowanie, które widzisz – małe zaliczone dopasowanie jest lepsze niż duże, którego nigdy nie zrobisz."
+      ]
+    },
+    {
+      "h": "Więcej gier logicznych",
+      "p": [
+        "Jeśli wolisz przesuwać kafelki niż zamieniać klejnoty, goń kafelek 2048 w grze [[2048]]. Jeśli chcesz spokojniejszej gry w dopasowywanie, zupełnie bez zegara, odkrywaj pary w grze [[memory-match]]. Wszystkie łamigłówki znajdziesz w dziale [[cat:puzzle|gry logiczne]]."
+      ]
+    },
+    {
+      "h": "Pytania",
+      "faq": [
+        ["Co się stanie, gdy zamiana niczego nie dopasuje?", "Nic złego. Oba klejnoty od razu wracają na miejsce, wynik się nie zmienia, a zegar biegnie dalej. Za nietrafiony pomysł nie ma kary."],
+        ["Co to jest kaskada?", "Gdy zbite klejnoty sprowadzają na swoje miejsce nowe, a te same układają się w dopasowanie. Pierwsze dopasowanie po zamianie liczy się ×1, następująca po nim kaskada ×2, potem ×3 i tak dalej."],
+        ["Co jeśli nie ma już ruchów?", "Plansza sama się tasuje i gra toczy się dalej – nigdy nie utkniesz z martwą planszą."],
+        ["Ile trwa runda?", "60 sekund. Zegar u góry odlicza czas, przez ostatnie dziesięć sekund świeci na czerwono, a gdy dojdzie do zera, runda kończy się z takim wynikiem, jaki jest."],
+        ["Czy mój rekord się zapisuje?", "Tak. Najlepszy wynik zapisuje się w tej przeglądarce na tym urządzeniu i jest widoczny u góry ekranu oraz na karcie startowej."],
+        ["Czy mogę zatrzymać zegar?", "Tak. Użyj przycisku pauzy u góry, a gra zatrzyma się też sama, gdy przełączysz się na inną kartę lub aplikację, więc zegar nigdy nie biegnie, gdy nie patrzysz."]
+      ]
+    }
+  ],
+  "nameNote": "„Klejnoty”: FRVR pl nazywa ten gatunek „Gry z klejnotami” (też „diamenty”, „kamienie szlachetne”), a Poki pl „Gry Dopasuj 3”; „trzy w rzędzie” w seoTitle, „bejeweled” i „candy crush” tylko w aka i w historii gatunku."
+}

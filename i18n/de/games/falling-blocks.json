@@ -18,7 +18,7 @@
     {
       "h": "So spielst du Fallende Blöcke",
       "p": [
-        "Drück auf „Stapeln starten“, und der erste Block fällt. Mit den Pfeiltasten – oder am Handy mit den großen Buttons unter dem Spielfeld – schiebst du ihn nach links oder rechts, drehst ihn und lässt ihn fallen. Jeder Block bleibt dort liegen, wo er landet, also denk einen Stein voraus: Das Feld „Nächster“ rechts zeigt immer, was als Nächstes kommt.",
+        "Drück auf „Losstapeln“, und der erste Block fällt. Mit den Pfeiltasten – oder am Handy mit den großen Buttons unter dem Spielfeld – schiebst du ihn nach links oder rechts, drehst ihn und lässt ihn fallen. Jeder Block bleibt dort liegen, wo er landet, also denk einen Stein voraus: Das Feld „Nächste“ rechts zeigt immer, was als Nächstes kommt.",
         "Ist eine Reihe komplett voll, wird sie abgeräumt und bringt Punkte, und alles darüber rutscht nach unten. Eine Reihe bringt 100 Punkte, zwei 300, drei 500 – und alle vier auf einmal mit einem einzigen geraden I-Stein 800. Dieses Abräumen von vier Reihen ist das Quad, und es ist achtmal so viel wert wie eine einzelne Reihe. Es lohnt sich also, an einer Seite eine Spalte für den I-Stein freizuhalten.",
         "Das Spiel endet, wenn der Stapel oben ankommt und ein neuer Block keinen Platz mehr findet. Dein Rekord wird in diesem Browser gespeichert, und der Geisterumriss unter jedem fallenden Block zeigt genau, wo er landen wird."
       ]
@@ -60,14 +60,14 @@
       "h": "Von der Spielhalle in den Browser",
       "p": [
         "Tetris wurde 1985 von Alexei Paschitnow erfunden, einem Forscher an der Sowjetischen Akademie der Wissenschaften in Moskau. Der Name verbindet „tetra“ – griechisch für vier, weil jeder Stein aus vier Quadraten besteht – mit Tennis, Paschitnows Lieblingssport. Die erste Version lief auf einem Elektronika-60-Computer, und die Steine bestanden aus Textzeichen.",
-        "1989 eroberte das Spiel mit dem Nintendo Game Boy die Welt, wo es der Konsole beilag, und wurde eines der meistverkauften Spiele aller Zeiten – allein diese Version über 100 Millionen Mal. Die fallenden Blöcke und die Jagd nach dem Tetris mit vier Reihen wurden seitdem in Hunderten Spielen nachgeahmt, aber die ursprüngliche Regel hat sich nie geändert: Reihe füllen, Reihe abräumen, den Stapel nicht bis oben wachsen lassen."
+        "1989 eroberte das Spiel mit dem Nintendo Game Boy die Welt, wo es der Konsole beilag, und wurde eines der meistverkauften Spiele aller Zeiten – allein diese Version über 35 Millionen Mal. Die fallenden Blöcke und die Jagd nach dem Tetris mit vier Reihen wurden seitdem in Hunderten Spielen nachgeahmt, aber die ursprüngliche Regel hat sich nie geändert: Reihe füllen, Reihe abräumen, den Stapel nicht bis oben wachsen lassen."
       ]
     },
     {
       "h": "Tipps für höhere Stapel",
       "ol": [
         "Halte einen Schacht frei. Lass an einer Seite des Stapels eine Spalte leer, damit ein gerader I-Stein jederzeit für ein Quad hineinfallen kann – vier Reihen auf einmal sind so viel wert wie acht einzelne.",
-        "Behalte das Feld „Nächster“ im Blick. Der Stein nach dem aktuellen wird rechts angezeigt; plane, wohin beide kommen, bevor du den ersten festlegst.",
+        "Behalte das Feld „Nächste“ im Blick. Der Stein nach dem aktuellen wird rechts angezeigt; plane, wohin beide kommen, bevor du den ersten festlegst.",
         "Spiel flach. Eine flache Oberfläche ohne tiefe Löcher lässt sich viel leichter füllen als eine zackige Skyline – Löcher unter anderen Blöcken lassen sich erst abräumen, wenn die Reihe darüber weg ist.",
         "Nutze den Geisterstein. Der blasse Umriss unter dem fallenden Block zeigt genau, wo er landen wird, so kannst du einen kniffligen Wurf prüfen, bevor du ihn festlegst.",
         "Schnell fallen lassen, schneller entscheiden. Soft Drops bringen einen Punkt pro Feld und Hard Drops zwei, aber der eigentliche Gewinn ist Zeit: Ein schneller, sicherer Drop lässt mehr Bedenkzeit für den nächsten Stein.",
@@ -75,9 +75,9 @@
       ]
     },
     {
-      "h": "Weitere Puzzlespiele",
+      "h": "Weitere Denkspiele",
       "p": [
-        "Für ein ruhigeres Puzzle schieb und verbinde die Edelsteine in [[2048]] oder setz die Teile in [[block-puzzle]] aufs Spielfeld. Willst du lieber dein Gedächtnis testen als dein Stapeltalent, deck in [[memory-match]] Karten auf. Alle Denksportspiele findest du unter [[cat:puzzle|Puzzlespiele]]."
+        "Für ein ruhigeres Puzzle schieb und verbinde die Edelsteine in [[2048]] oder setz die Teile in [[block-puzzle]] aufs Spielfeld. Willst du lieber dein Gedächtnis testen als dein Stapeltalent, deck in [[memory-match]] Karten auf. Alle Knobelspiele findest du unter [[cat:puzzle|Denkspiele]]."
       ]
     },
     {
@@ -87,7 +87,7 @@
         ["Was ist ein Quad?", "Vier Reihen mit einem einzigen Stein abräumen – das schafft nur der gerade I-Stein, weil nur er vier Felder hoch oder breit ist. Es bringt 800 Punkte mal dein Level, die höchste Einzelwertung im Spiel."],
         ["Wie schnell fallen die Blöcke?", "Auf Level 1 etwa einmal pro Sekunde. Alle 10 abgeräumten Reihen steigt das Level und das Tempo zieht an, auf Level 5 fallen die Blöcke also etwa doppelt so schnell wie am Anfang."],
         ["Was ist der Geisterstein?", "Der blasse Umriss unter dem fallenden Block zeigt genau, wo er landen würde, wenn du ihn jetzt fallen lässt. Er folgt dem Block, wenn du ihn verschiebst und drehst, es gibt also keine Überraschungen."],
-        ["Kann ich einen Stein für später aufheben?", "Nicht in dieser Version – es gibt kein Halte-Feld. Das Feld „Nächster“ zeigt den kommenden Stein, die Kunst ist also, zwei Steine vorauszuplanen, statt einen aufzuheben."],
+        ["Kann ich einen Stein für später aufheben?", "Nicht in dieser Version – es gibt kein Halte-Feld. Das Feld „Nächste“ zeigt den kommenden Stein, die Kunst ist also, zwei Steine vorauszuplanen, statt einen aufzuheben."],
         ["Was passiert, wenn der Stapel oben ankommt?", "Das Spiel endet in dem Moment, in dem ein neuer Block keinen Platz mehr findet. Punkte, Reihen und Level stehen auf der Ergebniskarte, und dein Rekord wird in diesem Browser gespeichert."],
         ["Wird mein Rekord gespeichert?", "Ja. Dein Rekord wird in diesem Browser auf diesem Gerät gespeichert und oben auf dem Bildschirm sowie auf der Startkarte angezeigt."],
         ["Ist das das offizielle Tetris?", "Nein. Fallende Blöcke ist unser eigenes Spiel, gemacht für diese Seite und inspiriert von einem klassischen Genre. Es steht in keiner Verbindung zu The Tetris Company und wird nicht von ihr unterstützt. Tetris ist eine Marke ihres Inhabers."]

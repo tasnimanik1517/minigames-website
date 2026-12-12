@@ -1,0 +1,79 @@
+{
+  "title": "Flipper",
+  "aka": ["pinball", "flipper online", "gra flipper", "flipery za darmo", "pinball online", "automat flipper", "gra w flippera", "flipper za darmo", "flipper arcade"],
+  "seoTitle": "Flipper – graj w klasycznego flippera online za darmo",
+  "description": "Flipper online za darmo: machaj łapkami, odbijaj kulkę od bumperów i nie daj jej wpaść. Trzy kulki, a za trzy zapalone bumpery jackpot 500 punktów.",
+  "tagline": "Trzy kulki. Dwie łapki. Nie daj jej wpaść.",
+  "time": "2 min",
+  "lede": "Klasyka z salonu gier na jednym świecącym stole. Srebrna kulka spada z góry, odbija się od trzech jasnych bumperów, dzwoni o odbijacze boczne i leci w stronę szczeliny między twoimi dwiema łapkami – a twoim zadaniem jest utrzymać ją w grze. Każdy bumper jest wart 100 punktów, każdy odbijacz boczny 10, a jeśli zapalisz wszystkie trzy bumpery na jednej kulce, wygrywasz jackpot za 500 punktów. Masz trzy kulki, a stół nigdy nie wybacza spóźnionego machnięcia.",
+  "controls": [
+    ["Strzałka w lewo lub klawisz Z", "Lewa łapka"],
+    ["Strzałka w prawo lub klawisz /", "Prawa łapka"],
+    ["Stuknij lewą lub prawą połowę stołu", "Łapka po tej stronie (przytrzymaj, żeby trzymać ją w górze)"],
+    ["Space lub stuknięcie", "Wystrzelenie kulki"],
+    ["Przycisk pauzy u góry", "Pauza (gra zatrzymuje się też sama, gdy przełączysz kartę)"],
+    ["Przycisk Zagraj jeszcze raz", "Nowa gra z trzema kulkami"]
+  ],
+  "sections": [
+    {
+      "h": "Jak grać we Flippera",
+      "p": [
+        "Naciśnij Zacznij grać, a potem stuknij lub naciśnij Space, żeby wystrzelić kulkę. Leci w górę przez bumpery i wraca w dół w stronę twoich łapek. Machnij we właściwym momencie, żeby posłać ją z powrotem w górę stołu: lewa łapka to strzałka w lewo lub klawisz Z, prawa to strzałka w prawo lub klawisz /, a na telefonie stukasz lewą lub prawą połowę stołu. Przytrzymaj łapkę w górze, żeby złapać kulkę i dać jej się uspokoić przed strzałem.",
+        "Kulka przepada, gdy wpadnie między dwie łapki, za skośnymi prowadnicami. Na jedną grę masz trzy kulki. Gdy przepadnie trzecia, gra się kończy, a wynik jest ostateczny. Jeśli pobijesz rekord, nowy zapisze się na tym urządzeniu."
+      ]
+    },
+    { "h": "Sterowanie", "controls": true },
+    {
+      "h": "Jak liczą się punkty",
+      "p": [
+        "Każde trafienie w bumper jest warte 100 punktów, a trafiony bumper świeci do końca tej kulki. Zapal wszystkie trzy bumpery na jednej kulce, a wygrasz jackpot za 500 punktów – potem światła się zerują i możesz wygrać go znowu. Każde trafienie w odbijacz boczny jest warte 10 punktów, a przejazd przez tor z gwiazdką zapala ją za 50 punktów; zapal obie gwiazdki na jednej kulce, a dostaniesz 250 punktów premii za tory.",
+        "Nie ma zegara ani poziomów: kulkę kończy tylko wpadnięcie. Długa wymiana jest warta dużo więcej niż szczęśliwe odbicie, bo każde trafienie w bumper w drodze w górę to kolejne 100 punktów."
+      ],
+      "table": {
+        "head": ["Co się dzieje", "Punkty"],
+        "rows": [
+          ["Trafienie w bumper", "100"],
+          ["Wszystkie trzy bumpery zapalone na jednej kulce", "500 – jackpot"],
+          ["Trafienie w odbijacz boczny", "10"],
+          ["Tor z gwiazdką", "50"],
+          ["Oba tory zapalone na jednej kulce", "250 premii"]
+        ]
+      }
+    },
+    {
+      "h": "Od pierwszego flippera do salonu gier",
+      "p": [
+        "Flipper wyrósł z bagateli, gry salonowej, w której gracze wystrzeliwali kulki w górę pochyłej deski nabitej kołkami. Pierwszy automat na monety, Baffle Ball, pojawił się w 1931 roku, a łapki, które dziś definiują tę grę, dodano w 1947 roku w automacie Humpty Dumpty firmy Gottlieb – wcześniej gracze mogli tylko patrzeć, jak kulka spada.",
+        "W latach 70. i 80. flipper stał w każdym salonie gier, z elektronicznym liczeniem punktów, migającymi światłami i efektami dźwiękowymi, a automaty takie jak The Addams Family (1992) stały się najlepiej sprzedającym się flipperem wszech czasów. Ten stół zachowuje to, co najważniejsze: dwie łapki, trzy bumpery i kulkę, która zawsze chce wpaść."
+      ]
+    },
+    {
+      "h": "Porady na wyższy wynik",
+      "ol": [
+        "Machaj ułamek sekundy później, nie wcześniej. Kulka powinna być blisko łapki, gdy ta idzie w górę, wtedy uderzenie posyła ją wysoko i prosto, a nie w bok.",
+        "Celuj w bumpery, nie w ściany. Kulka posłana środkiem stołu spada z powrotem przez bumpery, a każde trafienie to 100 punktów.",
+        "Łap kulkę, gdy toczy się powoli: przytrzymaj łapkę w górze, pozwól kulce się uspokoić, a potem machnij, gdy będziesz gotów celować.",
+        "Obserwuj światła bumperów. Dwa zapalone oznaczają, że do jackpota brakuje jednego dobrego trafienia – celuj następnym strzałem w ciemny bumper.",
+        "Na telefonie trzymaj urządzenie oburącz i stukaj kciukami: lewym kciukiem lewą łapkę, prawym prawą."
+      ]
+    },
+    {
+      "h": "Więcej gier arkadowych",
+      "p": [
+        "Jeśli lubisz odbijać kulkę po stole, steruj paletką i rozbijaj cegiełki w grze [[brick-breaker]]. Jeśli chcesz szybszego sprawdzianu refleksu przeciw flocie kosmitów, spróbuj gry [[alien-attack]]. Wszystkie szybkie gry jak z wesołego miasteczka znajdziesz w dziale [[cat:arcade|gry arkadowe]]."
+      ]
+    },
+    {
+      "h": "Pytania",
+      "faq": [
+        ["Jak machać łapkami?", "Strzałka w lewo lub Z porusza lewą łapką, strzałka w prawo lub / prawą. Na telefonie stuknij lewą lub prawą połowę stołu. Przytrzymaj, żeby łapka została w górze."],
+        ["Ile mam kulek?", "Trzy kulki na grę. Kulka kończy się, gdy wpadnie między łapki, a gra kończy się, gdy wpadnie trzecia."],
+        ["Jak wygrać jackpot?", "Traf wszystkie trzy bumpery na jednej kulce. Trafiony bumper świeci dalej, a zapalenie trzeciego daje 500 punktów i zeruje światła."],
+        ["Czym są tory z gwiazdkami?", "To dwa kółka z gwiazdkami po lewej i prawej stronie stołu. Przeprowadź przez jedno kulkę, żeby je zapalić za 50 punktów; zapal oba na jednej kulce, a dostaniesz 250 punktów premii."],
+        ["Czy mój rekord się zapisuje?", "Tak. Najlepszy wynik zapisuje się w tej przeglądarce na tym urządzeniu i jest widoczny u góry ekranu oraz na karcie startowej."],
+        ["Czy mogę zatrzymać grę?", "Tak. Użyj przycisku pauzy u góry, a gra zatrzyma się też sama, gdy przełączysz się na inną kartę lub aplikację, więc kulka nigdy nie wpadnie, gdy nie patrzysz."]
+      ]
+    }
+  ],
+  "nameNote": "„Flipper”: w Polsce pinball to „flipper” (FRVR pl: „Flipper – graj w flipery za darmo online”, łapki, bumpery, kulka); „pinball” w aka."
+}

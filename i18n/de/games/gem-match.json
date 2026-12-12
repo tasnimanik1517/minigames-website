@@ -17,7 +17,7 @@
     {
       "h": "So spielst du Juwelen 3 Gewinnt",
       "p": [
-        "Drück auf Start und die Uhr läuft: 60 Sekunden. Klick ein Juwel an und dann ein Nachbarfeld, um die beiden zu tauschen, oder zieh ein Juwel einfach in die Richtung, in die es soll. Bringt der Tausch drei oder mehr gleichfarbige Juwelen in eine Reihe oder Spalte, verschwinden sie und du bekommst Punkte. Ergibt er keine Reihe, tauschen die Steine sofort zurück, ein Fehlversuch kostet dich also nur einen Augenblick.",
+        "Drück auf „Spielen“ und die Uhr läuft: 60 Sekunden. Klick ein Juwel an und dann ein Nachbarfeld, um die beiden zu tauschen, oder zieh ein Juwel einfach in die Richtung, in die es soll. Bringt der Tausch drei oder mehr gleichfarbige Juwelen in eine Reihe oder Spalte, verschwinden sie und du bekommst Punkte. Ergibt er keine Reihe, tauschen die Steine sofort zurück, ein Fehlversuch kostet dich also nur einen Augenblick.",
         "Abgeräumte Juwelen verschwinden und alles darüber rutscht nach, was oft ganz von allein eine zweite Reihe ergibt. Diese Kettenreaktionen, auch Kaskaden genannt, vervielfachen deine Punkte, und auf einem glücklichen Spielfeld wird aus einem einzigen Tausch eine ganze Serie. Steht der Timer auf null, ist deine Punktzahl endgültig."
       ]
     },
@@ -56,9 +56,9 @@
       ]
     },
     {
-      "h": "Mehr Puzzlespiele",
+      "h": "Mehr Denkspiele",
       "p": [
-        "Wenn du lieber Kacheln schiebst statt Juwelen zu tauschen, jag in [[2048]] der 2048-Kachel hinterher. Für ein ruhigeres Paarespiel ganz ohne Timer deckst du in [[memory-match]] Pärchen auf. Alle Puzzles findest du unter [[cat:puzzle|Puzzlespiele]]."
+        "Wenn du lieber Kacheln schiebst statt Juwelen zu tauschen, jag in [[2048]] der 2048-Kachel hinterher. Für ein ruhigeres Paarespiel ganz ohne Timer deckst du in [[memory-match]] Pärchen auf. Alle Knobelspiele findest du unter [[cat:puzzle|Denkspiele]]."
       ]
     },
     {

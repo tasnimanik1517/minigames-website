@@ -35,7 +35,7 @@
         "head": ["Rang", "Points"],
         "rows": [
           ["🥚 Premier rebond", "Moins de 100"],
-          ["🧱 Casseur de briques", "De 100 à 299"],
+          ["🧱 Casse-briques", "De 100 à 299"],
           ["🔥 Spécialiste de la casse", "De 300 à 599"],
           ["🏆 Star des briques", "De 600 à 999"],
           ["💎 Maître des briques", "De 1 000 à 1 499"],

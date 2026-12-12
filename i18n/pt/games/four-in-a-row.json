@@ -38,7 +38,7 @@
       "h": "Como jogar Quatro em Linha",
       "p": [
         "Toque na seta de uma coluna — ou em qualquer casa dela — e sua ficha vermelha cai até o espaço vazio mais baixo daquela coluna. O computador responde com uma ficha amarela, e vocês vão se revezando até alguém alinhar quatro fichas seguidas: na horizontal, na vertical ou na diagonal. Quem conseguir primeiro vence. Se os 42 espaços forem preenchidos sem nenhuma linha de quatro, dá empate.",
-        "Você também pode jogar com um amigo: toque em Jogar online e mande o link para ele, ou abra as opções e mude para 2 jogadores para dividir a mesma tela. O vermelho sempre começa. O computador tem três dificuldades — o Fácil joga solto e esquece de bloquear, o Médio bloqueia a maioria das ameaças e o Difícil enxerga várias jogadas à frente, então pode esperar armadilhas."
+        "Você também pode jogar com um amigo: toque em Jogar online e mande o link para ele, ou abra as opções e mude para 2 jogadores para dividir a mesma tela. O vermelho começa a primeira partida, e depois quem faz a primeira jogada se alterna. O computador tem três dificuldades — o Fácil joga solto e esquece de bloquear, o Médio bloqueia a maioria das ameaças e o Difícil enxerga várias jogadas à frente, então pode esperar armadilhas."
       ]
     },
     {
@@ -89,7 +89,7 @@
         "Crie duas ameaças de uma vez. Se você tem dois jeitos diferentes de fazer quatro, o adversário só consegue bloquear um.",
         "Fique de olho nas diagonais. A maioria dos jogadores vê as ameaças horizontais e verticais; a diagonal que ganha costuma ser aquela que ninguém estava olhando.",
         "Nunca solte uma ficha logo embaixo da sequência de três do adversário, a não ser que isso te dê a vitória — você estaria entregando a quarta para ele.",
-        "Conte as pontas abertas. Uma sequência de três com as duas pontas abertas é quase impossível de parar; uma com uma ponta bloqueada é só uma ameaça que você pode ignorar por uma jogada.",
+        "Conte as pontas abertas. Uma sequência de três com as duas pontas abertas é quase impossível de parar; uma com uma ponta bloqueada ainda ameaça vencer pela ponta aberta, então bloqueie essa casa assim que uma ficha puder cair nela.",
         "No Difícil, não fique trocando jogadas no meio. O computador enxerga armadilhas várias jogadas à frente, então jogue para criar duas ameaças em vez de uma."
       ]
     },
@@ -107,7 +107,7 @@
         ],
         [
           "Quem começa?",
-          "O vermelho sempre começa. No modo Contra o computador, o vermelho é você; no modo 2 jogadores, o primeiro jogador é o vermelho. Quem começa se alterna a cada partida nova."
+          "O vermelho começa na primeira partida. No modo Contra o computador, o vermelho é você; no modo 2 jogadores, o primeiro jogador é o vermelho. Depois disso, quem começa se alterna a cada partida nova."
         ],
         [
           "Dá para jogar contra um amigo?",

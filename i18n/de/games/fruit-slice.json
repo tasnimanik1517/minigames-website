@@ -15,7 +15,7 @@
     {
       "h": "So spielst du Früchte schneiden",
       "p": [
-        "Drück auf Los schneiden, und die Früchte fliegen vom unteren Rand des Spielfelds hoch. Wisch oder zieh mit Finger oder Maus über eine Frucht, um sie für 10 Punkte zu halbieren. Die Früchte fliegen im Bogen nach oben und fallen durch die Schwerkraft wieder herunter, eine Frucht, die du nicht beachtest, fällt also aus dem Spielfeld – und jede verpasste Frucht kostet dich eins deiner drei Leben. Ausgenommen sind die ersten zehn Sekunden: In dieser Aufwärmphase kosten verpasste Früchte nichts, damit du das Wischen erst einmal lernen kannst.",
+        "Drück auf „Losschneiden“, und die Früchte fliegen vom unteren Rand des Spielfelds hoch. Wisch oder zieh mit Finger oder Maus über eine Frucht, um sie für 10 Punkte zu halbieren. Die Früchte fliegen im Bogen nach oben und fallen durch die Schwerkraft wieder herunter, eine Frucht, die du nicht beachtest, fällt also aus dem Spielfeld – und jede verpasste Frucht kostet dich eins deiner drei Leben. Ausgenommen sind die ersten zehn Sekunden: In dieser Aufwärmphase kosten verpasste Früchte nichts, damit du das Wischen erst einmal lernen kannst.",
         "Zwischen den Früchten fliegen Bomben mit hoch. Sie sind schwarz, rund und sprühen Funken – wisch niemals durch eine hindurch. Eine Bombe zu berühren kostet ebenfalls ein Leben. Sind alle drei Leben weg, siehst du deine Punktzahl, wie viele Früchte du geschnitten hast und deine beste Kombo."
       ]
     },
@@ -43,7 +43,7 @@
         "rows": [
           ["🌱 Erster Schnitt", "Unter 100"],
           ["🍊 Obstfan", "100 bis 249"],
-          ["🔪 Scharfschneider", "250 bis 499"],
+          ["🔪 Scharfschütze", "250 bis 499"],
           ["🍉 Schneidemeister", "500 bis 799"],
           ["⚡ Klingenmeister", "800 bis 1.199"],
           ["👑 Schneide-Champion", "1.200 oder mehr"]

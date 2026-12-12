@@ -35,7 +35,7 @@
         "head": ["Cấp bậc", "Điểm"],
         "rows": [
           ["🥚 Cú Nảy Đầu Tiên", "Dưới 100"],
-          ["🧱 Thợ Phá Gạch", "100 đến 299"],
+          ["🧱 Phá Gạch", "100 đến 299"],
           ["🔥 Chuyên Gia Đập Phá", "300 đến 599"],
           ["🏆 Ngôi Sao Phá Gạch", "600 đến 999"],
           ["💎 Cao Thủ Phá Gạch", "1.000 đến 1.499"],

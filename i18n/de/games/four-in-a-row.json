@@ -17,7 +17,7 @@
       "h": "So spielst du 4 in einer Reihe",
       "p": [
         "Tipp auf einen Spaltenpfeil oder auf irgendein Feld einer Spalte, und deine rote Scheibe fällt in das unterste freie Feld dieser Spalte. Der Computer antwortet mit einer gelben Scheibe, und ihr seid abwechselnd dran, bis jemand vier Scheiben in eine Reihe bringt: waagerecht, senkrecht oder diagonal. Wer das zuerst schafft, gewinnt. Sind alle 42 Felder voll, ohne dass es eine Viererreihe gibt, endet das Spiel unentschieden.",
-        "Du kannst auch gegen einen Freund spielen: Tipp auf „Online spielen“ und schick ihm den Link, oder öffne die Optionen und wechsle zu „2 Spieler“, um euch einen Bildschirm zu teilen. Rot fängt immer an. Der Computer hat drei Schwierigkeitsstufen: Leicht spielt locker und verpasst Blocks, Mittel blockt die meisten Drohungen, und Schwer denkt mehrere Züge voraus, rechne also mit Fallen."
+        "Du kannst auch gegen einen Freund spielen: Tipp auf „Online spielen“ und schick ihm den Link, oder öffne die Optionen und wechsle zu „2 Spieler“, um euch einen Bildschirm zu teilen. Rot beginnt das erste Spiel, danach wechselt der erste Zug. Der Computer hat drei Schwierigkeitsstufen: Leicht spielt locker und verpasst Blocks, Mittel blockt die meisten Drohungen, und Schwer denkt mehrere Züge voraus, rechne also mit Fallen."
       ]
     },
     { "h": "Steuerung", "controls": true },
@@ -50,7 +50,7 @@
         "Bau zwei Drohungen gleichzeitig. Hast du zwei verschiedene Wege zu einer Vier, kann dein Gegner nur einen davon blocken.",
         "Achte auf die Diagonalen. Waagerechte und senkrechte Drohungen sehen die meisten; die Diagonale, die gewinnt, ist meistens die, auf die niemand geachtet hat.",
         "Wirf nie eine Scheibe direkt unter die Dreierreihe deines Gegners, außer sie bringt dir den Sieg, denn damit gibst du ihm die vierte.",
-        "Zähl die offenen Enden. Eine Dreierreihe mit zwei offenen Enden ist kaum aufzuhalten; eine mit einem blockierten Ende ist nur eine Drohung, die du einen Zug lang ignorieren kannst.",
+        "Zähl die offenen Enden. Eine Dreierreihe mit zwei offenen Enden ist kaum aufzuhalten; eine mit einem blockierten Ende droht am offenen Ende trotzdem zu gewinnen, also blockier dieses Feld, sobald dort eine Scheibe landen kann.",
         "Auf Schwer solltest du in der Mitte nicht einfach Zug um Zug tauschen. Der Computer sieht Fallen mehrere Züge voraus, also spiel auf zwei Drohungen statt auf eine."
       ]
     },
@@ -64,7 +64,7 @@
       "h": "Fragen",
       "faq": [
         ["Wie werfe ich eine Scheibe ein?", "Tipp oben am Spielfeld auf einen Spaltenpfeil oder auf irgendein Feld der gewünschten Spalte. Die Scheibe fällt in das unterste freie Feld dieser Spalte. Mit den Tasten 1 bis 7 wirfst du eine Scheibe in die Spalten 1 bis 7."],
-        ["Wer fängt an?", "Rot fängt immer an. Im Modus „Gegen Computer“ bist das du; im Modus „2 Spieler“ ist der erste Spieler Rot. Wer beginnt, wechselt mit jedem neuen Spiel."],
+        ["Wer fängt an?", "Rot beginnt das erste Spiel. Im Modus „Gegen Computer“ bist das du; im Modus „2 Spieler“ ist der erste Spieler Rot. Danach wechselt mit jedem neuen Spiel, wer beginnt."],
         ["Kann ich gegen einen Freund spielen?", "Ja, auf zwei Arten. Um online zu spielen, tipp unter dem Spielfeld auf „Online spielen“ und schick den Link an deinen Freund: Das Spiel startet, sobald er ihn öffnet. Um euch einen Bildschirm zu teilen, öffne die Optionen, wechsle zu „2 Spieler“ und spielt abwechselnd: erst Rot, dann Gelb."],
         ["Wie stark ist der Computer?", "Es gibt drei Schwierigkeitsstufen. Leicht verpasst Blocks und spielt locker, Mittel blockt die meisten Drohungen, und Schwer denkt mehrere Züge voraus und stellt Fallen. Fang mit Mittel an."],
         ["Was passiert, wenn das Spielfeld voll ist?", "Sind alle 42 Felder belegt und hat niemand vier in einer Reihe, endet das Spiel unentschieden, und der Punktestand zählt es als Unentschieden."],

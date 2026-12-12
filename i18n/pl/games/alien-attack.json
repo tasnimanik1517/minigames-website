@@ -1,0 +1,91 @@
+{
+  "title": "Atak kosmitów",
+  "aka": ["space invaders", "space invaders online", "kosmiczni najeźdźcy", "inwazja kosmitów", "strzelanie do kosmitów", "gry z kosmitami", "strzelanka z kosmitami", "gra w kosmitów", "retro strzelanka kosmiczna"],
+  "seoTitle": "Atak kosmitów – retro strzelanka kosmiczna online za darmo",
+  "description": "Atak kosmitów za darmo: przesuwaj działko, zestrzeliwuj kosmitów i nie daj im wylądować. Trzy życia, kolejne fale i bonusowe UFO. Bez pobierania.",
+  "tagline": "Retro strzelanka z salonu gier – zestrzel kosmitów, zanim wylądują.",
+  "time": "2 min",
+  "lede": "Klasyka automatów z 1978 roku, teraz w twojej przeglądarce. Rzędy pikselowych najeźdźców maszerują w dół ekranu, przesuwając się na boki i schodząc niżej z każdym ruchem, a twoje małe zielone działko to jedyne, co dzieli ich od Ziemi. Zestrzel wszystkich, żeby oczyścić falę – ale następna wraca szybsza, a u góry czasem przemyka czerwone UFO warte 100 punktów. Masz trzy życia, więc niech każdy strzał się liczy.",
+  "controls": [
+    ["← → lub A / D albo przeciągnięcie po planszy", "Ruch działka"],
+    ["Space lub przycisk OGNIA", "Strzał"],
+    ["Przycisk pauzy u góry", "Pauza (gra zatrzymuje się też sama, gdy przełączysz kartę)"]
+  ],
+  "sections": [
+    {
+      "h": "Jak grać w Atak kosmitów",
+      "p": [
+        "Naciśnij Zacznij obronę, a najeźdźcy ruszą w marsz. Przesuwaj działko strzałkami albo przeciągając po planszy i naciśnij Space – albo stuknij przycisk OGNIA – żeby strzelić. Twoje pociski lecą w górę i każdy niszczy jednego najeźdźcę. Najeźdźcy przesuwają się razem na boki, schodzą o rząd niżej za każdym razem, gdy dotrą do krawędzi, i strzelają do ciebie.",
+        "Masz trzy życia. Pocisk kosmitów, który trafi w działko, kosztuje jedno życie, a jeśli którykolwiek najeźdźca dotrze do zielonej linii ziemi, gra natychmiast się kończy. Zestrzel wszystkich najeźdźców, żeby ukończyć falę: dostajesz 100 punktów premii, a na ich miejsce przychodzi szybsza fala."
+      ]
+    },
+    { "h": "Sterowanie", "controls": true },
+    {
+      "h": "Punkty",
+      "p": [
+        "Nie każdy najeźdźca jest wart tyle samo. Mała kałamarnica na górze jest warta najwięcej, kraby pośrodku po 20, a duże ośmiornice na dole po 10. Czerwone UFO, które czasem przelatuje u góry ekranu, jest warte 100 punktów – strzelaj do niego, gdy tylko je zobaczysz."
+      ],
+      "table": {
+        "head": ["Cel", "Punkty"],
+        "rows": [
+          ["👾 Kałamarnica (górny rząd)", "30"],
+          ["🦀 Krab (środkowe rzędy)", "20"],
+          ["🐙 Ośmiornica (dolne rzędy)", "10"],
+          ["🛸 Czerwone UFO", "100"],
+          ["🏆 Premia za oczyszczenie fali", "100"]
+        ]
+      }
+    },
+    {
+      "h": "Rangi obrońcy",
+      "table": {
+        "head": ["Ranga", "Punkty"],
+        "rows": [
+          ["🚀 Pierwszy strzał", "Poniżej 100"],
+          ["👾 Łowca najeźdźców", "100 do 299"],
+          ["🛡️ Obrońca Ziemi", "300 do 599"],
+          ["🏆 As przestworzy", "600 do 999"],
+          ["💎 Strażnik galaktyki", "1000 do 1499"],
+          ["👑 Pogromca kosmitów", "1500 lub więcej"]
+        ]
+      }
+    },
+    {
+      "h": "Gra, która wywołała szał",
+      "p": [
+        "Space Invaders wydało w Japonii Taito w 1978 roku, a zaprojektował ją Tomohiro Nishikado. Była jedną z pierwszych strzelanek z nieruchomym ekranem pełnym wrogów poruszających się w grupie i stała się fenomenem: salony gier zapełniły się jej automatami, a według popularnej historii w Japonii zabrakło monet 100-jenowych, bo gracze wrzucali je do maszyn.",
+        "Nishikado zbudował grę na sprzęcie, który ledwo radził sobie z poruszaniem tylu sprite'ów, a słynne przyspieszanie było przypadkiem: gdy zestrzeliwujesz najeźdźców, procesor ma mniej obiektów do narysowania, więc ci, którzy przeżyli, ruszają się szybciej. Tutaj gra zachowuje to zachowanie – ostatni najeźdźcy z fali są najszybsi i najgroźniejsi."
+      ]
+    },
+    {
+      "h": "Porady, jak obronić Ziemię",
+      "ol": [
+        "Najpierw strzelaj w dolne rzędy. Najeźdźcy na dole są najbliżej lądowania, a oczyszczenie kolumny otwiera drogę do rzędów wyżej.",
+        "Stój pod luką, nie pod kolumną. Pociski kosmitów lecą od najniższego najeźdźcy w każdej kolumnie, więc najbezpieczniejsze miejsce jest pod kolumną, którą już oczyściłeś.",
+        "Wykorzystuj krawędzie. Najeźdźcy schodzą o rząd, gdy dotrą do krawędzi, więc pozwól im maszerować – każdy zwrot przy krawędzi sprowadza ich niżej, a w zwężającą się formację łatwiej trafić.",
+        "Wypatruj UFO. Szybko przelatuje u góry i jest warte 100 punktów, więcej niż trzy kałamarnice – ale nigdy nie goń go tak daleko, żeby wjechać pod pocisk kosmitów.",
+        "Celuj, nie siej na oślep. Na ekranie mogą być naraz tylko trzy twoje pociski, więc chaotyczne strzelanie marnuje strzały. Poczekaj, aż najeźdźca będzie na twojej linii, i dopiero wtedy strzelaj.",
+        "Na telefonie przesuwaj działko jednym kciukiem, a drugim stukaj OGNIA. Działko podąża za palcem, więc możesz się ruszać i strzelać jednocześnie."
+      ]
+    },
+    {
+      "h": "Więcej gier arkadowych",
+      "p": [
+        "Jeśli szukasz kolejnej szybkiej klasyki na „jeszcze jedną rundę”, rozbijaj cegiełki w grze [[brick-breaker]] albo okładaj krety w grze [[whack-a-mole]]. Jeśli wolisz latać niż strzelać, przelatuj między rurami w grze [[flying-bird]]. Wszystkie szybkie gry na jeszcze jedną rundę znajdziesz w dziale [[cat:arcade|gry arkadowe]]."
+      ]
+    },
+    {
+      "h": "Pytania",
+      "faq": [
+        ["Jak się poruszać i strzelać?", "Poruszaj się strzałkami w lewo i w prawo albo A i D lub przeciągnij palcem po planszy. Naciśnij Space – albo stuknij żółty przycisk OGNIA – żeby strzelić."],
+        ["Ile mam żyć?", "Trzy. Pocisk kosmitów, który trafi w działko, kosztuje jedno życie, a działko wraca z krótką chwilą ochrony, żeby nie dało się go trafić dwa razy naraz."],
+        ["Co się stanie, gdy najeźdźcy dotrą na dół?", "Gra natychmiast się kończy, nawet jeśli masz jeszcze życia. Zielona linia na dole to ostatnia linia obrony."],
+        ["Dlaczego najeźdźcy przyspieszają?", "Zawsze tak było. Gdy niszczysz najeźdźców, zostaje ich mniej do poruszania, więc ci, którzy przeżyli, przesuwają się szybciej – a każda nowa fala zaczyna szybciej niż poprzednia."],
+        ["Ile jest warte czerwone UFO?", "100 punktów. Co jakiś czas szybko przelatuje u góry ekranu. Strzelaj do niego, gdy tylko masz czystą linię strzału."],
+        ["Czy mój rekord się zapisuje?", "Tak. Najlepszy wynik zapisuje się w tej przeglądarce na tym urządzeniu i jest widoczny u góry ekranu oraz na karcie startowej."],
+        ["Czy to oficjalne Space Invaders?", "Nie. Atak kosmitów to nasza własna gra, stworzona dla tej strony i zainspirowana klasycznym gatunkiem. Nie jest powiązana z Taito ani przez nie popierana. Space Invaders jest znakiem towarowym swojego właściciela."]
+      ]
+    }
+  ],
+  "nameNote": "„Atak kosmitów”: opisowa polska nazwa gatunku (FRVR pl: „Gry z kosmitami”, „strzelanki z kosmitami”, „inwazja kosmitów”); „space invaders” i „kosmiczni najeźdźcy” tylko w aka i w odpowiedzi o oficjalnej grze."
+}

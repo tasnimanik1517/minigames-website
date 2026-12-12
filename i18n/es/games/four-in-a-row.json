@@ -17,7 +17,7 @@
       "h": "Cómo jugar a Cuatro en raya",
       "p": [
         "Toca una flecha de columna, o cualquier casilla de una columna, y tu ficha roja cae hasta el hueco libre más bajo de esa columna. La computadora responde con una ficha amarilla, y los turnos se van alternando hasta que alguien alinea cuatro fichas seguidas: en horizontal, en vertical o en diagonal. Quien lo consigue primero gana. Si los 42 huecos se llenan sin ninguna línea de cuatro, la partida acaba en empate.",
-        "También puedes jugar con un amigo: toca Jugar online y mándale el enlace, o abre las opciones y cambia a 2 jugadores para compartir una pantalla. El rojo siempre empieza. La computadora tiene tres dificultades: Fácil juega suelto y se le escapan bloqueos, Medio bloquea casi todas las amenazas y Difícil calcula varias jugadas por delante, así que prepárate para caer en trampas."
+        "También puedes jugar con un amigo: toca Jugar online y mándale el enlace, o abre las opciones y cambia a 2 jugadores para compartir una pantalla. El rojo empieza la primera partida, y después el primer turno se va alternando. La computadora tiene tres dificultades: Fácil juega suelto y se le escapan bloqueos, Medio bloquea casi todas las amenazas y Difícil calcula varias jugadas por delante, así que prepárate para caer en trampas."
       ]
     },
     {
@@ -53,7 +53,7 @@
         "Crea dos amenazas a la vez. Si tienes dos formas distintas de hacer cuatro, el rival solo puede bloquear una.",
         "Vigila las diagonales. Casi todo el mundo ve las amenazas horizontales y verticales; la diagonal ganadora suele ser la que nadie estaba mirando.",
         "Nunca sueltes una ficha justo debajo del tres en raya del rival, salvo que con ella ganes la partida: le estarías dejando el hueco para la cuarta.",
-        "Cuenta los extremos abiertos. Un tres en raya con los dos extremos abiertos es casi imparable; uno con un extremo bloqueado es solo una amenaza que puedes ignorar durante una jugada.",
+        "Cuenta los extremos abiertos. Un tres en raya con los dos extremos abiertos es casi imparable; uno con un extremo bloqueado sigue amenazando con ganar por su extremo abierto, así que bloquea esa casilla en cuanto una ficha pueda caer ahí.",
         "En Difícil, no intercambies jugadas en el centro. La computadora ve las trampas con varias jugadas de antelación, así que busca dos amenazas en lugar de una."
       ]
     },
@@ -66,7 +66,7 @@
     {
       "faq": [
         ["¿Cómo suelto una ficha?", "Toca una flecha de columna encima del tablero, o cualquier casilla de la columna que quieras. La ficha cae hasta el hueco libre más bajo de esa columna. Las teclas 1 a 7 sueltan una ficha en las columnas 1 a 7."],
-        ["¿Quién empieza?", "El rojo siempre empieza. En el modo contra la computadora, el rojo eres tú; en el modo 2 jugadores, el primer jugador es el rojo. El jugador que empieza se alterna en cada partida nueva."],
+        ["¿Quién empieza?", "El rojo empieza en la primera partida. En el modo contra la computadora, el rojo eres tú; en el modo 2 jugadores, el primer jugador es el rojo. Después, el jugador que empieza se alterna en cada partida nueva."],
         ["¿Puedo jugar contra un amigo?", "Sí, de dos formas. Para jugar online, toca Jugar online bajo el tablero y envíale el enlace a tu amigo: la partida empieza en cuanto lo abre. Para compartir una pantalla, abre las opciones y cambia a 2 jugadores, y a jugar por turnos: primero el rojo y después el amarillo."],
         ["¿Es muy difícil la computadora?", "Hay tres dificultades. Fácil deja escapar bloqueos y juega suelto, Medio bloquea casi todas las amenazas y Difícil calcula varias jugadas por delante y tiende trampas. Empieza en Medio."],
         ["¿Qué pasa si se llena el tablero?", "Si los 42 huecos están llenos y nadie tiene cuatro en raya, la partida es un empate y el marcador suma un empate."],

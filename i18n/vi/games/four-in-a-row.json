@@ -17,7 +17,7 @@
       "h": "Cách chơi Cờ 4 Hàng",
       "p": [
         "Chạm vào mũi tên trên một cột – hoặc bất kỳ ô nào trong cột – và quân đỏ của bạn sẽ rơi xuống ô trống thấp nhất của cột đó. Máy đáp lại bằng một quân vàng, và hai bên thay phiên nhau cho đến khi có người xếp được bốn quân thẳng hàng: theo hàng ngang, hàng dọc hoặc đường chéo. Ai làm được trước sẽ thắng. Nếu cả 42 ô đều đầy mà không có hàng bốn nào, ván cờ hòa.",
-        "Bạn cũng có thể đấu với bạn bè: chạm Chơi trực tuyến và gửi đường link cho bạn, hoặc mở tùy chọn và chuyển sang 2 người chơi để dùng chung một màn hình. Quân đỏ luôn đi trước. Máy có ba mức độ khó – Dễ đi khá lỏng và hay quên chặn, Trung bình chặn được hầu hết các nước đe dọa, còn Khó tính trước nhiều nước, nên hãy chuẩn bị tinh thần dính bẫy."
+        "Bạn cũng có thể đấu với bạn bè: chạm Chơi trực tuyến và gửi đường link cho bạn, hoặc mở tùy chọn và chuyển sang 2 người chơi để dùng chung một màn hình. Quân đỏ đi trước ở ván đầu tiên, sau đó lượt đi trước được đổi luân phiên. Máy có ba mức độ khó – Dễ đi khá lỏng và hay quên chặn, Trung bình chặn được hầu hết các nước đe dọa, còn Khó tính trước nhiều nước, nên hãy chuẩn bị tinh thần dính bẫy."
       ]
     },
     { "controls": true, "h": "Cách điều khiển" },
@@ -50,7 +50,7 @@
         "Tạo hai đe dọa cùng lúc. Nếu bạn có hai cách khác nhau để xếp đủ bốn, đối thủ chỉ chặn được một.",
         "Để ý đường chéo. Hầu hết người chơi đều thấy đe dọa ngang và dọc; đường chéo quyết định thường là đường không ai để ý.",
         "Đừng bao giờ thả quân ngay bên dưới hàng ba của đối thủ trừ khi nước đó giúp bạn thắng – bạn đang dâng cho họ quân thứ tư.",
-        "Đếm số đầu mở. Hàng ba mở cả hai đầu gần như không thể chặn; hàng ba bị chặn một đầu chỉ là đe dọa mà bạn có thể tạm bỏ qua một nước.",
+        "Đếm số đầu mở. Hàng ba mở cả hai đầu gần như không thể chặn; hàng ba bị chặn một đầu vẫn có thể thắng ở đầu còn mở, nên hãy chặn ô đó ngay khi một quân có thể rơi vào đấy.",
         "Ở mức Khó, đừng đổi nước qua lại ở giữa bàn. Máy đọc bẫy trước nhiều nước, nên hãy nhắm tới hai đe dọa thay vì một."
       ]
     },
@@ -63,7 +63,7 @@
     {
       "faq": [
         ["Thả quân thế nào?", "Chạm vào mũi tên trên đầu một cột, hoặc chạm vào bất kỳ ô nào trong cột bạn muốn. Quân sẽ rơi xuống ô trống thấp nhất của cột đó. Phím 1 đến 7 thả quân vào cột 1 đến 7."],
-        ["Ai đi trước?", "Quân đỏ luôn đi trước. Ở chế độ Đấu với máy đó là bạn; ở chế độ 2 người chơi, người thứ nhất cầm quân đỏ. Người đi trước được đổi luân phiên sau mỗi ván."],
+        ["Ai đi trước?", "Quân đỏ đi trước ở ván đầu tiên. Ở chế độ Đấu với máy đó là bạn; ở chế độ 2 người chơi, người thứ nhất cầm quân đỏ. Sau đó, người đi trước được đổi luân phiên mỗi khi bắt đầu ván mới."],
         ["Có chơi với bạn bè được không?", "Được, theo hai cách. Để chơi trực tuyến, chạm Chơi trực tuyến dưới bàn cờ và gửi đường link cho bạn: ván cờ bắt đầu ngay khi họ mở link. Để dùng chung một màn hình, mở tùy chọn và chuyển sang 2 người chơi, rồi thay phiên nhau: Đỏ trước, rồi đến Vàng."],
         ["Máy chơi giỏi cỡ nào?", "Có ba mức độ khó. Dễ hay quên chặn và đi khá lỏng, Trung bình chặn được hầu hết các nước đe dọa, còn Khó tính trước nhiều nước và biết giăng bẫy. Hãy bắt đầu với Trung bình."],
         ["Bàn cờ đầy thì sao?", "Nếu cả 42 ô đều đầy mà không ai có bốn quân thẳng hàng, ván cờ hòa và bảng điểm ghi thêm một trận hòa."],

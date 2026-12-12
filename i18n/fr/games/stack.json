@@ -16,7 +16,7 @@
     {
       "h": "Comment jouer à Tour de blocs",
       "p": [
-        "Appuyez sur Commencer et un bloc se met à osciller de gauche à droite au-dessus de la tour. Touchez n'importe où, cliquez ou appuyez sur Espace pour le lâcher. Si une partie du bloc tombe sur la tour, il reste : ce qui dépasse du bord est tranché et tombe dans le vide, et la tour ne garde que la partie posée.",
+        "Appuyez sur Commencer à empiler et un bloc se met à osciller de gauche à droite au-dessus de la tour. Touchez n'importe où, cliquez ou appuyez sur Espace pour le lâcher. Si une partie du bloc tombe sur la tour, il reste : ce qui dépasse du bord est tranché et tombe dans le vide, et la tour ne garde que la partie posée.",
         "Chaque bloc empilé vaut un point, affiché en gros chiffres en haut de l'écran. Ratez complètement la tour et la partie est terminée : vous voyez combien de blocs vous avez empilés, le rang de bâtisseur obtenu et si vous avez battu votre meilleure tour, qui est enregistrée sur cet appareil."
       ]
     },
