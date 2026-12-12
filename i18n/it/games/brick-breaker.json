@@ -1,0 +1,85 @@
+{
+  "title": "Spaccamattoni",
+  "aka": ["gioco spaccamattoni", "rompi mattoni", "distruggi i mattoni", "gioco dei mattoncini", "gioco pallina e racchetta", "breakout", "arkanoid", "brick breaker", "brick breaker gratis"],
+  "seoTitle": "Spaccamattoni – Gioco di pallina e racchetta gratis",
+  "description": "Gioca gratis a Spaccamattoni: muovi la racchetta, fai rimbalzare la pallina e distruggi tutti i mattoni. Tre vite e pallina più veloce a ogni livello.",
+  "tagline": "Guida la racchetta. Spacca ogni mattone. Non far cadere la pallina.",
+  "time": "1 min",
+  "lede": "L'originale da sala giochi, direttamente nel browser. Un muro di mattoni colorati, una pallina che rimbalza e una racchetta in basso. Muovi la racchetta per tenere in gioco la pallina, distruggi tutti i mattoni per superare il livello e guarda la pallina correre sempre più veloce a ogni muro abbattuto. La fila in alto vale più punti perché è la più difficile da raggiungere, e i bordi della racchetta sono il tuo volante: mandano la pallina con angoli stretti a caccia degli angoli più lontani.",
+  "controls": [
+    ["Muovi il mouse o trascina il dito", "Guida la racchetta"],
+    ["Freccia sinistra / destra o A / D", "Guida la racchetta anche così"],
+    ["Tocca, fai clic o premi Space", "Lancia la pallina"],
+    ["Pulsante di pausa in alto", "Metti in pausa (il gioco si ferma da solo anche se cambi scheda)"],
+    ["Pulsante per giocare ancora", "Inizia una nuova partita"]
+  ],
+  "sections": [
+    {
+      "h": "Come si gioca a Spaccamattoni",
+      "p": [
+        "Premi il pulsante per iniziare e la pallina resta ferma sulla racchetta, in attesa. Tocca in qualsiasi punto, fai clic o premi Space per lanciarla. Vola verso il muro di mattoni, e ogni mattone che tocca va in frantumi e ti dà punti. Guida la racchetta con il mouse, con il dito o con le frecce per riprendere la pallina quando torna giù.",
+        "Se la pallina ti sfugge oltre la racchetta, perdi una delle tre vite. Distruggi tutti i mattoni e compare un muro nuovo per il livello successivo, con una pallina più veloce. Quando hai perso tutte e tre le vite, vedi il punteggio, quanti mattoni hai distrutto e il grado che ti sei guadagnato."
+      ]
+    },
+    { "h": "Comandi", "controls": true },
+    {
+      "h": "Punti, livelli e velocità",
+      "p": [
+        "Ogni fila di mattoni vale un numero diverso di punti: la fila in alto vale 50, poi 40, 30, 20, e la fila in basso 10. Un muro completo di 40 mattoni vale 1.200 punti, quindi un livello perfetto è un bel bottino, ma le file in alto cadono solo dopo che quelle sotto sono sparite, e la pallina deve fare più strada per raggiungerle.",
+        "La pallina parte a circa 265 pixel al secondo e accelera di 30 pixel al secondo a ogni livello superato, fino a circa 480 pixel al secondo. La racchetta non si rimpicciolisce mai, quindi la sfida è solo il ritmo: al quinto livello la pallina attraversa lo schermo in meno di due secondi."
+      ]
+    },
+    {
+      "h": "Gradi dello spaccamattoni",
+      "table": {
+        "head": ["Grado", "Punti"],
+        "rows": [
+          ["🥚 Primo rimbalzo", "Meno di 100"],
+          ["🧱 Spaccamattoni", "Da 100 a 299"],
+          ["🔥 Specialista della distruzione", "Da 300 a 599"],
+          ["🏆 Stella dei mattoni", "Da 600 a 999"],
+          ["💎 Maestro dei mattoni", "Da 1.000 a 1.499"],
+          ["👑 Campione dei mattoni", "1.500 o più"]
+        ]
+      }
+    },
+    {
+      "h": "Da un cabinato Atari al tuo browser",
+      "p": [
+        "Breakout è uscito per Atari nel 1976, come seguito di Pong. L'idea, un muro di mattoni al posto del secondo giocatore, venne a Nolan Bushnell e Steve Bristow, e il prototipo fu costruito, come racconta una storia famosa, da un giovane Steve Wozniak, con Steve Jobs al suo fianco, in quattro giorni di lavoro quasi ininterrotto.",
+        "Il gioco diventò uno dei cabinati simbolo della fine degli anni '70, e la sua idea non è mai sparita: ogni spaccamattoni venuto dopo, dai giochi inclusi nei primi computer di casa a quelli con la racchetta sui telefoni di oggi, è una versione di quello stesso muro. La versione qui è la stessa idea, gratis nel browser, con una racchetta luminosa e una pallina che lascia una scia di scintille."
+      ]
+    },
+    {
+      "h": "Consigli per spaccare più mattoni",
+      "ol": [
+        "Prendi la pallina con il bordo della racchetta, non con il centro. Un rimbalzo angolato raggiunge le file in alto e gli angoli lontani che un rimbalzo dritto non tocca mai.",
+        "Tieni la racchetta in movimento, non parcheggiata. Piccoli spostamenti in anticipo ti mettono sotto la pallina prima di una grande correzione all'ultimo momento.",
+        "Svuota apposta prima le file in basso: appena si apre un varco, la pallina ci passa attraverso e distrugge dall'alto le file più preziose.",
+        "Sul telefono, trascina con un dito e guarda la pallina, non la racchetta. La racchetta segue il dito, quindi gli occhi devono stare sulla pallina.",
+        "Lascia lavorare la pallina sulle file in alto. Una pallina che rimbalza tra il soffitto e la fila più alta elimina mattoni da sola: tu fatti solo trovare pronto quando torna giù."
+      ]
+    },
+    {
+      "h": "Altri giochi arcade",
+      "p": [
+        "Per un altro classico da \"ancora una partita\", sbatti le ali tra i tubi in [[flying-bird]]. Se preferisci costruire invece di distruggere, impila una torre arcobaleno in [[stack]]. Trovi tutti i giochi veloci da \"ancora una partita\" nei [[cat:arcade|giochi arcade]]."
+      ]
+    },
+    {
+      "h": "Domande",
+      "faq": [
+        ["Come si muove la racchetta?", "Muovi il mouse, trascina il dito sul gioco oppure usa freccia sinistra e freccia destra (o A e D). Sul telefono trascina il dito lungo la parte bassa dello schermo."],
+        ["Come si lancia la pallina?", "Tocca in qualsiasi punto del gioco, fai clic o premi Space quando la pallina è ferma sulla racchetta. Parte con un'angolazione casuale, quindi tieniti pronto a riprenderla."],
+        ["Come decido dove va la pallina?", "La pallina rimbalza sulla racchetta con un angolo che dipende da dove la colpisce: al centro va dritta in su, vicino a un bordo parte con un angolo stretto. Usa i bordi per raggiungere gli angoli più lontani del muro."],
+        ["Quanti punti vale ogni mattone?", "La fila in alto vale 50 punti, poi 40, 30, 20, e la fila in basso 10. I mattoni più in alto valgono di più perché sono più difficili da raggiungere."],
+        ["Cosa succede quando distruggo tutti i mattoni?", "Passi al livello successivo: compare un muro nuovo e la pallina va un po' più veloce. La velocità continua a salire a ogni livello."],
+        ["Quante vite ho?", "Tre. Ne perdi una ogni volta che la pallina ti sfugge oltre la racchetta. Perse tutte e tre, la partita è finita."],
+        ["Il mio record viene salvato?", "Sì. Il tuo punteggio migliore viene salvato in questo browser su questo dispositivo, ed è mostrato in cima allo schermo e nella schermata iniziale."],
+        ["Posso mettere in pausa?", "Sì. Usa il pulsante di pausa in alto; il gioco si ferma da solo anche se passi a un'altra scheda o a un'altra app, così la pallina non cade mai mentre non guardi."],
+        ["È il Breakout ufficiale?", "No. Spaccamattoni è un gioco nostro, creato per questo sito e ispirato a un genere classico. Non è affiliato né approvato da Atari. Breakout è un marchio del rispettivo proprietario."]
+      ]
+    }
+  ],
+  "nameNote": "«Spaccamattoni»: nome descrittivo italiano senza marchi, sul modello di «sparabolle»; in italiano il genere non ha un nome proprio diffuso e i portali usano le marche o l'inglese (frvr IT tag «brick breaker», CrazyGames IT «Atari Breakout», Poki IT «Breakoid»), forme che vanno in aka con «rompi mattoni»."
+}

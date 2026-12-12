@@ -1,0 +1,73 @@
+{
+  "title": "Wąż",
+  "aka": ["snake", "gra snake", "snake online", "gra w węża", "wąż gra", "wężyk gra", "snake nokia", "klasyczny snake", "wąż online za darmo"],
+  "seoTitle": "Wąż – klasyczna gra snake online za darmo",
+  "description": "Graj w Węża online za darmo: prawdziwy wąż na leśnej ściółce. Zjadaj jajka, rośnij i bij rekord przesuwając palcem albo strzałkami. Bez pobierania.",
+  "tagline": "Zjadaj jajka, rośnij i nie ugryź się w ogon.",
+  "time": "1–5 min",
+  "lede": "Klasyczny Wąż z prawdziwym wężem w jego naturalnym środowisku: na trawiastej leśnej ściółce otoczonej kamieniami. Przesuwaj palcem albo używaj strzałek, zjadaj jajka i patrz, jak każde z nich wędruje przez ciało węża. Twój rekord zapisuje się na twoim urządzeniu.",
+  "controls": [
+    ["Strzałki lub WASD", "Sterowanie wężem"],
+    ["Stuknij lub przesuń palcem", "Sterowanie na telefonie lub tablecie"],
+    ["Space lub P", "Pauza i wznowienie"],
+    ["Enter", "Nowa gra"]
+  ],
+  "sections": [
+    {
+      "h": "Jak grać w Węża",
+      "p": [
+        "Prowadź węża do jajka. Każde jajko jest warte jeden punkt i wydłuża węża o jeden segment, a po połknięciu widać, jak przesuwa się przez jego ciało.",
+        "Wąż nigdy się nie zatrzymuje i z każdym jajkiem robi się trochę szybszy. Gra kończy się, gdy wpełznie na kamienie przy krawędzi albo we własne ciało."
+      ]
+    },
+    { "h": "Sterowanie", "controls": true },
+    {
+      "h": "Klasyczny czy Bez ścian?",
+      "dl": [
+        ["Klasyczny", "Plansza jest otoczona kamieniami. Dotknij ich, a gra się kończy. Tak grało się w oryginale."],
+        ["Bez ścian", "Kamienie zastępuje wysoka trawa. Wyjdź z planszy z jednej strony, a wrócisz z drugiej, więc zatrzymać cię może tylko własny ogon. To dobry tryb do ćwiczenia długich partii."]
+      ],
+      "p": [
+        "Każdy tryb ma własny rekord, więc możesz spróbować obu, nie tracąc najlepszego wyniku."
+      ]
+    },
+    {
+      "h": "Złote jajko",
+      "p": [
+        "Co siódme jajko pojawia się złote jajko z pierścieniem dookoła. Pierścień znika w około pięć sekund. Zdążysz na czas – dostaniesz 5 punktów premii. Złote jajko nie wydłuża węża, więc warto zboczyć z drogi nawet wtedy, gdy na planszy robi się ciasno."
+      ]
+    },
+    {
+      "h": "Porady na wyższy wynik",
+      "ul": [
+        "Planuj skręty kilka pól naprzód. Przy najwyższej prędkości reagujesz z opóźnieniem, więc przygotuj każdy skręt wcześniej.",
+        "Gdy wąż się wydłuży, poruszaj się równymi pętlami wzdłuż krawędzi. Dzięki temu środek zostaje wolny na następne jajko.",
+        "Zanim skręcisz w wąską lukę, upewnij się, że jest z niej wyjście.",
+        "Możesz szybko nacisnąć dwa kierunki, na przykład w górę, a potem w prawo, żeby zawrócić ciasnym łukiem. Gra zapamięta oba.",
+        "Jeśli potrzebujesz przerwy, naciśnij Space. Gra zatrzymuje się też sama, gdy przełączysz kartę."
+      ]
+    },
+    {
+      "h": "Skąd się wziął Wąż",
+      "p": [
+        "Pomysł sięga gry na automaty Blockade z 1976 roku. Wąż stał się światowym hitem w 1997 roku, gdy Nokia umieściła swoją wersję w telefonach komórkowych, i od tamtej pory jest ulubioną grą na szybką chwilę."
+      ]
+    },
+    {
+      "h": "Więcej gier do wypróbowania",
+      "p": [
+        "Lubisz szybkie gry na refleks? Sprawdź, jak szybki naprawdę jesteś, w grze [[reaction-time-test]], albo spróbuj spokojniejszego wyzwania w grze [[block-puzzle]]. Więcej szybkich gier znajdziesz w działach [[cat:arcade|gry arkadowe]] i [[cat:classic|gry klasyczne]]."
+      ]
+    },
+    {
+      "h": "Pytania",
+      "faq": [
+        ["Czy mogę grać w Węża na telefonie?", "Tak. Stuknij planszę w kierunku, w którym chcesz skręcić, albo przesuń palcem w dowolnym miejscu planszy. Gra działa w każdej nowoczesnej przeglądarce mobilnej."],
+        ["Dlaczego jajka, a nie jabłka?", "Prawdziwe węże nie jedzą owoców, ale wiele z nich je jajka. Ta wersja dzieje się w naturalnym środowisku węża, więc używa pożywienia, na które wąż naprawdę by polował."],
+        ["Czy mój rekord się zapisuje?", "Najlepszy wynik zapisuje się w twojej przeglądarce na tym urządzeniu, osobno dla każdego trybu. Wyczyszczenie danych przeglądarki go kasuje."],
+        ["Czy muszę coś pobierać?", "Nie. Wąż działa w przeglądarce, bez instalowania i bez zakładania konta."]
+      ]
+    }
+  ],
+  "nameNote": "„Wąż”: Poki po polsku nazywa ten gatunek „Gry Wąż” (poki.com/pl/wąż, „Klasyczny wąż”), seeles.ai/pl „Wąż – Klasyczna Gra Zręcznościowa”; „snake” i „gra w węża” w aka i seoTitle."
+}

@@ -1,0 +1,80 @@
+{
+  "title": "Traverser la route",
+  "aka": ["crossy road", "jeu du poulet qui traverse la route", "poulet traverse la route", "jeu traverser la route", "jeu de la poule qui traverse", "jeu style frogger", "traverser la route en ligne", "jeu de poulet"],
+  "seoTitle": "Traverser la route – Jeu du poulet gratuit en ligne",
+  "description": "Jouez à Traverser la route : faites sauter un poulet à travers routes et rivières. Évitez les voitures, montez sur les rondins, ramassez les pièces.",
+  "tagline": "Un poulet. Une circulation sans fin. Jusqu'où irez-vous ?",
+  "time": "2 min",
+  "lede": "Un poulet, une route sans fin. Sautez en avant sur l'herbe, esquivez les voitures qui défilent sur la route, puis traversez la rivière sur un rondin – et recommencez, encore et encore, jusqu'à ce que la circulation finisse par gagner. Ça commence tranquillement, avec des voitures lentes et de grands espaces, et plus vous avancez, plus ça va vite et plus il y a de monde. Votre meilleure distance est enregistrée : il y a toujours une rangée de plus à battre.",
+  "controls": [
+    ["Flèches ou WASD", "Sauter vers le haut, le bas, la gauche ou la droite"],
+    ["Balayez ou touchez autour du poulet", "Sauter vers votre doigt"],
+    ["Bouton Pause en haut", "Mettre la traversée en pause (elle se met aussi en pause toute seule si vous changez d'onglet)"],
+    ["Bouton Rejouer", "Commencer une nouvelle traversée"]
+  ],
+  "sections": [
+    {
+      "h": "Comment jouer à Traverser la route",
+      "p": [
+        "Appuyez sur Jouer et faites avancer le poulet avec les flèches, WASD, un balayage ou un toucher autour du poulet. Chaque saut avance d'une case : sur l'herbe, sur la route ou sur un rondin dans la rivière. Votre score correspond à la rangée la plus lointaine atteinte, plus 5 points pour chaque pièce ramassée en chemin.",
+        "Les trois premières rangées sont de l'herbe sans danger : vous pouvez apprendre à sauter avant que quoi que ce soit ne bouge. Ensuite, le monde mélange herbe, routes et rivières, créé à neuf à chaque partie : deux traversées ne se ressemblent jamais."
+      ]
+    },
+    { "h": "Commandes", "controls": true },
+    {
+      "h": "Routes, rivières et dangers",
+      "p": [
+        "Sur une route, voitures et camions défilent dans un seul sens. Entrez dans une voie au mauvais moment et vous êtes écrasé : surveillez les espaces, sautez entre les véhicules et ne traînez jamais au milieu de la route. Plus vous avancez, plus la circulation accélère et plus les espaces rétrécissent.",
+        "Sur une rivière, le danger, c'est l'eau elle-même : sautez dedans sans rondin et vous coulez à pic. Les rondins dérivent le long de la rivière, et quand vous êtes dessus, ils vous emportent avec eux : traversez vite et ne vous laissez jamais emmener hors de l'écran. Un arbre sur une rangée d'herbe bloque votre saut : contournez-le.",
+        "Des pièces sont posées sur certaines rangées d'herbe. Sautez dessus pour les ramasser et gagner 5 points bonus – mais seulement si le détour ne vous jette pas sous les roues d'un camion."
+      ]
+    },
+    {
+      "h": "Score et pièces",
+      "table": {
+        "head": ["Ce que vous faites", "Points"],
+        "rows": [
+          ["Chaque rangée traversée", "1"],
+          ["Chaque pièce ramassée", "5"],
+          ["Votre meilleure distance", "Enregistrée sur cet appareil"]
+        ]
+      }
+    },
+    {
+      "h": "De Frogger au poulet",
+      "p": [
+        "Traverser la circulation en sautant est l'une des plus vieilles idées du jeu d'arcade : dans Frogger, sorti chez Konami en 1981, une grenouille traversait routes et rivières exactement de cette façon, et c'est devenu l'un des jeux d'arcade les plus copiés de l'histoire.",
+        "Crossy Road, sorti en 2014 par le studio australien Hipster Whale, a repris la même idée, remplacé la grenouille par un poulet, rendu la traversée infinie et ajouté des pièces à ramasser. Il a fait un carton sur téléphone, dépassé les 100 millions de téléchargements et transformé la vieille devinette « pourquoi le poulet a-t-il traversé la route ? » en un vrai jeu. Cette version garde la même règle : un saut à la fois, et la circulation ne s'arrête jamais."
+      ]
+    },
+    {
+      "h": "Astuces pour aller plus loin",
+      "ol": [
+        "Sautez par petites séries et faites une pause sur l'herbe pour observer la route devant vous. Foncer dans la circulation est le moyen le plus courant de finir écrasé.",
+        "Calculez votre saut pour atterrir juste derrière une voiture, dans l'espace qu'elle laisse, plutôt que de courir après l'espace devant elle.",
+        "Sur les rivières, sautez au milieu d'un rondin et traversez en deux ou trois sauts rapides : un rondin vous emporte sur le côté tant que vous êtes dessus.",
+        "Les pièces valent le détour au début, quand la circulation est lente. Plus tard, 5 points valent rarement un saut de côté risqué.",
+        "Sur téléphone, balayez plutôt que de toucher : un balayage fait toujours sauter dans la direction voulue, même si votre doigt n'est pas bien centré."
+      ]
+    },
+    {
+      "h": "Plus de jeux d'arcade",
+      "p": [
+        "Si vous préférez diriger plutôt que sauter, mangez des œufs et grandissez dans le classique [[snake]]. Pour une autre course sans fin avec des sauts, essayez le [[dino-runner]]. Tous les jeux rapides façon fête foraine vous attendent dans [[cat:arcade|jeux d'arcade]]."
+      ]
+    },
+    {
+      "h": "Questions",
+      "faq": [
+        ["Pourquoi suis-je mort dans la rivière ?", "L'eau est mortelle, sauf si vous êtes sur un rondin. Sautez sur un rondin, traversez en sauts rapides et ne vous laissez jamais emporter hors de l'écran : le rondin vous entraîne avec lui."],
+        ["Les voitures vont-elles plus vite ?", "Oui. La vitesse et la densité de la circulation augmentent à mesure que vous avancez, et les espaces entre les véhicules rétrécissent : la traversée devient de plus en plus difficile."],
+        ["À quoi servent les pièces ?", "Chaque pièce ajoute 5 points bonus à votre score. Les pièces n'apparaissent que sur les rangées d'herbe, et en ramasser une ne change jamais la circulation."],
+        ["Peut-on sauter en arrière ?", "Oui. Sautez vers le bas pour revenir sur une rangée déjà traversée : pratique quand la route devant vous est pleine de camions et qu'il vous faut un endroit sûr pour attendre."],
+        ["Mon meilleur score est-il enregistré ?", "Oui. Votre meilleur score est enregistré dans ce navigateur, sur cet appareil, et il s'affiche en haut de l'écran et sur la carte de départ."],
+        ["Peut-on mettre le jeu en pause ?", "Oui. Utilisez le bouton Pause en haut ; le jeu se met aussi en pause tout seul si vous passez à un autre onglet ou à une autre appli."],
+        ["Est-ce le Crossy Road officiel ?", "Non. Traverser la route est notre propre jeu, créé pour ce site et inspiré d'un genre classique. Il n'est ni affilié à Hipster Whale ni approuvé par Hipster Whale. Crossy Road est une marque de son propriétaire."]
+      ]
+    }
+  ],
+  "nameNote": "« Traverser la route » : description naturelle en français, qui reprend la devinette connue « pourquoi le poulet a-t-il traversé la route ? » ; Crossy Road est une marque et reste dans aka."
+}

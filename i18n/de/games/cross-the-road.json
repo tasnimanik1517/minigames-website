@@ -1,0 +1,80 @@
+{
+  "title": "Huhn über die Straße",
+  "aka": ["huhn über die straße spiel", "huhn straße überqueren", "hühnchen über die straße", "straße überqueren spiel", "crossy road", "crossy road online", "huhn spiel", "frogger ähnliches spiel", "warum ging das huhn über die straße"],
+  "seoTitle": "Huhn über die Straße – Hühnerspiel gratis online",
+  "description": "Spiel Huhn über die Straße gratis: Hüpf mit dem Huhn über volle Straßen und Flüsse, weich Autos aus, reite auf Baumstämmen und sammle Münzen.",
+  "tagline": "Ein Huhn. Endloser Verkehr. Wie weit hüpfst du?",
+  "time": "2 min",
+  "lede": "Ein Huhn, eine endlose Straße. Hüpf übers Gras, weich den vorbeirauschenden Autos aus und reite dann auf einem Baumstamm über den Fluss – und das immer wieder, bis der Verkehr am Ende doch gewinnt. Es fängt gemütlich an, mit langsamen Autos und großen Lücken, und je weiter du hüpfst, desto schneller und voller wird es. Deine beste Strecke wird gespeichert, es gibt also immer noch eine Reihe mehr zu schaffen.",
+  "controls": [
+    ["Pfeiltasten oder WASD", "Nach vorn, hinten, links oder rechts hüpfen"],
+    ["Wischen oder rund ums Huhn tippen", "In Richtung deines Fingers hüpfen"],
+    ["Pause-Taste oben", "Die Überquerung pausieren (pausiert auch von selbst, wenn du den Tab wechselst)"],
+    ["Taste Nochmal spielen", "Eine neue Überquerung starten"]
+  ],
+  "sections": [
+    {
+      "h": "So spielst du Huhn über die Straße",
+      "p": [
+        "Drück auf Spielen und lass das Huhn mit den Pfeiltasten, WASD, einem Wisch oder einem Tipp rund ums Huhn nach vorn hüpfen. Jeder Hüpfer geht ein Feld weit: übers Gras, über die Straße oder auf einen Baumstamm im Fluss. Deine Punktzahl ist die weiteste Reihe, die du erreichst, plus 5 Punkte für jede Münze, die du unterwegs einsammelst.",
+        "Die ersten drei Reihen sind sicheres Gras, du kannst das Hüpfen also üben, bevor sich irgendetwas bewegt. Danach besteht die Welt aus einer Mischung aus Gras, Straße und Fluss, die bei jedem Lauf neu entsteht, keine zwei Überquerungen sind also je gleich."
+      ]
+    },
+    { "controls": true, "h": "Steuerung" },
+    {
+      "h": "Straßen, Flüsse und was dich erwischt",
+      "p": [
+        "Auf einer Straße rauschen Autos und Lastwagen in eine Richtung vorbei. Betrittst du eine Spur im falschen Moment, wirst du plattgefahren – also achte auf die Lücken, hüpf zwischen den Fahrzeugen durch und bleib nie mitten auf der Straße stehen. Je weiter du kommst, desto schneller wird der Verkehr und desto kleiner werden die Lücken.",
+        "Auf einem Fluss ist das Wasser selbst die Gefahr: Springst du ohne Baumstamm hinein, gehst du sofort baden. Baumstämme treiben den Fluss entlang, und wer auf einem steht, wird mitgenommen, also hüpf schnell hinüber und lass dich nie von einem Stamm aus dem Bildschirm tragen. Ein Baum auf einer Grasreihe versperrt dir den Weg, also geh außen herum.",
+        "Auf manchen Grasreihen liegen Münzen. Hüpf drauf, um sie für 5 Bonuspunkte einzusammeln – aber nur, wenn dich der Umweg nicht vor einen Lastwagen bringt."
+      ]
+    },
+    {
+      "h": "Punkte und Münzen",
+      "table": {
+        "head": ["Was du machst", "Punkte"],
+        "rows": [
+          ["Jede überquerte Reihe", "1"],
+          ["Jede eingesammelte Münze", "5"],
+          ["Deine beste Strecke", "Auf diesem Gerät gespeichert"]
+        ]
+      }
+    },
+    {
+      "h": "Vom Frosch zum Huhn",
+      "p": [
+        "Durch den Verkehr zu hüpfen ist eine der ältesten Ideen der Arcade-Spiele: In Frogger, 1981 von Konami veröffentlicht, überquerte ein Frosch genau so Straßen und Flüsse, und es wurde eines der am häufigsten nachgeahmten Arcade-Spiele überhaupt.",
+        "Crossy Road, 2014 vom australischen Studio Hipster Whale veröffentlicht, nahm dieselbe Idee, tauschte den Frosch gegen ein Huhn, machte die Überquerung endlos und fügte Münzen zum Sammeln hinzu. Es wurde ein Hit auf dem Handy, knackte die Marke von 100 Millionen Downloads und machte aus dem Witz „Warum ging das Huhn über die Straße?“ ein Spiel, das man wirklich spielen kann. Diese Version behält dieselbe Regel: ein Hüpfer nach dem anderen, und der Verkehr hört nie auf."
+      ]
+    },
+    {
+      "h": "Tipps für weitere Überquerungen",
+      "ol": [
+        "Hüpf in kurzen Etappen und halt auf sicherem Gras an, um die Straße vor dir zu lesen. Wer in den Verkehr hineinstürmt, wird am häufigsten plattgefahren.",
+        "Pass den Hüpfer so ab, dass du direkt hinter einem Auto in der Lücke landest, die es hinterlässt, statt der Lücke vor ihm hinterherzujagen.",
+        "Auf Flüssen hüpf in der Mitte eines Baumstamms auf und überquere ihn mit zwei oder drei schnellen Hüpfern – ein Stamm trägt dich die ganze Zeit seitwärts, solange du auf ihm stehst.",
+        "Am Anfang, solange der Verkehr langsam ist, lohnt sich der Umweg zu den Münzen. Später sind die 5 Punkte einen riskanten Hüpfer zur Seite nur selten wert.",
+        "Auf dem Handy wisch lieber, statt zu tippen: Ein Wisch hüpft immer in die Richtung, die du meinst, auch wenn dein Finger nicht genau mittig landet."
+      ]
+    },
+    {
+      "h": "Mehr Arcade-Spiele",
+      "p": [
+        "Wenn du lieber lenkst als hüpfst, friss im klassischen [[snake]] Eier und werde immer länger. Für einen weiteren endlosen Lauf mit Sprüngen statt Hüpfern probier den [[dino-runner]]. Alle schnellen Spiele im Jahrmarkt-Stil findest du unter [[cat:arcade|Arcade-Spiele]]."
+      ]
+    },
+    {
+      "faq": [
+        ["Warum bin ich im Fluss untergegangen?", "Das Wasser ist tödlich, außer du stehst auf einem Baumstamm. Hüpf auf einen Stamm, überquere ihn mit schnellen Hüpfern und lass dich nie von einem Stamm aus dem Bildschirm tragen – er nimmt dich mit."],
+        ["Werden die Autos schneller?", "Ja. Tempo und Dichte des Verkehrs steigen, je weiter du hüpfst, und die Lücken zwischen den Fahrzeugen werden kleiner, die Überquerung wird also immer schwerer, je länger du überlebst."],
+        ["Was bringen die Münzen?", "Jede Münze bringt 5 Bonuspunkte für deine Punktzahl. Münzen gibt es nur auf Grasreihen, und das Einsammeln verändert nie den Verkehr."],
+        ["Kann ich auch rückwärts hüpfen?", "Ja. Hüpf zurück, um auf eine Reihe zu gehen, die du schon überquert hast – praktisch, wenn die Straße vor dir voller Lastwagen ist und du einen sicheren Platz zum Warten brauchst."],
+        ["Wird mein Rekord gespeichert?", "Ja. Dein Rekord wird in diesem Browser auf diesem Gerät gespeichert und oben auf dem Bildschirm sowie auf der Startkarte angezeigt."],
+        ["Kann ich das Spiel pausieren?", "Ja. Nutze die Pause-Taste oben. Das Spiel pausiert auch von selbst, wenn du zu einem anderen Tab oder einer anderen App wechselst."],
+        ["Ist das das offizielle Crossy Road?", "Nein. Huhn über die Straße ist unser eigenes Spiel, für diese Seite gemacht und von einem klassischen Genre inspiriert. Es steht in keiner Verbindung zu Hipster Whale und wird nicht von ihnen unterstützt. Crossy Road ist eine Marke des jeweiligen Inhabers."]
+      ],
+      "h": "Fragen"
+    }
+  ],
+  "nameNote": "„Huhn über die Straße“: beschreibender, markenfreier deutscher Name nach dem bekannten Witz „Warum ging das Huhn über die Straße?“; eine Websuche fand keinen festen deutschen Genrenamen (deutsche Portale wie poki.com/de führen das Original unter der Marke „Crossy Road“, die nur in aka steht)."
+}

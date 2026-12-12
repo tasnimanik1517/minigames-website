@@ -1,0 +1,80 @@
+{
+  "title": "Kurczak przez drogę",
+  "aka": ["crossy road", "crossy road online", "przejdź przez ulicę", "przejdź przez drogę", "kurczak przechodzi przez ulicę", "gra z kurczakiem", "kura przez drogę", "frogger", "przeprowadź kurczaka przez drogę"],
+  "seoTitle": "Kurczak przez drogę – darmowa gra online z kurczakiem",
+  "description": "Graj za darmo w Kurczaka przez drogę: przeprowadź kurczaka przez ruchliwe drogi i rzeki. Unikaj aut, skacz po kłodach, zbieraj monety.",
+  "tagline": "Jeden kurczak. Niekończący się ruch. Jak daleko doskaczesz?",
+  "time": "2 min",
+  "lede": "Jeden kurczak, jedna niekończąca się droga. Skacz naprzód po trawie, unikaj aut pędzących po jezdni, a potem przepłyń rzekę na kłodzie – i znowu, i znowu, aż ruch uliczny w końcu wygra. Zaczyna się łagodnie, od wolnych aut i szerokich przerw, ale im dalej doskaczesz, tym jest szybciej i tłoczniej. Twój najlepszy dystans się zapisuje, więc zawsze jest jeszcze jeden rząd do pobicia.",
+  "controls": [
+    ["Strzałki lub WASD", "Skok w górę, w dół, w lewo lub w prawo"],
+    ["Przesuń palcem lub stuknij obok kurczaka", "Skok w stronę palca"],
+    ["Przycisk pauzy u góry", "Pauza (gra zatrzymuje się też sama, gdy przełączysz kartę)"],
+    ["Przycisk Zagraj jeszcze raz", "Zacznij nową przeprawę"]
+  ],
+  "sections": [
+    {
+      "h": "Jak grać w Kurczaka przez drogę",
+      "p": [
+        "Naciśnij Graj i skacz kurczakiem naprzód strzałkami, klawiszami WASD, przesunięciem palca albo stuknięciem obok kurczaka. Każdy skok to jedno pole: po trawie, przez jezdnię albo na kłodę w rzece. Twój wynik to najdalszy rząd, do którego dotrzesz, plus 5 punktów za każdą monetę zebraną po drodze.",
+        "Pierwsze trzy rzędy to bezpieczna trawa, więc możesz nauczyć się skakać, zanim cokolwiek ruszy. Dalej świat to mieszanka trawy, jezdni i rzek, tworzona od nowa przy każdej grze, więc żadne dwie przeprawy nie są takie same."
+      ]
+    },
+    { "h": "Sterowanie", "controls": true },
+    {
+      "h": "Jezdnie, rzeki i co cię zabija",
+      "p": [
+        "Na jezdni auta i ciężarówki pędzą w jednym kierunku. Wejdź na pas w złym momencie, a zostaniesz rozjechany – więc obserwuj przerwy, skacz między pojazdami i nigdy nie stój na środku drogi. Im dalej dotrzesz, tym ruch jest szybszy, a przerwy mniejsze.",
+        "Na rzece niebezpieczna jest sama woda: wskocz do niej bez kłody, a od razu pójdziesz na dno. Kłody płyną z nurtem, a stojąc na jednej, płyniesz razem z nią, więc przeskakuj szybko i nigdy nie daj się wynieść kłodzie poza krawędź ekranu. Drzewo w rzędzie z trawą blokuje skok, więc je obejdź.",
+        "Na niektórych rzędach z trawą leżą monety. Wskocz na monetę, żeby ją zebrać i dostać 5 punktów premii – ale tylko wtedy, gdy ten objazd nie postawi cię przed ciężarówką."
+      ]
+    },
+    {
+      "h": "Wynik i monety",
+      "table": {
+        "head": ["Co robisz", "Punkty"],
+        "rows": [
+          ["Każdy pokonany rząd", "1"],
+          ["Każda zebrana moneta", "5"],
+          ["Twój najlepszy dystans", "Zapisany na tym urządzeniu"]
+        ]
+      }
+    },
+    {
+      "h": "Od żaby do kurczaka",
+      "p": [
+        "Skakanie przez ruchliwą drogę to jeden z najstarszych pomysłów w grach arkadowych: we Froggerze, wydanym przez Konami w 1981 roku, żaba przechodziła przez drogi i rzeki dokładnie w ten sposób, a gra stała się jedną z najczęściej kopiowanych gier na automatach w historii.",
+        "Crossy Road, wydane w 2014 roku przez australijskie studio Hipster Whale, wzięło ten sam pomysł, zamieniło żabę na kurczaka, sprawiło, że przeprawa nie ma końca, i dodało monety do zbierania. Gra stała się hitem na telefonach, przekroczyła 100 milionów pobrań i zamieniła stary żart „po co kurczak przeszedł przez drogę?” w grę, w którą naprawdę można zagrać. Ta wersja trzyma się tej samej zasady: jeden skok naraz, a ruch nigdy się nie zatrzymuje."
+      ]
+    },
+    {
+      "h": "Porady, jak dojść dalej",
+      "ol": [
+        "Skacz krótkimi seriami i zatrzymuj się na bezpiecznej trawie, żeby przyjrzeć się drodze przed sobą. Wbieganie w ruch to najczęstszy sposób, żeby zostać rozjechanym.",
+        "Zgraj skok tak, żeby wylądować tuż za autem, w przerwie, którą zostawia, zamiast gonić lukę przed nim.",
+        "Na rzece wskakuj na kłodę blisko jej środka i przeprawiaj się dwoma lub trzema szybkimi skokami – kłoda cały czas niesie cię w bok, póki na niej stoisz.",
+        "Na początku, gdy ruch jest wolny, monety są warte objazdu. Później te 5 punktów rzadko jest warte ryzykownego skoku w bok.",
+        "Na telefonie przesuwaj palcem zamiast stukać: przesunięcie zawsze daje skok w zamierzonym kierunku, nawet jeśli palec trafi trochę obok środka."
+      ]
+    },
+    {
+      "h": "Więcej gier arkadowych",
+      "p": [
+        "Jeśli wolisz sterować niż skakać, zjadaj jajka i rośnij w klasycznej grze [[snake]]. Jeśli chcesz innego niekończącego się biegu ze skokami zamiast kroków, spróbuj gry [[dino-runner]]. Wszystkie szybkie gry jak z wesołego miasteczka znajdziesz w dziale [[cat:arcade|gry arkadowe]]."
+      ]
+    },
+    {
+      "h": "Pytania",
+      "faq": [
+        ["Dlaczego zginąłem na rzece?", "Woda zabija, chyba że stoisz na kłodzie. Wskocz na kłodę, przeprawiaj się szybkimi skokami i nigdy nie daj się wynieść kłodzie poza krawędź ekranu – ona niesie cię ze sobą."],
+        ["Czy auta przyspieszają?", "Tak. Im dalej doskaczesz, tym szybszy i gęstszy jest ruch, a przerwy między pojazdami się kurczą, więc przeprawa robi się coraz trudniejsza, im dłużej przeżyjesz."],
+        ["Do czego służą monety?", "Każda moneta to 5 punktów premii doliczanych do wyniku. Monety pojawiają się tylko na rzędach z trawą, a zebranie monety nigdy nie zmienia ruchu na drodze."],
+        ["Czy mogę skakać do tyłu?", "Tak. Skocz w dół, żeby cofnąć się na rząd, który już pokonałeś – przydaje się, gdy droga przed tobą jest pełna ciężarówek i musisz poczekać w bezpiecznym miejscu."],
+        ["Czy mój rekord się zapisuje?", "Tak. Najlepszy wynik zapisuje się w tej przeglądarce na tym urządzeniu i jest widoczny u góry ekranu oraz na karcie startowej."],
+        ["Czy mogę zatrzymać grę?", "Tak. Użyj przycisku pauzy u góry, a gra zatrzyma się też sama, gdy przełączysz się na inną kartę lub aplikację."],
+        ["Czy to oficjalne Crossy Road?", "Nie. Kurczak przez drogę to nasza własna gra, stworzona dla tej strony i zainspirowana klasycznym gatunkiem. Nie jest powiązana ze studiem Hipster Whale ani przez nie popierana. Crossy Road jest znakiem towarowym swojego właściciela."]
+      ]
+    }
+  ],
+  "nameNote": "„Kurczak przez drogę”: polski tytuł takiej gry na FRVR (frvr.com/pl/play/crossychickenrun – „Kurczak Przez Drogę”, „Przeprowadź kurczaka przez drogę”); „przejdź przez ulicę” i „crossy road” w aka."
+}

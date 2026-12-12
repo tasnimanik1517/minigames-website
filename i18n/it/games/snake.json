@@ -1,0 +1,76 @@
+{
+  "title": "Snake",
+  "aka": ["gioco del serpente", "gioco del serpentello", "snake online", "snake gratis", "snake nokia", "serpente nokia", "giochi di snake", "snake classico"],
+  "seoTitle": "Snake – Gioca gratis online al classico gioco del serpente",
+  "description": "Gioca gratis a Snake online: un serpente realistico nel sottobosco. Mangia le uova, allungati e batti il record con swipe o frecce. Senza download.",
+  "tagline": "Mangia le uova, allungati, non morderti la coda.",
+  "time": "1–5 min",
+  "lede": "Il classico gioco del serpente, con un serpente realistico nel suo habitat naturale: un prato nel sottobosco circondato da sassi. Usa gli swipe o le frecce, mangia le uova e guarda ognuna scendere lungo il corpo del serpente. Il tuo record viene salvato sul tuo dispositivo.",
+  "controls": [
+    ["Frecce o WASD", "Guida il serpente"],
+    ["Tocca o scorri", "Guida da telefono o tablet"],
+    ["Space o P", "Metti in pausa e riprendi"],
+    ["Enter", "Inizia una nuova partita"]
+  ],
+  "sections": [
+    {
+      "h": "Come si gioca a Snake",
+      "p": [
+        "Guida il serpente verso l'uovo. Ogni uovo vale un punto e allunga il serpente di un segmento, e dopo che l'ha ingoiato lo vedi scivolare lungo il corpo.",
+        "Il serpente non si ferma mai, e a ogni uovo diventa un po' più veloce. La partita finisce quando sbatte contro i sassi intorno al bordo o contro il proprio corpo."
+      ]
+    },
+    {
+      "h": "Comandi",
+      "controls": true
+    },
+    {
+      "h": "Classico o Senza muri?",
+      "dl": [
+        ["Classico", "Il campo è circondato da sassi. Se li tocchi la partita è finita. È il modo di giocare originale."],
+        ["Senza muri", "Al posto dei sassi c'è l'erba alta. Se esci da un lato del campo rientri da quello opposto, quindi solo la tua coda può fermarti. È una buona modalità per allenarsi a fare partite lunghe."]
+      ],
+      "p": [
+        "Ogni modalità ha il suo record, così puoi provarle entrambe senza perdere un primato."
+      ]
+    },
+    {
+      "h": "L'uovo d'oro",
+      "p": [
+        "Ogni sette uova arriva un uovo d'oro con un anello intorno. L'anello si svuota in circa cinque secondi. Raggiungilo in tempo per 5 punti bonus. L'uovo d'oro non allunga il serpente, quindi vale la deviazione anche quando il campo è affollato."
+      ]
+    },
+    {
+      "h": "Consigli per fare più punti",
+      "ul": [
+        "Pianifica le curve qualche casella prima. Alla velocità massima reagisci in ritardo, quindi prepara ogni curva in anticipo.",
+        "Quando il serpente diventa lungo, muoviti in giri ordinati lungo i bordi. Così il centro resta libero per il prossimo uovo.",
+        "Prima di infilarti in un passaggio stretto, assicurati che ci sia una via d'uscita.",
+        "Puoi premere due direzioni in rapida successione, per esempio su e poi destra, per fare un'inversione a U stretta. Il gioco le ricorda entrambe.",
+        "Se ti serve una pausa, premi Space. Il gioco si ferma da solo anche quando cambi scheda."
+      ]
+    },
+    {
+      "h": "Da dove viene Snake",
+      "p": [
+        "L'idea risale al gioco arcade Blockade del 1976. Snake è diventato un successo mondiale nel 1997, quando Nokia ne ha messo una versione sui suoi cellulari, e da allora è uno dei giochi veloci più amati."
+      ]
+    },
+    {
+      "h": "Altri giochi da provare",
+      "p": [
+        "Ti piacciono i giochi di riflessi? Scopri quanto sei davvero veloce nel [[reaction-time-test]], oppure prova una sfida più tranquilla con [[block-puzzle]]. Trovi altri giochi veloci in [[cat:arcade|giochi arcade]] e [[cat:classic|giochi classici]]."
+      ]
+    },
+    {
+      "h": "Domande",
+      "faq": [
+        ["Posso giocare a Snake sul telefono?", "Sì. Tocca il campo nella direzione in cui vuoi andare, oppure scorri in un punto qualsiasi del campo per girare. Funziona in qualsiasi browser moderno per cellulare."],
+        ["Perché uova e non mele?", "I serpenti veri non mangiano frutta, ma molti di loro mangiano uova. Questa versione è ambientata nell'habitat naturale del serpente, quindi usa il cibo che un serpente cercherebbe davvero."],
+        ["Il mio record viene salvato?", "Il tuo record viene salvato nel browser su questo dispositivo, separatamente per ogni modalità. Se cancelli i dati del browser si azzera."],
+        ["Devo scaricare qualcosa?", "No. Snake funziona nel browser, senza niente da installare e senza account da creare."]
+      ]
+    }
+  ],
+  "nameNote": "«Snake», il nome con cui in Italia tutti conoscono il gioco del serpente dei cellulari Nokia (everyeye.it, categoria «Giochi di Snake» di CrazyGames IT); «gioco del serpente» va negli aka."
+}

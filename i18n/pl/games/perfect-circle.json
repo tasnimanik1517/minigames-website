@@ -1,0 +1,88 @@
+{
+  "title": "Idealne koło",
+  "aka": ["narysuj idealne koło", "idealne koło gra", "perfect circle", "narysuj koło", "rysowanie koła test", "idealny okrąg", "jak okrągłe jest twoje koło", "koło z ręki wyzwanie"],
+  "seoTitle": "Idealne koło – czy narysujesz idealne koło online?",
+  "description": "Narysuj jednym ruchem koło wokół planety i sprawdź, jak jest okrągłe, z dokładnością do 0,1%. Zdobywaj odznaki od Ziemniaka po O Giotta.",
+  "tagline": "Narysuj orbitę. Jak okrągła ci wyjdzie?",
+  "time": "1 min",
+  "lede": "Czy potrafisz narysować z ręki idealne koło? To jeden z najstarszych sprawdzianów pewnej ręki, a tutaj rysujesz je jako orbitę: jedną płynną pętlę wokół małej niebieskiej planety, za jednym zamachem. Gra mierzy, jak okrągłe jest twoje koło, z dokładnością do jednej dziesiątej procenta, pokazuje idealne koło, do którego celowałeś, i wysyła po twojej orbicie mały księżyc.",
+  "controls": [
+    ["Naciśnij i prowadź wokół planety", "Rysuj koło myszą albo jednym palcem"],
+    ["Okrąż planetę do końca", "Gra ocenia koło, gdy wrócisz do punktu startu"],
+    ["Podnieś palec lub puść przycisk myszy", "Zakończ wcześniej (odejmuje to kilka punktów)"],
+    ["Rysuj od nowa", "Nowa próba w dowolnej chwili"]
+  ],
+  "sections": [
+    {
+      "h": "Jak grać w Idealne koło",
+      "p": [
+        "Naciśnij w dowolnym miejscu nieba i narysuj pętlę wokół planety, nie odrywając palca ani nie puszczając przycisku myszy. Linia świeci na zielono tam, gdzie trzyma się gładkiego koła, a robi się żółta, pomarańczowa i w końcu czerwona tam, gdzie od niego odjeżdża. Duża liczba u góry pokazuje, jak okrągłe jest twoje koło do tej pory.",
+        "Gdy tylko okrążysz planetę do końca, gra ocenia twoje koło, rysuje idealne koło przerywaną linią i puszcza po twojej orbicie księżyc. Zasady są tylko trzy: rysuj wokół planety, a nie przez nią; koło ma być ponad dwa razy szersze niż planeta; i okrąż przynajmniej większą część drogi. Jeśli zatrzymasz się trochę przed końcem, każdy brakujący stopień kosztuje 0,15 punktu."
+      ]
+    },
+    { "h": "Sterowanie", "controls": true },
+    {
+      "h": "Jak liczony jest wynik",
+      "p": [
+        "Gra mierzy odległość od środka planety do punktów rozmieszczonych równo wzdłuż twojej linii. Średnia tych odległości to promień twojego koła, a wynik zależy od tego, jak bardzo linia od niego odbiega. Dzięki równym odstępom powolne, staranne fragmenty linii nie liczą się bardziej niż te szybkie.",
+        "Koło, które idealnie trzyma się swojego promienia, dostaje 100%. Każdy 1% średniego odchylenia odejmuje 4,5 punktu, więc koło, którego promień waha się średnio o 2%, dostaje około 91%. Za zatrzymanie się przed końcem płacisz 0,15 punktu za każdy pominięty stopień."
+      ]
+    },
+    {
+      "h": "Odznaki za orbitę",
+      "table": {
+        "head": ["Odznaka", "Wynik"],
+        "rows": [
+          ["🥔 Ziemniak", "Poniżej 50%"],
+          ["🥚 Jajko", "50% do 69,9%"],
+          ["🍪 Ciastko", "70% do 79,9%"],
+          ["🍊 Pomarańcza", "80% do 87,9%"],
+          ["🌕 Pełnia", "88% do 93,9%"],
+          ["🔮 Kryształowa kula", "94% do 96,9%"],
+          ["⭕ O Giotta", "97% lub więcej"]
+        ]
+      }
+    },
+    {
+      "h": "Historia O Giotta",
+      "p": [
+        "Najwyższa odznaka nosi nazwę od opowieści, którą Giorgio Vasari zapisał w swoich Żywotach najsławniejszych malarzy, rzeźbiarzy i architektów, wydanych w 1550 roku. Według niej papież Benedykt XI wysłał dworzanina, by zebrał od malarzy próbki rysunków, bo chciał wybrać, kto ozdobi Bazylikę św. Piotra w Rzymie. Gdy dworzanin dotarł do Giotta we Florencji, malarz wziął kartkę i pióro umoczone w czerwieni, przycisnął ramię do boku, zamieniając je w cyrkiel, i narysował jedno koło.",
+        "Dworzanin myślał, że malarz z niego kpi, ale papież i jego doradcy zrozumieli: tak okrągłe koło, narysowane z ręki jednym pociągnięciem, świadczyło o większym kunszcie niż jakikolwiek obraz. Z tej historii wzięło się toskańskie powiedzenie „okrąglejszy niż O Giotta”, które według Vasariego było żartem, bo słowo tondo znaczyło zarówno idealnie okrągły, jak i tępy."
+      ]
+    },
+    {
+      "h": "Porady na okrąglejsze koło",
+      "ol": [
+        "Prowadź ruch z łokcia albo z barku, a nie z nadgarstka – tak jak Giotto, który przycisnął ramię do boku.",
+        "Rysuj w równym, umiarkowanym tempie. Bardzo powolny ruch sprawia, że linia drży, a pośpiech spłaszcza ją w owal.",
+        "Patrz na planetę w środku, a nie na czubek palca, i myśl o tym, by przez cały czas trzymać się od niej w tej samej odległości.",
+        "Rysuj większe koło. W małych kołach każde drobne drgnięcie zamienia się w duży procent.",
+        "Na telefonie oprzyj bok dłoni o krawędź ekranu albo o stół, żeby ją ustabilizować.",
+        "Weź oddech i narysuj koło jednym płynnym ruchem. Wahanie na starcie widać potem jako garb."
+      ]
+    },
+    {
+      "h": "Dlaczego tak trudno narysować koło",
+      "p": [
+        "Twoja ręka działa jak zestaw zawiasów. Żeby czubek palca zatoczył koło, bark, łokieć i nadgarstek muszą przyspieszać i zwalniać dokładnie we właściwych momentach, a każda niezgodność zamienia koło w jajko albo owal. Większość ludzi rysuje też w niektórych kierunkach trochę szybciej niż w innych, przez co jedna strona koła się wyciąga.",
+        "Koło jest wyjątkowe także w matematyce: ze wszystkich kształtów, które można narysować linią o danej długości, to koło obejmuje największe pole. Bańki mydlane pokazują ten sam pomysł w trzech wymiarach: okrągła bańka mieści najwięcej powietrza przy najmniejszej ilości mydlanej błonki, dlatego bańki unoszą się jako kule."
+      ]
+    },
+    {
+      "h": "Więcej testów umiejętności",
+      "p": [
+        "Pewna ręka to jedna umiejętność, szybkość to druga. Sprawdź, jak szybko reagujesz, w grze [[reaction-time-test]], albo ile słów na minutę piszesz, w grze [[typing-speed-test]]. Jeśli wolisz coś spokojniejszego, łącz ze sobą różne rzeczy w grze [[endless-craft]]. Wszystkie testy znajdziesz w dziale [[cat:skill|gry zręcznościowe]]."
+      ]
+    },
+    {
+      "h": "Pytania",
+      "faq": [
+        ["Gdzie mam zacząć?", "Gdziekolwiek chcesz, w dowolnej odległości od planety. Możesz rysować zgodnie z ruchem wskazówek zegara albo przeciwnie."],
+        ["Dlaczego moje koło nie dostało wyniku?", "Musi okrążać planetę bez jej dotykania, być ponad dwa razy szersze niż planeta i obejmować przynajmniej większą część pełnego okrążenia. Komunikat u góry podpowie, której zasady nie spełniłeś."],
+        ["Łatwiej myszą czy palcem?", "Oba sposoby działają. Mysz jest zwykle pewniejsza, palec wydaje się bardziej naturalny. Twój rekord zapisuje się w obu przypadkach."],
+        ["Czy mój rekord się zapisuje?", "Tak. Najlepszy wynik i liczba prób zapisują się w tej przeglądarce na tym urządzeniu."]
+      ]
+    }
+  ],
+  "nameNote": "„Idealne koło”: tak Polacy opisują to wyzwanie („narysuj idealne koło”; playgama.com/pl przy grze rysunkowej używa słowa „koło”, nie „okrąg”); „perfect circle” i „idealny okrąg” w aka."
+}

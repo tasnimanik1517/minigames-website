@@ -1,0 +1,80 @@
+{
+  "title": "Chim Vỗ Cánh",
+  "aka": ["flappy bird", "chơi flappy bird", "flappy bird online", "game con chim", "game chim bay qua ống", "chim vỗ cánh", "game chim vượt ống nước", "game flappy bird miễn phí", "chim bay"],
+  "seoTitle": "Chim Vỗ Cánh – Game Chim Bay Một Chạm Online Miễn Phí",
+  "description": "Chơi Chim Vỗ Cánh miễn phí: chạm để chú chim vàng vỗ cánh bay qua các ống xanh. Mỗi ống vượt qua là một điểm. Bạn bay được bao xa?",
+  "tagline": "Chạm để vỗ cánh. Lách qua ống. Bạn bay được bao xa?",
+  "time": "1 phút",
+  "lede": "Game một chạm kinh điển, ngay trên trình duyệt. Một chú chim nhỏ màu vàng, một hàng ống xanh và đúng một nút bấm: chạm để vỗ cánh. Mỗi ống bạn lách qua là một điểm, chạm thừa một lần là đâm, và càng bay xa thì ống càng lao tới nhanh hơn. Mười giây là học xong, nhưng để thành thạo thì lâu hơn nhiều. Chuyến bay tốt nhất của bạn được lưu lại, nên lúc nào cũng còn một ống nữa để vượt.",
+  "controls": [
+    ["Chạm, nhấp chuột hoặc nhấn Space", "Cho chim vỗ cánh"],
+    ["Phím mũi tên lên hoặc W", "Cũng để vỗ cánh"],
+    ["Nút Tạm dừng ở phía trên", "Tạm dừng chuyến bay (game cũng tự dừng khi bạn chuyển tab)"],
+    ["Nút Bay lại", "Bắt đầu chuyến bay mới"]
+  ],
+  "sections": [
+    {
+      "h": "Cách chơi Chim Vỗ Cánh",
+      "p": [
+        "Nhấn Bắt đầu bay và chú chim đã ở trên không. Chạm vào bất cứ đâu, nhấp chuột hoặc nhấn Space để chim vỗ cánh và bay lên một chút; giữa các lần vỗ cánh, trọng lực kéo nó xuống. Hãy lái chú chim qua khe hở của từng ống xanh. Mỗi ống vượt qua được một điểm, hiện bằng số lớn ở đầu màn hình.",
+        "Chạm vào ống hoặc mặt đất là chuyến bay kết thúc. Bạn sẽ thấy mình đã vượt bao nhiêu ống, được huy chương nào và có phá được kỷ lục bay của mình hay không – kỷ lục này được lưu trên thiết bị."
+      ]
+    },
+    { "controls": true, "h": "Cách điều khiển" },
+    {
+      "h": "Ống lao tới nhanh dần thế nào",
+      "p": [
+        "Lúc đầu các ống trôi về phía chú chim với tốc độ khoảng 132 pixel mỗi giây, khe hở để bay qua rộng 205 pixel, và cứ 265 pixel lại có một ống mới. Mỗi ống bạn vượt qua làm các ống sau nhanh hơn một chút, tới khoảng 200 pixel mỗi giây, nên một chuyến bay thấy còn nhẹ nhàng ở ống thứ năm sẽ thành nhòe mắt khi tới ống thứ ba mươi.",
+        "Khe hở giữa các ống không bao giờ hẹp lại: thử thách nằm ở tốc độ, chứ không phải ở chỗ lách chật hơn. Chim rơi với tốc độ tới 700 pixel mỗi giây, nên về cuối chuyến bay, chỉ lỡ một lần chạm là nó đã rơi sâu hơn bạn nghĩ."
+      ]
+    },
+    {
+      "h": "Huy chương bay",
+      "table": {
+        "head": ["Huy chương", "Số ống vượt qua"],
+        "rows": [
+          ["🥚 Quả Trứng", "Dưới 10"],
+          ["🥉 Chim Đồng", "10 đến 19"],
+          ["🥈 Chim Bạc", "20 đến 29"],
+          ["🥇 Chim Vàng", "30 đến 39"],
+          ["💎 Chim Bạch Kim", "40 trở lên"]
+        ]
+      }
+    },
+    {
+      "h": "Chú chim làm chao đảo cả Internet",
+      "p": [
+        "Flappy Bird do Nguyễn Hà Đông, một lập trình viên người Việt làm việc dưới tên .GEARS, tạo ra. Anh phát hành game vào tháng 5 năm 2013, và suốt mấy tháng gần như chẳng ai để ý. Rồi đầu năm 2014, game vọt lên đầu bảng xếp hạng miễn phí: theo các bài báo, game được tải hơn 50 triệu lần, và lúc đỉnh cao được cho là kiếm khoảng 50.000 đô la mỗi ngày từ quảng cáo.",
+        "Tháng 2 năm 2014, đúng lúc nổi tiếng nhất, Nguyễn Hà Đông gỡ game xuống và nói rằng thành công đó đã quá sức chịu đựng. Việc gỡ bỏ chỉ khiến game nổi tiếng hơn: những chiếc điện thoại còn cài game được rao bán trên mạng, và một làn sóng game nhái tràn ngập các kho ứng dụng. Phiên bản ở đây là cùng ý tưởng đó, miễn phí trên trình duyệt: một lần chạm, một chú chim và những chiếc ống không tha thứ cho ai."
+      ]
+    },
+    {
+      "h": "Mẹo để bay xa hơn",
+      "ol": [
+        "Vỗ cánh theo nhịp đều thay vì chạm loạn xạ. Những lần chạm ngắn, đều tay giữ chú chim ở gần giữa khe hở.",
+        "Nhắm vào giữa mỗi khe hở, đừng nhắm sát mép trên. Chim rơi rất nhanh giữa các lần chạm, nên bay quá cao sẽ không còn chỗ để rơi.",
+        "Nhìn vào ống kế tiếp, đừng nhìn chú chim. Ngón tay bạn đã quen nhịp rồi; mắt bạn nên đi trước một ống.",
+        "Đừng vỗ cánh hai lần liền trừ khi chim đang rơi. Vỗ hai lần thường đưa nó đâm vào ống phía trên nhiều hơn là cứu được nó.",
+        "Trên điện thoại, cầm máy bằng cả hai tay và chạm bằng ngón cái. Cầm một tay thì màn hình dễ rung đúng vào lúc tệ nhất."
+      ]
+    },
+    {
+      "h": "Thêm game arcade",
+      "p": [
+        "Muốn thử thêm phản xạ nhanh, hãy xem bạn chạm nhanh tới đâu khi có tín hiệu trong [[reaction-time-test]]. Nếu thích điều khiển hơn là vỗ cánh, hãy ăn trứng và dài ra trong game [[snake]] kinh điển. Mọi game nhanh kiểu hội chợ đều có trong [[cat:arcade|game arcade]]."
+      ]
+    },
+    {
+      "faq": [
+        ["Làm sao để chim bay?", "Chạm vào bất cứ đâu trong game, nhấp chuột, hoặc nhấn Space, phím mũi tên lên hay W. Mỗi lần chạm, chim vỗ cánh một lần và bay lên một chút; giữa các lần chạm, trọng lực kéo nó xuống."],
+        ["Ống nhanh tới mức nào?", "Ống bắt đầu ở khoảng 132 pixel mỗi giây và nhanh thêm 2 pixel mỗi giây cho mỗi ống bạn vượt qua, tới khoảng 200 pixel mỗi giây. Khe hở luôn giữ nguyên kích thước."],
+        ["Bao nhiêu điểm thì được huy chương?", "10 ống được huy chương Đồng, 20 ống được Bạc, 30 ống được Vàng, và 40 ống trở lên được Bạch Kim. Dưới 10 ống được huy chương Quả Trứng."],
+        ["Điểm cao nhất có được lưu không?", "Có. Chuyến bay tốt nhất được lưu trong trình duyệt này trên thiết bị này, và hiện ở đầu màn hình cũng như trên thẻ bắt đầu."],
+        ["Có tạm dừng được không?", "Được. Dùng nút Tạm dừng ở phía trên, và game cũng tự dừng khi bạn chuyển sang tab hoặc ứng dụng khác, nên chim không bao giờ đâm lúc bạn không nhìn."],
+        ["Đây có phải Flappy Bird chính thức không?", "Không. Chim Vỗ Cánh là game riêng của chúng tôi, làm cho trang này và lấy cảm hứng từ một thể loại kinh điển. Game không liên kết với và không được bảo trợ bởi chủ sở hữu Flappy Bird. Flappy Bird là nhãn hiệu của chủ sở hữu tương ứng."]
+      ],
+      "h": "Câu hỏi thường gặp"
+    }
+  ],
+  "nameNote": "Chim Vỗ Cánh: tên mô tả, không dùng nhãn hiệu, cho game chim bay một chạm; người chơi Việt Nam thường tìm theo nhãn hiệu \"Flappy Bird\" (chỉ để trong aka) hoặc \"game con chim\"."
+}

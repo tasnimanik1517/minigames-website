@@ -1,0 +1,70 @@
+{
+  "title": "Kółko i krzyżyk",
+  "aka": ["kółko i krzyżyk online", "kółko krzyżyk", "kolko i krzyzyk", "gra w kółko i krzyżyk", "tic tac toe", "x i o", "kółko i krzyżyk z komputerem", "kółko i krzyżyk 3x3", "kółko i krzyżyk dla dwóch osób"],
+  "seoTitle": "Kółko i krzyżyk – graj online z komputerem lub we dwoje",
+  "description": "Graj za darmo w kółko i krzyżyk z komputerem (Łatwy, Średni lub niepokonany Trudny) albo ze znajomym online przez link lub na jednym urządzeniu.",
+  "tagline": "Trzy w rzędzie wygrywają. Pokonasz poziom Trudny?",
+  "time": "1 min",
+  "lede": "Kółko i krzyżyk z komputerem na trzech poziomach trudności albo ze znajomym na jednym ekranie. Poziom Trudny nigdy nie przegrywa, więc remis to tu wygrana.",
+  "controls": [
+    ["Kliknij lub stuknij", "Postaw swój znak"],
+    ["1 do 9", "Postaw znak na polu (1 to lewy górny róg)"],
+    ["Strzałki, potem Enter", "Przechodzenie między polami i stawianie znaku"]
+  ],
+  "sections": [
+    {
+      "h": "Zasady",
+      "p": [
+        "Gracze na zmianę stawiają swój znak, X albo O, na planszy 3×3. Wygrywa ten, kto pierwszy ułoży trzy w rzędzie – poziomo, pionowo albo po skosie. Jeśli wszystkie dziewięć pól się zapełni, a nikt nie ułoży linii, runda kończy się remisem.",
+        "W tej wersji grasz krzyżykiem (X) przeciwko komputerowi. Pierwszy ruch zmienia się co rundę, więc czasem zaczyna komputer."
+      ]
+    },
+    { "h": "Sterowanie", "controls": true },
+    {
+      "h": "Jak nigdy nie przegrać",
+      "p": [
+        "Bezbłędnie rozegrane kółko i krzyżyk zawsze kończy się remisem. Żeby grać bezbłędnie, w każdym ruchu przejdź tę listę od góry i wybierz pierwszy punkt, który pasuje:"
+      ],
+      "ol": [
+        "Wygraj: jeśli masz dwa w rzędzie, a trzecie pole jest wolne, zajmij je.",
+        "Zablokuj: jeśli przeciwnik ma dwa w rzędzie, zajmij trzecie pole.",
+        "Widełki: zrób ruch, który tworzy naraz dwie linie po dwa. Zablokować da się tylko jedną.",
+        "Zablokuj widełki: jeśli przeciwnik może w następnym ruchu zrobić widełki, powstrzymaj go – najlepiej układając własne dwa w rzędzie, żeby musiał na nie odpowiedzieć.",
+        "Zajmij środek.",
+        "Jeśli przeciwnik jest w rogu, zajmij przeciwległy róg.",
+        "Zajmij dowolny wolny róg.",
+        "Zajmij dowolne wolne pole na boku."
+      ]
+    },
+    {
+      "h": "Poziomy trudności",
+      "dl": [
+        ["Łatwy", "Gra głównie losowo. Czasem zauważy zwycięski ruch, a rzadko blokuje twoje. Dobry do nauki albo dla najmłodszych."],
+        ["Średni", "Wygrywa, gdy widzi okazję, i zwykle blokuje twoje linie, ale można go złapać na widełki."],
+        ["Trudny", "Przed każdym ruchem analizuje każdą możliwą partię, więc nigdy nie przegrywa. Twoim celem jest remis."]
+      ]
+    },
+    {
+      "h": "Bardzo stara gra",
+      "p": [
+        "W gry typu trzy w rzędzie gra się od bardzo dawna. Mieszkańcy Cesarstwa Rzymskiego grali w odmianę zwaną terni lapilli, a w Wielkiej Brytanii gra do dziś nazywa się noughts and crosses.",
+        "W 1952 roku na komputerze EDSAC na Uniwersytecie Cambridge zaprogramowano wersję o nazwie OXO. To jedna z najwcześniejszych gier wideo."
+      ]
+    },
+    {
+      "h": "Więcej gier do wypróbowania",
+      "p": [
+        "Masz ochotę na większą planszę? Gra [[tic-tac-toe-4x4-4-in-a-row]] to ta sama rozgrywka na planszy 4×4, gdzie wygrywa cztery w rzędzie. Jeśli szukasz innej gry ze znajomym na jednym ekranie, spróbuj gry [[rock-paper-scissors]] albo grajcie na zmianę w grę [[memory-match]]. Więcej gier we dwoje znajdziesz w dziale [[cat:two-player|gry dla 2 graczy]], a więcej gier do myślenia w dziale [[cat:strategy|gry strategiczne]]."
+      ]
+    },
+    {
+      "h": "Pytania",
+      "faq": [
+        ["Jak zagrać ze znajomym?", "Na dwa sposoby. Żeby zagrać online, stuknij Graj online pod planszą i wyślij link znajomemu: gra zaczyna się, gdy tylko go otworzy, i możecie grać kolejne rundy razem. Żeby grać na jednym urządzeniu, otwórz opcje i wybierz 2 graczy. Najpierw rusza X, potem O."],
+        ["Jaki jest najlepszy pierwszy ruch?", "Środek, a potem róg. Oba dają najwięcej sposobów na ułożenie trzech w rzędzie."],
+        ["Czy mój wynik się zapisuje?", "Tak. Wygrane, porażki i remisy są liczone na twoim urządzeniu, osobno dla każdego trybu i poziomu trudności."]
+      ]
+    }
+  ],
+  "nameNote": "„Kółko i krzyżyk”: polska nazwa gry (frvr.com/pl/play/tictactoe – „Kółko i krzyżyk”, sklep Microsoft „Tic Tac Toe – Kółko i krzyżyk”); „tic tac toe” w aka."
+}

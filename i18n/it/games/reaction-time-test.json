@@ -1,0 +1,100 @@
+{
+  "title": "Test del tempo di reazione",
+  "aka": ["test dei riflessi", "test di reazione", "tempo di reazione", "test velocità di reazione", "test riflessi online", "test semaforo F1 reazione", "misura i tuoi riflessi", "test reazione clic"],
+  "seoTitle": "Test del tempo di reazione – Misura i tuoi riflessi online",
+  "description": "Test del tempo di reazione gratis: aspetta lo schermo verde, cinque semafori rossi o un bip e tocca più in fretta che puoi. Cinque prove, media in ms.",
+  "tagline": "Aspetta… aspetta… tocca!",
+  "time": "1 min",
+  "lede": "Questo test del tempo di reazione gratuito misura in millisecondi quanto velocemente rispondi. Aspetta il segnale e tocca nell'istante in cui arriva. Ripeti cinque volte e ottieni la tua media, più una medaglia che va dal Bradipo assonnato al Fulmine. Mettiti alla prova con un cambio di colore, una fila di semafori rossi di partenza o un bip, e scopri se sono più veloci i tuoi occhi o le tue orecchie.",
+  "controls": [
+    ["Tocca o clicca il pannello grande", "Inizia una prova, poi reagisci al segnale"],
+    ["Space o Enter", "Funziona proprio come un tocco"],
+    ["Pulsante del segnale in alto", "Passa tra colore, semafori di partenza e suono"]
+  ],
+  "sections": [
+    {
+      "h": "Come funziona il test del tempo di reazione",
+      "p": [
+        "Tocca il pannello per iniziare una prova. Diventa rosso e tu aspetti. Dopo una pausa casuale arriva il segnale e tu tocchi il più in fretta possibile. Il tempo tra il segnale e il tuo tocco è il tuo tempo di reazione per quella prova, misurato in millisecondi, cioè millesimi di secondo.",
+        "Se tocchi troppo presto la prova non vale: compare il messaggio Troppo presto e riprovi e basta. Non vale nemmeno un tocco arrivato meno di un decimo di secondo dopo il segnale, perché nessuno reagisce così in fretta: deve essere stato un tentativo a caso. Dopo cinque prove valide vedi la tua media, la prova più veloce e la tua medaglia. L'attesa cambia a ogni prova, da circa un secondo e mezzo a quasi cinque secondi, quindi tirare a indovinare non serve."
+      ]
+    },
+    {
+      "h": "Comandi",
+      "controls": true
+    },
+    {
+      "h": "Tre modi per metterti alla prova",
+      "dl": [
+        ["🟢 Colore", "Il test classico. Il pannello rosso diventa verde brillante e tu tocchi. Il colore cambia in un solo fotogramma, senza dissolvenza, così il cambio è il più improvviso possibile."],
+        ["🚦 Semafori di partenza", "Cinque coppie di luci rosse si accendono una dopo l'altra, poi si spengono tutte insieme dopo una pausa casuale. Reagisci allo spegnimento delle luci, proprio come i piloti al via di una gara automobilistica."],
+        ["👂 Suono", "Il pannello non cambia e tu aspetti un bip. Prima accendi l'audio. Questa modalità ti mostra come se la cava il tuo udito rispetto alla vista."]
+      ]
+    },
+    {
+      "h": "Medaglie di reazione",
+      "p": [
+        "La medaglia dipende dalla media delle tue cinque prove. Ogni segnale tiene il suo record, quindi puoi provare a conquistare una medaglia migliore in tutti e tre."
+      ],
+      "table": {
+        "head": ["Medaglia", "Tempo di reazione medio"],
+        "rows": [
+          ["⚡ Fulmine", "Meno di 170 ms"],
+          ["🐍 Serpente scattante", "Da 170 a 199 ms"],
+          ["🐸 Rana acchiappamosche", "Da 200 a 239 ms"],
+          ["🐱 Gatto in agguato", "Da 240 a 279 ms"],
+          ["🐶 Cucciolo giocherellone", "Da 280 a 329 ms"],
+          ["🐨 Koala pigrone", "Da 330 a 399 ms"],
+          ["🦥 Bradipo assonnato", "400 ms o più"]
+        ]
+      }
+    },
+    {
+      "h": "Qual è un buon tempo di reazione?",
+      "p": [
+        "Gli studi di laboratorio sul tempo di reazione semplice, in cui si risponde a un unico segnale atteso con un unico movimento, trovano di solito medie intorno ai 200-250 millisecondi per i giovani adulti che reagiscono a una luce. La maggior parte delle persone reagisce a un suono un po' più in fretta che a una luce, e puoi verificarlo da solo con la modalità suono.",
+        "In genere i tempi di reazione sono più rapidi tra la tarda adolescenza e i vent'anni, e poi rallentano piano piano con l'età. La stanchezza rallenta tutti, e lo stesso vale per il fare due cose contemporaneamente. Ecco perché il tuo punteggio può cambiare da un giorno all'altro, o anche da un'ora all'altra."
+      ]
+    },
+    {
+      "h": "Perché conta il dispositivo",
+      "p": [
+        "Ogni dispositivo aggiunge un piccolo ritardo tra il mondo reale e il gioco. Uno schermo tipico mostra una nuova immagine 60 volte al secondo, circa ogni 17 millisecondi, e touchscreen e mouse hanno bisogno di un attimo per segnalare il tuo tocco. Le cuffie wireless e Bluetooth possono ritardare il suono di un decimo di secondo o più, quindi per il test del suono usa gli altoparlanti o cuffie con il filo.",
+        "Da parte sua, il test fa il possibile: cambia lo schermo e fa partire il cronometro nello stesso fotogramma, e misura il tuo tocco dal momento in cui il dito o il tasto è sceso, non da quando il gioco è riuscito a gestirlo. Per un confronto onesto con i tuoi punteggi precedenti, usa sempre lo stesso dispositivo."
+      ]
+    },
+    {
+      "h": "Consigli per reagire più in fretta",
+      "ol": [
+        "Mettiti comodo prima di iniziare: tieni il dito appena sopra lo schermo, oppure appoggiato sul tasto del mouse o sulla barra spaziatrice.",
+        "Guarda il centro del pannello e rilassati. I muscoli tesi sono più lenti a partire.",
+        "Non cercare di indovinare quando arriverà il segnale. La pausa è casuale, e una falsa partenza ti fa perdere più tempo di quanto te ne faccia guadagnare.",
+        "Fai qualche giro. Quasi tutti diventano un po' più veloci man mano che si scaldano.",
+        "Confronta i segnali. Se il tuo punteggio con il suono è molto più lento di quello con il colore, controlla se le tue cuffie sono wireless."
+      ]
+    },
+    {
+      "h": "Il tempo di reazione nello sport",
+      "p": [
+        "Nella velocità, i blocchi di partenza misurano quanto in fretta ogni atleta si spinge via dopo lo sparo. Secondo le regole di World Athletics una reazione più rapida di un decimo di secondo è falsa partenza, perché si ritiene troppo veloce per essere una risposta al suono e non un'anticipazione. Nelle corse automobilistiche le vetture partono quando una fila di luci rosse si spegne dopo una pausa casuale, così i piloti non possono prevedere il momento esatto: è l'idea alla base della modalità semafori di partenza."
+      ]
+    },
+    {
+      "h": "Altri test di abilità",
+      "p": [
+        "Riflessi pronti aiutano in tantissimi giochi. Scopri come se la cavano sulla tastiera nel [[typing-speed-test]], oppure scambia la velocità con la precisione e disegna il cerchio più rotondo che puoi in [[perfect-circle]]. Trovi altre sfide brevi in [[cat:skill|giochi di abilità]]."
+      ]
+    },
+    {
+      "h": "Domande",
+      "faq": [
+        ["Perché sul telefono il mio tempo di reazione è più lento?", "I touchscreen impiegano un po' di più a registrare un tocco rispetto a un tasto del mouse o della tastiera, e molti telefoni aggiungono un piccolo ritardo tutto loro. Confronta i punteggi ottenuti sullo stesso dispositivo."],
+        ["Una falsa partenza mi penalizza?", "No. Un tocco prima del segnale mostra solo il messaggio Troppo presto, e ripeti quel turno."],
+        ["Perché il mio punteggio con il suono è così diverso?", "Alcune persone sono più veloci con il suono, come suggeriscono gli studi, ma le cuffie wireless e alcuni altoparlanti del telefono ritardano il bip. Prova con gli altoparlanti o con cuffie con il filo."],
+        ["Cosa vuol dire ms?", "Millisecondi, cioè millesimi di secondo. 250 ms sono un quarto di secondo."],
+        ["Il mio record viene salvato?", "Sì. La tua media migliore per ogni segnale viene salvata in questo browser su questo dispositivo."]
+      ]
+    }
+  ],
+  "nameNote": "«Test del tempo di reazione», il nome usato da miniwebtool.com/it e my-personaltrainer.it; «test dei riflessi» (iobit.com/it) va negli aka."
+}

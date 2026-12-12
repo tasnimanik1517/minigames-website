@@ -1,0 +1,84 @@
+{
+  "title": "Ludo",
+  "aka": ["ludo online", "ludo gratis", "gioco del ludo", "non t'arrabbiare", "non ti arrabbiare gioco", "ludo contro il computer", "ludo con gli amici", "ludo king", "gioco dei dadi e pedine"],
+  "seoTitle": "Ludo – Gioca gratis online contro il computer o con amici",
+  "description": "Gioca gratis a Ludo online: lancia il dado, porta a casa le quattro pedine e mangia quelle avversarie. Contro il computer o in 2–4 su un dispositivo.",
+  "tagline": "Fai sei, corri intorno al tabellone, porta a casa tutte e quattro le pedine.",
+  "time": "10–20 min",
+  "lede": "Il gioco da tavolo di famiglia con cui siamo cresciuti tutti, gratis nel browser. Lancia il dado, fai uscire le pedine con un sei, falle correre intorno al tabellone e portale tutte e quattro a casa prima degli altri. Finisci su un avversario e rispediscilo alla base, oppure nasconditi su una stella dove nessuno può toccarti. Gioca contro il computer, con uno o tre avversari, o passatevi il telefono in due, tre o quattro amici sullo stesso dispositivo.",
+  "controls": [
+    ["Tocca il dado o premi Space", "Lancia il dado"],
+    ["Tocca una pedina illuminata", "Muovi quella pedina"],
+    ["Tasti da 1 a 4", "Scegli una pedina con la tastiera"],
+    ["P o Esc", "Metti in pausa la partita"]
+  ],
+  "sections": [
+    {
+      "h": "Come si gioca a Ludo",
+      "p": [
+        "Ogni giocatore ha quattro pedine che aspettano nella propria base colorata, in un angolo del tabellone. Al tuo turno lanci il dado. Ti serve un 6 per far uscire una pedina sulla tua casella di partenza colorata; da lì in poi ogni lancio fa avanzare una pedina di altrettante caselle, in senso orario intorno al tabellone.",
+        "Quando una pedina ha fatto tutto il giro, entra nel corridoio colorato che porta al centro del tabellone. Vince il primo giocatore che porta tutte e quattro le pedine nel triangolo di casa al centro."
+      ]
+    },
+    {
+      "h": "Comandi",
+      "controls": true
+    },
+    {
+      "h": "Le regole di questo gioco",
+      "ul": [
+        "Un 6 fa uscire una pedina dalla base, e un 6 ti fa sempre tirare di nuovo.",
+        "Con tre 6 di fila il tuo turno finisce subito.",
+        "Finisci esattamente sulla pedina di un avversario per mangiarla: torna alla sua base e tu hai un tiro in più.",
+        "Le caselle di partenza colorate e le stelle grigie sono caselle sicure. Lì nessuno può essere mangiato.",
+        "Per arrivare a casa serve il numero esatto. Se un lancio porterebbe una pedina oltre il centro, quella pedina non può muoversi.",
+        "Anche portare una pedina a casa ti fa guadagnare un tiro in più.",
+        "Se non hai mosse valide, il turno passa al giocatore successivo."
+      ]
+    },
+    {
+      "h": "Modalità di gioco",
+      "dl": [
+        ["Tu contro il computer", "Giochi con il rosso contro un giocatore computer con il giallo, seduto di fronte. Il computer gioca in modo sensato: mangia quando può e tiene al sicuro le sue pedine."],
+        ["Tu contro 3 computer", "Una partita completa a quattro colori contro tre giocatori computer. Più pedine sul tabellone vogliono dire più pedine mangiate e più caos."],
+        ["2, 3 o 4 giocatori", "Tutti giocano sullo stesso telefono, tablet o computer e lanciano a turno. Il colore del pallino accanto al messaggio indica di chi è il turno."]
+      ]
+    },
+    {
+      "h": "Consigli per vincere a Ludo",
+      "ol": [
+        "Fai uscire presto le pedine. Con più pedine sul tabellone hai più scelte a ogni lancio.",
+        "Non fermarti proprio davanti a un avversario. Una pedina da una a sei caselle davanti a un avversario può essere mangiata al suo prossimo lancio.",
+        "Usa le caselle sicure. Le stelle e le caselle di partenza sono il posto perfetto per aspettare.",
+        "Distribuisci il rischio. Se porti una sola pedina fino in fondo, le altre restano bloccate in base quando fai 6.",
+        "Mangia ogni volta che puoi, soprattutto una pedina che ha quasi finito il giro. È quella che costa di più al tuo avversario.",
+        "Vicino a casa, pensa ai conti esatti. Tieni una pedina a qualche casella dal centro così anche i lanci bassi restano utili."
+      ]
+    },
+    {
+      "h": "Da dove viene il Ludo",
+      "p": [
+        "Il Ludo deriva dal Pachisi, un gioco di corsa giocato in India per molti secoli, famoso per i tabelloni giganti nei cortili reali dove le pedine erano persone. Una versione semplificata con un dado e un tabellone quadrato fu brevettata in Inghilterra nel 1896 con il nome Ludo, dal latino «io gioco».",
+        "Oggi è uno dei giochi da tavolo più giocati al mondo, soprattutto nell'Asia meridionale, dove è un classico tra famiglie e amici, e molti lo conoscono come Ludu. In Italia un gioco molto simile è conosciuto come Non t'arrabbiare."
+      ]
+    },
+    {
+      "h": "Altri giochi da provare",
+      "p": [
+        "Per un altro gioco da tavolo da fare con un amico sullo stesso schermo, prova [[four-in-a-row]] o [[tic-tac-toe]]. Trovi altri giochi per due in [[cat:two-player|giochi a 2 giocatori]] e altri classici in [[cat:board|giochi da tavolo]]."
+      ]
+    },
+    {
+      "h": "Domande",
+      "faq": [
+        ["Posso giocare a Ludo con gli amici?", "Sì. Scegli 2, 3 o 4 giocatori e giocate a turno sullo stesso dispositivo. Ogni giocatore tocca il dado al suo turno e poi la pedina che vuole muovere."],
+        ["Posso giocare a Ludo contro il computer?", "Sì. Puoi giocare contro uno o tre giocatori computer. Il computer mangia le tue pedine quando può, quindi stai attento."],
+        ["Serve un 6 per partire?", "Sì. Una pedina può lasciare la base solo con un 6, e ogni 6 ti fa tirare di nuovo."],
+        ["Quali caselle sono sicure?", "Le caselle di partenza colorate e quelle segnate con una stella grigia. Una pedina su una casella sicura non può essere mangiata."],
+        ["Ludo è gratis qui?", "Sì. Ludo è gratis da giocare nel browser su qualsiasi telefono, tablet o computer, senza niente da scaricare e senza account da creare."],
+        ["È il gioco ufficiale Ludo King?", "No. Questa è la nostra versione del gioco da tavolo tradizionale, creata per questo sito. Non ha alcun legame con le app di Ludo."]
+      ]
+    }
+  ],
+  "nameNote": "«Ludo», nome usato anche in italiano (Poki IT «Ludo Online», Board Game Arena IT «Ludo», FRVR IT); «Non t'arrabbiare», il nome italiano della variante di famiglia, va negli aka."
+}

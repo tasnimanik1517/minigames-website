@@ -1,0 +1,96 @@
+{
+  "title": "Tri des boules",
+  "aka": ["ball sort", "ball sort puzzle", "trier les boules", "tri de couleurs", "jeu de tri de boules", "trier les couleurs dans les tubes", "puzzle tri de boules", "jeu des tubes et des boules"],
+  "seoTitle": "Tri des boules – Triez les couleurs, niveaux gratuits",
+  "description": "Tri des boules gratuit : déplacez les billes d'un tube à l'autre jusqu'à une couleur par tube. Niveaux infinis et solubles, indices, retour.",
+  "tagline": "Une couleur par tube. Calme, malin, sans fin.",
+  "time": "2–5 min par niveau",
+  "lede": "Un casse-tête de tri apaisant, mais plus profond qu'il n'y paraît. Prenez une bille dans un tube en verre, posez-la sur une bille de la même couleur ou dans un tube vide, et continuez jusqu'à ce que chaque tube ne contienne plus qu'une seule couleur. Les niveaux ne s'épuisent jamais, et chacun est vérifié par un solveur avant de vous être présenté : il y a toujours une solution.",
+  "controls": [
+    ["Touchez un tube, puis un autre", "Prendre la bille du dessus et la poser dans le second tube"],
+    ["Touchez à nouveau le même tube", "Reposer la bille"],
+    ["1 à 9, 0, Q, W, E, R", "Choisir les tubes 1 à 14 au clavier"],
+    ["U ou Ctrl+Z", "Annuler un coup"],
+    ["H", "Afficher un indice"],
+    ["Maj+R", "Recommencer le niveau"]
+  ],
+  "sections": [
+    {
+      "h": "Comment jouer à Tri des boules",
+      "p": [
+        "Touchez un tube pour prendre sa bille du dessus, puis touchez le tube où vous voulez la déplacer. Une bille peut aller dans un tube vide, ou sur une bille de la même couleur, tant que ce tube n'est pas déjà plein. Chaque tube contient quatre billes.",
+        "Un tube est terminé quand il contient quatre billes d'une seule couleur : son bord devient doré. Le niveau est réussi quand chaque couleur a son propre tube. Seule la bille du dessus d'un tube peut bouger : l'essentiel du casse-tête consiste donc à dégager les couleurs enfouies en dessous."
+      ]
+    },
+    { "h": "Commandes", "controls": true },
+    {
+      "h": "Comment les niveaux se corsent",
+      "p": [
+        "Au fil des niveaux, de nouvelles couleurs s'ajoutent alors que le nombre de tubes de réserve reste à deux : vous avez donc de moins en moins de marge à mesure que le plateau grandit. À partir du niveau 22, chaque niveau compte les douze couleurs."
+      ],
+      "table": {
+        "head": ["Niveaux", "Couleurs", "Tubes"],
+        "rows": [
+          ["1–2", "3", "5"],
+          ["3–4", "4", "6"],
+          ["5–7", "5", "7"],
+          ["8–9", "6", "8"],
+          ["10–12", "7", "9"],
+          ["13–14", "8", "10"],
+          ["15–16", "9", "11"],
+          ["17–19", "10", "12"],
+          ["20–21", "11", "13"],
+          ["22 et plus", "12", "14"]
+        ]
+      }
+    },
+    {
+      "h": "Chaque niveau a une solution",
+      "p": [
+        "Les niveaux ne sont pas dessinés à la main. Chacun est construit à partir de son numéro : les billes sont mélangées dans les tubes, puis un solveur joue le niveau jusqu'au bout avant que vous ne le voyiez. Si le solveur n'y arrive pas, le mélange est jeté et un autre est essayé. Chaque niveau a donc au moins une solution, et le niveau 37 est le même casse-tête pour tous les joueurs : vous pouvez comparer vos solutions avec un ami.",
+        "Les mélanges trop bien rangés au départ, avec beaucoup de billes de même couleur déjà empilées ensemble, sont jetés eux aussi : les premiers niveaux sont faciles parce qu'ils sont petits, pas parce qu'ils sont à moitié résolus."
+      ]
+    },
+    {
+      "h": "Indices, retour arrière et tube bonus",
+      "dl": [
+        ["Indice", "Demande au solveur un bon coup à jouer depuis votre position actuelle et met en surbrillance les deux tubes concernés. Si votre position n'a plus d'issue, il vous conseille plutôt d'annuler."],
+        ["Annuler", "Annule les coups un par un, autant que vous voulez. Chaque annulation compte comme un coup dans votre total : une résolution propre affiche donc un chiffre plus bas."],
+        ["Tube bonus", "Ajoute un tube vide supplémentaire, une fois par niveau. Pratique quand vous êtes complètement bloqué ; l'écran de résultat indique que vous l'avez utilisé."]
+      ]
+    },
+    {
+      "h": "Stratégie",
+      "ol": [
+        "Considérez les tubes vides comme votre plan de travail. Évitez de les remplir tous les deux avec des couleurs différentes en même temps, sinon vous n'aurez plus de place.",
+        "Avant de jouer, cherchez une bille qui peut aller sur une couleur identique. Ces coups-là ne coûtent rien.",
+        "Dégagez une couleur enfouie à la fois au lieu de déplacer les billes au hasard.",
+        "Quand un tube ne contient qu'une seule couleur, continuez à y empiler cette couleur et terminez-le. Un tube terminé peut être oublié jusqu'à la fin du niveau.",
+        "Comptez combien de billes d'une couleur sont encore enfouies. Une couleur dont les quatre billes sont près du haut se termine vite.",
+        "Si vous tournez en rond, annulez plusieurs coups et essayez un autre premier coup. Les retours arrière sont illimités."
+      ]
+    },
+    {
+      "h": "Symboles pour daltoniens",
+      "p": [
+        "Douze couleurs, c'est beaucoup à distinguer, surtout pour les joueurs daltoniens. Activez les symboles dans les options sous les tubes et chaque bille reçoit en plus une petite forme blanche : un cercle, un triangle, un carré, un losange, une étoile, un cœur, etc. Le casse-tête se joue alors sans avoir besoin de distinguer les couleurs. Ce choix est mémorisé sur cet appareil."
+      ]
+    },
+    {
+      "h": "Plus de jeux à essayer",
+      "p": [
+        "Pour un autre casse-tête calme et coloré, essayez [[block-puzzle]] ou fusionnez des gemmes dans [[2048]]. Si vous aimez découvrir les choses pas à pas, [[endless-craft]] vous laisse combiner des éléments à l'infini. D'autres vous attendent dans [[cat:puzzle|jeux de réflexion]]."
+      ]
+    },
+    {
+      "h": "Questions",
+      "faq": [
+        ["Peut-on déplacer plusieurs billes à la fois ?", "Non. Une seule bille bouge à la fois, et c'est ce qui fait des niveaux avancés un vrai casse-tête."],
+        ["Ma progression est-elle enregistrée ?", "Oui. Votre niveau, la position de chaque bille et vos coups sont enregistrés sur cet appareil : vous pouvez fermer la page en plein milieu d'un niveau."],
+        ["Que faire si je suis bloqué ?", "Demandez un indice, annulez quelques coups, ajoutez le tube bonus ou recommencez le niveau. Vous n'avez jamais besoin de passer un niveau."],
+        ["Peut-on rejouer un niveau précédent ?", "Vous pouvez recommencer depuis le niveau 1 dans les options. Comme les niveaux sont générés à partir de leur numéro, ils seront exactement les mêmes qu'avant."]
+      ]
+    }
+  ],
+  "nameNote": "« Tri des boules » : formulation courante dans les fiches d'applis françaises (« Puzzle Tri de Boules », « Woody Sort : Trier Les Boules » sur l'App Store FR) ; « ball sort » et « tri de couleurs » vont dans aka."
+}

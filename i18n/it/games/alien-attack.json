@@ -1,0 +1,91 @@
+{
+  "title": "Attacco alieno",
+  "aka": ["invasori spaziali", "gioco degli invasori spaziali", "sparatutto spaziale", "giochi spaziali", "gioco degli alieni", "spara agli alieni", "space invaders", "space invaders online", "sparatutto arcade anni 80"],
+  "seoTitle": "Attacco alieno – Sparatutto spaziale retrò gratis",
+  "description": "Gioca gratis ad Attacco alieno: muovi il cannone, abbatti gli alieni che scendono e non farli atterrare. Tre vite, ondate infinite e un UFO bonus.",
+  "tagline": "Uno sparatutto arcade retrò: abbatti gli alieni prima che atterrino.",
+  "time": "2 min",
+  "lede": "Il classico da sala giochi del 1978, direttamente nel browser. File di invasori in pixel marciano giù dalla cima dello schermo, spostandosi di lato e scendendo sempre più a ogni passo, e il tuo piccolo cannone verde è l'unica cosa che li separa dalla Terra. Abbattili tutti per superare l'ondata, ma quella dopo torna più veloce, e ogni tanto un UFO rosso sfreccia in alto e vale 100 punti. Hai tre vite, quindi fai contare ogni colpo.",
+  "controls": [
+    ["← → o A / D, oppure trascina sullo schermo", "Muovi il cannone"],
+    ["Space o il pulsante di fuoco", "Spara"],
+    ["Pulsante di pausa in alto", "Metti in pausa (il gioco si ferma da solo anche se cambi scheda)"]
+  ],
+  "sections": [
+    {
+      "h": "Come si gioca ad Attacco alieno",
+      "p": [
+        "Premi il pulsante per iniziare la difesa e gli invasori cominciano la loro marcia. Muovi il cannone con le frecce o trascinando sullo schermo, e premi Space (o tocca il pulsante di fuoco) per sparare. I tuoi proiettili salgono e distruggono un invasore ciascuno. Gli invasori si spostano di lato tutti insieme, scendono di una fila ogni volta che toccano un bordo e ti sparano addosso.",
+        "Hai tre vite. Un proiettile alieno che colpisce il cannone ti costa una vita, e se un invasore raggiunge la linea verde del terreno la partita finisce subito. Elimina tutti gli invasori per superare l'ondata: guadagni un bonus di 100 punti e al suo posto arriva un'ondata più veloce."
+      ]
+    },
+    { "h": "Comandi", "controls": true },
+    {
+      "h": "Punti",
+      "p": [
+        "Non tutti gli invasori valgono uguale. Il piccolo calamaro in cima vale di più, i granchi al centro valgono 20 e i grossi polpi in basso valgono 10. L'UFO rosso che ogni tanto attraversa la parte alta dello schermo vale 100 punti: abbattilo ogni volta che lo vedi."
+      ],
+      "table": {
+        "head": ["Bersaglio", "Punti"],
+        "rows": [
+          ["👾 Calamaro (fila in alto)", "30"],
+          ["🦀 Granchio (file centrali)", "20"],
+          ["🐙 Polpo (file in basso)", "10"],
+          ["🛸 UFO rosso", "100"],
+          ["🏆 Bonus ondata superata", "100"]
+        ]
+      }
+    },
+    {
+      "h": "Gradi del difensore",
+      "table": {
+        "head": ["Grado", "Punti"],
+        "rows": [
+          ["🚀 Primo colpo", "Meno di 100"],
+          ["👾 Cacciatore di invasori", "Da 100 a 299"],
+          ["🛡️ Difensore della Terra", "Da 300 a 599"],
+          ["🏆 Asso dello spazio", "Da 600 a 999"],
+          ["💎 Guardiano della galassia", "Da 1.000 a 1.499"],
+          ["👑 Campione contro gli alieni", "1.500 o più"]
+        ]
+      }
+    },
+    {
+      "h": "Il gioco che scatenò una mania",
+      "p": [
+        "Space Invaders è uscito in Giappone nel 1978, pubblicato da Taito e ideato da Tomohiro Nishikado. È stato uno dei primi sparatutto con uno schermo fisso di nemici che si muovevano in gruppo, ed è diventato un fenomeno: le sale giochi si riempirono dei suoi cabinati, e si racconta che in Giappone causò una carenza di monete da 100 yen, tanto i giocatori ne infilavano nelle macchine.",
+        "Nishikado costruì il gioco su un hardware che riusciva a malapena a muovere tutti quegli sprite, e la famosa accelerazione fu un caso: man mano che abbatti gli invasori, il processore ha meno sprite da disegnare e i sopravvissuti si muovono più in fretta. Qui il gioco mantiene quel comportamento: gli ultimi invasori di un'ondata sono i più veloci e i più pericolosi."
+      ]
+    },
+    {
+      "h": "Consigli per difendere la Terra",
+      "ol": [
+        "Abbatti prima le file in basso. Gli invasori in basso sono quelli più vicini all'atterraggio, e svuotare una colonna ti apre la strada verso le file sopra.",
+        "Mettiti sotto un varco, non sotto una colonna. I proiettili alieni partono dall'invasore più basso di ogni colonna, quindi il posto più sicuro è sotto una colonna che hai già svuotato.",
+        "Sfrutta i bordi. Gli invasori scendono di una fila quando toccano un bordo, quindi lasciali marciare: ogni cambio di direzione li porta più in basso, e i tuoi tiri diventano più facili man mano che la formazione si restringe.",
+        "Occhio all'UFO. Attraversa la parte alta in fretta e vale 100 punti, più di tre calamari, ma non inseguirlo mai al punto di finire dritto su un proiettile alieno.",
+        "Mira, non sparare a caso. Puoi avere solo tre proiettili sullo schermo alla volta, quindi sparare all'impazzata spreca colpi. Aspetta che un invasore sia sulla tua linea, poi fai fuoco.",
+        "Sul telefono, trascina con un pollice per muoverti e tocca il pulsante di fuoco con l'altro. Il cannone segue il dito, così puoi continuare a muoverti mentre spari."
+      ]
+    },
+    {
+      "h": "Altri giochi arcade",
+      "p": [
+        "Per un altro classico veloce da \"ancora una partita\", distruggi i mattoni in [[brick-breaker]] o colpisci le talpe in [[whack-a-mole]]. Se preferisci volare invece di sparare, sbatti le ali tra i tubi in [[flying-bird]]. Trovi tutti i giochi veloci da \"ancora una partita\" nei [[cat:arcade|giochi arcade]]."
+      ]
+    },
+    {
+      "h": "Domande",
+      "faq": [
+        ["Come mi muovo e come sparo?", "Muoviti con le frecce sinistra e destra o con A e D, oppure trascina il dito sullo schermo. Premi Space (o tocca il pulsante giallo di fuoco) per sparare."],
+        ["Quante vite ho?", "Tre. Un proiettile alieno che colpisce il cannone ti costa una vita, e il cannone torna con un breve momento di protezione, così non puoi essere colpito due volte di fila."],
+        ["Cosa succede se gli invasori arrivano in fondo?", "La partita finisce subito, anche se ti restano delle vite. La linea verde in basso è l'ultima difesa."],
+        ["Perché gli invasori accelerano?", "Lo hanno sempre fatto. Man mano che li distruggi ce ne sono meno da muovere, quindi i sopravvissuti avanzano più in fretta, e ogni nuova ondata parte più veloce della precedente."],
+        ["Quanto vale l'UFO rosso?", "100 punti. Attraversa la parte alta dello schermo ogni tanto, a tutta velocità. Abbattilo appena hai la linea di tiro libera."],
+        ["Il mio record viene salvato?", "Sì. Il tuo punteggio migliore viene salvato in questo browser su questo dispositivo, ed è mostrato in cima allo schermo e nella schermata iniziale."],
+        ["È lo Space Invaders ufficiale?", "No. Attacco alieno è un gioco nostro, creato per questo sito e ispirato a un genere classico. Non è affiliato né approvato da Taito. Space Invaders è un marchio del rispettivo proprietario."]
+      ]
+    }
+  ],
+  "nameNote": "«Attacco alieno»: traduzione naturale del nome originale, senza marchi; in italiano il genere si cerca con la marca Space Invaders e come «giochi spaziali» o «sparatutto» (categorie di Poki IT poki.com/it/spaziali e poki.com/it/sparatutto), forme che vanno in aka."
+}

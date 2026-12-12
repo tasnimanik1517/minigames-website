@@ -1,0 +1,54 @@
+{
+  "title": "Morra cinese",
+  "aka": ["sasso carta forbici", "carta forbice sasso", "sasso carta forbice", "carta sasso forbici", "morra cinese online", "morra cinese contro il computer", "gioco della morra cinese", "janken", "chi vince a morra cinese"],
+  "seoTitle": "Morra cinese – Gioca online contro il computer",
+  "description": "Gioca gratis a Morra cinese contro un computer che impara le tue abitudini, oppure con un amico online o sullo stesso dispositivo. Senza download.",
+  "tagline": "Riesci a fregare un computer che impara?",
+  "time": "1–3 min",
+  "lede": "Sasso, carta e forbici contro un computer capace di imparare le tue abitudini. Gioca round senza fine o una sfida al meglio di più round, oppure passa il dispositivo a un amico.",
+  "controls": [
+    ["R, P o S", "Gioca sasso (R), carta (P) o forbici (S)"],
+    ["Fai clic o tocca", "Scegli una mossa"]
+  ],
+  "sections": [
+    {
+      "h": "Regole",
+      "p": [
+        "Tu e il tuo avversario scegliete sasso, carta o forbici, poi si mostrano tutte e due le mani. Il sasso spezza le forbici, le forbici tagliano la carta e la carta avvolge il sasso. Se entrambi fate la stessa mossa è pareggio.",
+        "Gioca round infiniti, oppure scegli nelle opzioni una partita al meglio dei 3 o dei 5 round. Contro il computer vengono tenute le tue serie di vittorie di fila e la serie migliore."
+      ]
+    },
+    { "h": "Comandi", "controls": true },
+    {
+      "h": "Come sceglie il computer",
+      "dl": [
+        ["Facile", "Sceglie del tutto a caso, quindi ogni mossa ha la stessa probabilità."],
+        ["Normale", "Dopo qualche round nota la mossa che usi di più e spesso gioca quella che la batte."],
+        ["Difficile", "Ricorda cosa tendi a giocare dopo le tue ultime una o due mosse e gioca la contromossa. Aggiunge un pizzico di casualità, così nemmeno lui è prevedibile."]
+      ],
+      "p": [
+        "Per battere il livello Difficile, evita gli schemi. Ripetere la stessa mossa dopo una vittoria, o passare sempre alla mossa che avrebbe battuto la tua ultima, sono le abitudini che impara più in fretta."
+      ]
+    },
+    {
+      "h": "Giocare con un amico",
+      "p": [
+        "Per giocare online, tocca il pulsante per giocare online e manda il link al tuo amico. Scegliete entrambi una mossa, e nessuno dei due vede la scelta dell'altro finché tutti e due non hanno scelto. Poi le mani vengono mostrate insieme, e il punteggio viene tenuto per tutti e due.",
+        "Per giocare sullo stesso dispositivo, scegli la modalità a 2 giocatori nelle opzioni. Il giocatore 1 tocca una mossa, che resta nascosta. Poi sceglie il giocatore 2, e le due mani vengono mostrate insieme."
+      ]
+    },
+    {
+      "h": "Da dove viene",
+      "p": [
+        "Giochi di mano come questo si fanno in Asia orientale da secoli. La versione che conosce quasi tutto il mondo si è diffusa nel corso del Novecento dal Giappone, dove si chiama janken. Oggi si usa ovunque per prendere decisioni al volo."
+      ]
+    },
+    {
+      "h": "Altri giochi da provare",
+      "p": [
+        "Se ti piace indovinare le mosse del computer, una partita a [[tic-tac-toe]] è il passo successivo naturale. Per una pura prova di velocità, scopri quanto sono rapidi i tuoi riflessi nel [[reaction-time-test]]. Altri giochi per due ti aspettano nei [[cat:two-player|giochi a 2 giocatori]]."
+      ]
+    }
+  ],
+  "nameNote": "«Morra cinese»: il nome più diffuso e cercato in Italia (titolo della voce di Wikipedia in italiano; Focus Junior «Cos'è la morra cinese», Il Post «Ecco perché perdete alla morra cinese»); «sasso carta forbici» e «carta forbice sasso» (Il Post, Geopop) vanno in aka."
+}

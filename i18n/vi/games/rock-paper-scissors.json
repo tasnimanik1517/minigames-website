@@ -1,0 +1,54 @@
+{
+  "title": "Oẳn Tù Tì",
+  "aka": ["kéo búa bao", "game kéo búa bao", "oẳn tù tì online", "chơi oẳn tù tì với máy", "kéo búa lá", "búa kéo bao", "game oẳn tù tì 2 người", "rock paper scissors", "janken"],
+  "seoTitle": "Oẳn Tù Tì – Chơi Kéo Búa Bao Online Với Máy",
+  "description": "Chơi Oẳn Tù Tì (kéo búa bao) online với máy biết học thói quen của bạn, hoặc với bạn bè qua mạng hay trên một máy. Miễn phí, không cần tải.",
+  "tagline": "Bạn có lừa được một cỗ máy biết học không?",
+  "time": "1–3 phút",
+  "lede": "Oẳn tù tì với một cỗ máy biết học thói quen của bạn. Chơi không giới hạn số ván hoặc đấu một trận nhiều ván để phân thắng thua, hay đưa máy cho bạn bè cùng chơi.",
+  "controls": [
+    ["R, P hoặc S", "Ra Búa, Bao hoặc Kéo"],
+    ["Nhấp chuột hoặc chạm", "Chọn nước đi"]
+  ],
+  "sections": [
+    {
+      "h": "Luật chơi",
+      "p": [
+        "Bạn và đối thủ mỗi người chọn Búa, Bao hoặc Kéo, rồi cả hai cùng ra tay. Búa đập Kéo, Kéo cắt Bao và Bao bọc Búa. Hai bên ra giống nhau là hòa.",
+        "Chơi không giới hạn số ván, hoặc chọn Thắng 2 trong 3 hay Thắng 3 trong 5 trong phần tùy chọn. Khi đấu với máy, chuỗi thắng hiện tại và chuỗi thắng dài nhất của bạn đều được ghi lại."
+      ]
+    },
+    { "h": "Cách điều khiển", "controls": true },
+    {
+      "h": "Máy chọn nước đi thế nào",
+      "dl": [
+        ["Dễ", "Chọn hoàn toàn ngẫu nhiên, nên nước nào cũng có khả năng như nhau."],
+        ["Thường", "Sau vài ván, máy nhận ra nước bạn ra nhiều nhất và hay ra nước thắng được nó."],
+        ["Khó", "Nhớ xem bạn hay ra gì sau một hai nước gần nhất và ra nước khắc chế. Máy thêm một chút ngẫu nhiên để chính nó cũng không bị đoán trước."]
+      ],
+      "p": [
+        "Muốn thắng mức Khó, hãy tránh lặp lại kiểu chơi. Ra lại đúng nước vừa thắng, hoặc luôn đổi sang nước lẽ ra thắng được nước trước của mình, là những thói quen máy học nhanh nhất."
+      ]
+    },
+    {
+      "h": "Chơi với bạn bè",
+      "p": [
+        "Để chơi qua mạng, chạm Chơi online và gửi đường link cho bạn của bạn. Hai người cùng chọn nước, và không ai thấy được lựa chọn của người kia cho tới khi cả hai đã chọn xong. Sau đó cả hai tay được lật cùng lúc, và điểm được tính cho cả hai người.",
+        "Để chơi chung một máy, chọn 2 người chơi trong phần tùy chọn. Người chơi 1 chạm chọn nước, nước này được giấu kín. Sau đó người chơi 2 chọn, rồi cả hai tay được lật cùng lúc."
+      ]
+    },
+    {
+      "h": "Nguồn gốc",
+      "p": [
+        "Những trò chơi bằng tay như thế này đã có ở Đông Á từ nhiều thế kỷ trước. Phiên bản mà phần lớn thế giới biết đến lan ra từ Nhật Bản, nơi nó được gọi là janken, trong thế kỷ 20. Ngày nay, khắp nơi người ta dùng nó để chốt nhanh những quyết định nhỏ."
+      ]
+    },
+    {
+      "h": "Thêm game để thử",
+      "p": [
+        "Nếu bạn thích đoán ý máy, một ván [[tic-tac-toe]] là bước tiếp theo tự nhiên. Muốn kiểm tra tốc độ thuần túy, hãy xem bạn phản xạ nhanh tới đâu trong [[reaction-time-test]]. Thêm nhiều game cho hai người trong [[cat:two-player|game 2 người]]."
+      ]
+    }
+  ],
+  "nameNote": "Oẳn Tù Tì: tên tiếng Việt quen thuộc nhất của trò chơi tay này; \"kéo búa bao\" (cùng các biến thể \"kéo búa lá\", \"búa kéo bao\") để trong aka."
+}

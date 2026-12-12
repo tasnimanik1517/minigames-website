@@ -1,0 +1,94 @@
+{
+  "title": "Sparabolle",
+  "aka": ["gioco sparabolle", "sparabolle online", "sparabolle gratis", "giochi di bolle", "spara bolle", "scoppia le bolle", "bubble shooter", "bubble shooter gratis", "gioco delle palline colorate"],
+  "seoTitle": "Sparabolle – Gioca gratis online al gioco delle bolle",
+  "description": "Gioca gratis a Sparabolle: mira con il cannone, unisci tre o più bolle dello stesso colore e svuota lo schema prima che superi la linea rossa.",
+  "tagline": "Mira, spara, scoppia: libera lo schema prima che scenda.",
+  "time": "2 min",
+  "lede": "Il classico dei giochi casual, direttamente nel browser. In cima allo schermo pende un muro di bolle colorate e lucide, e in basso c'è il tuo cannone, carico e pronto. Prendi la mira, spara e unisci tre o più bolle dello stesso colore per farle scoppiare: quelle rimaste appese senza sostegno precipitano e ti regalano punti extra. Svuota tutto lo schema per passare al livello successivo, ma attenzione: ogni tot di colpi a vuoto il soffitto scende di una fila verso la linea rossa.",
+  "controls": [
+    ["Trascina sullo schema o muovi il mouse", "Prendi la mira con il cannone"],
+    ["Solleva il dito, fai clic o premi Space", "Spara una bolla"],
+    ["Freccia sinistra / destra", "Prendi la mira anche così"],
+    ["Pulsante per sparare in basso", "Spara sul telefono"],
+    ["Pulsante di pausa in alto", "Metti in pausa (il gioco si ferma da solo anche se cambi scheda)"]
+  ],
+  "sections": [
+    {
+      "h": "Come si gioca a Sparabolle",
+      "p": [
+        "Premi il pulsante per iniziare e compare uno schema di bolle colorate profondo cinque file. Trascina il dito o il mouse sullo schema per orientare il cannone: una linea tratteggiata mostra dove volerà la bolla, compreso un rimbalzo sulla parete laterale. Poi rilascia per sparare. La bolla si attacca allo schema nel punto in cui arriva.",
+        "Se unisci tre o più bolle dello stesso colore, scoppiano e valgono 10 punti ciascuna. Anche le bolle rimaste appese senza niente sopra cadono giù, e valgono anche loro 10 punti l'una. Elimina tutte le bolle per completare il livello: ottieni un bonus e arriva uno schema nuovo, un po' più profondo e, dal terzo livello, con un quinto colore. Però ogni sei colpi che non fanno scoppiare niente l'intero soffitto scende di una fila, e se una bolla supera la linea rossa la partita è finita."
+      ]
+    },
+    { "h": "Comandi", "controls": true },
+    {
+      "h": "Punti e livelli",
+      "p": [
+        "Ogni bolla che scoppi vale 10 punti, e un gruppo di cinque o più ti dà in aggiunta un bonus di 50 punti. Anche le bolle che cadono perché hanno perso il sostegno valgono 10 punti ciascuna, quindi un colpo ben piazzato che stacca un intero grappolo può valere molto più delle tre bolle che ha fatto scoppiare.",
+        "Completare un livello vale 150 punti più 50 per livello, quindi il bonus del primo livello è di 200. Il primo livello parte con cinque file e quattro colori; il terzo aggiunge una sesta fila e un quinto colore, il viola. Il soffitto scende ogni sei colpi a vuoto, quindi se continui a far scoppiare bolle lo schema resta in alto."
+      ],
+      "table": {
+        "head": ["Cosa è successo", "Punti"],
+        "rows": [
+          ["Una bolla scoppiata", "10"],
+          ["Gruppo di cinque o più", "50 di bonus"],
+          ["Una bolla caduta", "10"],
+          ["Bonus per livello completato", "150 + 50 per livello"]
+        ]
+      }
+    },
+    {
+      "h": "Medaglie delle bolle",
+      "table": {
+        "head": ["Medaglia", "Punti"],
+        "rows": [
+          ["🫧 Primo scoppio", "Meno di 100"],
+          ["🎯 Tiratore scelto", "Da 100 a 249"],
+          ["💥 Esperto di bolle", "Da 250 a 499"],
+          ["🌈 Maestro delle bolle", "Da 500 a 899"],
+          ["🏆 Svuotaschemi", "Da 900 a 1.499"],
+          ["👑 Campione delle bolle", "1.500 o più"]
+        ]
+      }
+    },
+    {
+      "h": "Dalla sala giochi al browser",
+      "p": [
+        "Gli sparabolle nascono con Puzzle Bobble, uscito nel 1994 per Taito e conosciuto fuori dal Giappone come Bust-A-Move. Due draghetti sparavano bolle colorate contro uno schema, e unendone tre le facevano scoppiare: la stessa regola di questo gioco. I draghetti, Bubblun e Bobblun, erano già famosi grazie a Bubble Bobble, il cabinato Taito del 1986 in cui intrappolavano i nemici nelle bolle per poi farli scoppiare.",
+        "Dieci anni dopo l'idea è approdata sul web, dove un semplice Bubble Shooter da giocare col mouse è diventato uno dei giochi casual più giocati degli anni 2000. Niente vite, niente timer, solo mira e scoppio: da allora la formula è cambiata pochissimo, perché non ce n'era bisogno. Questa versione mantiene le regole classiche: quattro colori all'inizio, un quinto dal terzo livello e un soffitto che scende quando smetti di far scoppiare bolle."
+      ]
+    },
+    {
+      "h": "Consigli per far scoppiare più bolle",
+      "ol": [
+        "Mira alla base di un grappolo, non alla cima. Facendo scoppiare le bolle più in basso di un gruppo stacchi tutto quello che sta sopra, e le bolle che cadono valgono quanto quelle scoppiate.",
+        "Sfrutta le pareti. La bolla rimbalza una volta sulla parete laterale, quindi un tiro di sponda può raggiungere un colore nascosto dietro una colonna che non riesci a colpire dritto.",
+        "Segui la linea tratteggiata. Mostra il rimbalzo e si ferma dove atterrerà la bolla, così puoi controllare un tiro difficile prima di spararlo.",
+        "Pensa ai colori. Il cannone carica sempre un colore ancora presente nello schema, e la bolla successiva è mostrata accanto al cannone: ragiona due tiri avanti, non uno.",
+        "Quando puoi, elimina del tutto un colore. Con meno colori in gioco, il cannone ti carica più spesso quelli che ti servono.",
+        "Sul telefono, trascina con un pollice per mirare e tocca il pulsante per sparare con l'altro. Il cannone segue il dito, quindi puoi correggere la mira fino all'ultimo istante."
+      ]
+    },
+    {
+      "h": "Altri giochi arcade",
+      "p": [
+        "Per un altro classico da \"ancora una partita\", distruggi i mattoni in [[brick-breaker]] o affetta la frutta in [[fruit-slice]]. Se preferisci mettere alla prova la memoria invece della mira, ripeti la sequenza in [[simon-says]]. Trovi tutti i giochi veloci da \"ancora una partita\" nei [[cat:arcade|giochi arcade]]."
+      ]
+    },
+    {
+      "h": "Domande",
+      "faq": [
+        ["Quante bolle devo unire?", "Tre o più dello stesso colore, a contatto tra loro. Una coppia non scoppia: la bolla resta semplicemente attaccata allo schema."],
+        ["Che fine fanno le bolle rimaste appese?", "Cadono. Qualsiasi bolla non più collegata al soffitto precipita fuori dallo schema non appena il tiro si conclude, e vale 10 punti."],
+        ["Quando scende il soffitto?", "Ogni sei colpi che non fanno scoppiare niente. I colpi che fanno scoppiare bolle azzerano il conteggio, quindi se continui a colpire lo schema resta in alto. Il conto alla rovescia è mostrato in cima allo schermo."],
+        ["Posso fare rimbalzare i tiri sulle pareti?", "Sì. La bolla rimbalza una volta sulle pareti di sinistra e di destra, e la linea di mira tratteggiata mostra il rimbalzo, così puoi raggiungere i colori nascosti dietro altre bolle."],
+        ["Cosa succede se le bolle superano la linea rossa?", "La partita finisce subito. La linea rossa tratteggiata vicino al fondo è l'ultima difesa: qualsiasi bolla la tocchi chiude la partita, anche in un livello che stavi per completare."],
+        ["Quanti colori ci sono?", "All'inizio quattro: rosso, blu, verde e giallo. Dal terzo livello si aggiunge un quinto colore, il viola, e lo schema parte con una fila in più."],
+        ["Il mio record viene salvato?", "Sì. Il tuo punteggio migliore viene salvato in questo browser su questo dispositivo, ed è mostrato in cima allo schermo e nella schermata iniziale."],
+        ["È il Bubble Shooter ufficiale?", "No. Sparabolle è un gioco nostro, creato per questo sito e ispirato a un genere classico. Non è affiliato né approvato dai suoi proprietari. Bubble Shooter è un marchio del rispettivo proprietario."]
+      ]
+    }
+  ],
+  "nameNote": "«Sparabolle»: nome generico del genere in italiano, usato da Poki Italia (poki.com/it/sparabolle «Giochi di Sparabolle») e da CrazyGames IT; la marca Bubble Shooter solo in aka."
+}

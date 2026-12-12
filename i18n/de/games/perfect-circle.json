@@ -1,0 +1,88 @@
+{
+  "title": "Perfekter Kreis",
+  "aka": ["perfekten kreis zeichnen", "perfekter kreis spiel", "kreis zeichnen spiel", "kreis zeichnen test", "wie rund ist dein kreis", "kreis freihand zeichnen", "perfect circle", "kreis malen challenge"],
+  "seoTitle": "Perfekter Kreis – Kannst du einen perfekten Kreis zeichnen?",
+  "description": "Zeichne in einem Zug einen Kreis um den Planeten und sieh, wie rund er ist, auf ein Zehntelprozent genau. Abzeichen von Kartoffel bis Giottos O.",
+  "tagline": "Zeichne eine Umlaufbahn. Wie rund schaffst du es?",
+  "time": "1 min",
+  "lede": "Kannst du freihand einen perfekten Kreis zeichnen? Es ist einer der ältesten Tests für eine ruhige Hand, und hier zeichnest du ihn als Umlaufbahn: eine einzige saubere Schleife um einen kleinen blauen Planeten, in einem Zug. Das Spiel misst auf ein Zehntelprozent genau, wie rund er ist, zeigt dir den perfekten Kreis, den du treffen wolltest, und schickt einen kleinen Mond auf deiner Bahn auf die Reise.",
+  "controls": [
+    ["Drücken und um den Planeten ziehen", "Deinen Kreis mit der Maus oder einem Finger zeichnen"],
+    ["Einmal ganz herum", "Das Spiel bewertet den Kreis, sobald du wieder am Startpunkt bist"],
+    ["Finger oder Maustaste loslassen", "Früher aufhören (kostet ein paar Punkte)"],
+    ["Taste Nochmal zeichnen", "Jederzeit einen neuen Versuch starten"]
+  ],
+  "sections": [
+    {
+      "h": "So spielst du Perfekter Kreis",
+      "p": [
+        "Drück irgendwo in den Himmel und zeichne eine Schleife um den Planeten, ohne den Finger oder die Maustaste loszulassen. Deine Linie leuchtet grün, wo sie einem runden Kreis folgt, und wird gelb, orange und schließlich rot, wo sie davon abweicht. Die große Zahl oben zeigt, wie rund dein Kreis bisher ist.",
+        "Sobald du einmal ganz herum bist, bewertet das Spiel deinen Kreis, zeichnet den perfekten Kreis als gestrichelte Linie ein und lässt einen Mond auf deiner Umlaufbahn kreisen. Es gibt nur drei Regeln: um den Planeten herum, nicht durch ihn hindurch; der Kreis muss mehr als doppelt so breit sein wie der Planet; und du musst mindestens fast ganz herumkommen. Hörst du etwas zu früh auf, kostet jedes fehlende Grad 0,15 Punkte."
+      ]
+    },
+    { "h": "Steuerung", "controls": true },
+    {
+      "h": "So wird gezählt",
+      "p": [
+        "Das Spiel misst den Abstand von der Mitte des Planeten zu Punkten, die gleichmäßig auf deiner Linie verteilt sind. Der Durchschnitt dieser Abstände ist der Radius deines Kreises, und die Wertung hängt davon ab, wie weit die Linie davon abweicht. Durch die gleichmäßigen Abstände zählen langsame, vorsichtige Stellen der Linie nicht mehr als schnelle.",
+        "Ein Kreis, der genau auf seinem Radius bleibt, bekommt 100 %. Jedes Prozent durchschnittliche Abweichung zieht 4,5 Punkte ab, ein Kreis, dessen Radius im Schnitt um 2 % schwankt, kommt also auf etwa 91 %. Wer zu früh aufhört, verliert 0,15 Punkte für jedes ausgelassene Grad."
+      ]
+    },
+    {
+      "h": "Umlaufbahn-Abzeichen",
+      "table": {
+        "head": ["Abzeichen", "Wertung"],
+        "rows": [
+          ["🥔 Kartoffel", "Unter 50 %"],
+          ["🥚 Ei", "50 % bis 69,9 %"],
+          ["🍪 Keks", "70 % bis 79,9 %"],
+          ["🍊 Orange", "80 % bis 87,9 %"],
+          ["🌕 Vollmond", "88 % bis 93,9 %"],
+          ["🔮 Kristallkugel", "94 % bis 96,9 %"],
+          ["⭕ Giottos O", "97 % oder mehr"]
+        ]
+      }
+    },
+    {
+      "h": "Die Geschichte von Giottos O",
+      "p": [
+        "Das höchste Abzeichen ist nach einer Geschichte benannt, die Giorgio Vasari in seinen 1550 erschienenen Künstlerviten erzählt. Papst Benedikt XI. soll einen Höfling ausgeschickt haben, um Probezeichnungen von Malern einzusammeln, damit er entscheiden konnte, wer den Petersdom in Rom ausschmücken sollte. Als der Höfling bei Giotto in Florenz ankam, nahm der Maler ein Blatt Papier und eine in Rot getauchte Feder, presste den Arm an die Seite, um ihn zu einem Zirkel zu machen, und zeichnete einen einzigen Kreis.",
+        "Der Höfling glaubte, man mache sich über ihn lustig, doch der Papst und seine Berater verstanden: Ein so runder Kreis, freihand in einem Zug gezeichnet, zeigte mehr Können als jedes Bild. Die Geschichte bescherte der Toskana eine Redensart, „runder als Giottos O“, die laut Vasari ein Witz war, denn das Wort tondo bedeutete sowohl vollkommen rund als auch begriffsstutzig."
+      ]
+    },
+    {
+      "h": "Tipps für einen runderen Kreis",
+      "ol": [
+        "Beweg den Arm aus dem Ellbogen oder der Schulter, nicht aus dem Handgelenk, so wie Giotto seinen Arm an die Seite presste.",
+        "Zeichne gleichmäßig in mittlerem Tempo. Ganz langsam wird die Linie zittrig, und wer hetzt, drückt den Kreis zu einem Oval platt.",
+        "Schau auf den Planeten in der Mitte statt auf deine Fingerspitze und denk daran, rundherum denselben Abstand zu ihm zu halten.",
+        "Zeichne größer. Bei kleinen Kreisen wird jedes winzige Wackeln zu einem großen Prozentsatz.",
+        "Auf dem Handy leg die Handkante auf den Bildschirmrand oder den Tisch, damit sie ruhig bleibt.",
+        "Atme durch und zeichne in einer fließenden Bewegung. Zögern am Anfang sieht man später als Delle."
+      ]
+    },
+    {
+      "h": "Warum Kreise so schwer zu zeichnen sind",
+      "p": [
+        "Dein Arm funktioniert wie eine Reihe von Scharnieren. Damit eine Fingerspitze einen Kreis beschreibt, müssen Schulter, Ellbogen und Handgelenk genau im richtigen Moment schneller und langsamer werden, und jede Abweichung macht aus dem Kreis ein Ei oder ein Oval. Die meisten Menschen zeichnen außerdem in manche Richtungen etwas schneller als in andere, wodurch eine Seite des Kreises ausbeult.",
+        "Auch in der Mathematik sind Kreise etwas Besonderes: Von allen Formen, die man mit einer Linie bestimmter Länge zeichnen kann, umschließt der Kreis die größte Fläche. Seifenblasen zeigen dasselbe in drei Dimensionen: Eine runde Blase fasst mit der wenigsten Seifenhaut die meiste Luft, deshalb schweben Seifenblasen als Kugeln."
+      ]
+    },
+    {
+      "h": "Mehr Geschicklichkeitstests",
+      "p": [
+        "Eine ruhige Hand ist eine Fähigkeit, Tempo eine andere. Finde im [[reaction-time-test]] heraus, wie schnell du reagierst, oder im [[typing-speed-test]], wie viele Wörter pro Minute du schaffst. Wenn es ruhiger sein soll, kombinier in [[endless-craft]] Neues miteinander. Alle Tests findest du unter [[cat:skill|Geschicklichkeitsspiele]]."
+      ]
+    },
+    {
+      "h": "Fragen",
+      "faq": [
+        ["Wo muss ich anfangen?", "Wo du willst, in jedem Abstand zum Planeten. Im Uhrzeigersinn und gegen den Uhrzeigersinn klappt beides."],
+        ["Warum hat mein Kreis keine Wertung bekommen?", "Er muss um den Planeten herumgehen, ohne ihn zu berühren, mehr als doppelt so breit sein wie der Planet und mindestens fast ganz herumführen. Die Meldung oben sagt dir, welche Regel du verfehlt hast."],
+        ["Geht es mit Maus oder Finger leichter?", "Beides funktioniert. Mit der Maus ist man meist ruhiger, mit dem Finger fühlt es sich natürlicher an. Deine Bestwertung zählt in beiden Fällen."],
+        ["Wird meine Bestwertung gespeichert?", "Ja. Deine Bestwertung und die Zahl deiner Versuche werden in diesem Browser auf diesem Gerät gespeichert."]
+      ]
+    }
+  ],
+  "nameNote": "„Perfekter Kreis“: beschreibender deutscher Name; deutsche Spieler suchen „perfekten Kreis zeichnen“ oder „Kreis zeichnen Spiel“ (in aka), der englische Name „Perfect Circle“ steht nur in aka."
+}

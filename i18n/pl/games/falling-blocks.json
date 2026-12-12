@@ -1,0 +1,98 @@
+{
+  "title": "Spadające klocki",
+  "aka": ["tetris", "tetris online", "tetris za darmo", "gra w klocki", "klocki online", "spadające klocki online", "gra tetris za darmo", "klasyczny tetris", "układanie klocków"],
+  "seoTitle": "Spadające klocki – graj online za darmo",
+  "description": "Graj w Spadające klocki za darmo: obracaj klocki, zapełniaj całe linie i celuj w Czwórkę. Co 10 linii gra przyspiesza. Bez pobierania.",
+  "tagline": "Układaj spadające klocki i czyść pełne linie – cztery naraz to Czwórka.",
+  "time": "5 min",
+  "lede": "Klasyka spadających klocków w twojej przeglądarce. Siedem kształtów – I, O, T, S, Z, J i L – spada po jednym z góry studni o szerokości 10 pól. Przesuwaj każdy w lewo lub w prawo, obracaj go na miejsce i zapełnij cały rząd, żeby go wyczyścić. Zostawiaj dziury, a wieża będzie rosnąć; wyczyść cztery linie jednym klockiem I, a zdobędziesz Czwórkę. Pierwszy poziom celowo zaczyna się powoli, a potem co 10 linii klocki spadają coraz szybciej.",
+  "controls": [
+    ["Strzałka w lewo / w prawo", "Przesuwanie spadającego klocka"],
+    ["Strzałka w górę lub X", "Obrót klocka"],
+    ["Strzałka w dół", "Przyspieszone opadanie (+1 punkt za każde pole)"],
+    ["Space", "Natychmiastowy zrzut – klocek od razu ląduje na dole (+2 punkty za każde pole)"],
+    ["Przyciski pod planszą", "Przesuwanie, obracanie i zrzucanie na telefonie"],
+    ["Przycisk pauzy u góry", "Pauza (gra zatrzymuje się też sama, gdy przełączysz kartę)"]
+  ],
+  "sections": [
+    {
+      "h": "Jak grać w Spadające klocki",
+      "p": [
+        "Naciśnij Zacznij układać, a pierwszy klocek zacznie spadać. Strzałkami – albo dużymi przyciskami pod planszą na telefonie – przesuwasz go w lewo lub w prawo, obracasz i zrzucasz. Każdy klocek zostaje tam, gdzie wylądował, więc myśl o krok do przodu: okienko Następny po prawej zawsze pokazuje, co nadchodzi.",
+        "Gdy rząd jest całkowicie zapełniony, znika i daje punkty, a wszystko nad nim opada niżej. Jedna linia to 100 punktów, dwie – 300, trzy – 500, a wszystkie cztery naraz jednym prostym klockiem I – 800. Takie wyczyszczenie czterech linii to Czwórka, warta osiem razy więcej niż pojedyncza linia, więc opłaca się zostawić z jednej strony wolną kolumnę na klocek I.",
+        "Gra kończy się, gdy wieża sięgnie góry i nowy klocek nie ma gdzie wylądować. Twój najlepszy wynik zapisuje się w tej przeglądarce, a półprzezroczysty cień pod spadającym klockiem pokazuje dokładnie, gdzie wyląduje."
+      ]
+    },
+    { "h": "Sterowanie", "controls": true },
+    {
+      "h": "Punkty i poziomy",
+      "p": [
+        "Punkty zdobywasz za czyszczenie linii, a wartość linii rośnie z poziomem: tabela poniżej podaje wartość bazową, którą mnoży się przez twój aktualny poziom. Szybkie zrzucanie też się opłaca – jeden punkt za każde pole przyspieszonego opadania strzałką w dół i dwa za każde pole natychmiastowego zrzutu klawiszem Space.",
+        "Na pierwszym poziomie klocek opada mniej więcej raz na sekundę. Co 10 wyczyszczonych linii poziom rośnie, a klocki spadają szybciej – na poziomie 5 mniej więcej dwa razy szybciej, a na poziomie 10 około trzy razy szybciej. Ostatniego poziomu nie ma: liczy się tylko to, jak długo dasz radę nadążyć."
+      ],
+      "table": {
+        "head": ["Co się stało", "Punkty"],
+        "rows": [
+          ["Jedna linia", "100 × poziom"],
+          ["Dwie linie naraz", "300 × poziom"],
+          ["Trzy linie naraz", "500 × poziom"],
+          ["Cztery linie – Czwórka", "800 × poziom"],
+          ["Przyspieszone opadanie, za pole", "1"],
+          ["Natychmiastowy zrzut, za pole", "2"]
+        ]
+      }
+    },
+    {
+      "h": "Odznaki",
+      "table": {
+        "head": ["Odznaka", "Punkty"],
+        "rows": [
+          ["🧱 Układacz klocków", "Poniżej 500"],
+          ["🎯 Pogromca linii", "500 do 1499"],
+          ["💥 Mistrz kombinacji", "1500 do 2999"],
+          ["🌈 Władca linii", "3000 do 4999"],
+          ["🏆 Klockowy czempion", "5000 do 7999"],
+          ["👑 Arcymistrz", "8000 lub więcej"]
+        ]
+      }
+    },
+    {
+      "h": "Od automatu do przeglądarki",
+      "p": [
+        "Tetrisa stworzył w 1985 roku Aleksiej Pażytnow, naukowiec z Akademii Nauk ZSRR w Moskwie. Nazwa łączy „tetra” – po grecku cztery, bo każdy klocek składa się z czterech kwadratów – z tenisem, ulubionym sportem Pażytnowa. Pierwsza wersja działała na komputerze Elektronika 60, a klocki zbudowane były ze znaków tekstowych.",
+        "Gra podbiła świat w 1989 roku na Nintendo Game Boyu, dołączana do samej konsoli, i stała się jedną z najlepiej sprzedających się gier w historii – sama ta wersja rozeszła się w ponad 100 milionach egzemplarzy. Spadające klocki i polowanie na czterolinijkowego Tetrisa skopiowano od tamtej pory w setkach gier, ale pierwotna zasada nigdy się nie zmieniła: zapełnij linię, wyczyść linię i nie pozwól, by wieża sięgnęła góry."
+      ]
+    },
+    {
+      "h": "Porady, jak układać lepiej",
+      "ol": [
+        "Zostaw studnię. Trzymaj jedną kolumnę pustą z boku, żeby prosty klocek I zawsze mógł do niej wpaść i dać Czwórkę – cztery linie naraz są warte tyle, co osiem pojedynczych.",
+        "Patrz na okienko Następny. Po prawej widać kolejny klocek; zaplanuj miejsce dla obu, zanim położysz pierwszy.",
+        "Graj płasko. Równy wierzch bez głębokich dziur zapełnia się dużo łatwiej niż poszarpana linia – dziury zakopane pod innymi klockami wyczyścisz dopiero po usunięciu linii nad nimi.",
+        "Korzystaj z cienia. Półprzezroczysty zarys pod spadającym klockiem pokazuje dokładnie, gdzie wyląduje, więc możesz sprawdzić trudny zrzut, zanim się zdecydujesz.",
+        "Zrzucaj szybko, decyduj jeszcze szybciej. Przyspieszone opadanie daje punkt za pole, a natychmiastowy zrzut dwa, ale prawdziwy zysk to czas: szybki, pewny zrzut zostawia więcej czasu na przemyślenie następnego klocka.",
+        "Na telefonie przytrzymaj przycisk, żeby przesuwać dalej. Naciśnij i przytrzymaj ◀ lub ▶, aby przejechać przez planszę, i stuknij ⟳ raz na każdy obrót o ćwierć."
+      ]
+    },
+    {
+      "h": "Więcej gier logicznych",
+      "p": [
+        "Jeśli wolisz spokojniejszą łamigłówkę, przesuwaj i łącz kafelki w grze [[2048]] albo dopasowuj klocki do planszy w grze [[block-puzzle]]. Jeśli chcesz sprawdzić raczej pamięć niż układanie, odwracaj karty w grze [[memory-match]]. Wszystkie łamigłówki znajdziesz w dziale [[cat:puzzle|gry logiczne]]."
+      ]
+    },
+    {
+      "h": "Pytania",
+      "faq": [
+        ["Jak obrócić klocek?", "Naciśnij strzałkę w górę lub X na klawiaturze albo stuknij przycisk ⟳ pod planszą na telefonie. Klocek obraca się zgodnie z ruchem wskazówek zegara, a jeśli przylega do ściany albo innego klocka, przesuwa się o jedno pole w bok, żeby się zmieścić."],
+        ["Co to jest Czwórka?", "Wyczyszczenie czterech linii jednym klockiem – potrafi to tylko prosty klocek I, bo tylko on ma cztery pola wysokości albo szerokości. Jest warta 800 punktów razy twój poziom, czyli najwięcej za jeden ruch w całej grze."],
+        ["Jak szybko spadają klocki?", "Na pierwszym poziomie mniej więcej raz na sekundę. Co 10 wyczyszczonych linii poziom rośnie i tempo przyspiesza, więc na poziomie 5 klocki spadają mniej więcej dwa razy szybciej niż na początku."],
+        ["Co to jest cień klocka?", "Półprzezroczysty zarys pod spadającym klockiem pokazuje dokładnie, gdzie wyląduje, jeśli zrzucisz go teraz. Podąża za klockiem, gdy go przesuwasz i obracasz, więc nie ma niespodzianek."],
+        ["Czy mogę odłożyć klocek na później?", "Nie w tej wersji – nie ma tu schowka. Okienko Następny pokazuje nadchodzący klocek, więc sztuka polega na planowaniu dwóch klocków do przodu, a nie na odkładaniu jednego."],
+        ["Co się dzieje, gdy wieża sięgnie góry?", "Gra kończy się w chwili, gdy nowy klocek nie ma gdzie wylądować. Twój wynik, linie i poziom pojawiają się na karcie z wynikiem, a najlepszy wynik zapisuje się w tej przeglądarce."],
+        ["Czy mój rekord się zapisuje?", "Tak. Najlepszy wynik zapisuje się w tej przeglądarce na tym urządzeniu i jest widoczny u góry ekranu oraz na karcie startowej."],
+        ["Czy to oficjalny Tetris?", "Nie. Spadające klocki to nasza własna gra, stworzona dla tej strony i zainspirowana klasycznym gatunkiem. Nie jest powiązana z The Tetris Company ani przez nią popierana. Tetris jest znakiem towarowym swojego właściciela."]
+      ]
+    }
+  ],
+  "nameNote": "„Spadające klocki”: opisowa nazwa gatunku używana w Polsce (gry „w klocki” na poyo.ai/pl, Poki i FRVR po polsku); „tetris” tylko w aka i w odpowiedzi o oficjalnej grze."
+}

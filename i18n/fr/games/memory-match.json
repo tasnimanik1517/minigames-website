@@ -1,0 +1,87 @@
+{
+  "title": "Jeu de mémoire",
+  "aka": ["memory", "jeu de memory", "mémory en ligne", "jeu des paires", "jeu de paires", "retrouver les paires", "jeu de mémoire en ligne", "memory gratuit"],
+  "seoTitle": "Jeu de mémoire – Memory de paires gratuit, 1 ou 2 joueurs",
+  "description": "Jeu de mémoire gratuit en ligne : retournez deux cartes, trouvez les paires et gagnez trois étoiles. Quatre tailles, quatre thèmes, seul ou à deux.",
+  "tagline": "Retournez, mémorisez, associez. Décrocherez-vous trois étoiles ?",
+  "time": "1–4 min",
+  "lede": "Le grand classique du jeu de paires, en version souriante. Retournez deux cartes à la fois et gardez chaque paire trouvée. Jouez seul contre le chrono et votre nombre de coups, ou chacun votre tour avec un ami sur le même écran, avec des animaux, des friandises, des créatures marines ou des images de l'espace sur les cartes.",
+  "controls": [
+    ["Cliquez ou touchez une carte", "La retourner"],
+    ["Flèches", "Passer d'une carte à l'autre"],
+    ["Entrée ou Espace", "Retourner la carte sélectionnée"]
+  ],
+  "sections": [
+    {
+      "h": "Comment jouer au jeu de mémoire",
+      "p": [
+        "Toutes les cartes commencent face cachée, et chaque image figure sur exactement deux d'entre elles. Retournez deux cartes au choix. Si les images sont identiques, la paire reste face visible. Sinon, les deux cartes se retournent, et à vous de retenir ce qui se trouvait où.",
+        "En solo, chaque paire de cartes retournée compte pour un coup, et le chrono démarre avec votre première carte. Trouvez toutes les paires en un minimum de coups."
+      ]
+    },
+    { "h": "Commandes", "controls": true },
+    {
+      "h": "Tailles et étoiles",
+      "p": [
+        "Choisissez le nombre de cartes dans les options sous le plateau. Vos étoiles dépendent du nombre de coups qu'il vous a fallu, par rapport au nombre de paires."
+      ],
+      "table": {
+        "head": ["Taille", "Cartes", "Paires", "3 étoiles", "2 étoiles"],
+        "rows": [
+          ["Facile", "12", "6", "9 coups ou moins", "14 ou moins"],
+          ["Normal", "16", "8", "12 ou moins", "18 ou moins"],
+          ["Difficile", "20", "10", "15 ou moins", "22 ou moins"],
+          ["Expert", "30", "15", "23 ou moins", "33 ou moins"]
+        ]
+      }
+    },
+    {
+      "h": "À deux sur le même écran",
+      "p": [
+        "Passez en mode 2 joueurs et faites passer l'appareil de main en main. La pastille en haut s'allume pour le joueur dont c'est le tour. Trouvez une paire et vous marquez un point et rejouez ; ratez et la main passe à l'autre joueur. Quand la dernière paire est trouvée, le joueur qui a le plus de paires gagne, et en cas d'égalité, c'est match nul.",
+        "À deux, il ne s'agit pas seulement de votre propre mémoire : chaque carte que votre adversaire retourne est une information gratuite pour vous. Suivez donc ses tours aussi attentivement que les vôtres."
+      ]
+    },
+    {
+      "h": "Thèmes d'images",
+      "dl": [
+        ["Animaux", "Pandas, renards, hiboux, grenouilles, licornes et bien d'autres : le thème le plus facile pour les jeunes joueurs, car chaque image a un nom qu'ils connaissent."],
+        ["Friandises", "Beignets, cupcakes, sucettes et gâteaux. Plusieurs images partagent les mêmes couleurs, ce qui rend ce thème un peu plus difficile."],
+        ["Océan", "Poissons, pieuvres, crabes, tortues et baleines sur des cartes d'un bleu doux."],
+        ["Espace", "Fusées, planètes, comètes et astronautes sur des cartes sombres, avec quelques images qui se ressemblent exprès."]
+      ]
+    },
+    {
+      "h": "Comment retenir plus de cartes",
+      "ol": [
+        "Dites le nom de l'image dans votre tête quand une carte se retourne : « renard, en haut à gauche ». Les mots se retiennent mieux que les images seules.",
+        "Retournez les cartes dans un ordre fixe, par exemple rangée par rangée, pour toujours savoir quelles cartes vous avez déjà vues.",
+        "Quand votre première carte montre une image déjà vue, retournez sa jumelle. Quand elle est nouvelle, retournez une carte que vous n'avez pas encore vue : vous aurez peut-être de la chance, et sinon, vous aurez découvert une carte de plus.",
+        "Regroupez les cartes que vous connaissez en petits ensembles, comme « la paire du coin » ou « les deux chats de la rangée du milieu ».",
+        "Ne gaspillez pas de coups sur des cartes dont vous savez déjà qu'elles ne vont pas ensemble."
+      ]
+    },
+    {
+      "h": "Pourquoi c'est plus difficile qu'il n'y paraît",
+      "p": [
+        "Votre mémoire de travail, celle qui garde les choses en tête sur le moment, ne retient qu'une poignée d'éléments à la fois. Les chercheurs débattent depuis longtemps du chiffre exact : le célèbre article de George Miller, en 1956, en suggérait environ sept, et des travaux plus récents penchent plutôt pour quatre blocs chez la plupart des gens. Un plateau de 30 cartes dépasse largement cette limite, et c'est pourquoi les astuces ci-dessus – nommer et regrouper – font une telle différence.",
+        "Le jeu lui-même est ancien et porte de nombreux noms. Dans les pays anglophones, on l'appelle souvent Concentration, du nom d'un jeu télévisé américain construit autour de lui, et en Grande-Bretagne il est connu sous les noms de Pairs ou Pelmanism."
+      ]
+    },
+    {
+      "h": "Plus de jeux à essayer",
+      "p": [
+        "Entraînez une autre compétence avec le [[reaction-time-test]], ou affrontez un ami au [[tic-tac-toe]]. Pour une partie de découverte tranquille, essayez [[endless-craft]]. D'autres jeux à deux vous attendent dans [[cat:two-player|jeux à 2 joueurs]]."
+      ]
+    },
+    {
+      "h": "Questions",
+      "faq": [
+        ["Mes meilleurs scores sont-ils enregistrés ?", "Oui. Votre meilleur résultat pour chaque taille – le moins de coups d'abord, puis le temps le plus court – est enregistré sur cet appareil."],
+        ["Est-ce adapté aux enfants ?", "Oui. Le mode Facile avec le thème Animaux est un début tout en douceur, et aucun chrono ne met fin à la partie : personne ne manque de temps."],
+        ["Le plateau change-t-il à chaque partie ?", "Oui. Les images sont choisies au hasard dans le thème et mélangées à chaque fois."]
+      ]
+    }
+  ],
+  "nameNote": "« Jeu de mémoire » : nom générique clair ; en France on dit très souvent « Memory », mais c'est une marque de Ravensburger, donc gardé dans aka avec « jeu des paires »."
+}

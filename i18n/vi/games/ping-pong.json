@@ -1,0 +1,75 @@
+{
+  "title": "Bóng Bàn",
+  "aka": ["game bóng bàn", "chơi bóng bàn online", "bóng bàn với máy", "ping pong", "game ping pong", "pong", "game pong cổ điển", "bóng bàn retro", "game đánh bóng"],
+  "seoTitle": "Bóng Bàn – Game Bóng Bàn Retro Đấu Với Máy Miễn Phí",
+  "description": "Chơi Bóng Bàn miễn phí: trận đấu vợt retro với máy. Đánh bóng vượt qua vợt của máy – ai được 7 điểm trước thì thắng. Không cần tải về.",
+  "tagline": "Trận đấu vợt retro. Ai được 7 điểm trước thì thắng.",
+  "time": "2 phút",
+  "lede": "Game đã mở đầu tất cả: một quả bóng, hai cây vợt và cuộc đua tới 7 điểm. Bạn giữ phía dưới bàn, máy giữ phía trên, và mỗi pha đánh qua lại lại nhanh hơn một chút. Kéo vợt của bạn – hoặc điều khiển bằng phím mũi tên – và đưa bóng tới chỗ máy không có mặt.",
+  "controls": [
+    ["Kéo bằng chuột hoặc ngón tay", "Di chuyển vợt sang trái và phải"],
+    ["Phím mũi tên hoặc A / D", "Trượt vợt"],
+    ["Nút Tạm dừng ở phía trên", "Dừng trận đấu một lát"]
+  ],
+  "sections": [
+    {
+      "h": "Cách chơi Bóng Bàn",
+      "p": [
+        "Nhấn Bắt đầu trận đấu và bóng được giao từ giữa bàn. Trượt vợt tới đón bóng và đánh trả về phía của máy. Nếu bóng lọt qua vợt của máy, bạn ghi điểm; nếu bóng lọt qua vợt của bạn, máy ghi điểm. Bên nào được 7 điểm trước thì thắng trận.",
+        "Bóng nhanh dần sau mỗi lần chạm vợt, nên các pha qua lại bắt đầu nhẹ nhàng và kết thúc dồn dập. Vị trí bóng chạm vợt quyết định hướng bay tiếp theo: chạm giữa vợt thì bóng bay thẳng, đỡ bằng mép vợt thì bóng vọt đi theo góc gắt. Hãy tận dụng điều đó để nhắm vào những góc mà máy không với tới."
+      ]
+    },
+    { "controls": true, "h": "Cách điều khiển" },
+    {
+      "h": "Cách tính điểm",
+      "p": [
+        "Mỗi pha bóng đều kết thúc bằng một điểm cho một bên. Không có mạng và không có cơ hội thứ hai – trận đấu là cuộc đua thẳng tới 7 điểm, và bảng điểm ở giữa bàn đếm suốt cả trận."
+      ],
+      "table": {
+        "head": ["Tình huống", "Điểm"],
+        "rows": [
+          ["Bóng vượt qua vợt của máy", "Bạn được 1 điểm"],
+          ["Bóng vượt qua vợt của bạn", "Máy được 1 điểm"],
+          ["Bên đạt 7 điểm trước", "Thắng trận"],
+          ["Pha qua lại dài nhất của bạn", "Hiện trên thẻ kết quả"]
+        ]
+      }
+    },
+    {
+      "h": "Trò chơi điện tử đầu tiên ai cũng từng chơi",
+      "p": [
+        "Pong được Atari phát hành năm 1972 và là trò chơi điện tử đầu tiên thành công về mặt thương mại. Nolan Bushnell và Allan Alcorn làm nó như một bài tập luyện tay nghề – một game bóng bàn đơn giản với hai cây vợt và quả bóng vuông – và bản mẫu đầu tiên, đặt trong một quán bar ở Sunnyvale, California, thu được nhiều đồng xu tới mức hộp tiền bị kẹt chỉ sau vài ngày.",
+        "Game thành công vì ai cũng hiểu được trong năm giây: di chuyển vợt, đánh bóng, đừng để bóng lọt qua. Sự đơn giản đó biến Pong thành khuôn mẫu cho cả thời kỳ arcade, và tới nay nó vẫn là game đánh qua lại thuần túy nhất bạn có thể chơi – không vật phẩm tăng sức mạnh, không màn chơi, chỉ có bạn, quả bóng và cây vợt ở phía bên kia."
+      ]
+    },
+    {
+      "h": "Mẹo để thắng máy",
+      "ol": [
+        "Đứng gần giữa khi bóng đang ở phía của máy: từ giữa bàn, bạn kịp với tới cả hai góc.",
+        "Nhắm bằng mép vợt. Bóng chạm gần mép sẽ bay đi theo góc dốc mà máy khó đỡ.",
+        "Đừng đuổi theo bóng – hãy di chuyển sớm. Nhìn xem bóng đang bay tới đâu, chứ không phải bóng đang ở đâu.",
+        "Khi pha bóng nhanh lên, hãy chỉnh từng chút một. Những cú lướt dài sẽ đi quá đà và để trống phần bàn của bạn.",
+        "Máy lùi về giữa bàn trong lúc bóng bay về phía bạn. Một cú đánh góc gắt ngay sau khi bạn trả bóng sẽ bắt máy ở sai vị trí."
+      ]
+    },
+    {
+      "h": "Thêm game arcade",
+      "p": [
+        "Nếu bạn thích nảy bóng, hãy phá cả bức tường trong [[brick-breaker]] hoặc giữ chú chim trên không trong [[flying-bird]]. Muốn thử phản xạ nhanh hơn nữa, hãy chơi [[dino-runner]]. Mọi game arcade đều có trong [[cat:arcade|game arcade]]."
+      ]
+    },
+    {
+      "faq": [
+        ["Làm sao di chuyển vợt?", "Kéo chuột hoặc ngón tay ở bất cứ đâu trên bàn, hoặc dùng phím mũi tên trái và phải (A và D cũng được)."],
+        ["Bao nhiêu điểm thì thắng trận?", "Ai được 7 điểm trước. Không có mạng – mỗi pha bóng đều kết thúc bằng một điểm cho một bên."],
+        ["Bóng có nhanh dần không?", "Có. Bóng nhanh hơn một chút sau mỗi lần chạm vợt, nên những pha qua lại dài trở thành bài kiểm tra phản xạ thật sự."],
+        ["Có nhắm hướng bóng được không?", "Được. Chỗ bóng chạm vợt quyết định góc bay: giữa vợt đưa bóng đi thẳng, hai mép vợt đưa bóng đi theo góc gắt."],
+        ["Số trận thắng có được lưu không?", "Có. Số trận bạn thắng được lưu trong trình duyệt này trên thiết bị này và hiện ở đầu màn hình."],
+        ["Có tạm dừng được không?", "Được. Nút Tạm dừng giữ quả bóng lại giữa không trung, và game cũng tự dừng khi bạn chuyển sang tab hoặc ứng dụng khác."],
+        ["Đây có phải Pong chính thức không?", "Không. Bóng Bàn là game riêng của chúng tôi, làm cho trang này và lấy cảm hứng từ một thể loại kinh điển. Game không liên kết với và không được Atari bảo trợ. Pong là nhãn hiệu của chủ sở hữu tương ứng."]
+      ],
+      "h": "Câu hỏi thường gặp"
+    }
+  ],
+  "nameNote": "Bóng Bàn: tên tiếng Việt của môn table tennis, cách người chơi gọi game vợt và bóng này; \"ping pong\" và nhãn hiệu \"Pong\" chỉ để trong aka."
+}

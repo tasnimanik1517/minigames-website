@@ -1,0 +1,70 @@
+{
+  "title": "Morpion",
+  "aka": ["morpion en ligne", "jeu du morpion", "tic tac toe", "morpion 3x3", "jeu de morpion à deux", "morpion contre l'ordinateur", "oxo", "tic-tac-toe en ligne"],
+  "seoTitle": "Morpion – Jouez en ligne contre l'ordinateur ou à 2",
+  "description": "Jouez au Morpion gratuit contre l'ordinateur (Facile, Moyen ou Difficile imbattable), ou avec un ami en ligne par lien ou sur le même appareil.",
+  "tagline": "Trois alignés, c'est gagné. Battrez-vous le mode Difficile ?",
+  "time": "1 min",
+  "lede": "Le Morpion contre un ordinateur à trois niveaux de difficulté, ou contre un ami sur le même écran. En mode Difficile, l'ordinateur ne perd jamais : un match nul vaut donc une victoire.",
+  "controls": [
+    ["Cliquez ou touchez", "Placer votre symbole"],
+    ["1 à 9", "Jouer sur une case (1 en haut à gauche)"],
+    ["Flèches, puis Entrée", "Se déplacer entre les cases et placer"]
+  ],
+  "sections": [
+    {
+      "h": "Règles",
+      "p": [
+        "Les joueurs placent chacun leur tour leur symbole, X ou O, sur une grille de 3×3. Le premier qui en aligne trois, à l'horizontale, à la verticale ou en diagonale, gagne. Si les neuf cases sont remplies sans alignement, la manche est nulle.",
+        "Dans cette version, vous jouez les X contre l'ordinateur. Le premier coup change à chaque manche : c'est donc parfois l'ordinateur qui commence."
+      ]
+    },
+    { "h": "Commandes", "controls": true },
+    {
+      "h": "Comment ne jamais perdre",
+      "p": [
+        "Une partie de Morpion parfaite se termine toujours par un match nul. Pour jouer parfaitement, parcourez cette liste à chaque coup et jouez le premier qui s'applique :"
+      ],
+      "ol": [
+        "Gagner : si vous avez deux symboles alignés et que la troisième case est libre, prenez-la.",
+        "Bloquer : si votre adversaire a deux symboles alignés, prenez la troisième case.",
+        "Fourchette : jouez un coup qui crée deux lignes de deux en même temps. Une seule pourra être bloquée.",
+        "Contrer une fourchette : si votre adversaire peut faire une fourchette au prochain tour, empêchez-la, idéalement en alignant vous-même deux symboles pour l'obliger à répondre.",
+        "Prenez le centre.",
+        "Si votre adversaire est dans un coin, prenez le coin opposé.",
+        "Prenez n'importe quel coin libre.",
+        "Prenez n'importe quelle case libre au milieu d'un côté."
+      ]
+    },
+    {
+      "h": "Niveaux de difficulté",
+      "dl": [
+        ["Facile", "Joue surtout au hasard. Il repère parfois un coup gagnant et bloque rarement vos lignes. Idéal pour apprendre ou pour les jeunes joueurs."],
+        ["Moyen", "Gagne quand il en voit l'occasion et bloque généralement vos lignes, mais il peut se faire piéger par une fourchette."],
+        ["Difficile", "Examine toutes les parties possibles avant de jouer : il ne perd donc jamais. Votre objectif, c'est le match nul."]
+      ]
+    },
+    {
+      "h": "Un jeu très ancien",
+      "p": [
+        "On joue depuis très longtemps à des jeux où il faut en aligner trois. Dans l'Empire romain, on jouait à une version appelée terni lapilli, et en Grande-Bretagne, le jeu s'appelle encore aujourd'hui noughts and crosses.",
+        "En 1952, une version appelée OXO a été programmée sur l'ordinateur EDSAC de l'université de Cambridge. C'est l'un des tout premiers jeux vidéo."
+      ]
+    },
+    {
+      "h": "Plus de jeux à essayer",
+      "p": [
+        "Prêt pour une plus grande grille ? Le [[tic-tac-toe-4x4-4-in-a-row]] reprend le même jeu sur une grille de 4×4 où il faut en aligner quatre pour gagner. Pour un autre jeu à partager avec un ami sur un seul écran, essayez [[rock-paper-scissors]] ou jouez chacun votre tour au [[memory-match]]. D'autres jeux à deux vous attendent dans [[cat:two-player|jeux à 2 joueurs]], et d'autres jeux de réflexion dans [[cat:strategy|jeux de stratégie]]."
+      ]
+    },
+    {
+      "h": "Questions",
+      "faq": [
+        ["Comment jouer avec un ami ?", "De deux façons. Pour jouer en ligne, touchez Jouer en ligne sous la grille et envoyez le lien à votre ami : la partie commence dès qu'il l'ouvre, et vous pouvez enchaîner les manches ensemble. Pour partager le même appareil, ouvrez les options et choisissez 2 joueurs. Les X commencent, puis les O."],
+        ["Quel est le meilleur premier coup ?", "Le centre, suivi d'un coin. Ce sont les cases qui offrent le plus de façons d'en aligner trois."],
+        ["Mon score est-il enregistré ?", "Oui. Les victoires, défaites et matchs nuls sont comptés sur votre appareil, séparément pour chaque mode et chaque niveau de difficulté."]
+      ]
+    }
+  ],
+  "nameNote": "« Morpion » : nom usuel du jeu en France, en Belgique et en Afrique francophone (article « Tic-tac-toe » de Wikipédia en français : « aussi appelé morpion ») ; « tic-tac-toe » (courant au Québec) et « oxo » vont dans aka."
+}

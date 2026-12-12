@@ -12,7 +12,7 @@
     ["Masanın sol ya da sağ yarısına dokun", "O taraftaki paleti çevir (yukarıda tutmak için basılı tut)"],
     ["Space ya da dokunma", "Topu fırlat"],
     ["Üstteki duraklat düğmesi", "Oyunu duraklat (sekme değiştirirsen oyun kendiliğinden de durur)"],
-    ["Yeniden oyna düğmesi", "Üç topla yeni bir oyuna başla"]
+    ["Tekrar oyna düğmesi", "Üç topla yeni bir oyuna başla"]
   ],
   "sections": [
     {

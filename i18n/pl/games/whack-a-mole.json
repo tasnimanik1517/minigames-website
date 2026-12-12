@@ -1,0 +1,80 @@
+{
+  "title": "Uderz kreta",
+  "aka": ["whack a mole", "whac-a-mole", "walnij kreta", "złap kreta", "uderz kreta gra", "gra w kreta", "kret z dziurki", "bij kreta", "gra z kretami online"],
+  "seoTitle": "Uderz kreta – zagraj online w klasyczną grę z kretami",
+  "description": "Uderz kreta online za darmo: przez 30 sekund krety wyskakują z dziewięciu dziur. Trafiaj je, zanim się schowają, i bij rekord, gdy przyspieszają.",
+  "tagline": "Trzydzieści sekund. Dziewięć dziur. Ile kretów trafisz?",
+  "time": "1 min",
+  "lede": "Klasyka z wesołego miasteczka w twojej przeglądarce. Krety wyskakują z dziewięciu dziur, szczerzą się do ciebie i chowają z powrotem, a ty masz 30 sekund, żeby trafić jak najwięcej. Zaczyna się spokojnie, a kończy błyskawicznie: w ostatnich sekundach każdy kret wystaje krócej niż pół sekundy, a naraz mogą wyskoczyć dwa. Twój rekord się zapisuje, więc zawsze jest jeszcze jeden kret do pobicia.",
+  "controls": [
+    ["Stuknij lub kliknij kreta", "Trafiasz go i dostajesz punkt"],
+    ["Stuknij lub kliknij pustą dziurę", "Nic złego się nie dzieje, liczy się to tylko jako pudło"],
+    ["Przycisk pauzy u góry", "Pauza (gra zatrzymuje się też sama, gdy przełączysz kartę)"],
+    ["Przycisk Zagraj jeszcze raz", "Rozpocznij nową, 30-sekundową rundę"]
+  ],
+  "sections": [
+    {
+      "h": "Jak grać w Uderz kreta",
+      "p": [
+        "Naciśnij Zacznij walić i obserwuj dziury. Kret wyskakuje z losowej dziury i zostaje na chwilę – na początku krócej niż sekundę. Stuknij lub kliknij go, zanim się schowa, a dostaniesz punkt. Jeśli stukniesz pustą dziurę, nic złego się nie stanie: nie ma kary ani straty czasu, liczy się to tylko jako pudło przy obliczaniu celności na koniec.",
+        "Runda trwa 30 sekund, a czas widać u góry ekranu. Gdy zegar się skończy, zobaczysz, ile kretów trafiłeś, swoją celność, ile kretów uciekło, i odznakę za wynik. Jeśli pobijesz rekord, nowy zapisze się na tym urządzeniu."
+      ]
+    },
+    { "h": "Sterowanie", "controls": true },
+    {
+      "h": "Jak runda przyspiesza",
+      "p": [
+        "Na początku kret wystaje około 950 milisekund, czyli prawie pełną sekundę, i naraz widać zawsze tylko jednego. Im dłużej trwa runda, tym ta chwila jest krótsza i stale się kurczy, aż pod koniec kret wystaje krócej niż 500 milisekund, a do pojawienia się następnego mija tylko krótka przerwa.",
+        "Po mniej więcej 12 sekundach krety przestają wychodzić po kolei: dwa mogą wystawać naraz, z różnych dziur, i musisz zdecydować, którego trafić najpierw. Ostatnie pięć sekund zegar pokazuje na czerwono, a ostatnie trzy odlicza na głos, więc trzymaj palec w gotowości, a wzrok na środkowych dziurach, skąd najszybciej sięgniesz do rogów."
+      ]
+    },
+    {
+      "h": "Odznaki",
+      "table": {
+        "head": ["Odznaka", "Trafione krety"],
+        "rows": [
+          ["🌱 Kiełek", "Poniżej 10"],
+          ["🐾 Tropiciel kretów", "10 do 14"],
+          ["🔨 Sprawny młotek", "15 do 19"],
+          ["⚡ Szybkie ręce", "20 do 24"],
+          ["🏆 Mistrz kretów", "25 do 29"],
+          ["👑 Czempion Uderz kreta", "30 lub więcej"]
+        ]
+      }
+    },
+    {
+      "h": "Z wesołego miasteczka do przeglądarki",
+      "p": [
+        "Uderz kreta zaczęło się jako automat w wesołych miasteczkach i salonach gier. W Japonii automat do bicia kretów istniał już w połowie lat 70., a w 1976 roku Aaron Fechter z firmy Creative Engineering na Florydzie zbudował wersję amerykańską. Jego maszyna z miękkim młotkiem i kretami wyskakującymi z rzędu dziur trafiła do wesołych miasteczek i salonów gier na całym świecie.",
+        "Gra dała potocznej angielszczyźnie powiedzenie: o problemie mówi się, że jest jak whack-a-mole, gdy po naprawieniu go w jednym miejscu wyskakuje w innym. Tutejsze krety są zrobione z pikseli, a nie z mechanizmów, a młotkiem jest twój palec, ale emocje są te same, za którymi gracze gonią od 1976 roku."
+      ]
+    },
+    {
+      "h": "Porady, jak trafiać więcej kretów",
+      "ol": [
+        "Zatrzymaj wzrok na środkowej dziurze i obserwuj całe pole naraz. Ruch na brzegach szybciej wychwycisz kątem oka niż wpatrując się w jedną dziurę.",
+        "Trzymaj palec lub mysz tuż nad polem, gotowe do ruchu, zamiast opierać je o ekran albo biurko.",
+        "Przesuwaj się po prostych liniach od dziury do dziury i stukaj zdecydowanie. Chaotyczne machanie przelatuje obok kreta i marnuje chwilę, w której wystaje.",
+        "Gdy wystają dwa krety, uderz tego, który pojawił się pierwszy: to on zaraz się schowa.",
+        "Na telefonie trzymaj urządzenie w jednej ręce, a stukaj palcem drugiej. Sam kciuk musi sięgać za daleko przez całe pole."
+      ]
+    },
+    {
+      "h": "Więcej gier arkadowych",
+      "p": [
+        "Jeśli chcesz jeszcze raz sprawdzić refleks, zobacz, jak szybko stukasz na sygnał, w grze [[reaction-time-test]]. Jeśli wolisz sterować niż walić młotkiem, zjadaj jajka i rośnij w klasycznej grze [[snake]]. Wszystkie szybkie gry jak z wesołego miasteczka znajdziesz w dziale [[cat:arcade|gry arkadowe]]."
+      ]
+    },
+    {
+      "h": "Pytania",
+      "faq": [
+        ["Co się stanie, gdy stuknę pustą dziurę?", "Nic złego. Nie ma kary, a zegar biegnie normalnie. Stuknięcie liczy się jako pudło, co wpływa tylko na celność na ekranie z wynikami."],
+        ["Ile trwa runda?", "30 sekund. Zegar u góry odlicza czas, przez ostatnie pięć sekund świeci na czerwono, a gdy dojdzie do zera, runda kończy się z takim wynikiem, jaki jest."],
+        ["Czy krety naprawdę przyspieszają?", "Tak. Na początku kret wystaje około 950 milisekund, a pod koniec krócej niż 500 milisekund, i po mniej więcej 12 sekundach naraz mogą wystawać dwa krety."],
+        ["Czy mój rekord się zapisuje?", "Tak. Najlepszy wynik zapisuje się w tej przeglądarce na tym urządzeniu i jest widoczny u góry ekranu oraz na karcie startowej."],
+        ["Czy mogę zatrzymać rundę?", "Tak. Użyj przycisku pauzy u góry, a runda zatrzyma się też sama, gdy przełączysz się na inną kartę lub aplikację, więc zegar nigdy nie biegnie, gdy nie patrzysz."]
+      ]
+    }
+  ],
+  "nameNote": "„Uderz kreta”: opisowa polska nazwa (podana w zleceniu); polskie portale (Poki, CrazyGames, FRVR) zostawiają tytuły angielskie i nie znalazłem jednej utrwalonej nazwy – „walnij kreta” i „złap kreta” w aka."
+}

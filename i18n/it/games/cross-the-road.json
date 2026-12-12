@@ -1,0 +1,83 @@
+{
+  "title": "Attraversa la strada",
+  "aka": ["gioco della gallina che attraversa la strada", "attraversa la strada gioco", "gallina attraversa la strada", "crossy road", "crossy road online", "gioco tipo frogger", "frogger", "salta la strada"],
+  "seoTitle": "Attraversa la strada – Gioco della gallina gratis online",
+  "description": "Gioca gratis ad Attraversa la strada: fai saltare una gallina tra strade e fiumi. Schiva le auto, sali sui tronchi, prendi le monete e vai lontano.",
+  "tagline": "Una gallina. Traffico infinito. Fin dove arrivi?",
+  "time": "2 min",
+  "lede": "Una gallina, una strada senza fine. Salta in avanti sull'erba, schiva le auto che sfrecciano sulla strada, poi attraversa il fiume a bordo di un tronco – e ancora, e ancora, finché il traffico non ha la meglio. Si parte con calma, con auto lente e spazi larghi, e più vai avanti più tutto diventa veloce e affollato. La tua distanza migliore viene salvata, quindi c'è sempre una fila in più da battere.",
+  "controls": [
+    ["Frecce o WASD", "Salta in avanti, indietro, a sinistra o a destra"],
+    ["Scorri o tocca intorno alla gallina", "Salta verso il tuo dito"],
+    ["Pulsante di pausa in alto", "Metti in pausa la traversata (si ferma da sola anche se cambi scheda)"],
+    ["Pulsante Gioca ancora", "Inizia una nuova traversata"]
+  ],
+  "sections": [
+    {
+      "h": "Come si gioca ad Attraversa la strada",
+      "p": [
+        "Premi Gioca e fai saltare in avanti la gallina con le frecce, con WASD, con uno swipe o toccando intorno alla gallina. Ogni salto è di una casella: sull'erba, sulla strada o su un tronco nel fiume. Il punteggio è la fila più lontana che raggiungi, più 5 punti per ogni moneta raccolta lungo il percorso.",
+        "Le prime tre file sono erba sicura, così impari a saltare prima che qualcosa si muova. Dopo, il mondo è un misto di erba, strade e fiumi generato da capo a ogni partita, quindi non ci sono mai due traversate uguali."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Comandi"
+    },
+    {
+      "h": "Strade, fiumi e cosa ti fa perdere",
+      "p": [
+        "Sulla strada auto e camion sfrecciano in una sola direzione. Se entri in una corsia nel momento sbagliato vieni investito: guarda gli spazi, salta tra un veicolo e l'altro e non fermarti mai in mezzo alla strada. Più avanzi, più il traffico è veloce e gli spazi si stringono.",
+        "Sul fiume il pericolo è l'acqua stessa: se salti senza un tronco sotto, finisci dritto a fondo. I tronchi scivolano lungo il fiume e, se ci stai sopra, ti portano con sé: attraversa in fretta e non farti mai trascinare fuori dal bordo dello schermo. Un albero su una fila d'erba blocca il salto, quindi giraci intorno.",
+        "Su alcune file d'erba ci sono delle monete. Saltaci sopra per raccoglierle e prendere 5 punti bonus, ma solo se la deviazione non ti mette davanti a un camion."
+      ]
+    },
+    {
+      "h": "Punteggio e monete",
+      "table": {
+        "head": ["Cosa fai", "Punti"],
+        "rows": [
+          ["Ogni fila superata", "1"],
+          ["Ogni moneta raccolta", "5"],
+          ["La tua distanza migliore", "Salvata su questo dispositivo"]
+        ]
+      }
+    },
+    {
+      "h": "Dalla rana alla gallina",
+      "p": [
+        "Saltare in mezzo al traffico è una delle idee più antiche dei giochi arcade: Frogger, uscito nel 1981 per Konami, aveva una rana che attraversava strade e fiumi proprio così, ed è diventato uno dei giochi arcade più imitati di sempre.",
+        "Crossy Road, uscito nel 2014 dallo studio australiano Hipster Whale, ha ripreso la stessa idea, ha sostituito la rana con una gallina, ha reso la traversata infinita e ha aggiunto le monete da raccogliere. È diventato un successo sui telefoni, ha superato i 100 milioni di download e ha trasformato la vecchia barzelletta «perché la gallina ha attraversato la strada?» in un gioco vero e proprio. Questa versione mantiene la stessa regola: un salto alla volta, e il traffico non si ferma mai."
+      ]
+    },
+    {
+      "h": "Consigli per arrivare più lontano",
+      "ol": [
+        "Salta a brevi raffiche e fermati sull'erba sicura per leggere la strada davanti. Buttarsi nel traffico di corsa è il modo più comune per farsi investire.",
+        "Calcola il salto in modo da atterrare subito dietro un'auto, nello spazio che lascia libero, invece di rincorrere lo spazio davanti a lei.",
+        "Sui fiumi, salta su un tronco vicino al centro e attraversa con due o tre salti veloci: il tronco ti sposta di lato per tutto il tempo in cui ci stai sopra.",
+        "All'inizio, quando il traffico è lento, le monete valgono la deviazione. Più avanti, 5 punti raramente valgono un rischioso salto laterale.",
+        "Da telefono, scorri invece di toccare: uno swipe fa sempre saltare nella direzione che volevi, anche se il dito non è proprio centrato."
+      ]
+    },
+    {
+      "h": "Altri giochi arcade",
+      "p": [
+        "Se ti piace di più guidare che saltare, mangia le uova e allungati nel classico [[snake]]. Per un'altra corsa infinita con salti veri, prova il [[dino-runner]]. Trovi tutti i giochi veloci da sala giochi in [[cat:arcade|giochi arcade]]."
+      ]
+    },
+    {
+      "faq": [
+        ["Perché ho perso sul fiume?", "L'acqua è mortale, a meno che tu non sia su un tronco. Salta su un tronco, attraversa con salti veloci e non farti mai trascinare fuori dal bordo dello schermo: il tronco ti porta con sé."],
+        ["Le auto diventano più veloci?", "Sì. Velocità e densità del traffico aumentano man mano che avanzi e gli spazi tra i veicoli si restringono, quindi la traversata diventa sempre più difficile quanto più a lungo sopravvivi."],
+        ["A cosa servono le monete?", "Ogni moneta vale 5 punti bonus che si sommano al punteggio. Le monete compaiono solo sulle file d'erba, e raccoglierle non cambia mai il traffico."],
+        ["Posso saltare all'indietro?", "Sì. Salta indietro per tornare su una fila già superata: utile quando la strada davanti è piena di camion e ti serve un posto sicuro dove aspettare."],
+        ["Il mio record viene salvato?", "Sì. Il tuo record viene salvato in questo browser su questo dispositivo e compare in cima allo schermo e nella schermata iniziale."],
+        ["Posso mettere in pausa?", "Sì. Usa il pulsante di pausa in alto; il gioco si ferma da solo anche se passi a un'altra scheda o app."],
+        ["È il Crossy Road ufficiale?", "No. Attraversa la strada è un gioco nostro, creato per questo sito e ispirato a un genere classico. Non è affiliato né approvato da Hipster Whale. Crossy Road è un marchio del rispettivo proprietario."]
+      ],
+      "h": "Domande"
+    }
+  ],
+  "nameNote": "Titolo descrittivo «Attraversa la strada» (Crossy Road è un marchio); la frase «attraversa la strada con la gallina» è usata così nei siti di giochi italiani, ad es. le pagine IT di CrazyGames/FRVR sui giochi di galline."
+}

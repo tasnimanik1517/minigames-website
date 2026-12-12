@@ -1,0 +1,90 @@
+{
+  "title": "Krojenie owoców",
+  "aka": ["krojenie owoców gra", "fruit ninja", "fruit ninja online", "cięcie owoców", "tnij owoce", "gra w krojenie owoców", "siekanie owoców", "owocowy ninja", "krojenie owoców online"],
+  "seoTitle": "Krojenie owoców – gra w cięcie owoców online za darmo",
+  "description": "Krojenie owoców za darmo online: soczyste owoce wylatują z deski, a ty tniesz je ruchem palca. Trzy życia, podwójne punkty za kombo i bomby.",
+  "tagline": "Przesuń. Przetnij. Nie dotykaj bomb.",
+  "time": "1 min",
+  "lede": "Najbardziej soczysta gra zręcznościowa w twojej przeglądarce. Arbuzy, pomarańcze, jabłka i kiwi wylatują w górę z deski do krojenia, a twój palec jest ostrzem. Przeciągnij przez nie, żeby przekroić je na pół – trzy lub więcej jednym cięciem to kombo za podwójne punkty. Ale uważaj: przepuść owoc, a stracisz życie, i jedno dotknięcie bomby też kosztuje życie. Masz trzy życia, więc niech każde cięcie się liczy.",
+  "controls": [
+    ["Przeciągnij palcem lub myszą przez owoc", "Przetnij go na pół i zdobądź punkty"],
+    ["Przycisk pauzy u góry", "Pauza (gra zatrzymuje się też sama, gdy przełączysz kartę)"],
+    ["Przycisk Tnij jeszcze raz", "Rozpocznij nową rundę"]
+  ],
+  "sections": [
+    {
+      "h": "Jak grać w Krojenie owoców",
+      "p": [
+        "Naciśnij Zacznij krojenie, a owoce zaczną wylatywać z dołu planszy. Przeciągnij palcem lub myszą przez owoc, żeby przeciąć go na pół i zdobyć 10 punktów. Owoce lecą łukiem w górę i spadają z powrotem pod wpływem grawitacji, więc owoc, który zignorujesz, wypadnie z planszy – a każdy przepuszczony owoc kosztuje jedno z trzech żyć. Wyjątkiem jest pierwsze dziesięć sekund: to rozgrzewka, w której przepuszczone owoce nic nie kosztują, więc możesz najpierw nauczyć się cięcia.",
+        "Razem z owocami wylatują bomby. Są czarne, okrągłe i iskrzą – nigdy ich nie przecinaj. Dotknięcie bomby też kosztuje życie. Gdy stracisz wszystkie trzy życia, zobaczysz swój wynik, liczbę przeciętych owoców i najlepsze kombo."
+      ]
+    },
+    { "h": "Sterowanie", "controls": true },
+    {
+      "h": "Punkty, kombo i życia",
+      "p": [
+        "Każdy owoc jest wart 10 punktów sam w sobie. Przetnij trzy lub więcej owoców jednym ruchem, a każdy będzie wart 20 – tak powstają wielkie wyniki. Jedno długie cięcie przez grupę owoców daje dużo więcej niż trzy ostrożne, krótkie nacięcia.",
+        "Zaczynasz z trzema życiami. Owoc, który wypadnie z planszy nieprzecięty, kosztuje jedno życie, podobnie jak bomba przecięta przez pomyłkę. Bomby, które same spadną z planszy, nic nie kosztują, więc w razie wątpliwości po prostu pozwól bombie spaść."
+      ],
+      "table": {
+        "head": ["Zdarzenie", "Co się dzieje"],
+        "rows": [
+          ["🍉 Przecięty owoc", "+10 punktów"],
+          ["🔪 3+ owoce jednym cięciem", "+20 za owoc (kombo)"],
+          ["⬇️ Owoc spada nieprzecięty", "Tracisz życie (nie w czasie 10-sekundowej rozgrzewki)"],
+          ["💣 Bomba spada nieprzecięta", "Nic – pozwól jej spaść"]
+        ]
+      }
+    },
+    {
+      "h": "Rangi krojących",
+      "table": {
+        "head": ["Ranga", "Punkty"],
+        "rows": [
+          ["🌱 Pierwsze cięcie", "Poniżej 100"],
+          ["🍊 Fan owoców", "100 do 249"],
+          ["🔪 Celne ostrze", "250 do 499"],
+          ["🍉 Mistrz krojenia", "500 do 799"],
+          ["⚡ Mistrz ostrza", "800 do 1199"],
+          ["👑 Czempion krojenia", "1200 lub więcej"]
+        ]
+      }
+    },
+    {
+      "h": "Od automatów do ekranów dotykowych",
+      "p": [
+        "Cięcie owoców ostrzem stało się growym szaleństwem w 2010 roku, gdy na telefonach ukazało się Fruit Ninja i zamieniło prosty pomysł – przesuń, żeby przeciąć – w jedną z najczęściej pobieranych gier mobilnych w historii. Jego sekretem było odczucie: owoc pękający na połówki w rozbryzgu soku daje satysfakcję, jakiej nie da żadne naciśnięcie przycisku.",
+        "Od tamtej pory pomysł skopiowano w niezliczonych grach o krojeniu, bo nie wymaga żadnego samouczka: każdy, kto kiedykolwiek kroił jabłko, od razu go rozumie. Ta wersja zachowuje tę samą zasadę jednego gestu, dodaje kombo za przecięcie kilku owoców jednym ruchem i zostawia bomby jako jedyną rzecz, której nigdy nie wolno dotknąć."
+      ]
+    },
+    {
+      "h": "Porady, jak kroić więcej",
+      "ol": [
+        "Czekaj na grupy. Owoce pojawiają się falami, a cięcie przez trzy naraz daje podwójne punkty za każdy – cierpliwość opłaca się bardziej niż szybkie, małe cięcia.",
+        "Tnij w poprzek łuku, a nie w sam owoc. Długie ukośne cięcie przez środek ekranu łapie owoce na różnych wysokościach jednym ruchem.",
+        "Pozwól bombom spaść. Bomba, która wypadnie z planszy, nic cię nie kosztuje, więc nigdy nie goń owocu, tuż obok którego leci bomba.",
+        "Tnij w najwyższym punkcie lotu. Owoce zwalniają na szczycie łuku i na chwilę tam zawisają – to najłatwiejszy moment, żeby złapać dwa albo trzy naraz.",
+        "Na telefonie trzymaj urządzenie w jednej ręce, a tnij palcem drugiej. Krótkie, szybkie machnięcia są szybsze i celniejsze niż długie przeciąganie."
+      ]
+    },
+    {
+      "h": "Więcej gier arkadowych",
+      "p": [
+        "Jeśli szukasz kolejnej szybkiej klasyki na „jeszcze jedną rundę”, okładaj krety w grze [[whack-a-mole]]. Jeśli wolisz się wspinać niż kroić, skacz w górę ku niebu w grze [[sky-jump]]. Wszystkie szybkie gry na jeszcze jedną rundę znajdziesz w dziale [[cat:arcade|gry arkadowe]]."
+      ]
+    },
+    {
+      "h": "Pytania",
+      "faq": [
+        ["Jak przeciąć owoc?", "Przeciągnij palcem lub myszą przez owoc. Biały ślad ostrza pokazuje, którędy przeszło cięcie – wszystko, co ten ślad przetnie, zostaje przekrojone."],
+        ["Ile punktów jest wart owoc?", "10 punktów sam w sobie. Przetnij trzy lub więcej owoców jednym ruchem, a każdy będzie wart 20 punktów."],
+        ["Co się stanie, gdy przepuszczę owoc?", "Wypadnie z planszy, a ty stracisz jedno z trzech żyć – z wyjątkiem pierwszych dziesięciu sekund, czyli rozgrzewki, w której przepuszczone owoce nic nie kosztują. Bomby, które spadną z planszy, nigdy nie zabierają życia."],
+        ["Co się stanie, gdy przetnę bombę?", "Stracisz jedno życie, ekran błyśnie na czerwono, a runda toczy się dalej. Strać wszystkie trzy życia, a runda się skończy."],
+        ["Ile mam żyć?", "Trzy. Tracisz jedno za każdy owoc, który spadnie nieprzecięty, i za każdą dotkniętą bombę."],
+        ["Czy mój rekord się zapisuje?", "Tak. Najlepszy wynik zapisuje się w tej przeglądarce na tym urządzeniu i jest widoczny u góry ekranu oraz na karcie startowej."],
+        ["Czy mogę zatrzymać grę?", "Tak. Użyj przycisku pauzy u góry, a runda zatrzyma się też sama, gdy przełączysz się na inną kartę lub aplikację."]
+      ]
+    }
+  ],
+  "nameNote": "„Krojenie owoców”: polski tytuł tej gry na FRVR (frvr.com/pl/play/fruitchopper – tytuł i nagłówek); „fruit ninja” tylko w aka i w historii gatunku."
+}

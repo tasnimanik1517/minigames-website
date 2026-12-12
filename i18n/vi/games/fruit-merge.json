@@ -1,0 +1,90 @@
+{
+  "title": "Ghép Trái Cây",
+  "aka": ["game dưa hấu", "game ghép dưa hấu", "ghép trái cây online", "game ghép hoa quả", "gộp trái cây", "thả trái cây", "watermelon game", "suika game", "fruit merge"],
+  "seoTitle": "Ghép Trái Cây – Game Dưa Hấu Thả và Gộp Online Miễn Phí",
+  "description": "Chơi Ghép Trái Cây miễn phí: thả trái cây vào lọ, ghép hai quả giống nhau thành quả lớn hơn và gộp liên hoàn tới tận quả dưa hấu.",
+  "tagline": "Thả, va, gộp, nuôi một quả dưa hấu.",
+  "time": "5–15 phút",
+  "lede": "Một game giải đố nảy tưng tưng, mọng nước với vật lý như thật. Thả những quả nhỏ vào lọ; khi hai quả cùng loại chạm nhau, chúng ép lại thành quả lớn hơn một bậc, và một lần gộp có thể kéo theo lần gộp tiếp theo. Leo hết bậc thang từ quả việt quất bé xíu tới quả dưa hấu khổng lồ trước khi lọ bị tràn.",
+  "controls": [
+    ["Di chuột hoặc ngón tay", "Ngắm vị trí trái cây phía trên lọ"],
+    ["Nhấp chuột hoặc nhấc ngón tay", "Thả trái cây"],
+    ["Phím mũi tên hoặc A và D", "Ngắm bằng bàn phím"],
+    ["Space, Enter hoặc phím mũi tên xuống", "Thả"]
+  ],
+  "sections": [
+    {
+      "h": "Cách chơi Ghép Trái Cây",
+      "p": [
+        "Ngắm trái cây ở miệng lọ rồi thả xuống. Trái cây lăn, va và chồng lên nhau như đồ vật thật. Khi hai quả cùng loại chạm nhau, chúng gộp thành một quả lớn hơn một bậc ngay tại chỗ gặp nhau, và lọ có thêm chỗ trống.",
+        "Chỉ năm loại quả nhỏ nhất mới được thả vào; mọi quả lớn hơn đều phải nuôi lên bằng cách gộp. Ván kết thúc khi trái cây chất cao quá vạch đứt ở trên cùng và nằm đó khoảng hai giây. Trước đó vạch sẽ nháy đỏ để cảnh báo."
+      ]
+    },
+    { "h": "Cách điều khiển", "controls": true },
+    {
+      "h": "Bậc thang trái cây và điểm",
+      "p": [
+        "Mỗi lần gộp được số điểm của quả vừa tạo ra. Dải hình dưới lọ cho thấy cả bậc thang và sáng lên ở mỗi loại quả bạn đã tạo được trong ván này."
+      ],
+      "table": {
+        "head": ["Bậc", "Trái cây", "Điểm khi tạo ra"],
+        "rows": [
+          ["1", "Việt quất", "Được thả vào"],
+          ["2", "Anh đào", "3"],
+          ["3", "Dâu tây", "6"],
+          ["4", "Chanh xanh", "10"],
+          ["5", "Mận", "15"],
+          ["6", "Cam", "21"],
+          ["7", "Táo", "28"],
+          ["8", "Đào", "36"],
+          ["9", "Xoài", "45"],
+          ["10", "Dừa", "55"],
+          ["11", "Dưa lưới", "66"],
+          ["12", "Dưa hấu", "78"],
+          ["Hai quả dưa hấu", "Cả hai biến mất", "200"]
+        ]
+      }
+    },
+    {
+      "h": "Chuỗi gộp và combo",
+      "p": [
+        "Quả mới xuất hiện ở chỗ hai quả gốc gặp nhau và to hơn cả hai, nên nó thường chạm ngay vào một quả cùng cỡ khác và gộp tiếp. Từ ba lần gộp trở lên trong khoảng một giây được tính là combo, và mỗi lần gộp trong combo được nhân đôi điểm.",
+        "Quả tiếp theo hiện ở phía trên, nên bạn luôn biết sắp có quả gì. Việt quất và anh đào xuất hiện nhiều nhất; quả mận, quả lớn nhất có thể được thả vào, khoảng hai mươi lần mới ra một lần."
+      ]
+    },
+    {
+      "h": "Mẹo để được điểm cao",
+      "ol": [
+        "Xây ở một góc. Giữ quả lớn nhất ở đáy một bên và để các quả nhỏ dần khi đi xa khỏi nó, như một bậc cầu thang.",
+        "Đừng chôn quả nhỏ dưới quả to. Một quả việt quất bị kẹt dưới đáy sẽ không bao giờ gặp được bạn ghép của nó.",
+        "Thả mỗi quả cạnh quả cùng loại, đừng thả lên đỉnh đống. Trái cây trượt khỏi những đỉnh tròn theo cách rất khó đoán.",
+        "Giữ phần giữa lọ thấp hơn hai bên, để quả mới lăn về phía những cặp bạn đang xây.",
+        "Dùng ô xem trước quả tiếp theo để tính trước hai lần thả.",
+        "Khi vạch bắt đầu nháy, hãy thả quả nhỏ vào chỗ có thể gộp ngay. Gộp nhanh sẽ hạ thấp đống trái cây."
+      ]
+    },
+    {
+      "h": "Vật lý tự làm",
+      "p": [
+        "Mỗi quả là một hình tròn trong một mô phỏng vật lý nhỏ chạy tám lần mỗi lần làm mới màn hình: trọng lực kéo xuống, các quả chồng lấn đẩy nhau ra theo tỉ lệ kích thước, và thành lọ cùng đáy lọ giữ mọi thứ bên trong. Quả to xô quả nhỏ mạnh hơn là ngược lại, vì thế một quả dưa lưới vừa ra đời có thể nâng cả nửa lọ lên.",
+        "Hình trái cây cũng được vẽ bằng code, mỗi quả có khuôn mặt riêng, và chỉ vẽ một lần cho mỗi kích thước màn hình để game luôn mượt trên điện thoại."
+      ]
+    },
+    {
+      "h": "Thêm game để thử",
+      "p": [
+        "Nếu bạn mê nhất phần gộp, hãy thử [[2048]], nơi các viên đá quý giống nhau gộp thành viên lớn hơn. Muốn một game giải đố không có vật lý, hãy lấp đầy hàng trong [[block-puzzle]]. Thêm nhiều game thư giãn trong [[cat:casual|game giải trí]]."
+      ]
+    },
+    {
+      "h": "Câu hỏi thường gặp",
+      "faq": [
+        ["Có thể tạo được quả dưa hấu không?", "Có, dù cần kiên nhẫn. Phải gộp lượng trái cây tương đương 2.048 quả việt quất, nên tính toán kỹ quan trọng hơn may mắn."],
+        ["Ván chơi có được lưu không?", "Có. Vị trí của từng quả và điểm số được lưu trên thiết bị này vài giây một lần, nên bạn có thể đóng trang và chơi tiếp sau."],
+        ["Sao tôi thua khi trái cây chỉ vượt vạch một chút?", "Trái cây phải nằm trên vạch khoảng hai giây, và quả vừa thả không được tính khi đang rơi. Một đống trái cây đã nằm yên phía trên vạch mới làm kết thúc ván."],
+        ["Có chơi bằng bàn phím được không?", "Được. Ngắm bằng phím mũi tên hoặc A và D, và thả bằng Space, Enter hoặc phím mũi tên xuống."]
+      ]
+    }
+  ],
+  "nameNote": "Ghép Trái Cây: tên mô tả tiếng Việt cho game thả và gộp trái cây; người chơi Việt Nam hay gọi thể loại này là \"game dưa hấu\" (để trong aka cùng các tên tiếng Anh)."
+}

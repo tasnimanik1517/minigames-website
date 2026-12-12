@@ -10,7 +10,7 @@
     ["Bir düğmeye dokun ya da tıkla", "Düğmeyi yak ve notasını çal"],
     ["1–4 tuşları ya da ok tuşları", "Sırasıyla yeşil, kırmızı, sarı ve mavi"],
     ["Üstteki duraklat düğmesi", "Oyunu duraklat (sekme değiştirirsen oyun kendiliğinden de durur)"],
-    ["Yeniden oyna düğmesi", "Birinci turdan yeni bir sırayla başla"]
+    ["Tekrar oyna düğmesi", "Birinci turdan yeni bir sırayla başla"]
   ],
   "sections": [
     {
@@ -65,7 +65,7 @@
     {
       "h": "Daha fazla hafıza oyunu",
       "p": [
-        "Hafızanı sınayacak başka bir oyun için [[memory-match]] oyununda kartları çevir ve bütün çiftleri bul. Hafıza yerine reflekslerini sınamak istersen [[reaction-time-test]] oyununda ne kadar hızlı dokunabildiğini gör. Eski favorilerin hepsini [[cat:classic|klasik oyunlar]] bölümünde bulabilirsin."
+        "Hafızanı sınayacak başka bir oyun için [[memory-match]] ile kartları çevir ve bütün çiftleri bul. Hafıza yerine reflekslerini sınamak istersen [[reaction-time-test]] oyununda ne kadar hızlı dokunabildiğini gör. Eski favorilerin hepsini [[cat:classic|klasik oyunlar]] bölümünde bulabilirsin."
       ]
     },
     {

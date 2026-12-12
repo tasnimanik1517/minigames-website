@@ -1,0 +1,90 @@
+{
+  "title": "Coupe-fruits",
+  "aka": ["jeu fruit ninja", "fruit ninja en ligne", "jeu de couper des fruits", "couper les fruits", "jeu coupe fruit", "trancher des fruits", "jeu de fruits à couper", "fruit slice"],
+  "seoTitle": "Coupe-fruits – Jeu pour couper des fruits en ligne gratuit",
+  "description": "Coupe-fruits en ligne : les fruits jaillissent de la planche, glissez le doigt pour les trancher. Trois vies, combos à double score, gare aux bombes.",
+  "tagline": "Glissez. Tranchez. Ne touchez pas aux bombes.",
+  "time": "1 min",
+  "lede": "Le jeu d'arcade le plus juteux de votre navigateur. Pastèques, oranges, pommes et kiwis jaillissent de la planche à découper, et votre doigt sert de lame. Balayez-les pour les couper en deux : trois fruits ou plus d'un seul geste, c'est un combo qui rapporte double. Mais attention : chaque fruit raté vous coûte une vie, et toucher une bombe aussi. Vous avez trois vies, alors faites compter chaque coup de lame.",
+  "controls": [
+    ["Balayez ou glissez sur le fruit", "Le couper en deux pour marquer des points"],
+    ["Bouton Pause en haut", "Mettre la manche en pause (elle se met aussi en pause toute seule si vous changez d'onglet)"],
+    ["Bouton Trancher encore", "Commencer une nouvelle manche"]
+  ],
+  "sections": [
+    {
+      "h": "Comment jouer à Coupe-fruits",
+      "p": [
+        "Appuyez sur Commencer à trancher et les fruits se mettent à jaillir du bas de la planche. Faites glisser votre doigt ou la souris sur un fruit pour le couper en deux et gagner 10 points. Les fruits montent en arc de cercle puis retombent sous l'effet de la gravité : un fruit que vous ignorez finit par tomber hors de la planche, et chaque fruit raté vous coûte l'une de vos trois vies. Sauf pendant les dix premières secondes : c'est un échauffement où les fruits ratés ne coûtent rien, pour vous laisser apprendre le geste.",
+        "Des bombes jaillissent au milieu des fruits. Elles sont noires, rondes et crépitent : ne passez jamais la lame dessus. Toucher une bombe coûte aussi une vie. Quand vos trois vies sont épuisées, vous voyez votre score, le nombre de fruits tranchés et votre meilleur combo."
+      ]
+    },
+    { "h": "Commandes", "controls": true },
+    {
+      "h": "Points, combos et vies",
+      "p": [
+        "Chaque fruit rapporte 10 points à lui seul. Tranchez trois fruits ou plus d'un seul geste et chacun en vaut 20 : c'est comme ça qu'on fait les gros scores. Un long coup de lame à travers une grappe de fruits rapporte bien plus que trois petites coupes prudentes.",
+        "Vous commencez avec trois vies. Un fruit qui tombe de la planche sans être tranché coûte une vie, tout comme une bombe tranchée par erreur. Les bombes qui tombent toutes seules de la planche ne coûtent rien : dans le doute, laissez tomber la bombe."
+      ],
+      "table": {
+        "head": ["Action", "Ce qui se passe"],
+        "rows": [
+          ["🍉 Trancher un fruit", "+10 points"],
+          ["🔪 Trancher 3 fruits ou plus d'un coup", "+20 par fruit (combo)"],
+          ["⬇️ Un fruit tombe sans être tranché", "Une vie en moins (sauf pendant les 10 secondes d'échauffement)"],
+          ["💣 Une bombe tombe sans être tranchée", "Rien : laissez-la tomber"]
+        ]
+      }
+    },
+    {
+      "h": "Rangs de trancheur",
+      "table": {
+        "head": ["Rang", "Points"],
+        "rows": [
+          ["🌱 Première coupe", "Moins de 100"],
+          ["🍊 Fan de fruits", "100 à 249"],
+          ["🔪 Fine lame", "250 à 499"],
+          ["🍉 Maître trancheur", "500 à 799"],
+          ["⚡ Maître de la lame", "800 à 1 199"],
+          ["👑 Champion de la coupe", "1 200 ou plus"]
+        ]
+      }
+    },
+    {
+      "h": "Des bornes d'arcade à l'écran tactile",
+      "p": [
+        "Trancher des fruits avec une lame est devenu un phénomène du jeu vidéo en 2010, quand Fruit Ninja est sorti sur téléphone et a transformé une idée toute simple – glisser pour trancher – en l'un des jeux mobiles les plus téléchargés de l'histoire. Son secret, c'était la sensation : un fruit qui éclate en deux moitiés dans une gerbe de jus procure un plaisir qu'aucun appui sur un bouton ne peut égaler.",
+        "L'idée a été reprise depuis par d'innombrables jeux de découpe, car elle ne demande aucun tutoriel : quiconque a déjà coupé une pomme la comprend tout de suite. La version proposée ici garde cette même règle d'un seul geste, ajoute des combos quand vous tranchez plusieurs fruits d'un coup, et conserve les bombes comme la seule chose à ne jamais toucher."
+      ]
+    },
+    {
+      "h": "Astuces pour trancher plus de fruits",
+      "ol": [
+        "Attendez les grappes. Les fruits arrivent par vagues, et un coup de lame qui en traverse trois d'un coup rapporte double par fruit : la patience paie plus que les petites coupes rapides.",
+        "Balayez en travers de la trajectoire, pas droit sur le fruit. Un long trait en diagonale au milieu de l'écran attrape des fruits à différentes hauteurs en un seul mouvement.",
+        "Laissez tomber les bombes. Une bombe qui tombe de la planche ne vous coûte rien : ne poursuivez jamais un fruit qui a une bombe juste à côté.",
+        "Tranchez en haut de la trajectoire. Les fruits ralentissent au sommet de leur vol et y restent suspendus un instant : c'est le meilleur moment pour en attraper deux ou trois d'un coup.",
+        "Sur téléphone, tenez l'appareil d'une main et balayez avec un doigt de l'autre. Les petits gestes vifs sont plus rapides et plus précis que les longs glissements."
+      ]
+    },
+    {
+      "h": "Plus de jeux d'arcade",
+      "p": [
+        "Pour un autre classique rapide où l'on dit toujours « encore une », tapez les taupes dans [[whack-a-mole]]. Si vous préférez grimper plutôt que trancher, rebondissez vers le ciel dans [[sky-jump]]. Tous les jeux rapides où l'on rejoue sans fin vous attendent dans [[cat:arcade|jeux d'arcade]]."
+      ]
+    },
+    {
+      "h": "Questions",
+      "faq": [
+        ["Comment trancher les fruits ?", "Faites glisser votre doigt ou la souris sur un fruit. La traînée blanche de la lame montre le chemin de votre geste : tout ce qu'elle traverse est tranché."],
+        ["Combien de points rapporte un fruit ?", "10 points à lui seul. Tranchez trois fruits ou plus d'un seul geste et chacun rapporte 20 points."],
+        ["Que se passe-t-il si je rate un fruit ?", "Il tombe de la planche et vous perdez l'une de vos trois vies, sauf pendant les dix premières secondes, un échauffement où les fruits ratés ne coûtent rien. Les bombes qui tombent de la planche ne coûtent jamais de vie."],
+        ["Que se passe-t-il si je tranche une bombe ?", "Vous perdez une vie, l'écran clignote en rouge et la manche continue. Si vous perdez vos trois vies, la manche est terminée."],
+        ["Combien de vies ai-je ?", "Trois. Vous en perdez une pour chaque fruit qui tombe sans être tranché et pour chaque bombe touchée."],
+        ["Mon meilleur score est-il enregistré ?", "Oui. Votre meilleur score est enregistré dans ce navigateur, sur cet appareil, et il s'affiche en haut de l'écran et sur la carte de départ."],
+        ["Peut-on mettre le jeu en pause ?", "Oui. Utilisez le bouton Pause en haut ; la manche se met aussi en pause toute seule si vous passez à un autre onglet ou à une autre appli."]
+      ]
+    }
+  ],
+  "nameNote": "« Coupe-fruits » : nom descriptif naturel en français pour les jeux où l'on tranche des fruits (« jeu de couper des fruits » est la recherche courante) ; Fruit Ninja est une marque et reste dans aka."
+}

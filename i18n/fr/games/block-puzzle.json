@@ -1,0 +1,99 @@
+{
+  "title": "Puzzle de blocs",
+  "aka": ["block puzzle", "jeu de blocs", "block puzzle gratuit", "casse-tête de blocs", "puzzle de blocs en ligne", "jeu de blocs sans limite de temps", "remplir les lignes", "blocs de gelée"],
+  "seoTitle": "Puzzle de blocs – Jeu gratuit en ligne, sans chrono",
+  "description": "Puzzle de blocs gratuit : posez des blocs de gelée, remplissez lignes et colonnes pour les effacer, enchaînez les combos. Sans chrono, partie sauvée.",
+  "tagline": "Remplissez une ligne, regardez-la éclater, enchaînez le combo.",
+  "time": "5–15 min",
+  "lede": "Un casse-tête tout en calme, avec un « pop » bien satisfaisant. Vous recevez trois pièces en gelée à la fois ; posez-les où elles rentrent, et chaque ligne ou colonne complète éclate pour libérer de la place. Pas de chrono, pas de gravité : chaque coup se réfléchit à votre rythme.",
+  "controls": [
+    ["Faites glisser une pièce", "La prendre dans la réserve et la poser sur le plateau"],
+    ["Touchez une pièce, puis le plateau", "La poser sans la faire glisser"],
+    ["1, 2, 3", "Choisir une pièce au clavier"],
+    ["Flèches, puis Entrée", "Déplacer le contour et poser la pièce"],
+    ["Esc", "Remettre la pièce choisie dans la réserve"]
+  ],
+  "sections": [
+    {
+      "h": "Comment jouer à Puzzle de blocs",
+      "p": [
+        "Trois pièces attendent dans la réserve, sous le plateau. Faites glisser chacune vers un espace où tous ses blocs rentrent. Les pièces ne peuvent pas pivoter : une pièce en coin ouverte vers la gauche restera toujours ouverte vers la gauche.",
+        "Quand une ligne ou une colonne est entièrement remplie, elle s'efface et ses cases redeviennent libres. Une fois les trois pièces posées, vous en recevez trois nouvelles. La partie se termine quand aucune des pièces que vous avez en main ne rentre nulle part sur le plateau."
+      ]
+    },
+    { "h": "Commandes", "controls": true },
+    {
+      "h": "Score",
+      "p": [
+        "Chaque bloc posé rapporte un point. Les vrais points viennent des lignes effacées, et en effacer plusieurs d'un coup rapporte bien plus que de les effacer une par une."
+      ],
+      "table": {
+        "head": ["Ce que vous faites", "Plateau 8×8", "Plateau 10×10"],
+        "rows": [
+          ["Poser une pièce", "1 par bloc", "1 par bloc"],
+          ["Effacer 1 ligne", "80", "100"],
+          ["Effacer 2 lignes d'un coup", "240", "300"],
+          ["Effacer 3 lignes d'un coup", "480", "600"],
+          ["Effacer 4 lignes d'un coup", "800", "1 000"],
+          ["Vider tout le plateau", "+240 de bonus", "+300 de bonus"]
+        ]
+      }
+    },
+    {
+      "h": "Combos",
+      "p": [
+        "Effacez des lignes plusieurs tours de suite et vous lancez un combo. Le compteur à côté de votre score l'affiche, et chaque palier ajoute la moitié de la valeur à vos points de ligne : le deuxième effacement d'affilée rapporte 1,5 fois plus, le troisième deux fois, le quatrième deux fois et demie, et ainsi de suite.",
+        "Inutile d'effacer à chaque pose. Le combo survit à deux poses sans effacement et s'arrête à la troisième. Cela vous laisse le temps de préparer le prochain gros effacement sans perdre votre série."
+      ]
+    },
+    {
+      "h": "Astuces pour les longues parties",
+      "ol": [
+        "Gardez un espace de 3×3 libre quelque part. Le grand carré est la pièce qui met fin à la plupart des parties.",
+        "Laissez aussi de la place pour les pièces longues : une ligne ou une colonne de cinq cases libres met la barre de 1×5 à l'abri.",
+        "Évitez de laisser des cases vides isolées, entourées de blocs. Seule la pièce d'un bloc peut les remplir.",
+        "Posez d'abord la pièce la plus encombrante, tant que le plateau offre encore le plus de choix.",
+        "Construisez vos lignes près des bords et des coins et gardez le centre dégagé, pour que chaque forme ait encore une place.",
+        "Une pièce grise dans la réserve n'a aucune place sur le plateau pour l'instant. Effacez une ligne avant de vous retrouver avec uniquement des pièces grises.",
+        "Préparez deux lignes qui se terminent avec la même pièce, puis effacez-les ensemble pour le double bonus."
+      ]
+    },
+    {
+      "h": "Deux tailles de plateau",
+      "dl": [
+        ["8×8 Classique", "Le plateau standard. Assez serré pour que chaque pose compte, avec 80 points pour une ligne simple."],
+        ["10×10 Grand", "Plus de place pour prévoir et pour se rattraper après une mauvaise donne. Les lignes sont plus longues, donc chaque effacement rapporte plus."]
+      ]
+    },
+    {
+      "h": "Donnes équitables et parties sauvegardées",
+      "p": [
+        "Quand trois nouvelles pièces sont distribuées, le jeu vérifie qu'au moins l'une d'elles rentre : vous ne perdez jamais à cause d'une donne injouable. Les 37 formes, du bloc unique au carré de 3×3, n'apparaissent pas toutes aussi souvent ; les petites et moyennes pièces sont les plus fréquentes.",
+        "Votre plateau, vos pièces et votre score sont enregistrés sur cet appareil après chaque coup, séparément pour chaque taille de plateau, avec votre meilleur score."
+      ]
+    },
+    {
+      "h": "Un casse-tête fait de polyominos",
+      "p": [
+        "Chaque pièce de ce jeu est un polyomino : une forme faite de carrés reliés par leurs côtés. Le mathématicien Solomon Golomb leur a donné ce nom en 1953, puis leur a consacré tout un livre. Les dominos ont deux carrés, les triominos trois, les tétrominos quatre et les pentominos cinq.",
+        "Les casse-têtes où l'on remplit une grille avec des polyominos existent depuis longtemps sur papier. Les poser un par un et effacer les lignes complètes est une idée plus récente, devenue populaire sur téléphone, car on peut mettre la partie en pause après n'importe quel coup et la reprendre plus tard."
+      ]
+    },
+    {
+      "h": "Plus de jeux à essayer",
+      "p": [
+        "Si vous aimez faire rentrer les choses, essayez ensuite [[2048]], ou triez des tubes colorés dans [[ball-sort]]. Pour quelque chose de plus ludique, combinez des éléments pour en créer de nouveaux dans [[endless-craft]]. D'autres vous attendent dans [[cat:puzzle|jeux de réflexion]]."
+      ]
+    },
+    {
+      "h": "Questions",
+      "faq": [
+        ["Peut-on faire pivoter les pièces ?", "Non. Comme dans la plupart des jeux de ce genre, les pièces gardent toujours la forme affichée dans la réserve. Composer avec cette contrainte fait partie du casse-tête."],
+        ["Y a-t-il une limite de temps ?", "Non. Prenez tout le temps que vous voulez pour chaque coup."],
+        ["Pourquoi une de mes pièces est-elle grise ?", "Elle ne rentre nulle part sur le plateau pour le moment. Elle redevient jouable quand une ligne s'efface et libère de la place."],
+        ["Comment jouer sur téléphone ?", "Faites glisser la pièce avec le doigt. Elle flotte un peu au-dessus du bout de votre doigt pour que vous voyiez où elle va se poser, et les cases s'allument avant que vous la lâchiez."]
+      ]
+    }
+  ],
+  "nameNote": "« Puzzle de blocs » : traduction naturelle et courante du genre « block puzzle » en français (fiches d'applis et portails francophones) ; « block puzzle » et « jeu de blocs » vont dans aka."
+}

@@ -18,7 +18,7 @@
     {
       "h": "Düşen Bloklar nasıl oynanır?",
       "p": [
-        "Başlat düğmesine bas, ilk blok düşmeye başlasın. Ok tuşlarıyla — telefonda tahtanın altındaki büyük düğmelerle — bloğu sağa sola kaydır, döndür ve indir. Yere inen her blok düştüğü yerde kalır, o yüzden hep bir parça ileriyi düşün: sağdaki Sıradaki kutusu gelecek parçayı her zaman gösterir.",
+        "Dizmeye başla düğmesine bas, ilk blok düşmeye başlasın. Ok tuşlarıyla — telefonda tahtanın altındaki büyük düğmelerle — bloğu sağa sola kaydır, döndür ve indir. Yere inen her blok düştüğü yerde kalır, o yüzden hep bir parça ileriyi düşün: sağdaki Sıradaki kutusu gelecek parçayı her zaman gösterir.",
         "Bir satır tamamen dolunca puan getirerek silinir ve üstündeki her şey bir sıra aşağı kayar. Bir satır 100 puan, iki satır 300, üç satır 500 eder — dört satırı tek bir düz I parçasıyla birden silersen 800. Bu dört satırlık silme Dörtlü'dür ve tek satırın sekiz katı değerindedir; bu yüzden bir kenarda I parçası için tek sütunluk bir boşluk bırakmak kârlıdır.",
         "Yığın tepeye ulaşıp yeni bloğun inecek yeri kalmadığında oyun biter. En yüksek skorun bu tarayıcıya kaydedilir; düşen her bloğun altındaki hayalet çizgi de tam olarak nereye ineceğini gösterir."
       ]
@@ -80,7 +80,7 @@
     {
       "h": "Daha fazla bulmaca oyunu",
       "p": [
-        "Daha sakin bir bulmaca için [[2048]] oyununda taşları kaydırıp birleştir ya da [[block-puzzle]] oyununda parçaları tahtaya yerleştir. Dizmek yerine hafızanı sınamak istersen [[memory-match]] ile kartları çevir. Tüm zekâ oyunlarını [[cat:puzzle|bulmaca oyunları]] bölümünde bulabilirsin."
+        "Daha sakin bir bulmaca için [[2048]] oyununda taşları kaydırıp birleştir ya da [[block-puzzle]] oyununda parçaları tahtaya yerleştir. Dizmek yerine hafızanı sınamak istersen [[memory-match]] ile kartları çevir. Hepsini [[cat:puzzle|zeka oyunları]] bölümünde bulabilirsin."
       ]
     },
     {

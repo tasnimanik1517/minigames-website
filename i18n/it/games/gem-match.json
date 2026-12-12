@@ -1,0 +1,77 @@
+{
+  "title": "Abbina le gemme",
+  "aka": ["giochi match 3", "match 3", "tris di gemme", "gioco delle gemme", "gioco dei gioielli", "scambia le gemme", "tre in fila gemme", "bejeweled", "gioco tipo candy crush"],
+  "seoTitle": "Abbina le gemme – Gioco match 3 online gratis",
+  "description": "Gioca gratis ad Abbina le gemme: scambia gemme vicine e allinea tre o più pezzi uguali. 60 secondi sul timer e cascate che moltiplicano i punti.",
+  "tagline": "Sessanta secondi. Sei gemme. Quante ne abbini?",
+  "time": "1 min",
+  "lede": "Sei colori, sei forme, sessanta secondi. Scambia due gemme vicine per allinearne tre o più uguali: scoppiano, quelle sopra scendono e ne cadono di nuove, e se anche queste formano una combinazione i punti si moltiplicano. È la regola più semplice dei giochi puzzle e la più difficile da mollare: ancora uno scambio, ancora una catena, ancora un record.",
+  "controls": [
+    ["Fai clic su una gemma, poi su una vicina", "Scambia le due gemme"],
+    ["Trascina una gemma", "La scambia nella direzione in cui trascini"],
+    ["Frecce", "Spostano il cursore; Enter seleziona una gemma, poi una freccia la scambia"],
+    ["Pulsante suggerimento", "Evidenzia uno scambio che forma una combinazione"],
+    ["Pulsante di pausa in alto", "Ferma il timer di 60 secondi (si ferma da solo anche se cambi scheda)"]
+  ],
+  "sections": [
+    {
+      "h": "Come si gioca ad Abbina le gemme",
+      "p": [
+        "Premi il pulsante per giocare e parte il cronometro: 60 secondi. Fai clic su una gemma, poi su una vicina per scambiarle, oppure trascina una gemma nella direzione in cui vuoi spostarla. Se lo scambio allinea tre o più gemme dello stesso colore in una riga o in una colonna, spariscono e fai punti. Se non forma nessuna combinazione, le gemme tornano subito al loro posto, quindi un tentativo sbagliato ti costa solo un attimo.",
+        "Le gemme abbinate scompaiono e tutto quello che sta sopra scende, il che spesso crea da solo una seconda combinazione. Queste reazioni a catena, le cascate, moltiplicano i punti, quindi uno schema fortunato può trasformare un solo scambio in una raffica di eliminazioni. Quando il timer arriva a zero, il punteggio è definitivo."
+      ]
+    },
+    { "h": "Comandi", "controls": true },
+    {
+      "h": "Come funziona il punteggio",
+      "p": [
+        "Ogni gemma eliminata vale 10 punti, moltiplicati per la cascata a cui appartiene: la prima combinazione di uno scambio vale ×1, la reazione a catena che segue vale ×2, quella dopo ×3 e così via. Le combinazioni più lunghe eliminano più gemme in una volta, quindi un quattro in fila vale più di un tre in fila, e preparare una cascata vale molto più che prendere la prima combinazione che vedi.",
+        "Non c'è nessuna penalità per uno scambio che non abbina niente e nessun limite ai suggerimenti: il pulsante suggerimento mostra sempre uno scambio che funziona. L'unica cosa che finisce è il tempo, quindi usalo per abbinare, non per fissare lo schermo."
+      ],
+      "table": {
+        "head": ["Cosa succede", "Punti"],
+        "rows": [
+          ["Ogni gemma eliminata, prima combinazione", "10"],
+          ["Ogni gemma eliminata, seconda cascata", "20"],
+          ["Ogni gemma eliminata, terza cascata", "30"],
+          ["Un quattro in fila", "40 o più, prima del bonus cascata"]
+        ]
+      }
+    },
+    {
+      "h": "Da Bejeweled a Candy Crush",
+      "p": [
+        "L'idea del match 3 è più vecchia degli smartphone: in Shariki, un gioco per DOS del 1994, si scambiavano già gemme su una griglia, ma è stato Bejeweled, uscito nel 2001 per PopCap Games, a trasformare lo scambio di gemme in uno dei formati puzzle più giocati al mondo. La sua regola era proprio questa: scambia due vicine, allineane tre, guardale scoppiare.",
+        "Candy Crush Saga, lanciato da King nel 2012, ha portato la stessa idea sui telefoni con un timer, un limite di mosse e una mappa di centinaia di livelli, ed è diventato uno dei giochi per cellulare che hanno incassato di più in assoluto. Questa versione mantiene lo spirito originale: uno schema, un minuto, e conta solo il punteggio."
+      ]
+    },
+    {
+      "h": "Consigli per fare più punti",
+      "ol": [
+        "Cerca la cascata, non la combinazione. Uno scambio che fa cadere le gemme in una seconda combinazione vale il doppio, e una terza vale il triplo.",
+        "Abbina prima in fondo allo schema. Le gemme cadono dall'alto, quindi una combinazione in basso rimescola più schema di una in alto.",
+        "Un quattro in fila elimina quattro gemme e spesso fa partire una cascata: vale quasi sempre più di due tris separati.",
+        "Usa il pulsante suggerimento quando lo schema sembra bloccato. Trova uno scambio valido in un lampo, e usarlo non ti costa nulla.",
+        "Quando mancano meno di 15 secondi, smetti di cercare le cascate e prendi tutte le combinazioni che vedi: meglio una piccola combinazione incassata che una grande che non fai mai."
+      ]
+    },
+    {
+      "h": "Altri giochi puzzle",
+      "p": [
+        "Se ti piace far scorrere le tessere invece di scambiare gemme, punta alla tessera 2048 in [[2048]]. Per un gioco di abbinamenti più rilassato e senza timer, scopri le coppie in [[memory-match]]. Trovi tutti i rompicapo nei [[cat:puzzle|giochi puzzle]]."
+      ]
+    },
+    {
+      "h": "Domande",
+      "faq": [
+        ["Cosa succede se il mio scambio non forma combinazioni?", "Niente di grave. Le due gemme tornano subito al loro posto, il punteggio non cambia e il cronometro continua a scorrere. Non c'è nessuna penalità per un tentativo sbagliato."],
+        ["Cos'è una cascata?", "È quando le gemme eliminate fanno cadere al loro posto gemme nuove che formano da sole una combinazione. La prima combinazione di uno scambio vale ×1, la cascata che segue ×2, poi ×3 e così via."],
+        ["E se non ci sono più mosse?", "Lo schema si rimescola da solo e si continua a giocare: non resti mai bloccato con uno schema senza mosse."],
+        ["Quanto dura una partita?", "60 secondi. Il cronometro in alto fa il conto alla rovescia, diventa rosso negli ultimi dieci secondi, e la partita finisce dov'è quando arriva a zero."],
+        ["Il mio record viene salvato?", "Sì. Il tuo punteggio migliore viene salvato in questo browser su questo dispositivo, ed è mostrato in cima allo schermo e nella schermata iniziale."],
+        ["Posso fermare il timer?", "Sì. Usa il pulsante di pausa in alto; il gioco si ferma da solo anche se passi a un'altra scheda o a un'altra app, così il cronometro non corre mai mentre non guardi."]
+      ]
+    }
+  ],
+  "nameNote": "«Abbina le gemme»: nome descrittivo senza marchi; in italiano il genere si cerca come «giochi match 3» (Poki IT poki.com/it/match-3 «Giochi di Match 3», CrazyGames IT «Giochi Match 3») e Poki IT ha anche la categoria «Giochi di Abbinamento»; queste forme e le marche Bejeweled e Candy Crush vanno in aka."
+}

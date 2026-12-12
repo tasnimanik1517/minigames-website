@@ -1,0 +1,73 @@
+{
+  "title": "Snake",
+  "aka": ["jeu du serpent", "jeu snake", "snake en ligne", "snake gratuit", "snake nokia", "jeu du serpent qui mange", "serpent en ligne", "snake classique"],
+  "seoTitle": "Snake – Jouez au jeu du serpent en ligne gratuit",
+  "description": "Jouez à Snake en ligne gratuit : un serpent réaliste dans un sous-bois. Mangez les œufs, grandissez et battez votre record au doigt ou aux flèches.",
+  "tagline": "Mangez les œufs, grandissez, ne mordez pas votre propre queue.",
+  "time": "1–5 min",
+  "lede": "Le jeu Snake classique, avec un serpent réaliste dans son habitat naturel : un sous-bois herbeux entouré de pierres. Balayez l'écran ou utilisez les flèches, mangez les œufs et regardez chacun d'eux descendre le long du corps du serpent. Votre meilleur score est enregistré sur votre appareil.",
+  "controls": [
+    ["Flèches ou WASD", "Diriger le serpent"],
+    ["Touchez ou balayez", "Diriger sur téléphone ou tablette"],
+    ["Espace ou P", "Mettre en pause et reprendre"],
+    ["Entrée", "Commencer une nouvelle partie"]
+  ],
+  "sections": [
+    {
+      "h": "Comment jouer à Snake",
+      "p": [
+        "Guidez le serpent jusqu'à l'œuf. Chaque œuf rapporte un point et allonge le serpent d'un anneau, et vous le voyez glisser le long du corps une fois avalé.",
+        "Le serpent ne s'arrête jamais, et il accélère un peu à chaque œuf. La partie se termine quand il percute les pierres qui bordent le terrain ou son propre corps."
+      ]
+    },
+    { "h": "Commandes", "controls": true },
+    {
+      "h": "Classique ou Sans murs ?",
+      "dl": [
+        ["Classique", "Le terrain est entouré de pierres. Touchez-les et la partie est terminée. C'est la façon de jouer d'origine."],
+        ["Sans murs", "De hautes herbes remplacent les pierres. Sortez du terrain d'un côté et vous revenez de l'autre : seule votre propre queue peut vous arrêter. Un bon mode pour s'entraîner aux longues parties."]
+      ],
+      "p": [
+        "Chaque mode garde son propre meilleur score : vous pouvez essayer les deux sans perdre de record."
+      ]
+    },
+    {
+      "h": "L'œuf doré",
+      "p": [
+        "Tous les sept œufs, un œuf doré apparaît, entouré d'un anneau. L'anneau se vide en cinq secondes environ. Atteignez l'œuf à temps pour gagner 5 points bonus. L'œuf doré n'allonge pas le serpent : il vaut donc le détour même quand le terrain est encombré."
+      ]
+    },
+    {
+      "h": "Astuces pour un meilleur score",
+      "ul": [
+        "Prévoyez vos virages quelques cases à l'avance. À pleine vitesse, on réagit tard : préparez chaque virage tôt.",
+        "Quand le serpent devient long, faites des boucles bien nettes le long des bords. Cela garde le centre libre pour le prochain œuf.",
+        "Avant de vous engager dans un passage étroit, vérifiez qu'il y a une sortie.",
+        "Vous pouvez appuyer rapidement sur deux directions, par exemple haut puis droite, pour faire un demi-tour serré. Le jeu retient les deux.",
+        "Besoin d'une pause ? Appuyez sur Espace. Le jeu se met aussi en pause tout seul quand vous changez d'onglet."
+      ]
+    },
+    {
+      "h": "D'où vient Snake",
+      "p": [
+        "L'idée remonte au jeu d'arcade Blockade, sorti en 1976. Snake est devenu un succès mondial en 1997, quand Nokia en a installé une version sur ses téléphones portables, et c'est depuis l'un des petits jeux préférés de tous."
+      ]
+    },
+    {
+      "h": "Plus de jeux à essayer",
+      "p": [
+        "Vous aimez les jeux de réflexes ? Découvrez à quel point vous êtes vraiment rapide avec le [[reaction-time-test]], ou essayez un défi plus calme avec le [[block-puzzle]]. D'autres jeux rapides vous attendent dans [[cat:arcade|jeux d'arcade]] et [[cat:classic|jeux classiques]]."
+      ]
+    },
+    {
+      "h": "Questions",
+      "faq": [
+        ["Peut-on jouer à Snake sur téléphone ?", "Oui. Touchez le terrain dans la direction où vous voulez aller, ou balayez n'importe où sur le terrain pour tourner. Le jeu fonctionne dans tous les navigateurs mobiles récents."],
+        ["Pourquoi des œufs plutôt que des pommes ?", "Les vrais serpents ne mangent pas de fruits, mais beaucoup mangent des œufs. Cette version se déroule dans l'habitat naturel du serpent : elle utilise donc la nourriture qu'un serpent irait vraiment chercher."],
+        ["Mon record est-il enregistré ?", "Votre meilleur score est enregistré dans votre navigateur, sur cet appareil, séparément pour chaque mode. Effacer les données de votre navigateur le remet à zéro."],
+        ["Faut-il télécharger quelque chose ?", "Non. Snake fonctionne dans votre navigateur, sans rien à installer ni compte à créer."]
+      ]
+    }
+  ],
+  "nameNote": "« Snake » : en France, on dit couramment « Snake » ou « jeu du serpent » (recherches les plus fréquentes, popularisées par les téléphones Nokia) ; « jeu du serpent » et ses variantes vont dans aka."
+}

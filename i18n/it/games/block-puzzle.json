@@ -1,0 +1,102 @@
+{
+  "title": "Puzzle a blocchi",
+  "aka": ["block puzzle", "block puzzle gratis", "gioco dei blocchi", "puzzle a blocchi online", "incastra i blocchi", "blocchi da incastrare", "giochi di blocchi", "block puzzle online"],
+  "seoTitle": "Puzzle a blocchi – Block Puzzle gratis online, senza tempo",
+  "description": "Gioca gratis a Puzzle a blocchi: trascina i blocchi di gelatina sulla griglia, completa righe e colonne e concatena combo. Senza timer né download.",
+  "tagline": "Completa una linea, guardala scoppiare, concatena la combo.",
+  "time": "5–15 min",
+  "lede": "Un rompicapo rilassante con uno scoppio che dà soddisfazione. Ricevi tre pezzi di gelatina alla volta; mettili dove entrano, e ogni riga o colonna completa scoppia e libera spazio. Non c'è orologio e non c'è gravità, quindi ogni mossa puoi pensarla con calma.",
+  "controls": [
+    ["Trascina un pezzo", "Prendilo dal vassoio e lascialo sulla griglia"],
+    ["Tocca un pezzo, poi tocca la griglia", "Posizionalo senza trascinare"],
+    ["1, 2, 3", "Scegli un pezzo con la tastiera"],
+    ["Frecce, poi Enter", "Sposta la sagoma e posiziona il pezzo"],
+    ["Esc", "Rimetti a posto il pezzo scelto"]
+  ],
+  "sections": [
+    {
+      "h": "Come si gioca a Puzzle a blocchi",
+      "p": [
+        "Tre pezzi aspettano nel vassoio sotto la griglia. Trascina ciascuno in uno spazio in cui entrino tutti i suoi blocchi. I pezzi non si possono ruotare, quindi un pezzo ad angolo aperto verso sinistra resta sempre aperto verso sinistra.",
+        "Quando una riga o una colonna è piena del tutto, si svuota e quelle caselle tornano libere. Una volta piazzati tutti e tre i pezzi ne ricevi tre nuovi. La partita finisce quando nessuno dei pezzi che hai in mano entra più da nessuna parte sulla griglia."
+      ]
+    },
+    {
+      "h": "Comandi",
+      "controls": true
+    },
+    {
+      "h": "Punteggio",
+      "p": [
+        "Ogni blocco che piazzi vale un punto. I punti veri arrivano eliminando linee, ed eliminarne diverse insieme vale molto di più che eliminarle una alla volta."
+      ],
+      "table": {
+        "head": ["Cosa fai", "Griglia 8×8", "Griglia 10×10"],
+        "rows": [
+          ["Piazzi un pezzo", "1 per blocco", "1 per blocco"],
+          ["Elimini 1 linea", "80", "100"],
+          ["Elimini 2 linee insieme", "240", "300"],
+          ["Elimini 3 linee insieme", "480", "600"],
+          ["Elimini 4 linee insieme", "800", "1.000"],
+          ["Svuoti tutta la griglia", "+240 bonus", "+300 bonus"]
+        ]
+      }
+    },
+    {
+      "h": "Combo",
+      "p": [
+        "Se elimini linee per più turni di fila costruisci una combo. Il contatore accanto al punteggio la mostra, e ogni passo aggiunge la metà in più ai punti delle linee: la seconda eliminazione di fila vale 1,5 volte, la terza il doppio, la quarta due volte e mezzo, e così via.",
+        "Non devi per forza eliminare a ogni singolo pezzo. La combo sopravvive a due piazzamenti senza eliminazioni e si interrompe al terzo. Così hai margine per preparare la prossima grande eliminazione senza perdere la serie."
+      ]
+    },
+    {
+      "h": "Consigli per partite lunghe",
+      "ol": [
+        "Tieni libero da qualche parte uno spazio 3×3. Il quadrato grande è il pezzo che chiude la maggior parte delle partite.",
+        "Lascia spazio anche ai pezzi lunghi: una riga o una colonna libera da cinque mette al sicuro la barra 1×5.",
+        "Evita di lasciare caselle vuote isolate circondate da blocchi. Solo il pezzo da un blocco può riempirle.",
+        "Piazza per primo il pezzo più scomodo, finché la griglia offre ancora più scelte.",
+        "Costruisci le linee vicino ai bordi e agli angoli e tieni libero il centro, così ogni forma ha ancora un posto.",
+        "Un pezzo grigio nel vassoio al momento non ha posto sulla griglia. Elimina una linea prima di ritrovarti con soli pezzi grigi.",
+        "Prepara due linee che si completano con lo stesso pezzo, poi eliminale insieme per il bonus doppio."
+      ]
+    },
+    {
+      "h": "Due dimensioni di griglia",
+      "dl": [
+        ["8×8 Classica", "La griglia standard. Abbastanza stretta da far contare ogni mossa, con 80 punti per una linea singola."],
+        ["10×10 Grande", "Più spazio per pianificare e per rimediare a una mano sfortunata. Le linee sono più lunghe, quindi ogni eliminazione vale di più."]
+      ]
+    },
+    {
+      "h": "Mani giuste e partite salvate",
+      "p": [
+        "Quando arriva un nuovo gruppo di tre pezzi, il gioco controlla che almeno uno entri, così non perdi mai per una mano impossibile da giocare. Le 37 forme, dal blocco singolo al quadrato 3×3, escono con frequenze diverse; i pezzi piccoli e medi sono i più comuni.",
+        "Griglia, pezzi e punteggio vengono salvati su questo dispositivo dopo ogni mossa, separatamente per ogni dimensione di griglia, insieme al tuo record."
+      ]
+    },
+    {
+      "h": "Un rompicapo fatto di polimini",
+      "p": [
+        "Ogni pezzo di questo gioco è un polimino: una forma fatta di quadrati uniti lato contro lato. Il matematico Solomon Golomb diede loro questo nome nel 1953 e più tardi ci scrisse un libro intero. I domini hanno due quadrati, i triomini tre, i tetramini quattro e i pentamini cinque.",
+        "I rompicapi in cui si riempie una griglia con i polimini esistono su carta da molto tempo. Piazzarli uno alla volta ed eliminare le linee complete è un'idea più recente, diventata popolare sui telefoni perché la partita si può interrompere dopo qualsiasi mossa e riprendere più tardi."
+      ]
+    },
+    {
+      "h": "Altri giochi da provare",
+      "p": [
+        "Se ti piace incastrare le cose, prova poi [[2048]], oppure ordina le provette colorate in [[ball-sort]]. Se vuoi qualcosa di più giocoso, combina nuovi elementi in [[endless-craft]]. Altri giochi li trovi in [[cat:puzzle|giochi di logica]]."
+      ]
+    },
+    {
+      "h": "Domande",
+      "faq": [
+        ["Posso ruotare i pezzi?", "No. Come nella maggior parte dei giochi di questo tipo, i pezzi mantengono sempre la forma che vedi nel vassoio. Pianificare tenendone conto fa parte del rompicapo."],
+        ["C'è un limite di tempo?", "No. Prenditi tutto il tempo che vuoi per ogni mossa."],
+        ["Perché uno dei miei pezzi è grigio?", "Al momento non entra da nessuna parte sulla griglia. Torna utilizzabile quando una linea si elimina e si libera spazio."],
+        ["Come si gioca da telefono?", "Trascina il pezzo con il dito. Resta sospeso un po' sopra il polpastrello così vedi dove atterrerà, e le caselle si illuminano prima che tu lo lasci."]
+      ]
+    }
+  ],
+  "nameNote": "«Puzzle a blocchi», descrizione italiana del genere; negli store e sui portali italiani (App Store IT, Playgama IT) il genere compare soprattutto come «Block Puzzle», che resta negli aka e nel seoTitle."
+}

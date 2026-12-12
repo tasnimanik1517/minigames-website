@@ -1,0 +1,90 @@
+{
+  "title": "Gioco dell'anguria",
+  "aka": ["giochi di anguria", "unisci la frutta", "gioco della frutta da unire", "gioco del cocomero", "fondi la frutta", "fruit merge", "suika game", "gioco suika", "watermelon game"],
+  "seoTitle": "Gioco dell'anguria – Unisci la frutta online gratis",
+  "description": "Gioca gratis al gioco dell'anguria: fai cadere la frutta nel barattolo, unisci due frutti uguali per farne uno più grande e arriva fino all'anguria.",
+  "tagline": "Lascia cadere, urta, unisci: fai crescere un'anguria.",
+  "time": "5–15 min",
+  "lede": "Un puzzle succoso e rimbalzante, con una fisica vera. Fai cadere piccoli frutti nel barattolo: quando due frutti dello stesso tipo si toccano, si fondono nel frutto successivo, più grande, e una fusione può scatenarne un'altra. Sali la scala dal minuscolo mirtillo all'anguria gigante prima che il barattolo trabocchi.",
+  "controls": [
+    ["Muovi il mouse o il dito", "Prendi la mira con il frutto sopra il barattolo"],
+    ["Fai clic o solleva il dito", "Lascia cadere il frutto"],
+    ["Frecce o A e D", "Prendi la mira con la tastiera"],
+    ["Space, Enter o freccia giù", "Lascia cadere"]
+  ],
+  "sections": [
+    {
+      "h": "Come si gioca al gioco dell'anguria",
+      "p": [
+        "Prendi la mira con il frutto in cima al barattolo e lascialo cadere. La frutta rotola, urta e si impila come oggetti veri. Quando due frutti dello stesso tipo si toccano, si fondono in un unico frutto della misura successiva, proprio nel punto in cui si sono incontrati, e nel barattolo si libera spazio.",
+        "Si fanno cadere solo i cinque frutti più piccoli; tutti quelli più grandi vanno ottenuti unendo. La partita finisce quando la frutta si accumula oltre la linea tratteggiata in alto e ci resta per circa due secondi. Prima, come avvertimento, la linea lampeggia di rosso."
+      ]
+    },
+    { "h": "Comandi", "controls": true },
+    {
+      "h": "La scala della frutta e i punti",
+      "p": [
+        "Ogni fusione vale i punti del frutto che crea. La striscia sotto il barattolo mostra tutta la scala e illumina ogni frutto che hai ottenuto in questa partita."
+      ],
+      "table": {
+        "head": ["Gradino", "Frutto", "Punti per ottenerlo"],
+        "rows": [
+          ["1", "Mirtillo", "Si fa cadere"],
+          ["2", "Ciliegia", "3"],
+          ["3", "Fragola", "6"],
+          ["4", "Lime", "10"],
+          ["5", "Prugna", "15"],
+          ["6", "Arancia", "21"],
+          ["7", "Mela", "28"],
+          ["8", "Pesca", "36"],
+          ["9", "Mango", "45"],
+          ["10", "Cocco", "55"],
+          ["11", "Melone", "66"],
+          ["12", "Anguria", "78"],
+          ["Due angurie", "Spariscono entrambe", "200"]
+        ]
+      }
+    },
+    {
+      "h": "Catene e combo",
+      "p": [
+        "Il frutto nuovo compare dove si sono incontrati i due frutti da cui nasce, ed è più grande di entrambi, quindi spesso finisce contro un altro frutto della sua misura e si fonde di nuovo. Tre o più fusioni nel giro di circa un secondo contano come combo, e ogni fusione di una combo vale doppio.",
+        "Il frutto successivo è mostrato in alto, così sai sempre cosa sta per arrivare. Mirtilli e ciliegie arrivano più spesso; la prugna, il frutto più grande che si può far cadere, si presenta più o meno una volta su venti."
+      ]
+    },
+    {
+      "h": "Consigli per un punteggio alto",
+      "ol": [
+        "Costruisci in un angolo. Tieni il frutto più grande in fondo su un lato e lascia che le misure calino man mano che ti allontani, come una scalinata.",
+        "Non seppellire i frutti piccoli sotto quelli grandi. Un mirtillo intrappolato sul fondo non incontrerà mai il suo compagno.",
+        "Fai cadere ogni frutto accanto al suo gemello, non in cima al mucchio. La frutta scivola giù dalle cime tonde in modi difficili da prevedere.",
+        "Tieni il centro del barattolo più basso dei lati, così la frutta nuova rotola verso le coppie che stai preparando.",
+        "Usa l'anteprima del frutto successivo per pianificare due mosse avanti.",
+        "Quando la linea comincia a lampeggiare, fai cadere frutti piccoli dove possono unirsi subito. Una fusione rapida abbassa il mucchio."
+      ]
+    },
+    {
+      "h": "Con una fisica tutta sua",
+      "p": [
+        "Ogni frutto è un cerchio in una piccola simulazione fisica che gira otto volte per ogni aggiornamento dello schermo: la gravità tira, i frutti che si sovrappongono si spingono via a vicenda in proporzione alla loro misura, e le pareti e il fondo del barattolo tengono tutto dentro. I frutti grandi spostano quelli piccoli più di quanto succeda al contrario, ed è per questo che un melone appena nato può sollevare mezzo barattolo.",
+        "Anche i disegni della frutta sono fatti con il codice, ognuno con la sua faccina, e vengono dipinti una volta per ogni misura dello schermo, così il gioco resta fluido anche sui telefoni."
+      ]
+    },
+    {
+      "h": "Altri giochi da provare",
+      "p": [
+        "Se la parte che preferisci è unire, prova [[2048]], dove le gemme uguali si combinano in gemme più grandi. Per un puzzle senza fisica, completa le righe in [[block-puzzle]]. Altri giochi rilassanti ti aspettano nei [[cat:casual|giochi casual]]."
+      ]
+    },
+    {
+      "h": "Domande",
+      "faq": [
+        ["È davvero possibile fare un'anguria?", "Sì, anche se ci vuole pazienza. Servono fusioni per un valore di 2.048 mirtilli, quindi conta più una buona pianificazione che la fortuna."],
+        ["La mia partita viene salvata?", "Sì. La posizione di ogni frutto e il punteggio vengono salvati su questo dispositivo ogni paio di secondi, quindi puoi chiudere la pagina e continuare più tardi."],
+        ["Perché ho perso se la frutta è rimasta sopra la linea solo per un attimo?", "Deve restare sopra la linea per circa due secondi, e il frutto appena lasciato cadere non conta mentre sta scendendo. Un mucchio che si assesta sopra la linea chiude la partita."],
+        ["Posso giocare con la tastiera?", "Sì. Prendi la mira con le frecce o con A e D, e lascia cadere con Space, Enter o la freccia giù."]
+      ]
+    }
+  ],
+  "nameNote": "«Gioco dell'anguria»: così si chiama in italiano il genere nato con Suika Game (Poki IT categoria «Giochi di Anguria», poki.com/it/anguria; frvr IT «Watermelon Merge»); «cocomero» (nome usato al Centro-Nord), «unisci la frutta» e Suika Game vanno in aka."
+}

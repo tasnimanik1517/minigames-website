@@ -1,0 +1,97 @@
+{
+  "title": "Test de temps de réaction",
+  "aka": ["test de réaction", "test de réflexes", "temps de réaction", "test de vitesse de réaction", "test de réflexe en ligne", "test feux de départ F1", "test réaction clic", "tester ses réflexes"],
+  "seoTitle": "Test de temps de réaction – Testez vos réflexes en ligne",
+  "description": "Test de réaction gratuit : attendez l'écran vert, les cinq feux rouges ou le bip, puis touchez au plus vite. Cinq essais, moyenne en millisecondes.",
+  "tagline": "Attendez… attendez… touchez !",
+  "time": "1 min",
+  "lede": "Ce test de temps de réaction gratuit mesure la vitesse à laquelle vous réagissez, en millisecondes. Attendez le signal, puis touchez l'écran à l'instant où il arrive. Faites-le cinq fois et obtenez votre moyenne, avec un badge allant du Paresseux endormi à l'Éclair. Testez-vous avec un changement de couleur, une rangée de feux rouges de départ ou un bip, et découvrez si vos yeux sont plus rapides que vos oreilles.",
+  "controls": [
+    ["Touchez ou cliquez sur le grand panneau", "Lancer un essai, puis réagir au signal"],
+    ["Espace ou Entrée", "Fonctionne exactement comme un toucher"],
+    ["Bouton Signal en haut", "Choisir entre couleur, feux de départ et son"]
+  ],
+  "sections": [
+    {
+      "h": "Comment fonctionne le test de temps de réaction",
+      "p": [
+        "Touchez le panneau pour lancer un essai. Il devient rouge et vous attendez. Après une pause aléatoire, le signal arrive et vous touchez le plus vite possible. Le temps entre le signal et votre toucher est votre temps de réaction pour cet essai, mesuré en millisecondes, c'est-à-dire en millièmes de seconde.",
+        "Si vous touchez trop tôt, l'essai ne compte pas : un message Trop tôt s'affiche et vous recommencez simplement. Un toucher moins d'un dixième de seconde après le signal ne compte pas non plus, car personne ne réagit aussi vite : c'était forcément un coup de chance. Après cinq essais valables, vous voyez votre moyenne, votre essai le plus rapide et votre badge. Le temps d'attente change à chaque essai, entre environ une seconde et demie et presque cinq secondes : inutile d'essayer de deviner."
+      ]
+    },
+    { "h": "Commandes", "controls": true },
+    {
+      "h": "Trois façons de vous tester",
+      "dl": [
+        ["🟢 Couleur", "Le test classique. Le panneau rouge devient vert vif, et vous touchez. La couleur change en une seule image à l'écran, sans fondu, pour que le changement soit aussi brutal que possible."],
+        ["🚦 Feux de départ", "Cinq paires de feux rouges s'allument l'une après l'autre, puis s'éteignent toutes ensemble après une pause aléatoire. Réagissez à l'extinction des feux, exactement comme les pilotes au départ d'une course automobile."],
+        ["👂 Son", "Le panneau ne change pas : vous guettez un bip. Activez d'abord le son. Ce mode montre comment votre ouïe se compare à votre vue."]
+      ]
+    },
+    {
+      "h": "Badges de réaction",
+      "p": [
+        "Votre badge dépend de la moyenne de vos cinq essais. Chaque signal garde son propre meilleur score : vous pouvez donc chercher un meilleur badge dans les trois modes."
+      ],
+      "table": {
+        "head": ["Badge", "Temps de réaction moyen"],
+        "rows": [
+          ["⚡ Éclair", "Moins de 170 ms"],
+          ["🐍 Serpent qui frappe", "170 à 199 ms"],
+          ["🐸 Grenouille gobe-mouches", "200 à 239 ms"],
+          ["🐱 Chat qui bondit", "240 à 279 ms"],
+          ["🐶 Chiot joueur", "280 à 329 ms"],
+          ["🐨 Koala douillet", "330 à 399 ms"],
+          ["🦥 Paresseux endormi", "400 ms ou plus"]
+        ]
+      }
+    },
+    {
+      "h": "Qu'est-ce qu'un bon temps de réaction ?",
+      "p": [
+        "Les études en laboratoire sur le temps de réaction simple, où l'on répond à un seul signal attendu par un seul mouvement, trouvent en général des moyennes d'environ 200 à 250 millisecondes chez les jeunes adultes qui réagissent à une lumière. La plupart des gens réagissent un peu plus vite à un son qu'à une lumière, ce que vous pouvez vérifier vous-même avec le mode son.",
+        "Les temps de réaction sont en général les plus courts vers la fin de l'adolescence et la vingtaine, puis ralentissent peu à peu avec l'âge. La fatigue ralentit tout le monde, tout comme le fait de vouloir faire deux choses à la fois. Voilà pourquoi votre score peut varier d'un jour à l'autre, voire d'une heure à l'autre."
+      ]
+    },
+    {
+      "h": "Pourquoi votre appareil compte",
+      "p": [
+        "Chaque appareil ajoute un petit délai entre le monde réel et le jeu. Un écran classique affiche une nouvelle image 60 fois par seconde, soit environ toutes les 17 millisecondes, et les écrans tactiles comme les souris ont besoin d'un instant pour signaler votre toucher. Les casques et écouteurs sans fil ou Bluetooth peuvent retarder le son d'un dixième de seconde ou plus : utilisez des haut-parleurs ou un casque filaire pour le test au son.",
+        "De son côté, ce test fait ce qu'il peut : il change l'écran et lance le chronomètre dans la même image, et il mesure votre toucher à partir du moment où votre doigt ou la touche s'est enfoncé, et non du moment où le jeu a eu le temps de le traiter. Pour comparer équitablement avec vos scores précédents, utilisez le même appareil à chaque fois."
+      ]
+    },
+    {
+      "h": "Astuces pour réagir plus vite",
+      "ol": [
+        "Installez-vous confortablement avant de commencer : gardez le doigt juste au-dessus de l'écran, ou posé sur le bouton de la souris ou la barre d'espace.",
+        "Regardez le centre du panneau et détendez-vous. Des muscles crispés mettent plus de temps à se mettre en mouvement.",
+        "N'essayez pas de deviner quand le signal va arriver. La pause est aléatoire, et un faux départ vous coûte plus de temps qu'il ne vous en fait gagner.",
+        "Faites quelques séries. La plupart des gens gagnent un peu en vitesse une fois échauffés.",
+        "Comparez les signaux. Si votre score au son est bien plus lent que votre score à la couleur, vérifiez si votre casque est sans fil."
+      ]
+    },
+    {
+      "h": "Le temps de réaction dans le sport",
+      "p": [
+        "En sprint, les blocs de départ mesurent la vitesse à laquelle chaque coureur s'élance après le coup de pistolet. Selon le règlement de World Athletics, une réaction plus rapide qu'un dixième de seconde compte comme un faux départ, car on estime que c'est trop rapide pour être une réaction au son plutôt qu'une anticipation. En sport automobile, les voitures partent quand une rangée de feux rouges s'éteint après une pause aléatoire : les pilotes ne peuvent donc pas prévoir l'instant exact. C'est l'idée du mode feux de départ de ce test."
+      ]
+    },
+    {
+      "h": "Plus de tests d'adresse",
+      "p": [
+        "Des réflexes rapides aident dans beaucoup de jeux. Voyez s'ils se retrouvent sur un clavier dans le [[typing-speed-test]], ou troquez la vitesse contre la précision et dessinez le cercle le plus rond possible dans [[perfect-circle]]. D'autres petits défis vous attendent dans [[cat:skill|jeux d'adresse]]."
+      ]
+    },
+    {
+      "h": "Questions",
+      "faq": [
+        ["Pourquoi mon temps de réaction est-il plus lent sur téléphone ?", "Les écrans tactiles mettent un peu plus de temps à enregistrer un toucher qu'un bouton de souris ou une touche, et beaucoup de téléphones ajoutent leur propre petit délai. Comparez des scores obtenus sur le même appareil."],
+        ["Un faux départ compte-t-il contre moi ?", "Non. Un toucher avant le signal affiche simplement un message Trop tôt, et vous refaites cet essai."],
+        ["Pourquoi mon score au son est-il si différent ?", "Certaines personnes sont plus rapides au son, comme le suggèrent les études, mais les casques sans fil et certains haut-parleurs de téléphone retardent le bip. Essayez avec des haut-parleurs ou un casque filaire."],
+        ["Que veut dire ms ?", "Millisecondes, c'est-à-dire des millièmes de seconde. 250 ms, c'est un quart de seconde."],
+        ["Mon meilleur score est-il enregistré ?", "Oui. Votre meilleure moyenne pour chaque signal est enregistrée dans ce navigateur, sur cet appareil."]
+      ]
+    }
+  ],
+  "nameNote": "« Test de temps de réaction » : formule la plus cherchée en français pour ce type de test (avec « test de réflexes » et « test de réaction », placés dans aka), d'après les sites francophones de tests en ligne."
+}
