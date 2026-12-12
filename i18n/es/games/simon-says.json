@@ -1,0 +1,80 @@
+{
+  "title": "Simón dice",
+  "aka": ["simon dice juego", "juego simon", "simon online", "simón juego de memoria", "juego de memoria de colores", "repetir la secuencia de colores", "juego de secuencias", "simon says"],
+  "seoTitle": "Simón dice – Juego de memoria clásico online gratis",
+  "description": "Simón dice online gratis: mira cómo se encienden cuatro botones de colores y repite la secuencia. Cada ronda suma un paso. ¿Cuánto aguantarás?",
+  "tagline": "Mira la secuencia. Repítela. No te equivoques.",
+  "time": "2 min",
+  "lede": "El clásico de mesa de 1978, en tu navegador. Cuatro grandes botones de colores se encienden siguiendo una secuencia, cada uno con su propia nota, y tu trabajo es repetirla tal cual. La primera ronda es una sola luz. Cada ronda añade un paso más, y la secuencia suena un poco más rápido a medida que crece. Un botón equivocado y la secuencia se rompe: ¿cuántas rondas podrás repetir antes de que se te escape?",
+  "controls": [
+    ["Toca o haz clic en un botón", "Encenderlo y tocar su nota"],
+    ["Teclas 1 a 4, o las flechas", "Verde, rojo, amarillo y azul, en ese orden"],
+    ["Botón de pausa arriba", "Pausar la partida (también se pausa sola si cambias de pestaña)"],
+    ["Botón Jugar otra vez", "Empezar una secuencia nueva desde la ronda uno"]
+  ],
+  "sections": [
+    {
+      "h": "Cómo jugar a Simón dice",
+      "p": [
+        "Pulsa el botón para empezar y arranca la secuencia. El verde, el rojo, el amarillo y el azul se encienden de uno en uno, cada uno con su nota, siguiendo una secuencia que tienes que recordar. Cuando termina, el mensaje cambia para indicarte que es tu turno: toca los botones exactamente en el mismo orden.",
+        "Si aciertas, se añade un paso nuevo al final de la secuencia, así que la ronda dos son dos luces, la ronda tres son tres, y así sucesivamente. Si tocas un botón equivocado, la partida termina ahí mismo, con el número de rondas que repetiste y una insignia para tu memoria. Tu mejor marca se guarda en este dispositivo."
+      ]
+    },
+    { "controls": true, "h": "Controles" },
+    {
+      "h": "Cómo crece la secuencia",
+      "p": [
+        "La primera secuencia es una sola luz, así que todo el mundo empieza con un acierto. Cada ronda añade exactamente un paso al final, lo que significa que la secuencia nunca te sorprende: ya has repetido todo salvo la luz más nueva.",
+        "La secuencia también suena un poco más rápido a medida que crece. Al principio cada luz se queda encendida algo más de medio segundo; en las rondas avanzadas, cada luz se acerca más a un tercio de segundo. La pausa entre luces es siempre la misma, así que el ritmo se mantiene estable aunque las notas lleguen más deprisa."
+      ]
+    },
+    {
+      "h": "Insignias de Simón",
+      "table": {
+        "head": ["Insignia", "Rondas repetidas"],
+        "rows": [
+          ["🌱 Primer paso", "Menos de 3"],
+          ["👀 Observador de secuencias", "De 3 a 5"],
+          ["🧠 Guardián de la memoria", "De 6 a 8"],
+          ["🎵 Rastreador de melodías", "De 9 a 11"],
+          ["⚡ Estrella de las secuencias", "De 12 a 15"],
+          ["👑 Campeón de Simón", "16 o más"]
+        ]
+      }
+    },
+    {
+      "h": "El juguete que lo empezó todo",
+      "p": [
+        "Simon salió en 1978 de la mano de Milton Bradley, diseñado por Ralph Baer (el ingeniero detrás de la primera consola de videojuegos doméstica) y Howard J. Morrison. El juguete de mesa tenía cuatro grandes botones de colores, verde, rojo, amarillo y azul, cada uno con una nota distinta, y pedía a los jugadores que repitieran la secuencia que tocaba. Fue un éxito inmediato: la primera tirada se agotó, y el juguete se ha seguido fabricando de una forma u otra desde entonces.",
+        "Las cuatro notas de aquí son las mismas que usaba el original: el verde toca la nota más aguda y el azul la más grave. Los psicólogos descubrieron más tarde que el juego es una buena prueba de memoria a corto plazo: la mayoría de la gente retiene unos siete pasos con comodidad, que es justo donde la secuencia empieza a ponerse difícil. Llegar a diez rondas significa que recuerdas más de lo que la mayoría puede repetir tras escucharlo una sola vez."
+      ]
+    },
+    {
+      "h": "Trucos para recordar secuencias más largas",
+      "ol": [
+        "Di los colores en voz alta mientras se encienden, o en tu cabeza: verde, rojo, amarillo. Oír la secuencia como palabras le da a tu memoria una segunda forma de retenerla.",
+        "Mira el centro del tablero, no el botón que se enciende. Desde el medio ves los cuatro botones a la vez, y no pierdes el hilo persiguiendo la luz.",
+        "Agrupa la secuencia en bloques de tres o cuatro, como cuando recuerdas un número de teléfono. Una secuencia de doce pasos son solo tres grupos cortos.",
+        "No te apresures en tu turno. Los botones te esperan, así que respira, repite la secuencia en tu cabeza y luego tócala.",
+        "En el teléfono, sujétalo firme y toca con el dedo índice. Los botones grandes perdonan, pero un pulgar estirado de lado a lado del tablero no."
+      ]
+    },
+    {
+      "h": "Más juegos de memoria",
+      "p": [
+        "Para otra prueba de memoria, da la vuelta a las cartas en [[memory-match]] y encuentra todas las parejas. Si prefieres poner a prueba tus reflejos en lugar de tu memoria, mira lo rápido que reaccionas en el [[reaction-time-test]]. Todos los favoritos de siempre están en [[cat:classic|juegos clásicos]]."
+      ]
+    },
+    {
+      "faq": [
+        ["¿Cuánto dura la primera secuencia?", "Una luz. La ronda uno es un solo botón, la ronda dos añade una segunda luz, y cada ronda siguiente añade exactamente un paso más al final de la secuencia que ya conoces."],
+        ["¿La secuencia se acelera?", "Sí, un poco. Al principio cada luz se queda encendida algo más de medio segundo, y en las rondas avanzadas se acerca a un tercio de segundo. La pausa entre luces es siempre la misma, así que el ritmo se mantiene estable."],
+        ["¿Qué pasa si toco el botón equivocado?", "La partida termina en el acto. Conservas las rondas que ya repetiste, y la tarjeta de resultados muestra tu insignia y tu mejor marca hasta ahora."],
+        ["¿Puedo jugar con el teclado?", "Sí. Las teclas 1 a 4 encienden el verde, el rojo, el amarillo y el azul en ese orden, y las flechas hacen lo mismo: arriba para el verde, derecha para el rojo, abajo para el amarillo e izquierda para el azul."],
+        ["¿Se guarda mi mejor puntuación?", "Sí. Tu mejor número de rondas se guarda en este navegador, en este dispositivo, y aparece arriba en la pantalla y en la tarjeta de inicio."]
+      ],
+      "h": "Preguntas frecuentes"
+    }
+  ],
+  "nameNote": "«Simón dice»: así se llama este juego de memoria en las versiones web en español (p. ej. «Simon dice» en itch.io) y se busca también como «juego Simon»; el juguete de Hasbro se vende como «Simon» en España (El Corte Inglés, MediaMarkt)."
+}

@@ -1,0 +1,88 @@
+{
+  "title": "Tuğla Kırma",
+  "aka": ["tuğla kırma oyunu", "tuğla kırma oyna", "tuğla kırmaca", "top ve raket oyunu", "duvar kırma oyunu", "blok kırma oyunu", "breakout", "breakout oyunu", "brick breaker"],
+  "seoTitle": "Tuğla Kırma – Ücretsiz Top ve Raket Oyunu Oyna",
+  "description": "Tuğla Kırma'yı ücretsiz oyna: raketi yönlendir, topu sektir ve bütün tuğlaları kır. Üç can, her seviyede daha hızlı top. Kaç tuğla kırabilirsin?",
+  "tagline": "Raketi yönlendir. Bütün tuğlaları kır. Topu düşürme.",
+  "time": "1 dk",
+  "lede": "Atari salonlarının orijinali, şimdi tarayıcında. Rengârenk tuğlalardan bir duvar, seken tek bir top ve en altta bir raket. Topu oyunda tutmak için raketi yönlendir, seviyeyi temizlemek için bütün tuğlaları kır ve kırdığın her duvarla topun daha da hızlandığını izle. En üst sıra en çok puanı getirir, çünkü ulaşması en zor olan odur — raketin kenarları ise direksiyonundur; topu keskin açılarla göndererek uzak köşeleri avlar.",
+  "controls": [
+    ["Fareyi oynat ya da parmağını sürükle", "Raketi yönlendir"],
+    ["Sol / sağ ok tuşları ya da A / D", "Klavyeyle raketi yönlendir"],
+    ["Dokun, tıkla ya da Space tuşuna bas", "Topu fırlat"],
+    ["Üstteki duraklat düğmesi", "Oyunu duraklat (sekme değiştirirsen oyun kendiliğinden de durur)"],
+    ["Yeniden kır düğmesi", "Yeni bir oyuna başla"]
+  ],
+  "sections": [
+    {
+      "h": "Tuğla Kırma nasıl oynanır?",
+      "p": [
+        "Kırmaya başla düğmesine bastığında top raketin üstünde bekler. Fırlatmak için herhangi bir yere dokun, tıkla ya da Space tuşuna bas. Top tuğla duvarına doğru uçar ve değdiği her tuğla puan kazandırarak parçalanır. Geri düşerken topu yakalamak için raketi fareyle, parmağınla ya da ok tuşlarıyla yönlendir.",
+        "Top raketin yanından kaçarsa üç canından birini kaybedersin. Bütün tuğlaları temizlersen bir sonraki seviye için daha hızlı bir topla yeni bir duvar belirir. Üç canın da bittiğinde skorunu, kaç tuğla kırdığını ve bunun hangi rütbeyi kazandırdığını görürsün."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kontroller"
+    },
+    {
+      "h": "Puanlar, seviyeler ve hız",
+      "p": [
+        "Her tuğla sırası farklı puan değerindedir: en üst sıra 50, sonra 40, 30, 20 ve en alt sıra 10. 40 tuğlalık tam bir duvar 1.200 puan eder; yani kusursuz bir seviye büyük bir skor demektir — ama üst sıralar ancak altlarındaki sıralar gidince düşer ve top onlara ulaşmak için en uzun yolu katetmek zorundadır.",
+        "Top saniyede yaklaşık 265 piksel hızla başlar ve temizlediğin her seviyede saniyede 30 piksel hızlanır, saniyede yaklaşık 480 piksele kadar. Raket hiç küçülmez; zorluk tamamen temposundadır: beşinci seviyede top ekranı iki saniyeden kısa sürede geçer."
+      ]
+    },
+    {
+      "h": "Kırıcı rütbeleri",
+      "table": {
+        "head": ["Rütbe", "Puan"],
+        "rows": [
+          ["🥚 İlk Sekme", "100'ün altı"],
+          ["🧱 Tuğla Kırıcı", "100–299"],
+          ["🔥 Parçalama Uzmanı", "300–599"],
+          ["🏆 Tuğla Yıldızı", "600–999"],
+          ["💎 Tuğla Ustası", "1.000–1.499"],
+          ["👑 Tuğla Şampiyonu", "1.500 ve üzeri"]
+        ]
+      }
+    },
+    {
+      "h": "Bir Atari makinesinden tarayıcına",
+      "p": [
+        "Breakout, Pong'un devamı olarak 1976'da Atari tarafından çıkarıldı. Fikir Nolan Bushnell ve Steve Bristow'dan geldi — ikinci bir oyuncu yerine bir tuğla duvarı — ve prototipi, meşhur hikâyeye göre genç Steve Wozniak, yanında çalışan Steve Jobs ile birlikte neredeyse hiç ara vermeden dört günde yaptı.",
+        "Oyun, 1970'lerin sonunun simge atari makinelerinden biri oldu ve fikri hiç kaybolmadı: ilk ev bilgisayarlarıyla gelen oyunlardan bugünün telefonlardaki raket oyunlarına kadar sonraki her tuğla kırma oyunu, aynı duvarın bir sürümüdür. Buradaki sürüm de aynı fikir, tarayıcında ücretsiz; parlayan bir raket ve arkasında kıvılcım izi bırakan bir topla."
+      ]
+    },
+    {
+      "h": "Daha çok tuğla kırmak için ipuçları",
+      "ol": [
+        "Topu raketin ortasıyla değil, kenarıyla karşıla. Açılı bir sekme, düz bir sekmenin asla ulaşamadığı üst sıralara ve uzak köşelere ulaşır.",
+        "Raketi park etme, hareket ettirmeye devam et. Küçük ve erken hareketler, son andaki büyük bir düzeltmeden çok daha çabuk seni topun altına götürür.",
+        "Alt sıraları bilerek önce temizle: bir boşluk açıldığında top içinden geçer ve değerli üst sıraları yukarıdan parçalar.",
+        "Telefonda bir elinin parmağıyla sürükle ve rakete değil topa bak. Raket parmağını takip eder, gözlerin topta olmalı.",
+        "Üst sıralarda işi topa bırak. Tavanla en üst sıra arasında seken bir top tuğlaları kendi kendine temizler — sen sadece geri geldiğinde hazır ol."
+      ]
+    },
+    {
+      "h": "Daha fazla arcade oyunu",
+      "p": [
+        "\"Bir el daha\" dedirten başka bir klasik için [[flying-bird]] oyununda dokun, kanat çırp ve boruların arasından geç. Yıkmak yerine inşa etmek istersen [[stack]] oyununda gökkuşağı renkli bir kule yükselt. Hızlı, bir el daha dedirten tüm oyunları [[cat:arcade|arcade oyunları]] bölümünde bulabilirsin."
+      ]
+    },
+    {
+      "h": "Sorular",
+      "faq": [
+        ["Raketi nasıl hareket ettiririm?", "Fareyi oynat, parmağını oyunda sürükle ya da sol ve sağ ok tuşlarını (veya A ve D'yi) kullan. Telefonda parmağını ekranın altı boyunca sürükle."],
+        ["Topu nasıl fırlatırım?", "Top raketin üstünde dururken oyunda herhangi bir yere dokun, tıkla ya da Space tuşuna bas. Top rastgele bir açıyla çıkar, yakalamaya hazır ol."],
+        ["Topun nereye gideceğini nasıl kontrol ederim?", "Top raketten, değdiği yere bağlı bir açıyla seker: ortasıyla vurursan dümdüz yukarı gider, kenarına yakın vurursan keskin bir açıyla fırlar. Duvarın uzak köşelerine ulaşmak için kenarları kullan."],
+        ["Her tuğla kaç puan?", "En üst sıra 50 puan, sonra 40, 30, 20 ve en alt sıra 10 puan değerindedir. Üstteki tuğlalar daha zor ulaşıldıkları için daha değerlidir."],
+        ["Bütün tuğlaları kırınca ne olur?", "Bir sonraki seviyeye geçersin: yeni bir duvar belirir ve top biraz daha hızlı uçar. Hız her seviyede artmaya devam eder."],
+        ["Kaç canım var?", "Üç. Top raketin yanından her kaçtığında bir can kaybedersin. Üçünü de kaybedersen oyun biter."],
+        ["En yüksek skorum kaydediliyor mu?", "Evet. En yüksek skorun bu cihazdaki bu tarayıcıya kaydedilir; ekranın üstünde ve başlangıç kartında gösterilir."],
+        ["Oyunu duraklatabilir miyim?", "Evet. Üstteki duraklat düğmesini kullan; başka bir sekmeye ya da uygulamaya geçersen oyun kendiliğinden de durur, yani sen bakmazken top asla düşmez."],
+        ["Bu resmî Breakout mu?", "Hayır. Tuğla Kırma, bu site için yapılmış ve klasik bir türden esinlenmiş kendi oyunumuzdur. Atari ile bir bağlantısı yoktur ve onun tarafından onaylanmamıştır. Breakout, sahibinin ticari markasıdır."]
+      ]
+    }
+  ],
+  "nameNote": "\"Tuğla Kırma\": Türkiye'de bu tür \"tuğla kırma oyunu\" diye biliniyor (tamindir \"Tuğla Kırma Oyunu\" sayfası, Türkçe uygulama listeleri); Breakout ve Brick Breaker yalnızca aka'da."
+}

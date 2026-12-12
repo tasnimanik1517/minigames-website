@@ -1,0 +1,93 @@
+{
+  "title": "Taglia la frutta",
+  "aka": ["gioco taglia la frutta", "tagliare la frutta gioco", "fruit ninja", "fruit ninja online", "gioco della frutta da tagliare", "affetta la frutta", "giochi di frutta", "fruit slice"],
+  "seoTitle": "Taglia la frutta – Gioca gratis online al gioco della frutta",
+  "description": "Taglia la frutta gratis online: la frutta vola su dal tagliere e tu la affetti con uno swipe. Tre vite, punti doppi con le combo e bombe da evitare.",
+  "tagline": "Scorri. Taglia. Non toccare le bombe.",
+  "time": "1 min",
+  "lede": "Il gioco arcade più succoso del browser. Angurie, arance, mele e kiwi volano su dal tagliere, e il tuo dito è la lama. Passaci sopra con uno swipe per tagliarli a metà: tre o più frutti in un solo colpo fanno una combo che vale punti doppi. Ma attenzione: se ti scappa un frutto perdi una vita, e anche toccare una bomba costa una vita. Ne hai tre, quindi fai valere ogni taglio.",
+  "controls": [
+    ["Scorri o trascina sopra la frutta", "Tagliala a metà e fai punti"],
+    ["Pulsante di pausa in alto", "Metti in pausa la partita (si ferma da sola anche se cambi scheda)"],
+    ["Pulsante Taglia ancora", "Inizia una nuova partita"]
+  ],
+  "sections": [
+    {
+      "h": "Come si gioca a Taglia la frutta",
+      "p": [
+        "Premi Inizia a tagliare e la frutta comincia a volare su dal fondo del tagliere. Scorri o trascina il dito o il mouse sopra un frutto per tagliarlo a metà e prendere 10 punti. La frutta sale ad arco e poi ricade per gravità, quindi un frutto che ignori cade fuori dal campo – e ogni frutto che ti sfugge ti costa una delle tue tre vite. Fanno eccezione i primi dieci secondi: un riscaldamento in cui i frutti persi non costano nulla, così prendi la mano con il taglio.",
+        "Insieme alla frutta volano su anche le bombe. Sono nere, rotonde e sfrigolanti: non tagliarle mai. Anche toccare una bomba costa una vita. Quando hai perso tutte e tre le vite vedi il tuo punteggio, quanti frutti hai tagliato e la tua combo migliore."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Comandi"
+    },
+    {
+      "h": "Punti, combo e vite",
+      "p": [
+        "Ogni frutto vale 10 punti da solo. Se ne tagli tre o più con un solo swipe, ognuno vale invece 20: è così che si fanno i punteggi alti. Un taglio lungo attraverso un gruppo di frutti vale molto di più di tre piccoli tagli prudenti.",
+        "Parti con tre vite. Un frutto che cade fuori dal campo senza essere tagliato costa una vita, e lo stesso vale per una bomba tagliata per sbaglio. Le bombe che cadono da sole non costano nulla, quindi nel dubbio lascia cadere la bomba."
+      ],
+      "table": {
+        "head": ["Evento", "Cosa succede"],
+        "rows": [
+          ["🍉 Tagli un frutto", "+10 punti"],
+          ["🔪 Tagli 3 o più frutti con uno swipe", "+20 per frutto (combo)"],
+          ["⬇️ Un frutto cade intero", "Perdi una vita (non nei 10 secondi di riscaldamento)"],
+          ["💣 Una bomba cade intera", "Niente: lasciala cadere"]
+        ]
+      }
+    },
+    {
+      "h": "Gradi del tagliatore",
+      "table": {
+        "head": ["Grado", "Punti"],
+        "rows": [
+          ["🌱 Primo taglio", "Meno di 100"],
+          ["🍊 Fan della frutta", "Da 100 a 249"],
+          ["🔪 Tiratore scelto", "Da 250 a 499"],
+          ["🍉 Maestro del taglio", "Da 500 a 799"],
+          ["⚡ Maestro della lama", "Da 800 a 1.199"],
+          ["👑 Campione del taglio", "1.200 o più"]
+        ]
+      }
+    },
+    {
+      "h": "Dai cabinati al touchscreen",
+      "p": [
+        "Tagliare la frutta con una lama è diventato una mania nel 2010, quando Fruit Ninja è uscito sui telefoni e ha trasformato un'idea semplicissima – scorri per tagliare – in uno dei giochi per cellulare più scaricati di sempre. Il suo segreto era la sensazione: la frutta che si spacca in due con uno spruzzo di succo dà una soddisfazione che la pressione di un tasto non darà mai.",
+        "Da allora l'idea è stata ripresa da innumerevoli giochi di taglio, perché non ha bisogno di alcun tutorial: chiunque abbia mai tagliato una mela la capisce al volo. Questa versione mantiene la stessa regola a un solo gesto, aggiunge le combo per chi taglia più frutti con un solo swipe e tiene le bombe come l'unica cosa da non toccare mai."
+      ]
+    },
+    {
+      "h": "Consigli per tagliare più frutta",
+      "ol": [
+        "Aspetta i gruppi. La frutta arriva a ondate, e uno swipe che ne prende tre insieme vale il doppio per ogni frutto: la pazienza rende più dei tagli piccoli e veloci.",
+        "Taglia di traverso alla traiettoria, non dritto sul frutto. Un lungo colpo in diagonale al centro dello schermo prende frutti ad altezze diverse con un solo movimento.",
+        "Lascia cadere le bombe. Una bomba che esce dal campo non ti costa nulla, quindi non inseguire mai un frutto che ha una bomba proprio accanto.",
+        "Taglia in cima all'arco. In cima al volo la frutta rallenta e resta sospesa per un attimo: è il momento più facile per prenderne due o tre insieme.",
+        "Da telefono, tieni il dispositivo con una mano e scorri con un dito dell'altra. Colpi brevi e secchi sono più veloci e precisi dei trascinamenti lunghi."
+      ]
+    },
+    {
+      "h": "Altri giochi arcade",
+      "p": [
+        "Per un altro classico veloce da «ancora una partita», acchiappa le talpe in [[whack-a-mole]]. Se preferisci salire invece di tagliare, rimbalza verso il cielo in [[sky-jump]]. Trovi tutti i giochi veloci da «ancora una partita» in [[cat:arcade|giochi arcade]]."
+      ]
+    },
+    {
+      "h": "Domande",
+      "faq": [
+        ["Come si taglia la frutta?", "Scorri o trascina il dito o il mouse sopra un frutto. La scia bianca della lama mostra dove è passato il tuo swipe: tutto quello che la scia attraversa viene tagliato."],
+        ["Quanti punti vale un frutto?", "10 punti da solo. Se tagli tre o più frutti con un solo swipe, ognuno vale invece 20 punti."],
+        ["Cosa succede se mi sfugge un frutto?", "Cade fuori dal campo e perdi una delle tue tre vite, tranne nei primi dieci secondi, un riscaldamento in cui i frutti persi non costano nulla. Le bombe che cadono fuori dal campo non costano mai una vita."],
+        ["Cosa succede se taglio una bomba?", "Perdi una vita, lo schermo lampeggia di rosso e la partita continua. Se perdi tutte e tre le vite la partita finisce."],
+        ["Quante vite ho?", "Tre. Ne perdi una per ogni frutto che cade intero e per ogni bomba che tocchi."],
+        ["Il mio record viene salvato?", "Sì. Il tuo record viene salvato in questo browser su questo dispositivo e compare in cima allo schermo e nella schermata iniziale."],
+        ["Posso mettere in pausa?", "Sì. Usa il pulsante di pausa in alto; la partita si ferma da sola anche se passi a un'altra scheda o app."]
+      ]
+    }
+  ],
+  "nameNote": "Titolo descrittivo «Taglia la frutta» (Fruit Ninja è un marchio); i portali italiani (FRVR, Playgama) usano nomi inglesi o descrittivi come «taglia la frutta», quindi i nomi di marca restano negli aka."
+}

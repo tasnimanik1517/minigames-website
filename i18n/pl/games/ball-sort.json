@@ -1,0 +1,96 @@
+{
+  "title": "Sortowanie kulek",
+  "aka": ["ball sort", "ball sort puzzle", "sortowanie kulek online", "sortuj kulki", "kulki w probówkach", "sortowanie kolorów", "gra w sortowanie kulek", "kolorowe kulki gra", "color sort"],
+  "seoTitle": "Sortowanie kulek – posortuj kolory, darmowe poziomy online",
+  "description": "Graj w Sortowanie kulek za darmo: przekładaj kulki między probówkami, aż w każdej będzie jeden kolor. Bez końca poziomów, podpowiedzi, cofanie ruchów.",
+  "tagline": "Jeden kolor w probówce. Spokojnie, sprytnie, bez końca.",
+  "time": "2–5 min na poziom",
+  "lede": "Kojąca łamigłówka z sortowaniem, w której kryje się prawdziwa głębia. Wyjmij kulkę z jednej szklanej probówki, połóż ją na kulce w tym samym kolorze albo w pustej probówce i działaj dalej, aż w każdej probówce będzie jeden kolor. Poziomy nigdy się nie kończą, a każdy z nich sprawdza algorytm, zanim go zobaczysz, więc zawsze istnieje rozwiązanie.",
+  "controls": [
+    ["Stuknij probówkę, potem drugą", "Podnieś górną kulkę i wrzuć ją do drugiej probówki"],
+    ["Stuknij tę samą probówkę jeszcze raz", "Odłóż kulkę z powrotem"],
+    ["1 do 9, 0, Q, W, E, R", "Wybór probówek od 1 do 14 klawiaturą"],
+    ["U lub Ctrl+Z", "Cofnij ruch"],
+    ["H", "Pokaż podpowiedź"],
+    ["Shift+R", "Zacznij poziom od nowa"]
+  ],
+  "sections": [
+    {
+      "h": "Jak grać w Sortowanie kulek",
+      "p": [
+        "Stuknij probówkę, żeby podnieść jej górną kulkę, a potem stuknij probówkę, do której chcesz ją przełożyć. Kulka może trafić do pustej probówki albo na kulkę w tym samym kolorze, o ile ta probówka nie jest już pełna. W każdej probówce mieszczą się cztery kulki.",
+        "Probówka jest gotowa, gdy ma cztery kulki w jednym kolorze; jej brzeg robi się wtedy złoty. Poziom jest rozwiązany, gdy każdy kolor ma własną probówkę. Ruszać można tylko górną kulkę w probówce, więc łamigłówka polega głównie na wydobywaniu kolorów zakopanych pod spodem."
+      ]
+    },
+    { "h": "Sterowanie", "controls": true },
+    {
+      "h": "Jak rośnie trudność poziomów",
+      "p": [
+        "Z czasem poziomy dodają kolory, a liczba zapasowych probówek wciąż wynosi dwie, więc im większa plansza, tym mniej miejsca na manewry. Od poziomu 22 każdy poziom ma pełny zestaw dwunastu kolorów."
+      ],
+      "table": {
+        "head": ["Poziomy", "Kolory", "Probówki"],
+        "rows": [
+          ["1–2", "3", "5"],
+          ["3–4", "4", "6"],
+          ["5–7", "5", "7"],
+          ["8–9", "6", "8"],
+          ["10–12", "7", "9"],
+          ["13–14", "8", "10"],
+          ["15–16", "9", "11"],
+          ["17–19", "10", "12"],
+          ["20–21", "11", "13"],
+          ["22 i wyżej", "12", "14"]
+        ]
+      }
+    },
+    {
+      "h": "Każdy poziom da się rozwiązać",
+      "p": [
+        "Poziomy nie są układane ręcznie. Każdy powstaje z własnego numeru: kulki są tasowane do probówek, a potem algorytm rozgrywa poziom do końca, zanim go w ogóle zobaczysz. Jeśli algorytm nie da rady go skończyć, ułożenie jest odrzucane i losowane jest nowe. Dzięki temu każdy poziom ma co najmniej jedno rozwiązanie, a poziom 37 jest tą samą łamigłówką dla każdego gracza, więc możesz porównać wyniki ze znajomym.",
+        "Ułożenia, które na starcie są zbyt uporządkowane, z wieloma pasującymi kulkami już ułożonymi razem, również są odrzucane, więc pierwsze poziomy są łatwe dlatego, że są małe, a nie dlatego, że są w połowie rozwiązane."
+      ]
+    },
+    {
+      "h": "Podpowiedzi, cofanie i dodatkowa probówka",
+      "dl": [
+        ["Podpowiedź", "Prosi algorytm o dobry następny ruch z obecnej pozycji i podświetla dwie probówki. Jeśli z obecnej pozycji nie ma wyjścia, podpowiada, żeby cofnąć ruchy."],
+        ["Cofnij", "Cofa ruchy po jednym, ile tylko chcesz. Cofnięcie liczy się jako ruch w sumie, więc czyste rozwiązanie pokazuje mniejszą liczbę."],
+        ["Dodatkowa probówka", "Dodaje jeszcze jedną pustą probówkę, raz na poziom. Przydaje się, gdy całkiem utkniesz; ekran z wynikiem odnotowuje, że z niej skorzystałeś."]
+      ]
+    },
+    {
+      "h": "Strategia",
+      "ol": [
+        "Traktuj puste probówki jak swoje miejsce do pracy. Staraj się nie zapełniać obu różnymi kolorami naraz, bo skończy ci się miejsce.",
+        "Zanim wykonasz ruch, poszukaj kulki, którą można położyć na pasującym kolorze. Takie ruchy nic nie kosztują.",
+        "Odkopuj po jednym zakopanym kolorze naraz, zamiast przekładać kulki na chybił trafił.",
+        "Gdy w probówce jest tylko jeden kolor, dokładaj tam ten kolor i dokończ ją. Gotową probówkę możesz zignorować do końca poziomu.",
+        "Policz, ile kulek danego koloru jest jeszcze zakopanych. Kolor, którego wszystkie cztery kulki są blisko góry, to szybka wygrana.",
+        "Jeśli kręcisz się w kółko, cofnij kilka ruchów i spróbuj innego pierwszego ruchu. Cofanie jest bez limitu."
+      ]
+    },
+    {
+      "h": "Symbole dla daltonistów",
+      "p": [
+        "Dwanaście kolorów to dużo do rozróżnienia, zwłaszcza dla graczy z zaburzeniami widzenia barw. Włącz symbole w opcjach pod probówkami, a każda kulka dostanie dodatkowo mały biały kształt: kółko, trójkąt, kwadrat, romb, gwiazdkę, serce i tak dalej. Wtedy łamigłówka działa zupełnie bez rozróżniania kolorów. Wybór zapamiętuje się na tym urządzeniu."
+      ]
+    },
+    {
+      "h": "Więcej gier do wypróbowania",
+      "p": [
+        "Jeśli szukasz kolejnej spokojnej, kolorowej łamigłówki, spróbuj gry [[block-puzzle]] albo łącz kafelki w grze [[2048]]. Jeśli lubisz odkrywać rzeczy krok po kroku, gra [[endless-craft]] pozwala bez końca łączyć żywioły. Więcej znajdziesz w dziale [[cat:puzzle|gry logiczne]]."
+      ]
+    },
+    {
+      "h": "Pytania",
+      "faq": [
+        ["Czy mogę przełożyć kilka kulek naraz?", "Nie. Naraz rusza się jedna kulka i właśnie dlatego trudniejsze poziomy są prawdziwą łamigłówką."],
+        ["Czy mój postęp się zapisuje?", "Tak. Twój poziom, położenie każdej kulki i ruchy zapisują się na tym urządzeniu, więc możesz zamknąć stronę w środku poziomu."],
+        ["Co zrobić, gdy utknę?", "Użyj podpowiedzi, cofnij kilka ruchów, dodaj dodatkową probówkę albo zacznij poziom od nowa. Nigdy nie musisz pomijać poziomu."],
+        ["Czy mogę zagrać jeszcze raz we wcześniejszy poziom?", "Możesz zacząć od nowa od poziomu 1 w opcjach. Poziomy powstają z numeru, więc będą dokładnie takie same jak wcześniej."]
+      ]
+    }
+  ],
+  "nameNote": "„Sortowanie kulek”: tak polskie portale opisują ten gatunek (wyszukiwanie „sortowanie kulek” na playgama.com/pl i frvr.com/pl, gdzie piszą o „kulkach” w „kolbach”/probówkach); „ball sort” w aka."
+}

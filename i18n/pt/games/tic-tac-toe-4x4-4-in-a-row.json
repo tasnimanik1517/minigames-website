@@ -1,0 +1,113 @@
+{
+  "title": "Jogo da Velha 4x4",
+  "aka": [
+    "jogo da velha 4x4 online",
+    "jogo da velha 4 em linha",
+    "jogo da velha grande",
+    "jogo da velha 4 por 4",
+    "tabuleiro de jogo da velha 4x4",
+    "jogo da velha 4x4 google",
+    "tic tac toe 4x4"
+  ],
+  "seoTitle": "Jogo da Velha 4x4 – Jogar 4 em Linha Online Grátis",
+  "description": "Jogue Jogo da Velha 4x4 grátis: quatro em linha vence no tabuleiro maior 4×4. Contra o computador ou um amigo, online ou na mesma tela. Sem download.",
+  "tagline": "O tabuleiro maior. Quatro em linha vence.",
+  "time": "1 min",
+  "lede": "Jogo da velha num tabuleiro 4×4, em que você precisa de quatro em linha para vencer. O jogo clássico (em [[tic-tac-toe]]) sempre termina empatado entre bons jogadores; o tabuleiro maior tem espaço para ataques de verdade, armadilhas e viradas.",
+  "controls": [
+    [
+      "Clique ou toque",
+      "Marcar sua jogada"
+    ],
+    [
+      "Setas e depois Enter",
+      "Andar entre as casas e marcar"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Regras",
+      "p": [
+        "Os jogadores se revezam marcando seu símbolo, X ou O, numa grade 4×4. Quem fizer quatro em linha primeiro, na horizontal, na vertical ou na diagonal, vence. São só dez linhas vencedoras: quatro fileiras, quatro colunas e as duas diagonais grandes. Se as dezesseis casas forem preenchidas sem nenhuma linha de quatro, a rodada dá velha.",
+        "Nesta versão você é o X contra o computador. Quem começa se alterna a cada rodada, então às vezes é o computador que começa."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Controles"
+    },
+    {
+      "h": "Como o tabuleiro maior funciona",
+      "ol": [
+        "Vença: se você tem três em linha e a quarta casa está livre, ocupe.",
+        "Bloqueie: se o adversário tem três em linha, ocupe a quarta casa. Nada mais importa nessa jogada.",
+        "Pegue as casas que ficam em três linhas: as quatro casas do centro e os quatro cantos fazem parte de três das dez linhas cada. As casas das laterais fazem parte de só duas.",
+        "Monte uma ameaça dupla: procure uma jogada que forme três em linha em duas linhas ao mesmo tempo. Só uma delas pode ser bloqueada.",
+        "Fique de olho nas diagonais desde cedo. Como são só duas, uma diagonal se enchendo em silêncio passa despercebida fácil."
+      ],
+      "p": [
+        "No tabuleiro 3×3, o jogo perfeito sempre termina em velha. No 4×4, um único erro não é fatal, mas uma linha de três com a quarta casa livre é uma ameaça engatilhada: precisa ser respondida na hora. Alguns hábitos ganham partidas aqui:"
+      ]
+    },
+    {
+      "dl": [
+        [
+          "Fácil",
+          "Quase sempre aleatório. Às vezes enxerga uma jogada vencedora e raramente bloqueia as suas. Bom para aprender o tabuleiro maior."
+        ],
+        [
+          "Médio",
+          "Vence quando vê a chance e geralmente bloqueia suas linhas, mas só enxerga umas duas jogadas à frente, então uma ameaça dupla pode pegá-lo."
+        ],
+        [
+          "Difícil",
+          "Analisa milhares de posições à frente antes de cada jogada, dentro de um limite de tempo rígido. É muito forte, mas no tabuleiro 4×4 ele não é perfeito como na versão 3×3, então dá para vencê-lo."
+        ]
+      ],
+      "h": "Níveis de dificuldade"
+    },
+    {
+      "h": "Por que quatro em linha?",
+      "p": [
+        "Três em linha num tabuleiro pequeno é um jogo resolvido: dois jogadores cuidadosos sempre empatam. Esticar o objetivo para quatro em linha num tabuleiro 4×4 mantém as mesmas regras simples, mas abre o jogo, mais ou menos como o Connect Four (1974) fez com os jogos de empilhar, e como o Qubic, o jogo de quatro em linha em 4×4×4 dos anos 1960.",
+        "Se você prefere o original, o clássico 3×3 é o [[tic-tac-toe]]."
+      ]
+    },
+    {
+      "h": "Mais jogos para experimentar",
+      "p": [
+        "Comece pelo [[tic-tac-toe]] original, ou jogue [[rock-paper-scissors]] e [[memory-match]] com um amigo na mesma tela. Há mais jogos para dois em [[cat:two-player|jogos de 2 jogadores]] e mais jogos de raciocínio em [[cat:strategy|jogos de estratégia]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Como se vence no Jogo da Velha 4x4?",
+          "Fazendo quatro marcas suas em linha — na horizontal, na vertical ou na diagonal. O tabuleiro tem dez linhas vencedoras: quatro fileiras, quatro colunas e as duas diagonais grandes. Se as dezesseis casas forem preenchidas sem nenhuma linha de quatro, a rodada dá velha."
+        ],
+        [
+          "O que é um tabuleiro de jogo da velha 4x4?",
+          "Uma grade 4×4 com dezesseis casas, sete a mais que o tabuleiro clássico 3×3. Você precisa de quatro marcas em linha para vencer em vez de três, o que abre espaço para ataques de verdade, armadilhas e viradas."
+        ],
+        [
+          "Qual é a diferença para o jogo da velha normal?",
+          "O tabuleiro é 4×4 em vez de 3×3 e você precisa de quatro marcas em linha para vencer em vez de três. Todo o resto (turnos, empates, modos) funciona do mesmo jeito."
+        ],
+        [
+          "Como eu jogo com um amigo?",
+          "De dois jeitos. Para jogar online, toque em Jogar online embaixo do tabuleiro e mande o link para o seu amigo: a partida começa assim que ele abrir, e vocês podem continuar jogando rodadas juntos. Para dividir o mesmo aparelho, abra as opções e escolha 2 jogadores. O X começa, depois o O."
+        ],
+        [
+          "Dá para vencer o modo Difícil?",
+          "Sim. No tabuleiro grande, o computador analisa até onde o limite de tempo permite em vez de resolver o jogo inteiro, então uma ameaça dupla bem montada pode vencê-lo. No tabuleiro 3×3, o Difícil nunca perde."
+        ],
+        [
+          "Meu placar fica salvo?",
+          "Sim. Vitórias, derrotas e empates são contados no seu aparelho, separados por modo e por dificuldade."
+        ]
+      ],
+      "h": "Perguntas"
+    }
+  ],
+  "nameNote": "Jogo da Velha 4x4: nome brasileiro do tic tac toe (Wikipédia em português \"Jogo da velha\") com a variante 4x4, como se busca no Brasil."
+}

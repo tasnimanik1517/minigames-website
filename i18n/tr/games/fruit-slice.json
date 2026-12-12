@@ -1,0 +1,93 @@
+{
+  "title": "Meyve Kesme",
+  "aka": ["meyve kesme oyunu", "meyve kesme oyunları", "meyve doğrama oyunu", "meyve dilimleme", "fruit ninja", "fruit ninja oyna", "meyve ninja", "karpuz kesme oyunu", "parmakla meyve kesme"],
+  "seoTitle": "Meyve Kesme – Ücretsiz Online Meyve Kesme Oyunu",
+  "description": "Meyve Kesme'yi ücretsiz oyna: sulu meyveler tahtadan havaya fırlar, kaydırıp doğra. Üç can, kombolarda çift puan ve uzak durman gereken bombalar.",
+  "tagline": "Kaydır. Doğra. Bombalara dokunma.",
+  "time": "1 dk",
+  "lede": "Tarayıcındaki en sulu arcade oyunu. Karpuzlar, portakallar, elmalar ve kiviler kesme tahtasından havaya fırlar; bıçak senin parmağın. Meyveleri ikiye bölmek için üzerlerinden kaydır — tek darbede üç ya da daha fazlası, çift puan getiren bir kombodur. Ama dikkat: kaçırdığın her meyve bir cana mal olur, bombaya tek dokunuş da öyle. Üç canın var, her kaydırışı hesaplı yap.",
+  "controls": [
+    ["Meyvenin üzerinden kaydır ya da sürükle", "Puan için ikiye böl"],
+    ["Üstteki duraklat düğmesi", "Turu duraklat (sekme değiştirirsen oyun kendiliğinden de durur)"],
+    ["Yeniden kes düğmesi", "Yeni bir tur başlat"]
+  ],
+  "sections": [
+    {
+      "h": "Meyve Kesme nasıl oynanır?",
+      "p": [
+        "Kesmeye başla düğmesine bas, meyveler tahtanın altından havaya fırlamaya başlasın. Bir meyveyi 10 puan karşılığında ikiye bölmek için parmağını ya da fareni üzerinden kaydır veya sürükle. Meyveler yerçekimiyle yay çizerek yükselir ve geri düşer; görmezden geldiğin meyve tahtadan düşüp gider — ve kaçırdığın her meyve üç canından birine mal olur. Tek istisna ilk on saniye: bu ısınma süresinde kaçan meyveler bir şey kaybettirmez, böylece önce kaydırmayı öğrenebilirsin.",
+        "Bombalar meyvelerin arasına karışarak fırlar. Siyah, yuvarlak ve kıvılcım saçarlar — asla birinin üzerinden kaydırma. Bombaya dokunmak da bir cana mal olur. Üç canın da bittiğinde skorunu, kaç meyve kestiğini ve en iyi kombonu görürsün."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kontroller"
+    },
+    {
+      "h": "Puanlar, kombolar ve canlar",
+      "p": [
+        "Her meyve tek başına 10 puan değerindedir. Tek bir kaydırışta üç ya da daha fazla meyve kesersen her biri 20 puan eder — büyük skorlar böyle gelir. Bir meyve kümesinin üzerinden geçen uzun bir kaydırış, üç dikkatli küçük kesikten çok daha fazla kazandırır.",
+        "Üç canla başlarsın. Kesilmeden tahtadan düşen bir meyve bir cana mal olur, yanlışlıkla kestiğin bir bomba da öyle. Kendi kendine tahtadan düşen bombalar hiçbir şey kaybettirmez; emin değilsen bombayı bırak düşsün."
+      ],
+      "table": {
+        "head": ["Olay", "Ne olur?"],
+        "rows": [
+          ["🍉 Bir meyve kes", "+10 puan"],
+          ["🔪 Tek kaydırışta 3+ meyve kes", "Meyve başına +20 (kombo)"],
+          ["⬇️ Meyve kesilmeden düşer", "Bir can kaybedersin (10 saniyelik ısınmada değil)"],
+          ["💣 Bomba kesilmeden düşer", "Hiçbir şey — bırak düşsün"]
+        ]
+      }
+    },
+    {
+      "h": "Kesici rütbeleri",
+      "table": {
+        "head": ["Rütbe", "Puan"],
+        "rows": [
+          ["🌱 İlk Kesik", "100'ün altı"],
+          ["🍊 Meyve Sever", "100–249"],
+          ["🔪 Keskin Nişancı", "250–499"],
+          ["🍉 Kesme Ustası", "500–799"],
+          ["⚡ Bıçak Ustası", "800–1.199"],
+          ["👑 Kesme Şampiyonu", "1.200 ve üzeri"]
+        ]
+      }
+    },
+    {
+      "h": "Atari salonundan dokunmatik ekrana",
+      "p": [
+        "Meyveleri bıçakla doğramak, 2010'da Fruit Ninja telefonlara gelip “kaydır ve kes” gibi basit bir fikri tüm zamanların en çok indirilen mobil oyunlarından birine dönüştürdüğünde oyun dünyasında çılgınlık hâline geldi. Sırrı verdiği histeydi: meyvenin fışkıran suyuyla ikiye ayrılması, bir düğmeye basmanın hiçbir zaman veremeyeceği bir tatmin verir.",
+        "Fikir o günden bu yana sayısız kesme oyununda taklit edildi, çünkü hiçbir öğreticiye gerek yoktur: hayatında bir elma kesmiş herkes hemen anlar. Buradaki sürüm aynı tek hareketli kuralı korur, tek kaydırışta birkaç meyve kesmeye kombo ekler ve bombaları asla dokunmaman gereken tek şey olarak tutar."
+      ]
+    },
+    {
+      "h": "Daha çok meyve kesmek için ipuçları",
+      "ol": [
+        "Kümeleri bekle. Meyveler dalgalar hâlinde gelir ve üç meyvenin üzerinden geçen bir kaydırış meyve başına çift puan eder — sabır, hızlı küçük kesiklerden daha çok kazandırır.",
+        "Meyveye değil, yaya doğru kaydır. Ekranın ortasından geçen uzun, çapraz bir darbe farklı yüksekliklerdeki meyveleri tek harekette yakalar.",
+        "Bombaları bırak düşsün. Tahtadan düşen bomba sana hiçbir şey kaybettirmez; hemen yanında bomba olan bir meyvenin peşine asla düşme.",
+        "Yayın tepesinde kes. Meyveler uçuşlarının tepesinde yavaşlar ve orada bir an asılı kalır — iki üç tanesini birden yakalamak için en kolay an budur.",
+        "Telefonda cihazı bir elinle tut, öbür elinin parmağıyla kaydır. Kısa fiskeler, uzun sürüklemelerden daha hızlı ve isabetlidir."
+      ]
+    },
+    {
+      "h": "Daha fazla arcade oyunu",
+      "p": [
+        "“Bir el daha” dedirten başka bir hızlı klasik için [[whack-a-mole]] oyununda köstebekleri vur. Kesmek yerine tırmanmak istersen [[sky-jump]] oyununda gökyüzüne doğru zıpla. Hızlı, bir el daha dedirten tüm oyunları [[cat:arcade|arcade oyunları]] bölümünde bulabilirsin."
+      ]
+    },
+    {
+      "h": "Sorular",
+      "faq": [
+        ["Meyveleri nasıl keserim?", "Parmağını ya da fareni bir meyvenin üzerinden kaydır veya sürükle. Beyaz bıçak izi kaydırışının nereden geçtiğini gösterir — izin değdiği her şey kesilir."],
+        ["Bir meyve kaç puan eder?", "Tek başına 10 puan. Tek kaydırışta üç ya da daha fazla meyve kesersen her biri 20 puan eder."],
+        ["Bir meyveyi kaçırırsam ne olur?", "Tahtadan düşer ve üç canından birini kaybedersin — ilk on saniye hariç; bu ısınma süresinde kaçan meyveler bir şey kaybettirmez. Tahtadan düşen bombalar ise hiçbir zaman can götürmez."],
+        ["Bombayı kesersem ne olur?", "Bir can kaybedersin, ekran kırmızı yanıp söner ve tur devam eder. Üç canın da biterse tur sona erer."],
+        ["Kaç canım var?", "Üç. Kesilmeden düşen her meyve ve dokunduğun her bomba için bir can kaybedersin."],
+        ["En yüksek skorum kaydediliyor mu?", "Evet. En yüksek skorun bu cihazdaki bu tarayıcıya kaydedilir; ekranın üstünde ve başlangıç kartında gösterilir."],
+        ["Oyunu duraklatabilir miyim?", "Evet. Üstteki duraklat düğmesini kullan; başka bir sekmeye ya da uygulamaya geçersen tur kendiliğinden de durur."]
+      ]
+    }
+  ],
+  "nameNote": "“Meyve Kesme”: Türk oyun sitelerinde ve mağazalarda bu tür “meyve kesme oyunu” diye aranıyor; marka adı Fruit Ninja ve “meyve doğrama” aka'da (web araması kotası dolduğu için ayrıca doğrulanamadı)."
+}

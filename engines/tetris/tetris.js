@@ -226,7 +226,7 @@
     overlay.append(h('div', { class: 'mg-card tt-card', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Your result' },
       h('div', { class: 'tt-badge', 'aria-hidden': 'true', text: r[1] }),
       h('div', null, h('small', { class: 'mg-label', text: 'Your block badge' }), h('h2', { class: 'mg-title', text: r[2] })),
-      h('div', { class: 'tt-score' }, h('span', { class: 'mg-big', text: score }), h('span', { text: lines + ' lines · level ' + level + (tetrises ? ' · ' + tetrises + ' Quad' + (tetrises > 1 ? 'es' : '') : '') })),
+      h('div', { class: 'tt-score' }, h('span', { class: 'mg-big', text: score }), h('span', { text: !tetrises ? lines + ' lines · level ' + level : tetrises === 1 ? lines + ' lines · level ' + level + ' · 1 Quad' : lines + ' lines · level ' + level + ' · ' + tetrises + ' Quads' })),
       isBest && prev ? h('span', { class: 'mg-badge', text: 'New best!' }) : null,
       h('p', { class: 'mg-sub', text: 'The stack reached the top after ' + pieces + ' pieces.' + (prev && !isBest ? ' Your best is ' + prev + '.' : '') }),
       h('div', { class: 'mg-row' }, again)));

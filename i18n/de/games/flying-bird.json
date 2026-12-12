@@ -1,0 +1,80 @@
+{
+  "title": "Flattervogel",
+  "aka": ["flappy bird", "flappy bird spielen", "flappy bird online", "flappy bird kostenlos", "vogel spiel", "vogel durch röhren fliegen", "flatter vogel", "fliegender vogel spiel", "tipp spiel vogel"],
+  "seoTitle": "Flattervogel – Vogelspiel mit einem Tipp kostenlos online",
+  "description": "Spiel Flattervogel gratis: Tipp, damit der kleine gelbe Vogel durch die grünen Röhren flattert. Jede Röhre ist ein Punkt. Wie weit fliegst du?",
+  "tagline": "Tippen zum Flattern. Durch die Röhren. Wie weit kommst du?",
+  "time": "1 min",
+  "lede": "Der Ein-Tipp-Klassiker, jetzt im Browser. Ein kleiner gelber Vogel, eine Reihe grüner Röhren und eine einzige Taste: Tippen zum Flattern. Jede Röhre, durch die du fädelst, ist ein Punkt, jeder Tipp zu viel ein Absturz, und je weiter du fliegst, desto schneller kommen die Röhren. In zehn Sekunden gelernt, aber viel länger, bis du es draufhast. Dein bester Flug wird gespeichert, es gibt also immer noch eine Röhre mehr zu schaffen.",
+  "controls": [
+    ["Tippen, klicken oder Space drücken", "Mit den Flügeln des Vogels schlagen"],
+    ["Pfeiltaste hoch oder W", "Ebenfalls flattern"],
+    ["Pause-Taste oben", "Den Flug pausieren (pausiert auch von selbst, wenn du den Tab wechselst)"],
+    ["Taste Nochmal flattern", "Einen neuen Flug starten"]
+  ],
+  "sections": [
+    {
+      "h": "So spielst du Flattervogel",
+      "p": [
+        "Drück auf „Losflattern“ und der Vogel ist in der Luft. Tipp irgendwohin, klick oder drück Space, damit er mit den Flügeln schlägt und ein Stück steigt. Zwischen den Flügelschlägen zieht ihn die Schwerkraft wieder nach unten. Lenk den Vogel durch die Lücke in jeder grünen Röhre. Jede geschaffte Röhre ist ein Punkt und wird in großen Zahlen oben am Bildschirm angezeigt.",
+        "Berührst du eine Röhre oder den Boden, ist der Flug vorbei. Du siehst, wie viele Röhren du geschafft hast, welche Medaille dir das einbringt und ob du deinen besten Flug geschlagen hast, der auf diesem Gerät gespeichert wird."
+      ]
+    },
+    { "controls": true, "h": "Steuerung" },
+    {
+      "h": "So werden die Röhren schneller",
+      "p": [
+        "Die Röhren gleiten anfangs mit etwa 132 Pixeln pro Sekunde auf den Vogel zu, mit einer Lücke von 205 Pixeln zum Durchfliegen, und alle 265 Pixel kommt eine neue Röhre. Jede geschaffte Röhre macht die nächsten ein bisschen schneller, bis etwa 200 Pixel pro Sekunde. Ein Flug, der sich bei Röhre fünf noch gemütlich anfühlt, rauscht bei Röhre dreißig nur so vorbei.",
+        "Die Lücke zwischen den Röhren wird nie kleiner: Die Herausforderung ist das Tempo, nicht eine engere Durchfahrt. Der Vogel fällt mit bis zu 700 Pixeln pro Sekunde, spät im Flug lässt ihn also schon ein einziger verpasster Tipp tiefer fallen, als du denkst."
+      ]
+    },
+    {
+      "h": "Flugmedaillen",
+      "table": {
+        "head": ["Medaille", "Geschaffte Röhren"],
+        "rows": [
+          ["🥚 Ei", "Unter 10"],
+          ["🥉 Bronze-Flatterer", "10 bis 19"],
+          ["🥈 Silber-Flatterer", "20 bis 29"],
+          ["🥇 Gold-Flatterer", "30 bis 39"],
+          ["💎 Platin-Flatterer", "40 oder mehr"]
+        ]
+      }
+    },
+    {
+      "h": "Der Vogel, der das Internet sprengte",
+      "p": [
+        "Flappy Bird stammt von Dong Nguyen, einem vietnamesischen Entwickler, der unter dem Namen .GEARS arbeitete. Er veröffentlichte es im Mai 2013, und monatelang nahm kaum jemand Notiz davon. Anfang 2014 schoss es dann an die Spitze der Gratis-Charts: Berichten zufolge wurde es mehr als 50 Millionen Mal heruntergeladen, und zu seinen besten Zeiten soll es rund 50.000 Dollar am Tag mit Werbung eingebracht haben.",
+        "Im Februar 2014, auf dem Höhepunkt seines Ruhms, nahm Nguyen das Spiel aus den Stores, weil ihm der Erfolg zu viel geworden sei. Das machte es nur noch berühmter: Handys, auf denen das Spiel noch installiert war, wurden online zum Verkauf angeboten, und eine Welle von Klonen überschwemmte die Stores. Die Version hier ist dieselbe Idee, kostenlos im Browser: ein Tipp, ein Vogel und Röhren, die nichts verzeihen."
+      ]
+    },
+    {
+      "h": "Tipps für weitere Flüge",
+      "ol": [
+        "Flatter in einem gleichmäßigen Rhythmus, statt wild zu tippen. Kurze, regelmäßige Tipps halten den Vogel nahe der Mitte der Lücke.",
+        "Ziel auf die Mitte jeder Lücke, nicht auf den oberen Rand. Der Vogel fällt zwischen den Tipps schnell, wer zu hoch fliegt, hat keinen Platz zum Fallen.",
+        "Schau auf die nächste Röhre, nicht auf den Vogel. Dein Finger kennt den Rhythmus schon, deine Augen sollten eine Röhre voraus sein.",
+        "Flatter nicht zweimal hintereinander, außer der Vogel fällt. Ein Doppelschlag schickt ihn öfter in die obere Röhre, als dass er ihn rettet.",
+        "Halte das Handy mit beiden Händen und tipp mit einem Daumen. Mit nur einer Hand wackelt der Bildschirm genau im falschen Moment."
+      ]
+    },
+    {
+      "h": "Mehr Arcade-Spiele",
+      "p": [
+        "Für einen weiteren Test deiner Reaktion schau im [[reaction-time-test]], wie schnell du tippst, wenn das Signal kommt. Wenn du lieber lenkst statt flatterst, friss im klassischen [[snake]] Eier und werde immer länger. Alle schnellen Spiele im Jahrmarkt-Stil findest du unter [[cat:arcade|Arcade-Spiele]]."
+      ]
+    },
+    {
+      "faq": [
+        ["Wie bringe ich den Vogel zum Fliegen?", "Tipp irgendwo aufs Spiel, klick oder drück Space, Pfeiltaste hoch oder W. Jeder Tipp lässt ihn einmal mit den Flügeln schlagen und ein Stück steigen; zwischen den Tipps zieht ihn die Schwerkraft nach unten."],
+        ["Wie schnell werden die Röhren?", "Sie starten mit etwa 132 Pixeln pro Sekunde und werden mit jeder geschafften Röhre um 2 Pixel pro Sekunde schneller, bis etwa 200 Pixel pro Sekunde. Die Lücke bleibt gleich groß."],
+        ["Welche Punktzahl bringt eine Medaille?", "10 Röhren bringen Bronze, 20 Silber, 30 Gold und 40 oder mehr Platin. Unter 10 Röhren gibt es die Ei-Medaille."],
+        ["Wird mein Rekord gespeichert?", "Ja. Dein bester Flug wird in diesem Browser auf diesem Gerät gespeichert und oben auf dem Bildschirm sowie auf der Startkarte angezeigt."],
+        ["Kann ich das Spiel pausieren?", "Ja. Nutze die Pause-Taste oben. Das Spiel pausiert auch von selbst, wenn du zu einem anderen Tab oder einer anderen App wechselst, der Vogel stürzt also nie ab, während du nicht hinschaust."],
+        ["Ist das das offizielle Flappy Bird?", "Nein. Flattervogel ist unser eigenes Spiel, für diese Seite gemacht und von einem klassischen Genre inspiriert. Es steht in keiner Verbindung zu den Inhabern und wird nicht von ihnen unterstützt. Flappy Bird ist eine Marke des jeweiligen Inhabers."]
+      ],
+      "h": "Fragen"
+    }
+  ],
+  "nameNote": "„Flattervogel“: beschreibender, markenfreier deutscher Name für das Ein-Tipp-Vogelspiel; deutsche Spieler suchen meist die Marke „Flappy Bird“ (nur in aka) oder „Vogelspiel“."
+}

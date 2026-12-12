@@ -1,0 +1,79 @@
+{
+  "title": "Flipper",
+  "aka": ["flipper spiel", "flipper online", "flipper kostenlos", "flipperautomat", "flipper spielen", "pinball", "pinball online", "arcade flipper", "flipperkasten"],
+  "seoTitle": "Flipper – Klassisches Flipperspiel kostenlos online spielen",
+  "description": "Flipper online gratis: Schlag mit den Flipperarmen, jag die Kugel durch die Bumper und lass sie nicht ins Aus. Drei Kugeln, 500 Punkte Jackpot.",
+  "tagline": "Drei Kugeln. Zwei Flipperarme. Lass sie nicht ins Aus.",
+  "time": "2 min",
+  "lede": "Der Spielhallen-Klassiker auf einem einzigen leuchtenden Tisch. Eine silberne Kugel fällt von oben, prallt an drei grellen Bumpern ab, scheppert gegen die Slingshots und rollt auf die Lücke zwischen deinen beiden Flipperarmen zu. Deine Aufgabe ist es, sie im Spiel zu halten. Jeder Bumper bringt 100 Punkte, jede Slingshot 10, und leuchten alle drei Bumper mit derselben Kugel, gewinnst du einen Jackpot von 500 Punkten. Du hast drei Kugeln, und der Tisch verzeiht keinen zu späten Schlag.",
+  "controls": [
+    ["Pfeiltaste links oder Taste Z", "Den linken Flipperarm schlagen"],
+    ["Pfeiltaste rechts oder Taste /", "Den rechten Flipperarm schlagen"],
+    ["Auf die linke oder rechte Tischhälfte tippen", "Den Flipperarm auf dieser Seite schlagen (gedrückt halten, damit er oben bleibt)"],
+    ["Space oder tippen", "Die Kugel abschießen"],
+    ["Pause-Taste oben", "Das Spiel pausieren (pausiert auch von selbst, wenn du den Tab wechselst)"],
+    ["Taste Nochmal spielen", "Ein neues Spiel mit drei Kugeln starten"]
+  ],
+  "sections": [
+    {
+      "h": "So spielst du Flipper",
+      "p": [
+        "Drück auf „Losspielen“, dann tipp oder drück Space, um die Kugel abzuschießen. Sie schießt nach oben durch die Bumper und kommt wieder herunter auf deine Flipperarme zu. Schlag im richtigen Moment, um sie zurück nach oben zu schicken: Der linke Flipperarm ist die Pfeiltaste links oder die Taste Z, der rechte die Pfeiltaste rechts oder die Taste /, und auf dem Handy tippst du auf die linke oder rechte Tischhälfte. Halte einen Flipperarm oben, um die Kugel aufzufangen und zur Ruhe kommen zu lassen, bevor du schießt.",
+        "Die Kugel geht ins Aus, wenn sie zwischen den beiden Flipperarmen an den schrägen Führungen vorbei nach unten fällt. Du hast drei Kugeln pro Spiel. Geht die dritte ins Aus, ist das Spiel vorbei und deine Punktzahl steht fest. Schlägst du deinen Rekord, wird der neue auf diesem Gerät gespeichert."
+      ]
+    },
+    { "controls": true, "h": "Steuerung" },
+    {
+      "h": "So funktioniert die Punktewertung",
+      "p": [
+        "Jeder Treffer an einem Bumper bringt 100 Punkte, und ein getroffener Bumper leuchtet bis zum Ende dieser Kugel weiter. Bringst du alle drei Bumper mit derselben Kugel zum Leuchten, gewinnst du einen Jackpot von 500 Punkten. Danach gehen die Lichter aus, und du kannst ihn erneut gewinnen. Jeder Treffer an einer Slingshot bringt 10 Punkte, und rollt die Kugel durch eine Rollover-Bahn, leuchtet ein Stern für 50 Punkte auf. Leuchten beide Sterne mit derselben Kugel, gibt es 250 Bonuspunkte.",
+        "Es gibt kein Zeitlimit und keine Level: Das Einzige, was eine Kugel beendet, ist das Aus. Ein langer Ballwechsel ist weit mehr wert als ein Glückstreffer, denn jeder Bumper-Treffer auf dem Weg nach oben bringt weitere 100 Punkte."
+      ],
+      "table": {
+        "head": ["Was passiert", "Punkte"],
+        "rows": [
+          ["Bumper getroffen", "100"],
+          ["Alle drei Bumper mit einer Kugel beleuchtet", "500 Jackpot"],
+          ["Slingshot getroffen", "10"],
+          ["Rollover-Bahn", "50"],
+          ["Beide Bahnen mit einer Kugel beleuchtet", "250 Bonus"]
+        ]
+      }
+    },
+    {
+      "h": "Vom ersten Flipperautomaten in die Spielhalle",
+      "p": [
+        "Flipper ist aus Bagatelle entstanden, einem Salonspiel, bei dem Kugeln über ein schräges, mit Stiften gespicktes Brett geschossen wurden. Der erste Flipperautomat mit Münzeinwurf, Baffle Ball, erschien 1931, und die Flipperarme, die das Spiel heute ausmachen, kamen erst 1947 mit Gottliebs Humpty Dumpty dazu. Vorher konnten Spieler der Kugel nur beim Fallen zusehen.",
+        "In den 1970er- und 1980er-Jahren gehörte der Flipper in jede Spielhalle, mit elektronischer Punkteanzeige, blinkenden Lichtern und Soundeffekten, und Geräte wie The Addams Family (1992) wurden zum meistverkauften Flipper aller Zeiten. Dieser Tisch bewahrt das Herzstück: zwei Flipperarme, drei Bumper und eine Kugel, die immer ins Aus will."
+      ]
+    },
+    {
+      "h": "Tipps für mehr Punkte",
+      "ol": [
+        "Schlag einen Tick zu spät, nicht zu früh. Die Kugel sollte nah am Flipperarm sein, wenn er hochschnellt, dann fliegt sie hoch und gerade statt zur Seite.",
+        "Ziel auf die Bumper, nicht auf die Wände. Eine Kugel, die durch die Tischmitte nach oben fliegt, fällt durch die Bumper zurück, und dort bringt jeder Treffer 100 Punkte.",
+        "Fang die Kugel auf, wenn sie langsam rollt: Halte einen Flipperarm oben, lass die Kugel zur Ruhe kommen und schlag erst, wenn du bereit zum Zielen bist.",
+        "Behalte die Bumper-Lichter im Blick. Leuchten zwei, ist der Jackpot nur einen guten Treffer entfernt, also ziel mit dem nächsten Schuss auf den dunklen Bumper.",
+        "Halte das Handy mit beiden Händen und tipp mit den Daumen: linker Daumen für den linken Flipperarm, rechter Daumen für den rechten."
+      ]
+    },
+    {
+      "h": "Mehr Arcade-Spiele",
+      "p": [
+        "Wenn du gern eine Kugel über einen Tisch jagst, steuer in [[brick-breaker]] den Schläger und zerschlag Steine. Für einen schnelleren Reaktionstest gegen eine Alien-Flotte probier [[alien-attack]]. Alle schnellen Spiele im Jahrmarkt-Stil findest du unter [[cat:arcade|Arcade-Spiele]]."
+      ]
+    },
+    {
+      "faq": [
+        ["Wie bediene ich die Flipperarme?", "Pfeiltaste links oder Z schlägt den linken Flipperarm, Pfeiltaste rechts oder / den rechten. Auf dem Handy tippst du auf die linke oder rechte Tischhälfte. Gedrückt halten, damit ein Flipperarm oben bleibt."],
+        ["Wie viele Kugeln habe ich?", "Drei Kugeln pro Spiel. Eine Kugel ist vorbei, wenn sie zwischen den Flipperarmen ins Aus geht, und das Spiel endet, wenn die dritte Kugel ins Aus geht."],
+        ["Wie gewinne ich den Jackpot?", "Triff alle drei Bumper mit derselben Kugel. Jeder Bumper leuchtet weiter, sobald du ihn getroffen hast, und das Aufleuchten des dritten bringt 500 Punkte und setzt die Lichter zurück."],
+        ["Was sind die Rollover-Bahnen?", "Die beiden Sternkreise links und rechts auf dem Tisch. Lass die Kugel durch einen davon rollen, damit er für 50 Punkte aufleuchtet. Leuchten beide mit derselben Kugel, gibt es 250 Bonuspunkte."],
+        ["Wird mein Rekord gespeichert?", "Ja. Dein Rekord wird in diesem Browser auf diesem Gerät gespeichert und oben auf dem Bildschirm sowie auf der Startkarte angezeigt."],
+        ["Kann ich das Spiel pausieren?", "Ja. Nutze die Pause-Taste oben. Das Spiel pausiert auch von selbst, wenn du zu einem anderen Tab oder einer anderen App wechselst, die Kugel geht also nie ins Aus, während du nicht hinschaust."]
+      ],
+      "h": "Fragen"
+    }
+  ],
+  "nameNote": "„Flipper“: das übliche deutsche Wort für Pinball (de.wikipedia „Flipperautomat“, Spieleportale „Flipper online spielen“); „Pinball“ in aka."
+}

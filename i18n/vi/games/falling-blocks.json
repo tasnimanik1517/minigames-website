@@ -1,0 +1,98 @@
+{
+  "title": "Xếp Gạch",
+  "aka": ["game xếp gạch", "xếp gạch cổ điển", "xếp hình", "game xếp hình", "tetris", "chơi tetris online", "xếp gạch online", "trò chơi khối rơi"],
+  "seoTitle": "Xếp Gạch – Chơi Game Xếp Hình Cổ Điển Online Miễn Phí",
+  "description": "Chơi Xếp Gạch miễn phí: xoay và di chuyển khối rơi, lấp đầy hàng để xóa, ăn 4 hàng một lúc để có Quad. Cứ 10 hàng lại nhanh hơn. Không cần tải.",
+  "tagline": "Xếp gạch rơi, xóa hàng đầy – ăn 4 hàng một lúc là Quad.",
+  "time": "5 phút",
+  "lede": "Game xếp gạch kinh điển, chơi ngay trên trình duyệt. Bảy loại khối – I, O, T, S, Z, J và L – lần lượt rơi xuống từ đỉnh một giếng rộng 10 ô. Đẩy khối sang trái, sang phải, xoay cho vừa chỗ và lấp kín cả hàng để xóa nó. Để hở lỗ thì chồng gạch sẽ cao dần; xóa 4 hàng cùng lúc bằng một khối I là bạn có cú Quad. Màn 1 cố tình bắt đầu chậm, rồi cứ mỗi 10 hàng gạch lại rơi nhanh hơn.",
+  "controls": [
+    ["Phím mũi tên Trái / Phải", "Di chuyển khối đang rơi"],
+    ["Phím mũi tên Lên hoặc X", "Xoay khối"],
+    ["Phím mũi tên Xuống", "Thả mềm (rơi nhanh hơn, +1 điểm mỗi ô)"],
+    ["Space", "Thả nhanh – đập khối xuống đáy (+2 điểm mỗi ô)"],
+    ["Các nút dưới bảng chơi", "Di chuyển, xoay và thả khối trên điện thoại"],
+    ["Nút tạm dừng ở phía trên", "Tạm dừng game (game cũng tự dừng khi bạn chuyển tab)"]
+  ],
+  "sections": [
+    {
+      "h": "Cách chơi Xếp Gạch",
+      "p": [
+        "Nhấn nút bắt đầu và khối đầu tiên sẽ rơi xuống. Dùng các phím mũi tên – hoặc các nút lớn dưới bảng chơi trên điện thoại – để đẩy khối sang trái, sang phải, xoay và thả nó. Khối nào chạm đáy sẽ nằm yên tại chỗ, nên hãy tính trước một nước: ô Tiếp theo bên phải luôn cho bạn biết khối nào sắp tới.",
+        "Khi một hàng được lấp kín hoàn toàn, nó sẽ biến mất và bạn được cộng điểm, mọi thứ phía trên tụt xuống. Xóa 1 hàng được 100 điểm, 2 hàng 300, 3 hàng 500 – còn cả 4 hàng cùng lúc bằng một khối I thẳng được 800. Cú xóa 4 hàng đó gọi là Quad, đáng giá gấp tám lần một hàng đơn, nên rất đáng để chừa sẵn một cột trống ở một bên cho khối I.",
+        "Game kết thúc khi chồng gạch chạm đỉnh và khối mới không còn chỗ rơi. Điểm cao nhất của bạn được lưu trong trình duyệt này, và bóng mờ bên dưới mỗi khối đang rơi cho thấy chính xác nó sẽ đáp xuống đâu."
+      ]
+    },
+    { "h": "Cách điều khiển", "controls": true },
+    {
+      "h": "Điểm và màn chơi",
+      "p": [
+        "Điểm đến từ việc xóa hàng, và giá trị mỗi hàng tăng theo màn: bảng dưới đây là điểm gốc, nhân với số màn bạn đang chơi. Thả khối nhanh cũng có điểm – một điểm mỗi ô khi thả mềm bằng phím Xuống, hai điểm mỗi ô khi thả nhanh bằng Space.",
+        "Ở màn 1, khối rơi khoảng một giây một lần. Cứ mỗi 10 hàng bạn xóa, màn chơi tăng lên và gạch rơi nhanh hơn – tới màn 5 thì nhanh gần gấp đôi, tới màn 10 khoảng gấp ba. Không có màn cuối: câu hỏi duy nhất là bạn trụ được bao lâu."
+      ],
+      "table": {
+        "head": ["Điều xảy ra", "Điểm"],
+        "rows": [
+          ["Xóa 1 hàng", "100 × màn"],
+          ["Xóa 2 hàng cùng lúc", "300 × màn"],
+          ["Xóa 3 hàng cùng lúc", "500 × màn"],
+          ["Xóa 4 hàng – một cú Quad", "800 × màn"],
+          ["Thả mềm, mỗi ô", "1"],
+          ["Thả nhanh, mỗi ô", "2"]
+        ]
+      }
+    },
+    {
+      "h": "Huy hiệu xếp gạch",
+      "table": {
+        "head": ["Huy hiệu", "Điểm"],
+        "rows": [
+          ["🧱 Thợ Xếp Gạch", "Dưới 500"],
+          ["🎯 Chuyên Gia Xóa Hàng", "500 đến 1.499"],
+          ["💥 Phá Đảo Combo", "1.500 đến 2.999"],
+          ["🌈 Bậc Thầy Xóa Hàng", "3.000 đến 4.999"],
+          ["🏆 Nhà Vô Địch Xếp Gạch", "5.000 đến 7.999"],
+          ["👑 Đại Kiện Tướng", "8.000 trở lên"]
+        ]
+      }
+    },
+    {
+      "h": "Từ máy điện tử đến trình duyệt",
+      "p": [
+        "Tetris ra đời năm 1985, do Alexey Pajitnov, một nhà nghiên cứu tại Viện Hàn lâm Khoa học Liên Xô ở Moskva, tạo ra. Cái tên ghép từ \"tetra\" – tiếng Hy Lạp nghĩa là bốn, vì mỗi khối gồm bốn ô vuông – với tennis, môn thể thao Pajitnov yêu thích. Phiên bản đầu tiên chạy trên máy tính Electronika 60, và các khối được tạo từ ký tự văn bản.",
+        "Game đi khắp thế giới cùng máy Nintendo Game Boy năm 1989, được bán kèm luôn với máy, và trở thành một trong những game bán chạy nhất mọi thời đại – riêng phiên bản đó đã hơn 35 triệu bản. Những khối gạch rơi và màn săn cú xóa 4 hàng mang tên Tetris đã được hàng trăm game sau này bắt chước, nhưng luật gốc chưa bao giờ đổi: lấp đầy một hàng, xóa một hàng, đừng để chồng gạch chạm đỉnh."
+      ]
+    },
+    {
+      "h": "Mẹo xếp gạch được lâu hơn",
+      "ol": [
+        "Chừa một cái giếng. Để trống một cột ở một bên chồng gạch để khối I thẳng luôn có chỗ rơi vào ăn Quad – 4 hàng một lúc đáng giá bằng tám hàng đơn.",
+        "Để ý ô Tiếp theo. Khối kế tiếp hiện ở bên phải; hãy tính chỗ cho cả hai khối trước khi chốt khối đầu tiên.",
+        "Xếp cho phẳng. Mặt trên phẳng, không có hố sâu dễ lấp hơn nhiều so với một đường chân trời lởm chởm – lỗ bị khối khác đè lên chỉ được giải phóng khi hàng phía trên được xóa.",
+        "Dùng bóng mờ. Đường viền mờ bên dưới khối đang rơi cho thấy chính xác nó sẽ đáp ở đâu, nên bạn có thể kiểm tra một cú thả khó trước khi quyết định.",
+        "Thả nhanh, quyết còn nhanh hơn. Thả mềm được một điểm mỗi ô, thả nhanh được hai, nhưng cái lợi thật sự là thời gian: thả dứt khoát giúp bạn có thêm thời gian suy nghĩ cho khối sau.",
+        "Trên điện thoại, giữ nút để di chuyển liên tục. Nhấn giữ ◀ hoặc ▶ để trượt khối qua bảng, và chạm ⟳ một lần cho mỗi lần xoay một phần tư vòng."
+      ]
+    },
+    {
+      "h": "Thêm game giải đố",
+      "p": [
+        "Muốn một câu đố thư thả hơn thì trượt và gộp các viên đá quý trong [[2048]] hoặc xếp khối vào bảng trong [[block-puzzle]]. Nếu bạn thích thử trí nhớ hơn là xếp gạch, hãy lật thẻ trong [[memory-match]]. Mọi game rèn não đều có trong [[cat:puzzle|game giải đố]]."
+      ]
+    },
+    {
+      "h": "Câu hỏi thường gặp",
+      "faq": [
+        ["Làm sao để xoay khối?", "Nhấn phím mũi tên Lên hoặc X trên bàn phím, hoặc chạm nút ⟳ dưới bảng chơi trên điện thoại. Khối xoay theo chiều kim đồng hồ, và nếu nó đang sát tường hoặc sát khối khác thì sẽ tự dịch sang một ô để vừa chỗ."],
+        ["Quad là gì?", "Là xóa 4 hàng chỉ bằng một khối – chỉ khối I thẳng mới làm được, vì nó là khối duy nhất cao hoặc dài bốn ô. Cú này được 800 điểm nhân với số màn, điểm cao nhất cho một lần xóa trong game."],
+        ["Gạch rơi nhanh cỡ nào?", "Màn 1 rơi khoảng một giây một lần. Cứ mỗi 10 hàng bạn xóa, màn chơi tăng và tốc độ cũng tăng, nên tới màn 5 gạch rơi nhanh gần gấp đôi lúc đầu."],
+        ["Bóng mờ là gì?", "Đường viền mờ bên dưới khối đang rơi cho thấy chính xác nó sẽ đáp ở đâu nếu bạn thả ngay bây giờ. Nó đi theo khối khi bạn di chuyển và xoay, nên không có bất ngờ nào cả."],
+        ["Có giữ khối để dùng sau được không?", "Phiên bản này thì không – không có ô giữ khối. Ô Tiếp theo cho biết khối sắp tới, nên kỹ năng ở đây là tính trước hai khối thay vì cất một khối đi."],
+        ["Chuyện gì xảy ra khi chồng gạch chạm đỉnh?", "Game kết thúc ngay khi khối mới không còn chỗ để rơi. Điểm, số hàng và màn của bạn hiện trên thẻ kết quả, và điểm cao nhất được lưu trong trình duyệt này."],
+        ["Điểm cao nhất có được lưu không?", "Có. Điểm cao nhất được lưu trong trình duyệt này trên thiết bị này, và hiện ở đầu màn hình cũng như trên thẻ bắt đầu."],
+        ["Đây có phải Tetris chính thức không?", "Không. Xếp Gạch là game của riêng chúng tôi, làm cho trang này và lấy cảm hứng từ một thể loại kinh điển. Game không liên kết với và không được The Tetris Company bảo trợ. Tetris là nhãn hiệu của chủ sở hữu."]
+      ]
+    }
+  ],
+  "nameNote": "Xếp Gạch: tên quen thuộc của game khối rơi ở Việt Nam (từ máy chơi gạch cầm tay); các app như \"Xếp Hình: Xếp Gạch BlockPuzzle\" trên App Store tiếng Việt và hoanghamobile.com (bài \"trò chơi xếp hình\" về Tetris) xác nhận; \"xếp hình\" và \"tetris\" để trong aka."
+}

@@ -1,0 +1,77 @@
+{
+  "title": "Combina joyas",
+  "aka": ["juegos de combinar 3", "combinar 3 joyas", "match 3", "juego de joyas", "joyas 3 en línea", "juego tipo candy crush", "bejeweled online", "une las joyas"],
+  "seoTitle": "Combina joyas – Juego de combinar 3 online gratis",
+  "description": "Combina joyas online gratis: intercambia joyas vecinas para juntar tres o más. 60 segundos de reloj; las reacciones en cadena multiplican los puntos.",
+  "tagline": "Sesenta segundos. Seis joyas. ¿Cuántas podrás combinar?",
+  "time": "1 min",
+  "lede": "Seis colores, seis formas, sesenta segundos. Intercambia dos joyas vecinas para alinear tres o más iguales y desaparecen: las de arriba caen y entran joyas nuevas, y si esas forman una combinación por su cuenta, los puntos se multiplican. Es la regla más sencilla de los juegos de puzzle y la más difícil de soltar: un intercambio más, una cadena más, un récord más.",
+  "controls": [
+    ["Haz clic en una joya y luego en una vecina", "Intercambiar las dos joyas"],
+    ["Arrastra una joya", "Intercambiarla en la dirección en que arrastras"],
+    ["Flechas", "Mover el cursor; Enter selecciona una joya y luego una flecha la intercambia"],
+    ["Botón de pista", "Resalta un intercambio que forma una combinación"],
+    ["Botón de pausa arriba", "Pausar el reloj de 60 segundos (también se pausa solo si cambias de pestaña)"]
+  ],
+  "sections": [
+    {
+      "h": "Cómo jugar a Combina joyas",
+      "p": [
+        "Pulsa el botón para jugar y el reloj arranca: 60 segundos. Haz clic en una joya y luego en una vecina para intercambiarlas, o simplemente arrastra una joya en la dirección a la que quieres moverla. Si el intercambio alinea tres o más joyas del mismo color en una fila o una columna, desaparecen y sumas puntos. Si no forma ninguna combinación, las joyas vuelven a su sitio, así que un intento fallido solo te cuesta un momento.",
+        "Las joyas combinadas desaparecen y todo lo que hay encima cae, lo que a menudo alinea una segunda combinación por sí solo. Esas reacciones en cadena (cascadas) multiplican tus puntos, así que un tablero con suerte puede convertir un intercambio en una serie de combinaciones. Cuando el reloj llega a cero, tu puntuación es definitiva."
+      ]
+    },
+    { "controls": true, "h": "Controles" },
+    {
+      "h": "Cómo se puntúa",
+      "p": [
+        "Cada joya que eliminas vale 10 puntos, multiplicados por la cascada a la que pertenece: la primera combinación de un intercambio puntúa ×1, la reacción en cadena que le sigue ×2, la siguiente ×3, y así sucesivamente. Las combinaciones más largas eliminan más joyas de una vez, así que una línea de cuatro puntúa más que una de tres, y preparar una cascada vale mucho más que quedarte con la primera combinación que ves.",
+        "Un intercambio que no combina nada no tiene penalización, y las pistas son ilimitadas: el botón de pista siempre muestra un intercambio que funciona. Lo único que se agota es el tiempo, así que dedícalo a combinar, no a mirar."
+      ],
+      "table": {
+        "head": ["Qué pasa", "Puntos"],
+        "rows": [
+          ["Cada joya eliminada, primera combinación", "10"],
+          ["Cada joya eliminada, segunda cascada", "20"],
+          ["Cada joya eliminada, tercera cascada", "30"],
+          ["Una línea de cuatro", "40 o más, antes del bono de cascada"]
+        ]
+      }
+    },
+    {
+      "h": "De Bejeweled a Candy Crush",
+      "p": [
+        "La idea de combinar tres es más antigua que el smartphone: Shariki, un juego para DOS de 1994, ya ponía a los jugadores a intercambiar gemas en una cuadrícula, pero fue Bejeweled, lanzado por PopCap Games en 2001, el que convirtió el intercambio de joyas en uno de los formatos de puzzle más jugados del mundo. Su regla era exactamente esta: intercambia vecinas, junta tres y míralas desaparecer.",
+        "Candy Crush Saga, lanzado por King en 2012, llevó la misma idea a los teléfonos con un temporizador, un límite de movimientos y un mapa de cientos de niveles, y se convirtió en uno de los juegos para móvil más taquilleros de la historia. Esta versión conserva el espíritu original: un tablero, un minuto, y lo único que importa es la puntuación."
+      ]
+    },
+    {
+      "h": "Trucos para sumar más puntos",
+      "ol": [
+        "Busca la cascada, no la combinación. Un intercambio que hace caer joyas en una segunda combinación vale el doble, y una tercera vale el triple.",
+        "Combina primero en la parte de abajo del tablero. Las joyas caen desde arriba, así que una combinación baja revuelve más tablero que una alta.",
+        "Una línea de cuatro elimina cuatro joyas y a menudo inicia una cascada: casi siempre vale más que dos líneas de tres por separado.",
+        "Usa el botón de pista cuando el tablero parezca bloqueado. Encuentra un intercambio válido en un instante, y usarlo no tiene penalización.",
+        "Cuando queden menos de 15 segundos, deja de buscar cascadas y haz todas las combinaciones que veas: más vale una combinación pequeña asegurada que una grande que nunca llegas a hacer."
+      ]
+    },
+    {
+      "h": "Más juegos de puzzle",
+      "p": [
+        "Si prefieres deslizar fichas en lugar de intercambiar joyas, persigue la ficha 2048 en [[2048]]. Para un juego de parejas más tranquilo, sin reloj, da la vuelta a las cartas en [[memory-match]]. Todos los puzzles están en [[cat:puzzle|juegos de puzzle]]."
+      ]
+    },
+    {
+      "faq": [
+        ["¿Qué pasa si mi intercambio no forma ninguna combinación?", "Nada malo. Las dos joyas vuelven a su sitio, tu puntuación no cambia y el reloj sigue corriendo. Un intento fallido no tiene penalización."],
+        ["¿Qué es una cascada?", "Cuando las joyas eliminadas hacen caer otras nuevas y estas forman una combinación por sí solas. La primera combinación de un intercambio puntúa ×1, la cascada que le sigue ×2, luego ×3, y así sucesivamente."],
+        ["¿Y si no quedan movimientos?", "El tablero se mezcla solo y la partida sigue: nunca te quedas atascado con un tablero sin salida."],
+        ["¿Cuánto dura una ronda?", "60 segundos. El reloj de arriba cuenta hacia atrás, se pone rojo en los últimos diez segundos, y la ronda termina tal como esté cuando llega a cero."],
+        ["¿Se guarda mi mejor puntuación?", "Sí. Tu mejor puntuación se guarda en este navegador, en este dispositivo, y aparece arriba en la pantalla y en la tarjeta de inicio."],
+        ["¿Puedo pausar el reloj?", "Sí. Usa el botón de pausa de arriba; además, el juego se pausa solo si cambias a otra pestaña o aplicación, así que el reloj nunca corre mientras no miras."]
+      ],
+      "h": "Preguntas frecuentes"
+    }
+  ],
+  "nameNote": "«Combina joyas»: nombre descriptivo sin marca; en español el género se busca como «juegos de combinar 3» y «combinar 3 joyas» (apps de la App Store en español, Poki en español lo llama «Match 3»), que van en aka."
+}

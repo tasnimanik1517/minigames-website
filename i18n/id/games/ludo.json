@@ -1,0 +1,81 @@
+{
+  "title": "Ludo",
+  "aka": ["ludo", "game ludo", "ludo online", "main ludo", "ludo king", "ludo lawan komputer", "ludo bareng teman", "ludo 4 pemain", "ludu"],
+  "seoTitle": "Ludo – Main Ludo Online Gratis Lawan Komputer atau Teman",
+  "description": "Main Ludo online gratis: lempar dadu, bawa empat bidakmu pulang, dan tangkap bidak lawan. Lawan komputer atau 2–4 teman di satu perangkat.",
+  "tagline": "Dapatkan enam, keliling papan, bawa keempat bidak pulang.",
+  "time": "10–20 menit",
+  "lede": "Permainan papan keluarga yang menemani masa kecil kita, gratis di browsermu. Lempar dadu, keluarkan bidak dengan angka enam, kelilingi papan, dan bawa keempat bidakmu pulang sebelum yang lain. Daratkan bidak di atas bidak lawan untuk memulangkannya ke markas, atau berlindung di kotak bintang yang tak bisa disentuh siapa pun. Lawan komputer, satu atau tiga lawan, atau oper HP bergantian dengan dua, tiga, atau empat teman di satu perangkat.",
+  "controls": [
+    ["Ketuk dadu, atau tekan Space", "Melempar dadu"],
+    ["Ketuk bidak yang menyala", "Menjalankan bidak itu"],
+    ["Tombol 1 sampai 4", "Memilih bidak dengan keyboard"],
+    ["P atau Esc", "Menjeda permainan"]
+  ],
+  "sections": [
+    {
+      "h": "Cara main Ludo",
+      "p": [
+        "Setiap pemain punya empat bidak yang menunggu di markas berwarna di salah satu pojok papan. Di giliranmu, kamu melempar dadu. Kamu butuh angka 6 untuk mengeluarkan bidak ke kotak start berwarnamu; setelah itu, setiap lemparan menjalankan bidak maju sebanyak angka dadu, searah jarum jam mengelilingi papan.",
+        "Setelah satu putaran penuh, bidak berbelok masuk ke jalur berwarna yang menuju tengah papan. Pemain pertama yang berhasil memasukkan keempat bidaknya ke segitiga rumah di tengah papan, menang."
+      ]
+    },
+    { "h": "Kontrol", "controls": true },
+    {
+      "h": "Aturan di game ini",
+      "ul": [
+        "Angka 6 mengeluarkan bidak dari markas, dan angka 6 selalu memberimu lemparan tambahan.",
+        "Dapat 6 tiga kali berturut-turut, giliranmu langsung berakhir.",
+        "Mendarat tepat di bidak lawan berarti menangkapnya: bidak itu kembali ke markasnya, dan kamu dapat lemparan tambahan.",
+        "Kotak start berwarna dan bintang abu-abu adalah kotak aman. Tidak ada bidak yang bisa ditangkap di sana.",
+        "Kamu butuh angka yang pas untuk sampai di rumah. Kalau lemparan membuat bidak melewati tengah, bidak itu tidak bisa jalan.",
+        "Membawa bidak sampai di rumah juga memberi lemparan tambahan.",
+        "Kalau tidak ada langkah yang sah, giliran pindah ke pemain berikutnya."
+      ]
+    },
+    {
+      "h": "Mode permainan",
+      "dl": [
+        ["Kamu vs komputer", "Kamu main merah melawan satu pemain komputer berwarna kuning yang duduk di seberangmu. Komputer main dengan masuk akal: menangkap kalau bisa dan menjaga bidaknya tetap aman."],
+        ["Kamu vs 3 komputer", "Permainan empat warna penuh melawan tiga pemain komputer. Makin banyak bidak di papan, makin banyak tangkapan dan makin seru kacaunya."],
+        ["2, 3, atau 4 pemain", "Semua main di HP, tablet, atau komputer yang sama dan bergantian melempar dadu. Warna titik di samping pesan menunjukkan giliran siapa."]
+      ]
+    },
+    {
+      "h": "Tips menang main Ludo",
+      "ol": [
+        "Keluarkan bidak sejak awal. Makin banyak bidak di papan, makin banyak pilihan untuk setiap lemparan.",
+        "Jangan berhenti tepat di depan lawan. Bidak yang berada satu sampai enam kotak di depan bidak lawan bisa ditangkap di lemparan mereka berikutnya.",
+        "Manfaatkan kotak aman. Bintang dan kotak start adalah tempat sempurna untuk menunggu.",
+        "Sebar risikonya. Menjalankan satu bidak sampai keliling penuh membuat bidak lain tertahan di markas saat kamu dapat 6.",
+        "Tangkap setiap kali bisa, terutama bidak yang hampir menyelesaikan putarannya. Itu paling merugikan lawanmu.",
+        "Menjelang rumah, perhitungkan angka yang pas. Simpan satu bidak beberapa kotak dari tengah supaya lemparan kecil tetap berguna."
+      ]
+    },
+    {
+      "h": "Asal-usul Ludo",
+      "p": [
+        "Ludo berasal dari Pachisi, permainan balapan yang dimainkan di India selama berabad-abad, terkenal dimainkan di papan raksasa di halaman istana dengan manusia sebagai bidaknya. Versi sederhana dengan dadu dan papan persegi dipatenkan di Inggris pada 1896 dengan nama Ludo, dari bahasa Latin yang berarti \"aku bermain\".",
+        "Kini Ludo termasuk permainan papan yang paling banyak dimainkan di dunia, terutama di Asia Selatan, tempat permainan ini jadi favorit keluarga dan teman-teman, dan banyak orang mengenalnya sebagai Ludu."
+      ]
+    },
+    {
+      "h": "Game lain yang bisa dicoba",
+      "p": [
+        "Untuk permainan papan lain yang bisa dimainkan bareng teman di satu layar, coba [[four-in-a-row]] atau [[tic-tac-toe]]. Game untuk berdua lainnya ada di [[cat:two-player|game 2 pemain]] dan game klasik lainnya di [[cat:board|game papan]]."
+      ]
+    },
+    {
+      "h": "Pertanyaan",
+      "faq": [
+        ["Bisakah aku main Ludo bareng teman?", "Bisa. Pilih 2, 3, atau 4 pemain dan main bergantian di perangkat yang sama. Setiap pemain mengetuk dadu di gilirannya, lalu mengetuk bidak yang ingin dijalankan."],
+        ["Bisakah aku main Ludo melawan komputer?", "Bisa. Pilih untuk melawan satu atau tiga pemain komputer. Komputer akan menangkap bidakmu kalau ada kesempatan, jadi hati-hati."],
+        ["Apakah harus dapat 6 untuk mulai?", "Ya. Bidak hanya bisa keluar dari markas dengan lemparan 6, dan setiap angka 6 memberimu lemparan tambahan."],
+        ["Kotak mana saja yang aman?", "Kotak start berwarna dan kotak bertanda bintang abu-abu. Bidak yang berada di kotak aman tidak bisa ditangkap."],
+        ["Apakah Ludo di sini gratis?", "Ya. Ludo gratis dimainkan di browser pada HP, tablet, atau komputer apa pun, tanpa perlu mengunduh apa pun dan tanpa membuat akun."],
+        ["Apakah ini game Ludo King resmi?", "Bukan. Ini adalah versi kami sendiri dari permainan papan tradisional, dibuat untuk situs ini. Game ini tidak ada hubungannya dengan aplikasi Ludo mana pun."]
+      ]
+    }
+  ],
+  "nameNote": "Ludo: nama yang sama dipakai di Indonesia (Orami dan Kumparan \"cara bermain Ludo\", dengan istilah bidak, dadu, rumah aman); \"ludo king\" dan \"ludu\" masuk aka."
+}

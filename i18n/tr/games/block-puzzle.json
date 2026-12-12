@@ -1,0 +1,102 @@
+{
+  "title": "Blok Bulmaca",
+  "aka": ["blok bulmaca oyunu", "block puzzle", "block puzzle oyna", "blok yerleştirme oyunu", "blok patlatma", "satır silme bulmacası", "jöle bloklar", "küp bulmaca", "blok oyunu"],
+  "seoTitle": "Blok Bulmaca – Süresiz Ücretsiz Online Blok Oyunu",
+  "description": "Blok Bulmaca'yı ücretsiz oyna: jöle blokları tahtaya sürükle, satır ve sütunları doldurup sil, büyük kombolar zincirle. Süre yok, oyun kaydedilir.",
+  "tagline": "Bir sırayı doldur, patlamasını izle, komboyu zincirle.",
+  "time": "5–15 dk",
+  "lede": "İnsanı rahatlatan, patlayışıyla keyif veren bir bulmaca. Her seferinde üç jöle parça alırsın; sığdıkları her yere bırak, dolan her satır ya da sütun patlayıp yer açar. Süre de yok yerçekimi de; her hamleyi istediğin kadar düşünebilirsin.",
+  "controls": [
+    ["Bir parçayı sürükle", "Tepsiden al ve tahtaya bırak"],
+    ["Bir parçaya, sonra tahtaya dokun", "Sürüklemeden yerleştir"],
+    ["1, 2, 3", "Klavyeyle parça seç"],
+    ["Ok tuşları, sonra Enter", "Çerçeveyi kaydır ve parçayı yerleştir"],
+    ["Esc", "Seçilen parçayı geri koy"]
+  ],
+  "sections": [
+    {
+      "h": "Blok Bulmaca nasıl oynanır?",
+      "p": [
+        "Tahtanın altındaki tepside üç parça bekler. Her birini, bütün blokları sığacak bir boşluğa sürükle. Parçalar döndürülemez; yani sola açılan bir köşe parçası hep sola açılır.",
+        "Bir satır ya da sütun tamamen dolunca silinir ve o kareler yeniden boşalır. Üç parçanın hepsini yerleştirince üç yenisi gelir. Elindeki parçaların hiçbiri tahtada bir yere sığmadığında oyun biter."
+      ]
+    },
+    {
+      "h": "Kontroller",
+      "controls": true
+    },
+    {
+      "h": "Puanlama",
+      "p": [
+        "Yerleştirdiğin her blok bir puan eder. Asıl puanlar satır silmekten gelir ve birkaç satırı aynı anda silmek, onları tek tek silmekten çok daha fazla kazandırır."
+      ],
+      "table": {
+        "head": ["Ne yaparsın?", "8×8 tahta", "10×10 tahta"],
+        "rows": [
+          ["Parça yerleştir", "Blok başına 1", "Blok başına 1"],
+          ["1 satır sil", "80", "100"],
+          ["Aynı anda 2 satır sil", "240", "300"],
+          ["Aynı anda 3 satır sil", "480", "600"],
+          ["Aynı anda 4 satır sil", "800", "1.000"],
+          ["Tahtayı tamamen boşalt", "+240 bonus", "+300 bonus"]
+        ]
+      }
+    },
+    {
+      "h": "Kombolar",
+      "p": [
+        "Art arda birkaç turda satır silersen bir kombo kurarsın. Skorunun yanındaki sayaç onu gösterir ve her adım satır puanlarına yarısı kadar daha ekler: üst üste ikinci silme 1,5 kat, üçüncüsü 2 kat, dördüncüsü 2,5 kat kazandırır ve böyle devam eder.",
+        "Her yerleştirmede silmen gerekmez. Kombo, silme olmadan iki yerleştirmeye dayanır ve üçüncüde biter. Bu da serini kaybetmeden bir sonraki büyük silmeyi hazırlamana alan bırakır."
+      ]
+    },
+    {
+      "h": "Uzun oyunlar için ipuçları",
+      "ol": [
+        "Bir yerde 3×3'lük bir boşluk açık tut. Oyunların çoğunu bitiren parça büyük karedir.",
+        "Uzun parçalara da yer bırak: beş karelik boş bir satır ya da sütun, 1×5'lik çubuğu güvende tutar.",
+        "Etrafı bloklarla çevrili tek boş kareler bırakma. Onları yalnızca tek bloklu parça doldurabilir.",
+        "Tahtada en çok seçenek varken en uygunsuz parçayı önce yerleştir.",
+        "Satırları kenarlara ve köşelere yakın kur, ortayı açık tut; böylece her şeklin hâlâ bir yeri olur.",
+        "Tepsideki gri bir parçanın şu an tahtada yeri yok demektir. Elinde yalnızca gri parçalar kalmadan bir satır sil.",
+        "Aynı parçayla tamamlanan iki satır hazırla, sonra çift bonus için ikisini birlikte sil."
+      ]
+    },
+    {
+      "h": "İki tahta boyutu",
+      "dl": [
+        ["8×8 Klasik", "Standart tahta. Her yerleştirmenin önemli olduğu kadar dar; tek satır 80 puan."],
+        ["10×10 Büyük", "Plan yapmak ve kötü bir dağıtımdan toparlanmak için daha çok yer. Satırlar daha uzun, bu yüzden her silme daha değerli."]
+      ]
+    },
+    {
+      "h": "Adil dağıtım ve kayıtlı oyunlar",
+      "p": [
+        "Yeni üç parça dağıtılırken oyun en az birinin sığdığını kontrol eder; yani oynayamayacağın bir dağıtım yüzünden asla kaybetmezsin. Tek bloktan 3×3'lük kareye kadar 37 şekil farklı sıklıklarla gelir; küçük ve orta boy parçalar en yaygın olanlardır.",
+        "Tahtan, parçaların ve skorun her hamleden sonra bu cihaza, her tahta boyutu için ayrı ayrı, en yüksek skorunla birlikte kaydedilir."
+      ]
+    },
+    {
+      "h": "Poliominolardan yapılmış bir bulmaca",
+      "p": [
+        "Bu oyundaki her parça bir poliominodur: kenar kenara birleşmiş karelerden oluşan bir şekil. Matematikçi Solomon Golomb onlara 1953'te bu adı verdi ve sonra onlar hakkında koca bir kitap yazdı. Dominolar iki, triominolar üç, tetrominolar dört, pentominolar beş kareden oluşur.",
+        "Bir ızgarayı poliominolarla doldurduğun bulmacalar uzun zamandır basılı olarak var. Onları birer birer yerleştirip dolu satırları silmek ise telefonlarda popüler olmuş daha yeni bir fikirdir, çünkü böyle bir oyun her hamleden sonra durdurulup daha sonra kaldığı yerden sürdürülebilir."
+      ]
+    },
+    {
+      "h": "Denenecek başka oyunlar",
+      "p": [
+        "Bir şeyleri birbirine oturtmayı seviyorsan sırada [[2048]] oyununu dene ya da [[ball-sort]] oyununda rengârenk tüpleri sırala. Daha eğlenceli bir şey istediğinde [[endless-craft]] oyununda yeni şeyler karıştır. Daha fazlası [[cat:puzzle|zeka oyunları]] bölümünde."
+      ]
+    },
+    {
+      "h": "Sorular",
+      "faq": [
+        ["Parçaları döndürebilir miyim?", "Hayır. Bu türdeki çoğu oyunda olduğu gibi parçalar tepside gördüğün şekli hep korur. Buna göre plan yapmak da bulmacanın bir parçası."],
+        ["Süre sınırı var mı?", "Hayır. Her hamle için istediğin kadar düşün."],
+        ["Parçalarımdan biri neden gri?", "Şu an tahtada hiçbir yere sığmıyor demektir. Bir satır silinip yer açılınca yeniden kullanılabilir olur."],
+        ["Telefonda nasıl oynarım?", "Parçayı parmağınla sürükle. Nereye ineceğini görebilmen için parmak ucunun biraz üstünde süzülür ve sen bırakmadan önce kareler yanar."]
+      ]
+    }
+  ],
+  "nameNote": "“Blok Bulmaca”: Türkçe uygulama mağazalarında ve oyun sitelerinde bu tür için yaygın kullanılan ad; İngilizce “block puzzle” ve “blok yerleştirme oyunu” aka'da (web araması kotası dolduğu için ayrıca doğrulanamadı)."
+}

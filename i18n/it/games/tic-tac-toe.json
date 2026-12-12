@@ -1,0 +1,73 @@
+{
+  "title": "Tris",
+  "aka": ["tris online", "gioco del tris", "tris contro il computer", "tris in due", "filetto", "zero per", "tic tac toe", "x e o", "tris 3x3"],
+  "seoTitle": "Tris – Gioca gratis online contro il computer o in 2",
+  "description": "Gioca gratis a Tris contro il computer (Facile, Medio o un Difficile imbattibile) o con un amico, online con un link o sullo stesso dispositivo.",
+  "tagline": "Tre in fila vince. Riesci a battere il livello Difficile?",
+  "time": "1 min",
+  "lede": "Il tris di sempre, contro il computer con tre livelli di difficoltà o contro un amico sullo stesso schermo. Il livello Difficile non perde mai, quindi un pareggio vale come una vittoria.",
+  "controls": [
+    ["Clicca o tocca", "Metti il tuo simbolo"],
+    ["Da 1 a 9", "Metti il simbolo in una casella (1 è in alto a sinistra)"],
+    ["Frecce, poi Enter", "Spostati tra le caselle e metti il simbolo"]
+  ],
+  "sections": [
+    {
+      "h": "Regole",
+      "p": [
+        "I giocatori mettono a turno il proprio simbolo, X o O, su una griglia 3×3. Vince il primo che fa tre in fila in orizzontale, in verticale o in diagonale. Se tutte e nove le caselle si riempiono senza una fila, la partita è patta.",
+        "In questa versione tu sei la X contro il computer. La prima mossa cambia a ogni partita, quindi a volte inizia il computer."
+      ]
+    },
+    {
+      "h": "Comandi",
+      "controls": true
+    },
+    {
+      "h": "Come non perdere mai",
+      "p": [
+        "Una partita perfetta a tris finisce sempre in parità. Per giocare alla perfezione, a ogni mossa scorri questa lista e fai la prima che si può applicare:"
+      ],
+      "ol": [
+        "Vinci: se hai due in fila e la terza casella è libera, prendila.",
+        "Blocca: se l'avversario ha due in fila, prendi la terza casella.",
+        "Forchetta: fai una mossa che crei due file da due contemporaneamente. Se ne può bloccare solo una.",
+        "Blocca una forchetta: se l'avversario può fare una forchetta al prossimo turno, impediscilo, meglio ancora facendo tu due in fila così è costretto a rispondere.",
+        "Prendi il centro.",
+        "Se l'avversario è in un angolo, prendi l'angolo opposto.",
+        "Prendi un angolo libero qualsiasi.",
+        "Prendi una casella laterale libera qualsiasi."
+      ]
+    },
+    {
+      "h": "Livelli di difficoltà",
+      "dl": [
+        ["Facile", "Gioca quasi a caso. A volte vede una mossa vincente e raramente blocca le tue. Ideale per imparare o per i più piccoli."],
+        ["Medio", "Vince quando vede l'occasione e di solito blocca le tue file, ma una forchetta può coglierlo di sorpresa."],
+        ["Difficile", "Prima di muovere esamina tutte le partite possibili, quindi non perde mai. Il tuo obiettivo è il pareggio."]
+      ]
+    },
+    {
+      "h": "Un gioco antichissimo",
+      "p": [
+        "I giochi del tre in fila si giocano da moltissimo tempo. Nell'Impero romano se ne giocava una versione chiamata terni lapilli, e in Gran Bretagna il gioco si chiama ancora noughts and crosses, «zeri e croci».",
+        "Nel 1952 una versione chiamata OXO fu programmata sul computer EDSAC dell'Università di Cambridge. È uno dei primissimi videogiochi."
+      ]
+    },
+    {
+      "h": "Altri giochi da provare",
+      "p": [
+        "Pronto per una griglia più grande? [[tic-tac-toe-4x4-4-in-a-row]] è lo stesso gioco su una griglia 4×4 dove vince chi fa quattro in fila. Per un altro gioco da fare con un amico sullo stesso schermo, prova [[rock-paper-scissors]] o giocate a turno a [[memory-match]]. Altri giochi per due li trovi in [[cat:two-player|giochi a 2 giocatori]], e altri giochi di ragionamento in [[cat:strategy|giochi di strategia]]."
+      ]
+    },
+    {
+      "h": "Domande",
+      "faq": [
+        ["Come gioco con un amico?", "In due modi. Per giocare online, tocca Gioca online sotto la griglia e manda il link al tuo amico: la partita inizia appena lo apre, e potete continuare a giocare insieme altre partite. Per giocare sullo stesso dispositivo, apri le opzioni e scegli 2 giocatori. Inizia la X, poi la O."],
+        ["Qual è la prima mossa migliore?", "Il centro, seguito da un angolo. Sono le mosse che ti danno più modi per fare tre in fila."],
+        ["Il mio punteggio viene salvato?", "Sì. Vittorie, sconfitte e pareggi vengono contati sul tuo dispositivo, separatamente per ogni modalità e difficoltà."]
+      ]
+    }
+  ],
+  "nameNote": "«Tris», il nome italiano del tic tac toe (sisal.it «Tris online: scopri come si gioca», App Store IT «Tris», «Zero per»); «filetto» e «tic tac toe» negli aka."
+}

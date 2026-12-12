@@ -1,0 +1,91 @@
+{
+  "title": "Mükemmel Daire",
+  "aka": ["mükemmel daire çiz", "mükemmel daire çizme oyunu", "kusursuz daire", "daire çizme oyunu", "daire çizme testi", "yuvarlak çizme oyunu", "perfect circle", "draw a perfect circle", "elle daire çizme"],
+  "seoTitle": "Mükemmel Daire – Kusursuz Bir Daire Çizebilir misin?",
+  "description": "Gezegenin etrafına tek seferde bir daire çiz, ne kadar yuvarlak olduğunu binde bir hassasiyetle gör. Patates'ten Giotto'nun O'suna rozetler kazan.",
+  "tagline": "Bir yörünge çiz. Ne kadar yuvarlak olabilir?",
+  "time": "1 dk",
+  "lede": "Elle kusursuz bir daire çizebilir misin? Bu, sabit bir elin en eski sınavlarından biri; burada onu bir yörünge olarak çiziyorsun: küçük, mavi bir gezegenin etrafında tek hamlede, pürüzsüz tek bir halka. Oyun dairenin ne kadar yuvarlak olduğunu yüzde birin onda biri hassasiyetle ölçer, hedeflediğin kusursuz daireyi gösterir ve yörüngende küçük bir ayı uçurur.",
+  "controls": [
+    ["Basılı tutup gezegenin etrafında sürükle", "Daireni fareyle ya da tek parmakla çiz"],
+    ["Etrafını tamamen dolaş", "Başladığın noktaya dönünce oyun daireni puanlar"],
+    ["Parmağını ya da fare düğmesini kaldır", "Erken bitir (birkaç puan düşer)"],
+    ["Yeniden çiz", "İstediğin an yeni bir deneme başlat"]
+  ],
+  "sections": [
+    {
+      "h": "Mükemmel Daire nasıl oynanır?",
+      "p": [
+        "Gökyüzünde herhangi bir yere bas ve parmağını ya da fare düğmesini kaldırmadan gezegenin etrafında bir halka çiz. Çizgin düzgün bir daireyi izlediği yerlerde yeşil parlar, daireden saptığı yerlerde sarıya, turuncuya ve en sonunda kırmızıya döner. Üstteki büyük sayı, dairenin o ana kadar ne kadar yuvarlak olduğunu gösterir.",
+        "Tam bir tur attığın anda oyun daireni puanlar, kusursuz daireyi kesikli bir çizgiyle çizer ve yörüngende bir ay uçurur. Yalnızca üç kural var: gezegenin içinden değil, etrafından dolaş; daireni gezegenin iki katından daha geniş yap ve turun en azından büyük kısmını tamamla. Biraz erken durursan eksik kalan her derece 0,15 puana mal olur."
+      ]
+    },
+    {
+      "h": "Kontroller",
+      "controls": true
+    },
+    {
+      "h": "Puan nasıl hesaplanır?",
+      "p": [
+        "Oyun, gezegenin merkezinden çizginin üzerinde eşit aralıklarla dizilmiş noktalara olan uzaklığı ölçer. Bu uzaklıkların ortalaması dairenin yarıçapıdır ve puan, çizginin bu yarıçaptan ne kadar saptığına bağlıdır. Eşit aralıklar sayesinde çizginin yavaş ve dikkatli çizilmiş kısımları, hızlı kısımlarından daha fazla sayılmaz.",
+        "Yarıçapına tam uyan bir daire %100 alır. Ortalama sapmanın her %1'i 4,5 puan götürür; yani yarıçapı ortalama %2 oynayan bir daire yaklaşık %91 alır. Erken durmak, dışarıda bıraktığın her derece için 0,15 puana mal olur."
+      ]
+    },
+    {
+      "h": "Yörünge rozetleri",
+      "table": {
+        "head": ["Rozet", "Puan"],
+        "rows": [
+          ["🥔 Patates", "%50'nin altı"],
+          ["🥚 Yumurta", "%50–%69,9"],
+          ["🍪 Kurabiye", "%70–%79,9"],
+          ["🍊 Portakal", "%80–%87,9"],
+          ["🌕 Dolunay", "%88–%93,9"],
+          ["🔮 Kristal Küre", "%94–%96,9"],
+          ["⭕ Giotto'nun O'su", "%97 ve üzeri"]
+        ]
+      }
+    },
+    {
+      "h": "Giotto'nun O'sunun hikâyesi",
+      "p": [
+        "En üst rozet, Giorgio Vasari'nin 1550'de yayımlanan Sanatçıların Yaşamları adlı eserinde anlattığı bir hikâyeden adını alır. Anlatıya göre Papa XI. Benedictus, Roma'daki Aziz Petrus'u kimin süsleyeceğine karar vermek için ressamlardan örnek çizimler toplasın diye bir saray adamı gönderir. Saray adamı Floransa'da Giotto'ya ulaştığında ressam bir kâğıt ve kırmızıya batırılmış bir kalem alır, kolunu pergel gibi kullanmak için böğrüne bastırır ve tek bir daire çizer.",
+        "Saray adamı alay edildiğini düşünür, ama Papa ve danışmanları anlar: elle, tek çizgide çizilmiş bu kadar yuvarlak bir daire, herhangi bir resimden daha fazla ustalık gösterir. Hikâye Toskana'ya “Giotto'nun O'sundan daha yuvarlak” deyimini kazandırdı; Vasari bunun bir şaka olduğunu açıklar, çünkü tondo sözcüğü hem kusursuz yuvarlak hem de kafası yavaş çalışan anlamına geliyordu."
+      ]
+    },
+    {
+      "h": "Daha yuvarlak bir daire için ipuçları",
+      "ol": [
+        "Bileğinden değil, dirseğinden ya da omzundan hareket et; tıpkı Giotto'nun kolunu böğrüne kilitlemesi gibi.",
+        "Sabit, orta bir hızla çiz. Çok yavaş gitmek çizgiyi titretir, acele etmek ise onu basıp bir ovale çevirir.",
+        "Parmak ucuna değil, ortadaki gezegene bak ve tur boyunca ondan hep aynı uzaklıkta kalmayı düşün.",
+        "Büyük çiz. Küçük dairelerde en ufak titreme bile büyük bir yüzdeye dönüşür.",
+        "Telefonda, elini sabitlemek için elinin yan tarafını ekranın kenarına ya da masaya daya.",
+        "Bir nefes al ve tek, akıcı bir hareketle çiz. Başlangıçtaki tereddüt bir tümsek olarak görünür."
+      ]
+    },
+    {
+      "h": "Daire çizmek neden bu kadar zor?",
+      "p": [
+        "Kolun bir dizi menteşe gibi çalışır. Parmak ucunu bir daire boyunca hareket ettirmek için omzunun, dirseğinin ve bileğinin tam doğru anlarda hızlanıp yavaşlaması gerekir; en küçük uyumsuzluk daireyi bir yumurtaya ya da ovale çevirir. Çoğu insan ayrıca bazı yönlerde ötekilerden biraz daha hızlı çizer ve bu da dairenin bir tarafını dışarı çeker.",
+        "Daireler matematikte de özeldir: belirli uzunlukta bir çizgiyle çizebileceğin tüm şekiller içinde en büyük alanı daire çevreler. Sabun köpükleri aynı fikri üç boyutta gösterir: yuvarlak bir köpük, en az sabun zarıyla en çok havayı tutar; köpüklerin küre şeklinde süzülmesinin nedeni budur."
+      ]
+    },
+    {
+      "h": "Daha fazla beceri testi",
+      "p": [
+        "Sabit bir el bir beceridir, hız başka bir beceri. Ne kadar hızlı tepki verdiğini [[reaction-time-test]] ile, dakikada kaç kelime yazabildiğini [[typing-speed-test]] ile öğren. Daha sakin bir şey için [[endless-craft]] oyununda yeni şeyler karıştır. Tüm testleri [[cat:skill|beceri oyunları]] bölümünde bulabilirsin."
+      ]
+    },
+    {
+      "h": "Sorular",
+      "faq": [
+        ["Nereden başlamam gerekiyor?", "İstediğin yerden, gezegene istediğin uzaklıkta. Saat yönü de saat yönünün tersi de olur."],
+        ["Dairem neden puan almadı?", "Gezegene değmeden etrafından dolaşması, gezegenin iki katından daha geniş olması ve turun en azından büyük kısmını tamamlaması gerekir. Üstteki mesaj hangi kuralı kaçırdığını söyler."],
+        ["Fareyle mi parmakla mı daha kolay?", "İkisi de olur. Fare genellikle daha sabittir, parmak daha doğal gelir. En iyi skorun her iki durumda da saklanır."],
+        ["En iyi skorum kaydediliyor mu?", "Evet. En iyi skorun ve deneme sayın bu cihazdaki bu tarayıcıya kaydedilir."]
+      ]
+    }
+  ],
+  "nameNote": "“Mükemmel Daire”: Türkçede bu meydan okuma “mükemmel daire çiz” ve “kusursuz daire” diye anılıyor; en sık kullanılan ve İngilizce adın doğrudan karşılığı olan “Mükemmel Daire” seçildi (web araması kotası dolduğu için ayrıca doğrulanamadı)."
+}

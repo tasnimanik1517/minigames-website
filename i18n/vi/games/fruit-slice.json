@@ -1,0 +1,90 @@
+{
+  "title": "Chém Hoa Quả",
+  "aka": ["game chém hoa quả", "chém trái cây", "game chém trái cây", "chém hoa quả online", "cắt trái cây", "chém dưa hấu", "fruit ninja", "ninja chém hoa quả"],
+  "seoTitle": "Chém Hoa Quả – Chơi Game Chém Trái Cây Online Miễn Phí",
+  "description": "Chơi Chém Hoa Quả miễn phí: trái cây bay lên, vuốt để chém đôi. Ba mạng, combo nhân đôi điểm và cẩn thận với bom. Không cần tải về.",
+  "tagline": "Vuốt. Chém. Đừng đụng vào bom.",
+  "time": "1 phút",
+  "lede": "Game arcade mọng nước nhất ngay trên trình duyệt. Dưa hấu, cam, táo và kiwi bay vút lên từ tấm thớt, còn ngón tay bạn chính là lưỡi dao. Vuốt qua để chém đôi chúng – chém từ ba quả trở lên trong một nhát là combo, được nhân đôi điểm. Nhưng coi chừng: để lọt một quả là mất một mạng, và chạm vào bom cũng mất một mạng. Bạn chỉ có ba mạng, nên hãy làm cho mỗi nhát chém đều đáng giá.",
+  "controls": [
+    ["Vuốt hoặc kéo ngang qua trái cây", "Chém đôi để ghi điểm"],
+    ["Nút Tạm dừng ở phía trên", "Tạm dừng ván chơi (game cũng tự dừng khi bạn chuyển tab)"],
+    ["Nút Chém tiếp", "Bắt đầu ván mới"]
+  ],
+  "sections": [
+    {
+      "h": "Cách chơi Chém Hoa Quả",
+      "p": [
+        "Nhấn Bắt đầu chém và trái cây sẽ bắt đầu bay lên từ đáy màn hình. Vuốt hoặc kéo ngón tay hay chuột ngang qua một quả để chém đôi nó, được 10 điểm. Trái cây bay theo đường vòng cung rồi rơi xuống vì trọng lực, nên quả nào bạn bỏ qua sẽ rơi khỏi màn hình – và mỗi quả để lọt sẽ lấy đi một trong ba mạng của bạn. Riêng mười giây đầu là thời gian khởi động: để lọt trái cây không mất gì, nên bạn có thể tập vuốt trước.",
+        "Bom bay lên lẫn trong đám trái cây. Chúng màu đen, tròn và tóe lửa – đừng bao giờ chém trúng. Chạm vào bom cũng mất một mạng. Khi hết cả ba mạng, bạn sẽ thấy điểm số, số trái cây đã chém và combo tốt nhất của mình."
+      ]
+    },
+    { "controls": true, "h": "Cách điều khiển" },
+    {
+      "h": "Điểm, combo và mạng",
+      "p": [
+        "Mỗi quả chém lẻ được 10 điểm. Chém từ ba quả trở lên trong một nhát vuốt thì mỗi quả được 20 điểm – đó là cách để ghi điểm khủng. Một nhát vuốt dài qua cả chùm trái cây đáng giá hơn nhiều so với ba nhát chém nhỏ cẩn thận.",
+        "Bạn bắt đầu với ba mạng. Một quả rơi khỏi màn hình mà chưa bị chém sẽ mất một mạng, và chém nhầm bom cũng vậy. Bom tự rơi khỏi màn hình thì không mất gì, nên khi phân vân, cứ để bom rơi."
+      ],
+      "table": {
+        "head": ["Tình huống", "Kết quả"],
+        "rows": [
+          ["🍉 Chém một quả", "+10 điểm"],
+          ["🔪 Chém 3+ quả trong một nhát", "+20 mỗi quả (combo)"],
+          ["⬇️ Trái cây rơi mà chưa bị chém", "Mất một mạng (trừ 10 giây khởi động)"],
+          ["💣 Bom rơi mà chưa bị chém", "Không sao – cứ để nó rơi"]
+        ]
+      }
+    },
+    {
+      "h": "Cấp bậc người chém",
+      "table": {
+        "head": ["Cấp bậc", "Điểm"],
+        "rows": [
+          ["🌱 Nhát Chém Đầu Tiên", "Dưới 100"],
+          ["🍊 Fan Trái Cây", "100 đến 249"],
+          ["🔪 Xạ Thủ Tinh Mắt", "250 đến 499"],
+          ["🍉 Cao Thủ Chém", "500 đến 799"],
+          ["⚡ Bậc Thầy Lưỡi Dao", "800 đến 1.199"],
+          ["👑 Vua Chém Hoa Quả", "1.200 trở lên"]
+        ]
+      }
+    },
+    {
+      "h": "Từ máy arcade đến màn hình cảm ứng",
+      "p": [
+        "Chém trái cây bằng lưỡi dao trở thành cơn sốt năm 2010, khi Fruit Ninja ra mắt trên điện thoại và biến một ý tưởng đơn giản – vuốt để chém – thành một trong những game di động được tải nhiều nhất mọi thời đại. Bí quyết nằm ở cảm giác: trái cây vỡ đôi kèm tia nước văng tung tóe đã tay theo cách mà một cú bấm nút không bao giờ có được.",
+        "Kể từ đó, ý tưởng này đã được làm lại trong vô số game chém, vì nó chẳng cần hướng dẫn gì cả: ai từng cắt một quả táo đều hiểu ngay. Phiên bản ở đây giữ nguyên luật chỉ một thao tác đó, thêm combo khi chém nhiều quả trong một nhát vuốt, và giữ lại bom như thứ duy nhất bạn tuyệt đối không được chạm vào."
+      ]
+    },
+    {
+      "h": "Mẹo để chém được nhiều hơn",
+      "ol": [
+        "Chờ trái cây bay thành chùm. Trái cây xuất hiện theo từng đợt, và một nhát vuốt qua ba quả cùng lúc được nhân đôi điểm mỗi quả – kiên nhẫn có lời hơn những nhát chém nhỏ vội vàng.",
+        "Vuốt cắt ngang đường bay, đừng nhắm vào từng quả. Một nhát chéo dài qua giữa màn hình sẽ bắt được trái cây ở nhiều độ cao chỉ trong một động tác.",
+        "Cứ để bom rơi. Bom rơi khỏi màn hình không làm bạn mất gì, nên đừng bao giờ đuổi theo quả nào có bom ở ngay bên cạnh.",
+        "Chém gần đỉnh đường bay. Trái cây chậm lại ở điểm cao nhất nên như lơ lửng trong giây lát – đó là lúc dễ chém hai ba quả cùng lúc nhất.",
+        "Trên điện thoại, cầm máy bằng một tay và vuốt bằng ngón tay của tay kia. Những cú vuốt ngắn, dứt khoát nhanh và chính xác hơn những đường kéo dài."
+      ]
+    },
+    {
+      "h": "Thêm game arcade",
+      "p": [
+        "Muốn thêm một game kinh điển nhanh tay, chơi hoài không chán, hãy đập chuột trong [[whack-a-mole]]. Nếu bạn thích leo lên hơn là chém, hãy nhảy lên trời cao trong [[sky-jump]]. Mọi game nhanh, chơi thêm ván nữa đều có trong [[cat:arcade|game arcade]]."
+      ]
+    },
+    {
+      "h": "Câu hỏi thường gặp",
+      "faq": [
+        ["Chém trái cây thế nào?", "Vuốt hoặc kéo ngón tay hay chuột ngang qua một quả. Vệt dao trắng cho thấy đường vuốt của bạn – thứ gì vệt dao đi qua đều bị chém."],
+        ["Mỗi quả được bao nhiêu điểm?", "Chém lẻ được 10 điểm. Chém từ ba quả trở lên trong một nhát vuốt thì mỗi quả được 20 điểm."],
+        ["Để lọt trái cây thì sao?", "Nó rơi khỏi màn hình và bạn mất một trong ba mạng – trừ mười giây đầu, thời gian khởi động mà để lọt trái cây không mất gì. Bom rơi khỏi màn hình thì không bao giờ làm mất mạng."],
+        ["Chém trúng bom thì sao?", "Bạn mất một mạng, màn hình nháy đỏ và ván chơi vẫn tiếp tục. Mất hết ba mạng là kết thúc ván."],
+        ["Tôi có bao nhiêu mạng?", "Ba mạng. Bạn mất một mạng cho mỗi quả rơi mà chưa bị chém và mỗi lần chạm vào bom."],
+        ["Điểm cao nhất có được lưu không?", "Có. Điểm cao nhất được lưu trong trình duyệt này trên thiết bị này, và hiện ở đầu màn hình cũng như trên thẻ bắt đầu."],
+        ["Có tạm dừng được không?", "Được. Dùng nút Tạm dừng ở phía trên, và ván chơi cũng tự dừng khi bạn chuyển sang tab hoặc ứng dụng khác."]
+      ]
+    }
+  ],
+  "nameNote": "Chém Hoa Quả: tên tiếng Việt quen thuộc của thể loại game này (thegioididong.com gọi Fruit Ninja là \"game chém hoa quả\"); \"chém trái cây\" là cách nói miền Nam, để trong aka."
+}

@@ -1,0 +1,80 @@
+{
+  "title": "Tape-taupe",
+  "aka": ["jeu de la taupe", "tape taupe", "tape-taupes", "chasse à la taupe", "taper la taupe", "jeu de la taupe en ligne", "whack a mole", "attrape-taupe"],
+  "seoTitle": "Tape-taupe – Jouez au jeu de la taupe en ligne gratuit",
+  "description": "Tape-taupe gratuit en ligne : les taupes sortent de neuf trous pendant 30 secondes. Tapez-les avant qu'elles replongent et battez votre record.",
+  "tagline": "Trente secondes. Neuf trous. Combien de taupes allez-vous taper ?",
+  "time": "1 min",
+  "lede": "Le classique des fêtes foraines, dans votre navigateur. Les taupes sortent de neuf trous, vous narguent d'un sourire et replongent aussitôt, et vous avez 30 secondes pour en taper le plus possible. Ça commence tranquillement et ça finit à toute allure : dans les dernières secondes, chaque taupe reste dehors moins d'une demi-seconde, et deux peuvent sortir en même temps. Votre meilleur score est enregistré : il y a toujours une taupe de plus à battre.",
+  "controls": [
+    ["Touchez ou cliquez sur une taupe", "La taper pour un point"],
+    ["Touchez ou cliquez sur un trou vide", "Rien de grave, cela compte juste comme un raté"],
+    ["Bouton Pause en haut", "Mettre la manche en pause (elle se met aussi en pause toute seule si vous changez d'onglet)"],
+    ["Bouton Rejouer", "Commencer une nouvelle manche de 30 secondes"]
+  ],
+  "sections": [
+    {
+      "h": "Comment jouer à Tape-taupe",
+      "p": [
+        "Appuyez sur Commencer à taper et surveillez les trous. Une taupe sort d'un trou au hasard et reste dehors un instant, moins d'une seconde au début. Touchez-la ou cliquez dessus avant qu'elle replonge pour marquer un point. Si vous touchez un trou vide, rien de grave : pas de pénalité ni de temps perdu, cela compte juste comme un raté dans le calcul de votre précision à la fin.",
+        "La manche dure 30 secondes, affichées en haut de l'écran. Quand le chrono arrive à zéro, vous voyez combien de taupes vous avez tapées, votre précision, combien se sont échappées, et un badge pour votre score. Si vous battez votre meilleur score, le nouveau est enregistré sur cet appareil."
+      ]
+    },
+    { "h": "Commandes", "controls": true },
+    {
+      "h": "Comment la manche accélère",
+      "p": [
+        "Au début, une taupe reste dehors environ 950 millisecondes, presque une seconde entière, et il n'y en a jamais qu'une à la fois. Plus la manche avance, plus ce moment raccourcit, régulièrement, jusqu'à ce qu'une taupe reste dehors moins de 500 millisecondes vers la fin, avec juste une petite pause avant que la suivante surgisse.",
+        "Au bout d'environ 12 secondes, les taupes ne sortent plus chacune leur tour : deux peuvent être dehors en même temps, dans des trous différents, et vous devez choisir laquelle taper en premier. Les cinq dernières secondes sont signalées par le chrono qui passe au rouge, et les trois dernières sont décomptées à voix haute : gardez le doigt prêt et les yeux sur les trous du milieu, d'où vous atteignez les coins le plus vite."
+      ]
+    },
+    {
+      "h": "Badges de tape-taupe",
+      "table": {
+        "head": ["Badge", "Taupes tapées"],
+        "rows": [
+          ["🌱 Jeune pousse", "Moins de 10"],
+          ["🐾 Guetteur de taupes", "10 à 14"],
+          ["🔨 Frappeur habile", "15 à 19"],
+          ["⚡ Mains rapides", "20 à 24"],
+          ["🏆 Maître des taupes", "25 à 29"],
+          ["👑 Champion du tape-taupe", "30 ou plus"]
+        ]
+      }
+    },
+    {
+      "h": "De la fête foraine au navigateur",
+      "p": [
+        "Le tape-taupe est né sous forme de machine de fête foraine et de salle d'arcade. Le Japon avait déjà une borne où l'on tapait des taupes au milieu des années 1970, et en 1976 Aaron Fechter, de l'entreprise Creative Engineering en Floride, a construit la version américaine. Sa machine, avec un maillet en mousse et des taupes qui sortaient d'une rangée de trous, s'est répandue dans les fêtes foraines et les salles d'arcade du monde entier.",
+        "Le jeu a même donné une expression à l'anglais courant : on dit d'un problème qu'il est « comme whack-a-mole » quand le régler à un endroit le fait ressurgir ailleurs. Ici, les taupes sont faites de pixels plutôt que de mécanique, et votre doigt sert de maillet, mais la sensation est la même que celle que les joueurs recherchent depuis 1976."
+      ]
+    },
+    {
+      "h": "Astuces pour taper plus de taupes",
+      "ol": [
+        "Posez le regard sur le trou du milieu et observez tout le terrain d'un coup. Vous repérez plus vite un mouvement sur les bords avec la vision périphérique qu'en fixant un seul trou.",
+        "Gardez le doigt ou la souris juste au-dessus du terrain, prêt à bouger, plutôt que posé sur l'écran ou le bureau.",
+        "Allez en ligne droite d'un trou à l'autre et tapez franchement. Les grands gestes désordonnés dépassent la taupe et gâchent le court instant où elle est dehors.",
+        "Quand deux taupes sont dehors, tapez celle qui est apparue en premier : c'est elle qui va replonger.",
+        "Sur téléphone, tenez l'appareil d'une main et tapez avec un doigt de l'autre. Un pouce seul doit s'étirer trop loin pour couvrir tout le terrain."
+      ]
+    },
+    {
+      "h": "Plus de jeux d'arcade",
+      "p": [
+        "Pour un autre test de réflexes, voyez à quelle vitesse vous touchez l'écran quand le signal arrive dans le [[reaction-time-test]]. Si vous préférez diriger plutôt que taper, mangez des œufs et grandissez dans le classique [[snake]]. Tous les jeux rapides façon fête foraine vous attendent dans [[cat:arcade|jeux d'arcade]]."
+      ]
+    },
+    {
+      "h": "Questions",
+      "faq": [
+        ["Que se passe-t-il si je touche un trou vide ?", "Rien de grave. Il n'y a pas de pénalité et le chrono continue normalement. Le toucher compte comme un raté, ce qui n'influe que sur le pourcentage de précision affiché sur l'écran des résultats."],
+        ["Combien de temps dure une manche ?", "30 secondes. Le chrono en haut fait le compte à rebours, passe au rouge pendant les cinq dernières secondes, et la manche s'arrête net quand il atteint zéro."],
+        ["Les taupes vont-elles vraiment plus vite ?", "Oui. Une taupe reste dehors environ 950 millisecondes au début et moins de 500 millisecondes vers la fin, et au bout d'environ 12 secondes, deux taupes peuvent sortir en même temps."],
+        ["Mon meilleur score est-il enregistré ?", "Oui. Votre meilleur score est enregistré dans ce navigateur, sur cet appareil, et il s'affiche en haut de l'écran et sur la carte de départ."],
+        ["Peut-on mettre la manche en pause ?", "Oui. Utilisez le bouton Pause en haut ; la manche se met aussi en pause toute seule si vous passez à un autre onglet ou à une autre appli : le chrono ne tourne jamais quand vous ne regardez pas."]
+      ]
+    }
+  ],
+  "nameNote": "« Tape-taupe » : nom utilisé en France pour ce jeu (jouets « jeu de tape-taupes » chez Nature & Découvertes, didacticiel « Tape-taupe » d'Adictiz) ; « jeu de la taupe » et « chasse à la taupe » vont dans aka."
+}

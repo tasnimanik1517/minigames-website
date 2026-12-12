@@ -8,6 +8,13 @@ Static site for https://minigames.website, deployed on Cloudflare Pages.
 - `worker.js` is the site Worker: it serves `dist/` as before and adds `GET /api/craft?a=&b=` (AI crafting results for Endless Craft, via Groq). It needs the `GROQ_API_KEY` secret set in the Cloudflare dashboard; without it the endpoint returns 503 and the site works exactly as before.
 - Online play with a friend: `worker.js` also serves `/api/room/<game>/<CODE>` (a WebSocket). Each room is a `GameRoom` Durable Object (SQLite-backed, so it runs on the Workers Free plan) that seats the players, relays their moves and keeps the moves of the current game, so a reload rejoins. The client is `MG.online()` in `sdk/mg.js`; Tic Tac Toe, Tic Tac Toe 4x4, Four in a Row and Rock Paper Scissors use it. Add a game's slug to `ONLINE_GAMES` in `worker.js` when you give it an online mode.
 
+## Languages
+The site is in English plus 30 languages (`src/languages.mjs`): 15 went live on 2026-12-11 and 15 go live on 2027-01-11. Translations live in `i18n/` (see `i18n/README.md`); each language has its own URLs (`/es/ludo/`), hreflang links, `<html lang>` and sitemap (`/sitemap.xml` is an index of `/sitemap-<code>.xml`). Text inside the games is translated in the browser from `i18n/<code>/ingame.json`.
+
+- `.github/workflows/daily-release.yml` runs every day at 00:05 Dhaka time. When a game or a language is due, it pushes an empty commit to `main` so Cloudflare rebuilds, then sends the new pages to IndexNow.
+- `.github/workflows/indexnow.yml` sends changed pages to IndexNow (Bing, Yandex, Seznam, Naver, Yep) after each push to `main`. Run it by hand with `all` to send every page.
+- `worker.js` answers 410 Gone for URLs that are not pages of this site (the old owner's URLs in Search Console).
+
 ## Adding a game
 1. `engines/<engine>/<engine>.js` + `.css`: the game, built on the shared SDK in `sdk/` (scores, sound, pause, ad breaks).
 2. `games/<slug>/meta.json`: title, SEO title, description, categories, controls and the page sections written for this game.

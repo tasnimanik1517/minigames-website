@@ -1,0 +1,83 @@
+{
+  "title": "Acchiappa la talpa",
+  "aka": ["acchiappa la talpa online", "gioco della talpa", "colpisci la talpa", "schiaccia la talpa", "gioco delle talpe", "whack a mole", "whac-a-mole", "talpa martello gioco"],
+  "seoTitle": "Acchiappa la talpa – Gioca gratis online, gioco della talpa",
+  "description": "Acchiappa la talpa gratis online: le talpe spuntano da nove buche per 30 secondi. Toccale prima che si nascondano e batti il tuo record.",
+  "tagline": "Trenta secondi. Nove buche. Quante talpe riesci a colpire?",
+  "time": "1 min",
+  "lede": "Il classico del luna park, direttamente nel browser. Le talpe spuntano da nove buche, ti fanno un sorrisetto e si rintanano di nuovo, e tu hai 30 secondi per colpirne il più possibile. Si comincia piano e si finisce in un turbine: negli ultimi secondi ogni talpa resta fuori per meno di mezzo secondo, e ne possono spuntare due insieme. Il tuo record viene salvato, quindi c'è sempre una talpa in più da battere.",
+  "controls": [
+    ["Tocca o clicca una talpa", "Colpiscila e fai un punto"],
+    ["Tocca o clicca una buca vuota", "Non succede niente di male, conta solo come colpo a vuoto"],
+    ["Pulsante di pausa in alto", "Metti in pausa la partita (si ferma da sola anche se cambi scheda)"],
+    ["Pulsante Gioca ancora", "Inizia una nuova partita da 30 secondi"]
+  ],
+  "sections": [
+    {
+      "h": "Come si gioca ad Acchiappa la talpa",
+      "p": [
+        "Premi Inizia a colpire e tieni d'occhio le buche. Una talpa spunta da una buca a caso e resta fuori per un attimo, all'inizio meno di un secondo. Toccala o cliccala prima che si rintani per fare un punto. Se tocchi una buca vuota non succede niente di male: nessuna penalità e nessun secondo perso, conta solo come colpo a vuoto quando alla fine si calcola la tua precisione.",
+        "La partita dura 30 secondi, indicati in cima allo schermo. Quando il tempo scade vedi quante talpe hai colpito, la tua precisione, quante ti sono sfuggite e una medaglia per il tuo punteggio. Se batti il tuo record, quello nuovo viene salvato su questo dispositivo."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Comandi"
+    },
+    {
+      "h": "Come accelera la partita",
+      "p": [
+        "All'inizio una talpa resta fuori per circa 950 millisecondi, quasi un secondo intero, e ce n'è sempre una sola alla volta. Più la partita va avanti, più quel momento si accorcia, fino a quando verso la fine una talpa resta fuori per meno di 500 millisecondi, con solo una breve pausa prima che spunti la successiva.",
+        "Dopo circa 12 secondi le talpe smettono di fare a turno: ne possono uscire due insieme, da buche diverse, e devi scegliere quale colpire per prima. Gli ultimi cinque secondi sono segnalati dal timer che diventa rosso, e gli ultimi tre ticchettano ad alta voce: tieni il dito sospeso e lo sguardo sulle buche centrali, da cui raggiungi gli angoli più in fretta."
+      ]
+    },
+    {
+      "h": "Medaglie dell'acchiappatalpe",
+      "table": {
+        "head": ["Medaglia", "Talpe colpite"],
+        "rows": [
+          ["🌱 Germoglio", "Meno di 10"],
+          ["🐾 Avvistatalpe", "Da 10 a 14"],
+          ["🔨 Martello svelto", "Da 15 a 19"],
+          ["⚡ Mani rapide", "Da 20 a 24"],
+          ["🏆 Maestro delle talpe", "Da 25 a 29"],
+          ["👑 Campione di Acchiappa la talpa", "30 o più"]
+        ]
+      }
+    },
+    {
+      "h": "Dal luna park al browser",
+      "p": [
+        "Acchiappa la talpa nasce come macchina da luna park e da sala giochi. In Giappone esisteva già un cabinato per colpire le talpe a metà degli anni '70, e nel 1976 Aaron Fechter della Creative Engineering, in Florida, costruì la versione americana. La sua macchina, con un martello morbido e talpe che spuntavano da una fila di buche, si diffuse in fiere e sale giochi di tutto il mondo.",
+        "Il gioco ha regalato all'inglese di tutti i giorni un modo di dire: un problema è «come whack-a-mole» quando, risolvendolo in un punto, salta fuori da un'altra parte. Qui le talpe sono fatte di pixel invece che di ingranaggi e il martello è il tuo dito, ma la sensazione è la stessa che i giocatori inseguono dal 1976."
+      ]
+    },
+    {
+      "h": "Consigli per colpire più talpe",
+      "ol": [
+        "Tieni lo sguardo sulla buca centrale e osserva tutto il campo insieme. Con la visione periferica noti i movimenti ai bordi più in fretta che fissando una buca sola.",
+        "Tieni il dito o il mouse appena sopra il campo, pronto a muoversi, invece di appoggiarlo sullo schermo o sulla scrivania.",
+        "Muoviti in linea retta da una buca all'altra e tocca con decisione. Gli swipe a casaccio superano la talpa e sprecano l'attimo in cui è fuori.",
+        "Quando ci sono due talpe fuori, colpisci quella spuntata per prima: è quella che sta per rintanarsi.",
+        "Da telefono, tieni il dispositivo con una mano e tocca con un dito dell'altra. Con un pollice solo devi allungarti troppo per tutto il campo."
+      ]
+    },
+    {
+      "h": "Altri giochi arcade",
+      "p": [
+        "Per un'altra prova di riflessi, scopri quanto sei veloce a toccare quando arriva il segnale nel [[reaction-time-test]]. Se preferisci guidare invece di colpire, mangia le uova e allungati nel classico [[snake]]. Trovi tutti i giochi veloci da luna park in [[cat:arcade|giochi arcade]]."
+      ]
+    },
+    {
+      "faq": [
+        ["Cosa succede se tocco una buca vuota?", "Niente di male. Non c'è penalità e il tempo scorre normalmente. Il tocco conta come colpo a vuoto, che influisce solo sulla precisione nella schermata dei risultati."],
+        ["Quanto dura una partita?", "30 secondi. Il timer in alto fa il conto alla rovescia, diventa rosso negli ultimi cinque secondi e la partita finisce così com'è quando arriva a zero."],
+        ["Le talpe diventano davvero più veloci?", "Sì. All'inizio una talpa resta fuori per circa 950 millisecondi e verso la fine per meno di 500, e dopo circa 12 secondi ne possono uscire due insieme."],
+        ["Il mio record viene salvato?", "Sì. Il tuo record viene salvato in questo browser su questo dispositivo e compare in cima allo schermo e nella schermata iniziale."],
+        ["Posso mettere in pausa?", "Sì. Usa il pulsante di pausa in alto; la partita si ferma da sola anche se passi a un'altra scheda o app, così il tempo non scorre mai mentre non guardi."]
+      ],
+      "h": "Domande"
+    }
+  ],
+  "nameNote": "«Acchiappa la talpa», il nome italiano usato da TuttoAndroid (tuttoandroid.net, recensioni di giochi «acchiappa la talpa») e nei portali italiani; «whack a mole» resta negli aka."
+}

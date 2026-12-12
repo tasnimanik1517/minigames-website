@@ -1,0 +1,85 @@
+{
+  "title": "Phá Gạch",
+  "aka": ["game phá gạch", "phá gạch online", "chơi phá gạch miễn phí", "game bắn gạch", "đập gạch", "game đập gạch", "brick breaker", "breakout", "game bóng và thanh đỡ"],
+  "seoTitle": "Phá Gạch – Chơi Game Phá Gạch Online Miễn Phí",
+  "description": "Chơi Phá Gạch miễn phí: điều khiển thanh đỡ, nảy bóng và đập vỡ mọi viên gạch. Ba mạng, bóng nhanh hơn sau mỗi màn. Bạn phá được bao nhiêu gạch?",
+  "tagline": "Điều khiển thanh đỡ. Đập vỡ mọi viên gạch. Đừng để rơi bóng.",
+  "time": "1 phút",
+  "lede": "Game arcade gốc, ngay trên trình duyệt. Một bức tường gạch rực rỡ, một quả bóng nảy và một thanh đỡ ở phía dưới. Điều khiển thanh đỡ để giữ bóng trong cuộc chơi, đập vỡ mọi viên gạch để qua màn, và nhìn quả bóng bay nhanh hơn sau mỗi bức tường bạn phá. Hàng trên cùng nhiều điểm nhất vì khó với tới nhất – và hai đầu thanh đỡ chính là vô lăng của bạn, hất bóng đi theo góc gắt để săn những góc xa.",
+  "controls": [
+    ["Di chuột hoặc kéo ngón tay", "Điều khiển thanh đỡ"],
+    ["Phím mũi tên trái / phải hoặc A / D", "Cũng để điều khiển thanh đỡ"],
+    ["Chạm, nhấp chuột hoặc nhấn Space", "Phóng bóng"],
+    ["Nút Tạm dừng ở phía trên", "Tạm dừng game (game cũng tự dừng khi bạn chuyển tab)"],
+    ["Nút Phá tiếp", "Bắt đầu ván mới"]
+  ],
+  "sections": [
+    {
+      "h": "Cách chơi Phá Gạch",
+      "p": [
+        "Nhấn Bắt đầu phá và quả bóng nằm chờ trên thanh đỡ. Chạm vào bất cứ đâu, nhấp chuột hoặc nhấn Space để phóng bóng. Bóng bay lên phía bức tường gạch, và viên gạch nào bị bóng chạm vào đều vỡ tan để ghi điểm. Điều khiển thanh đỡ bằng chuột, ngón tay hoặc phím mũi tên để đỡ bóng khi nó rơi trở xuống.",
+        "Nếu bóng lọt qua thanh đỡ, bạn mất một trong ba mạng. Phá hết gạch thì một bức tường mới hiện ra cho màn tiếp theo, với quả bóng nhanh hơn. Khi hết cả ba mạng, bạn sẽ thấy điểm số, số gạch đã phá và cấp bậc phá gạch mình đạt được."
+      ]
+    },
+    { "controls": true, "h": "Cách điều khiển" },
+    {
+      "h": "Điểm, màn chơi và tốc độ",
+      "p": [
+        "Mỗi hàng gạch có số điểm khác nhau: hàng trên cùng 50 điểm, rồi 40, 30, 20, và hàng dưới cùng 10 điểm. Một bức tường đầy đủ 40 viên gạch đáng giá 1.200 điểm, nên phá trọn một màn là được điểm lớn – nhưng các hàng trên chỉ rơi khi những hàng bên dưới đã hết, và bóng phải bay xa nhất mới chạm tới chúng.",
+        "Bóng bắt đầu ở khoảng 265 pixel mỗi giây và nhanh thêm 30 pixel mỗi giây sau mỗi màn bạn qua, tới khoảng 480 pixel mỗi giây. Thanh đỡ không bao giờ ngắn lại, nên thử thách hoàn toàn nằm ở tốc độ: tới màn năm, bóng băng qua màn hình chưa tới hai giây."
+      ]
+    },
+    {
+      "h": "Cấp bậc phá gạch",
+      "table": {
+        "head": ["Cấp bậc", "Điểm"],
+        "rows": [
+          ["🥚 Cú Nảy Đầu Tiên", "Dưới 100"],
+          ["🧱 Phá Gạch", "100 đến 299"],
+          ["🔥 Chuyên Gia Đập Phá", "300 đến 599"],
+          ["🏆 Ngôi Sao Phá Gạch", "600 đến 999"],
+          ["💎 Cao Thủ Phá Gạch", "1.000 đến 1.499"],
+          ["👑 Vua Phá Gạch", "1.500 trở lên"]
+        ]
+      }
+    },
+    {
+      "h": "Từ máy arcade Atari đến trình duyệt",
+      "p": [
+        "Breakout được Atari phát hành năm 1976, như phần nối tiếp của Pong. Nolan Bushnell và Steve Bristow nghĩ ra ý tưởng – một bức tường gạch thay cho người chơi thứ hai – và bản mẫu nổi tiếng là do chàng trai trẻ Steve Wozniak làm, cùng với Steve Jobs, trong bốn ngày làm việc gần như không nghỉ.",
+        "Game trở thành một trong những máy arcade tiêu biểu nhất cuối thập niên 1970, và ý tưởng của nó chưa bao giờ mất đi: mọi game phá gạch sau này, từ những game cài sẵn trên máy tính gia đình đời đầu đến các game thanh đỡ trên điện thoại ngày nay, đều là một phiên bản của chính bức tường đó. Phiên bản ở đây là cùng ý tưởng ấy, miễn phí trên trình duyệt, với thanh đỡ phát sáng và quả bóng để lại vệt tia lửa."
+      ]
+    },
+    {
+      "h": "Mẹo để phá được nhiều gạch hơn",
+      "ol": [
+        "Đỡ bóng bằng đầu thanh đỡ, đừng đỡ bằng giữa. Một cú nảy chéo sẽ chạm tới các hàng trên và những góc xa mà cú nảy thẳng không bao giờ tới được.",
+        "Giữ thanh đỡ luôn di chuyển, đừng để nó đứng yên. Những bước nhỏ, sớm đưa bạn tới dưới bóng nhanh hơn một cú chỉnh lớn vào phút chót.",
+        "Cố ý phá các hàng dưới trước: khi đã mở được một khe, bóng sẽ lọt qua đó và đập vỡ các hàng trên nhiều điểm từ phía trên xuống.",
+        "Trên điện thoại, kéo bằng ngón tay của một tay và nhìn bóng, đừng nhìn thanh đỡ. Thanh đỡ đi theo ngón tay bạn, nên mắt bạn nên dõi theo bóng.",
+        "Để bóng tự làm việc ở các hàng trên. Một quả bóng nảy qua lại giữa trần và hàng trên cùng sẽ tự phá gạch – chỉ cần sẵn sàng khi nó rơi xuống."
+      ]
+    },
+    {
+      "h": "Thêm game arcade",
+      "p": [
+        "Muốn thêm một game kinh điển chơi hoài không chán, hãy chạm để vỗ cánh bay qua các ống trong [[flying-bird]]. Nếu thích xây hơn là phá, hãy chồng một tòa tháp cầu vồng trong [[stack]]. Mọi game nhanh, chơi thêm ván nữa đều có trong [[cat:arcade|game arcade]]."
+      ]
+    },
+    {
+      "h": "Câu hỏi thường gặp",
+      "faq": [
+        ["Làm sao di chuyển thanh đỡ?", "Di chuột, kéo ngón tay ngang qua game, hoặc dùng phím mũi tên trái và phải (hoặc A và D). Trên điện thoại, kéo ngón tay dọc theo phía dưới màn hình."],
+        ["Làm sao phóng bóng?", "Chạm vào bất cứ đâu trong game, nhấp chuột hoặc nhấn Space khi bóng đang nằm trên thanh đỡ. Bóng bay đi theo một góc ngẫu nhiên, nên hãy sẵn sàng đỡ."],
+        ["Làm sao điều khiển hướng bóng?", "Bóng nảy khỏi thanh đỡ theo góc tùy vào chỗ nó chạm: chạm giữa thì bóng bay thẳng lên, chạm gần đầu thanh thì bóng bay đi theo góc gắt. Dùng hai đầu thanh để với tới những góc xa của bức tường."],
+        ["Mỗi viên gạch được bao nhiêu điểm?", "Hàng trên cùng 50 điểm, rồi 40, 30, 20, và hàng dưới cùng 10 điểm. Gạch càng cao càng nhiều điểm vì càng khó với tới."],
+        ["Phá hết gạch thì sao?", "Bạn lên màn tiếp theo: một bức tường mới hiện ra và bóng bay nhanh hơn một chút. Tốc độ tiếp tục tăng sau mỗi màn."],
+        ["Tôi có bao nhiêu mạng?", "Ba mạng. Mỗi lần bóng lọt qua thanh đỡ, bạn mất một mạng. Mất hết ba mạng là kết thúc ván."],
+        ["Điểm cao nhất có được lưu không?", "Có. Điểm cao nhất được lưu trong trình duyệt này trên thiết bị này, và hiện ở đầu màn hình cũng như trên thẻ bắt đầu."],
+        ["Có tạm dừng được không?", "Được. Dùng nút Tạm dừng ở phía trên, và game cũng tự dừng khi bạn chuyển sang tab hoặc ứng dụng khác, nên bóng không bao giờ rơi lúc bạn không nhìn."],
+        ["Đây có phải Breakout chính thức không?", "Không. Phá Gạch là game riêng của chúng tôi, làm cho trang này và lấy cảm hứng từ một thể loại kinh điển. Game không liên kết với và không được Atari bảo trợ. Breakout là nhãn hiệu của chủ sở hữu tương ứng."]
+      ]
+    }
+  ],
+  "nameNote": "Phá Gạch: tên tiếng Việt quen thuộc của thể loại bóng và thanh đỡ (\"game phá gạch\"); \"đập gạch\", \"bắn gạch\" và các tên tiếng Anh để trong aka."
+}

@@ -1,0 +1,87 @@
+{
+  "title": "Lật Hình",
+  "aka": ["game lật hình", "lật hình giống nhau", "lật thẻ trí nhớ", "game trí nhớ", "lật bài ghép đôi", "tìm cặp hình giống nhau", "memory game", "lật hình online"],
+  "seoTitle": "Lật Hình – Game Lật Thẻ Trí Nhớ Online Miễn Phí",
+  "description": "Chơi Lật Hình miễn phí: lật hai thẻ, tìm các cặp giống nhau và giành ba sao. Bốn cỡ bàn, bốn bộ hình, chơi một mình hoặc hai người.",
+  "tagline": "Lật, nhớ, ghép đôi. Bạn có giành được ba sao?",
+  "time": "1–4 phút",
+  "lede": "Trò tìm cặp kinh điển với giao diện thân thiện. Mỗi lần lật hai thẻ và giữ lại mọi cặp bạn tìm được. Chơi một mình đua với đồng hồ và số lượt, hoặc thay phiên với bạn bè trên cùng một màn hình, với hình con vật, bánh kẹo, sinh vật biển hay vũ trụ trên thẻ.",
+  "controls": [
+    ["Nhấp hoặc chạm vào một thẻ", "Lật thẻ lên"],
+    ["Phím mũi tên", "Di chuyển giữa các thẻ"],
+    ["Enter hoặc Space", "Lật thẻ đang chọn"]
+  ],
+  "sections": [
+    {
+      "h": "Cách chơi Lật Hình",
+      "p": [
+        "Tất cả thẻ đều úp xuống lúc đầu, và mỗi hình xuất hiện trên đúng hai thẻ. Lật hai thẻ bất kỳ. Nếu hai hình giống nhau, cặp đó được giữ ngửa. Nếu không, cả hai thẻ úp lại, và nhiệm vụ của bạn là nhớ hình nào nằm ở đâu.",
+        "Khi chơi một mình, mỗi cặp thẻ bạn lật tính là một lượt, và đồng hồ bắt đầu chạy từ thẻ đầu tiên. Hãy tìm hết các cặp với ít lượt nhất có thể."
+      ]
+    },
+    { "h": "Cách điều khiển", "controls": true },
+    {
+      "h": "Cỡ bàn và số sao",
+      "p": [
+        "Chọn số thẻ muốn chơi trong phần tùy chọn dưới bàn chơi. Số sao phụ thuộc vào số lượt bạn cần, so với số cặp thẻ."
+      ],
+      "table": {
+        "head": ["Cỡ", "Số thẻ", "Số cặp", "3 sao", "2 sao"],
+        "rows": [
+          ["Dễ", "12", "6", "Tối đa 9 lượt", "Tối đa 14"],
+          ["Thường", "16", "8", "Tối đa 12", "Tối đa 18"],
+          ["Khó", "20", "10", "Tối đa 15", "Tối đa 22"],
+          ["Chuyên gia", "30", "15", "Tối đa 23", "Tối đa 33"]
+        ]
+      }
+    },
+    {
+      "h": "Hai người chơi trên một màn hình",
+      "p": [
+        "Chuyển sang 2 người chơi và chuyền thiết bị qua lại. Ô tên ở phía trên sáng lên theo lượt của người đang chơi. Tìm được một cặp là ghi một điểm và được lật tiếp; lật trượt thì lượt chuyển sang người kia. Khi cặp cuối cùng được tìm ra, ai có nhiều cặp hơn sẽ thắng, bằng nhau thì hòa.",
+        "Chơi hai người không chỉ dựa vào trí nhớ của riêng bạn: mỗi thẻ đối thủ lật lên đều là thông tin miễn phí cho bạn, nên hãy theo dõi lượt của họ kỹ như lượt của mình."
+      ]
+    },
+    {
+      "h": "Bộ hình",
+      "dl": [
+        ["Con vật", "Gấu trúc, cáo, cú, ếch, kỳ lân và nhiều con khác, bộ dễ nhất cho các bé vì hình nào cũng có tên quen thuộc."],
+        ["Bánh kẹo", "Bánh vòng, bánh cupcake, kẹo mút và bánh ngọt. Nhiều hình có màu giống nhau, nên bộ này khó hơn một chút."],
+        ["Đại dương", "Cá, bạch tuộc, cua, rùa và cá voi trên những tấm thẻ xanh dịu."],
+        ["Vũ trụ", "Tên lửa, hành tinh, sao chổi và phi hành gia trên thẻ màu tối, có vài hình được cố ý làm trông na ná nhau."]
+      ]
+    },
+    {
+      "h": "Cách nhớ được nhiều thẻ hơn",
+      "ol": [
+        "Đọc thầm tên hình khi một thẻ lật lên: 'con cáo, góc trên bên trái'. Lời nói dễ nhớ hơn chỉ hình ảnh.",
+        "Lật thẻ theo một thứ tự cố định, ví dụ từng hàng một, để bạn luôn biết thẻ nào đã xem rồi.",
+        "Khi thẻ đầu tiên là hình bạn đã thấy trước đó, hãy lật thẻ cặp với nó. Khi là hình mới, hãy lật một thẻ chưa xem: có thể bạn gặp may, còn không thì bạn cũng biết thêm một thẻ.",
+        "Gom những thẻ đã biết thành từng nhóm nhỏ, như 'cặp ở góc' hay 'hai con mèo ở hàng giữa'.",
+        "Đừng phí lượt vào những thẻ bạn đã biết chắc là không khớp."
+      ]
+    },
+    {
+      "h": "Vì sao khó hơn bạn nghĩ",
+      "p": [
+        "Trí nhớ làm việc, phần giúp bạn theo dõi những gì đang diễn ra ngay lúc này, chỉ giữ được một ít thứ cùng lúc. Các nhà nghiên cứu đã tranh luận về con số này từ lâu: bài báo nổi tiếng năm 1956 của George Miller cho rằng khoảng bảy, còn các nghiên cứu sau này cho thấy với hầu hết mọi người con số gần với bốn nhóm thông tin hơn. Một bàn 30 thẻ vượt xa con số đó, nên mẹo đọc tên và gom nhóm ở trên mới tạo khác biệt lớn đến vậy.",
+        "Bản thân trò chơi đã có từ lâu và mang nhiều tên gọi. Nó thường được gọi là Concentration, cũng là tên một chương trình đố vui truyền hình của Mỹ xây dựng quanh trò này, còn ở Anh nó được biết đến với tên Pairs hoặc Pelmanism."
+      ]
+    },
+    {
+      "h": "Thêm game để thử",
+      "p": [
+        "Rèn một kỹ năng khác với [[reaction-time-test]], hoặc đấu với bạn bè ở [[tic-tac-toe]]. Muốn một game khám phá thư thả, hãy thử [[endless-craft]]. Còn nhiều game cho hai người trong [[cat:two-player|game 2 người]]."
+      ]
+    },
+    {
+      "h": "Câu hỏi thường gặp",
+      "faq": [
+        ["Thành tích tốt nhất có được lưu không?", "Có. Kết quả tốt nhất cho từng cỡ bàn, ưu tiên ít lượt nhất rồi đến thời gian nhanh nhất, được lưu trên thiết bị này."],
+        ["Game có hợp với trẻ em không?", "Có. Chế độ Dễ với bộ Con vật là khởi đầu nhẹ nhàng, và không có đồng hồ nào kết thúc game, nên không ai bị hết giờ."],
+        ["Mỗi ván bàn chơi có thay đổi không?", "Có. Các hình được chọn ngẫu nhiên từ bộ hình và xáo trộn lại mỗi lần."]
+      ]
+    }
+  ],
+  "nameNote": "Lật Hình: cách gọi phổ biến của trò tìm cặp thẻ trong tiếng Việt (\"game lật hình\", \"lật hình giống nhau\" trên các trang game và app tiếng Việt); \"game trí nhớ\" và \"lật thẻ\" để trong aka."
+}

@@ -1,0 +1,81 @@
+{
+  "title": "Stapelturm",
+  "aka": ["stapelspiel", "stack spiel", "stack online", "blöcke stapeln", "turm stapeln spiel", "turm bauen spiel", "stack tower", "tower stack", "klötze stapeln online"],
+  "seoTitle": "Stapelturm – Blöcke-Stapelspiel kostenlos online spielen",
+  "description": "Stapelturm online gratis: Tipp, um den schwingenden Block auf den Turm fallen zu lassen, und bau so hoch du kannst. Perfekte Würfe halten ihn breit.",
+  "tagline": "Tippen zum Fallenlassen. Hoch stapeln. Nicht daneben.",
+  "time": "1 min",
+  "lede": "Der Ein-Tipp-Turmbau, jetzt im Browser. Ein Block schwingt über deinem Turm hin und her, und ein Tipp lässt ihn fallen. Landet er genau, wächst der Turm in die Höhe; landet er versetzt, wird der Überstand abgeschnitten und du baust auf einem schmaleren Turm weiter. Jeder Block wechselt die Farbe, während der Turm wächst, das Schwingen wird schneller, und ein glatter Fehlwurf beendet die Runde. In fünf Sekunden gelernt, und nach dem ersten perfekten Wurf bist du angefixt.",
+  "controls": [
+    ["Tippen, klicken oder Space drücken", "Den schwingenden Block auf den Turm fallen lassen"],
+    ["Pfeiltaste runter oder Enter", "Den Block ebenfalls fallen lassen"],
+    ["Pause-Taste oben", "Das Spiel pausieren (pausiert auch von selbst, wenn du den Tab wechselst)"],
+    ["Taste Nochmal stapeln", "Einen neuen Turm starten"]
+  ],
+  "sections": [
+    {
+      "h": "So spielst du Stapelturm",
+      "p": [
+        "Drück auf „Losstapeln“ und ein Block beginnt über dem Turm nach links und rechts zu schwingen. Tipp irgendwohin, klick oder drück Space, um ihn fallen zu lassen. Landet irgendein Teil des Blocks auf dem Turm, bleibt er liegen: Der Teil, der über den Rand hinausragt, wird abgeschnitten und fällt herunter, und der Turm behält nur den Teil, der gelandet ist.",
+        "Jeder gestapelte Block ist ein Punkt und wird in großen Zahlen oben am Bildschirm angezeigt. Verfehlst du den Turm komplett, ist die Runde vorbei: Du siehst, wie viele Blöcke du gestapelt hast, welchen Baumeister-Rang dir das einbringt und ob du deinen besten Turm geschlagen hast, der auf diesem Gerät gespeichert wird."
+      ]
+    },
+    { "controls": true, "h": "Steuerung" },
+    {
+      "h": "Perfekte Würfe und der schrumpfende Turm",
+      "p": [
+        "Lässt du einen Block fast genau auf den darunter fallen, auf wenige Pixel genau, rastet er als perfekter Wurf ein. Ein perfekter Wurf hält den Turm auf voller Breite, und mehrere perfekte Würfe hintereinander ergeben eine Combo, angezeigt mit einem goldenen PERFEKT-Abzeichen. Je mehr perfekte Würfe du aneinanderreihst, desto höher kann dein Turm wachsen.",
+        "Jeder Wurf, der nicht perfekt ist, stutzt den Turm: Der Überstand wird abgeschnitten, und jeder Block darüber ist schmaler. Ein Turm, der 240 Pixel breit startet, kann am Ende ein schmaler Streifen sein. Beim eigentlichen Spiel geht es also nicht ums schnelle Fallenlassen, sondern ums gerade Fallenlassen. Der Block schwingt anfangs mit etwa 150 Pixeln pro Sekunde und wird mit jedem gestapelten Block etwas schneller, bis etwa 380 Pixel pro Sekunde."
+      ]
+    },
+    {
+      "h": "Stapel-Ränge",
+      "table": {
+        "head": ["Rang", "Gestapelte Blöcke"],
+        "rows": [
+          ["🧱 Erster Stein", "Unter 5"],
+          ["🏗️ Baulehrling", "5 bis 9"],
+          ["🏢 Turmbauer", "10 bis 19"],
+          ["🌆 Skyline-Macher", "20 bis 29"],
+          ["🏙️ Stapelmeister", "30 bis 39"],
+          ["👑 Stapel-Champion", "40 oder mehr"]
+        ]
+      }
+    },
+    {
+      "h": "Das kleine Spiel, das die Charts erstürmte",
+      "p": [
+        "Blöcke stapeln ist eine alte Arcade-Idee: An Gewinnautomaten wie Stacker müssen die Spieler eine wandernde Lichterreihe so stoppen, dass sie genau auf der Reihe darunter landet. Die Ein-Tipp-Version, die die meisten kennen, stammt aus dem Handyspiel Stack, das Ketchapp 2016 veröffentlichte. Es verlangte genau eine Sache, im richtigen Moment tippen, und wurde zu einem der meistheruntergeladenen Spiele des Jahres, kopiert in Dutzenden Versionen.",
+        "Die Idee funktioniert, weil die Rückmeldung sofort kommt: Du siehst, wie der Überstand weggeschnitten wird, sobald du einen Wurf vermasselst, und du siehst, wie ein perfekter Wurf mit einem goldenen Blitz einrastet. Die Version hier ist dieselbe Idee, kostenlos im Browser, mit einem Regenbogenturm, der beim Spielen in den Himmel wächst."
+      ]
+    },
+    {
+      "h": "Tipps für höhere Türme",
+      "ol": [
+        "Schau auf den Block, nicht auf den Turm. Lass ihn fallen, wenn der schwingende Block mit dem darunter auf einer Linie ist, nicht wenn er den Rand erreicht.",
+        "Lass lieber einen Tick zu früh fallen als zu spät: Der Block ist in der Mitte seines Schwungs am schnellsten, und ein später Tipp schießt weiter übers Ziel hinaus als ein früher.",
+        "Mach nach einem gestutzten Wurf langsamer. Ein schmaler Turm verzeiht nichts, also warte, bis der Block zurück zur Mitte kommt, bevor du ihn fallen lässt.",
+        "Jag perfekten Würfen hinterher, nicht dem Tempo. Ein perfekter Wurf hält deinen Turm breit, und ein breiter Turm ist weit mehr wert als zwei hastige Blöcke.",
+        "Halte das Handy mit beiden Händen und tipp mit einem Daumen. Der Tipp ist das ganze Spiel, also lass deinen Daumen über dem Bildschirm schweben."
+      ]
+    },
+    {
+      "h": "Mehr Arcade-Spiele",
+      "p": [
+        "Für einen weiteren Ein-Tipp-Klassiker flatterst du in [[flying-bird]] mit einem kleinen Vogel durch die Röhren. Wenn du lieber ein Spielfeld abräumst statt einen Turm zu bauen, schieb in [[2048]] Kacheln und jag der 2048 hinterher. Alle schnellen Spiele für zwischendurch findest du unter [[cat:arcade|Arcade-Spiele]]."
+      ]
+    },
+    {
+      "h": "Fragen",
+      "faq": [
+        ["Wie lasse ich einen Block fallen?", "Tipp irgendwo aufs Spiel, klick oder drück Space, Pfeiltaste runter oder Enter. Jeder Tipp lässt den schwingenden Block einmal fallen."],
+        ["Was passiert, wenn der Block über den Rand ragt?", "Der überstehende Teil wird abgeschnitten und fällt herunter. Der Turm behält nur den Teil, der gelandet ist, und wird so mit jedem versetzten Wurf schmaler."],
+        ["Was ist ein perfekter Wurf?", "Ein Wurf, der fast genau auf dem Block darunter landet, auf wenige Pixel genau. Er rastet ein, hält den Turm auf voller Breite und baut deine Perfekt-Combo aus."],
+        ["Schwingt der Block im Lauf des Spiels schneller?", "Ja. Er startet mit etwa 150 Pixeln pro Sekunde und wird mit jedem gestapelten Block etwas schneller, bis etwa 380 Pixel pro Sekunde."],
+        ["Wird mein bester Turm gespeichert?", "Ja. Dein bester Turm wird in diesem Browser auf diesem Gerät gespeichert und oben auf dem Bildschirm sowie auf der Startkarte angezeigt."],
+        ["Kann ich das Spiel pausieren?", "Ja. Nutze die Pause-Taste oben. Das Spiel pausiert auch von selbst, wenn du zu einem anderen Tab oder einer anderen App wechselst, der Block fällt also nie, während du nicht hinschaust."]
+      ]
+    }
+  ],
+  "nameNote": "„Stapelturm“: beschreibender deutscher Name; deutsche Portale nennen das Genre „Stapelspiele“/„Blöcke stapeln“ (frvr DE „stacking“, macwelt.de „geschickt stapeln in Stack“); „Stack“ in aka."
+}

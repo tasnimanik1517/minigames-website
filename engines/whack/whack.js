@@ -122,13 +122,14 @@
     var acc = tries ? Math.round(hits / tries * 100) : 100;
     var again = h('button', { class: 'mg-btn', type: 'button', text: 'Play again' });
     again.addEventListener('click', function () { MG.adBreak('next', 'whack-again', start); });
+    var bestNote = prev && !isBest ? ' Your best is ' + prev + '.' : '';
     overlay.innerHTML = '';
     overlay.append(h('div', { class: 'mg-card wk-card', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Your result' },
       h('div', { class: 'wk-badge', 'aria-hidden': 'true', text: r[1] }),
       h('div', null, h('small', { class: 'mg-label', text: 'Your whacking badge' }), h('h2', { class: 'mg-title', text: r[2] })),
       h('div', { class: 'wk-score' }, h('span', { class: 'mg-big', text: score }), h('span', { text: 'moles in 30 seconds' })),
       isBest && prev ? h('span', { class: 'mg-badge', text: 'New best!' }) : null,
-      h('p', { class: 'mg-sub', text: 'Accuracy ' + acc + '% · ' + escaped + (escaped === 1 ? ' mole' : ' moles') + ' got away.' + (prev && !isBest ? ' Your best is ' + prev + '.' : '') }),
+      h('p', { class: 'mg-sub', text: (escaped === 1 ? 'Accuracy ' + acc + '% · 1 mole got away.' + bestNote : 'Accuracy ' + acc + '% · ' + escaped + ' moles got away.' + bestNote) }),
       h('div', { class: 'mg-row' }, again)));
     overlay.hidden = false;
     MG.focusSafe(again, 700);

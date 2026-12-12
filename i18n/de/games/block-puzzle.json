@@ -1,0 +1,99 @@
+{
+  "title": "Blockpuzzle",
+  "aka": ["block puzzle", "blockpuzzle online", "block puzzle kostenlos", "blöcke legen spiel", "reihen füllen puzzle", "wood block puzzle", "jelly blöcke", "klötzchen puzzle", "blockspiel ohne zeitlimit"],
+  "seoTitle": "Blockpuzzle – Gratis online spielen, ohne Zeitlimit",
+  "description": "Spiel Blockpuzzle gratis online: Zieh Gelee-Blöcke aufs Spielfeld, füll Reihen und Spalten und bau große Kombos. Ohne Zeitlimit, mit Speicherstand.",
+  "tagline": "Reihe füllen, zerplatzen lassen, Kombo verketten.",
+  "time": "5–15 min",
+  "lede": "Ein ruhiges Puzzle mit einem befriedigenden Plopp. Du bekommst immer drei Gelee-Teile; leg sie überall ab, wo sie passen, und jede volle Reihe oder Spalte zerplatzt und schafft Platz. Es gibt keine Uhr und keine Schwerkraft, du kannst also über jeden Zug in Ruhe nachdenken.",
+  "controls": [
+    ["Ein Teil ziehen", "Es aus der Ablage nehmen und aufs Spielfeld legen"],
+    ["Auf ein Teil tippen, dann aufs Spielfeld", "Es ohne Ziehen ablegen"],
+    ["1, 2, 3", "Ein Teil mit der Tastatur wählen"],
+    ["Pfeiltasten, dann Enter", "Den Umriss verschieben und das Teil ablegen"],
+    ["Esc", "Das gewählte Teil zurücklegen"]
+  ],
+  "sections": [
+    {
+      "h": "So spielst du Blockpuzzle",
+      "p": [
+        "Drei Teile warten in der Ablage unter dem Spielfeld. Zieh jedes davon an eine Stelle, an der alle seine Blöcke Platz haben. Teile lassen sich nicht drehen, ein Eckteil, das nach links offen ist, bleibt also immer nach links offen.",
+        "Ist eine Reihe oder eine Spalte komplett gefüllt, wird sie abgeräumt und die Felder sind wieder frei. Sobald alle drei Teile liegen, bekommst du drei neue. Das Spiel endet, wenn keines deiner Teile mehr irgendwo aufs Spielfeld passt."
+      ]
+    },
+    { "h": "Steuerung", "controls": true },
+    {
+      "h": "Punkte",
+      "p": [
+        "Jeder Block, den du ablegst, bringt einen Punkt. Die richtigen Punkte gibt es fürs Abräumen von Reihen, und mehrere auf einmal abzuräumen bringt viel mehr, als sie einzeln abzuräumen."
+      ],
+      "table": {
+        "head": ["Was du machst", "8×8-Spielfeld", "10×10-Spielfeld"],
+        "rows": [
+          ["Ein Teil ablegen", "1 pro Block", "1 pro Block"],
+          ["1 Reihe abräumen", "80", "100"],
+          ["2 Reihen auf einmal abräumen", "240", "300"],
+          ["3 Reihen auf einmal abräumen", "480", "600"],
+          ["4 Reihen auf einmal abräumen", "800", "1.000"],
+          ["Das ganze Spielfeld leeren", "+240 Bonus", "+300 Bonus"]
+        ]
+      }
+    },
+    {
+      "h": "Kombos",
+      "p": [
+        "Räumst du in mehreren Zügen hintereinander Reihen ab, baust du eine Kombo auf. Der Zähler neben deiner Punktzahl zeigt sie an, und jede Stufe legt noch einmal die Hälfte auf deine Reihenpunkte drauf: Das zweite Abräumen in Folge bringt das 1,5-Fache, das dritte das Doppelte, das vierte das 2,5-Fache und so weiter.",
+        "Du musst nicht bei jedem einzelnen Ablegen abräumen. Die Kombo übersteht zwei Ablagen ohne Abräumen und endet bei der dritten. So bleibt Spielraum, das nächste große Abräumen vorzubereiten, ohne deine Serie zu verlieren."
+      ]
+    },
+    {
+      "h": "Tipps für lange Spiele",
+      "ol": [
+        "Halte irgendwo einen 3×3-Platz frei. Das große Quadrat ist das Teil, an dem die meisten Spiele scheitern.",
+        "Lass auch Platz für die langen Teile: Eine freie Reihe oder Spalte mit fünf Feldern hält den 1×5-Balken sicher.",
+        "Vermeide einzelne leere Felder, die von Blöcken umgeben sind. Die kann nur das Ein-Block-Teil füllen.",
+        "Leg das sperrigste Teil zuerst ab, solange das Spielfeld noch die meisten Möglichkeiten bietet.",
+        "Bau Reihen an den Rändern und Ecken und halte die Mitte frei, damit jede Form noch einen Platz findet.",
+        "Ein graues Teil in der Ablage hat gerade keinen Platz auf dem Spielfeld. Räum eine Reihe ab, bevor du nur noch graue Teile übrig hast.",
+        "Bereite zwei Reihen vor, die mit demselben Teil fertig werden, und räum sie dann zusammen ab, für den doppelten Bonus."
+      ]
+    },
+    {
+      "h": "Zwei Spielfeldgrößen",
+      "dl": [
+        ["8×8 Klassisch", "Das Standardfeld. Eng genug, dass jedes Ablegen zählt, mit 80 Punkten für eine einzelne Reihe."],
+        ["10×10 Groß", "Mehr Platz zum Planen und um sich von schlechten Teilen zu erholen. Die Reihen sind länger, also ist jedes Abräumen mehr wert."]
+      ]
+    },
+    {
+      "h": "Faire Teile und gespeicherte Spiele",
+      "p": [
+        "Wenn drei neue Teile ausgegeben werden, prüft das Spiel, dass mindestens eines davon passt, du verlierst also nie durch Teile, die du gar nicht legen konntest. Die 37 Formen, vom einzelnen Block bis zum 3×3-Quadrat, kommen unterschiedlich oft vor; kleine und mittlere Teile sind am häufigsten.",
+        "Dein Spielfeld, deine Teile und deine Punktzahl werden nach jedem Zug auf diesem Gerät gespeichert, getrennt für jede Spielfeldgröße, zusammen mit deinem Rekord."
+      ]
+    },
+    {
+      "h": "Ein Puzzle aus Polyominos",
+      "p": [
+        "Jedes Teil in diesem Spiel ist ein Polyomino: eine Form aus Quadraten, die Kante an Kante verbunden sind. Der Mathematiker Solomon Golomb gab ihnen 1953 diesen Namen und schrieb später ein ganzes Buch über sie. Dominos haben zwei Quadrate, Triominos drei, Tetrominos vier und Pentominos fünf.",
+        "Rätsel, bei denen man ein Raster mit Polyominos füllt, gibt es gedruckt schon lange. Sie einzeln abzulegen und volle Reihen abzuräumen ist eine neuere Idee, die auf Handys beliebt wurde, weil man ein Spiel nach jedem Zug unterbrechen und später weiterspielen kann."
+      ]
+    },
+    {
+      "h": "Weitere Spiele zum Ausprobieren",
+      "p": [
+        "Wenn du gern Dinge zusammenpasst, probier als Nächstes [[2048]] oder sortier bunte Röhrchen in [[ball-sort]]. Willst du etwas Verspielteres, kombinier in [[endless-craft]] neue Dinge miteinander. Mehr findest du unter [[cat:puzzle|Denkspiele]]."
+      ]
+    },
+    {
+      "h": "Fragen",
+      "faq": [
+        ["Kann ich die Teile drehen?", "Nein. Wie bei den meisten Spielen dieser Art behalten die Teile immer die Form, die du in der Ablage siehst. Damit zu planen gehört zum Puzzle."],
+        ["Gibt es ein Zeitlimit?", "Nein. Lass dir bei jedem Zug so viel Zeit, wie du willst."],
+        ["Warum ist eines meiner Teile grau?", "Es passt im Moment nirgendwo aufs Spielfeld. Es wird wieder nutzbar, wenn eine Reihe abgeräumt wird und Platz frei wird."],
+        ["Wie spiele ich am Handy?", "Zieh das Teil mit dem Finger. Es schwebt ein Stück über deiner Fingerspitze, damit du siehst, wo es landet, und die Felder leuchten auf, bevor du loslässt."]
+      ]
+    }
+  ],
+  "nameNote": "„Blockpuzzle“: so heißt das Spielprinzip auch im Deutschen (Poki DE, CrazyGames DE „Wood Block Puzzle“, App-Store-Titel „Blockpuzzle“); als deutsches Kompositum geschrieben, englische Schreibweisen in aka."
+}

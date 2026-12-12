@@ -1,0 +1,91 @@
+{
+  "title": "Círculo perfecto",
+  "aka": ["dibuja un círculo perfecto", "dibujar un círculo perfecto", "juego del círculo perfecto", "perfect circle", "test del círculo perfecto", "qué tan redondo es tu círculo", "reto del círculo a mano alzada", "círculo a mano alzada"],
+  "seoTitle": "Círculo perfecto – ¿Puedes dibujar un círculo perfecto?",
+  "description": "Dibuja un círculo alrededor del planeta de un trazo y mira lo redondo que es, al 0.1 %. Gana insignias de Patata a la O de Giotto y ve volar una luna.",
+  "tagline": "Dibuja una órbita. ¿Hasta dónde llega tu redondez?",
+  "time": "1 min",
+  "lede": "¿Eres capaz de dibujar un círculo perfecto a mano alzada? Es una de las pruebas más antiguas de pulso firme, y aquí lo dibujas como una órbita: un solo bucle suave alrededor de un pequeño planeta azul, de un tirón. El juego mide lo redondo que es con una precisión de una décima de punto porcentual, te muestra el círculo perfecto al que apuntabas y lanza una lunita a volar por tu órbita.",
+  "controls": [
+    ["Pulsa y arrastra alrededor del planeta", "Dibujar tu círculo con el mouse o con un dedo"],
+    ["Da la vuelta completa", "El juego puntúa el círculo cuando vuelves al punto de partida"],
+    ["Levanta el dedo o suelta el botón del mouse", "Terminar antes (se restan unos puntos)"],
+    ["Dibujar otra vez", "Empezar un intento nuevo cuando quieras"]
+  ],
+  "sections": [
+    {
+      "h": "Cómo jugar a Círculo perfecto",
+      "p": [
+        "Pulsa en cualquier punto del cielo y dibuja un bucle alrededor del planeta sin levantar el dedo ni soltar el botón del mouse. Tu línea brilla en verde donde sigue un círculo suave y se vuelve amarilla, naranja y finalmente roja donde se desvía. El número grande de arriba muestra lo redondo que va tu círculo hasta ese momento.",
+        "En cuanto completas la vuelta, el juego puntúa tu círculo, dibuja el círculo perfecto con una línea discontinua y lanza una luna a volar por tu órbita. Solo hay tres reglas: rodear el planeta, no atravesarlo; hacer el círculo más del doble de ancho que el planeta; y dar al menos casi toda la vuelta. Si te quedas un poco corto, cada grado que falta cuesta 0.15 puntos."
+      ]
+    },
+    {
+      "h": "Controles",
+      "controls": true
+    },
+    {
+      "h": "Cómo se calcula la puntuación",
+      "p": [
+        "El juego mide la distancia desde el centro del planeta hasta puntos repartidos de forma regular a lo largo de tu línea. La media de esas distancias es el radio de tu círculo, y la puntuación depende de cuánto se aleja la línea de ese radio. El reparto regular hace que los tramos lentos y cuidadosos no cuenten más que los rápidos.",
+        "Un círculo que coincide exactamente con su radio saca un 100 %. Cada 1 % de desviación media resta 4.5 puntos, así que un círculo cuyo radio varía de media un 2 % saca alrededor de un 91 %. Quedarte corto cuesta 0.15 puntos por cada grado que dejes sin dibujar."
+      ]
+    },
+    {
+      "h": "Insignias de órbita",
+      "table": {
+        "head": ["Insignia", "Puntuación"],
+        "rows": [
+          ["🥔 Patata", "Menos del 50 %"],
+          ["🥚 Huevo", "Del 50 % al 69.9 %"],
+          ["🍪 Galleta", "Del 70 % al 79.9 %"],
+          ["🍊 Naranja", "Del 80 % al 87.9 %"],
+          ["🌕 Luna llena", "Del 88 % al 93.9 %"],
+          ["🔮 Bola de cristal", "Del 94 % al 96.9 %"],
+          ["⭕ La O de Giotto", "97 % o más"]
+        ]
+      }
+    },
+    {
+      "h": "La historia de la O de Giotto",
+      "p": [
+        "La insignia más alta debe su nombre a una historia que cuenta Giorgio Vasari en sus Vidas de los artistas, publicadas en 1550. Según la historia, el papa Benedicto XI envió a un cortesano a recoger dibujos de muestra de varios pintores para elegir quién decoraría San Pedro de Roma. Cuando el cortesano llegó a Florencia a ver a Giotto, el pintor tomó una hoja de papel y una pluma mojada en rojo, apretó el brazo contra el costado para convertirlo en un compás y dibujó un único círculo.",
+        "El cortesano pensó que se estaban burlando de él, pero el papa y sus consejeros lo entendieron: un círculo tan redondo, dibujado a mano alzada de un solo trazo, demostraba más talento que cualquier cuadro. La historia dejó en la Toscana un dicho, «más redondo que la O de Giotto», que según explica Vasari era una broma, porque la palabra tondo significaba a la vez perfectamente redondo y lento de entendimiento."
+      ]
+    },
+    {
+      "h": "Consejos para un círculo más redondo",
+      "ol": [
+        "Mueve el codo o el hombro, no la muñeca, igual que Giotto fijó el brazo contra el costado.",
+        "Dibuja a una velocidad constante y media. Si vas muy despacio, la línea tiembla, y si vas con prisa, se aplana en un óvalo.",
+        "Mira el planeta del centro en lugar de la punta de tu dedo, y piensa en mantener la misma distancia a él durante toda la vuelta.",
+        "Hazlo más grande. En los círculos pequeños, cada mínimo temblor se convierte en un porcentaje enorme.",
+        "En el teléfono, apoya el canto de la mano en el borde de la pantalla o en la mesa para estabilizarla.",
+        "Respira y dibuja en un solo movimiento suave. Si dudas al empezar, se nota como un bulto."
+      ]
+    },
+    {
+      "h": "Por qué cuesta tanto dibujar un círculo",
+      "p": [
+        "Tu brazo funciona como un conjunto de bisagras. Para mover la punta del dedo en círculo, el hombro, el codo y la muñeca tienen que acelerar y frenar en el momento justo, y cualquier desajuste convierte el círculo en un huevo o en un óvalo. Además, casi todo el mundo dibuja un poco más rápido en unas direcciones que en otras, y eso estira uno de los lados del círculo.",
+        "Los círculos también son especiales en matemáticas: de todas las figuras que puedes dibujar con una línea de una longitud dada, el círculo es la que encierra más área. Las pompas de jabón muestran la misma idea en tres dimensiones: una burbuja redonda guarda el máximo de aire con el mínimo de película de jabón, y por eso las burbujas flotan como esferas."
+      ]
+    },
+    {
+      "h": "Más pruebas de habilidad",
+      "p": [
+        "El pulso firme es una habilidad; la velocidad es otra. Descubre lo rápido que reaccionas en el [[reaction-time-test]] o cuántas palabras por minuto escribes en el [[typing-speed-test]]. Si prefieres algo más tranquilo, combina cosas nuevas en [[endless-craft]]. Todas las pruebas están en [[cat:skill|juegos de habilidad]]."
+      ]
+    },
+    {
+      "h": "Preguntas frecuentes",
+      "faq": [
+        ["¿Dónde tengo que empezar?", "Donde quieras, a cualquier distancia del planeta. Funciona tanto en el sentido de las agujas del reloj como en el contrario."],
+        ["¿Por qué mi círculo no recibió puntuación?", "Tiene que rodear el planeta sin tocarlo, ser más del doble de ancho que el planeta y dar al menos casi toda la vuelta. El mensaje de arriba te dice qué regla no cumpliste."],
+        ["¿Es más fácil con el mouse o con el dedo?", "Los dos funcionan. Con el mouse se suele tener más pulso; con el dedo resulta más natural. Tu mejor puntuación se guarda en ambos casos."],
+        ["¿Se guarda mi mejor puntuación?", "Sí. Tu mejor puntuación y el número de intentos se guardan en este navegador, en este dispositivo."]
+      ]
+    }
+  ],
+  "nameNote": "«Círculo perfecto»: así se llama este reto en español (búsquedas «dibuja un círculo perfecto», «juego del círculo perfecto»); nombre descriptivo, sin marca."
+}

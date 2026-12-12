@@ -1,0 +1,96 @@
+{
+  "title": "Xếp Bóng",
+  "aka": ["game xếp bóng", "xếp bóng màu", "phân loại bóng", "sắp xếp bóng vào ống", "xếp bóng vào ống nghiệm", "ball sort puzzle", "sort màu", "xếp bi màu"],
+  "seoTitle": "Xếp Bóng – Game Xếp Bóng Màu Vào Ống Online Miễn Phí",
+  "description": "Chơi Xếp Bóng miễn phí: chuyển bi giữa các ống thủy tinh đến khi mỗi ống một màu. Màn chơi vô tận luôn giải được, có gợi ý, đi lại và ký hiệu màu.",
+  "tagline": "Mỗi ống một màu. Thư giãn, thông minh, vô tận.",
+  "time": "2–5 phút mỗi màn",
+  "lede": "Một game sắp xếp nhẹ nhàng mà có chiều sâu thật sự. Nhấc một viên bi khỏi ống thủy tinh, thả lên viên bi cùng màu hoặc vào ống trống, và cứ thế cho đến khi mỗi ống chỉ còn một màu. Màn chơi không bao giờ hết, và mỗi màn đều được máy giải kiểm tra trước khi đến tay bạn, nên lúc nào cũng có đường giải.",
+  "controls": [
+    ["Chạm một ống, rồi chạm ống khác", "Nhấc viên bi trên cùng và thả vào ống thứ hai"],
+    ["Chạm lại chính ống đó", "Đặt viên bi trở xuống"],
+    ["1 đến 9, 0, Q, W, E, R", "Chọn ống 1 đến 14 bằng bàn phím"],
+    ["U hoặc Ctrl+Z", "Đi lại một nước"],
+    ["H", "Xem gợi ý"],
+    ["Shift+R", "Chơi lại màn"]
+  ],
+  "sections": [
+    {
+      "h": "Cách chơi Xếp Bóng",
+      "p": [
+        "Chạm vào một ống để nhấc viên bi trên cùng, rồi chạm vào ống bạn muốn chuyển đến. Viên bi có thể vào ống trống, hoặc đặt lên trên viên bi cùng màu, miễn là ống đó chưa đầy. Mỗi ống chứa được bốn viên bi.",
+        "Một ống hoàn thành khi chứa bốn viên bi cùng một màu; miệng ống chuyển sang màu vàng. Màn chơi được giải khi mỗi màu có một ống riêng. Chỉ viên bi trên cùng của ống mới di chuyển được, nên phần lớn câu đố là đào bới những màu bị chôn bên dưới."
+      ]
+    },
+    { "h": "Cách điều khiển", "controls": true },
+    {
+      "h": "Màn chơi khó dần thế nào",
+      "p": [
+        "Càng lên màn càng có thêm màu trong khi số ống trống dự phòng vẫn giữ ở hai, nên bàn càng lớn bạn càng ít chỗ xoay xở. Từ màn 22 trở đi, màn nào cũng có đủ cả mười hai màu."
+      ],
+      "table": {
+        "head": ["Màn", "Số màu", "Số ống"],
+        "rows": [
+          ["1–2", "3", "5"],
+          ["3–4", "4", "6"],
+          ["5–7", "5", "7"],
+          ["8–9", "6", "8"],
+          ["10–12", "7", "9"],
+          ["13–14", "8", "10"],
+          ["15–16", "9", "11"],
+          ["17–19", "10", "12"],
+          ["20–21", "11", "13"],
+          ["22 trở lên", "12", "14"]
+        ]
+      }
+    },
+    {
+      "h": "Màn nào cũng giải được",
+      "p": [
+        "Các màn chơi không được vẽ tay. Mỗi màn được tạo từ chính số thứ tự của nó: bi được xáo trộn vào các ống, rồi một máy giải chơi thử hết màn trước khi bạn nhìn thấy. Nếu máy giải không hoàn thành được, lần xáo đó bị bỏ và thử lần xáo mới. Nghĩa là màn nào cũng có ít nhất một lời giải, và màn 37 là cùng một câu đố cho mọi người chơi, nên bạn có thể so cách giải với bạn bè.",
+        "Những lần xáo quá gọn gàng ngay từ đầu, với nhiều bi cùng màu đã nằm sẵn cạnh nhau, cũng bị bỏ đi, nên các màn đầu dễ là vì chúng nhỏ, chứ không phải vì đã được giải sẵn một nửa."
+      ]
+    },
+    {
+      "h": "Gợi ý, đi lại và ống thêm",
+      "dl": [
+        ["Gợi ý", "Hỏi máy giải một nước đi tốt từ vị trí hiện tại và làm sáng hai ống liên quan. Nếu vị trí hiện tại không còn lối thoát, nó sẽ bảo bạn đi lại."],
+        ["Đi lại", "Lùi lại từng nước một, bao nhiêu nước tùy thích. Mỗi lần đi lại cũng tính vào tổng số nước, nên một lời giải gọn gàng sẽ có con số thấp hơn."],
+        ["Ống thêm", "Thêm một ống trống, mỗi màn được dùng một lần. Rất có ích khi bạn hoàn toàn bế tắc; màn hình kết quả sẽ ghi lại là bạn đã dùng nó."]
+      ]
+    },
+    {
+      "h": "Chiến thuật",
+      "ol": [
+        "Coi các ống trống là bàn làm việc của bạn. Cố đừng lấp cả hai ống trống bằng hai màu khác nhau cùng lúc, kẻo hết chỗ xoay xở.",
+        "Trước khi đi, hãy tìm viên bi có thể đặt lên một màu giống nó. Những nước đó chẳng tốn gì.",
+        "Tập trung khai quật từng màu bị chôn một, thay vì chuyển bi lung tung.",
+        "Khi một ống chỉ còn một màu, cứ tiếp tục chồng màu đó vào và hoàn thành nó. Ống đã xong thì có thể bỏ qua cho đến hết màn.",
+        "Đếm xem một màu còn bao nhiêu viên bị chôn. Màu nào có cả bốn viên ở gần miệng ống là thắng nhanh.",
+        "Nếu thấy mình cứ đi vòng vòng, hãy lùi lại vài nước và thử một nước đầu khác. Đi lại không giới hạn."
+      ]
+    },
+    {
+      "h": "Ký hiệu cho người mù màu",
+      "p": [
+        "Mười hai màu là khá nhiều để phân biệt, nhất là với người chơi có rối loạn sắc giác. Bật ký hiệu trong phần tùy chọn bên dưới các ống, mỗi viên bi sẽ có thêm một hình nhỏ màu trắng: tròn, tam giác, vuông, thoi, ngôi sao, trái tim, v.v. Khi đó câu đố chơi được mà không cần phân biệt màu nào cả. Lựa chọn này được ghi nhớ trên thiết bị này."
+      ]
+    },
+    {
+      "h": "Thêm game để thử",
+      "p": [
+        "Muốn thêm một game giải đố nhẹ nhàng, nhiều màu sắc, hãy thử [[block-puzzle]] hoặc ghép số trong [[2048]]. Nếu bạn thích khám phá từng bước một, [[endless-craft]] cho bạn kết hợp nguyên tố mãi không hết. Còn nhiều game khác trong [[cat:puzzle|game giải đố]]."
+      ]
+    },
+    {
+      "h": "Câu hỏi thường gặp",
+      "faq": [
+        ["Có chuyển nhiều viên bi cùng lúc được không?", "Không. Mỗi lần chỉ di chuyển một viên, chính điều đó làm các màn sâu hơn trở thành câu đố thực thụ."],
+        ["Tiến trình có được lưu không?", "Có. Màn chơi, vị trí của từng viên bi và số nước đi đều được lưu trên thiết bị này, nên bạn có thể đóng trang giữa chừng một màn."],
+        ["Bị kẹt thì làm sao?", "Dùng Gợi ý để có gợi ý, đi lại vài nước, thêm ống phụ hoặc chơi lại màn. Bạn không bao giờ phải bỏ qua màn nào."],
+        ["Có chơi lại màn cũ được không?", "Bạn có thể bắt đầu lại từ màn 1 trong phần tùy chọn. Vì màn chơi được tạo từ số thứ tự, chúng sẽ giống hệt như trước."]
+      ]
+    }
+  ],
+  "nameNote": "Xếp Bóng: cách gọi phổ biến của thể loại ball sort trong tiếng Việt (các app tiếng Việt \"Xếp bóng màu\", \"Sắp xếp bóng\"); \"phân loại bóng\" và \"xếp bi màu\" để trong aka."
+}

@@ -1,0 +1,79 @@
+{
+  "title": "Pinball",
+  "aka": ["game pinball", "chơi pinball online", "máy pinball", "pinball cổ điển", "game bắn bi", "bắn bi pinball", "pinball miễn phí", "game pinball 3d"],
+  "seoTitle": "Pinball – Chơi Game Pinball Cổ Điển Online Miễn Phí",
+  "description": "Chơi Pinball miễn phí: bật cần gạt, cho bi dội vào nấm bật và đừng để bi rơi. 3 viên bi – thắp cả 3 nấm bật để ăn giải độc đắc 500 điểm.",
+  "tagline": "Ba viên bi. Hai cần gạt. Đừng để bi rơi.",
+  "time": "2 phút",
+  "lede": "Máy pinball kinh điển, thu gọn trên một bàn chơi rực sáng. Viên bi bạc rơi từ trên xuống, dội vào ba nấm bật sáng chói, va vào hai thanh bật bên hông rồi lăn về khe hở giữa hai cần gạt – và nhiệm vụ của bạn là giữ cho nó còn sống. Mỗi nấm bật được 100 điểm, mỗi thanh bật 10 điểm, và nếu thắp sáng cả ba nấm bật trong cùng một viên bi, bạn trúng giải độc đắc 500 điểm. Bạn có ba viên bi, và bàn chơi không bao giờ tha thứ cho một cú gạt muộn.",
+  "controls": [
+    ["Phím mũi tên Trái hoặc phím Z", "Gạt cần bên trái"],
+    ["Phím mũi tên Phải hoặc phím /", "Gạt cần bên phải"],
+    ["Chạm nửa trái hoặc nửa phải bàn chơi", "Gạt cần bên đó (giữ để cần đứng yên)"],
+    ["Space hoặc chạm", "Phóng bi"],
+    ["Nút tạm dừng ở phía trên", "Tạm dừng game (game cũng tự dừng khi bạn chuyển tab)"],
+    ["Nút chơi lại", "Bắt đầu ván mới với ba viên bi"]
+  ],
+  "sections": [
+    {
+      "h": "Cách chơi Pinball",
+      "p": [
+        "Nhấn nút bắt đầu, rồi chạm hoặc nhấn Space để phóng bi. Bi vọt lên qua các nấm bật rồi lăn ngược về phía cần gạt của bạn. Gạt đúng lúc để đánh nó lên lại: cần trái là phím mũi tên Trái hoặc phím Z, cần phải là phím mũi tên Phải hoặc phím /, còn trên điện thoại bạn chạm vào nửa trái hoặc nửa phải bàn chơi. Giữ một cần gạt để đỡ bi, đợi nó nằm yên rồi mới đánh.",
+        "Bi bị mất khi rơi lọt giữa hai cần gạt, qua các thanh dẫn nghiêng. Mỗi ván có ba viên bi. Khi viên thứ ba rơi, ván kết thúc và điểm được chốt. Nếu bạn phá kỷ lục, điểm mới được lưu trên thiết bị này."
+      ]
+    },
+    { "controls": true, "h": "Cách điều khiển" },
+    {
+      "h": "Cách tính điểm",
+      "p": [
+        "Mỗi lần bi chạm nấm bật được 100 điểm, và nấm bật đã chạm sẽ sáng suốt phần còn lại của viên bi đó. Thắp sáng cả ba nấm bật trong cùng một viên bi là trúng giải độc đắc 500 điểm – sau đó đèn tắt và bạn có thể trúng lại lần nữa. Mỗi lần chạm thanh bật được 10 điểm, còn lăn qua một làn sao thì thắp sáng một ngôi sao được 50 điểm; thắp cả hai ngôi sao trong cùng một viên bi được thưởng thêm 250 điểm.",
+        "Không có đồng hồ, không có màn: thứ duy nhất kết thúc một viên bi là khi nó rơi xuống. Một pha giữ bi dài đáng giá hơn nhiều so với một cú dội may mắn, vì mỗi lần chạm nấm bật trên đường lên lại thêm 100 điểm."
+      ],
+      "table": {
+        "head": ["Điều xảy ra", "Điểm"],
+        "rows": [
+          ["Chạm nấm bật", "100"],
+          ["Thắp cả ba nấm bật trong một viên bi", "Giải độc đắc 500"],
+          ["Chạm thanh bật", "10"],
+          ["Lăn qua làn sao", "50"],
+          ["Thắp cả hai làn trong một viên bi", "Thưởng 250"]
+        ]
+      }
+    },
+    {
+      "h": "Từ chiếc máy pinball đầu tiên đến khu trò chơi",
+      "p": [
+        "Pinball ra đời từ bagatelle, một trò chơi trong phòng khách mà người chơi bắn bi lên một tấm ván nghiêng cắm đầy đinh. Chiếc máy pinball bỏ xu đầu tiên, Baffle Ball, xuất hiện năm 1931, còn cần gạt – thứ làm nên trò chơi ngày nay – được thêm vào năm 1947 trên máy Humpty Dumpty của Gottlieb; trước đó người chơi chỉ có thể đứng nhìn bi rơi.",
+        "Tới những năm 1970 và 1980, pinball có mặt ở mọi khu trò chơi, với bảng điểm điện tử, đèn nhấp nháy và hiệu ứng âm thanh, và những máy như The Addams Family (1992) trở thành máy pinball bán chạy nhất mọi thời đại. Bàn chơi này giữ phần cốt lõi: hai cần gạt, ba nấm bật và một viên bi lúc nào cũng chực rơi."
+      ]
+    },
+    {
+      "h": "Mẹo ghi điểm cao hơn",
+      "ol": [
+        "Gạt muộn một chút, đừng gạt sớm. Bi nên ở sát cần gạt khi cần vung lên, để cú đánh đưa bi lên cao và thẳng chứ không bay ngang.",
+        "Nhắm vào nấm bật, đừng nhắm vào tường. Bi được đánh lên giữa bàn sẽ rơi ngược qua các nấm bật, nơi mỗi lần chạm là 100 điểm.",
+        "Đỡ bi khi nó lăn chậm: giữ một cần gạt, để bi nằm yên, rồi gạt khi bạn đã sẵn sàng ngắm.",
+        "Để ý đèn nấm bật. Hai cái sáng nghĩa là giải độc đắc chỉ còn cách một cú đánh đẹp – hãy nhắm phát tiếp theo vào nấm bật còn tối.",
+        "Trên điện thoại, cầm máy bằng hai tay và chạm bằng hai ngón cái: ngón trái cho cần trái, ngón phải cho cần phải."
+      ]
+    },
+    {
+      "h": "Thêm game arcade",
+      "p": [
+        "Nếu bạn thích đánh bi dội khắp bàn, hãy điều khiển thanh đỡ và đập gạch trong [[brick-breaker]]. Muốn thử phản xạ nhanh hơn trước một hạm đội người ngoài hành tinh, hãy chơi [[alien-attack]]. Mọi game nhanh kiểu hội chợ đều có trong [[cat:arcade|game arcade]]."
+      ]
+    },
+    {
+      "faq": [
+        ["Gạt cần thế nào?", "Phím mũi tên Trái hoặc Z gạt cần trái, phím mũi tên Phải hoặc / gạt cần phải. Trên điện thoại, chạm vào nửa trái hoặc nửa phải bàn chơi. Giữ để cần gạt đứng yên ở trên."],
+        ["Tôi có bao nhiêu viên bi?", "Ba viên mỗi ván. Một viên bi kết thúc khi rơi lọt giữa hai cần gạt, và ván kết thúc khi viên thứ ba rơi."],
+        ["Làm sao trúng giải độc đắc?", "Cho bi chạm cả ba nấm bật trong cùng một viên bi. Mỗi nấm bật sáng lên sau khi bị chạm, và thắp cái thứ ba được 500 điểm, sau đó đèn tắt lại."],
+        ["Làn sao là gì?", "Hai vòng tròn có ngôi sao ở bên trái và bên phải bàn chơi. Cho bi lăn qua một vòng để thắp sáng nó và được 50 điểm; thắp cả hai trong cùng một viên bi được thưởng 250 điểm."],
+        ["Điểm cao nhất có được lưu không?", "Có. Điểm cao nhất được lưu trong trình duyệt này trên thiết bị này, và hiện ở phía trên màn hình cũng như trên thẻ bắt đầu."],
+        ["Có tạm dừng được không?", "Được. Dùng nút tạm dừng ở phía trên, và game cũng tự dừng khi bạn chuyển sang tab hay ứng dụng khác, nên bi không bao giờ rơi lúc bạn không nhìn."]
+      ],
+      "h": "Câu hỏi thường gặp"
+    }
+  ],
+  "nameNote": "Pinball: người chơi Việt dùng luôn tên Pinball (FRVR tiếng Việt frvr.com/vi/play/pinball, CrazyGames tiếng Việt crazygames.com/vn/game/pinball); \"bắn bi\" để trong aka."
+}

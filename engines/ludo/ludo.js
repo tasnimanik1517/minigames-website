@@ -18,10 +18,10 @@
 
   /* ---------- board geometry (15 x 15 grid, cell centres at c + .5) ---------- */
   var COLORS = [
-    { name: 'Red', key: 'red', hex: '#E5483B', light: '#FBD3CF' },
-    { name: 'Green', key: 'green', hex: '#21A35A', light: '#CDEFD9' },
-    { name: 'Yellow', key: 'yellow', hex: '#F0B21A', light: '#FCEBBE' },
-    { name: 'Blue', key: 'blue', hex: '#2F7BEA', light: '#D2E3FB' }
+    { name: 'Red', home: 'All four red tokens made it home first.', key: 'red', hex: '#E5483B', light: '#FBD3CF' },
+    { name: 'Green', home: 'All four green tokens made it home first.', key: 'green', hex: '#21A35A', light: '#CDEFD9' },
+    { name: 'Yellow', home: 'All four yellow tokens made it home first.', key: 'yellow', hex: '#F0B21A', light: '#FCEBBE' },
+    { name: 'Blue', home: 'All four blue tokens made it home first.', key: 'blue', hex: '#2F7BEA', light: '#D2E3FB' }
   ];
   var TRACK = [];
   (function () {
@@ -332,7 +332,7 @@
     } else if (!msg) MG.sfx.place();
     placeAll();
     if (pl.finished === 4) { busy = false; return win(pl); }
-    if (msg) setStatus(msg + (bonus ? ' Extra roll.' : ''));
+    if (msg) setStatus(bonus ? msg + ' Extra roll.' : msg);
     later(function () {
       busy = false;
       if (dice === 6 || bonus) { if (dice !== 6) sixes = 0; beginTurn(); } else nextTurn();
@@ -350,7 +350,7 @@
     later(function () {
       card([h('div', { class: 'ld-crown', 'aria-hidden': 'true', style: 'background:' + COLORS[pl.color].hex, text: vsCpu && !human ? '🤖' : '👑' }),
         h('h2', { class: 'mg-title', text: vsCpu ? (human ? 'You win!' : COLORS[pl.color].name + ' wins') : COLORS[pl.color].name + ' wins!' }),
-        h('p', { class: 'mg-sub', text: vsCpu ? (human ? 'All four tokens home first. ' : 'The computer got all four tokens home first. ') + 'Wins against the computer: ' + stats.won + ' of ' + stats.played + '.' : 'All four ' + COLORS[pl.color].name.toLowerCase() + ' tokens made it home first.' }),
+        h('p', { class: 'mg-sub', text: vsCpu ? (human ? 'All four tokens home first. ' : 'The computer got all four tokens home first. ') + 'Wins against the computer: ' + stats.won + ' of ' + stats.played + '.' : COLORS[pl.color].home }),
         again]);
       MG.focusSafe(again, 700);
     }, 700);

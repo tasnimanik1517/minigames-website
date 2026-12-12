@@ -1,0 +1,73 @@
+{
+  "title": "Rắn Săn Mồi",
+  "aka": ["game rắn săn mồi", "rắn săn mồi cổ điển", "game con rắn", "rắn ăn mồi", "trò chơi con rắn", "rắn săn mồi nokia", "snake game", "rắn săn mồi online"],
+  "seoTitle": "Rắn Săn Mồi – Chơi Game Rắn Cổ Điển Online Miễn Phí",
+  "description": "Chơi Rắn Săn Mồi miễn phí: chú rắn chân thực trên nền rừng. Ăn trứng, dài ra và phá kỷ lục bằng cách vuốt hoặc phím mũi tên. Không cần tải.",
+  "tagline": "Ăn trứng, dài ra, đừng cắn vào đuôi mình.",
+  "time": "1–5 phút",
+  "lede": "Game Rắn Săn Mồi kinh điển với một chú rắn chân thực trong môi trường sống tự nhiên: nền rừng phủ cỏ được bao quanh bởi những hòn đá. Vuốt hoặc dùng phím mũi tên, ăn trứng và xem từng quả trứng trôi dọc theo thân rắn. Điểm cao nhất được lưu trên thiết bị của bạn.",
+  "controls": [
+    ["Phím mũi tên hoặc WASD", "Điều khiển rắn"],
+    ["Chạm hoặc vuốt", "Điều khiển trên điện thoại hoặc máy tính bảng"],
+    ["Space hoặc P", "Tạm dừng và chơi tiếp"],
+    ["Enter", "Bắt đầu ván mới"]
+  ],
+  "sections": [
+    {
+      "h": "Cách chơi Rắn Săn Mồi",
+      "p": [
+        "Lái chú rắn đến chỗ quả trứng. Mỗi quả trứng được một điểm và làm rắn dài thêm một đốt, và bạn có thể thấy quả trứng trôi dọc theo thân sau khi bị nuốt.",
+        "Rắn không bao giờ dừng lại, và mỗi quả trứng lại làm nó nhanh hơn một chút. Ván kết thúc khi rắn đâm vào những hòn đá quanh mép hoặc vào chính thân mình."
+      ]
+    },
+    { "h": "Cách điều khiển", "controls": true },
+    {
+      "h": "Cổ điển hay Không tường?",
+      "dl": [
+        ["Cổ điển", "Bàn chơi được bao quanh bởi đá. Chạm vào là thua. Đây là cách chơi nguyên bản."],
+        ["Không tường", "Cỏ cao thay cho đá. Ra khỏi bàn ở một bên thì bạn quay lại từ bên kia, nên chỉ có đuôi của chính bạn mới cản được bạn. Đây là chế độ tốt để luyện những màn chạy dài."]
+      ],
+      "p": [
+        "Mỗi chế độ có điểm cao nhất riêng, nên bạn có thể thử cả hai mà không mất kỷ lục."
+      ]
+    },
+    {
+      "h": "Quả trứng vàng",
+      "p": [
+        "Cứ đến quả trứng thứ bảy lại có một quả trứng vàng với một vòng tròn bao quanh. Vòng tròn cạn dần trong khoảng năm giây. Đến kịp là được thêm 5 điểm. Trứng vàng không làm rắn dài ra, nên rất đáng để đi đường vòng kể cả khi bàn đã chật."
+      ]
+    },
+    {
+      "h": "Mẹo để đạt điểm cao hơn",
+      "ul": [
+        "Tính trước các khúc rẽ vài ô. Ở tốc độ cao nhất bạn sẽ phản ứng chậm, nên hãy chuẩn bị mỗi khúc rẽ từ sớm.",
+        "Khi rắn đã dài, hãy đi thành những vòng gọn gàng dọc theo mép. Như vậy khoảng giữa luôn trống cho quả trứng tiếp theo.",
+        "Trước khi rẽ vào một khe hẹp, hãy chắc chắn có đường ra.",
+        "Bạn có thể bấm nhanh hai hướng, ví dụ lên rồi phải, để quay đầu chữ U thật gọn. Game ghi nhớ cả hai.",
+        "Cần nghỉ thì nhấn Space. Game cũng tự dừng khi bạn chuyển tab."
+      ]
+    },
+    {
+      "h": "Rắn Săn Mồi từ đâu mà có",
+      "p": [
+        "Ý tưởng này bắt nguồn từ game arcade Blockade năm 1976. Rắn săn mồi trở thành hiện tượng toàn cầu năm 1997, khi Nokia cài một phiên bản lên điện thoại di động của hãng, và từ đó đến nay vẫn là trò chơi nhanh được yêu thích."
+      ]
+    },
+    {
+      "h": "Thêm game để thử",
+      "p": [
+        "Thích game phản xạ nhanh? Hãy xem bạn thật sự nhanh đến đâu trong [[reaction-time-test]], hoặc thử một thử thách thư thả hơn với [[block-puzzle]]. Còn nhiều game nhanh khác trong [[cat:arcade|game arcade]] và [[cat:classic|game cổ điển]]."
+      ]
+    },
+    {
+      "h": "Câu hỏi thường gặp",
+      "faq": [
+        ["Có chơi Rắn Săn Mồi trên điện thoại được không?", "Được. Chạm vào bàn chơi theo hướng bạn muốn đi, hoặc vuốt ở bất kỳ đâu trên bàn để rẽ. Game chạy được trên mọi trình duyệt di động hiện đại."],
+        ["Sao lại là trứng mà không phải táo?", "Rắn thật không ăn trái cây, nhưng nhiều loài rắn có ăn trứng. Phiên bản này lấy bối cảnh môi trường sống tự nhiên của rắn, nên dùng đúng loại thức ăn mà rắn thật sự săn."],
+        ["Điểm cao nhất có được lưu không?", "Điểm cao nhất được lưu trong trình duyệt trên thiết bị này, riêng cho từng chế độ. Xóa dữ liệu trình duyệt sẽ đặt lại điểm."],
+        ["Có cần tải gì không?", "Không. Rắn Săn Mồi chạy ngay trên trình duyệt, không cần cài đặt và không cần tạo tài khoản."]
+      ]
+    }
+  ],
+  "nameNote": "Rắn Săn Mồi: tên tiếng Việt quen thuộc của game Snake từ thời điện thoại Nokia (Wikipedia tiếng Việt và các trang game Việt dùng \"rắn săn mồi\"); \"game con rắn\" để trong aka."
+}

@@ -1,0 +1,140 @@
+{
+  "title": "Acerte a Toupeira",
+  "aka": [
+    "jogo da toupeira",
+    "bata na toupeira",
+    "acertar a toupeira",
+    "jogo de bater na toupeira",
+    "toupeira que sai do buraco",
+    "whack a mole",
+    "whac-a-mole",
+    "jogo do martelo na toupeira"
+  ],
+  "seoTitle": "Acerte a Toupeira – Jogo da Toupeira Online Grátis",
+  "description": "Acerte a Toupeira grátis: toupeiras saem de nove buracos por 30 segundos. Acerte antes que se escondam e bata seu recorde enquanto elas aceleram.",
+  "tagline": "Trinta segundos. Nove buracos. Quantas toupeiras você acerta?",
+  "time": "1 min",
+  "lede": "O clássico dos parques de diversões, direto no seu navegador. As toupeiras saem de nove buracos, dão um sorrisinho para você e se escondem de novo, e você tem 30 segundos para acertar o máximo que conseguir. Começa com calma e termina num borrão: nos últimos segundos cada toupeira fica de fora menos de meio segundo, e duas podem aparecer ao mesmo tempo. Seu recorde fica salvo, então sempre tem mais uma toupeira para superar.",
+  "controls": [
+    [
+      "Toque ou clique numa toupeira",
+      "Acertar e ganhar um ponto"
+    ],
+    [
+      "Toque ou clique num buraco vazio",
+      "Nada de ruim acontece, só conta como erro"
+    ],
+    [
+      "Botão de pausa no topo",
+      "Pausar a rodada (ela também pausa sozinha se você trocar de aba)"
+    ],
+    [
+      "Botão Jogar de novo",
+      "Começar uma rodada nova de 30 segundos"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Como jogar Acerte a Toupeira",
+      "p": [
+        "Toque em Começar a martelar e fique de olho nos buracos. Uma toupeira sai de um buraco qualquer e fica de fora por um instante, menos de um segundo no começo. Toque ou clique nela antes que ela se esconda para ganhar um ponto. Se tocar num buraco vazio, nada de ruim acontece: não tem penalidade nem perda de tempo, só conta como erro quando sua precisão é calculada no final.",
+        "A rodada dura 30 segundos, mostrados no topo da tela. Quando o tempo acaba, você vê quantas toupeiras acertou, sua precisão, quantas escaparam e uma medalha pela sua pontuação. Se bater seu recorde, o novo fica salvo neste aparelho."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Controles"
+    },
+    {
+      "h": "Como a rodada acelera",
+      "p": [
+        "No começo, uma toupeira fica de fora por cerca de 950 milissegundos, quase um segundo inteiro, e só aparece uma toupeira por vez. Quanto mais a rodada avança, mais curto fica esse instante, que vai encolhendo sem parar até que, perto do fim, a toupeira fica de fora menos de 500 milissegundos, com só uma pausinha antes da próxima aparecer.",
+        "Por volta dos 12 segundos, as toupeiras param de se revezar: duas podem estar de fora ao mesmo tempo, em buracos diferentes, e você tem que escolher qual acertar primeiro. Os últimos cinco segundos são marcados pelo relógio ficando vermelho, e os três últimos fazem tique-taque em voz alta, então mantenha o dedo a postos e os olhos nos buracos do meio, de onde você alcança os cantos mais rápido."
+      ]
+    },
+    {
+      "h": "Medalhas da marretada",
+      "table": {
+        "head": [
+          "Medalha",
+          "Toupeiras acertadas"
+        ],
+        "rows": [
+          [
+            "🌱 Mudinha",
+            "Menos de 10"
+          ],
+          [
+            "🐾 Caçador de Toupeiras",
+            "10 a 14"
+          ],
+          [
+            "🔨 Bom de Martelo",
+            "15 a 19"
+          ],
+          [
+            "⚡ Mãos Rápidas",
+            "20 a 24"
+          ],
+          [
+            "🏆 Mestre das Toupeiras",
+            "25 a 29"
+          ],
+          [
+            "👑 Campeão do Acerte a Toupeira",
+            "30 ou mais"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Do parque de diversões para o navegador",
+      "p": [
+        "O jogo da toupeira começou como máquina de parque de diversões e de fliperama. O Japão já tinha uma máquina de acertar toupeiras em meados dos anos 1970, e em 1976 Aaron Fechter, da Creative Engineering, na Flórida, construiu a versão americana. A máquina dele, com um martelo macio e toupeiras que saíam de uma fileira de buracos, se espalhou por parques e fliperamas do mundo todo.",
+        "O jogo até deu uma expressão ao inglês do dia a dia: lá se diz que um problema é \"whack-a-mole\" quando consertar num lugar faz ele aparecer em outro. Aqui as toupeiras são feitas de pixels em vez de engrenagens, e o martelo é o seu dedo, mas a sensação é a mesma que os jogadores buscam desde 1976."
+      ]
+    },
+    {
+      "h": "Dicas para acertar mais toupeiras",
+      "ol": [
+        "Descanse os olhos no buraco do meio e observe o campo todo ao mesmo tempo. Você percebe um movimento nas bordas mais rápido com a visão periférica do que encarando um buraco só.",
+        "Deixe o dedo ou o mouse logo acima do campo, pronto para se mexer, em vez de apoiado na tela ou na mesa.",
+        "Vá em linha reta de um buraco para o outro e toque com firmeza. Passar o dedo de qualquer jeito faz você errar a toupeira e desperdiçar o instante em que ela está de fora.",
+        "Quando duas toupeiras estiverem de fora, acerte a que apareceu primeiro: é ela que está prestes a se esconder.",
+        "No celular, segure o aparelho com uma mão e toque com um dedo da outra. Um polegar sozinho precisa se esticar demais para cobrir o campo."
+      ]
+    },
+    {
+      "h": "Mais jogos de arcade",
+      "p": [
+        "Para outro teste de reflexo rápido, veja com que velocidade você toca quando o sinal aparece no [[reaction-time-test]]. Se preferir guiar em vez de martelar, coma ovos e cresça no clássico [[snake]]. Todos os jogos rápidos com cara de parque de diversões estão em [[cat:arcade|jogos de arcade]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "O que acontece se eu tocar num buraco vazio?",
+          "Nada de ruim. Não tem penalidade e o relógio continua correndo normalmente. O toque conta como erro, o que só afeta a porcentagem de precisão na tela de resultado."
+        ],
+        [
+          "Quanto tempo dura uma rodada?",
+          "30 segundos. O relógio no topo faz a contagem regressiva, fica vermelho nos últimos cinco segundos, e a rodada termina do jeito que estiver quando ele chega a zero."
+        ],
+        [
+          "As toupeiras ficam mesmo mais rápidas?",
+          "Sim. No começo uma toupeira fica de fora por cerca de 950 milissegundos e, perto do fim, por menos de 500 milissegundos, e depois de uns 12 segundos duas toupeiras podem aparecer ao mesmo tempo."
+        ],
+        [
+          "Meu recorde fica salvo?",
+          "Sim. Seu recorde fica salvo neste navegador, neste aparelho, e aparece no topo da tela e no cartão inicial."
+        ],
+        [
+          "Dá para pausar a rodada?",
+          "Sim. Use o botão de pausa no topo; a rodada também pausa sozinha se você trocar para outra aba ou outro aplicativo, então o relógio nunca corre enquanto você não está olhando."
+        ]
+      ],
+      "h": "Perguntas"
+    }
+  ],
+  "nameNote": "Acerte a Toupeira: nome usado em portais brasileiros (visu.network/br \"Acerte a Toupeira\"); \"jogo da toupeira\" no aka."
+}

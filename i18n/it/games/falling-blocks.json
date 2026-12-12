@@ -1,0 +1,101 @@
+{
+  "title": "Blocchi che cadono",
+  "aka": ["tetris", "tetris online", "tetris gratis", "giochi di tetris", "gioco dei blocchi che cadono", "blocchi che cadono online", "gioco dei mattoncini", "tetris classico"],
+  "seoTitle": "Blocchi che cadono – Gioca gratis online al classico puzzle",
+  "description": "Gioca gratis a Blocchi che cadono: sposta e ruota i pezzi, completa le righe per eliminarle e punta al Quad da quattro. Più veloce ogni 10 righe.",
+  "tagline": "Incastra i blocchi, completa le righe: quattro insieme fanno un Quad.",
+  "time": "5 min",
+  "lede": "Il grande classico dei blocchi che cadono, direttamente nel browser. Sette forme – I, O, T, S, Z, J e L – scendono una alla volta dall'alto di un pozzo largo 10 caselle. Spostale a destra e a sinistra, ruotale al posto giusto e completa una riga intera per farla sparire. Se lasci dei buchi la pila sale; se elimini quattro righe con un solo pezzo I fai un Quad. Il primo livello parte lento apposta, poi i blocchi cadono sempre più veloci ogni 10 righe.",
+  "controls": [
+    ["Freccia sinistra / destra", "Sposta il blocco che cade"],
+    ["Freccia su o X", "Ruota il blocco"],
+    ["Freccia giù", "Discesa morbida (cade più in fretta, +1 punto per casella)"],
+    ["Space", "Discesa istantanea: il blocco piomba giù (+2 punti per casella)"],
+    ["I pulsanti sotto il campo", "Sposta, ruota e fai cadere i pezzi da telefono"],
+    ["Pulsante di pausa in alto", "Metti in pausa (la partita si ferma da sola anche se cambi scheda)"]
+  ],
+  "sections": [
+    {
+      "h": "Come si gioca a Blocchi che cadono",
+      "p": [
+        "Premi Inizia a impilare e scende il primo blocco. Con le frecce – o con i pulsanti grandi sotto il campo, da telefono – lo sposti a destra o a sinistra, lo ruoti e lo fai cadere. Ogni blocco resta esattamente dove atterra, quindi ragiona un pezzo in anticipo: il riquadro Prossimo a destra mostra sempre cosa sta arrivando.",
+        "Quando una riga è piena del tutto sparisce e ti dà punti, e tutto quello che c'è sopra scende di un piano. Una riga vale 100 punti, due 300, tre 500 – e tutte e quattro insieme con un pezzo I dritto valgono 800. Quella è il Quad, che vale otto volte una riga singola: conviene quindi tenere libera una colonna su un lato per il pezzo I.",
+        "La partita finisce quando la pila arriva in cima e un nuovo blocco non ha più spazio per scendere. Il tuo record viene salvato in questo browser, e la sagoma fantasma sotto ogni blocco ti mostra esattamente dove atterrerà."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Comandi"
+    },
+    {
+      "h": "Punti e livelli",
+      "p": [
+        "I punti arrivano eliminando righe, e il valore di ogni riga cresce con il livello: la tabella qui sotto riporta il valore base, da moltiplicare per il livello in cui ti trovi. Anche far cadere i blocchi in fretta rende: un punto per casella con la discesa morbida (freccia giù), due per casella con la discesa istantanea (Space).",
+        "Al primo livello un blocco scende più o meno di una casella al secondo. Ogni 10 righe eliminate sali di livello e i blocchi cadono più veloci: al livello 5 vanno circa al doppio della velocità, al livello 10 circa al triplo. Non c'è un livello finale: l'unica domanda è quanto riesci a reggere il ritmo."
+      ],
+      "table": {
+        "head": ["Cosa succede", "Punti"],
+        "rows": [
+          ["Una riga eliminata", "100 × livello"],
+          ["Due righe insieme", "300 × livello"],
+          ["Tre righe insieme", "500 × livello"],
+          ["Quattro righe: un Quad", "800 × livello"],
+          ["Discesa morbida, per casella", "1"],
+          ["Discesa istantanea, per casella", "2"]
+        ]
+      }
+    },
+    {
+      "h": "Medaglie dei blocchi",
+      "table": {
+        "head": ["Medaglia", "Punti"],
+        "rows": [
+          ["🧱 Impilatore", "Meno di 500"],
+          ["🎯 Spazzarighe", "Da 500 a 1.499"],
+          ["💥 Re delle combo", "Da 1.500 a 2.999"],
+          ["🌈 Maestro delle righe", "Da 3.000 a 4.999"],
+          ["🏆 Campione dei blocchi", "Da 5.000 a 7.999"],
+          ["👑 Gran Maestro", "8.000 o più"]
+        ]
+      }
+    },
+    {
+      "h": "Dalla sala giochi al browser",
+      "p": [
+        "Tetris è nato nel 1985 grazie ad Aleksej Pažitnov, ricercatore dell'Accademia delle Scienze sovietica a Mosca. Il nome unisce \"tetra\" – quattro in greco, perché ogni pezzo è fatto di quattro quadratini – e tennis, lo sport preferito di Pažitnov. La prima versione girava su un computer Elektronika 60 e i pezzi erano fatti di caratteri di testo.",
+        "Il gioco ha fatto il giro del mondo sul Game Boy di Nintendo nel 1989, venduto insieme alla console, ed è diventato uno dei giochi più venduti di sempre: oltre 35 milioni di copie solo di quella versione. I blocchi che cadono e la caccia al Tetris da quattro righe sono stati copiati in centinaia di giochi, ma la regola di base non è mai cambiata: completa una riga, elimina una riga, e non lasciare che la pila arrivi in cima."
+      ]
+    },
+    {
+      "h": "Consigli per impilare meglio",
+      "ol": [
+        "Tieni un pozzo. Lascia vuota una colonna su un lato della pila, così un pezzo I dritto può sempre scendere per un Quad: quattro righe insieme valgono come otto righe singole.",
+        "Guarda il riquadro Prossimo. Il pezzo successivo è mostrato a destra: decidi dove mettere entrambi prima di piazzare il primo.",
+        "Gioca piatto. Una superficie piana senza buchi profondi si riempie molto più facilmente di uno skyline frastagliato: i buchi coperti da altri blocchi si liberano solo eliminando la riga che li copre.",
+        "Usa il pezzo fantasma. La sagoma chiara sotto il blocco che cade mostra esattamente dove atterrerà, così puoi controllare una discesa difficile prima di confermarla.",
+        "Fai cadere in fretta, decidi ancora più in fretta. La discesa morbida dà un punto per casella e quella istantanea due, ma il vero guadagno è il tempo: una discesa rapida e sicura ti lascia più tempo per pensare al pezzo dopo.",
+        "Da telefono, tieni premuto un pulsante per continuare a muoverti. Tieni premuto ◀ o ▶ per scorrere sul campo e tocca ⟳ una volta per ogni quarto di giro."
+      ]
+    },
+    {
+      "h": "Altri giochi di logica",
+      "p": [
+        "Per un rompicapo più tranquillo, fai scorrere e unisci le gemme in [[2048]] oppure incastra i pezzi nel vassoio in [[block-puzzle]]. Se preferisci allenare la memoria invece dell'abilità a impilare, gira le carte in [[memory-match]]. Trovi tutti i rompicapi in [[cat:puzzle|giochi di logica]]."
+      ]
+    },
+    {
+      "faq": [
+        ["Come si ruota un blocco?", "Premi la freccia su o X sulla tastiera, oppure tocca il pulsante ⟳ sotto il campo da telefono. Il blocco ruota in senso orario e, se è attaccato a una parete o a un altro blocco, si sposta di una casella di lato per entrare."],
+        ["Cos'è un Quad?", "Eliminare quattro righe con un solo pezzo: ci riesce solo il pezzo I dritto, l'unico alto o largo quattro caselle. Vale 800 punti moltiplicati per il livello, il punteggio singolo più alto del gioco."],
+        ["Quanto velocemente cadono i blocchi?", "Al primo livello scendono circa di una casella al secondo. Ogni 10 righe eliminate sali di livello e la velocità aumenta: al livello 5 i blocchi cadono circa al doppio della velocità iniziale."],
+        ["Cos'è il pezzo fantasma?", "È la sagoma chiara sotto il blocco che cade e mostra esattamente dove atterrerebbe se lo facessi cadere adesso. Segue il blocco mentre lo sposti e lo ruoti, quindi niente sorprese."],
+        ["Posso tenere da parte un pezzo?", "Non in questa versione: non c'è il riquadro di riserva. Il riquadro Prossimo mostra il pezzo in arrivo, quindi l'abilità sta nel pianificare due pezzi in anticipo invece di metterne uno da parte."],
+        ["Cosa succede quando la pila arriva in cima?", "La partita finisce nel momento in cui un nuovo blocco non ha spazio per scendere. Punteggio, righe e livello compaiono nella scheda dei risultati, e il tuo record viene salvato in questo browser."],
+        ["Il mio record viene salvato?", "Sì. Il tuo record viene salvato in questo browser su questo dispositivo e compare in cima allo schermo e nella schermata iniziale."],
+        ["È il Tetris ufficiale?", "No. Blocchi che cadono è un gioco nostro, creato per questo sito e ispirato a un genere classico. Non è affiliato né approvato da The Tetris Company. Tetris è un marchio del rispettivo proprietario."]
+      ],
+      "h": "Domande"
+    }
+  ],
+  "nameNote": "Titolo descrittivo «Blocchi che cadono» (Tetris è un marchio); CrazyGames Italia raccoglie il genere sotto «Giochi di Tetris», quindi «tetris» resta solo negli aka."
+}

@@ -1,0 +1,144 @@
+{
+  "title": "Tumpuk Balok",
+  "aka": [
+    "game tumpuk balok",
+    "game menara balok",
+    "game susun balok",
+    "game susun menara",
+    "stack",
+    "game stack",
+    "stack tower",
+    "game tumpuk-tumpukan"
+  ],
+  "seoTitle": "Tumpuk Balok – Main Game Susun Menara Online Gratis",
+  "description": "Main Tumpuk Balok gratis: ketuk untuk menjatuhkan balok yang berayun dan bangun menara setinggi mungkin. Jatuhan sempurna menjaga menara tetap lebar.",
+  "tagline": "Ketuk untuk menjatuhkan. Tumpuk setinggi mungkin. Jangan meleset.",
+  "time": "1 menit",
+  "lede": "Pembangun menara satu ketukan, langsung di browsermu. Sebuah balok berayun bolak-balik di atas menaramu, dan satu ketukan menjatuhkannya. Jatuhkan tepat di atas dan menaramu bertambah tinggi; meleset dari tengah dan bagian yang menjorok terpotong, menyisakan menara yang lebih sempit untuk dibangun. Setiap balok berganti warna seiring menara meninggi, ayunannya makin cepat, dan sekali meleset total, permainan selesai. Belajarnya lima detik, dan cukup satu jatuhan sempurna untuk bikin ketagihan.",
+  "controls": [
+    [
+      "Ketuk, klik, atau tekan Space",
+      "Menjatuhkan balok yang berayun ke menara"
+    ],
+    [
+      "Panah Bawah atau Enter",
+      "Juga untuk menjatuhkan balok"
+    ],
+    [
+      "Tombol jeda di bagian atas",
+      "Menjeda permainan (juga berhenti sendiri kalau kamu pindah tab)"
+    ],
+    [
+      "Tombol tumpuk lagi",
+      "Memulai menara baru"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cara main Tumpuk Balok",
+      "p": [
+        "Tekan tombol mulai dan sebuah balok mulai berayun ke kiri dan kanan di atas menara. Ketuk di mana saja, klik, atau tekan Space untuk menjatuhkannya. Kalau ada bagian balok yang mendarat di menara, balok itu tetap di sana: bagian yang menjorok keluar dari tepi terpotong dan jatuh, dan menara hanya menyimpan bagian yang mendarat.",
+        "Setiap balok yang kamu tumpuk bernilai satu poin, ditampilkan dengan angka besar di bagian atas layar. Meleset total dari menara dan permainan berakhir: kamu akan melihat berapa balok yang kamu tumpuk, peringkat pembangun yang kamu raih, dan apakah kamu mengalahkan menara terbaikmu, yang disimpan di perangkat ini."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kontrol"
+    },
+    {
+      "h": "Jatuhan sempurna dan menara yang menyusut",
+      "p": [
+        "Jatuhkan balok hampir tepat di atas balok di bawahnya — selisih beberapa piksel saja — dan balok itu langsung terkunci sebagai jatuhan sempurna. Jatuhan sempurna menjaga menara tetap selebar semula, dan jatuhan sempurna berturut-turut membentuk kombo, ditandai dengan lencana emas SEMPURNA. Makin banyak jatuhan sempurna yang kamu rangkai, makin tinggi menaramu bisa tumbuh.",
+        "Setiap jatuhan yang tidak sempurna memangkas menara: bagian yang menjorok terpotong dan setiap balok di atasnya jadi lebih sempit. Menara yang awalnya selebar 240 piksel bisa berakhir tinggal seiris, jadi inti permainannya bukan menjatuhkan dengan cepat, melainkan menjatuhkan dengan lurus. Balok mulai berayun dengan kecepatan sekitar 150 piksel per detik dan sedikit lebih cepat di setiap balok yang kamu tumpuk, hingga sekitar 380 piksel per detik."
+      ]
+    },
+    {
+      "h": "Peringkat penumpuk",
+      "table": {
+        "head": [
+          "Peringkat",
+          "Balok yang ditumpuk"
+        ],
+        "rows": [
+          [
+            "🧱 Bata Pertama",
+            "Di bawah 5"
+          ],
+          [
+            "🏗️ Tukang Magang",
+            "5 sampai 9"
+          ],
+          [
+            "🏢 Pembangun Menara",
+            "10 sampai 19"
+          ],
+          [
+            "🌆 Perancang Cakrawala",
+            "20 sampai 29"
+          ],
+          [
+            "🏙️ Master Penumpuk",
+            "30 sampai 39"
+          ],
+          [
+            "👑 Juara Tumpuk",
+            "40 atau lebih"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Game kecil yang menumpuk di puncak tangga lagu aplikasi",
+      "p": [
+        "Menumpuk balok adalah ide arcade lama: di mesin hadiah seperti Stacker, pemain mengatur waktu agar deretan lampu yang bergeser berhenti tepat di atas deretan di bawahnya. Versi satu ketukan yang dikenal kebanyakan orang berasal dari game mobile Stack, yang dirilis Ketchapp pada 2016. Game itu hanya meminta satu hal — ketuk di saat yang tepat — dan menjadi salah satu game yang paling banyak diunduh tahun itu, lalu ditiru dalam puluhan versi.",
+        "Idenya berhasil karena umpan baliknya instan: kamu langsung melihat bagian yang menjorok terpotong begitu salah waktu, dan melihat jatuhan sempurna terkunci dengan kilatan emas. Versi di sini membawa ide yang sama, gratis di browsermu, dengan menara pelangi yang menjulang ke langit selama kamu bermain."
+      ]
+    },
+    {
+      "h": "Tips menumpuk lebih tinggi",
+      "ol": [
+        "Perhatikan baloknya, bukan menaranya. Jatuhkan saat balok yang berayun sejajar dengan balok di bawahnya, bukan saat mencapai tepi.",
+        "Lebih baik sedikit terlalu cepat daripada terlambat: balok bergerak paling cepat di tengah ayunannya, dan ketukan yang terlambat kebablasan lebih jauh daripada ketukan yang terlalu cepat.",
+        "Setelah jatuhan yang terpotong, pelan-pelan saja. Menara yang sempit tidak memaafkan apa pun, jadi tunggu balok kembali ke tengah sebelum menjatuhkannya.",
+        "Kejar jatuhan sempurna, bukan kecepatan. Jatuhan sempurna menjaga menaramu tetap lebar, dan menara yang lebar jauh lebih berharga daripada dua balok yang dijatuhkan terburu-buru.",
+        "Di HP, pegang perangkat dengan dua tangan dan ketuk dengan jempol. Ketukan adalah inti permainan, jadi biarkan jempolmu siaga di atas layar."
+      ]
+    },
+    {
+      "h": "Game arcade lainnya",
+      "p": [
+        "Untuk klasik satu ketukan lainnya, kepakkan burung kecil melewati pipa di [[flying-bird]]. Kalau lebih suka membersihkan papan daripada membangun menara, geser ubin dan kejar 2048 di [[2048]]. Semua game cepat yang bikin ingin main sekali lagi ada di [[cat:arcade|game arcade]]."
+      ]
+    },
+    {
+      "h": "Pertanyaan",
+      "faq": [
+        [
+          "Bagaimana cara menjatuhkan balok?",
+          "Ketuk di mana saja di area permainan, klik, atau tekan Space, Panah Bawah, atau Enter. Setiap ketukan menjatuhkan balok yang berayun sekali."
+        ],
+        [
+          "Apa yang terjadi kalau balok menjorok keluar dari tepi?",
+          "Bagian yang menjorok terpotong dan jatuh. Menara hanya menyimpan bagian yang mendarat, jadi makin sempit di setiap jatuhan yang meleset dari tengah."
+        ],
+        [
+          "Apa itu jatuhan sempurna?",
+          "Jatuhan yang mendarat hampir tepat di atas balok di bawahnya, dengan selisih beberapa piksel saja. Balok langsung terkunci, menara tetap selebar semula, dan kombo sempurnamu bertambah."
+        ],
+        [
+          "Apakah balok berayun makin cepat?",
+          "Ya. Awalnya sekitar 150 piksel per detik dan sedikit lebih cepat di setiap balok yang kamu tumpuk, hingga sekitar 380 piksel per detik."
+        ],
+        [
+          "Apakah menara terbaikku disimpan?",
+          "Ya. Tumpukan terbaikmu disimpan di browser ini pada perangkat ini, dan ditampilkan di bagian atas layar serta di kartu mulai."
+        ],
+        [
+          "Bisakah permainan dijeda?",
+          "Bisa. Pakai tombol jeda di bagian atas, dan permainan juga berhenti sendiri kalau kamu pindah ke tab atau aplikasi lain, jadi balok tidak akan jatuh saat kamu tidak melihat."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Tumpuk Balok: portal Indonesia (Playgama, FRVR Indonesia dengan tag stacking) memakai nama Inggris \"Stack\"/\"Stack Tower\"; dipilih padanan Indonesia yang paling jelas, nama Inggris masuk aka."
+}

@@ -1,0 +1,72 @@
+{
+  "title": "Tris 4x4",
+  "aka": ["tris 4x4 online", "tris quattro in fila", "tris 4 in fila", "tris grande", "tris 4 per 4", "tic tac toe 4x4", "filetto 4x4", "tris 4x4 contro il computer"],
+  "seoTitle": "Tris 4x4 – Gioca gratis online a quattro in fila",
+  "description": "Gioca gratis a Tris 4x4: sulla griglia più grande vince chi fa quattro in fila. Contro il computer o con un amico, online o sullo stesso schermo.",
+  "tagline": "La griglia più grande. Vince chi fa quattro in fila.",
+  "time": "1 min",
+  "lede": "Il tris su una griglia 4×4, dove per vincere servono quattro simboli in fila. Il gioco classico (in [[tic-tac-toe]]) tra due bravi giocatori finisce per forza in parità; la griglia più grande lascia spazio a veri attacchi, trappole e rimonte.",
+  "controls": [
+    ["Clicca o tocca", "Metti il tuo simbolo"],
+    ["Frecce, poi Enter", "Spostati tra le caselle e metti il simbolo"]
+  ],
+  "sections": [
+    {
+      "h": "Regole",
+      "p": [
+        "I giocatori mettono a turno il proprio simbolo, X o O, su una griglia 4×4. Vince il primo che fa quattro in fila in orizzontale, in verticale o in diagonale. Le linee vincenti sono solo dieci: quattro righe, quattro colonne e le due diagonali lunghe. Se tutte e sedici le caselle si riempiono senza una fila da quattro, la partita è patta.",
+        "In questa versione tu sei la X contro il computer. La prima mossa cambia a ogni partita, quindi a volte inizia il computer."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Comandi"
+    },
+    {
+      "h": "Come si gioca sulla griglia grande",
+      "ol": [
+        "Vinci: se hai tre in fila e la quarta casella è libera, prendila.",
+        "Blocca: se l'avversario ha tre in fila, prendi la quarta casella. In quel turno nient'altro conta.",
+        "Prendi le caselle che stanno su tre linee: le quattro caselle centrali e i quattro angoli fanno parte ciascuno di tre delle dieci linee. Le caselle laterali solo di due.",
+        "Crea una doppia minaccia: punta a una mossa che faccia tre in fila su due linee contemporaneamente. Se ne può bloccare solo una.",
+        "Tieni d'occhio presto le diagonali. Visto che sono solo due, è facile non accorgersi di una diagonale che si riempie in silenzio."
+      ],
+      "p": [
+        "Sulla griglia 3×3 il gioco perfetto finisce sempre in parità. Sulla 4×4 un singolo errore non è fatale, ma una fila da tre con la quarta casella libera è una minaccia carica: va neutralizzata subito. Ecco alcune abitudini che fanno vincere:"
+      ]
+    },
+    {
+      "dl": [
+        ["Facile", "Gioca quasi a caso. A volte vede una mossa vincente e raramente blocca le tue. Ideale per imparare la griglia grande."],
+        ["Medio", "Vince quando vede l'occasione e di solito blocca le tue linee, ma guarda solo un paio di mosse avanti, quindi una doppia minaccia può sorprenderlo."],
+        ["Difficile", "Prima di ogni mossa esamina migliaia di posizioni future, entro un rigido limite di tempo. È fortissimo, ma sulla griglia 4×4 non è perfetto come nella versione 3×3, quindi si può battere."]
+      ],
+      "h": "Livelli di difficoltà"
+    },
+    {
+      "h": "Perché quattro in fila?",
+      "p": [
+        "Il tris su una griglia piccola è un gioco risolto: due giocatori attenti pareggiano sempre. Portare l'obiettivo a quattro in fila su una griglia 4×4 mantiene le stesse regole semplici ma apre il gioco, un po' come fece Connect Four (1974) per i giochi a gettoni impilati, e come Qubic, il gioco di quattro in fila su un cubo 4×4×4 degli anni '60.",
+        "Se preferisci l'originale, il classico 3×3 è [[tic-tac-toe]]."
+      ]
+    },
+    {
+      "h": "Altri giochi da provare",
+      "p": [
+        "Inizia dall'originale [[tic-tac-toe]], oppure gioca a [[rock-paper-scissors]] e [[memory-match]] con un amico sullo stesso schermo. Altri giochi per due li trovi in [[cat:two-player|giochi a 2 giocatori]], e altri giochi di ragionamento in [[cat:strategy|giochi di strategia]]."
+      ]
+    },
+    {
+      "faq": [
+        ["Come si vince a Tris 4x4?", "Metti quattro dei tuoi simboli in fila: in orizzontale, in verticale o in diagonale. La griglia ha dieci linee vincenti: quattro righe, quattro colonne e le due diagonali lunghe. Se tutte e sedici le caselle si riempiono senza una fila da quattro, la partita è patta."],
+        ["Cos'è una griglia di tris 4x4?", "Una griglia 4×4 con sedici caselle, sette in più del classico 3×3. Per vincere servono quattro simboli in fila invece di tre, e questo lascia spazio a veri attacchi, trappole e rimonte."],
+        ["In cosa è diverso dal tris normale?", "La griglia è 4×4 invece di 3×3 e per vincere servono quattro simboli in fila invece di tre. Tutto il resto (turni, pareggi, modalità) funziona allo stesso modo."],
+        ["Come gioco con un amico?", "In due modi. Per giocare online, tocca Gioca online sotto la griglia e manda il link al tuo amico: la partita inizia appena lo apre, e potete continuare a giocare insieme altre partite. Per giocare sullo stesso dispositivo, apri le opzioni e scegli 2 giocatori. Inizia la X, poi la O."],
+        ["Il livello Difficile si può battere?", "Sì. Sulla griglia grande il computer cerca fin dove glielo permette il suo limite di tempo invece di risolvere tutto il gioco, quindi una doppia minaccia ben costruita può batterlo. Sulla griglia 3×3, Difficile non perde mai."],
+        ["Il mio punteggio viene salvato?", "Sì. Vittorie, sconfitte e pareggi vengono contati sul tuo dispositivo, separatamente per ogni modalità e difficoltà."]
+      ],
+      "h": "Domande"
+    }
+  ],
+  "nameNote": "«Tris 4x4»: il tic tac toe in Italia si chiama tris (Sisal, App Store IT) e la variante 4x4 è proposta come «Tris 4x4» (itch.io c8erbero, skich.app/it «Tris Advanced Tic Tac Toe 4x4»)."
+}

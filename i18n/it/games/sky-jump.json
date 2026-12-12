@@ -1,0 +1,92 @@
+{
+  "title": "Salto nel cielo",
+  "aka": ["gioco di salti", "giochi di salto", "gioco di salti senza fine", "salta sulle piattaforme", "gioco del salto infinito", "gioco del saltatore", "doodle jump", "doodle jump online"],
+  "seoTitle": "Salto nel cielo – Gioco di salti senza fine gratis",
+  "description": "Gioca gratis a Salto nel cielo: il saltatore rimbalza da solo, tu lo guidi. Sali di piattaforma in piattaforma tra le nuvole e prendi le molle.",
+  "tagline": "Rimbalza più in alto. Guida il saltatore. Non guardare giù.",
+  "time": "1 min",
+  "lede": "Il classico da tasca, direttamente nel browser. Il tuo piccolo saltatore verde rimbalza da solo, su per un cielo luminoso pieno di nuvole, e tu devi solo guidarlo. Le piattaforme verdi sono sicure, quelle blu scivolano di lato, quelle marroni si sbriciolano sotto i piedi e una molla ti spara in alto il doppio. All'inizio è tranquillo, con piattaforme larghe e vicine, ma più sali e più si allontanano. Basta un atterraggio sbagliato e vince la gravità.",
+  "controls": [
+    ["Freccia sinistra / destra o A / D", "Guida il saltatore in aria"],
+    ["Trascina il dito o il mouse", "Il saltatore va verso il dito"],
+    ["Pulsante di pausa in alto", "Metti in pausa la scalata (si ferma da sola anche se cambi scheda)"],
+    ["Pulsante per saltare di nuovo", "Inizia una nuova scalata"]
+  ],
+  "sections": [
+    {
+      "h": "Come si gioca a Salto nel cielo",
+      "p": [
+        "Premi il pulsante per iniziare e il saltatore comincia a rimbalzare sulla piattaforma più bassa. Salta da solo: non devi mai premere niente per saltare. Guidalo a sinistra e a destra con le frecce (oppure A e D), o trascina il dito o il mouse sul gioco, e il saltatore si sposterà verso il dito. Quando atterra su una piattaforma rimbalza subito in su, quindi il tuo compito è trovarti sopra la piattaforma successiva quando ricade.",
+        "La visuale ti segue verso l'alto e l'altezza diventa punteggio: un punto ogni dieci pixel di salita. Se manchi una piattaforma e cadi sotto il bordo dello schermo, la scalata è finita. Il tuo record viene salvato su questo dispositivo, quindi c'è sempre un punteggio più alto da battere."
+      ]
+    },
+    { "h": "Comandi", "controls": true },
+    {
+      "h": "Piattaforme, molle e colori",
+      "p": [
+        "Ogni piattaforma è di uno di tre tipi. Le piattaforme verdi sono solide e sicure: sono quelle di cui ti puoi fidare. Le blu scivolano da una parte all'altra, quindi devi calcolare l'atterraggio e mirare a dove sarà la piattaforma, non a dove si trova adesso. Le marroni sono crepate: si sbriciolano appena le tocchi e ci passi attraverso, quindi usale solo quando non c'è nient'altro su cui atterrare.",
+        "Su alcune piattaforme verdi c'è una molla. Atterraci sopra e schizzi in alto circa il doppio di un rimbalzo normale: è così che superi i grandi vuoti che si aprono più su nel cielo. Le molle compaiono solo dopo che sei salito un po', e conviene andarle a prendere anche quando sono fuori dalla tua traiettoria."
+      ],
+      "table": {
+        "head": ["Piattaforma", "Cosa fa"],
+        "rows": [
+          ["🟢 Verde", "Solida e sicura: rimbalzi come sempre"],
+          ["🔵 Blu", "Scivola di lato: calcola l'atterraggio"],
+          ["🟤 Marrone", "Si sbriciola all'atterraggio: ci cadi attraverso"],
+          ["🌀 Molla", "Ti lancia circa il doppio più in alto"]
+        ]
+      }
+    },
+    {
+      "h": "Gradi dello scalatore",
+      "table": {
+        "head": ["Grado", "Punti"],
+        "rows": [
+          ["🌱 Primo saltello", "Meno di 100"],
+          ["🐸 Piccolo saltatore", "Da 100 a 299"],
+          ["☁️ Scalanuvole", "Da 300 a 599"],
+          ["🚀 Razzo del cielo", "Da 600 a 999"],
+          ["💎 Alta quota", "Da 1.000 a 1.499"],
+          ["👑 Campione del cielo", "1.500 o più"]
+        ]
+      }
+    },
+    {
+      "h": "Da uno schizzo sul telefono a un fenomeno",
+      "p": [
+        "Doodle Jump è uscito nel 2009, creato dallo studio croato Lima Sky, fondato dai fratelli Igor e Marko Pušenjak. È stato uno dei primi giochi pensati davvero per il telefono: il personaggio rimbalza da solo e lo guidi inclinando il dispositivo, quindi si poteva giocare con una mano sola in autobus, senza nessun pulsante.",
+        "È diventato uno dei giochi per cellulare più venduti della sua epoca, e la sua idea semplicissima (salire più in alto possibile, un rimbalzo alla volta) è stata copiata da innumerevoli giochi di salti. Questa versione mantiene la stessa idea: nessun pulsante per saltare, solo la guida, le molle e il cielo che si allontana sempre di più."
+      ]
+    },
+    {
+      "h": "Consigli per salire più in alto",
+      "ol": [
+        "Guida in anticipo. Il saltatore è sempre in salita o in discesa, quindi decidi dov'è la prossima piattaforma mentre stai ancora salendo, non mentre cadi.",
+        "Sfrutta i bordi. Il saltatore ricompare dall'altro lato dello schermo, quindi una piattaforma appena oltre il bordo sinistro si raggiunge uscendo dal bordo destro.",
+        "Atterra al centro delle piattaforme blu. Una piattaforma che scivola continua a muoversi anche dopo che sei atterrato, e un atterraggio vicino al bordo può farti scivolare via.",
+        "Prendi la molla anche se è fuori dalla tua traiettoria. Un rimbalzo sulla molla copre circa il doppio dell'altezza di un salto normale e ti dà il tempo di individuare la piattaforma successiva.",
+        "Tieni d'occhio le linee tratteggiate dell'altezza. Compaiono ogni 500 punti di salita e ti dicono quanto sei in alto, e quanto si sono allontanate le piattaforme."
+      ]
+    },
+    {
+      "h": "Altri giochi arcade",
+      "p": [
+        "Per un altro classico da \"ancora una partita\", sbatti le ali tra i tubi in [[flying-bird]]. Se preferisci distruggere invece di salire, abbatti il muro in [[brick-breaker]]. Trovi tutti i giochi veloci da \"ancora una partita\" nei [[cat:arcade|giochi arcade]]."
+      ]
+    },
+    {
+      "h": "Domande",
+      "faq": [
+        ["Come si muove il saltatore?", "Con freccia sinistra e freccia destra (oppure A e D), o trascinando il dito o il mouse sul gioco. Il saltatore si sposta verso il dito e, se esce da un lato dello schermo, ricompare dall'altro."],
+        ["Devo premere qualcosa per saltare?", "No. Il saltatore rimbalza da solo ogni volta che atterra su una piattaforma. Il tuo unico compito è guidarlo sulla piattaforma successiva."],
+        ["Cosa significano i colori delle piattaforme?", "Le verdi sono solide e sicure. Le blu scivolano da una parte all'altra. Le marroni si sbriciolano appena ci atterri e ci cadi attraverso: usale solo come ultima risorsa."],
+        ["A cosa serve la molla?", "Una molla sopra una piattaforma ti lancia molto più in alto di un rimbalzo normale, circa il doppio. Prendila quando le piattaforme sopra di te sono molto distanti."],
+        ["Cosa succede se manco una piattaforma?", "Cadi. Se finisci sotto il bordo inferiore dello schermo la scalata è finita, e vedi l'altezza raggiunta, i punti e il tuo grado da scalatore."],
+        ["Come si calcola il punteggio?", "Un punto ogni dieci pixel di salita, quindi 100 punti sono circa mille pixel. Il tuo record viene salvato in questo browser su questo dispositivo."],
+        ["Posso mettere in pausa?", "Sì. Usa il pulsante di pausa in alto; la scalata si ferma da sola anche se passi a un'altra scheda o a un'altra app, così non cadi mai mentre non guardi."],
+        ["È il Doodle Jump ufficiale?", "No. Salto nel cielo è un gioco nostro, creato per questo sito e ispirato a un genere classico. Non è affiliato né approvato da Lima Sky. Doodle Jump è un marchio del rispettivo proprietario."]
+      ]
+    }
+  ],
+  "nameNote": "«Salto nel cielo»: nome descrittivo senza marchi; in italiano il genere non ha un nome proprio oltre alla marca Doodle Jump (Chrome Web Store IT: «Doodle Jump – Gioco di salti senza fine»; Poki IT lo mette tra i «Giochi di Piattaforma»), quindi «gioco di salti» e la marca vanno in aka."
+}

@@ -1,0 +1,90 @@
+{
+  "title": "Jeu de la pastèque",
+  "aka": ["jeux de pastèque", "fusion de fruits", "fusionner des fruits", "jeu de fusion de fruits", "suika game", "suika", "watermelon game", "fruit merge"],
+  "seoTitle": "Jeu de la pastèque – Fusionnez les fruits, gratuit en ligne",
+  "description": "Jeu de la pastèque gratuit : lâchez des fruits dans le bocal, réunissez deux fruits identiques pour en faire un plus gros, jusqu'à la pastèque.",
+  "tagline": "Lâchez, cognez, fusionnez : faites pousser une pastèque.",
+  "time": "5–15 min",
+  "lede": "Un casse-tête rebondissant et juteux, avec une vraie physique. Lâchez de petits fruits dans le bocal : quand deux fruits identiques se touchent, ils fusionnent en un fruit plus gros, et une fusion peut en déclencher une autre. Grimpez les échelons, de la minuscule myrtille à la pastèque géante, avant que le bocal ne déborde.",
+  "controls": [
+    ["Bougez la souris ou le doigt", "Placer le fruit au-dessus du bocal"],
+    ["Cliquez ou levez le doigt", "Lâcher le fruit"],
+    ["Flèches ou A et D", "Viser au clavier"],
+    ["Espace, Entrée ou flèche bas", "Lâcher"]
+  ],
+  "sections": [
+    {
+      "h": "Comment jouer au jeu de la pastèque",
+      "p": [
+        "Placez le fruit en haut du bocal et lâchez-le. Les fruits roulent, se cognent et s'empilent comme de vrais objets. Quand deux fruits de la même sorte se touchent, ils fusionnent en un seul fruit de la taille au-dessus, à l'endroit exact où ils se sont rencontrés, et le bocal libère de la place.",
+        "Seuls les cinq plus petits fruits peuvent être lâchés ; tous les plus gros doivent être obtenus par fusion. La partie se termine quand les fruits s'empilent au-dessus de la ligne pointillée en haut et y restent environ deux secondes. La ligne clignote d'abord en rouge pour vous prévenir."
+      ]
+    },
+    { "h": "Commandes", "controls": true },
+    {
+      "h": "L'échelle des fruits et les points",
+      "p": [
+        "Chaque fusion rapporte les points du fruit qu'elle crée. La bande sous le bocal montre toute l'échelle et allume chaque fruit que vous avez déjà obtenu pendant la partie."
+      ],
+      "table": {
+        "head": ["Échelon", "Fruit", "Points pour l'obtenir"],
+        "rows": [
+          ["1", "Myrtille", "Lâchée dans le bocal"],
+          ["2", "Cerise", "3"],
+          ["3", "Fraise", "6"],
+          ["4", "Citron vert", "10"],
+          ["5", "Prune", "15"],
+          ["6", "Orange", "21"],
+          ["7", "Pomme", "28"],
+          ["8", "Pêche", "36"],
+          ["9", "Mangue", "45"],
+          ["10", "Noix de coco", "55"],
+          ["11", "Melon", "66"],
+          ["12", "Pastèque", "78"],
+          ["Deux pastèques", "Elles disparaissent toutes les deux", "200"]
+        ]
+      }
+    },
+    {
+      "h": "Chaînes et combos",
+      "p": [
+        "Un nouveau fruit apparaît là où ses deux parents se sont rencontrés, et il est plus gros que chacun d'eux : il touche donc souvent un autre fruit de sa taille et fusionne à nouveau. Trois fusions ou plus en une seconde environ forment un combo, et chaque fusion d'un combo rapporte le double.",
+        "Le fruit suivant est affiché en haut : vous savez toujours ce qui arrive. Les myrtilles et les cerises sont les plus fréquentes ; la prune, le plus gros fruit qu'on puisse lâcher, n'arrive qu'environ une fois sur vingt."
+      ]
+    },
+    {
+      "h": "Astuces pour un gros score",
+      "ol": [
+        "Construisez dans un coin. Gardez votre plus gros fruit au fond d'un côté et faites décroître les tailles en vous éloignant, comme un escalier.",
+        "N'enterrez pas les petits fruits sous les gros. Une myrtille coincée au fond ne retrouvera jamais sa partenaire.",
+        "Lâchez chaque fruit à côté de son double, pas au sommet de la pile. Les fruits glissent sur les sommets arrondis de façon imprévisible.",
+        "Gardez le milieu du bocal plus bas que les côtés : les nouveaux fruits rouleront vers les paires que vous préparez.",
+        "Servez-vous de l'aperçu du fruit suivant pour prévoir deux lâchers à l'avance.",
+        "Quand la ligne commence à clignoter, lâchez de petits fruits là où ils peuvent fusionner tout de suite. Une fusion rapide fait baisser la pile."
+      ]
+    },
+    {
+      "h": "Un moteur physique fait maison",
+      "p": [
+        "Chaque fruit est un cercle dans une petite simulation physique qui tourne huit fois à chaque rafraîchissement de l'écran : la gravité attire les fruits, les fruits qui se chevauchent se repoussent en proportion de leur taille, et les parois et le fond du bocal retiennent le tout. Les gros fruits bousculent davantage les petits que l'inverse : voilà pourquoi un melon tout neuf peut soulever la moitié du bocal.",
+        "Les fruits eux-mêmes sont dessinés par le code, avec leurs petites frimousses, et peints une seule fois par taille d'écran pour que le jeu reste fluide sur téléphone."
+      ]
+    },
+    {
+      "h": "Plus de jeux à essayer",
+      "p": [
+        "Si fusionner est votre moment préféré, essayez [[2048]], où les gemmes identiques s'assemblent pour en former de plus grosses. Pour un casse-tête sans physique, remplissez des lignes dans [[block-puzzle]]. D'autres jeux détente vous attendent dans [[cat:casual|jeux détente]]."
+      ]
+    },
+    {
+      "h": "Questions",
+      "faq": [
+        ["Peut-on vraiment obtenir une pastèque ?", "Oui, mais il faut de la patience. Il faut l'équivalent de 2 048 myrtilles en fusions : une bonne organisation compte plus que la chance."],
+        ["Ma partie est-elle sauvegardée ?", "Oui. La position de chaque fruit et votre score sont enregistrés sur cet appareil toutes les deux ou trois secondes : vous pouvez fermer la page et reprendre plus tard."],
+        ["Pourquoi ai-je perdu alors que le fruit n'a dépassé la ligne qu'un instant ?", "Un fruit doit rester au-dessus de la ligne environ deux secondes, et un fruit que vous venez de lâcher ne compte pas tant qu'il tombe. C'est une pile qui se stabilise au-dessus de la ligne qui met fin à la partie."],
+        ["Peut-on jouer au clavier ?", "Oui. Visez avec les flèches ou A et D, et lâchez avec Espace, Entrée ou la flèche bas."]
+      ]
+    }
+  ],
+  "nameNote": "« Jeu de la pastèque » : c'est ainsi que les francophones appellent ce genre né avec Suika Game (Poki FR : catégorie « Jeux de Pastèque », Playgama FR : catégorie « pastèque », App Store : « Jeux Pastèque Suika ») ; « fusion de fruits » et Suika Game vont dans aka."
+}

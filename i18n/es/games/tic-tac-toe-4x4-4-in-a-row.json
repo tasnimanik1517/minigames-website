@@ -1,0 +1,72 @@
+{
+  "title": "Tres en raya 4x4",
+  "aka": ["juego del gato 4x4", "tres en línea 4x4", "gato 4x4", "ta-te-ti 4x4", "tic tac toe 4x4", "cuatro en raya 4x4", "tres en raya gigante", "tres en raya cuatro en línea"],
+  "seoTitle": "Tres en raya 4x4 – Juega 4 en línea online gratis",
+  "description": "Juega gratis al Tres en raya 4x4 online: en el tablero de 4×4 gana quien hace cuatro en línea. Contra la computadora o con un amigo.",
+  "tagline": "El tablero grande. Gana quien hace cuatro en línea.",
+  "time": "1 min",
+  "lede": "El tres en raya en un tablero de 4×4, donde necesitas cuatro en línea para ganar. El juego clásico (en [[tic-tac-toe]]) acaba siempre en empate entre buenos jugadores; el tablero grande deja sitio para ataques de verdad, trampas y remontadas.",
+  "controls": [
+    ["Haz clic o toca", "Poner tu símbolo"],
+    ["Flechas y luego Enter", "Moverte entre las casillas y poner"]
+  ],
+  "sections": [
+    {
+      "h": "Reglas",
+      "p": [
+        "Los jugadores ponen por turnos su símbolo, X u O, en una cuadrícula de 4×4. Gana el primero que consigue cuatro en línea, en horizontal, en vertical o en diagonal. Solo hay diez líneas ganadoras: cuatro filas, cuatro columnas y las dos diagonales largas. Si las dieciséis casillas se llenan sin ninguna línea de cuatro, la ronda acaba en empate.",
+        "En esta versión tú eres la X contra la computadora. El primer turno cambia en cada ronda, así que a veces empieza la computadora."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Controles"
+    },
+    {
+      "h": "Cómo se juega en el tablero grande",
+      "ol": [
+        "Ganar: si tienes tres en línea y la cuarta casilla está libre, ocúpala.",
+        "Bloquear: si tu rival tiene tres en línea, ocupa la cuarta casilla. En ese turno no importa nada más.",
+        "Ocupa las casillas que están en tres líneas: las cuatro casillas centrales y las cuatro esquinas pertenecen cada una a tres de las diez líneas. Las casillas laterales solo pertenecen a dos.",
+        "Crea una doble amenaza: busca una jugada que haga tres en línea en dos líneas a la vez. Solo se puede bloquear una.",
+        "Vigila las diagonales desde el principio. Como solo hay dos, es fácil no ver cómo una diagonal se va llenando en silencio."
+      ],
+      "p": [
+        "En un tablero de 3×3, el juego perfecto siempre acaba en empate. En el de 4×4 un solo error no es fatal, pero una línea de tres con la cuarta casilla libre es una amenaza cargada: hay que responderla de inmediato. Unos cuantos hábitos ganan partidas aquí:"
+      ]
+    },
+    {
+      "dl": [
+        ["Fácil", "Juega casi al azar. A veces ve una jugada ganadora y rara vez bloquea las tuyas. Ideal para aprender el tablero grande."],
+        ["Medio", "Gana cuando ve la ocasión y suele bloquear tus líneas, pero solo mira un par de jugadas por delante, así que una doble amenaza puede sorprenderlo."],
+        ["Difícil", "Analiza miles de posiciones por delante antes de cada jugada, dentro de un tiempo límite estricto. Es muy fuerte, pero en el tablero de 4×4 no es perfecto como en la versión de 3×3, así que se le puede ganar."]
+      ],
+      "h": "Niveles de dificultad"
+    },
+    {
+      "h": "¿Por qué cuatro en línea?",
+      "p": [
+        "El tres en línea en un tablero pequeño está resuelto: dos jugadores cuidadosos siempre empatan. Subir el objetivo a cuatro en línea en un tablero de 4×4 mantiene las mismas reglas sencillas pero abre el juego, un poco como hizo Connect Four (1974) con los juegos de apilar fichas, y como Qubic, el juego de cuatro en línea en 4×4×4 de los años 60.",
+        "Si prefieres el original, el clásico de 3×3 es [[tic-tac-toe]]."
+      ]
+    },
+    {
+      "h": "Más juegos para probar",
+      "p": [
+        "Empieza por el [[tic-tac-toe]] original, o juega a [[rock-paper-scissors]] y [[memory-match]] con un amigo en una pantalla. Hay más juegos para dos en [[cat:two-player|juegos de 2 jugadores]] y más juegos para pensar en [[cat:strategy|juegos de estrategia]]."
+      ]
+    },
+    {
+      "faq": [
+        ["¿Cómo se gana al Tres en raya 4x4?", "Consigue cuatro de tus símbolos en línea: en horizontal, en vertical o en diagonal. El tablero tiene diez líneas ganadoras: cuatro filas, cuatro columnas y las dos diagonales largas. Si las dieciséis casillas se llenan sin ninguna línea de cuatro, la ronda acaba en empate."],
+        ["¿Qué es un tablero de tres en raya 4x4?", "Una cuadrícula de 4×4 con dieciséis casillas, siete más que el tablero clásico de 3×3. Necesitas cuatro símbolos en línea para ganar en lugar de tres, lo que deja sitio para ataques de verdad, trampas y remontadas."],
+        ["¿En qué se diferencia del tres en raya normal?", "El tablero es de 4×4 en lugar de 3×3 y necesitas cuatro símbolos en línea para ganar en lugar de tres. Todo lo demás (turnos, empates, modos) funciona igual."],
+        ["¿Cómo juego con un amigo?", "De dos formas. Para jugar online, toca Jugar online bajo el tablero y envíale el enlace a tu amigo: la partida empieza en cuanto lo abre, y podrás seguir jugando rondas con tu amigo. Para compartir un dispositivo, abre las opciones y elige 2 jugadores. Empieza la X y luego la O."],
+        ["¿Se puede ganar al modo Difícil?", "Sí. En el tablero grande, la computadora busca tan a fondo como le permite su tiempo límite en lugar de resolver la partida entera, así que una doble amenaza bien construida puede ganarle. En el tablero de 3×3, el modo Difícil nunca pierde."],
+        ["¿Se guarda mi marcador?", "Sí. Las victorias, derrotas y empates se cuentan en tu dispositivo, por separado para cada modo y dificultad."]
+      ],
+      "h": "Preguntas frecuentes"
+    }
+  ],
+  "nameNote": "«Tres en raya 4x4»: mismo nombre base que el juego clásico (Tres en raya) con el tamaño del tablero, como se busca en español («tres en raya 4x4», «gato 4x4»); variantes locales en aka."
+}

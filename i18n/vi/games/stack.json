@@ -1,0 +1,81 @@
+{
+  "title": "Xây Tháp",
+  "aka": ["game xây tháp", "xếp khối xây tháp", "game xếp tháp", "chồng khối", "game chồng gạch", "xếp gạch lên cao", "stack", "game stack", "xây tháp online"],
+  "seoTitle": "Xây Tháp – Chơi Game Xếp Khối Chồng Tháp Online",
+  "description": "Chơi Xây Tháp miễn phí: chạm để thả khối đang đung đưa lên tháp và xây cao nhất có thể. Thả hoàn hảo giữ tháp rộng – trượt một lần là thua.",
+  "tagline": "Chạm để thả. Xây thật cao. Đừng trượt.",
+  "time": "1 phút",
+  "lede": "Game xây tháp một chạm, ngay trên trình duyệt. Một khối đung đưa qua lại phía trên tòa tháp, và một lần chạm là thả nó xuống. Thả thật ngay ngắn thì tháp cao thêm; thả lệch thì phần thừa bị cắt mất, để lại tòa tháp hẹp hơn cho bạn xây tiếp. Mỗi khối đổi màu khi tháp lên cao, khối đung đưa ngày càng nhanh, và trượt hẳn một lần là hết lượt. Năm giây là học xong, và chỉ một lần thả hoàn hảo là bạn đã ghiền.",
+  "controls": [
+    ["Chạm, nhấp chuột hoặc nhấn Space", "Thả khối đang đung đưa xuống tháp"],
+    ["Phím mũi tên xuống hoặc Enter", "Cũng để thả khối"],
+    ["Nút Tạm dừng ở phía trên", "Tạm dừng game (game cũng tự dừng khi bạn chuyển tab)"],
+    ["Nút Xây lại", "Bắt đầu một tòa tháp mới"]
+  ],
+  "sections": [
+    {
+      "h": "Cách chơi Xây Tháp",
+      "p": [
+        "Nhấn Bắt đầu xây và một khối bắt đầu đung đưa sang trái sang phải phía trên tòa tháp. Chạm vào bất cứ đâu, nhấp chuột hoặc nhấn Space để thả nó. Nếu một phần của khối rơi trúng tháp, khối sẽ ở lại: phần chìa ra ngoài mép bị cắt đi và rơi xuống, còn tòa tháp chỉ giữ lại phần đã đáp trúng.",
+        "Mỗi khối bạn xếp được là một điểm, hiện bằng số lớn ở đầu màn hình. Trượt hẳn khỏi tháp là hết lượt: bạn sẽ thấy mình đã xếp bao nhiêu khối, đạt cấp bậc thợ xây nào và có vượt được tòa tháp cao nhất của mình không – kỷ lục này được lưu trên thiết bị."
+      ]
+    },
+    { "controls": true, "h": "Cách điều khiển" },
+    {
+      "h": "Thả hoàn hảo và tòa tháp hẹp dần",
+      "p": [
+        "Thả một khối gần như trùng khít lên khối bên dưới – lệch không quá vài pixel – và nó sẽ khớp vào chỗ, thành một lần thả hoàn hảo. Thả hoàn hảo giữ nguyên bề rộng của tháp, và nhiều lần thả hoàn hảo liên tiếp tạo thành combo, hiện bằng huy hiệu HOÀN HẢO màu vàng. Càng nối được nhiều lần thả hoàn hảo, tháp của bạn càng có thể lên cao.",
+        "Lần thả nào không hoàn hảo cũng làm tháp hẹp đi: phần thừa bị cắt bỏ và mọi khối phía trên đều hẹp hơn. Một tòa tháp rộng 240 pixel lúc đầu có thể chỉ còn là một mảnh mỏng, nên bí quyết thật sự không phải thả nhanh mà là thả thẳng. Khối bắt đầu đung đưa với tốc độ khoảng 150 pixel mỗi giây và nhanh hơn một chút sau mỗi khối bạn xếp, tới khoảng 380 pixel mỗi giây."
+      ]
+    },
+    {
+      "h": "Cấp bậc thợ xây",
+      "table": {
+        "head": ["Cấp bậc", "Số khối đã xếp"],
+        "rows": [
+          ["🧱 Viên Gạch Đầu Tiên", "Dưới 5"],
+          ["🏗️ Thợ Xây Học Việc", "5 đến 9"],
+          ["🏢 Thợ Xây Tháp", "10 đến 19"],
+          ["🌆 Người Dựng Phố", "20 đến 29"],
+          ["🏙️ Bậc Thầy Xếp Khối", "30 đến 39"],
+          ["👑 Vua Xây Tháp", "40 trở lên"]
+        ]
+      }
+    },
+    {
+      "h": "Game nhỏ leo đầu bảng xếp hạng",
+      "p": [
+        "Xếp khối là một ý tưởng arcade lâu đời: trong các máy gắp quà như Stacker, người chơi canh thời điểm để một hàng đèn đang trượt dừng ngay trên hàng bên dưới. Phiên bản một chạm mà nhiều người biết đến nhất là game di động Stack, do Ketchapp phát hành năm 2016. Game chỉ đòi hỏi đúng một việc – chạm đúng lúc – và trở thành một trong những game được tải nhiều nhất năm đó, bị nhái lại hàng chục phiên bản.",
+        "Ý tưởng này hiệu quả vì phản hồi đến ngay lập tức: bạn thấy phần thừa bị cắt đi đúng lúc mình thả sai nhịp, và thấy một lần thả hoàn hảo khớp vào chỗ kèm một tia sáng vàng. Phiên bản ở đây là cùng ý tưởng đó, miễn phí trên trình duyệt, với một tòa tháp cầu vồng vươn lên bầu trời khi bạn chơi."
+      ]
+    },
+    {
+      "h": "Mẹo để xây cao hơn",
+      "ol": [
+        "Nhìn khối, đừng nhìn tháp. Thả khi khối đang đung đưa thẳng hàng với khối bên dưới, đừng đợi nó chạm mép.",
+        "Thả sớm một chút còn hơn muộn: khối di chuyển nhanh nhất ở giữa nhịp đung đưa, và chạm muộn sẽ lệch xa hơn chạm sớm.",
+        "Sau một lần thả bị cắt, hãy chậm lại. Tháp hẹp không tha thứ lỗi nào, nên hãy đợi khối quay lại giữa rồi mới thả.",
+        "Săn những lần thả hoàn hảo, đừng ham tốc độ. Thả hoàn hảo giữ tháp rộng, và một tòa tháp rộng đáng giá hơn nhiều so với hai khối thả vội.",
+        "Trên điện thoại, cầm máy bằng cả hai tay và chạm bằng ngón cái. Cả game chỉ là cú chạm, nên hãy giữ ngón cái lơ lửng sẵn trên màn hình."
+      ]
+    },
+    {
+      "h": "Thêm game arcade",
+      "p": [
+        "Muốn thêm một game một chạm kinh điển, hãy cho chú chim nhỏ vỗ cánh bay qua các ống trong [[flying-bird]]. Nếu thích dọn bảng hơn là xây tháp, hãy trượt ô và săn số 2048 trong [[2048]]. Mọi game nhanh, chơi thêm ván nữa đều có trong [[cat:arcade|game arcade]]."
+      ]
+    },
+    {
+      "h": "Câu hỏi thường gặp",
+      "faq": [
+        ["Làm sao để thả khối?", "Chạm vào bất cứ đâu trong game, nhấp chuột, hoặc nhấn Space, phím mũi tên xuống hay Enter. Mỗi lần chạm thả khối đang đung đưa một lần."],
+        ["Khối chìa ra ngoài mép thì sao?", "Phần chìa ra bị cắt đi và rơi xuống. Tòa tháp chỉ giữ lại phần đã đáp trúng, nên tháp hẹp dần sau mỗi lần thả lệch."],
+        ["Thả hoàn hảo là gì?", "Là lần thả gần như trùng khít lên khối bên dưới, lệch không quá vài pixel. Khối khớp vào chỗ, tháp giữ nguyên bề rộng, và combo hoàn hảo của bạn tăng lên."],
+        ["Khối có đung đưa nhanh dần không?", "Có. Khối bắt đầu ở khoảng 150 pixel mỗi giây và nhanh hơn một chút sau mỗi khối bạn xếp, tới khoảng 380 pixel mỗi giây."],
+        ["Tòa tháp cao nhất có được lưu không?", "Có. Tòa tháp cao nhất được lưu trong trình duyệt này trên thiết bị này, và hiện ở đầu màn hình cũng như trên thẻ bắt đầu."],
+        ["Có tạm dừng được không?", "Được. Dùng nút Tạm dừng ở phía trên, và game cũng tự dừng khi bạn chuyển sang tab hoặc ứng dụng khác, nên khối không bao giờ rơi lúc bạn không nhìn."]
+      ]
+    }
+  ],
+  "nameNote": "Xây Tháp: tên mô tả tiếng Việt cho game thả khối chồng tháp (\"game xây tháp\", \"xếp khối\"); tên game gốc \"Stack\" chỉ để trong aka."
+}

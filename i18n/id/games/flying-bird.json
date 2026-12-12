@@ -1,0 +1,140 @@
+{
+  "title": "Burung Terbang",
+  "aka": [
+    "game burung terbang",
+    "game burung",
+    "game burung lewat pipa",
+    "game burung kuning",
+    "flappy bird",
+    "game flappy bird online",
+    "game ketuk burung",
+    "flying bird"
+  ],
+  "seoTitle": "Burung Terbang – Game Burung Satu Ketukan Online Gratis",
+  "description": "Main Burung Terbang gratis: ketuk agar burung kuning kecil mengepak melewati pipa hijau. Satu pipa, satu poin. Seberapa jauh kamu bisa terbang?",
+  "tagline": "Ketuk untuk mengepak. Lewati celah pipa. Seberapa jauh kamu bisa terbang?",
+  "time": "1 menit",
+  "lede": "Klasik satu ketukan, langsung di browsermu. Seekor burung kuning kecil, deretan pipa hijau, dan satu tombol: ketuk untuk mengepak. Setiap pipa yang kamu lewati bernilai satu poin, satu ketukan kebanyakan berarti tabrakan, dan pipa-pipanya datang makin cepat seiring makin jauh kamu terbang. Belajarnya cuma sepuluh detik, tapi menguasainya butuh waktu jauh lebih lama, dan penerbangan terbaikmu disimpan, jadi selalu ada satu pipa lagi untuk dikalahkan.",
+  "controls": [
+    [
+      "Ketuk, klik, atau tekan Space",
+      "Mengepakkan sayap burung"
+    ],
+    [
+      "Panah Atas atau W",
+      "Juga untuk mengepak"
+    ],
+    [
+      "Tombol jeda di bagian atas",
+      "Menjeda penerbangan (juga berhenti sendiri kalau kamu pindah tab)"
+    ],
+    [
+      "Tombol kepak lagi",
+      "Memulai penerbangan baru"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cara main Burung Terbang",
+      "p": [
+        "Tekan tombol mulai dan burungnya langsung mengudara. Ketuk di mana saja, klik, atau tekan Space untuk mengepakkan sayapnya dan mengangkatnya sedikit; di antara kepakan, gravitasi menariknya turun lagi. Arahkan burung melewati celah di setiap pipa hijau. Setiap pipa yang berhasil kamu lewati bernilai satu poin, ditampilkan dengan angka besar di bagian atas layar.",
+        "Sentuh pipa atau tanah dan penerbangan berakhir. Kamu akan melihat berapa pipa yang kamu lewati, medali apa yang kamu dapat, dan apakah kamu mengalahkan penerbangan terbaikmu, yang disimpan di perangkat ini."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kontrol"
+    },
+    {
+      "h": "Cara pipa makin cepat",
+      "p": [
+        "Pipa-pipa mulai bergerak ke arah burung dengan kecepatan sekitar 132 piksel per detik, dengan celah 205 piksel untuk dilewati, dan pipa baru datang setiap 265 piksel. Setiap pipa yang kamu lewati membuat pipa berikutnya sedikit lebih cepat, hingga sekitar 200 piksel per detik, jadi penerbangan yang terasa santai di pipa kelima akan terasa serba kilat di pipa ketiga puluh.",
+        "Celah di antara pipa tidak pernah menyempit: tantangannya kecepatan, bukan celah yang makin sempit. Burung jatuh hingga 700 piksel per detik, jadi di akhir penerbangan, satu ketukan yang terlewat bisa membuatnya jatuh lebih jauh daripada yang kamu kira."
+      ]
+    },
+    {
+      "h": "Medali penerbangan",
+      "table": {
+        "head": [
+          "Medali",
+          "Pipa terlewati"
+        ],
+        "rows": [
+          [
+            "🥚 Telur",
+            "Di bawah 10"
+          ],
+          [
+            "🥉 Pengepak Perunggu",
+            "10 sampai 19"
+          ],
+          [
+            "🥈 Pengepak Perak",
+            "20 sampai 29"
+          ],
+          [
+            "🥇 Pengepak Emas",
+            "30 sampai 39"
+          ],
+          [
+            "💎 Pengepak Platinum",
+            "40 atau lebih"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Burung yang menghebohkan internet",
+      "p": [
+        "Flappy Bird dibuat oleh Dong Nguyen, pengembang asal Vietnam yang berkarya dengan nama .GEARS. Ia merilisnya pada Mei 2013, dan selama berbulan-bulan hampir tidak ada yang memperhatikan. Lalu, di awal 2014, game itu melesat ke puncak tangga aplikasi gratis: dilaporkan sudah diunduh lebih dari 50 juta kali, dan di masa puncaknya disebut menghasilkan sekitar $50.000 sehari dari iklan.",
+        "Pada Februari 2014, di puncak ketenarannya, Nguyen menarik game itu, dengan alasan kesuksesannya sudah terlalu berat baginya. Penarikan itu justru membuatnya makin terkenal: HP yang masih terpasang game itu dijual di internet, dan gelombang tiruan membanjiri toko aplikasi. Versi di sini membawa ide yang sama, gratis di browsermu: satu ketukan, satu burung, dan pipa-pipa yang tidak kenal ampun."
+      ]
+    },
+    {
+      "h": "Tips terbang lebih jauh",
+      "ol": [
+        "Kepakkan dengan irama tetap, jangan mengetuk membabi buta. Ketukan pendek yang teratur menjaga burung di dekat tengah celah.",
+        "Bidik bagian tengah setiap celah, bukan bagian atasnya. Burung jatuh cepat di antara ketukan, jadi terbang terlalu tinggi tidak menyisakan ruang untuk jatuh.",
+        "Lihat pipa berikutnya, bukan burungnya. Jarimu sudah hafal iramanya; matamu harus selalu satu pipa di depan.",
+        "Jangan mengepak dua kali berturut-turut kecuali burung sedang jatuh. Kepakan ganda lebih sering membuatnya menabrak pipa atas daripada menyelamatkannya.",
+        "Di HP, pegang perangkat dengan dua tangan dan ketuk dengan jempol. Kalau cuma satu tangan, layarnya goyang di saat yang paling tidak tepat."
+      ]
+    },
+    {
+      "h": "Game arcade lainnya",
+      "p": [
+        "Untuk uji refleks cepat lainnya, lihat seberapa cepat kamu bisa mengetuk saat sinyal muncul di [[reaction-time-test]]. Kalau lebih suka mengarahkan daripada mengepak, makan telur dan tumbuh makin panjang di [[snake]] klasik. Semua game cepat ala pasar malam ada di [[cat:arcade|game arcade]]."
+      ]
+    },
+    {
+      "h": "Pertanyaan",
+      "faq": [
+        [
+          "Bagaimana cara membuat burung terbang?",
+          "Ketuk di mana saja di area permainan, klik, atau tekan Space, Panah Atas, atau W. Setiap ketukan mengepakkan sayap sekali dan mengangkat burung sedikit; di antara ketukan, gravitasi menariknya turun."
+        ],
+        [
+          "Seberapa cepat pipa-pipanya?",
+          "Awalnya sekitar 132 piksel per detik dan bertambah 2 piksel per detik untuk setiap pipa yang kamu lewati, hingga sekitar 200 piksel per detik. Ukuran celahnya tetap sama."
+        ],
+        [
+          "Skor berapa untuk mendapat medali?",
+          "10 pipa mendapat Perunggu, 20 mendapat Perak, 30 mendapat Emas, dan 40 atau lebih mendapat Platinum. Di bawah 10 pipa mendapat medali Telur."
+        ],
+        [
+          "Apakah skor terbaikku disimpan?",
+          "Ya. Penerbangan terbaikmu disimpan di browser ini pada perangkat ini, dan ditampilkan di bagian atas layar serta di kartu mulai."
+        ],
+        [
+          "Bisakah permainan dijeda?",
+          "Bisa. Pakai tombol jeda di bagian atas, dan permainan juga berhenti sendiri kalau kamu pindah ke tab atau aplikasi lain, jadi burungmu tidak akan menabrak saat kamu tidak melihat."
+        ],
+        [
+          "Apakah ini Flappy Bird resmi?",
+          "Bukan. Burung Terbang adalah game buatan kami sendiri untuk situs ini, terinspirasi dari genre klasik. Game ini tidak berafiliasi dengan maupun didukung oleh pemiliknya. Flappy Bird adalah merek dagang milik pemiliknya."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Burung Terbang: pemain Indonesia mencari \"game burung\" / \"game burung terbang\" (judul fan-made Indonesia di itch.io dan Playgama memakai kata burung); dipilih nama deskriptif karena Flappy Bird adalah merek dagang."
+}

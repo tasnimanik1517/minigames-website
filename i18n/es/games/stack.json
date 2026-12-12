@@ -1,0 +1,81 @@
+{
+  "title": "Torre de bloques",
+  "aka": ["stack", "juego stack", "stack online", "apilar bloques", "juego de apilar bloques", "construir una torre", "torre de bloques online", "juego de la torre"],
+  "seoTitle": "Torre de bloques – Juego de apilar bloques online gratis",
+  "description": "Torre de bloques online gratis: toca para soltar el bloque que se balancea sobre la torre y súbela lo más alto posible. Un fallo y se acabó.",
+  "tagline": "Toca para soltar. Apila bien alto. No falles.",
+  "time": "1 min",
+  "lede": "El constructor de torres de un solo toque, en tu navegador. Un bloque se balancea de un lado a otro sobre tu torre, y un toque lo suelta. Si cae bien centrado, la torre crece; si cae descentrado, lo que sobresale se corta y la torre sobre la que sigues construyendo queda más estrecha. Cada bloque cambia de color a medida que la torre sube, el balanceo se acelera y un fallo limpio termina la partida. Se aprende en cinco segundos y basta una caída perfecta para engancharse.",
+  "controls": [
+    ["Toca, haz clic o pulsa Space", "Soltar el bloque que se balancea sobre la torre"],
+    ["Flecha abajo o Enter", "Soltar el bloque también"],
+    ["Botón de pausa arriba", "Pausar la partida (también se pausa sola si cambias de pestaña)"],
+    ["Botón Apilar otra vez", "Empezar una torre nueva"]
+  ],
+  "sections": [
+    {
+      "h": "Cómo jugar a Torre de bloques",
+      "p": [
+        "Pulsa el botón para empezar y un bloque se pone a balancearse a izquierda y derecha sobre la torre. Toca en cualquier parte, haz clic o pulsa Space para soltarlo. Si alguna parte del bloque cae sobre la torre, se queda: la parte que sobresale del borde se corta y cae, y la torre conserva solo la parte que aterrizó.",
+        "Cada bloque que apilas es un punto, y aparece en números grandes en la parte de arriba de la pantalla. Si fallas la torre por completo, se acaba la partida: ves cuántos bloques apilaste, qué rango de constructor te da eso y si superaste tu mejor torre, que se guarda en este dispositivo."
+      ]
+    },
+    { "controls": true, "h": "Controles" },
+    {
+      "h": "Caídas perfectas y la torre que se estrecha",
+      "p": [
+        "Suelta un bloque casi exactamente encima del de abajo (con un margen de pocos píxeles) y encaja en su sitio como una caída perfecta. Una caída perfecta mantiene la torre con todo su ancho, y varias seguidas forman un combo, que se muestra con una insignia dorada PERFECTO. Cuantas más caídas perfectas encadenes, más alta puede crecer tu torre.",
+        "Cualquier caída que no sea perfecta recorta la torre: lo que sobresale se corta y todos los bloques que van encima son más estrechos. Una torre que empieza con 240 píxeles de ancho puede acabar siendo una tirita, así que el juego de verdad no consiste en soltar rápido, sino en soltar recto. El bloque empieza a balancearse a unos 150 píxeles por segundo y acelera un poco con cada bloque que apilas, hasta unos 380 píxeles por segundo."
+      ]
+    },
+    {
+      "h": "Rangos de constructor",
+      "table": {
+        "head": ["Rango", "Bloques apilados"],
+        "rows": [
+          ["🧱 Primer ladrillo", "Menos de 5"],
+          ["🏗️ Aprendiz de constructor", "De 5 a 9"],
+          ["🏢 Constructor de torres", "De 10 a 19"],
+          ["🌆 Creador de rascacielos", "De 20 a 29"],
+          ["🏙️ Maestro apilador", "De 30 a 39"],
+          ["👑 Campeón de la torre", "40 o más"]
+        ]
+      }
+    },
+    {
+      "h": "El pequeño juego que llegó a lo más alto",
+      "p": [
+        "Apilar bloques es una vieja idea de los salones recreativos: en máquinas de premios como Stacker, los jugadores calculan el momento justo para que una fila de luces que se desliza se detenga encima de la fila de abajo. La versión de un solo toque que conoce casi todo el mundo viene del juego para móvil Stack, lanzado por Ketchapp en 2016. Pedía exactamente una cosa (tocar en el momento justo) y se convirtió en uno de los juegos más descargados del año, copiado en decenas de versiones.",
+        "La idea funciona porque la respuesta es inmediata: ves cómo se corta lo que sobresale en cuanto calculas mal una caída, y ves cómo una caída perfecta encaja en su sitio con un destello dorado. La versión de aquí es la misma idea, gratis en tu navegador, con una torre arcoíris que sube hacia el cielo mientras juegas."
+      ]
+    },
+    {
+      "h": "Trucos para apilar más alto",
+      "ol": [
+        "Mira el bloque, no la torre. Suéltalo cuando el bloque que se balancea esté alineado con el de abajo, no cuando llegue al borde.",
+        "Mejor soltar un pelo antes que después: el bloque va más rápido en el centro de su recorrido, y un toque tardío se pasa más que uno temprano.",
+        "Después de una caída recortada, tómatelo con calma. Una torre estrecha no perdona nada, así que espera a que el bloque vuelva al centro antes de soltarlo.",
+        "Busca caídas perfectas, no velocidad. Una caída perfecta mantiene ancha tu torre, y una torre ancha vale mucho más que dos bloques soltados con prisa.",
+        "En el teléfono, sujétalo con las dos manos y toca con un pulgar. El toque es todo el juego, así que ten el pulgar siempre listo sobre la pantalla."
+      ]
+    },
+    {
+      "h": "Más juegos arcade",
+      "p": [
+        "Para otro clásico de un solo toque, haz que un pajarito aletee entre las tuberías en [[flying-bird]]. Si prefieres despejar un tablero en lugar de construir una torre, desliza fichas y persigue el 2048 en [[2048]]. Todos los juegos rápidos y adictivos están en [[cat:arcade|juegos arcade]]."
+      ]
+        },
+    {
+      "h": "Preguntas frecuentes",
+      "faq": [
+        ["¿Cómo suelto un bloque?", "Toca en cualquier parte del juego, haz clic o pulsa Space, flecha abajo o Enter. Cada toque suelta una vez el bloque que se balancea."],
+        ["¿Qué pasa si el bloque sobresale del borde?", "La parte que sobresale se corta y cae. La torre solo conserva la parte que aterrizó, así que se estrecha con cada caída descentrada."],
+        ["¿Qué es una caída perfecta?", "Una caída que aterriza casi exactamente encima del bloque de abajo, con un margen de pocos píxeles. Encaja en su sitio, mantiene la torre con todo su ancho y suma a tu combo de caídas perfectas."],
+        ["¿El bloque se balancea más rápido a medida que juego?", "Sí. Empieza a unos 150 píxeles por segundo y acelera un poco con cada bloque que apilas, hasta unos 380 píxeles por segundo."],
+        ["¿Se guarda mi mejor torre?", "Sí. Tu mejor torre se guarda en este navegador, en este dispositivo, y aparece en la parte de arriba de la pantalla y en la tarjeta de inicio."],
+        ["¿Puedo pausar la partida?", "Sí. Usa el botón de pausa de arriba; además, el juego se pausa solo si cambias a otra pestaña o aplicación, así que el bloque nunca cae mientras no estás mirando."]
+      ]
+    }
+  ],
+  "nameNote": "«Torre de bloques»: nombre descriptivo; «Stack» es el nombre del juego de Ketchapp, y en español estos juegos aparecen como «torre de bloques» en las tiendas de apps (p. ej. «Drop Stack - Torre de bloques», «Block Stack: Torre») y se buscan como «apilar bloques», que va en aka."
+}

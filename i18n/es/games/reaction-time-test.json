@@ -1,0 +1,100 @@
+{
+  "title": "Test de tiempo de reacción",
+  "aka": ["test de reacción", "test de reflejos", "prueba de reflejos", "prueba de tiempo de reacción", "medir tiempo de reacción", "test de velocidad de reacción", "test de reacción semáforo F1", "test de reflejos online"],
+  "seoTitle": "Test de tiempo de reacción – ¿Tienes buenos reflejos?",
+  "description": "Test de tiempo de reacción gratis: espera la pantalla verde, cinco luces rojas o un pitido y toca lo antes posible. Cinco intentos, media en ms.",
+  "tagline": "Espera… espera… ¡ahora!",
+  "time": "1 min",
+  "lede": "Este test de tiempo de reacción gratis mide lo rápido que respondes, en milisegundos. Espera la señal y toca en cuanto llegue. Hazlo cinco veces y obtén tu media, además de una insignia que va del Perezoso dormilón al Rayo. Ponte a prueba con un cambio de color, una fila de luces rojas de salida o un pitido, y descubre si son más rápidos tus ojos o tus oídos.",
+  "controls": [
+    ["Toca o haz clic en el panel grande", "Empezar un intento y reaccionar a la señal"],
+    ["Space o Enter", "Funciona igual que un toque"],
+    ["Botón de señal arriba", "Cambiar entre color, luces de salida y sonido"]
+  ],
+  "sections": [
+    {
+      "h": "Cómo funciona el test de tiempo de reacción",
+      "p": [
+        "Toca el panel para empezar un intento. Se pone rojo y toca esperar. Tras una pausa aleatoria llega la señal, y tú tocas lo más rápido que puedas. El tiempo entre la señal y tu toque es tu tiempo de reacción en ese intento, medido en milisegundos, es decir, milésimas de segundo.",
+        "Si tocas antes de tiempo, el intento no cuenta: aparece el mensaje ¡Demasiado pronto! y simplemente lo repites. Un toque a menos de una décima de segundo de la señal tampoco cuenta, porque nadie reacciona tan rápido, así que tiene que haber sido una apuesta a ciegas. Tras cinco intentos válidos ves tu media, tu intento más rápido y tu insignia. La espera cambia en cada intento, entre un segundo y medio y casi cinco segundos, así que adivinar no sirve de nada."
+      ]
+    },
+    {
+      "h": "Controles",
+      "controls": true
+    },
+    {
+      "h": "Tres formas de ponerte a prueba",
+      "dl": [
+        ["🟢 Color", "El test clásico. El panel rojo se vuelve verde brillante y tú tocas. El color cambia en un solo fotograma de pantalla, sin fundido, para que el cambio sea lo más repentino posible."],
+        ["🚦 Luces de salida", "Cinco pares de luces rojas se encienden una tras otra y, tras una pausa aleatoria, se apagan todas a la vez. Reacciona cuando se apagan, igual que los pilotos en la salida de una carrera de autos."],
+        ["👂 Sonido", "El panel no cambia y tienes que estar atento a un pitido. Activa antes el sonido. Este modo muestra cómo se compara tu oído con tu vista."]
+      ]
+    },
+    {
+      "h": "Insignias de reacción",
+      "p": [
+        "Tu insignia depende de la media de tus cinco intentos. Cada señal guarda su propio récord, así que puedes intentar mejorar tu insignia en las tres."
+      ],
+      "table": {
+        "head": ["Insignia", "Tiempo de reacción medio"],
+        "rows": [
+          ["⚡ Rayo", "Menos de 170 ms"],
+          ["🐍 Serpiente al ataque", "De 170 a 199 ms"],
+          ["🐸 Rana cazamoscas", "De 200 a 239 ms"],
+          ["🐱 Gato al acecho", "De 240 a 279 ms"],
+          ["🐶 Cachorro juguetón", "De 280 a 329 ms"],
+          ["🐨 Koala tranquilo", "De 330 a 399 ms"],
+          ["🦥 Perezoso dormilón", "400 ms o más"]
+        ]
+      }
+    },
+    {
+      "h": "¿Qué es un buen tiempo de reacción?",
+      "p": [
+        "Los estudios de laboratorio sobre el tiempo de reacción simple, en el que respondes a una única señal esperada con un único movimiento, suelen encontrar medias de unos 200 a 250 milisegundos en adultos jóvenes que reaccionan a una luz. La mayoría de la gente reacciona un poco más rápido a un sonido que a una luz, algo que puedes comprobar tú mismo con el modo de sonido.",
+        "Los tiempos de reacción suelen ser más rápidos al final de la adolescencia y en los veintitantos, y se van alargando poco a poco con la edad. El cansancio frena a cualquiera, y también intentar hacer dos cosas a la vez. Por eso tu resultado puede cambiar de un día para otro, o incluso de una hora a la siguiente."
+      ]
+    },
+    {
+      "h": "Por qué importa tu dispositivo",
+      "p": [
+        "Todo dispositivo añade un pequeño retraso entre el mundo real y el juego. Una pantalla típica muestra una imagen nueva 60 veces por segundo, más o menos cada 17 milisegundos, y las pantallas táctiles y el mouse necesitan un instante para registrar tu toque. Los auriculares inalámbricos y Bluetooth pueden retrasar el sonido una décima de segundo o más, así que usa altavoces o auriculares con cable para el test de sonido.",
+        "Este test hace lo que puede por su parte: cambia la pantalla y pone en marcha el cronómetro en el mismo fotograma, y mide tu toque desde el instante en que bajó tu dedo o la tecla, no desde que el juego llegó a procesarlo. Para comparar de forma justa con tus resultados anteriores, usa siempre el mismo dispositivo."
+      ]
+    },
+    {
+      "h": "Consejos para reaccionar más rápido",
+      "ol": [
+        "Ponte cómodo antes de empezar: deja el dedo justo encima de la pantalla, o sobre el botón del mouse o la barra espaciadora.",
+        "Mira al centro del panel y relájate. Los músculos tensos tardan más en ponerse en marcha.",
+        "No intentes adivinar cuándo llegará la señal. La pausa es aleatoria, y una salida en falso te cuesta más tiempo del que te ahorra.",
+        "Haz unas cuantas rondas. Casi todo el mundo se vuelve un poco más rápido al calentar.",
+        "Compara las señales. Si tu resultado con sonido es mucho más lento que con color, comprueba si tus auriculares son inalámbricos."
+      ]
+    },
+    {
+      "h": "El tiempo de reacción en el deporte",
+      "p": [
+        "En las carreras de velocidad, los tacos de salida miden lo rápido que cada atleta empuja tras el disparo. Según las normas de World Athletics, una reacción de menos de una décima de segundo cuenta como salida falsa, porque se considera demasiado rápida para ser una reacción al sonido y no una apuesta. En el automovilismo, los autos salen cuando se apaga una fila de luces rojas tras una pausa aleatoria, para que los pilotos no puedan prever el momento exacto: la idea detrás del modo de luces de salida de este test."
+      ]
+    },
+    {
+      "h": "Más pruebas de habilidad",
+      "p": [
+        "Los reflejos rápidos ayudan en muchísimos juegos. Mira cómo se traducen al teclado en el [[typing-speed-test]], o cambia velocidad por precisión y dibuja el círculo más redondo que puedas en [[perfect-circle]]. Hay más retos cortos en [[cat:skill|juegos de habilidad]]."
+      ]
+    },
+    {
+      "h": "Preguntas frecuentes",
+      "faq": [
+        ["¿Por qué mi tiempo de reacción es más lento en el teléfono?", "Las pantallas táctiles tardan un poco más en registrar un toque que un botón del mouse o una tecla, y muchos teléfonos añaden su propio pequeño retraso. Compara resultados del mismo dispositivo."],
+        ["¿Me penaliza una salida en falso?", "No. Un toque antes de la señal solo muestra el mensaje ¡Demasiado pronto!, y repites ese turno."],
+        ["¿Por qué mi resultado con sonido es tan distinto?", "Hay personas más rápidas con el sonido, como indican los estudios, pero los auriculares inalámbricos y algunos altavoces de teléfono añaden retraso al pitido. Prueba con altavoces o auriculares con cable."],
+        ["¿Qué significa ms?", "Milisegundos, es decir, milésimas de segundo. 250 ms son un cuarto de segundo."],
+        ["¿Se guarda mi mejor resultado?", "Sí. Tu mejor media de cada señal se guarda en este navegador, en este dispositivo."]
+      ]
+    }
+  ],
+  "nameNote": "«Test de tiempo de reacción»: es la frase que usan las webs y apps en español para este tipo de prueba (también «test de reflejos»); confirmado en buscadores y listados de apps en español."
+}

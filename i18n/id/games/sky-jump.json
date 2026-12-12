@@ -1,0 +1,176 @@
+{
+  "title": "Lompat Langit",
+  "aka": [
+    "game lompat",
+    "game lompat-lompat",
+    "game lompat platform",
+    "game lompat ke atas",
+    "doodle jump",
+    "game doodle jump online",
+    "game loncat tanpa akhir",
+    "sky jump"
+  ],
+  "seoTitle": "Lompat Langit – Game Lompat Platform Online Gratis",
+  "description": "Main Lompat Langit gratis: si pelompat memantul sendiri, kamu tinggal mengarahkan. Naik menembus awan, ambil pegas, dan lihat setinggi apa kamu bisa.",
+  "tagline": "Memantul lebih tinggi. Arahkan si pelompat. Jangan lihat ke bawah.",
+  "time": "1 menit",
+  "lede": "Klasik dari HP, kini di browsermu. Si pelompat hijau kecil memantul sendiri, naik menembus langit cerah penuh awan — dan tugasmu cuma mengarahkan. Platform hijau aman, yang biru bergeser ke samping, yang cokelat hancur saat diinjak, dan pegas melontarkanmu dua kali lebih tinggi. Awalnya santai, dengan platform lebar yang berdekatan, tapi makin tinggi kamu naik, makin jauh jarak antarplatform. Sekali salah mendarat, gravitasi yang menang.",
+  "controls": [
+    [
+      "Panah Kiri / Kanan atau A / D",
+      "Mengarahkan si pelompat di udara"
+    ],
+    [
+      "Geser jari atau mouse",
+      "Mengarahkan ke posisi jarimu"
+    ],
+    [
+      "Tombol jeda di bagian atas",
+      "Menjeda pendakian (juga berhenti sendiri kalau kamu pindah tab)"
+    ],
+    [
+      "Tombol lompat lagi",
+      "Memulai pendakian baru"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cara main Lompat Langit",
+      "p": [
+        "Tekan tombol mulai dan si pelompat mulai memantul di platform paling bawah. Ia memantul sendiri — kamu tidak perlu menekan apa pun untuk melompat. Arahkan ke kiri dan kanan dengan tombol panah (atau A dan D), atau geser jari atau mouse di area permainan, dan si pelompat akan bergerak ke arah jarimu. Begitu mendarat di platform, ia langsung memantul lagi ke atas, jadi tugasmu adalah memastikan ia berada di atas platform berikutnya saat turun.",
+        "Kamera mengikutimu ke atas dan ketinggianmu dihitung sebagai poin: satu poin untuk setiap sepuluh piksel yang kamu daki. Kalau kamu meleset dari platform dan jatuh melewati bagian bawah layar, pendakian selesai. Skor terbaikmu disimpan di perangkat ini, jadi selalu ada skor lebih tinggi untuk dikalahkan."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kontrol"
+    },
+    {
+      "h": "Platform, pegas, dan warna",
+      "p": [
+        "Setiap platform termasuk salah satu dari tiga jenis. Platform hijau kokoh dan aman — itulah yang bisa kamu andalkan. Platform biru bergeser dari sisi ke sisi, jadi kamu harus mengatur waktu pendaratan dan membidik ke tempat platform itu akan berada, bukan tempatnya sekarang. Platform cokelat sudah retak: langsung hancur begitu kamu sentuh dan kamu jatuh menembusnya, jadi pakai hanya kalau tidak ada pijakan lain.",
+        "Beberapa platform hijau membawa pegas. Mendarat di pegas dan kamu melesat kira-kira dua kali lebih tinggi daripada pantulan biasa — begitulah caramu menyeberangi celah besar yang muncul di langit yang lebih tinggi. Pegas baru muncul setelah kamu mendaki agak jauh, dan layak dikejar walaupun letaknya di luar jalurmu."
+      ],
+      "table": {
+        "head": [
+          "Platform",
+          "Fungsinya"
+        ],
+        "rows": [
+          [
+            "🟢 Hijau",
+            "Kokoh dan aman — memantul seperti biasa"
+          ],
+          [
+            "🔵 Biru",
+            "Bergeser ke samping — atur waktu mendaratmu"
+          ],
+          [
+            "🟤 Cokelat",
+            "Hancur saat diinjak — kamu jatuh menembusnya"
+          ],
+          [
+            "🌀 Pegas",
+            "Melontarkanmu kira-kira dua kali lebih tinggi"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Peringkat pendaki",
+      "table": {
+        "head": [
+          "Peringkat",
+          "Poin"
+        ],
+        "rows": [
+          [
+            "🌱 Lompatan Pertama",
+            "Di bawah 100"
+          ],
+          [
+            "🐸 Pelompat Cilik",
+            "100 sampai 299"
+          ],
+          [
+            "☁️ Pendaki Awan",
+            "300 sampai 599"
+          ],
+          [
+            "🚀 Roket Langit",
+            "600 sampai 999"
+          ],
+          [
+            "💎 Penerbang Tinggi",
+            "1.000 sampai 1.499"
+          ],
+          [
+            "👑 Juara Langit",
+            "1.500 atau lebih"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Dari coretan di HP jadi fenomena",
+      "p": [
+        "Doodle Jump dirilis pada 2009 oleh studio asal Kroasia, Lima Sky, yang didirikan kakak-beradik Igor dan Marko Pušenjak. Game ini termasuk yang pertama terasa benar-benar dibuat untuk HP: karakternya memantul sendiri, dan kamu mengarahkannya dengan memiringkan perangkat, jadi bisa dimainkan dengan satu tangan di bus tanpa tombol sama sekali.",
+        "Game itu menjadi salah satu game mobile terlaris di eranya, dan ide sederhananya — naik setinggi mungkin, satu pantulan demi satu pantulan — sudah ditiru oleh banyak sekali game lompat sejak itu. Versi di sini mempertahankan ide yang sama: tanpa tombol lompat, cukup mengarahkan, ada pegas, dan langit yang terasa makin jauh."
+      ]
+    },
+    {
+      "h": "Tips mendaki lebih tinggi",
+      "ol": [
+        "Arahkan lebih awal. Si pelompat selalu bergerak naik atau turun, jadi tentukan letak platform berikutnya selagi masih naik, bukan saat sudah turun.",
+        "Manfaatkan sisi layar yang tembus. Si pelompat muncul lagi di sisi seberang, jadi platform yang ada tepat di luar tepi kiri bisa dicapai dengan bergerak ke kanan melewati tepi.",
+        "Mendaratlah di tengah platform biru. Platform yang bergeser tetap bergerak setelah kamu mendarat, jadi mendarat di dekat ujungnya bisa langsung membawamu jatuh.",
+        "Ambil pegas walaupun di luar jalurmu. Pantulan pegas menempuh kira-kira dua kali tinggi pantulan biasa dan memberimu waktu untuk melihat platform berikutnya.",
+        "Perhatikan penanda ketinggian putus-putus. Penanda itu muncul setiap 500 poin pendakian dan menunjukkan seberapa tinggi posisimu — dan seberapa jauh platform sudah saling menjauh."
+      ]
+    },
+    {
+      "h": "Game arcade lainnya",
+      "p": [
+        "Mau klasik lain yang bikin ketagihan? Ketuk untuk mengepak melewati pipa di [[flying-bird]]. Kalau lebih suka menghancurkan daripada mendaki, bersihkan tembok di [[brick-breaker]]. Semua game cepat yang bikin ingin main sekali lagi ada di [[cat:arcade|game arcade]]."
+      ]
+    },
+    {
+      "h": "Pertanyaan",
+      "faq": [
+        [
+          "Bagaimana cara menggerakkan si pelompat?",
+          "Pakai Panah Kiri dan Panah Kanan (atau A dan D), atau geser jari atau mouse di area permainan. Si pelompat bergerak ke arah jarimu, dan bisa tembus dari satu sisi layar ke sisi lainnya."
+        ],
+        [
+          "Apakah aku perlu menekan sesuatu untuk melompat?",
+          "Tidak. Si pelompat memantul sendiri setiap kali mendarat di platform. Tugasmu cuma mengarahkannya ke platform berikutnya."
+        ],
+        [
+          "Apa arti warna-warna platform?",
+          "Platform hijau aman dan kokoh. Platform biru bergeser dari sisi ke sisi. Platform cokelat hancur begitu kamu mendarat di atasnya, jadi kamu langsung jatuh menembusnya — pakai hanya sebagai pijakan terakhir."
+        ],
+        [
+          "Apa fungsi pegas?",
+          "Pegas di atas platform melontarkanmu jauh lebih tinggi daripada pantulan biasa — kira-kira dua kali lipat. Mendaratlah di pegas saat platform di atas berjauhan."
+        ],
+        [
+          "Apa yang terjadi kalau aku meleset dari platform?",
+          "Kamu jatuh. Kalau jatuh melewati bagian bawah layar, pendakian selesai dan kamu akan melihat ketinggian, poin, dan peringkat pendakimu."
+        ],
+        [
+          "Bagaimana skor dihitung?",
+          "Satu poin untuk setiap sepuluh piksel yang kamu daki, jadi 100 poin kira-kira sama dengan seribu piksel ke atas. Skor terbaikmu disimpan di browser ini pada perangkat ini."
+        ],
+        [
+          "Bisakah permainan dijeda?",
+          "Bisa. Pakai tombol jeda di bagian atas, dan pendakian juga berhenti sendiri kalau kamu pindah ke tab atau aplikasi lain, jadi kamu tidak akan jatuh saat tidak melihat."
+        ],
+        [
+          "Apakah ini Doodle Jump resmi?",
+          "Bukan. Lompat Langit adalah game buatan kami sendiri untuk situs ini, terinspirasi dari genre klasik. Game ini tidak berafiliasi dengan maupun didukung oleh Lima Sky. Doodle Jump adalah merek dagang milik pemiliknya."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Lompat Langit: tidak ada nama lokal tetap untuk genre ini; portal Indonesia (Playgama, Poki Indonesia) mengelompokkannya sebagai game lompat, jadi dipilih nama deskriptif Indonesia karena Doodle Jump adalah merek dagang."
+}

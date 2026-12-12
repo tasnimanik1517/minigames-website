@@ -1,0 +1,90 @@
+{
+  "title": "Wassermelonen-Spiel",
+  "aka": ["wassermelonen spiel", "melonen spiel", "suika game", "suika spiel", "früchte zusammenführen", "obst verbinden spiel", "fruit merge", "früchte fallen lassen spiel", "wassermelone machen spiel", "merge spiel obst"],
+  "seoTitle": "Wassermelonen-Spiel – Obst fallen lassen und verbinden",
+  "description": "Spiel das Wassermelonen-Spiel gratis: Lass Obst ins Glas fallen, verbinde zwei gleiche zu einer größeren Frucht und züchte eine Wassermelone.",
+  "tagline": "Fallen lassen, anstoßen, verbinden – eine Wassermelone züchten.",
+  "time": "5–15 min",
+  "lede": "Ein hüpfendes, saftiges Puzzle mit echter Physik. Lass kleines Obst ins Glas fallen: Berühren sich zwei gleiche Früchte, verschmelzen sie zur nächstgrößeren, und eine Verbindung kann gleich die nächste auslösen. Arbeite dich von der winzigen Heidelbeere bis zur riesigen Wassermelone hoch, bevor das Glas überläuft.",
+  "controls": [
+    ["Maus oder Finger bewegen", "Die Frucht über dem Glas ausrichten"],
+    ["Klicken oder Finger anheben", "Die Frucht fallen lassen"],
+    ["Pfeiltasten oder A und D", "Mit der Tastatur zielen"],
+    ["Space, Enter oder Pfeiltaste runter", "Fallen lassen"]
+  ],
+  "sections": [
+    {
+      "h": "So spielst du das Wassermelonen-Spiel",
+      "p": [
+        "Richte die Frucht oben über dem Glas aus und lass sie fallen. Das Obst rollt, stößt an und stapelt sich wie echte Gegenstände. Berühren sich zwei Früchte derselben Sorte, verschmelzen sie genau dort, wo sie sich getroffen haben, zu einer Frucht der nächsten Größe, und im Glas wird Platz frei.",
+        "Fallen gelassen werden immer nur die fünf kleinsten Früchte; alles Größere musst du durch Verbinden züchten. Das Spiel endet, wenn sich das Obst über die gestrichelte Linie oben stapelt und dort etwa zwei Sekunden bleibt. Als Warnung blinkt die Linie vorher rot."
+      ]
+    },
+    { "h": "Steuerung", "controls": true },
+    {
+      "h": "Die Obstleiter und die Punkte",
+      "p": [
+        "Jede Verbindung bringt die Punkte der Frucht, die dabei entsteht. Die Leiste unter dem Glas zeigt die ganze Leiter und lässt jede Frucht aufleuchten, die du in diesem Spiel schon gemacht hast."
+      ],
+      "table": {
+        "head": ["Stufe", "Frucht", "Punkte dafür"],
+        "rows": [
+          ["1", "Heidelbeere", "Wird fallen gelassen"],
+          ["2", "Kirsche", "3"],
+          ["3", "Erdbeere", "6"],
+          ["4", "Limette", "10"],
+          ["5", "Pflaume", "15"],
+          ["6", "Orange", "21"],
+          ["7", "Apfel", "28"],
+          ["8", "Pfirsich", "36"],
+          ["9", "Mango", "45"],
+          ["10", "Kokosnuss", "55"],
+          ["11", "Melone", "66"],
+          ["12", "Wassermelone", "78"],
+          ["Zwei Wassermelonen", "Beide verschwinden", "200"]
+        ]
+      }
+    },
+    {
+      "h": "Ketten und Combos",
+      "p": [
+        "Eine neue Frucht erscheint dort, wo sich ihre beiden Vorgänger getroffen haben, und sie ist größer als jede von beiden. Deshalb landet sie oft direkt an einer anderen Frucht ihrer Größe und verschmilzt gleich noch einmal. Drei oder mehr Verbindungen innerhalb von etwa einer Sekunde zählen als Combo, und jede Verbindung in einer Combo bringt doppelte Punkte.",
+        "Die nächste Frucht wird oben angezeigt, du weißt also immer, was kommt. Heidelbeeren und Kirschen kommen am häufigsten; eine Pflaume, die größte Frucht, die fallen gelassen werden kann, taucht etwa einmal in zwanzig Fällen auf."
+      ]
+    },
+    {
+      "h": "Tipps für viele Punkte",
+      "ol": [
+        "Bau in einer Ecke. Halte deine größte Frucht unten auf einer Seite und lass die Größen nach außen hin abnehmen, wie eine Treppe.",
+        "Begrab kleines Obst nicht unter großem. Eine Heidelbeere, die ganz unten eingeklemmt ist, findet nie ihren Partner.",
+        "Lass jede Frucht neben ihr Gegenstück fallen, nicht oben auf den Haufen. Obst rutscht auf runden Oberflächen auf schwer vorhersehbare Weise ab.",
+        "Halte die Mitte des Glases niedriger als die Seiten, damit neues Obst zu den Paaren rollt, die du gerade aufbaust.",
+        "Nutze die Vorschau auf die nächste Frucht, um zwei Würfe vorauszuplanen.",
+        "Wenn die Linie zu blinken beginnt, lass kleines Obst dorthin fallen, wo es sofort verschmelzen kann. Eine schnelle Verbindung senkt den Haufen."
+      ]
+    },
+    {
+      "h": "Mit eigener Physik gebaut",
+      "p": [
+        "Jede Frucht ist ein Kreis in einer kleinen Physiksimulation, die achtmal pro Bildschirmaktualisierung läuft: Die Schwerkraft zieht, überlappende Früchte drücken sich je nach Größe auseinander, und Wände und Boden des Glases halten alles drin. Große Früchte schubsen kleine stärker herum als umgekehrt, deshalb kann eine frische Melone das halbe Glas anheben.",
+        "Auch die Obstbilder werden im Code gezeichnet, mit eigenen Gesichtern, und einmal pro Bildschirmgröße gemalt, damit das Spiel auch auf Handys flüssig bleibt."
+      ]
+    },
+    {
+      "h": "Weitere Spiele zum Ausprobieren",
+      "p": [
+        "Wenn Verbinden dein Lieblingsteil ist, probier [[2048]], wo gleiche Edelsteine zu größeren verschmelzen. Für ein Puzzle ohne Physik füllst du in [[block-puzzle]] Reihen. Noch mehr entspannte Spiele findest du unter [[cat:casual|Casual-Spiele]]."
+      ]
+    },
+    {
+      "h": "Fragen",
+      "faq": [
+        ["Kann man wirklich eine Wassermelone machen?", "Ja, auch wenn es Geduld braucht. Dafür sind Verbindungen im Wert von 2.048 Heidelbeeren nötig, gute Planung zählt also mehr als Glück."],
+        ["Wird mein Spiel gespeichert?", "Ja. Die Position jeder Frucht und deine Punktzahl werden alle paar Sekunden auf diesem Gerät gespeichert, du kannst die Seite also schließen und später weiterspielen."],
+        ["Warum habe ich verloren, obwohl das Obst nur kurz über der Linie war?", "Es muss etwa zwei Sekunden über der Linie bleiben, und Obst, das du gerade fallen gelassen hast, zählt nicht, solange es noch fällt. Ein Haufen, der über der Linie zur Ruhe kommt, beendet das Spiel."],
+        ["Kann ich mit der Tastatur spielen?", "Ja. Ziel mit den Pfeiltasten oder mit A und D und lass die Frucht mit Space, Enter oder Pfeiltaste runter fallen."]
+      ]
+    }
+  ],
+  "nameNote": "„Wassermelonen-Spiel“: So heißt das Genre (nach dem japanischen Suika Game) im Deutschen; Poki DE führt die Kategorie „Wassermelonenspiele“ (poki.com/de/wassermelone), playgama DE „Wassermelonen“; „Suika“ und „Fruit Merge“ in aka."
+}

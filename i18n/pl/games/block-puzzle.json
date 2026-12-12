@@ -1,0 +1,99 @@
+{
+  "title": "Układanka z klocków",
+  "aka": ["block puzzle", "block puzzle online", "gra w klocki", "klocki 8x8", "klocki 10x10", "układanie klocków na planszy", "żelkowe klocki", "łamigłówka z klocków", "puzzle z klocków"],
+  "seoTitle": "Układanka z klocków – darmowa gra online bez limitu czasu",
+  "description": "Graj za darmo w Układankę z klocków: przeciągaj żelkowe klocki na planszę, zapełniaj rzędy i kolumny, łap kombo. Bez zegara, z zapisem gry.",
+  "tagline": "Zapełnij linię, patrz, jak pęka, i łap kombo.",
+  "time": "5–15 min",
+  "lede": "Spokojna łamigłówka z satysfakcjonującym „pyk”. Dostajesz po trzy żelkowe klocki naraz; kładziesz je tam, gdzie się zmieszczą, a każdy pełny rząd albo kolumna pęka i robi miejsce. Nie ma zegara ani grawitacji, więc każdy ruch możesz spokojnie przemyśleć.",
+  "controls": [
+    ["Przeciągnij klocek", "Weź go z tacki i upuść na planszę"],
+    ["Stuknij klocek, potem planszę", "Połóż go bez przeciągania"],
+    ["1, 2, 3", "Wybór klocka klawiaturą"],
+    ["Strzałki, potem Enter", "Przesuń zarys i połóż klocek"],
+    ["Esc", "Odłóż wybrany klocek"]
+  ],
+  "sections": [
+    {
+      "h": "Jak grać w Układankę z klocków",
+      "p": [
+        "Trzy klocki czekają na tacce pod planszą. Przeciągnij każdy na miejsce, w którym zmieszczą się wszystkie jego kwadraciki. Klocków nie można obracać, więc narożnik otwarty w lewo zawsze będzie otwarty w lewo.",
+        "Gdy rząd albo kolumna jest całkowicie zapełniona, znika, a jej pola znów są wolne. Gdy położysz wszystkie trzy klocki, dostajesz trzy nowe. Gra kończy się, gdy żaden z klocków, które masz, nie mieści się nigdzie na planszy."
+      ]
+    },
+    { "h": "Sterowanie", "controls": true },
+    {
+      "h": "Punktacja",
+      "p": [
+        "Każdy położony kwadracik jest wart jeden punkt. Prawdziwe punkty dają jednak czyszczone linie, a wyczyszczenie kilku naraz jest warte dużo więcej niż czyszczenie ich po kolei."
+      ],
+      "table": {
+        "head": ["Co robisz", "Plansza 8×8", "Plansza 10×10"],
+        "rows": [
+          ["Położenie klocka", "1 za kwadracik", "1 za kwadracik"],
+          ["1 wyczyszczona linia", "80", "100"],
+          ["2 linie naraz", "240", "300"],
+          ["3 linie naraz", "480", "600"],
+          ["4 linie naraz", "800", "1000"],
+          ["Wyczyszczenie całej planszy", "+240 premii", "+300 premii"]
+        ]
+      }
+    },
+    {
+      "h": "Kombo",
+      "p": [
+        "Czyść linie kilka tur z rzędu, a budujesz kombo. Pokazuje je licznik obok wyniku, a każdy kolejny krok dodaje połowę do punktów za linie: drugie czyszczenie z rzędu daje 1,5 raza więcej, trzecie dwa razy, czwarte dwa i pół raza i tak dalej.",
+        "Nie musisz czyścić linii przy każdym położeniu klocka. Kombo przetrwa dwa położenia bez czyszczenia i kończy się przy trzecim. Dzięki temu masz miejsce, żeby przygotować kolejne duże czyszczenie bez przerywania serii."
+      ]
+    },
+    {
+      "h": "Porady na długie partie",
+      "ol": [
+        "Trzymaj gdzieś wolne miejsce 3×3. Duży kwadrat to klocek, który kończy najwięcej gier.",
+        "Zostaw też miejsce na długie klocki: wolny rząd albo kolumna na pięć pól chroni belkę 1×5.",
+        "Nie zostawiaj pojedynczych pustych pól otoczonych klockami. Wypełni je tylko klocek z jednego kwadracika.",
+        "Najbardziej niewygodny klocek kładź najpierw, póki plansza daje najwięcej możliwości.",
+        "Buduj linie przy brzegach i w rogach, a środek trzymaj wolny, żeby każdy kształt wciąż miał gdzie się zmieścić.",
+        "Szary klocek na tacce nie ma w tej chwili miejsca na planszy. Wyczyść linię, zanim zostaniesz z samymi szarymi klockami.",
+        "Przygotuj dwie linie, które domknie ten sam klocek, i wyczyść je razem dla podwójnej premii."
+      ]
+    },
+    {
+      "h": "Dwa rozmiary planszy",
+      "dl": [
+        ["8×8 Klasyczna", "Standardowa plansza. Na tyle ciasna, że liczy się każde położenie, a pojedyncza linia daje 80 punktów."],
+        ["10×10 Duża", "Więcej miejsca na planowanie i na wyjście z pechowego rozdania. Linie są dłuższe, więc każde czyszczenie jest warte więcej."]
+      ]
+    },
+    {
+      "h": "Uczciwe rozdania i zapis gry",
+      "p": [
+        "Gdy rozdawany jest nowy zestaw trzech klocków, gra sprawdza, czy przynajmniej jeden z nich się mieści, więc nigdy nie przegrasz przez rozdanie, którego nie dało się zagrać. 37 kształtów, od pojedynczego kwadracika po kwadrat 3×3, pojawia się z różną częstotliwością; małe i średnie klocki są najczęstsze.",
+        "Twoja plansza, klocki i wynik zapisują się na tym urządzeniu po każdym ruchu, osobno dla każdego rozmiaru planszy, razem z najlepszym wynikiem."
+      ]
+    },
+    {
+      "h": "Łamigłówka z poliomin",
+      "p": [
+        "Każdy klocek w tej grze to poliomino: kształt z kwadratów połączonych bokami. Matematyk Solomon Golomb nadał im tę nazwę w 1953 roku, a później napisał o nich całą książkę. Domino ma dwa kwadraty, tromino trzy, tetromino cztery, a pentomino pięć.",
+        "Łamigłówki, w których wypełnia się siatkę poliominami, od dawna ukazują się drukiem. Kładzenie ich po jednym i czyszczenie pełnych linii to nowszy pomysł, który zdobył popularność na telefonach, bo grę można przerwać po dowolnym ruchu i wrócić do niej później."
+      ]
+    },
+    {
+      "h": "Więcej gier do wypróbowania",
+      "p": [
+        "Jeśli lubisz dopasowywać elementy, zagraj teraz w grę [[2048]] albo posortuj kolorowe probówki w grze [[ball-sort]]. Gdy masz ochotę na coś bardziej na luzie, łącz ze sobą różne rzeczy w grze [[endless-craft]]. Więcej znajdziesz w dziale [[cat:puzzle|gry logiczne]]."
+      ]
+    },
+    {
+      "h": "Pytania",
+      "faq": [
+        ["Czy mogę obracać klocki?", "Nie. Jak w większości gier tego typu klocki zawsze mają kształt, który widzisz na tacce. Planowanie z tym ograniczeniem to część łamigłówki."],
+        ["Czy jest limit czasu?", "Nie. Nad każdym ruchem możesz myśleć, ile chcesz."],
+        ["Dlaczego jeden z moich klocków jest szary?", "W tej chwili nie mieści się nigdzie na planszy. Znów będzie można go użyć, gdy jakaś linia zniknie i zrobi się miejsce."],
+        ["Jak grać na telefonie?", "Przeciągnij klocek palcem. Unosi się trochę nad czubkiem palca, żebyś widział, gdzie wyląduje, a pola podświetlają się, zanim go puścisz."]
+      ]
+    }
+  ],
+  "nameNote": "„Układanka z klocków”: polskie portale (Poki, FRVR, Playgama) zostawiają angielskie „block puzzle” bez utrwalonej polskiej nazwy, więc wybrałem najjaśniejszy opis; „block puzzle” i „gra w klocki” w aka."
+}

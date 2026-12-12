@@ -1,0 +1,87 @@
+{
+  "title": "Gra w pary",
+  "aka": ["memory", "gra memory", "memory online", "memory dla dzieci", "znajdź pary", "gra pamięciowa", "karty memory", "odkrywanie par", "memo gra"],
+  "seoTitle": "Gra w pary – memory online za darmo dla 1 lub 2 graczy",
+  "description": "Graj za darmo w memory: odkrywaj po dwie karty, znajdź pary i zdobądź trzy gwiazdki. Cztery rozmiary, cztery zestawy obrazków, gra solo lub we dwoje.",
+  "tagline": "Odkryj, zapamiętaj, dopasuj. Zdobędziesz trzy gwiazdki?",
+  "time": "1–4 min",
+  "lede": "Klasyczna gra w pary w przyjaznym wydaniu. Odkrywaj po dwie karty naraz i zatrzymuj każdą znalezioną parę. Graj sam na czas i liczbę ruchów albo na zmianę ze znajomym na jednym ekranie, z kartami ze zwierzętami, słodyczami, morskimi stworzeniami albo kosmosem.",
+  "controls": [
+    ["Kliknij lub stuknij kartę", "Odwróć ją"],
+    ["Strzałki", "Przechodzenie między kartami"],
+    ["Enter lub Space", "Odwróć zaznaczoną kartę"]
+  ],
+  "sections": [
+    {
+      "h": "Jak grać w pary",
+      "p": [
+        "Na początku wszystkie karty leżą obrazkiem do dołu, a każdy obrazek jest dokładnie na dwóch z nich. Odkryj dowolne dwie karty. Jeśli obrazki pasują, para zostaje odkryta. Jeśli nie, obie karty znów się odwracają, a twoim zadaniem jest zapamiętać, co gdzie leżało.",
+        "W grze solo każda odkryta para kart liczy się jako jeden ruch, a zegar rusza z pierwszą kartą. Znajdź wszystkie pary w jak najmniejszej liczbie ruchów."
+      ]
+    },
+    { "h": "Sterowanie", "controls": true },
+    {
+      "h": "Rozmiary i gwiazdki",
+      "p": [
+        "Liczbę kart wybierasz w opcjach pod planszą. Liczba gwiazdek zależy od tego, ilu ruchów potrzebowałeś w porównaniu z liczbą par."
+      ],
+      "table": {
+        "head": ["Rozmiar", "Karty", "Pary", "3 gwiazdki", "2 gwiazdki"],
+        "rows": [
+          ["Łatwy", "12", "6", "9 ruchów lub mniej", "14 lub mniej"],
+          ["Normalny", "16", "8", "12 lub mniej", "18 lub mniej"],
+          ["Trudny", "20", "10", "15 lub mniej", "22 lub mniej"],
+          ["Ekspert", "30", "15", "23 lub mniej", "33 lub mniej"]
+        ]
+      }
+    },
+    {
+      "h": "Dwóch graczy na jednym ekranie",
+      "p": [
+        "Przełącz na tryb 2 graczy i podawajcie sobie urządzenie. Plakietka u góry świeci dla tego, czyja jest tura. Znajdź parę, a zdobywasz punkt i grasz dalej; spudłuj, a tura przechodzi na drugiego gracza. Gdy zostanie znaleziona ostatnia para, wygrywa gracz z większą liczbą par, a przy równej liczbie jest remis.",
+        "W grze we dwoje liczy się nie tylko twoja pamięć: każda karta odkryta przez przeciwnika to dla ciebie darmowa informacja, więc obserwuj jego ruchy tak uważnie jak własne."
+      ]
+    },
+    {
+      "h": "Zestawy obrazków",
+      "dl": [
+        ["Zwierzęta", "Pandy, lisy, sowy, żaby, jednorożce i więcej – najłatwiejszy zestaw dla najmłodszych, bo każdy obrazek ma znajomą nazwę."],
+        ["Słodycze", "Pączki, babeczki, lizaki i ciasta. Kilka obrazków ma podobne kolory, przez co ten zestaw jest trochę trudniejszy."],
+        ["Ocean", "Ryby, ośmiornice, kraby, żółwie i wieloryby na łagodnie niebieskich kartach."],
+        ["Kosmos", "Rakiety, planety, komety i astronauci na ciemnych kartach, a niektóre obrazki celowo są do siebie podobne."]
+      ]
+    },
+    {
+      "h": "Jak zapamiętać więcej kart",
+      "ol": [
+        "Gdy karta się odwraca, powiedz w myślach nazwę obrazka: „lis, lewy górny róg”. Słowa zostają w pamięci lepiej niż same obrazy.",
+        "Odkrywaj karty w stałej kolejności, na przykład rząd po rzędzie, żeby zawsze wiedzieć, które już widziałeś.",
+        "Jeśli pierwsza karta pokazuje obrazek, który już widziałeś, odkryj jego parę. Jeśli jest nowy, odkryj kartę, której jeszcze nie widziałeś: może ci się poszczęści, a jeśli nie, poznasz kolejną kartę.",
+        "Grupuj znane karty w małe paczki, na przykład „para w rogu” albo „dwa koty w środkowym rzędzie”.",
+        "Nie marnuj ruchów na karty, o których już wiesz, że do siebie nie pasują."
+      ]
+    },
+    {
+      "h": "Dlaczego to trudniejsze, niż wygląda",
+      "p": [
+        "Twoja pamięć robocza, czyli ta część, która śledzi to, co dzieje się w tej chwili, mieści naraz tylko kilka elementów. Naukowcy od dawna spierają się o ich liczbę: słynna praca George'a Millera z 1956 roku sugerowała około siedmiu, a późniejsze badania wskazują u większości ludzi raczej na około cztery porcje. Plansza z 30 kartami wykracza daleko poza to, dlatego sztuczki z nazywaniem i grupowaniem robią taką różnicę.",
+        "Sama gra jest stara i ma wiele nazw. Często nazywa się ją Concentration – tak nazywał się też amerykański teleturniej zbudowany wokół niej – a w Wielkiej Brytanii znana jest jako Pairs albo Pelmanism."
+      ]
+    },
+    {
+      "h": "Więcej gier do wypróbowania",
+      "p": [
+        "Poćwicz inną umiejętność w grze [[reaction-time-test]] albo zagraj ze znajomym w grę [[tic-tac-toe]]. Jeśli chcesz spokojnej gry w odkrywanie, spróbuj gry [[endless-craft]]. Więcej gier we dwoje znajdziesz w dziale [[cat:two-player|gry dla 2 osób]]."
+      ]
+    },
+    {
+      "h": "Pytania",
+      "faq": [
+        ["Czy moje najlepsze wyniki się zapisują?", "Tak. Najlepszy wynik dla każdego rozmiaru – najpierw najmniej ruchów, potem najkrótszy czas – zapisuje się na tym urządzeniu."],
+        ["Czy to dobra gra dla dzieci?", "Tak. Tryb łatwy z zestawem Zwierzęta to łagodny początek, a żaden zegar nie kończy gry, więc nikomu nie skończy się czas."],
+        ["Czy plansza zmienia się w każdej grze?", "Tak. Obrazki są za każdym razem losowane z zestawu i tasowane."]
+      ]
+    }
+  ],
+  "nameNote": "„Gra w pary”: tak po polsku nazywa się tę grę (gry „w pary” Naszej Księgarni, playgama.com/pl „znajdź parę”); najczęściej wpisywane „memory” (Trefl „Memory”, NFZ „Karty memory”) dałem do aka i seoTitle, bo to też nazwa handlowa gry Ravensburgera."
+}

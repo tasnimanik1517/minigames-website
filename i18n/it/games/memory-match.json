@@ -1,0 +1,90 @@
+{
+  "title": "Gioco delle coppie",
+  "aka": ["memory", "memory online", "gioco di memoria", "trova le coppie", "memory carte", "memory per bambini", "gioco delle coppie online", "memory gratis"],
+  "seoTitle": "Gioco delle coppie – Trova le coppie online gratis, in 1 o 2",
+  "description": "Gioca gratis al Gioco delle coppie: gira due carte, trova le coppie e conquista tre stelle. Quattro misure, quattro set di figure, da solo o in due.",
+  "tagline": "Gira, ricorda, abbina. Riesci a fare tre stelle?",
+  "time": "1–4 min",
+  "lede": "Il classico gioco delle coppie, in versione simpatica. Gira due carte alla volta e tieni ogni coppia che trovi. Gioca da solo contro il cronometro e il numero di mosse, oppure a turno con un amico sullo stesso schermo, con animali, dolci, creature marine o figure dello spazio sulle carte.",
+  "controls": [
+    ["Clicca o tocca una carta", "Girala"],
+    ["Frecce", "Spostati tra le carte"],
+    ["Enter o Space", "Gira la carta selezionata"]
+  ],
+  "sections": [
+    {
+      "h": "Come si gioca al Gioco delle coppie",
+      "p": [
+        "All'inizio tutte le carte sono coperte, e ogni figura compare esattamente su due di loro. Gira due carte qualsiasi. Se le figure sono uguali, la coppia resta scoperta. Se non lo sono, tutte e due tornano coperte, e il tuo compito è ricordare cosa c'era e dove.",
+        "Nella partita in solitaria ogni coppia di carte che giri conta come una mossa, e il cronometro parte con la prima carta. Trova tutte le coppie con meno mosse possibile."
+      ]
+    },
+    {
+      "h": "Comandi",
+      "controls": true
+    },
+    {
+      "h": "Misure e stelle",
+      "p": [
+        "Scegli con quante carte giocare nelle opzioni sotto il tavolo. Le stelle dipendono da quante mosse ti sono servite, rispetto al numero di coppie."
+      ],
+      "table": {
+        "head": ["Misura", "Carte", "Coppie", "3 stelle", "2 stelle"],
+        "rows": [
+          ["Facile", "12", "6", "9 mosse o meno", "14 o meno"],
+          ["Normale", "16", "8", "12 o meno", "18 o meno"],
+          ["Difficile", "20", "10", "15 o meno", "22 o meno"],
+          ["Esperto", "30", "15", "23 o meno", "33 o meno"]
+        ]
+      }
+    },
+    {
+      "h": "Due giocatori sullo stesso schermo",
+      "p": [
+        "Passa a 2 giocatori e passatevi il dispositivo. L'etichetta in alto si illumina per chi è di turno. Se trovi una coppia fai un punto e giochi ancora; se sbagli il turno passa all'altro giocatore. Quando viene trovata l'ultima coppia vince chi ne ha di più, e a parità di coppie è un pareggio.",
+        "In due non conta solo la tua memoria: ogni carta che gira l'avversario è un'informazione gratis anche per te, quindi segui i suoi turni con la stessa attenzione dei tuoi."
+      ]
+    },
+    {
+      "h": "Set di figure",
+      "dl": [
+        ["Animali", "Panda, volpi, gufi, rane, unicorni e altri ancora: il set più facile per i più piccoli, perché ogni figura ha un nome che conoscono."],
+        ["Dolci", "Ciambelle, cupcake, lecca-lecca e torte. Diverse figure hanno colori simili, e questo rende il set un po' più insidioso."],
+        ["Oceano", "Pesci, polpi, granchi, tartarughe e balene su carte di un azzurro tenue."],
+        ["Spazio", "Razzi, pianeti, comete e astronauti su carte scure, con alcune figure che si somigliano apposta."]
+      ]
+    },
+    {
+      "h": "Come ricordare più carte",
+      "ol": [
+        "Quando giri una carta, ripeti nella testa il nome della figura: «volpe, in alto a sinistra». Le parole restano impresse meglio delle sole immagini.",
+        "Gira le carte in un ordine fisso, per esempio riga per riga, così sai sempre quali carte hai già visto.",
+        "Se la prima carta mostra una figura che hai già visto, gira la sua compagna. Se è nuova, gira una carta che non hai ancora visto: magari sei fortunato, e se no hai imparato un'altra carta.",
+        "Raggruppa le carte che conosci in piccoli blocchi, come «la coppia nell'angolo» o «i due gatti nella riga centrale».",
+        "Non sprecare mosse su carte che sai già che non sono uguali."
+      ]
+    },
+    {
+      "h": "Perché è più difficile di quanto sembra",
+      "p": [
+        "La memoria di lavoro, quella che tiene traccia delle cose nel momento presente, contiene solo pochi elementi alla volta. I ricercatori discutono da tempo su quanti: il famoso articolo di George Miller del 1956 parlava di circa sette, mentre studi successivi indicano piuttosto circa quattro blocchi per la maggior parte delle persone. Un tavolo da 30 carte va ben oltre, ed è per questo che i trucchi dei nomi e dei raggruppamenti visti sopra fanno tanta differenza.",
+        "Il gioco in sé è antico e ha molti nomi. Spesso è chiamato Concentration, che era anche il titolo di un quiz televisivo americano basato su di esso, e in Gran Bretagna è conosciuto come Pairs o Pelmanism."
+      ]
+    },
+    {
+      "h": "Altri giochi da provare",
+      "p": [
+        "Allena un'abilità diversa con il [[reaction-time-test]], oppure sfida un amico a [[tic-tac-toe]]. Per un gioco di scoperta rilassante, prova [[endless-craft]]. Altri giochi per due li trovi in [[cat:two-player|giochi a 2 giocatori]]."
+      ]
+    },
+    {
+      "h": "Domande",
+      "faq": [
+        ["I miei record vengono salvati?", "Sì. Il tuo miglior risultato per ogni misura, prima con meno mosse e poi con il tempo più rapido, viene salvato su questo dispositivo."],
+        ["È adatto ai bambini?", "Sì. La modalità Facile con il set Animali è un inizio tranquillo, e non ci sono timer che fanno finire la partita, quindi nessuno resta senza tempo."],
+        ["Il tavolo cambia a ogni partita?", "Sì. Le figure vengono scelte a caso dal set e mescolate ogni volta."]
+      ]
+    }
+  ],
+  "nameNote": "«Gioco delle coppie», il nome italiano generico (usato nelle scuole, es. scuolainforma.news, e sui portali come Playgama IT); «memory» è come lo chiamano quasi tutti ma è un marchio Ravensburger, quindi resta negli aka."
+}

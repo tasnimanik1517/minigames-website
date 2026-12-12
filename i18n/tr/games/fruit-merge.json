@@ -1,0 +1,93 @@
+{
+  "title": "Meyve Birleştirme",
+  "aka": ["karpuz oyunu", "karpuz oyunları", "meyve birleştirme oyunu", "karpuz yapma oyunu", "meyve birleştir", "meyve düşürme oyunu", "suika oyunu", "watermelon game", "fruit merge"],
+  "seoTitle": "Meyve Birleştirme – Ücretsiz Karpuz Oyunu Oyna",
+  "description": "Meyve Birleştirme'yi ücretsiz oyna: kavanoza meyve at, aynı iki meyveyi birleştirip daha büyüğünü yap ve zincirleme birleşmelerle karpuza kadar ulaş.",
+  "tagline": "At, çarpıştır, birleştir, karpuz büyüt.",
+  "time": "5–15 dk",
+  "lede": "Gerçek fizikle zıplayan, sulu bir bulmaca. Kavanoza küçük meyveler at; aynı türden iki meyve birbirine değdiğinde sıkışıp bir sonraki büyük meyveye dönüşür ve bir birleşme bir sonrakini tetikleyebilir. Kavanoz taşmadan minicik bir yaban mersininden dev bir karpuza kadar merdiveni tırman.",
+  "controls": [
+    ["Fareyi ya da parmağını oynat", "Meyveyi kavanozun üstünde nişan al"],
+    ["Tıkla ya da parmağını kaldır", "Meyveyi bırak"],
+    ["Ok tuşları ya da A ve D", "Klavyeyle nişan al"],
+    ["Space, Enter ya da aşağı ok", "Bırak"]
+  ],
+  "sections": [
+    {
+      "h": "Meyve Birleştirme nasıl oynanır?",
+      "p": [
+        "Meyveyi kavanozun tepesinde nişan al ve bırak. Meyveler gerçek nesneler gibi yuvarlanır, çarpışır ve üst üste yığılır. Aynı türden iki meyve birbirine değdiğinde, karşılaştıkları yerde bir boy büyük tek bir meyveye dönüşür ve kavanozda yer açılır.",
+        "Kavanoza yalnızca en küçük beş meyve atılır; daha büyük olan her şey birleştirerek büyütülmek zorundadır. Meyveler tepedeki kesikli çizginin üstüne yığılıp yaklaşık iki saniye orada kalırsa oyun biter. Çizgi önce uyarı olarak kırmızı yanıp söner."
+      ]
+    },
+    {
+      "h": "Kontroller",
+      "controls": true
+    },
+    {
+      "h": "Meyve merdiveni ve puanlar",
+      "p": [
+        "Her birleşme, ortaya çıkan meyvenin puanını kazandırır. Kavanozun altındaki şerit bütün merdiveni gösterir ve bu oyunda yaptığın her meyveyi yakar."
+      ],
+      "table": {
+        "head": ["Basamak", "Meyve", "Yapınca kazanılan puan"],
+        "rows": [
+          ["1", "Yaban mersini", "Atılarak gelir"],
+          ["2", "Kiraz", "3"],
+          ["3", "Çilek", "6"],
+          ["4", "Misket limonu", "10"],
+          ["5", "Erik", "15"],
+          ["6", "Portakal", "21"],
+          ["7", "Elma", "28"],
+          ["8", "Şeftali", "36"],
+          ["9", "Mango", "45"],
+          ["10", "Hindistan cevizi", "55"],
+          ["11", "Kavun", "66"],
+          ["12", "Karpuz", "78"],
+          ["İki karpuz", "İkisi de yok olur", "200"]
+        ]
+      }
+    },
+    {
+      "h": "Zincirler ve kombolar",
+      "p": [
+        "Yeni meyve, iki ebeveyninin karşılaştığı yerde belirir ve ikisinden de büyüktür; bu yüzden çoğu zaman kendi boyundaki başka bir meyveye dayanır ve yeniden birleşir. Yaklaşık bir saniye içinde gerçekleşen üç veya daha fazla birleşme bir kombo sayılır ve kombodaki her birleşme iki kat puan getirir.",
+        "Sıradaki meyve tepede gösterilir, yani ne geleceğini her zaman bilirsin. Yaban mersinleri ve kirazlar en sık gelir; atılabilen en büyük meyve olan erik ise yaklaşık yirmi seferde bir çıkar."
+      ]
+    },
+    {
+      "h": "Yüksek skor için ipuçları",
+      "ol": [
+        "Bir köşede inşa et. En büyük meyveni bir tarafın dibinde tut ve ondan uzaklaştıkça boyutlar merdiven gibi küçülsün.",
+        "Küçük meyveleri büyüklerin altına gömme. Dipte sıkışmış bir yaban mersini eşine asla kavuşamaz.",
+        "Her meyveyi yığının tepesine değil, eşinin yanına bırak. Meyveler yuvarlak tepelerden tahmin etmesi zor şekillerde kayar.",
+        "Kavanozun ortasını kenarlardan alçak tut; böylece yeni meyveler hazırladığın çiftlere doğru yuvarlanır.",
+        "İki atış ilerisini planlamak için sıradaki meyve önizlemesini kullan.",
+        "Çizgi yanıp sönmeye başladığında küçük meyveleri hemen birleşebilecekleri yere bırak. Hızlı bir birleşme yığını alçaltır."
+      ]
+    },
+    {
+      "h": "Kendi fiziğiyle yapıldı",
+      "p": [
+        "Her meyve, ekran her yenilendiğinde sekiz kez çalışan küçük bir fizik simülasyonundaki bir dairedir: yer çekimi aşağı çeker, iç içe geçen meyveler boyutlarıyla orantılı olarak birbirini iter, kavanozun duvarları ve tabanı da her şeyi içeride tutar. Büyük meyveler küçükleri, küçüklerin onları ittiğinden daha çok iter; bu yüzden yeni yapılmış bir kavun kavanozun yarısını kaldırabilir.",
+        "Meyve resimleri de kendi yüzleriyle birlikte kodla çizilir ve her ekran boyutu için bir kez boyanır; böylece oyun telefonlarda da akıcı kalır."
+      ]
+    },
+    {
+      "h": "Denenecek başka oyunlar",
+      "p": [
+        "En sevdiğin kısım birleştirmekse aynı mücevherlerin daha büyüklerine dönüştüğü [[2048]] oyununu dene. Fiziksiz bir bulmaca için [[block-puzzle]] oyununda satırları doldur. Daha fazla rahatlatıcı oyun [[cat:casual|eğlenceli oyunlar]] bölümünde."
+      ]
+    },
+    {
+      "h": "Sorular",
+      "faq": [
+        ["Karpuz yapmak mümkün mü?", "Evet, ama sabır ister. 2.048 yaban mersini değerinde birleşme gerektirir; bu yüzden iyi planlama şanstan daha önemlidir."],
+        ["Oyunum kaydediliyor mu?", "Evet. Her meyvenin konumu ve skorun birkaç saniyede bir bu cihaza kaydedilir; sayfayı kapatıp sonra devam edebilirsin."],
+        ["Meyve çizginin üstünde sadece kısa bir an kaldı, neden kaybettim?", "Meyvenin yaklaşık iki saniye çizginin üstünde kalması gerekir ve yeni bıraktığın meyve düşerken sayılmaz. Çizginin üstünde duran bir yığın oyunu bitirir."],
+        ["Klavyeyle oynayabilir miyim?", "Evet. Ok tuşlarıyla ya da A ve D ile nişan al; Space, Enter ya da aşağı okla bırak."]
+      ]
+    }
+  ],
+  "nameNote": "\"Meyve Birleştirme\": Poki Türkiye bu türü \"Karpuz Oyunları\" adıyla listeliyor (poki.com/tr/karpuz); oyunu en iyi anlatan ad olarak \"Meyve Birleştirme\" seçildi, \"karpuz oyunu\" seoTitle ve aka'da."
+}

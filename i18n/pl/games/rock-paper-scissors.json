@@ -1,0 +1,54 @@
+{
+  "title": "Papier, kamień, nożyce",
+  "aka": ["kamień, papier, nożyce", "papier kamień nożyce online", "kamień papier nożyce gra", "papier nożyce kamień", "gra w papier kamień nożyce", "papier kamień nożyce z komputerem", "janken", "rps"],
+  "seoTitle": "Papier, kamień, nożyce – graj online z komputerem",
+  "description": "Papier, kamień, nożyce online z komputerem, który uczy się twoich nawyków, albo ze znajomym przez internet lub na jednym urządzeniu. Za darmo.",
+  "tagline": "Przechytrzysz komputer, który się uczy?",
+  "time": "1–3 min",
+  "lede": "Papier, kamień, nożyce przeciwko komputerowi, który potrafi poznać twoje nawyki. Graj bez końca albo w meczu do określonej liczby wygranych, lub podaj urządzenie znajomemu.",
+  "controls": [
+    ["R, P lub S", "Zagranie: kamień (R), papier (P) lub nożyce (S)"],
+    ["Kliknij lub stuknij", "Wybór ruchu"]
+  ],
+  "sections": [
+    {
+      "h": "Zasady",
+      "p": [
+        "Ty i przeciwnik wybieracie papier, kamień albo nożyce, a potem obie ręce zostają pokazane. Kamień tępi nożyce, nożyce tną papier, a papier owija kamień. Ten sam ruch po obu stronach to remis.",
+        "Graj bez końca albo wybierz w opcjach mecz do dwóch wygranych z trzech lub do trzech wygranych z pięciu. Przy grze z komputerem liczona jest twoja seria wygranych i najlepsza seria."
+      ]
+    },
+    { "h": "Sterowanie", "controls": true },
+    {
+      "h": "Jak wybiera komputer",
+      "dl": [
+        ["Łatwy", "Wybiera całkowicie losowo, więc każdy ruch ma taką samą szansę."],
+        ["Normalny", "Po kilku rundach zauważa, którego ruchu używasz najczęściej, i często zagrywa ten, który go bije."],
+        ["Trudny", "Zapamiętuje, co zwykle grasz po swoim ostatnim ruchu lub dwóch, i zagrywa kontrę. Dodaje odrobinę losowości, żeby sam też nie był przewidywalny."]
+      ],
+      "p": [
+        "Żeby pokonać poziom Trudny, unikaj schematów. Powtarzanie ruchu po wygranej albo zawsze przechodzenie na ruch, który pobiłby twój poprzedni, to nawyki, których uczy się najszybciej."
+      ]
+    },
+    {
+      "h": "Gra ze znajomym",
+      "p": [
+        "Żeby zagrać przez internet, stuknij Graj online i wyślij link znajomemu. Oboje wybieracie ruch i żadne z was nie widzi wyboru drugiej osoby, dopóki oboje nie wybierzecie. Wtedy obie ręce zostają odkryte jednocześnie, a wynik jest liczony dla was obojga.",
+        "Żeby grać na jednym urządzeniu, wybierz w opcjach 2 graczy. Gracz 1 stuka ruch, który pozostaje ukryty. Potem wybiera gracz 2 i obie ręce zostają odkryte jednocześnie."
+      ]
+    },
+    {
+      "h": "Skąd się wzięła",
+      "p": [
+        "Podobne gry na ręce znane są w Azji Wschodniej od stuleci. Wersja, którą zna większość świata, rozpowszechniła się w XX wieku z Japonii, gdzie nazywa się janken. Dziś na całym świecie rozstrzyga się nią szybkie decyzje."
+      ]
+    },
+    {
+      "h": "Więcej gier do wypróbowania",
+      "p": [
+        "Jeśli lubisz przechytrzać komputer, naturalnym następnym krokiem jest partia w grze [[tic-tac-toe]]. Jeśli chcesz czystego testu szybkości, sprawdź swój refleks w grze [[reaction-time-test]]. Więcej gier dla dwojga znajdziesz w dziale [[cat:two-player|gry dla 2 osób]]."
+      ]
+    }
+  ],
+  "nameNote": "„Papier, kamień, nożyce”: najczęstsza polska kolejność nazwy (Vice pl „papier, kamień, nożyce”, tabletowo.pl, gra planszowa Alexander „Papier Kamień Nożyce”); „kamień, papier, nożyce” (FRVR pl „Epicki Kamień, Papier, Nożyce”) w aka."
+}

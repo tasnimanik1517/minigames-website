@@ -1,0 +1,94 @@
+{
+  "title": "Bắn Bong Bóng",
+  "aka": ["game bắn bong bóng", "bắn bóng", "game bắn bóng", "bắn bóng online", "bắn bong bóng miễn phí", "bắn bóng màu", "bubble shooter", "bubble shooter online"],
+  "seoTitle": "Bắn Bong Bóng – Chơi Game Bắn Bóng Online Miễn Phí",
+  "description": "Chơi Bắn Bong Bóng miễn phí: ngắm súng, bắn ghép từ 3 bóng cùng màu để làm nổ và dọn sạch bảng trước khi bóng vượt vạch đỏ. Không cần tải.",
+  "tagline": "Ngắm. Bắn. Ghép từ 3 bóng – dọn sạch bảng trước khi trần hạ xuống.",
+  "time": "2 phút",
+  "lede": "Game giải trí kinh điển, chơi ngay trên trình duyệt. Một bảng đầy bong bóng màu bóng loáng treo trên đỉnh màn hình, còn khẩu súng của bạn nằm sẵn ở dưới cùng, đã nạp đạn. Ngắm, bắn và ghép từ ba bóng cùng màu trở lên để làm chúng nổ tung – rồi nhìn những quả bóng bị treo lơ lửng rơi xuống để ăn thêm điểm. Dọn sạch cả bảng là qua màn, nhưng cẩn thận: cứ vài phát bắn trượt không làm nổ quả nào là trần lại hạ xuống một hàng, gần vạch đỏ hơn.",
+  "controls": [
+    ["Kéo trên bảng chơi hoặc di chuột", "Ngắm súng"],
+    ["Nhấc ngón tay, nhấp chuột hoặc nhấn Space", "Bắn một quả bóng"],
+    ["Phím mũi tên Trái / Phải", "Cũng dùng để ngắm"],
+    ["Nút BẮN ở dưới cùng", "Bắn trên điện thoại"],
+    ["Nút tạm dừng ở phía trên", "Tạm dừng game (game cũng tự dừng khi bạn chuyển tab)"]
+  ],
+  "sections": [
+    {
+      "h": "Cách chơi Bắn Bong Bóng",
+      "p": [
+        "Nhấn nút bắt đầu và một bảng bong bóng màu hiện ra, dày năm hàng. Kéo ngón tay hoặc chuột trên bảng để ngắm súng – một đường chấm chấm cho thấy quả bóng sẽ bay tới đâu, kể cả một lần dội vào thành bên – rồi thả ra để bắn. Quả bóng sẽ dính vào bảng ngay chỗ nó chạm tới.",
+        "Ghép từ ba quả cùng màu trở lên là chúng nổ, mỗi quả 10 điểm. Những quả bị treo lơ lửng, không còn gì giữ phía trên, cũng rơi xuống và mỗi quả cũng được 10 điểm. Dọn sạch mọi quả bóng trên bảng là qua màn: bạn được thưởng điểm và một bảng mới hiện ra, sâu hơn một chút, và từ màn ba có thêm màu thứ năm. Nhưng cứ sáu phát bắn không làm nổ quả nào thì cả trần hạ xuống một hàng, và chỉ cần một quả bóng vượt qua vạch đỏ là thua."
+      ]
+    },
+    { "controls": true, "h": "Cách điều khiển" },
+    {
+      "h": "Điểm và màn chơi",
+      "p": [
+        "Mỗi quả bóng bạn bắn nổ được 10 điểm, và một cụm từ năm quả trở lên được thưởng thêm 50 điểm. Những quả rơi xuống vì mất chỗ bám cũng được 10 điểm mỗi quả, nên một phát bắn khéo cắt rời cả một chùm có thể đáng giá hơn nhiều so với ba quả nó làm nổ.",
+        "Qua mỗi màn được 150 điểm cộng thêm 50 điểm cho mỗi màn, nên phần thưởng màn một là 200. Màn một bắt đầu với năm hàng và bốn màu; màn ba thêm hàng thứ sáu và màu thứ năm là tím. Trần hạ xuống sau mỗi sáu phát không làm nổ quả nào, nên cứ bắn nổ đều tay là giữ được bảng ở trên cao."
+      ],
+      "table": {
+        "head": ["Điều xảy ra", "Điểm"],
+        "rows": [
+          ["Bắn nổ một quả", "10"],
+          ["Cụm từ năm quả trở lên", "Thưởng 50"],
+          ["Một quả rơi xuống", "10"],
+          ["Thưởng qua màn", "150 + 50 mỗi màn"]
+        ]
+      }
+    },
+    {
+      "h": "Huy hiệu bắn bóng",
+      "table": {
+        "head": ["Huy hiệu", "Điểm"],
+        "rows": [
+          ["🫧 Phát Nổ Đầu Tiên", "Dưới 100"],
+          ["🎯 Xạ Thủ Tinh Mắt", "100 đến 249"],
+          ["💥 Chuyên Gia Bắn Nổ", "250 đến 499"],
+          ["🌈 Bậc Thầy Bong Bóng", "500 đến 899"],
+          ["🏆 Kẻ Dọn Sạch Bảng", "900 đến 1.499"],
+          ["👑 Vua Bắn Bóng", "1.500 trở lên"]
+        ]
+      }
+    },
+    {
+      "h": "Từ máy điện tử đến trình duyệt",
+      "p": [
+        "Thể loại bắn bóng bắt đầu từ Puzzle Bobble, do Taito phát hành năm 1994, ở ngoài Nhật Bản mang tên Bust-A-Move. Hai chú rồng bong bóng nhỏ bắn bóng màu vào một bảng, và ghép ba quả là chúng nổ – đúng luật mà game này dùng. Hai chú rồng, Bubblun và Bobblun, vốn đã nổi tiếng từ Bubble Bobble của Taito, game thùng năm 1986, nơi chúng nhốt kẻ thù vào bong bóng rồi làm nổ.",
+        "Một thập kỷ sau, ý tưởng này lên web, và một game Bubble Shooter đơn giản ngắm bằng chuột đã trở thành một trong những game giải trí được chơi nhiều nhất những năm 2000. Không mạng, không đồng hồ, chỉ ngắm và bắn – công thức hầu như không đổi từ đó, vì nó chẳng cần đổi. Phiên bản ở đây giữ luật cổ điển: bắt đầu với bốn màu, thêm màu thứ năm từ màn ba, và trần hạ xuống khi bạn ngừng bắn nổ."
+      ]
+    },
+    {
+      "h": "Mẹo bắn nổ nhiều bóng hơn",
+      "ol": [
+        "Nhắm vào đáy một chùm, đừng nhắm đỉnh. Bắn nổ những quả thấp nhất trong cụm sẽ cắt rời mọi thứ phía trên, và bóng rơi cũng được điểm y như bóng nổ.",
+        "Tận dụng thành bên. Bóng dội vào thành bên một lần, nên một phát bắn xiên có thể tới được màu đang trốn sau một cột mà bạn không bắn thẳng vào được.",
+        "Nhìn theo đường chấm chấm. Nó cho thấy cú dội và dừng đúng chỗ bóng sẽ đáp, nên bạn kiểm tra được một phát khó trước khi bắn.",
+        "Tính trước màu. Súng luôn nạp một màu vẫn còn trên bảng, và quả tiếp theo hiện ngay cạnh súng – hãy tính trước hai phát, đừng chỉ một.",
+        "Khi có thể, dọn hẳn một màu. Bảng càng ít màu, súng càng hay nạp đúng màu bạn cần.",
+        "Trên điện thoại, kéo bằng một ngón cái để ngắm và chạm BẮN bằng ngón còn lại. Súng đi theo ngón tay bạn, nên bạn có thể chỉnh tới tận lúc bắn."
+      ]
+    },
+    {
+      "h": "Thêm game giải trí",
+      "p": [
+        "Muốn thêm một game kinh điển chơi mãi không chán, hãy đập gạch trong [[brick-breaker]] hoặc chém trái cây trong [[fruit-slice]]. Nếu thích thử trí nhớ hơn tài ngắm bắn, hãy lặp lại chuỗi màu trong [[simon-says]]. Mọi game nhanh, chơi thêm ván nữa đều có trong [[cat:arcade|game arcade]]."
+      ]
+    },
+    {
+      "faq": [
+        ["Cần ghép bao nhiêu bóng?", "Từ ba quả cùng màu trở lên, chạm vào nhau. Hai quả sẽ không nổ – quả bóng chỉ dính lên bảng."],
+        ["Những quả bóng bị treo lơ lửng thì sao?", "Chúng rơi xuống. Bất kỳ quả nào không còn nối với trần sẽ rơi khỏi bảng ngay khi phát bắn của bạn kết thúc, mỗi quả được 10 điểm."],
+        ["Khi nào trần hạ xuống?", "Sau mỗi sáu phát bắn không làm nổ quả nào. Phát bắn làm nổ bóng sẽ đếm lại từ đầu, nên cứ bắn nổ đều tay là giữ được bảng ở trên cao. Số phát còn lại hiện ở phía trên màn hình."],
+        ["Có bắn dội tường được không?", "Được. Bóng dội vào thành trái và phải một lần, và đường ngắm chấm chấm có hiện cú dội, nên bạn có thể tới được những màu đang nấp sau các quả bóng khác."],
+        ["Nếu bóng vượt vạch đỏ thì sao?", "Game kết thúc ngay. Vạch đỏ đứt nét gần đáy là tuyến phòng thủ cuối cùng – quả bóng nào chạm vào là thua, kể cả ở màn bạn sắp dọn xong."],
+        ["Có bao nhiêu màu?", "Lúc đầu có bốn: đỏ, xanh dương, xanh lá và vàng. Từ màn ba có thêm màu thứ năm là tím, và bảng bắt đầu sâu hơn một hàng."],
+        ["Điểm cao nhất có được lưu không?", "Có. Điểm cao nhất được lưu trong trình duyệt này trên thiết bị này, và hiện ở phía trên màn hình cũng như trên thẻ bắt đầu."],
+        ["Đây có phải Bubble Shooter chính thức không?", "Không. Bắn Bong Bóng là game của riêng chúng tôi, làm cho trang này và lấy cảm hứng từ một thể loại kinh điển. Game không liên kết với và không được chủ sở hữu bảo trợ. Bubble Shooter là nhãn hiệu của chủ sở hữu."]
+      ],
+      "h": "Câu hỏi thường gặp"
+    }
+  ],
+  "nameNote": "Bắn Bong Bóng: tên thể loại trên CrazyGames tiếng Việt (crazygames.com/vn – \"Trò chơi Bắn bong bóng\") và app store tiếng Việt (\"Bắn bóng\", \"Pop! Trò chơi bắn bong bóng\")."
+}

@@ -1,0 +1,85 @@
+{
+  "title": "Ziegelbrecher",
+  "aka": ["breakout", "breakout spiel", "breakout online spielen", "brick breaker", "arkanoid", "steine zerschlagen", "ziegelsteine zerstören spiel", "block breaker", "ball und schläger spiel", "mauer zerstören spiel"],
+  "seoTitle": "Ziegelbrecher – Breakout-Spiel kostenlos online spielen",
+  "description": "Spiel Ziegelbrecher gratis: Steuer den Schläger, lass den Ball abprallen und zerschlag jeden Stein. Drei Leben, jedes Level ein schnellerer Ball.",
+  "tagline": "Schläger steuern. Jeden Stein zerschlagen. Den Ball nicht fallen lassen.",
+  "time": "1 min",
+  "lede": "Das Arcade-Original, jetzt im Browser. Eine Mauer aus leuchtenden Steinen, ein springender Ball und unten ein Schläger. Steuer den Schläger, um den Ball im Spiel zu halten, zerschlag jeden Stein, um das Level zu schaffen, und sieh zu, wie der Ball mit jeder Mauer schneller wird. Die oberste Reihe bringt die meisten Punkte, weil sie am schwersten zu erreichen ist, und die Ränder des Schlägers sind dein Lenkrad: Sie schicken den Ball in steilen Winkeln los, bis in die hintersten Ecken.",
+  "controls": [
+    ["Maus bewegen oder Finger ziehen", "Den Schläger steuern"],
+    ["Pfeiltaste links / rechts oder A / D", "Den Schläger ebenfalls steuern"],
+    ["Tippen, klicken oder Space drücken", "Den Ball abschießen"],
+    ["Pause-Taste oben", "Das Spiel pausieren (pausiert auch von selbst, wenn du den Tab wechselst)"],
+    ["Taste Nochmal zerschlagen", "Ein neues Spiel starten"]
+  ],
+  "sections": [
+    {
+      "h": "So spielst du Ziegelbrecher",
+      "p": [
+        "Drück auf „Los geht’s“ und der Ball liegt wartend auf dem Schläger. Tipp irgendwohin, klick oder drück Space, um ihn abzuschießen. Er fliegt nach oben auf die Mauer zu, und jeder Stein, den er berührt, zerspringt und bringt Punkte. Steuer den Schläger mit der Maus, dem Finger oder den Pfeiltasten, um den Ball auf dem Rückweg zu fangen.",
+        "Rutscht der Ball am Schläger vorbei, verlierst du eines deiner drei Leben. Zerschlägst du jeden Stein, erscheint für das nächste Level eine neue Mauer, mit einem schnelleren Ball. Sind alle drei Leben weg, siehst du deine Punktzahl, wie viele Steine du zerschlagen hast und welchen Rang dir das einbringt."
+      ]
+    },
+    { "controls": true, "h": "Steuerung" },
+    {
+      "h": "Punkte, Level und Tempo",
+      "p": [
+        "Jede Steinreihe bringt eine andere Punktzahl: Die oberste Reihe 50, dann 40, 30, 20 und die unterste 10. Eine volle Mauer aus 40 Steinen ist 1.200 Punkte wert, ein perfektes Level bringt also richtig viel. Doch die oberen Reihen fallen erst, wenn die darunter weg sind, und der Ball hat den weitesten Weg zu ihnen.",
+        "Der Ball startet mit etwa 265 Pixeln pro Sekunde und wird mit jedem geschafften Level um 30 Pixel pro Sekunde schneller, bis etwa 480 Pixel pro Sekunde. Der Schläger wird nie kleiner, die Herausforderung ist also allein das Tempo: In Level fünf rast der Ball in weniger als zwei Sekunden über den Bildschirm."
+      ]
+    },
+    {
+      "h": "Zerschläger-Ränge",
+      "table": {
+        "head": ["Rang", "Punkte"],
+        "rows": [
+          ["🥚 Erster Abpraller", "Unter 100"],
+          ["🧱 Ziegelbrecher", "100 bis 299"],
+          ["🔥 Zertrümmerungs-Profi", "300 bis 599"],
+          ["🏆 Ziegel-Star", "600 bis 999"],
+          ["💎 Ziegelmeister", "1.000 bis 1.499"],
+          ["👑 Ziegel-Champion", "1.500 oder mehr"]
+        ]
+      }
+    },
+    {
+      "h": "Vom Atari-Automaten in deinen Browser",
+      "p": [
+        "Breakout erschien 1976 bei Atari als Nachfolger von Pong. Nolan Bushnell und Steve Bristow hatten die Idee, eine Mauer aus Steinen statt eines zweiten Spielers, und den Prototyp baute bekanntlich ein junger Steve Wozniak, mit Steve Jobs an seiner Seite, in vier Tagen fast ununterbrochener Arbeit.",
+        "Das Spiel wurde zu einem der prägenden Spielautomaten der späten 1970er-Jahre, und seine Idee ist nie verschwunden: Jedes Steine-Zerschlagen-Spiel seitdem, von den mitgelieferten Spielen auf frühen Heimcomputern bis zu den Schlägerspielen auf heutigen Handys, ist eine Variante genau dieser Mauer. Die Version hier ist dieselbe Idee, kostenlos im Browser, mit einem leuchtenden Schläger und einem Ball, der eine Funkenspur hinter sich herzieht."
+      ]
+    },
+    {
+      "h": "Tipps, um mehr Steine zu zerschlagen",
+      "ol": [
+        "Fang den Ball mit dem Rand des Schlägers, nicht mit der Mitte. Ein schräger Abpraller erreicht die oberen Reihen und die hintersten Ecken, an die ein gerader Abpraller nie herankommt.",
+        "Halte den Schläger in Bewegung, statt ihn stehen zu lassen. Kleine, frühe Bewegungen bringen dich schneller unter den Ball als eine große Korrektur im letzten Moment.",
+        "Räum gezielt zuerst die unteren Reihen ab: Sobald eine Lücke entsteht, schlüpft der Ball hindurch und zertrümmert die wertvollen oberen Reihen von oben.",
+        "Zieh auf dem Handy mit dem Finger einer Hand und schau auf den Ball, nicht auf den Schläger. Der Schläger folgt deinem Finger, deine Augen gehören also dem Ball.",
+        "Lass bei den oberen Reihen den Ball die Arbeit machen. Ein Ball, der zwischen Decke und oberster Reihe hin- und herspringt, räumt die Steine von allein ab. Sei nur bereit, wenn er wieder herunterkommt."
+      ]
+    },
+    {
+      "h": "Mehr Arcade-Spiele",
+      "p": [
+        "Für einen weiteren Klassiker nach dem Motto „nur noch eine Runde“ flatterst du in [[flying-bird]] durch die Röhren. Wenn du lieber baust statt zerschlägst, stapel in [[stack]] einen Regenbogenturm. Alle schnellen Spiele für zwischendurch findest du unter [[cat:arcade|Arcade-Spiele]]."
+      ]
+    },
+    {
+      "h": "Fragen",
+      "faq": [
+        ["Wie bewege ich den Schläger?", "Beweg die Maus, zieh den Finger über das Spiel oder nutze Pfeiltaste links und Pfeiltaste rechts (oder A und D). Auf dem Handy ziehst du den Finger am unteren Bildschirmrand entlang."],
+        ["Wie schieße ich den Ball ab?", "Tipp irgendwo aufs Spiel, klick oder drück Space, wenn der Ball auf dem Schläger liegt. Der Ball fliegt in einem zufälligen Winkel los, sei also bereit, ihn zu fangen."],
+        ["Wie bestimme ich, wohin der Ball fliegt?", "Der Ball prallt in einem Winkel vom Schläger ab, der davon abhängt, wo er auftrifft: Triffst du ihn mit der Mitte, fliegt er gerade nach oben, triffst du ihn nah am Rand, fliegt er in einem steilen Winkel weg. Nutze die Ränder, um die hintersten Ecken der Mauer zu erreichen."],
+        ["Wie viele Punkte ist jeder Stein wert?", "Die oberste Reihe bringt 50 Punkte, dann 40, 30, 20 und die unterste Reihe 10. Die höheren Steine sind mehr wert, weil sie schwerer zu erreichen sind."],
+        ["Was passiert, wenn ich alle Steine zerschlagen habe?", "Du kommst ins nächste Level: Eine neue Mauer erscheint und der Ball fliegt etwas schneller. Das Tempo steigt mit jedem Level weiter."],
+        ["Wie viele Leben habe ich?", "Drei. Du verlierst jedes Mal eines, wenn der Ball am Schläger vorbeirutscht. Sind alle drei weg, ist das Spiel vorbei."],
+        ["Wird mein Rekord gespeichert?", "Ja. Dein Rekord wird in diesem Browser auf diesem Gerät gespeichert und oben auf dem Bildschirm sowie auf der Startkarte angezeigt."],
+        ["Kann ich das Spiel pausieren?", "Ja. Nutze die Pause-Taste oben. Das Spiel pausiert auch von selbst, wenn du zu einem anderen Tab oder einer anderen App wechselst, der Ball fällt also nie, während du nicht hinschaust."],
+        ["Ist das das offizielle Breakout?", "Nein. Ziegelbrecher ist unser eigenes Spiel, für diese Seite gemacht und von einem klassischen Genre inspiriert. Es steht in keiner Verbindung zu Atari und wird nicht von Atari unterstützt. Breakout ist eine Marke des jeweiligen Inhabers."]
+      ]
+    }
+  ],
+  "nameNote": "„Ziegelbrecher“: beschreibender, markenfreier Name; deutsche Portale nennen das Genre meist mit Markennamen („Breakout“, „Arkanoid“, giga.de/crazygames DE) oder englisch „Brick Breaker“ (frvr DE) – diese nur in aka."
+}

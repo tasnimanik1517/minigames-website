@@ -1,0 +1,92 @@
+{
+  "title": "Saut vers le ciel",
+  "aka": ["jeu de saut", "jeu de saut de plateforme", "sauter de plateforme en plateforme", "jeu de saut infini", "doodle jump", "doodle jump en ligne", "jeu où il faut monter", "jeu de rebond"],
+  "seoTitle": "Saut vers le ciel – Jeu de saut de plateforme gratuit",
+  "description": "Jouez à Saut vers le ciel : votre sauteur rebondit tout seul, vous le dirigez. Montez de plateforme en plateforme, prenez les ressorts et grimpez !",
+  "tagline": "Rebondissez plus haut. Dirigez le sauteur. Ne regardez pas en bas.",
+  "time": "1 min",
+  "lede": "Le classique du téléphone, directement dans votre navigateur. Votre petit sauteur vert rebondit tout seul vers un ciel lumineux plein de nuages, et vous n'avez qu'à le diriger. Les plateformes vertes sont sûres, les bleues glissent sur le côté, les marron s'effritent sous vos pieds, et un ressort vous propulse deux fois plus haut. Au début tout est facile, avec de larges plateformes rapprochées, mais plus vous montez, plus elles s'écartent. Un seul atterrissage raté, et la gravité l'emporte.",
+  "controls": [
+    ["Flèches gauche / droite ou A / D", "Diriger le sauteur en l'air"],
+    ["Faites glisser le doigt ou la souris", "Le sauteur se dirige vers votre doigt"],
+    ["Bouton pause en haut", "Mettre l'ascension en pause (elle se met aussi en pause toute seule si vous changez d'onglet)"],
+    ["Bouton Rejouer", "Recommencer une nouvelle ascension"]
+  ],
+  "sections": [
+    {
+      "h": "Comment jouer à Saut vers le ciel",
+      "p": [
+        "Appuyez sur Commencer et le sauteur se met à rebondir sur la plateforme la plus basse. Il rebondit tout seul : vous n'appuyez jamais sur rien pour sauter. Dirigez-le à gauche et à droite avec les flèches (ou A et D), ou faites glisser le doigt ou la souris sur le jeu, et le sauteur se dirige vers votre doigt. Chaque fois qu'il touche une plateforme, il rebondit aussitôt vers le haut : votre rôle est de le placer au-dessus de la plateforme suivante quand il redescend.",
+        "La caméra vous suit vers le haut et votre hauteur se compte en points : un point tous les dix pixels gagnés. Si vous ratez une plateforme et tombez sous le bas de l'écran, l'ascension est terminée. Votre meilleur score est enregistré sur cet appareil, il y a donc toujours un record à battre."
+      ]
+    },
+    { "h": "Commandes", "controls": true },
+    {
+      "h": "Plateformes, ressorts et couleurs",
+      "p": [
+        "Il existe trois sortes de plateformes. Les vertes sont solides et sûres : ce sont celles sur lesquelles vous pouvez compter. Les bleues glissent d'un côté à l'autre : il faut bien choisir le moment et viser l'endroit où la plateforme sera, pas celui où elle est. Les marron sont fissurées : elles s'effritent dès que vous les touchez et vous passez au travers, alors ne les utilisez que s'il n'y a rien d'autre où atterrir.",
+        "Certaines plateformes vertes portent un ressort. Atterrissez dessus et vous montez environ deux fois plus haut qu'avec un rebond normal : c'est comme ça qu'on franchit les grands vides qui s'ouvrent plus haut dans le ciel. Les ressorts n'apparaissent qu'une fois que vous êtes un peu monté, et ils valent le détour même quand ils ne sont pas sur votre trajectoire."
+      ],
+      "table": {
+        "head": ["Plateforme", "Effet"],
+        "rows": [
+          ["🟢 Verte", "Solide et sûre : rebond normal"],
+          ["🔵 Bleue", "Glisse sur le côté : choisissez bien le moment"],
+          ["🟤 Marron", "S'effrite à l'atterrissage : vous passez au travers"],
+          ["🌀 Ressort", "Vous propulse environ deux fois plus haut"]
+        ]
+      }
+    },
+    {
+      "h": "Rangs de grimpeur",
+      "table": {
+        "head": ["Rang", "Points"],
+        "rows": [
+          ["🌱 Premier saut", "Moins de 100"],
+          ["🐸 Petit sauteur", "De 100 à 299"],
+          ["☁️ Grimpeur des nuages", "De 300 à 599"],
+          ["🚀 Fusée céleste", "De 600 à 999"],
+          ["💎 Haut voltigeur", "De 1 000 à 1 499"],
+          ["👑 Champion du ciel", "1 500 ou plus"]
+        ]
+      }
+    },
+    {
+      "h": "D'un croquis sur téléphone à un phénomène",
+      "p": [
+        "Doodle Jump est sorti en 2009, créé par le studio croate Lima Sky, fondé par les frères Igor et Marko Pušenjak. C'était l'un des premiers jeux qui semblaient vraiment pensés pour le téléphone : le personnage rebondit tout seul et on le dirige en inclinant l'appareil, si bien qu'on pouvait y jouer d'une main dans le bus, sans le moindre bouton.",
+        "Il est devenu l'un des jeux mobiles les plus vendus de son époque, et son idée toute simple, monter le plus haut possible un rebond après l'autre, a depuis été reprise par d'innombrables jeux de saut. La version proposée ici garde le même principe : aucun bouton pour sauter, juste la direction, des ressorts et un ciel qui s'éloigne toujours un peu plus."
+      ]
+    },
+    {
+      "h": "Astuces pour monter plus haut",
+      "ol": [
+        "Dirigez tôt. Le sauteur monte ou descend en permanence : décidez où se trouve la prochaine plateforme pendant la montée, pas pendant la descente.",
+        "Passez de l'autre côté de l'écran. Le sauteur réapparaît sur le bord opposé : une plateforme juste après le bord gauche s'atteint en sortant par la droite.",
+        "Atterrissez au milieu des plateformes bleues. Une plateforme glissante continue de bouger après votre atterrissage : si vous vous posez près du bord, elle peut vous faire tomber.",
+        "Prenez le ressort, même s'il n'est pas sur votre trajectoire. Un rebond sur ressort couvre environ deux fois la hauteur d'un rebond normal et vous laisse le temps de repérer la plateforme suivante.",
+        "Surveillez les repères de hauteur en pointillés. Ils apparaissent tous les 500 points d'ascension et vous indiquent à quelle hauteur vous êtes, et combien les plateformes se sont écartées."
+      ]
+    },
+    {
+      "h": "Plus de jeux d'arcade",
+      "p": [
+        "Pour un autre classique dont on relance toujours une partie, battez des ailes entre les tuyaux dans [[flying-bird]]. Si vous préférez casser plutôt que grimper, détruisez le mur dans [[brick-breaker]]. Retrouvez tous les jeux rapides et addictifs dans [[cat:arcade|jeux d'arcade]]."
+      ]
+    },
+    {
+      "h": "Questions",
+      "faq": [
+        ["Comment déplacer le sauteur ?", "Utilisez les flèches gauche et droite (ou A et D), ou faites glisser le doigt ou la souris sur le jeu. Le sauteur se dirige vers votre doigt et passe d'un bord de l'écran à l'autre."],
+        ["Faut-il appuyer sur quelque chose pour sauter ?", "Non. Le sauteur rebondit tout seul chaque fois qu'il atterrit sur une plateforme. Votre seul travail est de le diriger vers la suivante."],
+        ["Que signifient les couleurs des plateformes ?", "Les vertes sont sûres et solides. Les bleues glissent d'un côté à l'autre. Les marron s'effritent dès que vous atterrissez dessus et vous passez au travers : ne les utilisez qu'en dernier recours."],
+        ["À quoi sert un ressort ?", "Un ressort posé sur une plateforme vous propulse beaucoup plus haut qu'un rebond normal, environ deux fois plus haut. Visez-le quand les plateformes au-dessus sont très espacées."],
+        ["Que se passe-t-il si je rate une plateforme ?", "Vous tombez. Si vous passez sous le bas de l'écran, l'ascension est terminée et vous voyez votre hauteur, vos points et votre rang de grimpeur."],
+        ["Comment le score est-il calculé ?", "Un point tous les dix pixels gagnés : 100 points correspondent donc à environ mille pixels de montée. Votre meilleur score est enregistré dans ce navigateur, sur cet appareil."],
+        ["Peut-on mettre le jeu en pause ?", "Oui. Utilisez le bouton pause en haut. L'ascension se met aussi en pause toute seule si vous passez à un autre onglet ou à une autre appli : vous ne tombez jamais quand vous ne regardez pas."],
+        ["Est-ce le Doodle Jump officiel ?", "Non. Saut vers le ciel est notre propre jeu, créé pour ce site et inspiré d'un genre classique. Il n'est ni affilié à Lima Sky ni approuvé par ce studio. Doodle Jump est une marque de son propriétaire."]
+      ]
+    }
+  ],
+  "nameNote": "« Saut vers le ciel » : nom descriptif sans marque ; en français il n'existe pas de nom générique en dehors de la marque Doodle Jump, et les portails parlent de « jeux de saut » et de « jeux de plateforme » ; ces formes et la marque vont dans aka."
+}

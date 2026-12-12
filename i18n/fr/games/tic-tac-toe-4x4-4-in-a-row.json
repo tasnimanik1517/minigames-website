@@ -1,0 +1,69 @@
+{
+  "title": "Morpion 4x4",
+  "aka": ["morpion 4x4 en ligne", "morpion 4 en ligne", "morpion 4 alignés", "grand morpion", "tic tac toe 4x4", "morpion grille 4x4", "jeu du morpion 4x4", "morpion à 4"],
+  "seoTitle": "Morpion 4x4 – Alignez 4 symboles, jeu gratuit en ligne",
+  "description": "Jouez au Morpion 4x4 gratuit en ligne : sur la grande grille de 4×4, il faut en aligner quatre. Contre l'ordinateur ou un ami, en ligne ou à 2.",
+  "tagline": "La grande grille. Quatre alignés, c'est gagné.",
+  "time": "1 min",
+  "lede": "Le Morpion sur une grille de 4×4, où il faut aligner quatre symboles pour gagner. Le jeu classique (le [[tic-tac-toe]]) se termine forcément par un match nul entre bons joueurs ; la grande grille laisse la place à de vraies attaques, à des pièges et à des retournements de situation.",
+  "controls": [
+    ["Cliquez ou touchez", "Placer votre symbole"],
+    ["Flèches, puis Entrée", "Se déplacer entre les cases et placer"]
+  ],
+  "sections": [
+    {
+      "h": "Règles",
+      "p": [
+        "Les joueurs placent chacun leur tour leur symbole, X ou O, sur une grille de 4×4. Le premier qui en aligne quatre, à l'horizontale, à la verticale ou en diagonale, gagne. Il n'y a que dix lignes gagnantes : quatre rangées, quatre colonnes et les deux grandes diagonales. Si les seize cases sont remplies sans alignement de quatre, la manche est nulle.",
+        "Dans cette version, vous jouez les X contre l'ordinateur. Le premier coup change à chaque manche : c'est donc parfois l'ordinateur qui commence."
+      ]
+    },
+    { "h": "Commandes", "controls": true },
+    {
+      "h": "Comment se joue la grande grille",
+      "p": [
+        "Sur une grille de 3×3, un jeu parfait aboutit toujours au match nul. Sur 4×4, une seule erreur n'est pas fatale, mais trois symboles alignés avec la quatrième case libre forment une menace chargée : il faut y répondre immédiatement. Quelques réflexes font gagner des parties ici :"
+      ],
+      "ol": [
+        "Gagner : si vous avez trois symboles alignés et que la quatrième case est libre, prenez-la.",
+        "Bloquer : si votre adversaire a trois symboles alignés, prenez la quatrième case. Rien d'autre ne compte à ce tour-là.",
+        "Prenez les cases qui sont sur trois lignes : les quatre cases du centre et les quatre coins appartiennent chacun à trois des dix lignes. Les cases des côtés n'appartiennent qu'à deux.",
+        "Créez une double menace : visez un coup qui aligne trois symboles sur deux lignes à la fois. Une seule pourra être bloquée.",
+        "Surveillez tôt les diagonales. Comme il n'y en a que deux, une diagonale qui se remplit discrètement passe facilement inaperçue."
+      ]
+    },
+    {
+      "h": "Niveaux de difficulté",
+      "dl": [
+        ["Facile", "Joue surtout au hasard. Il repère parfois un coup gagnant et bloque rarement vos lignes. Idéal pour apprendre la grande grille."],
+        ["Moyen", "Gagne quand il en voit l'occasion et bloque généralement vos lignes, mais il ne voit que deux coups à l'avance : une double menace peut le piéger."],
+        ["Difficile", "Explore des milliers de positions avant chaque coup, dans un temps de calcul strictement limité. Très fort, mais sur la grille de 4×4 il n'est pas parfait comme en 3×3 : on peut donc le battre."]
+      ]
+    },
+    {
+      "h": "Pourquoi quatre alignés ?",
+      "p": [
+        "Aligner trois symboles sur une petite grille est un jeu résolu : deux joueurs attentifs font toujours match nul. Passer à quatre alignés sur une grille de 4×4 garde les mêmes règles simples mais ouvre le jeu, un peu comme Connect Four (1974) l'a fait pour les jeux d'empilement, et comme Qubic, le jeu de quatre alignés en 4×4×4 des années 1960.",
+        "Si vous préférez l'original, le jeu classique en 3×3, c'est le [[tic-tac-toe]]."
+      ]
+    },
+    {
+      "h": "Plus de jeux à essayer",
+      "p": [
+        "Commencez par l'original, le [[tic-tac-toe]], ou jouez à [[rock-paper-scissors]] et au [[memory-match]] avec un ami sur un seul écran. D'autres jeux à deux vous attendent dans [[cat:two-player|jeux à 2 joueurs]], et d'autres jeux de réflexion dans [[cat:strategy|jeux de stratégie]]."
+      ]
+    },
+    {
+      "h": "Questions",
+      "faq": [
+        ["Comment gagner au Morpion 4x4 ?", "Alignez quatre de vos symboles – à l'horizontale, à la verticale ou en diagonale. La grille compte dix lignes gagnantes : quatre rangées, quatre colonnes et les deux grandes diagonales. Si les seize cases sont remplies sans alignement de quatre, la manche est nulle."],
+        ["Qu'est-ce qu'une grille de morpion 4x4 ?", "Une grille de 4×4 avec seize cases, soit sept de plus que la grille classique de 3×3. Il faut aligner quatre symboles pour gagner au lieu de trois, ce qui laisse la place à de vraies attaques, à des pièges et à des retournements de situation."],
+        ["En quoi est-ce différent du Morpion classique ?", "La grille fait 4×4 au lieu de 3×3, et il faut aligner quatre symboles au lieu de trois pour gagner. Tout le reste (tours, matchs nuls, modes) fonctionne de la même façon."],
+        ["Comment jouer avec un ami ?", "De deux façons. Pour jouer en ligne, touchez Jouer en ligne sous la grille et envoyez le lien à votre ami : la partie commence dès qu'il l'ouvre, et vous pouvez enchaîner les manches ensemble. Pour partager le même appareil, ouvrez les options et choisissez 2 joueurs. Les X commencent, puis les O."],
+        ["Peut-on battre le mode Difficile ?", "Oui. Sur la grande grille, l'ordinateur calcule aussi loin que son temps de calcul le permet au lieu de résoudre tout le jeu : une double menace bien construite peut le battre. Sur la grille de 3×3, le mode Difficile ne perd jamais."],
+        ["Mon score est-il enregistré ?", "Oui. Les victoires, défaites et matchs nuls sont comptés sur votre appareil, séparément pour chaque mode et chaque niveau de difficulté."]
+      ]
+    }
+  ],
+  "nameNote": "« Morpion 4x4 » : « morpion » est le nom français du tic-tac-toe, et les joueurs cherchent la grande grille sous « morpion 4x4 » ; « tic tac toe 4x4 » va dans aka."
+}

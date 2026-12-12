@@ -1,0 +1,193 @@
+{
+  "title": "2048",
+  "aka": [
+    "2048 oyunu",
+    "2048 oyna",
+    "2048 türkçe",
+    "2048 sayı oyunu",
+    "sayı birleştirme oyunu",
+    "sayı kaydırma bulmacası",
+    "2048 bulmaca",
+    "iki bin kırk sekiz"
+  ],
+  "seoTitle": "2048 – Sayı Bulmacasını Ücretsiz Online Oyna",
+  "description": "2048'i ücretsiz oyna: mücevherleri kaydır, aynı sayıları birleştir, 2048 elmasını yap. 3×3, 4×4 ve 5×5 tahta, geri alma, kayıtlı oyun, indirme yok.",
+  "tagline": "Kaydır, birleştir, 2048 mücevherini yap.",
+  "time": "5–20 dk",
+  "lede": "Sayı kaydırma bulmacası, bu kez mücevherlerle. Her birleşme iki aynı mücevheri daha nadir bir taşa dönüştürür; ta ki gökkuşağı renkli 2048 elmasını yapana kadar. 3×3, 4×4 ya da 5×5 bir tahta seç, cebinde üç geri alma hakkı tut ve oyununa istediğin zaman geri dön.",
+  "controls": [
+    [
+      "Ok tuşları ya da WASD",
+      "Tahtadaki bütün mücevherleri o yöne kaydır"
+    ],
+    [
+      "Parmağını kaydır",
+      "Telefonda ya da tablette kaydır"
+    ],
+    [
+      "Fareyle sürükle",
+      "Bilgisayarda tuş kullanmadan kaydır"
+    ],
+    [
+      "U ya da Ctrl+Z",
+      "Son hamleyi geri al (oyun başına üç kez)"
+    ],
+    [
+      "N",
+      "Yeni oyun başlat"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "2048 nasıl oynanır?",
+      "p": [
+        "Her hamle, tahtadaki bütün mücevherleri tek bir yönde gidebildikleri kadar kaydırır. Aynı sayıya sahip iki mücevher çarpıştığında toplamları değerinde tek bir mücevherde birleşir; yani iki 8 bir 16, iki 16 da bir 32 olur.",
+        "Her hamleden sonra boş bir kareye yeni bir mücevher gelir. Bu genellikle bir 2'dir, on seferden birinde ise 4. Tahta yavaş yavaş dolar; yani oyunun özü, yer açmayı yerin tükenmesinden daha hızlı yapmaktır. Hiçbir kaydırma ve birleşme mümkün olmadığında oyun biter."
+      ]
+    },
+    {
+      "h": "Kontroller",
+      "controls": true
+    },
+    {
+      "h": "Mücevher merdiveni",
+      "p": [
+        "Bu sürümde her sayının kendi taşı var; böylece rakamları okumadan önce tahtayı renklerden okuyabilirsin. Sayı büyüdükçe parıltı da artar."
+      ],
+      "table": {
+        "head": [
+          "Sayı",
+          "Mücevher"
+        ],
+        "rows": [
+          [
+            "2",
+            "Açık akuamarin"
+          ],
+          [
+            "4",
+            "Nane yeşili"
+          ],
+          [
+            "8",
+            "Topaz"
+          ],
+          [
+            "16",
+            "Kehribar"
+          ],
+          [
+            "32",
+            "Yakut"
+          ],
+          [
+            "64",
+            "Pembe spinel"
+          ],
+          [
+            "128",
+            "Altın"
+          ],
+          [
+            "256",
+            "Zümrüt"
+          ],
+          [
+            "512",
+            "Safir"
+          ],
+          [
+            "1024",
+            "Ametist"
+          ],
+          [
+            "2048",
+            "Gökkuşağı elmas"
+          ],
+          [
+            "4096 ve üzeri",
+            "Altın rakamlı oniks"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Üç tahta boyutu",
+      "dl": [
+        [
+          "3×3 Küçük",
+          "Sadece dokuz kare, yani her hamle önemli. Buradaki hedef 512 safiri; 1024 gerçek bir başarı."
+        ],
+        [
+          "4×4 Klasik",
+          "Orijinal meydan okuma. 2048 elmasını yap, sonra 4096 için devam et."
+        ],
+        [
+          "5×5 Büyük",
+          "Yirmi beş kare, hatalarını telafi etmen için sana alan tanır. 2048'e ulaşmanın rahat bir yolu ve köşe yöntemini öğrenmek için iyi bir tahta."
+        ]
+      ]
+    },
+    {
+      "h": "Gerçekten işe yarayan strateji",
+      "p": [
+        "Kazanılan oyunların çoğu aynı planı izler: en büyük mücevherini bir köşeye park et ve oradan asla ayrılmasına izin verme."
+      ],
+      "ol": [
+        "Bir köşe seç, örneğin sol alt, ve en büyük mücevherin orada kalsın diye çoğunlukla aşağı ve sola kaydır.",
+        "Alt sıra boyunca azalan bir zincir kur: en büyüğü köşede, hemen yanında bir sonraki en büyük ve böyle devam. Birleşmeler zincir boyunca domino taşları gibi yuvarlanır.",
+        "Alt sırayı dolu tut. Bir boşluk kalırsa sağa kaydırma köşedeki mücevherini yerinden çıkarabilir.",
+        "Üçüncü yönü (bu örnekte sağ) gerektiğinde kullan, dördüncü yönden (yukarı) ise başka hamle kalmadıkça kaçın.",
+        "Küçük mücevherleri erkenden birleştir. Dağınık 2'ler ve 4'lerle dolu bir tahta çabucak dolar.",
+        "Bir hamle sonrasını düşün: kaydırdıktan sonra rastgele boş bir kareye yeni bir mücevher düşer ve hiç istemediğin yere gelebilir.",
+        "Üç geri alma hakkını gerçek acil durumlar için sakla; örneğin köşene bir mücevher düştüğünde."
+      ]
+    },
+    {
+      "h": "Bir 2048 için kaç hamle ve puan gerekir?",
+      "p": [
+        "Yeni mücevherler 2 ve 4 olarak gelir, ortalama değerleri 2,2'dir ve her hamle tam olarak bir tane ekler. Bu yüzden 2048 değerini tek bir mücevherde toplamak en az yaklaşık 930 hamle gerektirir; gerçek bir oyun daha da uzun sürer, çünkü tahtada her zaman başka mücevherler de vardır.",
+        "Her birleşme, yeni mücevherin sayısını skoruna ekler. Bir 2048 mücevheri tamamen 2'lerden yapılırsa yol boyunca yapılan bütün birleşmeler toplam tam 20.480 puan eder; bu yüzden 20.000 civarındaki skorlar genellikle elmasın yakın olduğu anlamına gelir."
+      ]
+    },
+    {
+      "h": "2048 nereden çıktı?",
+      "p": [
+        "Orijinal 2048, İtalyan geliştirici Gabriele Cirulli tarafından yapıldı ve Mart 2014'te ücretsiz olarak yayımlandı. Oyunu bir hafta sonunda yazdı; kaydırma ve birleştirme fikri mobil oyun Threes!'ten, onun daha önceki bir yorumu olan 1024 üzerinden geldi.",
+        "Birkaç hafta içinde milyonlarca kişi tarafından oynanıyordu ve açık kaynak kodu sayısız sürümün önünü açtı. Bu sürüm klasik kuralları koruyor ve üstüne kendi mücevher tasarımlarını, üç tahta boyutunu, geri almayı ve kayıtlı oyunları ekliyor."
+      ]
+    },
+    {
+      "h": "Denenecek başka oyunlar",
+      "p": [
+        "Birleştirmeyi seviyor musun? [[fruit-merge]] oyununda bir kavanoza meyve at ve karpuz büyüt ya da [[block-puzzle]] oyununda satırları ve sütunları doldur. Hiç zaman baskısı olmayan bir bulmaca için [[ball-sort]] oyununda renkli topları ayır. Daha fazlası [[cat:puzzle|zeka oyunları]] bölümünde."
+      ]
+    },
+    {
+      "h": "Sorular",
+      "faq": [
+        [
+          "Oyun 2048'de bitiyor mu?",
+          "Hayır. 2048 elmasını yaptığında aynı tahtada devam edip 4096 ve ötesini hedefleyebilirsin."
+        ],
+        [
+          "Oyunum kaydediliyor mu?",
+          "Evet. Her tahta boyutu için mevcut oyunun ve en yüksek skorun bu cihaza kaydedilir; sayfayı kapatıp sonra kaldığın yerden devam edebilirsin."
+        ],
+        [
+          "Geri alma nasıl çalışıyor?",
+          "Her oyunda üç geri alma hakkın var. Her biri, kazandırdığı puanlar dahil son hamleni geri alır. Art arda iki kez geri alamazsın."
+        ],
+        [
+          "Neden 2 yerine 4 geldi?",
+          "Her on yeni mücevherden biri 4'tür. Bu rastgeledir, o yüzden hesabını yap."
+        ],
+        [
+          "Klavyesiz oynayabilir miyim?",
+          "Evet. Telefonda ya da tablette parmağını kaydır veya fareyle tahtanın üzerinde sürükle."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "\"2048\": oyunun adı her dilde aynı sayıdır (İngilizce kaynak ve diğer dillerdeki sayfalar da 2048 kullanıyor); arama kotası dolduğu için Türkçe bir portalda ayrıca doğrulanmadı; \"2048 oyunu\" ve \"sayı birleştirme oyunu\" gibi aramalar aka'da."
+}

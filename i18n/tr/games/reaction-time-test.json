@@ -1,0 +1,100 @@
+{
+  "title": "Refleks Testi",
+  "aka": ["reaksiyon testi", "reaksiyon süresi testi", "tepki süresi testi", "refleks testi online", "refleks ölçme", "reaksiyon hızı testi", "f1 reaksiyon testi", "f1 start ışıkları testi", "tıklama refleks testi"],
+  "seoTitle": "Refleks Testi – Reaksiyon Süreni Ücretsiz Ölç",
+  "description": "Ücretsiz refleks testi: yeşil ekranı, beş kırmızı start ışığını ya da bip sesini bekle, sonra hemen dokun. Beş deneme, milisaniye cinsinden ortalama.",
+  "tagline": "Bekle… bekle… şimdi dokun!",
+  "time": "1 dk",
+  "lede": "Bu ücretsiz refleks testi, ne kadar hızlı tepki verdiğini milisaniye cinsinden ölçer. Sinyali bekle, geldiği anda dokun. Beş kez yap; ortalamanı ve Uykucu Tembellik Hayvanı'ndan Yıldırım'a kadar uzanan bir rozet al. Kendini renk değişimiyle, bir sıra kırmızı start ışığıyla ya da bir bip sesiyle dene; gözlerinin mi kulaklarının mı daha hızlı olduğunu öğren.",
+  "controls": [
+    ["Büyük panele dokun ya da tıkla", "Denemeyi başlat, sonra sinyale tepki ver"],
+    ["Space ya da Enter", "Dokunmakla aynı işi görür"],
+    ["Üstteki sinyal düğmesi", "Renk, start ışıkları ve ses arasında geçiş yap"]
+  ],
+  "sections": [
+    {
+      "h": "Refleks testi nasıl çalışır?",
+      "p": [
+        "Denemeyi başlatmak için panele dokun. Panel kırmızıya döner ve beklersin. Rastgele bir aradan sonra sinyal gelir, sen de olabildiğince hızlı dokunursun. Sinyal ile dokunuşun arasındaki süre, o denemedeki reaksiyon süren olur; milisaniye, yani saniyenin binde biri cinsinden ölçülür.",
+        "Erken dokunursan deneme sayılmaz: “Çok erken” mesajını görürsün ve yeniden denersin. Sinyalden sonraki saniyenin onda birinden kısa sürede gelen dokunuş da sayılmaz, çünkü kimse o kadar hızlı tepki veremez; demek ki bu bir tahmindir. Beş geçerli denemeden sonra ortalamanı, en hızlı denemeni ve rozetini görürsün. Bekleme süresi her denemede değişir, yaklaşık bir buçuk ile neredeyse beş saniye arasında; yani tahmin etmek işe yaramaz."
+      ]
+    },
+    {
+      "h": "Kontroller",
+      "controls": true
+    },
+    {
+      "h": "Kendini denemenin üç yolu",
+      "dl": [
+        ["🟢 Renk", "Klasik test. Kırmızı panel parlak yeşile döner ve sen dokunursun. Renk tek bir ekran karesinde, geçiş efekti olmadan değişir; böylece değişim olabildiğince ani olur."],
+        ["🚦 Start ışıkları", "Beş çift kırmızı ışık art arda yanar, sonra rastgele bir aradan sonra hepsi birlikte söner. Tıpkı yarışın startında pilotların yaptığı gibi, ışıkların sönmesine tepki ver."],
+        ["👂 Ses", "Panel aynı kalır, sen de bir bip sesi beklersin. Önce sesini aç. Bu mod, işitmenin görmene kıyasla ne kadar hızlı olduğunu gösterir."]
+      ]
+    },
+    {
+      "h": "Refleks rozetleri",
+      "p": [
+        "Rozetin beş denemenin ortalamasına bağlıdır. Her sinyal kendi en iyi skorunu ayrı tutar; böylece üçünde de daha iyi bir rozet kazanmayı deneyebilirsin."
+      ],
+      "table": {
+        "head": ["Rozet", "Ortalama reaksiyon süresi"],
+        "rows": [
+          ["⚡ Yıldırım", "170 ms'nin altı"],
+          ["🐍 Saldıran Yılan", "170–199 ms"],
+          ["🐸 Sinek Avcısı Kurbağa", "200–239 ms"],
+          ["🐱 Sıçrayan Kedi", "240–279 ms"],
+          ["🐶 Oyunbaz Köpek Yavrusu", "280–329 ms"],
+          ["🐨 Mışıl Mışıl Koala", "330–399 ms"],
+          ["🦥 Uykucu Tembellik Hayvanı", "400 ms ve üzeri"]
+        ]
+      }
+    },
+    {
+      "h": "İyi bir reaksiyon süresi kaçtır?",
+      "p": [
+        "Beklenen tek bir sinyale tek bir hareketle karşılık verdiğin basit reaksiyon süresi üzerine yapılan laboratuvar çalışmaları, ışığa tepki veren genç yetişkinler için genellikle 200 ile 250 milisaniye civarında ortalamalar bulur. Çoğu insan sese ışıktan biraz daha hızlı tepki verir; bunu ses moduyla kendin de kontrol edebilirsin.",
+        "Reaksiyon süreleri genellikle ergenliğin sonlarında ve yirmili yaşlarda en hızlıdır, yaşla birlikte yavaş yavaş uzar. Yorgunluk herkesi yavaşlatır, aynı anda iki iş yapmaya çalışmak da öyle. Skorunun bir günden ötekine, hatta bir saatten ötekine değişebilmesinin nedeni budur."
+      ]
+    },
+    {
+      "h": "Cihazın neden önemli?",
+      "p": [
+        "Her cihaz, gerçek dünya ile oyun arasına küçük bir gecikme ekler. Tipik bir ekran saniyede 60 kez, yani yaklaşık her 17 milisaniyede bir yeni görüntü gösterir; dokunmatik ekranlar ve fareler de dokunuşunu bildirmek için bir an ihtiyaç duyar. Kablosuz ve Bluetooth kulaklıklar sesi saniyenin onda biri ya da daha fazla geciktirebilir; ses testi için hoparlör ya da kablolu kulaklık kullan.",
+        "Bu test kendi tarafında elinden geleni yapar: ekranı değiştirir ve sayacı aynı karede başlatır, dokunuşunu da oyunun onu işlemeye fırsat bulduğu andan değil, parmağının ya da tuşun indiği andan itibaren ölçer. Önceki skorlarınla adil bir karşılaştırma için her seferinde aynı cihazı kullan."
+      ]
+    },
+    {
+      "h": "Daha hızlı tepki için ipuçları",
+      "ol": [
+        "Başlamadan önce rahat bir pozisyon al: parmağını ekranın hemen üstünde tut ya da fare düğmesinde veya Space tuşunda beklet.",
+        "Panelin ortasına bak ve gevşe. Gergin kaslar harekete daha geç başlar.",
+        "Sinyalin ne zaman geleceğini tahmin etmeye çalışma. Ara rastgeledir ve erken çıkış, kazandırdığından fazlasını kaybettirir.",
+        "Birkaç tur at. Çoğu insan ısındıkça biraz hızlanır.",
+        "Sinyalleri karşılaştır. Ses skorun renk skorundan çok daha yavaşsa kulaklığının kablosuz olup olmadığını kontrol et."
+      ]
+    },
+    {
+      "h": "Sporda reaksiyon süresi",
+      "p": [
+        "Sürat koşusunda start blokları, her koşucunun silahtan sonra ne kadar hızlı ittiğini ölçer. Dünya Atletizm kurallarına göre saniyenin onda birinden hızlı bir tepki hatalı start sayılır, çünkü bunun sese verilen bir tepki değil, bir tahmin olduğu kabul edilir. Motor sporlarında araçlar, bir sıra kırmızı ışık rastgele bir aradan sonra sönünce yola çıkar; böylece pilotlar tam anı önceden kestiremez. Buradaki start ışıkları modunun fikri de budur."
+      ]
+    },
+    {
+      "h": "Daha fazla beceri testi",
+      "p": [
+        "Hızlı refleksler pek çok oyunda işe yarar. Klavyeye nasıl yansıdığını görmek için [[typing-speed-test]] oyununu dene ya da hızı hassasiyetle değiştir ve [[perfect-circle]] oyununda çizebildiğin en yuvarlak daireyi çiz. Başka kısa meydan okumaları [[cat:skill|beceri oyunları]] bölümünde bulabilirsin."
+      ]
+    },
+    {
+      "h": "Sorular",
+      "faq": [
+        ["Telefonda reaksiyon sürem neden daha yavaş?", "Dokunmatik ekranlar bir dokunuşu algılamak için fare düğmesinden ya da bir tuştan biraz daha uzun sürer; birçok telefon da kendi küçük gecikmesini ekler. Aynı cihazdan aldığın skorları karşılaştır."],
+        ["Erken çıkış aleyhime sayılır mı?", "Hayır. Sinyalden önceki bir dokunuş yalnızca “Çok erken” mesajı gösterir ve o denemeyi yeniden yaparsın."],
+        ["Ses skorum neden bu kadar farklı?", "Araştırmaların da gösterdiği gibi bazı insanlar seste daha hızlıdır; ama kablosuz kulaklıklar ve bazı telefon hoparlörleri bip sesine gecikme ekler. Hoparlörle ya da kablolu kulaklıkla dene."],
+        ["ms ne demek?", "Milisaniye, yani saniyenin binde biri. 250 ms, saniyenin dörtte biridir."],
+        ["En iyi skorum kaydediliyor mu?", "Evet. Her sinyal için en iyi ortalaman bu cihazdaki bu tarayıcıya kaydedilir."]
+      ]
+    }
+  ],
+  "nameNote": "“Refleks Testi”: Türkçede bu tür test için en yaygın kullanılan ifade; “reaksiyon testi” ve “tepki süresi testi” aka'da (web araması kotası dolduğu için ayrıca doğrulanamadı)."
+}

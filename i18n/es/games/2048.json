@@ -1,0 +1,103 @@
+{
+  "title": "2048",
+  "aka": ["juego 2048", "2048 online", "2048 gratis", "rompecabezas 2048", "juego de sumar números", "juego de unir números", "puzzle de números deslizantes", "dos mil cuarenta y ocho"],
+  "seoTitle": "2048 – Juega al puzzle de números online gratis",
+  "description": "Juega gratis a 2048: desliza las joyas, une números iguales y forja el diamante 2048. Tableros de 3×3, 4×4 y 5×5, deshacer y partidas guardadas.",
+  "tagline": "Desliza, une y forja la joya 2048.",
+  "time": "5–20 min",
+  "lede": "El puzzle de números deslizantes, rehecho con joyas. Cada unión convierte dos joyas iguales en otra más rara, hasta que forjas el diamante arcoíris del 2048. Elige un tablero de 3×3, 4×4 o 5×5, guárdate tres deshacer en la manga y vuelve a tu partida cuando quieras.",
+  "controls": [
+    ["Flechas o WASD", "Deslizar todas las joyas en esa dirección"],
+    ["Desliza el dedo", "Deslizar en el teléfono o la tableta"],
+    ["Arrastra con el mouse", "Deslizar en la computadora sin usar el teclado"],
+    ["U o Ctrl+Z", "Deshacer el último movimiento (tres por partida)"],
+    ["N", "Empezar una partida nueva"]
+  ],
+  "sections": [
+    {
+      "h": "Cómo jugar a 2048",
+      "p": [
+        "Cada movimiento desliza todas las joyas del tablero lo más lejos posible en una dirección. Cuando dos joyas con el mismo número chocan, se unen en una sola joya que vale la suma de ambas, así que dos 8 se convierten en un 16, y dos 16 en un 32.",
+        "Después de cada movimiento aparece una joya nueva en una casilla libre. Normalmente es un 2, y una de cada diez veces es un 4. El tablero se va llenando poco a poco, así que el juego consiste en hacer sitio más rápido de lo que se agota. Cuando ya no es posible ningún deslizamiento ni ninguna unión, la partida termina."
+      ]
+    },
+    { "h": "Controles", "controls": true },
+    {
+      "h": "La escalera de joyas",
+      "p": [
+        "En esta versión cada número tiene su propia piedra, así que puedes leer el tablero por colores antes de leer las cifras. Cuanto más alto es el número, más intenso es el brillo."
+      ],
+      "table": {
+        "head": ["Número", "Joya"],
+        "rows": [
+          ["2", "Aguamarina pálida"],
+          ["4", "Menta"],
+          ["8", "Topacio"],
+          ["16", "Ámbar"],
+          ["32", "Rubí"],
+          ["64", "Espinela rosa"],
+          ["128", "Oro"],
+          ["256", "Esmeralda"],
+          ["512", "Zafiro"],
+          ["1024", "Amatista"],
+          ["2048", "Diamante arcoíris"],
+          ["4096 y más", "Ónix con números dorados"]
+        ]
+      }
+    },
+    {
+      "h": "Tres tamaños de tablero",
+      "dl": [
+        ["3×3 Pequeño", "Solo nueve casillas, así que cada movimiento cuenta. Aquí la meta es el zafiro del 512; llegar a 1024 ya es toda una hazaña."],
+        ["4×4 Clásico", "El reto original. Forja el diamante del 2048 y luego sigue hacia el 4096."],
+        ["5×5 Grande", "Veinticinco casillas te dan margen para recuperarte de los errores. Una forma relajada de llegar a 2048 y un buen tablero para aprender el método de la esquina."]
+      ]
+    },
+    {
+      "h": "Una estrategia que funciona de verdad",
+      "p": [
+        "Casi todas las partidas ganadoras siguen el mismo plan: deja tu joya más grande en una esquina y no permitas nunca que salga de ahí."
+      ],
+      "ol": [
+        "Elige una esquina, por ejemplo la de abajo a la izquierda, y desliza sobre todo hacia abajo y a la izquierda para que tu joya más grande se quede allí.",
+        "Construye una cadena descendente en la fila de abajo: la más grande en la esquina, luego la siguiente más grande a su lado, y así sucesivamente. Así las uniones van rodando por la cadena como fichas de dominó.",
+        "Mantén llena la fila de abajo. Si tiene un hueco, un deslizamiento a la derecha puede sacar de su sitio a tu joya de la esquina.",
+        "Usa la tercera dirección (en este ejemplo, la derecha) cuando no tengas más remedio, y evita la cuarta (arriba) salvo que no haya ningún otro movimiento.",
+        "Une pronto las joyas pequeñas. Un tablero lleno de 2 y 4 dispersos se llena enseguida.",
+        "Piensa un movimiento por delante: después de deslizar, cae una joya nueva en una casilla vacía al azar, y puede aparecer justo donde menos te conviene.",
+        "Guarda tus tres deshacer para las emergencias de verdad, como una joya que aparece en tu esquina."
+      ]
+    },
+    {
+      "h": "Cuántos movimientos y puntos cuesta un 2048",
+      "p": [
+        "Las joyas nuevas llegan como 2 y 4, con un valor medio de 2,2, y cada movimiento añade exactamente una. Por eso, reunir todo el valor de un 2048 en una sola joya exige al menos unos 930 movimientos, y una partida real necesita más, porque siempre hay otras joyas en el tablero.",
+        "Cada unión suma a tu puntuación el número de la joya nueva. Si una joya 2048 se construye solo a partir de 2, todas las uniones del camino suman exactamente 20 480 puntos, y por eso una puntuación cercana a 20 000 suele significar que el diamante está cerca."
+      ]
+    },
+    {
+      "h": "De dónde viene el 2048",
+      "p": [
+        "El 2048 original lo creó el desarrollador italiano Gabriele Cirulli y lo publicó gratis en marzo de 2014. Lo programó en un fin de semana, y su idea de deslizar y unir venía del juego para móvil Threes!, a través de una versión anterior llamada 1024.",
+        "En pocas semanas lo jugaban millones de personas, y su código abierto dio lugar a incontables versiones. Esta mantiene las reglas clásicas y añade su propio arte de joyas, tres tamaños de tablero, deshacer y partidas guardadas."
+      ]
+    },
+    {
+      "h": "Más juegos para probar",
+      "p": [
+        "¿Te gusta unir cosas? Suelta frutas en un frasco y haz crecer una sandía en el [[fruit-merge]], o completa filas y columnas en [[block-puzzle]]. Para un puzzle sin ninguna prisa, ordena bolas de colores en [[ball-sort]]. Tienes más retos para la cabeza en [[cat:puzzle|juegos de puzzle]]."
+      ]
+    },
+    {
+      "h": "Preguntas frecuentes",
+      "faq": [
+        ["¿El juego termina al llegar a 2048?", "No. Cuando forjas el diamante del 2048 puedes seguir en el mismo tablero y apuntar al 4096 y más allá."],
+        ["¿Se guarda mi partida?", "Sí. Tu partida actual y tu mejor puntuación se guardan en este dispositivo para cada tamaño de tablero, así que puedes cerrar la página y seguir más tarde."],
+        ["¿Cómo funciona deshacer?", "Tienes tres deshacer por partida. Cada uno anula tu último movimiento, incluidos los puntos que sumó. No puedes deshacer dos veces seguidas."],
+        ["¿Por qué apareció un 4 en lugar de un 2?", "Una de cada diez joyas nuevas es un 4. Es al azar, así que tenlo en cuenta en tu plan."],
+        ["¿Puedo jugar sin teclado?", "Sí. Desliza el dedo en el teléfono o la tableta, o arrastra sobre el tablero con el mouse."]
+      ]
+    }
+  ],
+  "nameNote": "«2048»: el juego se llama igual en todos los idiomas (Wikipedia en español: «2048 (videojuego)»); en aka van las búsquedas en español como «juego de unir números»."
+}

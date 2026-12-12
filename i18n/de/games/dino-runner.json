@@ -1,0 +1,93 @@
+{
+  "title": "Dino-Spiel",
+  "aka": ["dino spiel", "dino run", "dino runner", "dinosaurier spiel", "t rex spiel", "chrome dino", "google dino spiel", "dino jump", "dino spiel online", "offline dino spiel"],
+  "seoTitle": "Dino-Spiel – Das klassische Dinosaurier-Spiel online",
+  "description": "Dino-Spiel online gratis: Renn durch die Wüste, spring über Kakteen und duck dich unter Flugsauriern. Es wird immer schneller – wie weit kommst du?",
+  "tagline": "Über Kakteen springen, unter Vögeln ducken – wie weit rennt dein Dino?",
+  "time": "2 min",
+  "lede": "Der Endlos-Runner-Klassiker, jetzt im Browser. Ein kleiner grüner Dino sprintet durch eine sonnige Wüste ohne Ende, und es gibt nur zwei Aktionen: springen und ducken. Kakteen versperren den Boden, also spring drüber. Flugsaurier sausen auf Kopfhöhe heran: Unter den tiefen duckst du dich, unter den hohen rennst du einfach durch. Es geht gemütlich los und wird mit jeden 100 Punkten schneller, irgendwann stolpert also jeder Lauf. Die Frage ist nur, wie weit du vorher kommst.",
+  "controls": [
+    ["Space, Pfeiltaste hoch oder aufs Spiel tippen", "Über die Kakteen springen"],
+    ["Pfeiltaste runter oder S, oder die Taste DUCKEN halten", "Unter tiefen Flugsauriern ducken"],
+    ["Taste SPRINGEN (unten rechts)", "Auf dem Handy springen"],
+    ["Taste DUCKEN (unten links)", "Auf dem Handy ducken"],
+    ["Pause-Taste oben", "Das Spiel pausieren (pausiert auch von selbst, wenn du den Tab wechselst)"]
+  ],
+  "sections": [
+    {
+      "h": "So spielst du das Dino-Spiel",
+      "p": [
+        "Drück auf „Losrennen“ und der Dino rennt von allein los. Du lenkst ihn nie, du springst und duckst dich nur. Tipp aufs Spiel, drück Space oder die große Taste SPRINGEN, um abzuspringen. Ein Sprung reicht über einen Kaktus oder eine ganze Kakteengruppe. Doch je höher der Sprung, desto länger bist du in der Luft: Spring bei einem einzelnen Kaktus spät und flach, bei einer breiten Gruppe früh.",
+        "Flugsaurier fliegen auf zwei Höhen. Ein tiefer saust auf Kopfhöhe heran: Halte Pfeiltaste runter oder die Taste DUCKEN gedrückt, dann macht sich der Dino flach, bis der Vogel vorbei ist. Ein hoher fliegt über dem Kopf des Dinos, also renn einfach darunter weiter. Deine Punktzahl ist die gelaufene Strecke, ein Punkt pro Meter, und alle 100 Punkte gibt es eine kleine Fanfare."
+      ]
+    },
+    { "h": "Steuerung", "controls": true },
+    {
+      "h": "Punkte und Tempo",
+      "p": [
+        "Jeder Meter, den du rennst, ist ein Punkt, 250 Punkte bedeuten also 250 Meter. Es gibt keine Münzen und keine Power-ups: Die einzige Belohnung ist die Strecke, und der einzige Gegner ist das Tempo. Der Dino startet in gemütlichem Trab und wird mit deiner Punktzahl schneller: Bei 100 Punkten läuft er etwa 20 % schneller als am Anfang, und ab 700 Punkten ist er im vollen Sprint, fast zweieinhalbmal so schnell wie zu Beginn.",
+        "Das Spiel endet in dem Moment, in dem du einen Kaktus oder einen Vogel berührst. Es gibt keine zweite Chance und kein Schutzschild, aber deine beste Strecke wird in diesem Browser gespeichert, jeder Lauf ist also eine neue Chance, sie zu knacken."
+      ],
+      "table": {
+        "head": ["Punkte", "Tempo"],
+        "rows": [
+          ["0 Punkte", "1,0× – gemütlicher Trab"],
+          ["100 Punkte", "Etwa 1,2×"],
+          ["300 Punkte", "Etwa 1,6×"],
+          ["500 Punkte", "Etwa 2,1×"],
+          ["700 Punkte und mehr", "2,5× – voller Sprint"]
+        ]
+      }
+    },
+    {
+      "h": "Dino-Abzeichen",
+      "table": {
+        "head": ["Abzeichen", "Punkte"],
+        "rows": [
+          ["🦕 Frisch geschlüpft", "Unter 100"],
+          ["🌵 Kaktus-Ausweicher", "100 bis 299"],
+          ["🏃 Flitzer", "300 bis 599"],
+          ["💨 Wüstenrenner", "600 bis 999"],
+          ["🏆 Dino-Champion", "1.000 bis 1.499"],
+          ["👑 T-Rex-Legende", "1.500 oder mehr"]
+        ]
+      }
+    },
+    {
+      "h": "Vom Browser in die Wüste",
+      "p": [
+        "Der rennende Dinosaurier begann als Offline-Spiel von Chrome: Wenn Googles Browser die Verbindung verlor, erschien ein kleiner Pixel-T-Rex auf der Fehlerseite, und ein Druck auf Space ließ ihn durch eine schwarz-weiße Wüste rennen. Er kam 2014 dazu, und 2018 sagte Google, dass er 270 Millionen Mal im Monat gespielt wurde, meist von Leuten, deren Internet gerade ausgefallen war.",
+        "Die Idee hat sich gehalten, weil die Regel in einen Satz passt: über Kakteen springen, unter Vögeln ducken. Kein Tutorial, keine Tasten zum Lernen, keine Leben zum Zählen, nur Timing. Diese Version behält die Regel bei und bringt Farbe ins Spiel: eine sonnige Wüste, grüne Kakteen, lila Flugsaurier und einen Dino, der mit etwas mehr Persönlichkeit duckt, springt und stolpert als das Pixel-Original."
+      ]
+    },
+    {
+      "h": "Tipps für längere Läufe",
+      "ol": [
+        "Spring spät, nicht früh. Wer zu weit vorher abspringt, landet direkt auf dem Kaktus. Warte, bis er nah ist, und tipp dann.",
+        "Duck dich vor tiefen Vögeln, statt zu springen. Ein tiefer Flugsaurier fliegt auf Kopfhöhe, und direkt in ihn hineinzuspringen ist der häufigste Grund, warum ein Lauf endet.",
+        "Renn unter hohen Vögeln durch. Fliegt ein Vogel deutlich über dem Kopf des Dinos, lauf einfach weiter. Ein Sprung darunter riskiert nur, dass du auf dem nächsten Kaktus landest.",
+        "Achte auf die Lücke nach einer Gruppe. Hindernisse kommen in Gruppen, und der zweite Kaktus folgt oft dichter als der erste: landen und sofort wieder springen.",
+        "Nimm auf dem Handy beide Daumen. Der linke Daumen hält DUCKEN, der rechte tippt SPRINGEN. So kostet dich ein tiefer Vogel direkt nach einem Kaktus nichts.",
+        "Bleib ruhig, wenn es schneller wird. Das Spiel zieht an, aber die Sprünge bleiben gleich hoch. Das Timing, das du bei 1,0× gelernt hast, funktioniert auch bei 2,0×, es kommt nur früher."
+      ]
+    },
+    {
+      "h": "Mehr Arcade-Spiele",
+      "p": [
+        "Für einen weiteren Klassiker nach dem Motto „nur noch eine Runde“ flatterst du in [[flying-bird]] durch die Röhren oder hüpfst in [[sky-jump]] die Plattformen hoch. Wenn du lieber deine Zielgenauigkeit testest als dein Timing, schieß die Blasen in [[bubble-pop]] ab. Alle schnellen Spiele für zwischendurch findest du unter [[cat:arcade|Arcade-Spiele]]."
+      ]
+    },
+    {
+      "faq": [
+        ["Wie springe ich?", "Drück Space, Pfeiltaste hoch oder W auf der Tastatur, tipp aufs Spielfeld oder drück auf dem Handy die große grüne Taste SPRINGEN. Der Dino springt, solange er auf dem Boden ist. Einen Doppelsprung in der Luft gibt es nicht."],
+        ["Wie ducke ich mich unter einem Vogel?", "Halte Pfeiltaste runter oder S auf der Tastatur gedrückt, oder auf dem Handy die Taste DUCKEN. Der Dino macht sich flach, bis du loslässt. Ducken hilft nur gegen die tiefen Flugsaurier, die hohen fliegen ohnehin über den Kopf des Dinos hinweg."],
+        ["Muss ich über die hohen Vögel springen?", "Nein. Ein hoher Flugsaurier fliegt über dem Kopf des Dinos, renn also einfach darunter weiter. Nur die tiefen Vögel erfordern Ducken, und nur die Kakteen erfordern einen Sprung."],
+        ["Wie schnell wird es?", "Der Dino startet in gemütlichem Trab und wird mit deiner Punktzahl schneller: etwa 20 % schneller bei 100 Punkten und bis zu zweieinhalbmal so schnell wie zu Beginn ab 700 Punkten. Die Sprünge bleiben die ganze Zeit gleich hoch."],
+        ["Was passiert, wenn ich einen Kaktus berühre?", "Der Lauf endet sofort, und deine Strecke wird auf der Ergebniskarte angezeigt. Dein Rekord wird in diesem Browser gespeichert, du kannst also versuchen, ihn im nächsten Lauf zu knacken."],
+        ["Wird mein Rekord gespeichert?", "Ja. Dein Rekord wird in diesem Browser auf diesem Gerät gespeichert und oben auf dem Bildschirm sowie auf der Startkarte angezeigt."]
+      ],
+      "h": "Fragen"
+    }
+  ],
+  "nameNote": "„Dino-Spiel“: So heißt das Chrome-T-Rex-Spiel im deutschen Sprachraum (CrazyGames DE „Chrome Dino“, Poki DE Kategorie „Dinosaurier-Spiele“); „Dino Run“, „T-Rex Spiel“ und „Google Dino“ in aka."
+}

@@ -1,0 +1,96 @@
+{
+  "title": "Ball Sort",
+  "aka": ["ball sort puzzle", "game ball sort", "urutkan bola", "sortir bola", "game susun bola warna", "game bola warna di tabung", "game urutkan warna", "color sort", "marble sort"],
+  "seoTitle": "Ball Sort – Game Urutkan Bola Warna Online Gratis",
+  "description": "Main Ball Sort gratis: pindahkan kelereng antartabung sampai tiap tabung berisi satu warna. Level tanpa akhir, petunjuk, urungkan, simbol buta warna.",
+  "tagline": "Satu warna per tabung. Santai, cerdas, tanpa akhir.",
+  "time": "2–5 menit per level",
+  "lede": "Puzzle mengurutkan yang menenangkan tapi tetap menantang. Ambil satu kelereng dari tabung kaca, taruh di atas kelereng yang sewarna atau di tabung kosong, dan teruskan sampai setiap tabung berisi satu warna saja. Levelnya tidak pernah habis, dan setiap level sudah diuji oleh pemecah otomatis sebelum kamu memainkannya, jadi selalu ada jalan keluarnya.",
+  "controls": [
+    ["Ketuk satu tabung, lalu tabung lain", "Mengangkat kelereng teratas dan menaruhnya di tabung kedua"],
+    ["Ketuk tabung yang sama lagi", "Menaruh kembali kelerengnya"],
+    ["1 sampai 9, 0, Q, W, E, R", "Memilih tabung 1 sampai 14 dengan keyboard"],
+    ["U atau Ctrl+Z", "Membatalkan langkah"],
+    ["H", "Menampilkan petunjuk"],
+    ["Shift+R", "Mengulang level"]
+  ],
+  "sections": [
+    {
+      "h": "Cara main Ball Sort",
+      "p": [
+        "Ketuk satu tabung untuk mengangkat kelereng teratasnya, lalu ketuk tabung tujuan. Kelereng bisa ditaruh di tabung kosong, atau di atas kelereng yang sewarna, asalkan tabung itu belum penuh. Setiap tabung muat empat kelereng.",
+        "Sebuah tabung selesai kalau berisi empat kelereng dengan satu warna; bibir tabungnya berubah emas. Level selesai kalau setiap warna sudah punya tabungnya sendiri. Hanya kelereng teratas yang bisa dipindah, jadi inti puzzle-nya adalah menggali warna-warna yang terkubur di bawah."
+      ]
+    },
+    { "h": "Kontrol", "controls": true },
+    {
+      "h": "Bagaimana level makin sulit",
+      "p": [
+        "Setiap level menambah warna seiring waktu, sementara jumlah tabung cadangan tetap dua, jadi ruang geraknya makin sempit saat papan membesar. Mulai level 22, setiap level memakai kedua belas warna lengkap."
+      ],
+      "table": {
+        "head": ["Level", "Warna", "Tabung"],
+        "rows": [
+          ["1–2", "3", "5"],
+          ["3–4", "4", "6"],
+          ["5–7", "5", "7"],
+          ["8–9", "6", "8"],
+          ["10–12", "7", "9"],
+          ["13–14", "8", "10"],
+          ["15–16", "9", "11"],
+          ["17–19", "10", "12"],
+          ["20–21", "11", "13"],
+          ["22 dan seterusnya", "12", "14"]
+        ]
+      }
+    },
+    {
+      "h": "Setiap level pasti bisa diselesaikan",
+      "p": [
+        "Level tidak dirancang manual. Setiap level dibangun dari nomor levelnya: kelereng diacak ke dalam tabung, lalu pemecah otomatis memainkan level itu sampai selesai sebelum kamu sempat melihatnya. Kalau pemecahnya tidak bisa menyelesaikan, acakan itu dibuang dan dicoba acakan baru. Artinya setiap level punya setidaknya satu solusi, dan level 37 adalah puzzle yang sama untuk semua pemain, jadi kamu bisa bertukar strategi dengan teman.",
+        "Acakan yang terlalu rapi di awal, dengan banyak kelereng sewarna yang sudah bertumpuk, juga dibuang, jadi level-level awal mudah karena ukurannya kecil, bukan karena sudah setengah selesai."
+      ]
+    },
+    {
+      "h": "Petunjuk, urungkan, dan tabung ekstra",
+      "dl": [
+        ["Petunjuk", "Meminta pemecah otomatis memberi langkah berikutnya yang bagus dari posisimu sekarang dan menyalakan dua tabungnya. Kalau posisimu saat ini sudah buntu, kamu disarankan mengurungkan langkah."],
+        ["Urungkan", "Membatalkan langkah satu per satu, sebanyak yang kamu mau. Setiap urungan juga dihitung sebagai langkah dalam totalmu, jadi penyelesaian yang bersih menunjukkan angka yang lebih kecil."],
+        ["Tabung ekstra", "Menambah satu tabung kosong, sekali per level. Berguna kalau kamu benar-benar buntu; layar hasil akan mencatat bahwa kamu memakainya."]
+      ]
+    },
+    {
+      "h": "Strategi",
+      "ol": [
+        "Anggap tabung kosong sebagai ruang kerjamu. Usahakan tidak mengisi keduanya dengan warna berbeda di saat yang sama, atau kamu kehabisan ruang.",
+        "Sebelum bergerak, cari kelereng yang bisa ditaruh di atas warna yang sama. Langkah seperti itu tidak merugikan apa-apa.",
+        "Fokus membongkar satu warna yang terkubur dulu, jangan memindahkan kelereng secara acak.",
+        "Kalau sebuah tabung hanya berisi satu warna, terus tumpuk warna itu di sana sampai penuh. Tabung yang sudah selesai bisa diabaikan sampai level berakhir.",
+        "Hitung berapa kelereng sewarna yang masih terkubur. Warna yang keempat kelerengnya ada di dekat atas bisa cepat dituntaskan.",
+        "Kalau kamu cuma berputar-putar, urungkan beberapa langkah dan coba langkah pertama yang berbeda. Fitur urungkan tidak terbatas."
+      ]
+    },
+    {
+      "h": "Simbol untuk buta warna",
+      "p": [
+        "Dua belas warna itu banyak untuk dibedakan, apalagi bagi pemain dengan gangguan penglihatan warna. Nyalakan simbol di opsi di bawah tabung dan setiap kelereng juga mendapat bentuk putih kecil: lingkaran, segitiga, persegi, belah ketupat, bintang, hati, dan seterusnya. Puzzle-nya jadi bisa dimainkan tanpa perlu membedakan warna sama sekali. Pilihan ini diingat di perangkat ini."
+      ]
+    },
+    {
+      "h": "Game lain yang bisa dicoba",
+      "p": [
+        "Untuk puzzle santai dan warna-warni lainnya, coba [[block-puzzle]] atau gabungkan permata di [[2048]]. Kalau suka menemukan hal baru selangkah demi selangkah, [[endless-craft]] membiarkanmu menggabungkan elemen tanpa henti. Lainnya ada di [[cat:puzzle|game puzzle]]."
+      ]
+    },
+    {
+      "h": "Pertanyaan",
+      "faq": [
+        ["Bisakah aku memindahkan lebih dari satu kelereng sekaligus?", "Tidak. Kelereng dipindah satu per satu, dan itulah yang membuat level-level lanjutan benar-benar jadi puzzle."],
+        ["Apakah progresku disimpan?", "Ya. Level, posisi setiap kelereng, dan jumlah langkahmu disimpan di perangkat ini, jadi kamu bisa menutup halaman di tengah level."],
+        ["Bagaimana kalau aku buntu?", "Pakai Petunjuk untuk saran, urungkan beberapa langkah, tambahkan tabung ekstra, atau ulang levelnya. Kamu tidak perlu melewati level."],
+        ["Bisakah aku memainkan level sebelumnya lagi?", "Kamu bisa mulai lagi dari level 1 lewat opsi. Karena level dibuat dari nomornya, semuanya akan sama persis seperti sebelumnya."]
+      ]
+    }
+  ],
+  "nameNote": "Ball Sort: nama yang dipakai di daftar App Store Indonesia (mis. \"Ball Sort - Sorting Puzzle\") dan Playgama Indonesia (\"ball sort puzzle\"); BlueStacks Indonesia menulis \"Urutkan\", jadi \"urutkan bola\" dan \"sortir bola\" masuk aka."
+}

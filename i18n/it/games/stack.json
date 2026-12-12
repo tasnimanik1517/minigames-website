@@ -1,0 +1,81 @@
+{
+  "title": "Torre di blocchi",
+  "aka": ["impila i blocchi", "gioco impila blocchi", "gioco della torre", "costruisci la torre", "torre di blocchi online", "gioco di impilare", "stack", "stack gioco", "stack tower"],
+  "seoTitle": "Torre di blocchi – Gioco per impilare blocchi online",
+  "description": "Gioca gratis a Torre di blocchi: tocca per far cadere il blocco che oscilla e costruisci la torre più alta che puoi. Basta un errore ed è finita.",
+  "tagline": "Tocca per lasciarlo. Impila in alto. Non sbagliare.",
+  "time": "1 min",
+  "lede": "Il costruttore di torri a un solo tocco, direttamente nel browser. Un blocco oscilla avanti e indietro sopra la torre, e con un tocco lo lasci cadere. Se lo centri bene la torre cresce; se cade fuori asse, la parte che sporge viene tagliata via e ti resta una torre più stretta su cui costruire. Ogni blocco cambia colore man mano che la torre sale, l'oscillazione si fa più veloce e basta mancare la torre una volta per chiudere la partita. Si impara in cinque secondi, e basta un incastro perfetto per non smettere più.",
+  "controls": [
+    ["Tocca, fai clic o premi Space", "Lascia cadere sulla torre il blocco che oscilla"],
+    ["Freccia giù o Enter", "Lascia cadere il blocco anche così"],
+    ["Pulsante di pausa in alto", "Metti in pausa (il gioco si ferma da solo anche se cambi scheda)"],
+    ["Pulsante per impilare di nuovo", "Inizia una nuova torre"]
+  ],
+  "sections": [
+    {
+      "h": "Come si gioca a Torre di blocchi",
+      "p": [
+        "Premi il pulsante per iniziare e un blocco comincia a oscillare a destra e a sinistra sopra la torre. Tocca in qualsiasi punto, fai clic o premi Space per lasciarlo cadere. Se una qualsiasi parte del blocco atterra sulla torre, resta lì: la parte che sporge oltre il bordo viene tagliata e cade giù, e la torre tiene solo la parte che è atterrata.",
+        "Ogni blocco impilato vale un punto, mostrato a grandi cifre in cima allo schermo. Se manchi del tutto la torre, la partita è finita: vedi quanti blocchi hai impilato, il grado da costruttore che ti sei guadagnato e se hai battuto la tua torre migliore, che viene salvata su questo dispositivo."
+      ]
+    },
+    { "h": "Comandi", "controls": true },
+    {
+      "h": "Incastri perfetti e la torre che si restringe",
+      "p": [
+        "Lascia cadere un blocco quasi esattamente sopra quello sotto, entro pochi pixel, e scatta al suo posto: è un incastro perfetto. Un incastro perfetto mantiene la torre alla larghezza piena, e più incastri perfetti di fila formano una combo, segnalata da un'etichetta dorata. Più incastri perfetti metti in fila, più alta può diventare la torre.",
+        "Ogni caduta che non è perfetta accorcia la torre: la parte che sporge viene tagliata e tutti i blocchi sopra sono più stretti. Una torre che parte larga 240 pixel può ridursi a una fettina, quindi il vero gioco non è far cadere in fretta ma far cadere dritto. Il blocco parte oscillando a circa 150 pixel al secondo e accelera un po' a ogni blocco impilato, fino a circa 380 pixel al secondo."
+      ]
+    },
+    {
+      "h": "Gradi del costruttore",
+      "table": {
+        "head": ["Grado", "Blocchi impilati"],
+        "rows": [
+          ["🧱 Primo mattone", "Meno di 5"],
+          ["🏗️ Apprendista costruttore", "Da 5 a 9"],
+          ["🏢 Costruttore di torri", "Da 10 a 19"],
+          ["🌆 Disegnatore di skyline", "Da 20 a 29"],
+          ["🏙️ Maestro dell'impilaggio", "Da 30 a 39"],
+          ["👑 Campione delle torri", "40 o più"]
+        ]
+      }
+    },
+    {
+      "h": "Il piccolo gioco che scalò le classifiche",
+      "p": [
+        "Impilare blocchi è una vecchia idea da sala giochi: nelle macchine a premi come Stacker si deve fermare al momento giusto una fila di luci che scorre, in modo che si posi sulla fila sotto. La versione a un tocco che conoscono quasi tutti arriva dal gioco per cellulare Stack, uscito per Ketchapp nel 2016. Chiedeva una cosa sola, toccare al momento giusto, ed è diventato uno dei giochi più scaricati dell'anno, copiato in decine di versioni.",
+        "L'idea funziona perché la risposta è immediata: vedi la parte sporgente tagliata via nel momento in cui sbagli il tempo, e vedi un incastro perfetto scattare al suo posto con un lampo dorato. La versione qui è la stessa idea, gratis nel browser, con una torre arcobaleno che sale verso il cielo mentre giochi."
+      ]
+    },
+    {
+      "h": "Consigli per impilare più in alto",
+      "ol": [
+        "Guarda il blocco, non la torre. Lascialo cadere quando il blocco che oscilla è allineato con quello sotto, non quando arriva al bordo.",
+        "Meglio un attimo prima che un attimo dopo: il blocco è più veloce al centro dell'oscillazione, e un tocco in ritardo va oltre più di uno in anticipo.",
+        "Dopo una caduta tagliata, rallenta. Una torre stretta non perdona niente, quindi aspetta che il blocco torni al centro prima di lasciarlo.",
+        "Insegui gli incastri perfetti, non la velocità. Un incastro perfetto mantiene larga la torre, e una torre larga vale molto più di due blocchi messi di fretta.",
+        "Sul telefono, tieni il dispositivo con due mani e tocca con un pollice. Il tocco è tutto il gioco, quindi tieni il pollice sospeso sopra lo schermo."
+      ]
+    },
+    {
+      "h": "Altri giochi arcade",
+      "p": [
+        "Per un altro classico a un solo tocco, fai volare un uccellino tra i tubi in [[flying-bird]]. Se preferisci svuotare uno schema invece di costruire una torre, fai scorrere le tessere e insegui il 2048 in [[2048]]. Trovi tutti i giochi veloci da \"ancora una partita\" nei [[cat:arcade|giochi arcade]]."
+      ]
+    },
+    {
+      "h": "Domande",
+      "faq": [
+        ["Come faccio cadere un blocco?", "Tocca in qualsiasi punto del gioco, fai clic o premi Space, freccia giù o Enter. Ogni tocco fa cadere una volta il blocco che oscilla."],
+        ["Cosa succede se il blocco sporge dal bordo?", "La parte che sporge viene tagliata e cade giù. La torre tiene solo la parte atterrata, quindi diventa più stretta a ogni caduta fuori asse."],
+        ["Cos'è un incastro perfetto?", "Una caduta che atterra quasi esattamente sopra il blocco sotto, entro pochi pixel. Si incastra al suo posto, mantiene la torre alla larghezza piena e fa crescere la tua combo di incastri perfetti."],
+        ["Il blocco oscilla più veloce mentre gioco?", "Sì. Parte a circa 150 pixel al secondo e accelera un po' a ogni blocco impilato, fino a circa 380 pixel al secondo."],
+        ["La mia torre migliore viene salvata?", "Sì. La tua torre migliore viene salvata in questo browser su questo dispositivo, ed è mostrata in cima allo schermo e nella schermata iniziale."],
+        ["Posso mettere in pausa?", "Sì. Usa il pulsante di pausa in alto; il gioco si ferma da solo anche se passi a un'altra scheda o a un'altra app, così il blocco non cade mai mentre non guardi."]
+      ]
+    }
+  ],
+  "nameNote": "«Torre di blocchi»: nome descrittivo; «Stack» è il nome del gioco di Ketchapp, e in italiano questi giochi si descrivono come «impilare blocchi» (TuttoAndroid «Impiliamo il maggior numero di blocchi in Stack», App Store IT «StackTower: Gioco di equilibrio», Poki IT «Box Tower»); «impila i blocchi» e «Stack» vanno in aka."
+}

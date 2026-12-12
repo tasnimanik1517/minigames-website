@@ -1,0 +1,147 @@
+{
+  "title": "Círculo Perfeito",
+  "aka": [
+    "desenhar um círculo perfeito",
+    "jogo do círculo perfeito",
+    "teste do círculo perfeito",
+    "desenhe um círculo perfeito",
+    "quão redondo é seu círculo",
+    "desafio do círculo à mão livre",
+    "perfect circle"
+  ],
+  "seoTitle": "Círculo Perfeito – Consegue Desenhar um Círculo Perfeito?",
+  "description": "Desenhe um círculo em volta do planeta num só traço e veja quão redondo ficou, até 0,1%. Medalhas da Batata ao O de Giotto e uma lua na sua órbita.",
+  "tagline": "Desenhe uma órbita. Até onde vai o seu redondo?",
+  "time": "1 min",
+  "lede": "Você consegue desenhar um círculo perfeito à mão livre? É um dos testes mais antigos de mão firme, e aqui você desenha uma órbita: um único laço suave em volta de um pequeno planeta azul, de uma vez só. O jogo mede quão redondo ele ficou com precisão de um décimo de ponto percentual, mostra o círculo perfeito que você estava tentando fazer e manda uma luazinha voar pela sua órbita.",
+  "controls": [
+    [
+      "Pressione e arraste em volta do planeta",
+      "Desenhar seu círculo com o mouse ou com um dedo"
+    ],
+    [
+      "Dê a volta completa",
+      "O jogo dá a nota quando você volta ao ponto de partida"
+    ],
+    [
+      "Levante o dedo ou solte o botão do mouse",
+      "Terminar antes (perde alguns pontos)"
+    ],
+    [
+      "Desenhar de novo",
+      "Começar uma nova tentativa a qualquer momento"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Como jogar Círculo Perfeito",
+      "p": [
+        "Pressione em qualquer lugar do céu e desenhe um laço em volta do planeta sem levantar o dedo nem soltar o botão do mouse. Sua linha brilha em verde onde segue um círculo suave e vai ficando amarela, laranja e por fim vermelha onde se afasta dele. O número grande no topo mostra quão redondo está o seu círculo até ali.",
+        "Assim que você completa a volta, o jogo dá a nota do seu círculo, desenha o círculo perfeito como uma linha tracejada e solta uma lua para voar pela sua órbita. São só três regras: dar a volta em torno do planeta, sem passar por cima dele; fazer o círculo com mais do que o dobro da largura do planeta; e dar pelo menos a maior parte da volta. Se você parar um pouco antes, cada grau que faltar custa 0,15 ponto."
+      ]
+    },
+    {
+      "h": "Controles",
+      "controls": true
+    },
+    {
+      "h": "Como funciona a nota",
+      "p": [
+        "O jogo mede a distância do centro do planeta até pontos espalhados por igual ao longo da sua linha. A média dessas distâncias é o raio do seu círculo, e a nota depende de quanto a linha se afasta dele. Como os pontos são distribuídos por igual, os trechos lentos e caprichados da linha não contam mais do que os rápidos.",
+        "Um círculo que bate exatamente com o seu raio tira 100%. Cada 1% de tremida média tira 4,5 pontos, então um círculo cujo raio varia 2% em média fica com cerca de 91%. Parar antes custa 0,15 ponto por grau que ficar faltando."
+      ]
+    },
+    {
+      "h": "Medalhas da órbita",
+      "table": {
+        "head": [
+          "Medalha",
+          "Nota"
+        ],
+        "rows": [
+          [
+            "🥔 Batata",
+            "Menos de 50%"
+          ],
+          [
+            "🥚 Ovo",
+            "50% a 69,9%"
+          ],
+          [
+            "🍪 Biscoito",
+            "70% a 79,9%"
+          ],
+          [
+            "🍊 Laranja",
+            "80% a 87,9%"
+          ],
+          [
+            "🌕 Lua Cheia",
+            "88% a 93,9%"
+          ],
+          [
+            "🔮 Bola de Cristal",
+            "94% a 96,9%"
+          ],
+          [
+            "⭕ O de Giotto",
+            "97% ou mais"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "A história do O de Giotto",
+      "p": [
+        "A medalha mais alta tem o nome de uma história contada por Giorgio Vasari em suas Vidas dos Artistas, publicadas em 1550. Segundo a história, o papa Bento XI mandou um cortesão recolher desenhos de amostra de vários pintores, para escolher quem decoraria a Basílica de São Pedro, em Roma. Quando o cortesão chegou a Giotto, em Florença, o pintor pegou uma folha de papel e uma pena molhada em tinta vermelha, apertou o braço contra o corpo para transformá-lo num compasso e desenhou um único círculo.",
+        "O cortesão achou que estavam zombando dele, mas o papa e seus conselheiros entenderam: um círculo tão redondo, feito à mão livre num só traço, mostrava mais talento do que qualquer pintura. A história deu à Toscana um ditado, \"mais redondo que o O de Giotto\", que segundo Vasari era uma piada, porque a palavra tondo queria dizer tanto perfeitamente redondo quanto lerdo de raciocínio."
+      ]
+    },
+    {
+      "h": "Dicas para um círculo mais redondo",
+      "ol": [
+        "Mexa a partir do cotovelo ou do ombro, não do pulso, assim como Giotto travou o braço contra o corpo.",
+        "Desenhe numa velocidade média e constante. Ir muito devagar faz a linha tremer, e correr achata o círculo num oval.",
+        "Olhe para o planeta no centro, e não para a ponta do dedo, e pense em manter a mesma distância dele durante toda a volta.",
+        "Faça maior. Em círculos pequenos, cada tremidinha vira uma porcentagem enorme.",
+        "No celular, apoie a lateral da mão na borda da tela ou na mesa para deixá-la mais firme.",
+        "Respire fundo e desenhe num movimento só, bem suave. Hesitar no começo aparece como um calombo."
+      ]
+    },
+    {
+      "h": "Por que é tão difícil desenhar um círculo",
+      "p": [
+        "Seu braço funciona como um conjunto de dobradiças. Para mover a ponta do dedo num círculo, ombro, cotovelo e pulso precisam acelerar e frear nos momentos certinhos, e qualquer descompasso transforma o círculo num ovo ou num oval. A maioria das pessoas também desenha um pouco mais rápido em algumas direções do que em outras, o que puxa um lado do círculo para fora.",
+        "O círculo também é especial na matemática: de todas as formas que dá para desenhar com uma linha de um certo comprimento, o círculo é a que cerca a maior área. As bolhas de sabão mostram a mesma ideia em três dimensões: uma bolha redonda guarda o máximo de ar com o mínimo de película de sabão, e é por isso que elas flutuam como esferas."
+      ]
+    },
+    {
+      "h": "Mais testes de habilidade",
+      "p": [
+        "Mão firme é uma habilidade; velocidade é outra. Descubra quão rápido você reage no [[reaction-time-test]], ou quantas palavras por minuto você consegue digitar no [[typing-speed-test]]. Para algo mais tranquilo, misture coisas novas no [[endless-craft]]. Todos os testes estão em [[cat:skill|jogos de habilidade]]."
+      ]
+    },
+    {
+      "h": "Perguntas",
+      "faq": [
+        [
+          "Onde eu tenho que começar?",
+          "Onde você quiser, a qualquer distância do planeta. Dá para desenhar no sentido horário ou anti-horário."
+        ],
+        [
+          "Por que meu círculo não ganhou nota?",
+          "Ele precisa dar a volta no planeta sem encostar nele, ter mais do que o dobro da largura do planeta e cobrir pelo menos a maior parte da volta. A mensagem no topo diz qual regra faltou."
+        ],
+        [
+          "É mais fácil com o mouse ou com o dedo?",
+          "Os dois funcionam. O mouse costuma ser mais firme, o dedo parece mais natural. Seu recorde vale de qualquer jeito."
+        ],
+        [
+          "Meu recorde fica salvo?",
+          "Sim. Seu recorde e o número de tentativas ficam salvos neste navegador, neste aparelho."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Círculo Perfeito: tradução direta e termo usado nas buscas em pt-BR (\"desenhar um círculo perfeito\"); não há nome local diferente."
+}

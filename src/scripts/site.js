@@ -4,6 +4,11 @@
   var d = document, root = d.documentElement;
   var PREVIEW = root.getAttribute('data-preview') === '1';
   var BASE = root.getAttribute('data-base') || '/';
+  // Pages in another language carry data-l="<code>" and their own strings in window.MG_T.
+  var LANG = root.getAttribute('data-l') || '';
+  var LP = LANG ? '/' + LANG : '';
+  var TX = window.MG_T || {};
+  function tx(k, en, v) { var s = TX[k] || en; for (var n in v) s = s.split('{' + n + '}').join(v[n]); return s; }
   function href(p) { // internal link that also works in the static preview
     if (!PREVIEW) return p;
     var clean = p.replace(/^\//, '');
@@ -25,10 +30,11 @@
   var games = null, loading = null, sel = -1;
   function loadGames() {
     if (games) return Promise.resolve(games);
-    if (!loading) loading = fetch(href('/games.json')).then(function (r) { return r.json(); }).then(function (j) { games = j; return j; }).catch(function () { games = []; return games; });
+    if (!loading) loading = fetch(href(LP + '/games.json')).then(function (r) { return r.json(); }).then(function (j) { games = j; return j; }).catch(function () { games = []; return games; });
     return loading;
   }
-  function norm(s) { return String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, ' ').trim(); }
+  // letters and digits of any script (Bangla vowel signs are marks, so they stay too); Latin accents are dropped
+  function norm(s) { return String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^\p{L}\p{N}\p{M}]+/gu, ' ').trim(); }
   function match(q) {
     var words = norm(q).split(' ').filter(Boolean);
     return games.map(function (g) {
@@ -45,8 +51,8 @@
     sel = -1;
     if (!q) { box.hidden = true; input.setAttribute('aria-expanded', 'false'); return; }
     box.innerHTML = list.length ? list.slice(0, 7).map(function (g, i) {
-      return '<a role="option" id="sr-' + i + '" href="' + href('/' + g.slug + '/') + '"><img src="' + href('/' + g.slug + '/thumb-400.webp') + '" alt="" width="56" height="42" loading="lazy"><span>' + escHtml(g.title) + '<small>' + escHtml(g.cat) + '</small></span></a>';
-    }).join('') : '<p class="none">No games found for “' + escHtml(q) + '”.</p>';
+      return '<a role="option" id="sr-' + i + '" href="' + href(LP + '/' + g.slug + '/') + '"><img src="' + href('/' + g.slug + '/thumb-400.webp') + '" alt="" width="56" height="42" loading="lazy"><span>' + escHtml(g.title) + '<small>' + escHtml(g.cat) + '</small></span></a>';
+    }).join('') : '<p class="none">' + escHtml(tx('search_none', 'No games found for “{q}”.', { q: q })) + '</p>';
     box.hidden = false; input.setAttribute('aria-expanded', 'true');
   }
   if (input) {
@@ -89,7 +95,7 @@
         var ok = words.every(function (w) { return hay.indexOf(w) >= 0; });
         t.hidden = !ok; if (ok) shown++;
       });
-      var c = d.getElementById('all-count'); if (c) c.textContent = shown + ' result' + (shown === 1 ? '' : 's') + ' for “' + q0 + '”';
+      var c = d.getElementById('all-count'); if (c) c.textContent = shown === 1 ? tx('search_count_1', '1 result for “{q}”', { q: q0 }) : tx('search_count_n', '{n} results for “{q}”', { n: shown, q: q0 });
       d.getElementById('no-results').hidden = shown > 0;
     }
   }
@@ -165,9 +171,9 @@
       var copy = sheet.querySelector('.btn-copy');
       copy.addEventListener('click', function () {
         var url = copy.getAttribute('data-url');
-        var done = function () { sheet.hidden = true; toast('Link copied'); };
-        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(done, function () { prompt('Copy this link:', url); });
-        else { prompt('Copy this link:', url); }
+        var done = function () { sheet.hidden = true; toast(tx('link_copied', 'Link copied')); };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(done, function () { prompt(tx('copy_prompt', 'Copy this link:'), url); });
+        else { prompt(tx('copy_prompt', 'Copy this link:'), url); }
       });
     }
     d.querySelectorAll('.act').forEach(function (b) {
@@ -190,7 +196,7 @@
       var fresh = list.filter(function (s) { return !recent.some(function (r) { return (r.slug || r) === s; }); });
       var pick = (fresh.length ? fresh : list)[Math.floor(Math.random() * (fresh.length || list.length))];
       if (!pick) return;
-      e.preventDefault(); location.href = href('/' + pick + '/');
+      e.preventDefault(); location.href = href(LP + '/' + pick + '/');
     });
   });
   if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
@@ -199,10 +205,12 @@
       if (!btns.length) return;
       function sync() {
         var max = row.scrollWidth - row.clientWidth - 2;
-        btns.forEach(function (b) { b.hidden = max <= 0; b.disabled = +b.getAttribute('data-dir') < 0 ? row.scrollLeft <= 2 : row.scrollLeft >= max; });
+        var x = Math.abs(row.scrollLeft); // negative in right-to-left pages
+        btns.forEach(function (b) { b.hidden = max <= 0; b.disabled = +b.getAttribute('data-dir') < 0 ? x <= 2 : x >= max; });
       }
+      var RTL = root.getAttribute('dir') === 'rtl' ? -1 : 1;
       btns.forEach(function (b) {
-        b.addEventListener('click', function () { row.scrollBy({ left: +b.getAttribute('data-dir') * row.clientWidth * 0.8, behavior: 'smooth' }); });
+        b.addEventListener('click', function () { row.scrollBy({ left: RTL * +b.getAttribute('data-dir') * row.clientWidth * 0.8, behavior: 'smooth' }); });
       });
       row.addEventListener('scroll', function () { requestAnimationFrame(sync); }, { passive: true });
       addEventListener('resize', sync); sync();

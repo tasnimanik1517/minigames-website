@@ -1,0 +1,77 @@
+{
+  "title": "Cztery w rzędzie",
+  "aka": ["connect 4", "connect four", "cztery w rzędzie online", "4 w rzędzie", "czwórki gra", "gra w cztery w rzędzie", "połącz cztery", "cztery w linii", "gra w czwórki"],
+  "seoTitle": "Cztery w rzędzie – graj online z komputerem lub znajomym",
+  "description": "Graj w Cztery w rzędzie za darmo: wrzucaj czerwone i żółte żetony do siedmiu kolumn i ułóż cztery w linii. Z komputerem albo ze znajomym.",
+  "tagline": "Wrzuć żeton. Ułóż czwórkę. Pokonaj komputer.",
+  "time": "2 min",
+  "lede": "Klasyczna gra planszowa w twojej przeglądarce. Ty wrzucasz czerwone żetony, komputer żółte, a kto pierwszy ułoży cztery w rzędzie – poziomo, pionowo albo po skosie – wygrywa partię. Zaczyna się od pustej planszy i jednego oczywistego pomysłu, a kończy na liczeniu zagrożeń w trzech kierunkach naraz. Twój bilans z komputerem się zapisuje, więc zawsze czeka na ciebie rewanż.",
+  "controls": [
+    ["Stuknij strzałkę nad kolumną lub pole", "Wrzuć żeton do tej kolumny"],
+    ["Klawisze od 1 do 7", "Wrzuć żeton do danej kolumny"],
+    ["Przycisk opcji na dole", "Przełączanie między grą z komputerem a trybem 2 graczy lub zmiana poziomu trudności"],
+    ["Przycisk Zagraj jeszcze raz", "Rozpocznij nową partię"]
+  ],
+  "sections": [
+    {
+      "h": "Jak grać w Cztery w rzędzie",
+      "p": [
+        "Stuknij strzałkę nad kolumną – albo dowolne pole w kolumnie – a twój czerwony żeton spadnie na najniższe wolne miejsce w tej kolumnie. Komputer odpowiada żółtym żetonem i gracie na zmianę, aż ktoś ułoży cztery żetony w linii: poziomo, pionowo albo po skosie. Kto zrobi to pierwszy, wygrywa. Jeśli wszystkie 42 miejsca się zapełnią, a nikt nie ułoży czwórki, jest remis.",
+        "Możesz też zagrać ze znajomym: stuknij Graj online i wyślij mu link albo otwórz opcje i przełącz na tryb 2 graczy, żeby grać na jednym ekranie. Czerwony zaczyna pierwszą partię, a potem pierwszy ruch przechodzi na zmianę. Komputer ma trzy poziomy trudności – Łatwy gra swobodnie i przegapia blokady, Średni blokuje większość zagrożeń, a Trudny przewiduje kilka ruchów naprzód, więc spodziewaj się pułapek."
+      ]
+    },
+    { "h": "Sterowanie", "controls": true },
+    {
+      "h": "Cztery sposoby na wygraną",
+      "p": [
+        "Na planszy do Czterech w rzędzie jest 69 różnych linii po cztery pola: 24 poziome, 21 pionowych i 24 ukośne. Większość zwycięstw się buduje, a nie znajduje – kładziesz trzy żetony z otwartym końcem i zmuszasz przeciwnika do wyboru, które zagrożenie zablokować. Pionowa czwórka jest najprostsza: wrzuć cztery żetony do tej samej kolumny, zanim przeciwnik się zorientuje. Pozioma czwórka wymaga wolnego rzędu i zajętego pola pod każdym żetonem. Ukośne czwórki potrafią zaskoczyć, bo zwycięski żeton często ląduje dwie kolumny od miejsca, gdzie linia się zaczęła."
+      ],
+      "table": {
+        "head": ["Linia", "Jak powstaje"],
+        "rows": [
+          ["↔ Pozioma", "Cztery żetony obok siebie w jednym rzędzie"],
+          ["↕ Pionowa", "Cztery żetony jeden na drugim w jednej kolumnie"],
+          ["↗ Ukośna w górę", "Cztery żetony wznoszące się od lewej do prawej"],
+          ["↘ Ukośna w dół", "Cztery żetony opadające od lewej do prawej"]
+        ]
+      }
+    },
+    {
+      "h": "Rozwiązana gra z przewagą zaczynającego",
+      "p": [
+        "Connect Four trafiło do sprzedaży w 1974 roku dzięki firmie Milton Bradley, ale sama gra jest starsza: wywodzi się z gry stołowej The Captain's Mistress, w którą grało się ramą z pierścieniami i kolorowymi kulkami. Znajoma plastikowa kratka z czerwonymi i żółtymi żetonami od tamtej pory prawie się nie zmieniła.",
+        "W 1988 roku holenderski informatyk Victor Allis rozwiązał tę grę: przy bezbłędnej grze zaczynający zawsze wygrywa. Zwycięski pierwszy ruch to środkowa kolumna. Nie czyni to gry nudną – sprawia, że otwarcie ma znaczenie. Graj w środku, buduj zagrożenia w dwóch kierunkach naraz i nigdy nie dawaj przeciwnikowi za darmo trójki z oboma otwartymi końcami."
+      ]
+    },
+    {
+      "h": "Porady, jak wygrywać częściej",
+      "ol": [
+        "Zaczynaj w środkowej kolumnie. Należy do większej liczby zwycięskich linii niż jakakolwiek inna, a przy bezbłędnej grze zaczynający wygrywa właśnie stamtąd.",
+        "Buduj dwa zagrożenia naraz. Jeśli masz dwa różne sposoby na czwórkę, przeciwnik zablokuje tylko jeden.",
+        "Pilnuj skosów. Większość graczy widzi zagrożenia poziome i pionowe; zwycięski skos to zwykle ten, którego nikt nie pilnował.",
+        "Nigdy nie wrzucaj żetonu tuż pod trójką przeciwnika, chyba że to daje ci wygraną – podajesz mu czwarty żeton na tacy.",
+        "Licz otwarte końce. Trójka z oboma otwartymi końcami jest prawie nie do zatrzymania; trójka z jednym zablokowanym końcem nadal grozi wygraną na otwartym końcu, więc zablokuj to pole, gdy tylko może na nim wylądować żeton.",
+        "Na poziomie Trudnym nie wymieniaj ruchów w środku. Komputer widzi pułapki kilka ruchów naprzód, więc graj na dwa zagrożenia zamiast jednego."
+      ]
+    },
+    {
+      "h": "Więcej gier planszowych",
+      "p": [
+        "Jeśli szukasz innej klasyki do gry z komputerem lub znajomym, zagraj w grę [[tic-tac-toe]] – albo w wersję na większej planszy, [[tic-tac-toe-4x4-4-in-a-row]], gdzie też wygrywa cztery w rzędzie. Wszystkie gry planszowe znajdziesz w dziale [[cat:board|gry planszowe]]."
+      ]
+    },
+    {
+      "h": "Pytania",
+      "faq": [
+        ["Jak wrzucić żeton?", "Stuknij strzałkę nad kolumną u góry planszy albo dowolne pole w wybranej kolumnie. Żeton spada na najniższe wolne miejsce w tej kolumnie. Klawisze od 1 do 7 wrzucają żeton do kolumn od 1 do 7."],
+        ["Kto zaczyna?", "Czerwony zaczyna pierwszą partię. W grze z komputerem to ty; w trybie 2 graczy pierwszy gracz ma kolor czerwony. Potem zaczynający zmienia się w każdej nowej partii."],
+        ["Czy mogę zagrać ze znajomym?", "Tak, na dwa sposoby. Żeby zagrać online, stuknij Graj online pod planszą i wyślij link znajomemu: gra zaczyna się, gdy tylko go otworzy. Żeby grać na jednym ekranie, otwórz opcje, przełącz na tryb 2 graczy i grajcie na zmianę: najpierw Czerwony, potem Żółty."],
+        ["Jak mocny jest komputer?", "Są trzy poziomy trudności. Łatwy przegapia blokady i gra swobodnie, Średni blokuje większość zagrożeń, a Trudny przewiduje kilka ruchów naprzód i zastawia pułapki. Zacznij od Średniego."],
+        ["Co się dzieje, gdy plansza się zapełni?", "Jeśli wszystkie 42 miejsca są zajęte, a nikt nie ma czterech w rzędzie, partia kończy się remisem, a licznik remisów rośnie."],
+        ["Czy mój wynik się zapisuje?", "Tak. Twoje wygrane, remisy i porażki z komputerem zapisują się w tej przeglądarce na tym urządzeniu, osobno dla każdego poziomu trudności, i są widoczne u góry ekranu."],
+        ["Czy to oficjalne Connect Four?", "Nie. Cztery w rzędzie to nasza własna gra, stworzona dla tej strony i zainspirowana klasycznym gatunkiem. Nie jest powiązana z firmą Hasbro ani przez nią popierana. Connect Four jest znakiem towarowym swojego właściciela."]
+      ]
+    }
+  ],
+  "nameNote": "„Cztery w rzędzie”: polska nazwa gry na FRVR (frvr.com/pl/play/fourinarow – tytuł i nagłówek); „connect 4” tylko w aka i w odpowiedzi o oficjalnej grze."
+}

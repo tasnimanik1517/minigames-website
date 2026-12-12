@@ -1,0 +1,98 @@
+{
+  "title": "Blocs qui tombent",
+  "aka": ["jeu tetris", "tetris en ligne", "tetris gratuit", "jeu de blocs qui tombent", "jeu de briques", "casse-tête de blocs", "jeu des lignes", "tetris classique"],
+  "seoTitle": "Blocs qui tombent – Jeu de blocs gratuit en ligne",
+  "description": "Jouez à Blocs qui tombent : tournez les pièces, complétez des lignes pour les effacer et visez le Quad à 4 lignes. Plus rapide toutes les 10 lignes.",
+  "tagline": "Empilez les blocs, effacez les lignes pleines : quatre d'un coup, c'est un Quad.",
+  "time": "5 min",
+  "lede": "Le grand classique des blocs qui tombent, dans votre navigateur. Sept formes – I, O, T, S, Z, J et L – descendent une à une du haut d'un puits de 10 cases de large. Décalez chaque pièce à gauche ou à droite, faites-la pivoter pour la caser, et remplissez une ligne entière pour l'effacer. Laissez des trous et la pile monte ; effacez quatre lignes avec une seule pièce I et vous réussissez un Quad. Le niveau 1 démarre lentement exprès, puis les blocs tombent plus vite toutes les 10 lignes.",
+  "controls": [
+    ["Flèche gauche / droite", "Déplacer le bloc qui tombe"],
+    ["Flèche haut ou X", "Faire pivoter le bloc"],
+    ["Flèche bas", "Descente rapide (chute accélérée, +1 point par case)"],
+    ["Espace", "Chute directe : le bloc tombe d'un coup (+2 points par case)"],
+    ["Les boutons sous le plateau", "Déplacer, faire pivoter et lâcher sur téléphone"],
+    ["Bouton Pause en haut", "Mettre le jeu en pause (il se met aussi en pause tout seul si vous changez d'onglet)"]
+  ],
+  "sections": [
+    {
+      "h": "Comment jouer à Blocs qui tombent",
+      "p": [
+        "Appuyez sur Commencer à empiler et le premier bloc tombe. Avec les flèches du clavier – ou les gros boutons sous le plateau sur téléphone – déplacez-le à gauche ou à droite, faites-le pivoter et lâchez-le. Chaque bloc posé reste là où il est tombé : pensez donc toujours une pièce à l'avance. La case Suivant, à droite, montre la pièce qui arrive.",
+        "Quand une ligne est entièrement remplie, elle disparaît en rapportant des points, et tout ce qu'il y a au-dessus descend d'un cran. Une ligne rapporte 100 points, deux lignes 300, trois lignes 500 – et les quatre d'un coup avec une seule pièce I droite, 800. Ce coup à quatre lignes, c'est le Quad : il vaut huit fois une ligne simple, alors il est rentable de garder une colonne libre sur un côté pour la pièce I.",
+        "La partie se termine quand la pile atteint le haut et qu'un nouveau bloc ne peut plus se poser. Votre meilleur score est enregistré dans ce navigateur, et la silhouette fantôme sous chaque bloc indique exactement où il va atterrir."
+      ]
+    },
+    { "h": "Commandes", "controls": true },
+    {
+      "h": "Points et niveaux",
+      "p": [
+        "Les points viennent des lignes effacées, et la valeur d'une ligne augmente avec votre niveau : le tableau ci-dessous donne la valeur de base, multipliée par votre niveau actuel. Faire descendre un bloc vite rapporte aussi : un point par case pour une descente rapide avec la flèche bas, deux par case pour une chute directe avec Espace.",
+        "Au niveau 1, un bloc descend d'une case environ une fois par seconde. Toutes les 10 lignes effacées, le niveau augmente et les blocs tombent plus vite – environ deux fois plus vite au niveau 5, et à peu près trois fois plus vite au niveau 10. Il n'y a pas de niveau final : la seule question, c'est combien de temps vous tiendrez le rythme."
+      ],
+      "table": {
+        "head": ["Ce qui s'est passé", "Points"],
+        "rows": [
+          ["Une ligne effacée", "100 × niveau"],
+          ["Deux lignes d'un coup", "300 × niveau"],
+          ["Trois lignes d'un coup", "500 × niveau"],
+          ["Quatre lignes – un Quad", "800 × niveau"],
+          ["Descente rapide, par case", "1"],
+          ["Chute directe, par case", "2"]
+        ]
+      }
+    },
+    {
+      "h": "Badges de blocs",
+      "table": {
+        "head": ["Badge", "Points"],
+        "rows": [
+          ["🧱 Empileur de blocs", "Moins de 500"],
+          ["🎯 Effaceur de lignes", "500 à 1 499"],
+          ["💥 Roi du combo", "1 500 à 2 999"],
+          ["🌈 Maître des lignes", "3 000 à 4 999"],
+          ["🏆 Champion des blocs", "5 000 à 7 999"],
+          ["👑 Grand maître", "8 000 ou plus"]
+        ]
+      }
+    },
+    {
+      "h": "De l'arcade au navigateur",
+      "p": [
+        "Tetris a été créé en 1985 par Alexeï Pajitnov, chercheur à l'Académie des sciences d'URSS à Moscou. Son nom associe « tetra » – « quatre » en grec, car chaque pièce est faite de quatre carrés – et le tennis, le sport préféré de Pajitnov. La première version tournait sur un ordinateur Elektronika 60, et les pièces étaient dessinées avec des caractères de texte.",
+        "Le jeu a fait le tour du monde en 1989 sur la Game Boy de Nintendo, vendu avec la console elle-même, et il est devenu l'un des jeux les plus vendus de tous les temps – plus de 35 millions d'exemplaires pour cette seule version. Ses blocs qui tombent et la chasse au Tetris à quatre lignes ont été copiés dans des centaines de jeux depuis, mais la règle d'origine n'a jamais changé : remplir une ligne, effacer une ligne, et ne jamais laisser la pile toucher le haut."
+      ]
+    },
+    {
+      "h": "Astuces pour empiler plus haut",
+      "ol": [
+        "Gardez un puits. Laissez une colonne vide sur un côté de la pile pour qu'une pièce I droite puisse toujours s'y glisser et faire un Quad – quatre lignes d'un coup valent huit lignes simples.",
+        "Surveillez la case Suivant. La pièce d'après est affichée à droite : prévoyez où iront les deux pièces avant de poser la première.",
+        "Jouez à plat. Un haut de pile bien plat, sans trous profonds, se remplit beaucoup plus facilement qu'une ligne d'horizon en dents de scie – un trou enfoui sous d'autres blocs ne peut être libéré qu'en effaçant la ligne au-dessus.",
+        "Servez-vous de la pièce fantôme. La silhouette pâle sous le bloc qui tombe montre exactement où il va atterrir : vérifiez une chute délicate avant de vous lancer.",
+        "Lâchez vite, décidez plus vite encore. La descente rapide rapporte un point par case et la chute directe deux, mais le vrai gain, c'est le temps : une chute rapide et assurée vous laisse plus de temps pour réfléchir à la pièce suivante.",
+        "Sur téléphone, maintenez un bouton pour continuer à avancer. Gardez le doigt sur ◀ ou ▶ pour traverser le plateau, et touchez ⟳ une fois par quart de tour."
+      ]
+    },
+    {
+      "h": "Plus de jeux de réflexion",
+      "p": [
+        "Pour un casse-tête plus calme, faites glisser et fusionner les gemmes dans [[2048]], ou casez les pièces sur le plateau dans [[block-puzzle]]. Si vous préférez tester votre mémoire plutôt que votre sens de l'empilement, retournez les cartes dans [[memory-match]]. Tous les casse-têtes vous attendent dans [[cat:puzzle|jeux de réflexion]]."
+      ]
+    },
+    {
+      "h": "Questions",
+      "faq": [
+        ["Comment faire pivoter un bloc ?", "Appuyez sur la flèche haut ou sur X au clavier, ou touchez le bouton ⟳ sous le plateau sur téléphone. Le bloc tourne dans le sens des aiguilles d'une montre, et s'il est collé à un mur ou à un autre bloc, il se décale d'une case sur le côté pour passer."],
+        ["Qu'est-ce qu'un Quad ?", "C'est effacer quatre lignes avec une seule pièce – seule la pièce I droite en est capable, car c'est la seule qui mesure quatre carrés de haut ou de large. Il vaut 800 points multipliés par votre niveau, le plus gros score possible en un seul coup."],
+        ["À quelle vitesse tombent les blocs ?", "Au niveau 1, un bloc descend d'une case environ une fois par seconde. Toutes les 10 lignes effacées, le niveau augmente et la vitesse aussi : au niveau 5, les blocs tombent environ deux fois plus vite qu'au début."],
+        ["Qu'est-ce que la pièce fantôme ?", "La silhouette pâle sous le bloc qui tombe montre exactement où il atterrira si vous le lâchez maintenant. Elle suit le bloc quand vous le déplacez ou le faites pivoter : pas de mauvaise surprise."],
+        ["Peut-on mettre une pièce de côté ?", "Pas dans cette version : il n'y a pas de réserve. La case Suivant montre la pièce qui arrive, donc tout l'art consiste à prévoir deux pièces à l'avance plutôt qu'à en garder une."],
+        ["Que se passe-t-il quand la pile atteint le haut ?", "La partie se termine dès qu'un nouveau bloc ne peut plus se poser. Votre score, vos lignes et votre niveau s'affichent sur la carte de résultat, et votre meilleur score est enregistré dans ce navigateur."],
+        ["Mon meilleur score est-il enregistré ?", "Oui. Votre meilleur score est enregistré dans ce navigateur, sur cet appareil, et il s'affiche en haut de l'écran et sur la carte de départ."],
+        ["Est-ce le Tetris officiel ?", "Non. Blocs qui tombent est notre propre jeu, créé pour ce site et inspiré d'un genre classique. Il n'est ni affilié à The Tetris Company ni approuvé par elle. Tetris est une marque de son propriétaire."]
+      ]
+    }
+  ],
+  "nameNote": "« Blocs qui tombent » : description claire du genre, car le nom courant en français est la marque Tetris (titre réservé à aka) ; les portails français (Poki, CrazyGames) classent ces jeux sous « jeux de blocs », d'où « jeu de blocs » dans le seoTitle."
+}

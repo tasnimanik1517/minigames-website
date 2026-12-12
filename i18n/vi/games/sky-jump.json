@@ -1,0 +1,92 @@
+{
+  "title": "Nhảy Lên Trời",
+  "aka": ["game nhảy lên trời", "game nhảy lên cao", "nhảy bậc thang", "game nhảy bậc", "game leo lên trời", "nhảy lên mây", "doodle jump", "doodle jump online"],
+  "seoTitle": "Nhảy Lên Trời – Game Nhảy Lên Cao Online Miễn Phí",
+  "description": "Chơi Nhảy Lên Trời miễn phí: nhân vật tự bật nhảy, bạn chỉ cần lái. Nhảy qua các bậc xuyên mây, đạp lò xo và xem bạn leo được cao đến đâu.",
+  "tagline": "Bật cao hơn. Lái cho khéo. Đừng nhìn xuống.",
+  "time": "1 phút",
+  "lede": "Game di động kinh điển, chơi ngay trên trình duyệt. Chú nhảy nhỏ màu xanh tự bật lên liên tục, xuyên qua bầu trời đầy mây – việc của bạn chỉ là lái. Bậc xanh lá thì an toàn, bậc xanh dương trượt qua lại, bậc nâu vỡ vụn dưới chân, còn lò xo bắn bạn lên cao gấp đôi. Lúc đầu rất dễ, bậc rộng và sát nhau, nhưng càng lên cao các bậc càng xa nhau. Chỉ một lần hụt chân là trọng lực thắng.",
+  "controls": [
+    ["Phím mũi tên Trái / Phải hoặc A / D", "Lái chú nhảy khi đang trên không"],
+    ["Kéo ngón tay hoặc chuột", "Lái theo hướng ngón tay"],
+    ["Nút tạm dừng ở phía trên", "Tạm dừng lượt leo (game cũng tự dừng khi bạn chuyển tab)"],
+    ["Nút nhảy lại", "Bắt đầu lượt leo mới"]
+  ],
+  "sections": [
+    {
+      "h": "Cách chơi Nhảy Lên Trời",
+      "p": [
+        "Nhấn nút bắt đầu và chú nhảy bắt đầu bật trên bậc thấp nhất. Nó tự bật – bạn không bao giờ phải bấm gì để nhảy. Lái sang trái, sang phải bằng phím mũi tên (hoặc A và D), hoặc kéo ngón tay hay chuột trên màn hình, chú nhảy sẽ hướng về phía ngón tay bạn. Mỗi lần đáp xuống một bậc, nó lại bật thẳng lên, nên việc của bạn là có mặt ngay trên bậc tiếp theo khi nó rơi xuống.",
+        "Camera đi theo bạn lên cao và độ cao được tính thành điểm: cứ leo lên mười pixel là một điểm. Nếu hụt bậc và rơi xuống dưới đáy màn hình, lượt leo kết thúc. Điểm cao nhất được lưu trên thiết bị này, nên lúc nào cũng có một điểm số cao hơn để phá."
+      ]
+    },
+    { "controls": true, "h": "Cách điều khiển" },
+    {
+      "h": "Các loại bậc, lò xo và màu sắc",
+      "p": [
+        "Mỗi bậc thuộc một trong ba loại. Bậc xanh lá chắc chắn và an toàn – đó là loại bạn tin được. Bậc xanh dương trượt qua lại, nên bạn phải canh lúc đáp và nhắm vào chỗ bậc sắp tới chứ không phải chỗ nó đang ở. Bậc nâu thì nứt: vừa chạm là vỡ vụn và bạn rơi thẳng xuống, nên chỉ dùng khi không còn chỗ nào khác để đáp.",
+        "Một số bậc xanh lá có gắn lò xo. Đáp lên lò xo là bạn vọt lên cao gấp khoảng hai lần cú bật thường – đó là cách vượt qua những khoảng trống lớn ở trên cao. Lò xo chỉ xuất hiện sau khi bạn đã leo được một đoạn, và rất đáng để lái tới kể cả khi nó lệch khỏi đường của bạn."
+      ],
+      "table": {
+        "head": ["Bậc", "Tác dụng"],
+        "rows": [
+          ["🟢 Xanh lá", "Chắc chắn và an toàn – bật như bình thường"],
+          ["🔵 Xanh dương", "Trượt ngang – canh lúc đáp"],
+          ["🟤 Nâu", "Vỡ khi đáp – bạn rơi xuyên qua"],
+          ["🌀 Lò xo", "Bắn bạn lên cao gấp khoảng hai lần"]
+        ]
+      }
+    },
+    {
+      "h": "Cấp bậc leo trời",
+      "table": {
+        "head": ["Cấp bậc", "Điểm"],
+        "rows": [
+          ["🌱 Cú Nhảy Đầu Tiên", "Dưới 100"],
+          ["🐸 Chú Ếch Nhảy", "100 đến 299"],
+          ["☁️ Kẻ Leo Mây", "300 đến 599"],
+          ["🚀 Tên Lửa Bầu Trời", "600 đến 999"],
+          ["💎 Bay Cao Bay Xa", "1.000 đến 1.499"],
+          ["👑 Vua Bầu Trời", "1.500 trở lên"]
+        ]
+      }
+    },
+    {
+      "h": "Từ bản phác thảo trên điện thoại đến cơn sốt",
+      "p": [
+        "Doodle Jump ra mắt năm 2009, do studio Lima Sky của Croatia phát hành, được hai anh em Igor và Marko Pušenjak sáng lập. Đây là một trong những game đầu tiên mang cảm giác sinh ra cho điện thoại: nhân vật tự bật nhảy, còn bạn lái bằng cách nghiêng máy, nên có thể chơi một tay trên xe buýt mà không cần nút nào.",
+        "Game trở thành một trong những game di động bán chạy nhất thời đó, và ý tưởng đơn giản của nó – leo càng cao càng tốt, từng cú bật một – đã được vô số game nhảy sau này bắt chước. Phiên bản ở đây giữ nguyên ý tưởng: không có nút nhảy, chỉ có lái, lò xo và bầu trời ngày càng xa."
+      ]
+    },
+    {
+      "h": "Mẹo leo cao hơn",
+      "ol": [
+        "Lái sớm. Chú nhảy lúc nào cũng đang lên hoặc xuống, nên hãy quyết định bậc tiếp theo ở đâu ngay khi còn đang bay lên, đừng đợi lúc rơi xuống.",
+        "Tận dụng cạnh màn hình. Chú nhảy đi qua mép này sẽ hiện ra ở mép bên kia, nên một bậc nằm sát mép trái có thể tới được bằng cách lái sang phải ra khỏi mép.",
+        "Đáp vào giữa bậc xanh dương. Bậc trượt vẫn di chuyển sau khi bạn đáp, nên đáp gần mép có thể khiến bạn bị kéo rơi ra ngoài.",
+        "Hãy lấy lò xo kể cả khi nó lệch đường. Một cú bật lò xo cao gần gấp đôi cú bật thường và cho bạn thêm thời gian nhìn bậc tiếp theo.",
+        "Để ý các vạch độ cao đứt nét. Chúng xuất hiện sau mỗi 500 điểm và cho bạn biết mình đã lên cao đến đâu – cũng như các bậc đã giãn xa nhau thêm bao nhiêu."
+      ]
+    },
+    {
+      "h": "Thêm game arcade",
+      "p": [
+        "Muốn thêm một game kinh điển chơi mãi không chán, hãy chạm để vỗ cánh bay qua các ống trong [[flying-bird]]. Nếu thích đập phá hơn leo trèo, hãy phá sạch bức tường trong [[brick-breaker]]. Mọi game nhanh, chơi thêm ván nữa đều có trong [[cat:arcade|game arcade]]."
+      ]
+    },
+    {
+      "h": "Câu hỏi thường gặp",
+      "faq": [
+        ["Di chuyển chú nhảy thế nào?", "Dùng phím mũi tên Trái và Phải (hoặc A và D), hoặc kéo ngón tay hay chuột trên màn hình. Chú nhảy hướng về phía ngón tay bạn, và đi xuyên qua hai cạnh màn hình."],
+        ["Có cần bấm gì để nhảy không?", "Không. Chú nhảy tự bật lên mỗi khi đáp xuống một bậc. Việc duy nhất của bạn là lái nó lên bậc tiếp theo."],
+        ["Màu của các bậc có ý nghĩa gì?", "Bậc xanh lá an toàn và chắc chắn. Bậc xanh dương trượt qua lại. Bậc nâu vỡ ngay khi bạn đáp lên nên bạn rơi thẳng xuống – chỉ dùng như bước cuối cùng."],
+        ["Lò xo có tác dụng gì?", "Lò xo trên một bậc bắn bạn lên cao hơn nhiều so với cú bật thường – khoảng gấp đôi. Hãy đáp lên lò xo khi các bậc phía trên cách xa nhau."],
+        ["Nếu hụt bậc thì sao?", "Bạn rơi. Nếu rơi xuống dưới đáy màn hình, lượt leo kết thúc và bạn thấy độ cao, số điểm và cấp bậc của mình."],
+        ["Điểm được tính thế nào?", "Cứ leo lên mười pixel là một điểm, nên 100 điểm là khoảng một nghìn pixel. Điểm cao nhất được lưu trong trình duyệt này trên thiết bị này."],
+        ["Có tạm dừng được không?", "Được. Dùng nút tạm dừng ở phía trên, và game cũng tự dừng khi bạn chuyển sang tab hay ứng dụng khác, nên bạn không bao giờ bị rơi lúc không nhìn."],
+        ["Đây có phải Doodle Jump chính thức không?", "Không. Nhảy Lên Trời là game của riêng chúng tôi, làm cho trang này và lấy cảm hứng từ một thể loại kinh điển. Game không liên kết với và không được Lima Sky bảo trợ. Doodle Jump là nhãn hiệu của chủ sở hữu."]
+      ]
+    }
+  ],
+  "nameNote": "Nhảy Lên Trời: không có tên chung tiếng Việt cho thể loại này (người chơi Việt gọi theo tên thương hiệu Doodle Jump, xem fptshop.com.vn, hoanghamobile.com); chọn mô tả rõ nhất, gần với tên app tiếng Việt \"Chỉ Leo lên Bầu trời\", \"Chỉ Nhảy Lên\"."
+}

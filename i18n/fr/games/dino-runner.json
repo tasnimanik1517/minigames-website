@@ -1,0 +1,93 @@
+{
+  "title": "Jeu du dinosaure",
+  "aka": ["jeu du dinosaure google", "jeu du dinosaure chrome", "dinosaure chrome", "jeu du t-rex", "dino chrome", "chrome dino", "dino runner", "jeu du dino sans internet"],
+  "seoTitle": "Jeu du dinosaure – Jouez gratuitement en ligne",
+  "description": "Jeu du dinosaure gratuit : courez dans le désert, sautez les cactus et baissez-vous sous les ptérodactyles. Ça accélère : jusqu'où irez-vous ?",
+  "tagline": "Sautez les cactus, esquivez les oiseaux : jusqu'où ira votre dino ?",
+  "time": "2 min",
+  "lede": "Le classique du jeu de course infinie, directement dans votre navigateur. Un petit dino vert sprinte dans un désert ensoleillé qui ne finit jamais, et vous n'avez que deux commandes : sauter et se baisser. Les cactus barrent le sol : sautez par-dessus. Les ptérodactyles foncent à hauteur de tête : baissez-vous sous les plus bas et passez sous les plus hauts. On commence au petit trot, puis ça accélère tous les 100 points, si bien que la course finit toujours par une chute. La seule question, c'est jusqu'où vous irez avant.",
+  "controls": [
+    ["Espace, flèche haut, ou touchez le jeu", "Sauter par-dessus les cactus"],
+    ["Flèche bas ou S, ou maintenez le bouton BAS", "Se baisser sous les ptérodactyles bas"],
+    ["Bouton SAUT (en bas à droite)", "Sauter sur téléphone"],
+    ["Bouton BAS (en bas à gauche)", "Se baisser sur téléphone"],
+    ["Bouton pause en haut", "Mettre le jeu en pause (il se met aussi en pause tout seul si vous changez d'onglet)"]
+  ],
+  "sections": [
+    {
+      "h": "Comment jouer au jeu du dinosaure",
+      "p": [
+        "Appuyez sur Commencer et le dino part tout seul : vous ne le dirigez jamais, vous ne faites que sauter et vous baisser. Touchez le jeu, appuyez sur Espace ou sur le gros bouton SAUT pour bondir. Un saut passe un cactus ou un groupe de cactus, mais plus le saut est haut, plus vous restez longtemps en l'air : sautez tard et bas pour un cactus seul, et plus tôt pour un groupe large.",
+        "Les ptérodactyles volent à deux hauteurs. Un ptérodactyle bas arrive à hauteur de tête : maintenez la flèche bas ou le bouton BAS et le dino s'aplatit jusqu'à ce que l'oiseau soit passé. Un ptérodactyle haut vole au-dessus de la tête du dino : continuez simplement à courir dessous. Votre score correspond à la distance parcourue, un point par mètre, avec une petite fanfare tous les 100 points."
+      ]
+    },
+    { "h": "Commandes", "controls": true },
+    {
+      "h": "Points et vitesse",
+      "p": [
+        "Chaque mètre parcouru vaut un point : un score de 250 signifie 250 mètres. Pas de pièces ni de bonus : la seule récompense est la distance, et le seul ennemi est la vitesse. Le dino démarre au petit trot et accélère avec votre score : à 100 points, il court environ 20 % plus vite qu'au départ, et à 700 points il est à pleine vitesse, presque deux fois et demie plus vite qu'au début.",
+        "La partie s'arrête dès que vous touchez un cactus ou un oiseau. Pas de deuxième chance ni de bouclier, mais votre meilleure distance est enregistrée dans ce navigateur : chaque course est une occasion de la battre."
+      ],
+      "table": {
+        "head": ["Score", "Vitesse"],
+        "rows": [
+          ["0 point", "1,0× : petit trot"],
+          ["100 points", "Environ 1,2×"],
+          ["300 points", "Environ 1,6×"],
+          ["500 points", "Environ 2,1×"],
+          ["700 points et plus", "2,5× : pleine vitesse"]
+        ]
+      }
+    },
+    {
+      "h": "Badges de dino",
+      "table": {
+        "head": ["Badge", "Points"],
+        "rows": [
+          ["🦕 Bébé dino", "Moins de 100"],
+          ["🌵 Esquiveur de cactus", "De 100 à 299"],
+          ["🏃 Coureur rapide", "De 300 à 599"],
+          ["💨 Flèche du désert", "De 600 à 999"],
+          ["🏆 Champion dino", "De 1 000 à 1 499"],
+          ["👑 Légende du T-Rex", "1 500 ou plus"]
+        ]
+      }
+    },
+    {
+      "h": "Du navigateur au désert",
+      "p": [
+        "Le dinosaure qui court est né comme le jeu hors ligne de Chrome : quand le navigateur de Google perdait sa connexion, un petit T-Rex en pixels apparaissait sur la page d'erreur, et appuyer sur Espace le lançait dans un désert en noir et blanc. Il a été ajouté en 2014 et, en 2018, Google indiquait qu'il était joué 270 millions de fois par mois, surtout par des gens dont la connexion venait de lâcher.",
+        "L'idée a marqué les esprits parce que la règle tient en une phrase : sautez les cactus, esquivez les oiseaux. Pas de tutoriel, pas de boutons à apprendre, pas de vies à compter : seulement le timing. Cette version garde la règle et ajoute de la couleur : un désert ensoleillé, des cactus verts, des ptérodactyles violets et un dino qui se baisse, saute et trébuche avec un peu plus de personnalité que l'original en pixels."
+      ]
+    },
+    {
+      "h": "Astuces pour courir plus loin",
+      "ol": [
+        "Sautez tard, pas tôt. Un saut pris de trop loin vous fait retomber sur le cactus : attendez qu'il soit proche, puis appuyez.",
+        "Baissez-vous sous les oiseaux bas, ne sautez pas. Un ptérodactyle bas vole à hauteur de tête : sauter dedans est la façon la plus courante de perdre.",
+        "Passez sous les oiseaux hauts. Si un oiseau vole bien au-dessus de la tête du dino, continuez à courir : sauter ne fait que vous exposer à retomber sur le cactus suivant.",
+        "Méfiez-vous de l'écart après un groupe. Les obstacles arrivent par séries, et le deuxième cactus suit souvent de plus près que le premier : atterrissez, puis ressautez aussitôt.",
+        "Sur téléphone, jouez avec les deux pouces. Le pouce gauche maintient BAS, le pouce droit appuie sur SAUT : ainsi, un oiseau bas juste après un cactus ne vous coûte rien.",
+        "Restez calme quand ça accélère. Le jeu va plus vite, mais les sauts gardent la même hauteur : le timing appris à 1,0× marche encore à 2,0×, il arrive juste plus tôt."
+      ]
+    },
+    {
+      "h": "Plus de jeux d'arcade",
+      "p": [
+        "Pour un autre classique dont on relance toujours une partie, battez des ailes entre les tuyaux dans [[flying-bird]] ou rebondissez de plateforme en plateforme dans [[sky-jump]]. Si vous préférez tester votre visée plutôt que votre timing, faites éclater les bulles dans [[bubble-pop]]. Retrouvez tous les jeux rapides et addictifs dans [[cat:arcade|jeux d'arcade]]."
+      ]
+    },
+    {
+      "h": "Questions",
+      "faq": [
+        ["Comment sauter ?", "Appuyez sur Espace, flèche haut ou W au clavier, touchez la zone de jeu, ou appuyez sur le gros bouton vert SAUT sur téléphone. Le dino saute tant qu'il est au sol : pas de double saut en l'air."],
+        ["Comment se baisser sous un oiseau ?", "Maintenez flèche bas ou S au clavier, ou le bouton BAS sur téléphone. Le dino reste aplati jusqu'à ce que vous relâchiez. Se baisser ne sert que contre les ptérodactyles bas : les hauts passent de toute façon au-dessus de sa tête."],
+        ["Faut-il sauter les oiseaux hauts ?", "Non. Un ptérodactyle haut vole au-dessus de la tête du dino : continuez simplement à courir dessous. Seuls les oiseaux bas demandent de se baisser, et seuls les cactus demandent de sauter."],
+        ["Jusqu'à quelle vitesse ça monte ?", "Le dino démarre au petit trot et accélère avec votre score : environ 20 % plus vite à 100 points, et jusqu'à deux fois et demie la vitesse de départ au-delà de 700 points. Les sauts gardent la même hauteur du début à la fin."],
+        ["Que se passe-t-il si je touche un cactus ?", "La course s'arrête aussitôt et votre distance s'affiche sur l'écran de résultat. Votre meilleur score est enregistré dans ce navigateur : vous pouvez essayer de le battre à la course suivante."],
+        ["Mon meilleur score est-il enregistré ?", "Oui. Votre meilleur score est enregistré dans ce navigateur, sur cet appareil, et il est affiché en haut de l'écran et sur l'écran de départ."]
+      ]
+    }
+  ],
+  "nameNote": "« Jeu du dinosaure » : c'est ainsi qu'on l'appelle et qu'on le cherche en français (Le Crabe Info : « Jouer au jeu du dinosaure de Chrome », Poki FR) ; « dino chrome », « jeu du T-Rex » et « Dino Runner » vont dans aka."
+}

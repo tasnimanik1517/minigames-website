@@ -1,0 +1,93 @@
+{
+  "title": "Cortar frutas",
+  "aka": ["juego de cortar frutas", "juegos de cortar frutas", "corta frutas", "fruit ninja", "juego de fruit ninja", "cortar fruta online", "rebanar frutas", "fruit slice"],
+  "seoTitle": "Cortar frutas – Juego de cortar fruta online gratis",
+  "description": "Cortar frutas online gratis: la fruta salta desde la tabla y la cortas deslizando el dedo. Tres vidas, puntos dobles por combo y bombas.",
+  "tagline": "Desliza. Corta. No toques las bombas.",
+  "time": "1 min",
+  "lede": "El juego arcade más jugoso, en tu navegador. Sandías, naranjas, manzanas y kiwis saltan desde la tabla de cortar, y tu dedo es la cuchilla. Desliza el dedo a través de ellas para partirlas por la mitad: tres o más de un solo tajo son un combo que vale el doble de puntos. Pero cuidado: si se te escapa una fruta, pierdes una vida, y con solo tocar una bomba también pierdes una. Tienes tres vidas, así que haz que cada corte cuente.",
+  "controls": [
+    ["Desliza o arrastra a través de la fruta", "Partirla por la mitad y sumar puntos"],
+    ["Botón de pausa arriba", "Pausar la ronda (también se pausa sola si cambias de pestaña)"],
+    ["Botón Cortar otra vez", "Empezar una ronda nueva"]
+  ],
+  "sections": [
+    {
+      "h": "Cómo jugar a Cortar frutas",
+      "p": [
+        "Pulsa Empezar a cortar y la fruta empieza a saltar desde la parte de abajo del tablero. Desliza o arrastra el dedo o el mouse a través de una fruta para partirla por la mitad y ganar 10 puntos. La fruta sube en arco y vuelve a caer por la gravedad, así que la que ignores se saldrá del tablero, y cada fruta que se te escape te cuesta una de tus tres vidas. La excepción son los diez primeros segundos, un calentamiento en el que las frutas perdidas no cuestan nada, para que primero aprendas el gesto.",
+        "Las bombas saltan mezcladas con la fruta. Son negras, redondas y echan chispas: nunca pases el dedo por una. Tocar una bomba también te cuesta una vida. Cuando pierdes las tres vidas, ves tu puntuación, cuántas frutas cortaste y tu mejor combo."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Controles"
+    },
+    {
+      "h": "Puntos, combos y vidas",
+      "p": [
+        "Cada fruta vale 10 puntos por sí sola. Si cortas tres o más frutas en un solo deslizamiento, cada una vale 20: así es como se hacen las grandes puntuaciones. Un tajo largo a través de un grupo de frutas vale muchísimo más que tres cortecitos cuidadosos.",
+        "Empiezas con tres vidas. Una fruta que cae del tablero sin cortar cuesta una vida, igual que una bomba que cortas sin querer. Las bombas que caen del tablero solas no cuestan nada, así que, si dudas, deja caer la bomba."
+      ],
+      "table": {
+        "head": ["Qué pasa", "Resultado"],
+        "rows": [
+          ["🍉 Cortas una fruta", "+10 puntos"],
+          ["🔪 Cortas 3 o más de un tajo", "+20 por fruta (combo)"],
+          ["⬇️ Una fruta cae sin cortar", "Pierdes una vida (no durante el calentamiento de 10 segundos)"],
+          ["💣 Una bomba cae sin cortar", "Nada: déjala caer"]
+        ]
+      }
+    },
+    {
+      "h": "Rangos de cortador",
+      "table": {
+        "head": ["Rango", "Puntos"],
+        "rows": [
+          ["🌱 Primer corte", "Menos de 100"],
+          ["🍊 Fan de la fruta", "De 100 a 249"],
+          ["🔪 Tirador certero", "De 250 a 499"],
+          ["🍉 Maestro del corte", "De 500 a 799"],
+          ["⚡ Maestro del filo", "De 800 a 1199"],
+          ["👑 Campeón del corte", "1200 o más"]
+        ]
+      }
+    },
+    {
+      "h": "De las máquinas recreativas a la pantalla táctil",
+      "p": [
+        "Cortar fruta con una cuchilla se convirtió en una fiebre de los videojuegos en 2010, cuando Fruit Ninja llegó a los teléfonos y convirtió una idea sencilla, deslizar para cortar, en uno de los juegos para móviles más descargados de la historia. Su secreto era la sensación: ver la fruta reventar en dos mitades con un chorro de jugo es satisfactorio de una forma que pulsar un botón nunca consigue.",
+        "Desde entonces la idea se ha copiado en un sinfín de juegos de cortar, porque no necesita ningún tutorial: cualquiera que haya cortado una manzana lo entiende al instante. La versión de aquí conserva esa misma regla de un solo gesto, añade combos por cortar varias frutas de un único deslizamiento y mantiene las bombas como lo único que nunca debes tocar."
+      ]
+    },
+    {
+      "h": "Consejos para cortar más fruta",
+      "ol": [
+        "Espera a los grupos. La fruta sale en oleadas, y un tajo que atraviesa tres frutas a la vez vale el doble por fruta: la paciencia rinde más que los cortecitos rápidos.",
+        "Desliza a lo largo del arco, no directo a la fruta. Un tajo diagonal largo por el centro de la pantalla atrapa frutas a distintas alturas en un solo movimiento.",
+        "Deja caer las bombas. Una bomba que se sale del tablero no te cuesta nada, así que nunca persigas una fruta que tenga una bomba justo al lado.",
+        "Corta cerca de lo alto del arco. La fruta frena en el punto más alto de su vuelo y se queda ahí un instante: el mejor momento para atrapar dos o tres a la vez.",
+        "En el teléfono, sujétalo con una mano y desliza con un dedo de la otra. Los gestos cortos y rápidos son más veloces y precisos que los arrastres largos."
+      ]
+    },
+    {
+      "h": "Más juegos arcade",
+      "p": [
+        "Si quieres otro clásico rápido de «una partida más», golpea a los topos en [[whack-a-mole]]. Si prefieres subir en lugar de cortar, ve saltando hacia el cielo en [[sky-jump]]. Todos los juegos rápidos de «una partida más» están en [[cat:arcade|juegos arcade]]."
+      ]
+    },
+    {
+      "h": "Preguntas frecuentes",
+      "faq": [
+        ["¿Cómo corto la fruta?", "Desliza o arrastra el dedo o el mouse a través de una fruta. La estela blanca de la cuchilla muestra por dónde pasó tu gesto: todo lo que cruza la estela queda cortado."],
+        ["¿Cuántos puntos vale una fruta?", "10 puntos por sí sola. Si cortas tres o más frutas de un solo deslizamiento, cada una vale 20 puntos."],
+        ["¿Qué pasa si se me escapa una fruta?", "Se cae del tablero y pierdes una de tus tres vidas, salvo durante los diez primeros segundos, un calentamiento en el que las frutas perdidas no cuestan nada. Las bombas que caen del tablero nunca cuestan una vida."],
+        ["¿Qué pasa si corto una bomba?", "Pierdes una vida, la pantalla parpadea en rojo y la ronda sigue. Si pierdes las tres vidas, se acaba la ronda."],
+        ["¿Cuántas vidas tengo?", "Tres. Pierdes una por cada fruta que cae sin cortar y por cada bomba que tocas."],
+        ["¿Se guarda mi mejor puntuación?", "Sí. Tu mejor puntuación se guarda en este navegador, en este dispositivo, y aparece arriba en la pantalla y en la tarjeta de inicio."],
+        ["¿Puedo pausar el juego?", "Sí. Usa el botón de pausa de arriba; la ronda también se pausa sola si cambias a otra pestaña o aplicación."]
+      ]
+    }
+  ],
+  "nameNote": "«Cortar frutas»: los listados en español de App Store usan «juegos de cortar frutas», y portales como Playgama y FRVR en español agrupan así estos juegos; la marca Fruit Ninja solo en aka."
+}

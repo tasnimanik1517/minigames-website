@@ -1,0 +1,93 @@
+{
+  "title": "Gioco del dinosauro",
+  "aka": ["il gioco del dinosauro", "gioco del dinosauro di google", "dinosauro di chrome", "gioco del t-rex", "dino chrome", "chrome dino", "dino runner", "gioco del dinosauro senza internet"],
+  "seoTitle": "Gioco del dinosauro – Gioca gratis online al dino",
+  "description": "Gioca gratis al gioco del dinosauro: corri nel deserto, salta i cactus e schiva gli pterodattili. Si parte piano e poi si accelera: fin dove arrivi?",
+  "tagline": "Salta i cactus, schiva gli uccelli: fin dove arriva il tuo dino?",
+  "time": "2 min",
+  "lede": "Il classico dei giochi di corsa infinita, direttamente nel browser. Un piccolo dino verde corre in un deserto assolato che non finisce mai, e gli unici comandi sono salta e abbassati. I cactus sbarrano la strada: saltali. Gli pterodattili arrivano in picchiata all'altezza della testa: abbassati sotto quelli bassi e passa sotto quelli alti. Si parte con una corsetta tranquilla e si accelera ogni 100 punti, quindi prima o poi si inciampa sempre. L'unica domanda è quanta strada fai prima.",
+  "controls": [
+    ["Space, freccia su o tocca il gioco", "Salta i cactus"],
+    ["Freccia giù o S, oppure tieni premuto il pulsante per abbassarti", "Abbassati sotto gli pterodattili bassi"],
+    ["Pulsante di salto (in basso a destra)", "Salta sul telefono"],
+    ["Pulsante per abbassarti (in basso a sinistra)", "Abbassati sul telefono"],
+    ["Pulsante di pausa in alto", "Metti in pausa (il gioco si ferma da solo anche se cambi scheda)"]
+  ],
+  "sections": [
+    {
+      "h": "Come si gioca al gioco del dinosauro",
+      "p": [
+        "Premi il pulsante per partire e il dino si mette a correre da solo: non lo guidi mai, puoi solo saltare e abbassarti. Tocca il gioco, premi Space o il grande pulsante di salto per balzare. Un salto supera un cactus o un gruppo di cactus, ma più alto è il salto, più tempo resti in aria: per un cactus singolo tocca tardi, per un gruppo largo salta prima.",
+        "Gli pterodattili volano a due altezze. Quello basso arriva all'altezza della testa: tieni premuta la freccia giù o il pulsante per abbassarti e il dino si appiattisce finché l'uccello non è passato. Quello alto vola sopra la testa del dino, quindi continua semplicemente a correrci sotto. Il punteggio è la distanza percorsa, un punto per metro, con una fanfara ogni 100 punti."
+      ]
+    },
+    { "h": "Comandi", "controls": true },
+    {
+      "h": "Punti e velocità",
+      "p": [
+        "Ogni metro percorso vale un punto, quindi un punteggio di 250 significa 250 metri. Non ci sono monete né potenziamenti: l'unico premio è la distanza e l'unico nemico è la velocità. Il dino parte con una corsetta tranquilla e accelera insieme al punteggio: a 100 punti corre circa il 20% più veloce che all'inizio, e a 700 punti è in piena volata, a quasi due volte e mezzo la velocità di partenza.",
+        "La partita finisce nel momento in cui tocchi un cactus o un uccello. Niente seconda possibilità e niente scudo, ma la tua distanza migliore viene salvata in questo browser, quindi ogni corsa è un'occasione per batterla."
+      ],
+      "table": {
+        "head": ["Punteggio", "Velocità"],
+        "rows": [
+          ["0 punti", "1,0×: una corsetta tranquilla"],
+          ["100 punti", "Circa 1,2×"],
+          ["300 punti", "Circa 1,6×"],
+          ["500 punti", "Circa 2,1×"],
+          ["700 punti e oltre", "2,5×: piena volata"]
+        ]
+      }
+    },
+    {
+      "h": "Medaglie del dino",
+      "table": {
+        "head": ["Medaglia", "Punti"],
+        "rows": [
+          ["🦕 Cucciolo", "Meno di 100"],
+          ["🌵 Schivacactus", "Da 100 a 299"],
+          ["🏃 Corridore veloce", "Da 300 a 599"],
+          ["💨 Fulmine del deserto", "Da 600 a 999"],
+          ["🏆 Campione dei dino", "Da 1.000 a 1.499"],
+          ["👑 Leggenda T-Rex", "1.500 o più"]
+        ]
+      }
+    },
+    {
+      "h": "Dal browser al deserto",
+      "p": [
+        "Il dinosauro che corre è nato come gioco offline di Chrome: quando il browser di Google perdeva la connessione, sulla pagina di errore compariva un piccolo T-Rex in pixel, e premendo Space si metteva a correre in un deserto in bianco e nero. È stato aggiunto nel 2014 e nel 2018 Google dichiarava che veniva giocato 270 milioni di volte al mese, soprattutto da persone a cui era appena saltata la connessione.",
+        "L'idea ha fatto presa perché la regola sta in una frase: salta i cactus, abbassati sotto gli uccelli. Niente tutorial, niente tasti da imparare, niente vite da contare: solo tempismo. Questa versione mantiene quella regola e aggiunge colore: un deserto assolato, cactus verdi, pterodattili viola e un dino che si abbassa, salta e inciampa con un po' più di personalità dell'originale in pixel."
+      ]
+    },
+    {
+      "h": "Consigli per correre più lontano",
+      "ol": [
+        "Salta tardi, non presto. Se salti da troppo lontano atterri proprio sul cactus: aspetta che sia vicino, poi tocca.",
+        "Contro gli uccelli bassi abbassati, non saltare. Lo pterodattilo basso vola all'altezza della testa: saltarci contro è il modo più comune di chiudere una corsa.",
+        "Passa sotto gli uccelli alti. Se un uccello vola ben sopra la testa del dino, continua a correre: saltare sotto di lui serve solo a rischiare di atterrare sul cactus successivo.",
+        "Occhio allo spazio dopo un gruppo. Gli ostacoli arrivano a gruppi, e spesso il secondo cactus segue più da vicino del primo: atterra e salta di nuovo subito.",
+        "Sul telefono usa due pollici. Il sinistro tiene premuto il pulsante per abbassarti, il destro tocca quello di salto: così un uccello basso subito dopo un cactus non ti costa nulla.",
+        "Resta calmo quando accelera. Il gioco diventa più veloce, ma i salti restano alti uguale: il tempismo imparato a 1,0× funziona anche a 2,0×, solo che arriva prima."
+      ]
+    },
+    {
+      "h": "Altri giochi arcade",
+      "p": [
+        "Per un altro classico da \"ancora una partita\", sbatti le ali tra i tubi in [[flying-bird]] o rimbalza sulle piattaforme in [[sky-jump]]. Se preferisci mettere alla prova la mira invece del tempismo, spara alle bolle in [[bubble-pop]]. Trovi tutti i giochi veloci da \"ancora una partita\" nei [[cat:arcade|giochi arcade]]."
+      ]
+    },
+    {
+      "h": "Domande",
+      "faq": [
+        ["Come si salta?", "Premi Space, freccia su o W sulla tastiera, tocca l'area di gioco o premi il grande pulsante verde di salto sul telefono. Il dino salta finché è a terra: non puoi fare il doppio salto a mezz'aria."],
+        ["Come mi abbasso sotto un uccello?", "Tieni premuta la freccia giù o S sulla tastiera, oppure il pulsante per abbassarti sul telefono. Il dino resta appiattito finché non lasci. Abbassarsi serve solo contro gli pterodattili bassi: quelli alti volano comunque sopra la testa del dino."],
+        ["Gli uccelli alti vanno saltati?", "No. Lo pterodattilo alto vola sopra la testa del dino, quindi continua semplicemente a correrci sotto. Solo gli uccelli bassi richiedono di abbassarsi, e solo i cactus richiedono un salto."],
+        ["Quanto diventa veloce?", "Il dino parte con una corsetta tranquilla e accelera insieme al punteggio: circa il 20% più veloce a 100 punti, fino a due volte e mezzo la velocità iniziale oltre i 700 punti. I salti restano sempre della stessa altezza."],
+        ["Cosa succede se tocco un cactus?", "La corsa finisce subito e la distanza percorsa compare nella schermata dei risultati. Il tuo record viene salvato in questo browser, così puoi provare a batterlo alla corsa successiva."],
+        ["Il mio record viene salvato?", "Sì. Il tuo punteggio migliore viene salvato in questo browser su questo dispositivo, ed è mostrato in cima allo schermo e nella schermata iniziale."]
+      ]
+    }
+  ],
+  "nameNote": "«Gioco del dinosauro»: così lo chiamano e lo cercano in italiano (freeCodeCamp in italiano «Come giocare al gioco del dinosauro di Google Chrome», Navigaweb «il gioco del dinosauro nascosto in Chrome», Poki IT «Dinosaur Game»); «dino chrome», «gioco del T-Rex» e «Dino Runner» in aka."
+}

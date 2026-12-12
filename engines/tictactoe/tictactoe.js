@@ -200,7 +200,7 @@
     cb.addEventListener('click', onCell);
     cells.push(cb); grid.append(cb);
   }
-  var rule = MAXP ? h('p', { class: 'ttt-rule', html: 'You can only keep <b>' + MAXP + '</b> pieces. Your faded piece vanishes when you place the next one.' }) : null;
+  var rule = MAXP ? h('p', { class: 'ttt-rule', text: 'You can only keep ' + MAXP + ' pieces. Your faded piece vanishes when you place the next one.' }) : null;
   var rootEl = h('div', { class: 'mg-root ttt ttt-' + N },
     h('div', { class: 'mg-hud' },
       h('span', { class: 'mg-pill ttt-x' }, xLabel, xScore),
@@ -339,7 +339,7 @@
       el.classList.toggle('is-fading-next', fading[i] === 'next');
       el.classList.toggle('is-win', !!(winLine && winLine.indexOf(i) >= 0));
       el.setAttribute('aria-label', 'Row ' + (((i / N) | 0) + 1) + ', column ' + (i % N + 1) + ': ' +
-        (v === 1 ? 'X' : v === 2 ? 'O' : 'empty') + (fading[i] ? ', vanishes soon' : ''));
+        (v === 1 ? 'X' : v === 2 ? 'O' : 'Empty') + (fading[i] ? ', vanishes soon' : ''));
       el.setAttribute('aria-disabled', String(!!(v || locked)));
     }
     rootEl.setAttribute('data-turn', turn === 1 ? 'x' : 'o');

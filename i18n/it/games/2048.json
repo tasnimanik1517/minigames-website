@@ -1,0 +1,103 @@
+{
+  "title": "2048",
+  "aka": ["gioco 2048", "2048 online", "2048 gratis", "puzzle 2048", "gioco dei numeri 2048", "unisci i numeri", "gioco somma numeri", "duemilaquarantotto", "2048 gioco italiano"],
+  "seoTitle": "2048 – Gioca gratis online al puzzle dei numeri",
+  "description": "Gioca gratis a 2048: fai scorrere le gemme, unisci i numeri uguali e forgia il diamante 2048. Schemi 3×3, 4×4 e 5×5, annulla mossa e partite salvate.",
+  "tagline": "Fai scorrere, unisci e forgia la gemma 2048.",
+  "time": "5–20 min",
+  "lede": "Il puzzle dei numeri da far scorrere, rifatto con i gioielli. Ogni fusione trasforma due gemme uguali in una più rara, finché non forgi il diamante arcobaleno del 2048. Scegli uno schema 3×3, 4×4 o 5×5, tieni tre annullamenti di riserva e riprendi la partita quando vuoi.",
+  "controls": [
+    ["Frecce o WASD", "Fai scorrere tutte le gemme in quella direzione"],
+    ["Scorri con il dito", "Fai scorrere su telefono o tablet"],
+    ["Trascina con il mouse", "Fai scorrere sul computer senza usare la tastiera"],
+    ["U o Ctrl+Z", "Annulla l'ultima mossa (tre per partita)"],
+    ["N", "Inizia una nuova partita"]
+  ],
+  "sections": [
+    {
+      "h": "Come si gioca a 2048",
+      "p": [
+        "Ogni mossa fa scorrere tutte le gemme dello schema il più lontano possibile in una direzione. Quando due gemme con lo stesso numero si scontrano, si fondono in un'unica gemma che vale la loro somma: due 8 diventano un 16, e due 16 diventano un 32.",
+        "Dopo ogni mossa compare una gemma nuova in una casella libera. Di solito è un 2, e una volta su dieci è un 4. Lo schema si riempie piano piano, quindi il gioco consiste nel fare spazio più in fretta di quanto se ne consumi. Quando non è più possibile né scorrere né unire, la partita è finita."
+      ]
+    },
+    { "h": "Comandi", "controls": true },
+    {
+      "h": "La scala delle gemme",
+      "p": [
+        "In questa versione ogni numero ha la sua pietra, così puoi leggere lo schema dai colori prima ancora che dalle cifre. Più alto è il numero, più intenso è il bagliore."
+      ],
+      "table": {
+        "head": ["Numero", "Gemma"],
+        "rows": [
+          ["2", "Acquamarina chiara"],
+          ["4", "Menta"],
+          ["8", "Topazio"],
+          ["16", "Ambra"],
+          ["32", "Rubino"],
+          ["64", "Spinello rosa"],
+          ["128", "Oro"],
+          ["256", "Smeraldo"],
+          ["512", "Zaffiro"],
+          ["1024", "Ametista"],
+          ["2048", "Diamante arcobaleno"],
+          ["4096 e oltre", "Onice con numeri dorati"]
+        ]
+      }
+    },
+    {
+      "h": "Tre misure di schema",
+      "dl": [
+        ["3×3 Piccolo", "Solo nove caselle, quindi ogni mossa conta. Qui l'obiettivo è lo zaffiro del 512; arrivare a 1024 è una vera impresa."],
+        ["4×4 Classico", "La sfida originale. Forgia il diamante del 2048, poi prosegui verso il 4096."],
+        ["5×5 Grande", "Venticinque caselle ti danno spazio per rimediare agli errori. Un modo rilassato per arrivare a 2048 e uno schema ideale per imparare il metodo dell'angolo."]
+      ]
+    },
+    {
+      "h": "Una strategia che funziona davvero",
+      "p": [
+        "Quasi tutte le partite vinte seguono lo stesso piano: parcheggia la gemma più grande in un angolo e non lasciarla mai uscire da lì."
+      ],
+      "ol": [
+        "Scegli un angolo, per esempio quello in basso a sinistra, e scorri soprattutto verso il basso e verso sinistra, così la gemma più grande resta lì.",
+        "Costruisci una catena decrescente lungo la riga in basso: la più grande nell'angolo, accanto la seconda più grande e così via. Le fusioni scorrono lungo la catena come tessere del domino.",
+        "Tieni piena la riga in basso. Se c'è un buco, uno scorrimento verso destra può spostare la gemma dell'angolo.",
+        "Usa la terza direzione (in questo esempio, destra) solo quando devi, ed evita la quarta (su) a meno che non ci sia nessun'altra mossa.",
+        "Unisci presto le gemme piccole. Uno schema pieno di 2 e 4 sparsi si riempie in un attimo.",
+        "Pensa una mossa avanti: dopo lo scorrimento, una gemma nuova cade in una casella vuota a caso, e può finire proprio dove meno ti fa comodo.",
+        "Tieni i tre annullamenti per le vere emergenze, come una gemma che compare nel tuo angolo."
+      ]
+    },
+    {
+      "h": "Quante mosse e quanti punti servono per un 2048",
+      "p": [
+        "Le gemme nuove arrivano come 2 e 4, con un valore medio di 2,2, e ogni mossa ne aggiunge esattamente una. Per accumulare un valore totale di 2048 in un'unica gemma servono quindi almeno circa 930 mosse, e una partita vera ne richiede di più, perché sullo schema ci sono sempre altre gemme.",
+        "Ogni fusione aggiunge al punteggio il numero della gemma nuova. Se una gemma 2048 viene costruita solo con dei 2, tutte le fusioni lungo il percorso sommano esattamente 20.480 punti: ecco perché un punteggio intorno ai 20.000 di solito significa che il diamante è vicino."
+      ]
+    },
+    {
+      "h": "Da dove viene 2048",
+      "p": [
+        "Il 2048 originale è stato creato dallo sviluppatore italiano Gabriele Cirulli e pubblicato gratuitamente nel marzo 2014. Lo ha realizzato in un fine settimana, e l'idea di far scorrere e unire le tessere veniva dal gioco per cellulare Threes!, passando per una sua versione precedente chiamata 1024.",
+        "Nel giro di poche settimane ci giocavano milioni di persone, e il suo codice open source ha dato vita a innumerevoli versioni. Questa mantiene le regole classiche e aggiunge le sue gemme, tre misure di schema, l'annullamento delle mosse e le partite salvate."
+      ]
+    },
+    {
+      "h": "Altri giochi da provare",
+      "p": [
+        "Ti piace unire? Fai cadere la frutta in un barattolo e fai crescere un'anguria in [[fruit-merge]], oppure completa righe e colonne in [[block-puzzle]]. Per un rompicapo senza nessuna fretta, ordina le palline colorate in [[ball-sort]]. Altri rompicapo ti aspettano nei [[cat:puzzle|giochi di logica]]."
+      ]
+    },
+    {
+      "h": "Domande",
+      "faq": [
+        ["Il gioco finisce a 2048?", "No. Quando forgi il diamante del 2048 puoi continuare sullo stesso schema e puntare al 4096 e oltre."],
+        ["La mia partita viene salvata?", "Sì. La partita in corso e il record vengono salvati su questo dispositivo per ogni misura di schema, quindi puoi chiudere la pagina e riprendere più tardi."],
+        ["Come funziona l'annullamento?", "Hai tre annullamenti per partita. Ognuno cancella l'ultima mossa, compresi i punti che ti aveva dato. Non puoi annullare due volte di fila."],
+        ["Perché è comparso un 4 invece di un 2?", "Una gemma nuova su dieci è un 4. È casuale, quindi mettilo in conto."],
+        ["Posso giocare senza tastiera?", "Sì. Scorri con il dito su telefono o tablet, oppure trascina il mouse sullo schema."]
+      ]
+    }
+  ],
+  "nameNote": "«2048»: il gioco ha lo stesso nome in tutte le lingue (Wikipedia in italiano «2048 (videogioco)»; il creatore, Gabriele Cirulli, è italiano); le ricerche italiane come «gioco 2048» e «unisci i numeri» vanno in aka."
+}

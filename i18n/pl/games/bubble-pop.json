@@ -1,0 +1,94 @@
+{
+  "title": "Strzelanie do baniek",
+  "aka": ["kulki", "gra w kulki", "bubble shooter", "bubble shooter online", "strzelanie kulkami", "zbijanie baniek", "bańki gra", "bąbelki gra", "gra w bańki za darmo"],
+  "seoTitle": "Strzelanie do baniek – gra w kulki online za darmo",
+  "description": "Strzelanie do baniek za darmo: celuj armatką, łącz trzy lub więcej baniek w jednym kolorze i oczyść planszę, zanim przekroczy czerwoną linię.",
+  "tagline": "Celuj. Strzelaj. Zbijaj trójki – oczyść planszę, zanim opadnie.",
+  "time": "2 min",
+  "lede": "Kultowa gra na chwilę, teraz w twojej przeglądarce. U góry ekranu wisi plansza pełna błyszczących, kolorowych baniek, a na dole czeka twoja naładowana armatka. Celuj, strzelaj i łącz trzy lub więcej baniek w jednym kolorze, żeby je zbić – a bańki, które zostaną bez podparcia, same spadną i dadzą dodatkowe punkty. Oczyść całą planszę, żeby przejść do kolejnego poziomu, ale uważaj: co kilka pudłowych strzałów sufit opada o rząd bliżej czerwonej linii.",
+  "controls": [
+    ["Przeciągnij po planszy lub rusz myszą", "Celowanie armatką"],
+    ["Puść palec, kliknij lub naciśnij Space", "Strzał bańką"],
+    ["Strzałka w lewo / w prawo", "Też celowanie armatką"],
+    ["Przycisk STRZAŁ na dole", "Strzał na telefonie"],
+    ["Przycisk pauzy u góry", "Pauza (gra zatrzymuje się też sama, gdy przełączysz kartę)"]
+  ],
+  "sections": [
+    {
+      "h": "Jak grać w Strzelanie do baniek",
+      "p": [
+        "Naciśnij Zacznij zbijać, a pojawi się plansza kolorowych baniek o głębokości pięciu rzędów. Przeciągnij palcem lub myszą po planszy, żeby wycelować armatką – kropkowana linia pokazuje, dokąd poleci bańka, łącznie z jednym odbiciem od bocznej ściany – a potem puść, żeby strzelić. Bańka przykleja się do planszy tam, gdzie wyląduje.",
+        "Połącz trzy lub więcej baniek w tym samym kolorze, a pękną, dając po 10 punktów każda. Bańki, które zostaną bez niczego nad sobą, też spadają i również są warte po 10 punktów. Zbij wszystkie bańki na planszy, żeby ukończyć poziom: dostajesz premię, a pojawia się nowa plansza, trochę głębsza, a od trzeciego poziomu z piątym kolorem. Ale co sześć strzałów, które niczego nie zbiją, cały sufit opada o jeden rząd, a jeśli którakolwiek bańka przekroczy czerwoną linię, gra się kończy."
+      ]
+    },
+    { "h": "Sterowanie", "controls": true },
+    {
+      "h": "Punkty i poziomy",
+      "p": [
+        "Każda zbita bańka jest warta 10 punktów, a grupa pięciu lub więcej daje dodatkowo 50 punktów premii. Bańki, które spadną, bo straciły podparcie, też są warte po 10 punktów, więc dobrze wymierzony strzał, który odcina całą kiść, może dać dużo więcej niż trzy bańki, które zbił.",
+        "Ukończenie poziomu daje 150 punktów plus 50 za każdy poziom, więc premia za pierwszy poziom wynosi 200. Pierwszy poziom zaczyna się od pięciu rzędów i czterech kolorów, a trzeci dokłada szósty rząd i piąty kolor – fioletowy. Sufit opada co sześć strzałów, które niczego nie zbiją, więc regularne zbijanie trzyma planszę wysoko."
+      ],
+      "table": {
+        "head": ["Co się stało", "Punkty"],
+        "rows": [
+          ["Jedna zbita bańka", "10"],
+          ["Grupa pięciu lub więcej", "50 premii"],
+          ["Jedna spadła bańka", "10"],
+          ["Premia za ukończenie poziomu", "150 + 50 za każdy poziom"]
+        ]
+      }
+    },
+    {
+      "h": "Odznaki",
+      "table": {
+        "head": ["Odznaka", "Punkty"],
+        "rows": [
+          ["🫧 Pierwsze pęknięcie", "Poniżej 100"],
+          ["🎯 Celne oko", "100 do 249"],
+          ["💥 Ekspert od baniek", "250 do 499"],
+          ["🌈 Mistrz baniek", "500 do 899"],
+          ["🏆 Pogromca plansz", "900 do 1499"],
+          ["👑 Czempion baniek", "1500 lub więcej"]
+        ]
+      }
+    },
+    {
+      "h": "Z salonu gier do przeglądarki",
+      "p": [
+        "Strzelanie do baniek zaczęło się od Puzzle Bobble, gry wydanej przez Taito w 1994 roku, poza Japonią znanej jako Bust-A-Move. Dwa małe smoki strzelały kolorowymi bańkami w planszę, a połączenie trzech zbijało je – dokładnie tak jak w tej grze. Smoki Bubblun i Bobblun były już wtedy sławne dzięki Bubble Bobble z 1986 roku, automatowi, w którym zamykały wrogów w bańkach i je przebijały.",
+        "Dekadę później pomysł przeniósł się do internetu, gdzie prosty Bubble Shooter sterowany myszą stał się jedną z najpopularniejszych gier casualowych lat 2000. Bez żyć, bez zegara, tylko celowanie i zbijanie – ta formuła prawie się od tamtej pory nie zmieniła, bo nigdy nie musiała. Ta wersja trzyma się klasycznych zasad: na start cztery kolory, piąty od trzeciego poziomu i sufit, który opada, gdy przestajesz zbijać."
+      ]
+    },
+    {
+      "h": "Porady, jak zbijać więcej baniek",
+      "ol": [
+        "Celuj w dół kiści, nie w jej górę. Zbicie najniższych baniek w grupie odcina wszystko nad nimi, a spadające bańki są warte tyle samo co zbite.",
+        "Korzystaj ze ścian. Bańka odbija się raz od bocznej ściany, więc strzał pod kątem może dosięgnąć koloru schowanego za kolumną, w którą nie trafisz na wprost.",
+        "Patrz na kropkowaną linię. Pokazuje odbicie i kończy się tam, gdzie wyląduje bańka, więc możesz sprawdzić trudny strzał, zanim go oddasz.",
+        "Oszczędzaj kolory. Armatka zawsze ładuje kolor, który jest jeszcze na planszy, a następna bańka jest widoczna obok armatki – planuj dwa strzały naprzód, nie jeden.",
+        "Gdy możesz, wyczyść jeden kolor do końca. Im mniej kolorów na planszy, tym częściej armatka ładuje te, których potrzebujesz.",
+        "Na telefonie celuj jednym kciukiem, a drugim stukaj STRZAŁ. Armatka podąża za palcem, więc możesz poprawiać cel aż do samego strzału."
+      ]
+    },
+    {
+      "h": "Więcej gier arkadowych",
+      "p": [
+        "Jeśli szukasz kolejnej klasyki na „jeszcze jedną rundę”, rozbijaj cegiełki w grze [[brick-breaker]] albo krój owoce w grze [[fruit-slice]]. Jeśli wolisz sprawdzić pamięć niż celność, powtarzaj sekwencje w grze [[simon-says]]. Wszystkie szybkie gry na jeszcze jedną rundę znajdziesz w dziale [[cat:arcade|gry arkadowe]]."
+      ]
+    },
+    {
+      "h": "Pytania",
+      "faq": [
+        ["Ile baniek trzeba połączyć?", "Trzy lub więcej w tym samym kolorze, stykające się ze sobą. Para nie pęknie – bańka po prostu przyklei się do planszy."],
+        ["Co się dzieje z bańkami, które zostają bez podparcia?", "Spadają. Każda bańka, która nie jest już połączona z sufitem, odpada z planszy w chwili, gdy strzał się rozstrzygnie, i jest warta 10 punktów."],
+        ["Kiedy opada sufit?", "Po każdych sześciu strzałach, które niczego nie zbiją. Strzał, który zbija bańki, zeruje licznik, więc regularne zbijanie trzyma planszę wysoko. Odliczanie widać u góry jako Opadnie za."],
+        ["Czy mogę odbijać strzały od ścian?", "Tak. Bańka odbija się raz od lewej i prawej ściany, a kropkowana linia celownika pokazuje odbicie, więc dosięgniesz kolorów schowanych za innymi bańkami."],
+        ["Co się stanie, gdy bańki przekroczą czerwoną linię?", "Gra natychmiast się kończy. Czerwona przerywana linia przy dole to ostatnia linia obrony – każda bańka, która jej dotknie, kończy grę, nawet na poziomie, który właśnie miałeś skończyć."],
+        ["Ile jest kolorów?", "Na początku cztery: czerwony, niebieski, zielony i żółty. Od trzeciego poziomu dochodzi piąty kolor, fioletowy, a plansza zaczyna się o jeden rząd głębiej."],
+        ["Czy mój rekord się zapisuje?", "Tak. Najlepszy wynik zapisuje się w tej przeglądarce na tym urządzeniu i jest widoczny u góry ekranu oraz na karcie startowej."],
+        ["Czy to oficjalny Bubble Shooter?", "Nie. Strzelanie do baniek to nasza własna gra, stworzona dla tej strony i zainspirowana klasycznym gatunkiem. Nie jest powiązana z właścicielami marki ani przez nich popierana. Bubble Shooter jest znakiem towarowym swojego właściciela."]
+      ]
+    }
+  ],
+  "nameNote": "„Strzelanie do baniek”: tak Poki po polsku opisuje ten gatunek (poki.com/pl/kulki – „strzelanie do baniek”, „gry w strzelanie do baniek” na poki.com/pl/dopasuj-3); „kulki” i „bubble shooter” tylko w aka i w historii gatunku."
+}

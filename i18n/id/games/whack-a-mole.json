@@ -1,0 +1,80 @@
+{
+  "title": "Whack-a-Mole",
+  "aka": ["whack a mole", "pukul tikus", "game pukul tikus", "pukul tikus tanah", "game pukul tikus tanah", "whac-a-mole", "game palu tikus", "game timezone pukul tikus"],
+  "seoTitle": "Whack-a-Mole – Main Game Pukul Tikus Online Gratis",
+  "description": "Main Whack-a-Mole gratis: tikus tanah muncul dari sembilan lubang selama 30 detik. Pukul sebelum sembunyi dan kejar skor terbaik saat makin cepat.",
+  "tagline": "Tiga puluh detik. Sembilan lubang. Berapa tikus tanah yang bisa kamu pukul?",
+  "time": "1 menit",
+  "lede": "Klasik dari arena permainan, kini di browsermu. Tikus tanah menyembul dari sembilan lubang, menyeringai padamu, lalu bersembunyi lagi, dan kamu punya 30 detik untuk memukul sebanyak mungkin. Awalnya santai, akhirnya serba kilat: di detik-detik terakhir setiap tikus tanah muncul kurang dari setengah detik, dan dua bisa muncul sekaligus. Skor terbaikmu disimpan, jadi selalu ada satu tikus tanah lagi untuk dikalahkan.",
+  "controls": [
+    ["Ketuk atau klik tikus tanah", "Memukulnya untuk dapat satu poin"],
+    ["Ketuk atau klik lubang kosong", "Tidak ada hukuman, cuma dihitung meleset"],
+    ["Tombol jeda di bagian atas", "Menjeda ronde (juga berhenti sendiri kalau kamu pindah tab)"],
+    ["Tombol main lagi", "Memulai ronde baru selama 30 detik"]
+  ],
+  "sections": [
+    {
+      "h": "Cara main Whack-a-Mole",
+      "p": [
+        "Tekan tombol mulai dan perhatikan lubang-lubangnya. Seekor tikus tanah menyembul dari lubang acak dan muncul sebentar, awalnya kurang dari satu detik. Ketuk atau klik sebelum ia bersembunyi lagi untuk dapat satu poin. Kalau kamu mengetuk lubang kosong, tidak ada akibat buruk: tidak ada hukuman dan waktu tidak berkurang, cuma dihitung sebagai meleset saat akurasimu dihitung di akhir.",
+        "Satu ronde berlangsung 30 detik, ditampilkan di bagian atas layar. Begitu waktu habis, kamu melihat berapa tikus tanah yang kamu pukul, akurasimu, berapa yang lolos, dan lencana untuk skormu. Kalau kamu memecahkan skor terbaik, skor baru disimpan di perangkat ini."
+      ]
+    },
+    { "controls": true, "h": "Kontrol" },
+    {
+      "h": "Bagaimana ronde makin cepat",
+      "p": [
+        "Di awal, tikus tanah muncul sekitar 950 milidetik, hampir satu detik penuh, dan hanya ada satu tikus tanah yang muncul pada satu waktu. Makin lama ronde berjalan, makin singkat waktunya, terus menyusut sampai menjelang akhir tikus tanah hanya muncul kurang dari 500 milidetik, dengan jeda singkat saja sebelum yang berikutnya menyembul.",
+        "Sekitar detik ke-12, tikus tanah berhenti bergiliran: dua bisa muncul sekaligus di lubang berbeda, dan kamu harus memilih mana yang dipukul duluan. Lima detik terakhir ditandai dengan jam yang berubah merah, dan tiga detik terakhir berdetak keras, jadi siapkan jarimu di atas layar dan pusatkan mata di lubang-lubang tengah, tempat kamu bisa menjangkau pojok paling cepat."
+      ]
+    },
+    {
+      "h": "Lencana pukulan",
+      "table": {
+        "head": ["Lencana", "Tikus tanah terpukul"],
+        "rows": [
+          ["🌱 Tunas", "Di bawah 10"],
+          ["🐾 Pengintai Tikus", "10 sampai 14"],
+          ["🔨 Pemukul Andal", "15 sampai 19"],
+          ["⚡ Tangan Kilat", "20 sampai 24"],
+          ["🏆 Master Tikus Tanah", "25 sampai 29"],
+          ["👑 Juara Whack-a-Mole", "30 atau lebih"]
+        ]
+      }
+    },
+    {
+      "h": "Dari arena permainan ke browser",
+      "p": [
+        "Whack-a-Mole berawal sebagai mesin di pasar malam dan arena permainan. Jepang sudah punya mesin pemukul tikus tanah sejak pertengahan 1970-an, dan pada 1976 Aaron Fechter dari Creative Engineering di Florida membuat versi Amerikanya. Mesinnya, dengan palu empuk dan tikus tanah yang menyembul dari deretan lubang, menyebar ke karnaval dan arena permainan di seluruh dunia.",
+        "Game ini bahkan menyumbang ungkapan dalam bahasa Inggris sehari-hari: orang menyebut sebuah masalah seperti whack-a-mole kalau membereskannya di satu tempat malah membuatnya muncul di tempat lain. Tikus tanah di sini terbuat dari piksel, bukan mesin, dan jarimu adalah palunya, tapi sensasinya sama dengan yang dikejar para pemain sejak 1976."
+      ]
+    },
+    {
+      "h": "Tips memukul lebih banyak tikus tanah",
+      "ol": [
+        "Istirahatkan pandangan di lubang tengah dan perhatikan seluruh area sekaligus. Gerakan di pinggir lebih cepat tertangkap oleh penglihatan samping daripada dengan menatap satu lubang.",
+        "Siapkan jari atau mouse tepat di atas area permainan, siap bergerak, jangan ditaruh di layar atau di meja.",
+        "Bergeraklah lurus dari lubang ke lubang dan ketuk dengan mantap. Menggeser asal-asalan membuatmu kebablasan melewati tikus tanah dan membuang momen saat ia muncul.",
+        "Saat dua tikus tanah muncul, pukul yang muncul lebih dulu: dialah yang sebentar lagi bersembunyi.",
+        "Di HP, pegang perangkat dengan satu tangan dan ketuk dengan jari tangan yang lain. Satu jempol saja harus meregang terlalu jauh melintasi area permainan."
+      ]
+    },
+    {
+      "h": "Game arcade lainnya",
+      "p": [
+        "Untuk tes reaksi cepat lainnya, lihat seberapa cepat kamu mengetuk saat sinyal muncul di [[reaction-time-test]]. Kalau lebih suka mengarahkan daripada memukul, makan telur dan tumbuh makin panjang di [[snake]] klasik. Semua game cepat bergaya pasar malam ada di [[cat:arcade|game arcade]]."
+      ]
+    },
+    {
+      "faq": [
+        ["Apa yang terjadi kalau aku mengetuk lubang kosong?", "Tidak ada akibat buruk. Tidak ada hukuman dan waktu tetap berjalan seperti biasa. Ketukan itu dihitung meleset, yang hanya memengaruhi angka akurasi di layar hasil."],
+        ["Berapa lama satu ronde?", "30 detik. Jam di bagian atas menghitung mundur, berubah merah di lima detik terakhir, dan ronde berakhir begitu waktunya habis."],
+        ["Apakah tikus tanahnya benar-benar makin cepat?", "Ya. Tikus tanah muncul sekitar 950 milidetik di awal dan kurang dari 500 milidetik menjelang akhir, dan setelah sekitar 12 detik dua tikus tanah bisa muncul bersamaan."],
+        ["Apakah skor terbaikku disimpan?", "Ya. Skor terbaikmu disimpan di browser ini pada perangkat ini, dan ditampilkan di bagian atas layar serta di kartu mulai."],
+        ["Bisakah ronde dijeda?", "Bisa. Pakai tombol jeda di bagian atas, dan ronde juga berhenti sendiri kalau kamu pindah ke tab atau aplikasi lain, jadi waktu tidak pernah berjalan saat kamu tidak melihat."]
+      ],
+      "h": "Pertanyaan"
+    }
+  ],
+  "nameNote": "Whack-a-Mole: nama yang dipakai di Indonesia, misalnya Mojok menyebut mesin populer di Timezone \"Whack a Mole\"; sebutan lisan \"pukul tikus\" dan \"pukul tikus tanah\" masuk aka."
+}

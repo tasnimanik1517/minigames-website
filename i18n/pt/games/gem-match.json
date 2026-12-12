@@ -1,0 +1,77 @@
+{
+  "title": "Combinar Joias",
+  "aka": ["jogo de combinar 3", "combinar 3", "jogo de joias", "jogo de diamantes", "jogo de trocar joias", "jogo tipo candy crush", "combinar joias online", "match 3"],
+  "seoTitle": "Combinar Joias – Jogo de Combinar 3 Online Grátis",
+  "description": "Combinar Joias online grátis: troque joias vizinhas e alinhe três ou mais. 60 segundos no relógio — toda combinação pontua e as cascatas multiplicam.",
+  "tagline": "Sessenta segundos. Seis joias. Quantas você consegue combinar?",
+  "time": "1 min",
+  "lede": "Seis cores, seis formatos, sessenta segundos. Troque duas joias vizinhas para alinhar três ou mais iguais e elas estouram, as joias de cima descem e novas caem no lugar — e se essas formarem uma combinação sozinhas, os pontos se multiplicam. É a regra mais simples dos jogos de quebra-cabeça e a mais difícil de largar: só mais uma troca, só mais uma cascata, só mais um recorde.",
+  "controls": [
+    ["Clique numa joia e depois numa vizinha", "Trocar as duas joias de lugar"],
+    ["Arraste uma joia", "Trocá-la na direção em que você arrastar"],
+    ["Setas", "Mover o cursor; Enter seleciona uma joia e depois uma seta faz a troca"],
+    ["Botão Dica", "Destaca uma troca que forma uma combinação"],
+    ["Botão de pausa, no alto", "Pausar o cronômetro de 60 segundos (ele também pausa sozinho se você trocar de aba)"]
+  ],
+  "sections": [
+    {
+      "h": "Como jogar Combinar Joias",
+      "p": [
+        "Toque em Jogar e o relógio começa: 60 segundos. Clique numa joia e depois numa vizinha para trocá-las — ou simplesmente arraste a joia na direção em que quer que ela vá. Se a troca alinhar três ou mais joias da mesma cor numa linha ou numa coluna, elas somem e você pontua. Se não formar nada, as joias voltam na hora para o lugar, então um palpite errado só custa um instante.",
+        "As joias combinadas somem e tudo o que está acima desce, o que muitas vezes forma uma segunda combinação sozinha. Essas reações em cadeia — as cascatas — multiplicam os seus pontos, então um tabuleiro de sorte pode transformar uma troca numa sequência de combinações. Quando o cronômetro zera, a pontuação é final."
+      ]
+    },
+    { "controls": true, "h": "Controles" },
+    {
+      "h": "Como funciona a pontuação",
+      "p": [
+        "Cada joia eliminada vale 10 pontos, multiplicados pela cascata de que ela faz parte: a primeira combinação de uma troca pontua ×1, a reação em cadeia que vem em seguida pontua ×2, a próxima ×3, e assim por diante. Combinações maiores eliminam mais joias de uma vez, então quatro em linha valem mais que três em linha — e montar uma cascata vale muito mais do que pegar a primeira combinação que aparece.",
+        "Não tem penalidade por uma troca que não combina nada, nem limite de dicas: o botão de dica sempre mostra uma troca que funciona. A única coisa que acaba é o tempo, então gaste combinando, não encarando o tabuleiro."
+      ],
+      "table": {
+        "head": ["O que acontece", "Pontos"],
+        "rows": [
+          ["Cada joia eliminada, primeira combinação", "10"],
+          ["Cada joia eliminada, segunda cascata", "20"],
+          ["Cada joia eliminada, terceira cascata", "30"],
+          ["Quatro em linha", "40 ou mais, antes do bônus de cascata"]
+        ]
+      }
+    },
+    {
+      "h": "De Bejeweled a Candy Crush",
+      "p": [
+        "A ideia de combinar três é mais antiga que o smartphone: Shariki, um jogo para DOS de 1994, já fazia os jogadores trocarem joias numa grade, mas foi Bejeweled, lançado pela PopCap Games em 2001, que transformou a troca de joias num dos formatos de quebra-cabeça mais jogados do mundo. A regra era exatamente esta — trocar vizinhas, combinar três, ver estourar.",
+        "Candy Crush Saga, lançado pela King em 2012, levou a mesma ideia para o celular com cronômetro, limite de jogadas e um mapa com centenas de fases, e se tornou um dos jogos de celular que mais faturaram na história. Esta versão mantém o espírito original: um tabuleiro, um minuto e só a pontuação importa."
+      ]
+    },
+    {
+      "h": "Dicas para fazer mais pontos",
+      "ol": [
+        "Procure a cascata, não a combinação. Uma troca que faz joias caírem numa segunda combinação vale o dobro, e uma terceira vale o triplo.",
+        "Combine primeiro na parte de baixo do tabuleiro. As joias caem de cima, então uma combinação lá embaixo mexe com muito mais do tabuleiro do que uma lá em cima.",
+        "Quatro em linha eliminam quatro joias e muitas vezes começam uma cascata — quase sempre valem mais do que dois trios separados.",
+        "Use o botão de dica quando o tabuleiro parecer travado. Ele acha uma troca que funciona num piscar de olhos, e usar não tem penalidade nenhuma.",
+        "Quando faltarem menos de 15 segundos, pare de caçar cascatas e pegue toda combinação que enxergar — uma combinação pequena garantida vale mais que uma grande que nunca sai."
+      ]
+    },
+    {
+      "h": "Mais jogos de quebra-cabeça",
+      "p": [
+        "Se você prefere deslizar peças em vez de trocar joias, corra atrás do bloco 2048 em [[2048]]. Para um jogo de combinar mais tranquilo, sem cronômetro nenhum, vire os pares em [[memory-match]]. Todos os quebra-cabeças estão em [[cat:puzzle|jogos de quebra-cabeça]]."
+      ]
+    },
+    {
+      "h": "Perguntas frequentes",
+      "faq": [
+        ["E se a minha troca não formar nenhuma combinação?", "Nada de ruim. As duas joias voltam na hora para o lugar, a pontuação não muda e o relógio continua correndo. Não tem penalidade por um palpite errado."],
+        ["O que é uma cascata?", "É quando as joias eliminadas fazem outras caírem no lugar e essas formam uma combinação sozinhas. A primeira combinação de uma troca pontua ×1, a cascata seguinte ×2, depois ×3, e assim por diante."],
+        ["E se não sobrar nenhuma jogada?", "O tabuleiro se embaralha sozinho e o jogo continua — você nunca fica preso num tabuleiro travado."],
+        ["Quanto dura uma rodada?", "60 segundos. O relógio no alto faz a contagem regressiva, fica vermelho nos últimos dez segundos, e a rodada acaba do jeito que estiver quando ele chega a zero."],
+        ["Meu recorde fica salvo?", "Sim. O seu recorde fica salvo neste navegador, neste aparelho, e aparece no alto da tela e no cartão inicial."],
+        ["Dá para pausar o cronômetro?", "Sim. Use o botão de pausa no alto, e o jogo também pausa sozinho se você trocar de aba ou de aplicativo, então o relógio nunca corre enquanto você não está olhando."]
+      ]
+    }
+  ],
+  "nameNote": "Combinar Joias: o gênero é chamado 'Jogos de Combinar 3' no Poki Brasil (poki.com/br/combinar-3) e 'jogos de combinar 3 joias' nas lojas de apps; o título descreve o jogo e essas buscas ficam no aka."
+}

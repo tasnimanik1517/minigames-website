@@ -1,0 +1,93 @@
+{
+  "title": "Jogo do Dinossauro",
+  "aka": ["jogo do dinossauro do google", "jogo do dinossauro do chrome", "dinossauro sem internet", "t-rex game", "dino game", "jogo do dino", "dinossauro correndo", "jogo do dinossauro online"],
+  "seoTitle": "Jogo do Dinossauro – Jogue Online Grátis",
+  "description": "Jogo do Dinossauro online grátis: corra pelo deserto, pule os cactos e abaixe dos pterodáctilos. Começa devagar e acelera — até onde o seu dino vai?",
+  "tagline": "Pule os cactos, abaixe dos pássaros — até onde o seu dino consegue correr?",
+  "time": "2 min",
+  "lede": "O clássico das corridas sem fim, direto no navegador. Um dinossaurinho verde dispara por um deserto ensolarado que nunca acaba, e os únicos comandos são pular e abaixar. Os cactos bloqueiam o chão — pule por cima. Os pterodáctilos voam na altura da cabeça — abaixe dos baixos e passe por baixo dos altos. Começa num trotezinho tranquilo e acelera a cada 100 pontos, então a corrida sempre termina num tropeço. A única pergunta é até onde você chega antes.",
+  "controls": [
+    ["Space, seta para cima ou toque no jogo", "Pular os cactos"],
+    ["Seta para baixo ou S, ou segure o botão de abaixar", "Abaixar dos pterodáctilos baixos"],
+    ["Botão de pular (embaixo, à direita)", "Pular no celular"],
+    ["Botão de abaixar (embaixo, à esquerda)", "Abaixar no celular"],
+    ["Botão de pausa, no alto", "Pausar o jogo (ele também pausa sozinho se você trocar de aba)"]
+  ],
+  "sections": [
+    {
+      "h": "Como jogar o Jogo do Dinossauro",
+      "p": [
+        "Toque em Começar a correr e o dino sai correndo sozinho — você nunca guia, só pula e abaixa. Toque no jogo, aperte Space ou o botão grande de pular para saltar. Um pulo passa por cima de um cacto ou de um grupinho de cactos, mas quanto mais alto o pulo, mais tempo você fica no ar, então pule tarde e baixo para um cacto sozinho e mais cedo para um grupo largo.",
+        "Os pterodáctilos voam em duas alturas. O baixo vem na altura da cabeça: segure a seta para baixo ou o botão de abaixar e o dino se achata até o pássaro passar. O alto voa acima da cabeça do dino, então é só continuar correndo por baixo. A sua pontuação é a distância que você correu, um ponto por metro, com uma comemoração a cada 100 pontos."
+      ]
+    },
+    { "h": "Controles", "controls": true },
+    {
+      "h": "Pontos e velocidade",
+      "p": [
+        "Cada metro corrido vale um ponto, então 250 pontos são 250 metros. Não tem moedas nem power-ups — a única recompensa é a distância, e o único inimigo é a velocidade. O dino começa num trote tranquilo e acelera junto com a pontuação: com 100 pontos ele corre uns 20% mais rápido que no início, e com 700 pontos já está a toda, quase duas vezes e meia a velocidade inicial.",
+        "O jogo acaba no instante em que você encosta num cacto ou num pássaro. Não tem segunda chance nem escudo — mas a sua melhor distância fica salva neste navegador, então toda corrida é uma chance de bater o recorde."
+      ],
+      "table": {
+        "head": ["Pontuação", "Velocidade"],
+        "rows": [
+          ["0 pontos", "1,0× — um trote tranquilo"],
+          ["100 pontos", "Cerca de 1,2×"],
+          ["300 pontos", "Cerca de 1,6×"],
+          ["500 pontos", "Cerca de 2,1×"],
+          ["700 pontos ou mais", "2,5× — a toda velocidade"]
+        ]
+      }
+    },
+    {
+      "h": "Medalhas do dino",
+      "table": {
+        "head": ["Medalha", "Pontos"],
+        "rows": [
+          ["🦕 Filhote", "Menos de 100"],
+          ["🌵 Desviador de Cactos", "100 a 299"],
+          ["🏃 Corredor Veloz", "300 a 599"],
+          ["💨 Foguete do Deserto", "600 a 999"],
+          ["🏆 Campeão Dino", "1.000 a 1.499"],
+          ["👑 Lenda T-Rex", "1.500 ou mais"]
+        ]
+      }
+    },
+    {
+      "h": "Do navegador para o deserto",
+      "p": [
+        "O dinossauro corredor nasceu como o jogo offline do Chrome: quando o navegador do Google perdia a conexão, um T-Rex pixelado aparecia na página de erro, e apertar Space fazia ele sair correndo por um deserto preto e branco. Ele foi adicionado em 2014, e em 2018 o Google disse que ele era jogado 270 milhões de vezes por mês — quase sempre por gente cuja internet tinha acabado de cair.",
+        "A ideia pegou porque a regra cabe numa frase: pule os cactos, abaixe dos pássaros. Sem tutorial, sem botões para aprender, sem vidas para contar — só tempo de reação. Esta versão mantém essa regra e acrescenta cor: um deserto ensolarado, cactos verdes, pterodáctilos roxos e um dino que abaixa, pula e tropeça com um pouco mais de personalidade que o original pixelado."
+      ]
+    },
+    {
+      "h": "Dicas para correr mais longe",
+      "ol": [
+        "Pule tarde, não cedo. Um pulo de muito longe faz você cair em cima do cacto — espere ele chegar perto e então toque.",
+        "Para os pássaros baixos, abaixe, não pule. O pterodáctilo baixo voa na altura da cabeça: pular em cima dele é o jeito mais comum de perder a corrida.",
+        "Passe por baixo dos pássaros altos. Se o pássaro está voando bem acima da cabeça do dino, continue correndo — pular por baixo dele só arrisca cair no próximo cacto.",
+        "Fique de olho no espaço depois de um grupo. Os obstáculos vêm em sequência, e o segundo cacto muitas vezes vem mais perto que o primeiro — pousou, pule de novo na hora.",
+        "No celular, use os dois polegares. O polegar esquerdo segura o botão de abaixar, o direito toca no de pular — assim um pássaro baixo logo depois de um cacto não te custa nada.",
+        "Mantenha a calma quando acelerar. O jogo fica mais rápido, mas os pulos continuam da mesma altura — o tempo que você aprendeu em 1,0× ainda funciona em 2,0×, só chega mais cedo."
+      ]
+    },
+    {
+      "h": "Mais jogos de arcade",
+      "p": [
+        "Para outro clássico de só mais uma partida, bata as asas entre os canos em [[flying-bird]] ou suba pelas plataformas em [[sky-jump]]. Se prefere testar a mira em vez do tempo de reação, estoure as bolhas em [[bubble-pop]]. Todos os jogos rápidos de só mais uma partida estão em [[cat:arcade|jogos de arcade]]."
+      ]
+    },
+    {
+      "h": "Perguntas frequentes",
+      "faq": [
+        ["Como eu pulo?", "Aperte Space, a seta para cima ou W no teclado, toque na área do jogo ou use o botão verde grande de pular no celular. O dino pula sempre que está no chão — não dá para dar pulo duplo no ar."],
+        ["Como eu abaixo de um pássaro?", "Segure a seta para baixo ou S no teclado, ou segure o botão de abaixar no celular. O dino fica achatado até você soltar. Abaixar só ajuda contra os pterodáctilos baixos — os altos já voam acima da cabeça do dino."],
+        ["Preciso pular os pássaros altos?", "Não. O pterodáctilo alto voa acima da cabeça do dino, então é só continuar correndo por baixo. Só os pássaros baixos pedem para abaixar, e só os cactos pedem pulo."],
+        ["Até que velocidade ele chega?", "O dino começa num trote tranquilo e acelera junto com a pontuação — uns 20% mais rápido com 100 pontos e até duas vezes e meia a velocidade inicial depois de 700 pontos. Os pulos continuam da mesma altura o tempo todo."],
+        ["O que acontece quando eu bato num cacto?", "A corrida acaba na hora e a sua distância aparece no cartão de resultado. O seu recorde fica salvo neste navegador, então dá para tentar bater na próxima corrida."],
+        ["Meu recorde fica salvo?", "Sim. O seu recorde fica salvo neste navegador, neste aparelho, e aparece no alto da tela e no cartão inicial."]
+      ]
+    }
+  ],
+  "nameNote": "Jogo do Dinossauro: nome usado por TecMundo, Tecnoblog e Canaltech para o jogo do T-Rex do Chrome; 'dinossauro do google/chrome' e 't-rex game' no aka."
+}

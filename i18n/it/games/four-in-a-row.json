@@ -1,0 +1,80 @@
+{
+  "title": "Quattro in fila",
+  "aka": ["forza 4", "forza quattro", "forza 4 online", "quattro in fila online", "4 in fila", "4 in linea", "forza 4 contro il computer", "forza 4 in due", "connect four"],
+  "seoTitle": "Quattro in fila – Gioca gratis contro il computer o in due",
+  "description": "Gioca gratis a Quattro in fila: lascia cadere gettoni rossi e gialli in sette colonne e allineane quattro. Contro il computer o con un amico.",
+  "tagline": "Lascia cadere un gettone. Allineane quattro. Batti il computer.",
+  "time": "2 min",
+  "lede": "Il classico gioco da tavolo, direttamente nel browser. Tu fai cadere i gettoni rossi, il computer quelli gialli, e chi allinea per primo quattro gettoni – in orizzontale, in verticale o in diagonale – vince la partita. Si comincia con la griglia vuota e un'idea semplicissima, e si finisce a contare le minacce in tre direzioni contemporaneamente. Il tuo punteggio contro il computer viene salvato, quindi c'è sempre una rivincita da vincere.",
+  "controls": [
+    ["Tocca la freccia di una colonna o una casella", "Fai cadere il tuo gettone in quella colonna"],
+    ["Tasti da 1 a 7", "Fai cadere un gettone in quella colonna"],
+    ["Pulsante Opzioni in basso", "Passa da Contro il computer a 2 giocatori, o cambia la difficoltà"],
+    ["Pulsante Gioca ancora", "Inizia una nuova partita"]
+  ],
+  "sections": [
+    {
+      "h": "Come si gioca a Quattro in fila",
+      "p": [
+        "Tocca la freccia di una colonna – o una qualsiasi casella della colonna – e il tuo gettone rosso scende nel posto libero più in basso di quella colonna. Il computer risponde con un gettone giallo, e si va avanti a turno finché qualcuno non allinea quattro gettoni: in orizzontale, in verticale o in diagonale. Chi ci riesce per primo vince. Se tutte le 42 caselle si riempiono senza nessuna fila da quattro, la partita è patta.",
+        "Puoi anche sfidare un amico: tocca Gioca online e mandagli il link, oppure apri le opzioni e passa a 2 giocatori per giocare sullo stesso schermo. Il rosso inizia la prima partita, poi la prima mossa si alterna. Il computer ha tre livelli di difficoltà: Facile gioca alla leggera e si dimentica di bloccare, Medio blocca quasi tutte le minacce e Difficile legge diverse mosse in anticipo, quindi aspettati delle trappole."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Comandi"
+    },
+    {
+      "h": "I quattro modi per vincere",
+      "p": [
+        "Su una griglia di Quattro in fila ci sono 69 diverse file da quattro: 24 orizzontali, 21 verticali e 24 diagonali. Quasi sempre le vittorie si costruiscono, non si trovano per caso: metti tre gettoni con un'estremità libera e costringi l'avversario a scegliere quale minaccia bloccare. La fila verticale è la più semplice: quattro gettoni nella stessa colonna prima che l'avversario se ne accorga. Quella orizzontale richiede una riga libera e una casella già piena sotto ogni gettone. Le diagonali sono quelle che colgono di sorpresa, perché il gettone vincente spesso cade due colonne più in là rispetto a dove era cominciata la fila."
+      ],
+      "table": {
+        "head": ["Fila", "Come si forma"],
+        "rows": [
+          ["↔ Orizzontale", "Quattro gettoni affiancati sulla stessa riga"],
+          ["↕ Verticale", "Quattro gettoni impilati nella stessa colonna"],
+          ["↗ Diagonale in salita", "Quattro gettoni che salgono da sinistra a destra"],
+          ["↘ Diagonale in discesa", "Quattro gettoni che scendono da sinistra a destra"]
+        ]
+      }
+    },
+    {
+      "h": "Un gioco risolto, con un vantaggio per chi inizia",
+      "p": [
+        "Connect Four fu messo in vendita da Milton Bradley nel 1974, ma il gioco in sé è più antico: discende da un gioco da tavolo chiamato The Captain's Mistress, che si giocava con un telaio ad anelli e palline colorate. La classica griglia di plastica con le pedine rosse e gialle da allora è cambiata pochissimo.",
+        "Nel 1988 l'informatico olandese Victor Allis ha risolto il gioco: giocando alla perfezione, chi inizia vince sempre. La prima mossa vincente è la colonna centrale. Questo non rende il gioco noioso, anzi rende fondamentale l'apertura. Gioca al centro, costruisci minacce in due direzioni contemporaneamente e non regalare mai all'avversario tre in fila con entrambe le estremità libere."
+      ]
+    },
+    {
+      "h": "Consigli per vincere più partite",
+      "ol": [
+        "Apri nella colonna centrale. Fa parte di più file vincenti di qualsiasi altra colonna, e da lì chi inizia vince giocando alla perfezione.",
+        "Costruisci due minacce insieme. Se hai due modi diversi per fare quattro, l'avversario può bloccarne solo uno.",
+        "Tieni d'occhio le diagonali. Quasi tutti vedono le minacce orizzontali e verticali; la diagonale vincente di solito è quella che nessuno guardava.",
+        "Non mettere mai un gettone proprio sotto i tre in fila dell'avversario, a meno che non ti faccia vincere: gli staresti servendo il quarto.",
+        "Conta le estremità libere. Tre in fila con entrambe le estremità libere è quasi impossibile da fermare; tre in fila con un'estremità bloccata minaccia comunque di vincere dall'estremità libera, quindi blocca quella casella appena un gettone può arrivarci.",
+        "A livello Difficile non scambiare mosse al centro. Il computer vede le trappole con diverse mosse di anticipo, quindi punta a due minacce invece che a una."
+      ]
+    },
+    {
+      "h": "Altri giochi da tavolo",
+      "p": [
+        "Per un altro classico da giocare contro il computer o con un amico, prova [[tic-tac-toe]] – oppure la griglia più grande di [[tic-tac-toe-4x4-4-in-a-row]], dove si vince anche lì con quattro in fila. Trovi tutti i giochi da tavolo in [[cat:board|giochi da tavolo]]."
+      ]
+    },
+    {
+      "faq": [
+        ["Come faccio cadere un gettone?", "Tocca la freccia di una colonna in cima alla griglia, oppure una qualsiasi casella della colonna che vuoi. Il gettone scende nel posto libero più in basso di quella colonna. I tasti da 1 a 7 fanno cadere un gettone nelle colonne da 1 a 7."],
+        ["Chi inizia?", "Nella prima partita inizia il rosso. Nella modalità Contro il computer sei tu; nella modalità 2 giocatori il primo giocatore è il rosso. Poi chi inizia si alterna a ogni nuova partita."],
+        ["Posso giocare contro un amico?", "Sì, in due modi. Per giocare online, tocca Gioca online sotto la griglia e manda il link al tuo amico: la partita inizia appena lo apre. Per giocare sullo stesso schermo, apri le opzioni e passa a 2 giocatori, poi giocate a turno: prima il rosso, poi il giallo."],
+        ["Quanto è forte il computer?", "Ci sono tre livelli di difficoltà. Facile si dimentica di bloccare e gioca alla leggera, Medio blocca quasi tutte le minacce, Difficile legge diverse mosse in anticipo e prepara trappole. Inizia da Medio."],
+        ["Cosa succede se la griglia si riempie?", "Se tutte le 42 caselle sono piene e nessuno ha fatto quattro in fila, la partita è patta e il punteggio conta anche i pareggi."],
+        ["Il mio punteggio viene salvato?", "Sì. Vittorie, pareggi e sconfitte contro il computer vengono salvati in questo browser su questo dispositivo, separati per ogni livello di difficoltà, e compaiono in cima allo schermo."],
+        ["È il Forza 4 ufficiale?", "No. Quattro in fila è un gioco nostro, creato per questo sito e ispirato a un genere classico. Non è affiliato né approvato da Hasbro. Connect Four (Forza 4) è un marchio del rispettivo proprietario."]
+      ],
+      "h": "Domande"
+    }
+  ],
+  "nameNote": "«Quattro in fila» (nome generico usato da FRVR Italia, frvr.com/it/play/fourinarow); Forza 4 è il marchio italiano di Connect Four e resta solo negli aka e nella risposta sul marchio."
+}

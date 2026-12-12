@@ -1,0 +1,137 @@
+{
+  "title": "Quatro em Linha",
+  "aka": [
+    "lig 4",
+    "lig 4 online",
+    "4 em linha",
+    "jogo quatro em linha",
+    "connect 4",
+    "connect four",
+    "lig 4 contra o computador",
+    "jogo de alinhar 4 peças"
+  ],
+  "seoTitle": "Quatro em Linha – Jogar Online Grátis contra o PC ou Amigo",
+  "description": "Jogue Quatro em Linha grátis: solte fichas vermelhas e amarelas em sete colunas e alinhe quatro. Contra o PC ou um amigo, online ou na mesma tela.",
+  "tagline": "Solte uma ficha. Alinhe quatro. Vença o computador.",
+  "time": "2 min",
+  "lede": "O clássico dos jogos de tabuleiro, direto no seu navegador. Você solta fichas vermelhas, o computador solta amarelas, e quem alinhar quatro primeiro — na horizontal, na vertical ou na diagonal — leva a partida. Começa com um tabuleiro vazio e uma ideia bem simples, e termina com você contando ameaças em três direções ao mesmo tempo. Seu placar contra o computador fica salvo, então sempre tem uma revanche para ganhar.",
+  "controls": [
+    [
+      "Toque na seta de uma coluna ou numa casa",
+      "Soltar sua ficha naquela coluna"
+    ],
+    [
+      "Teclas 1 a 7",
+      "Soltar uma ficha na coluna correspondente"
+    ],
+    [
+      "Botão de opções, embaixo",
+      "Alternar entre Contra o computador e 2 jogadores, ou mudar a dificuldade"
+    ],
+    [
+      "Botão Jogar de novo",
+      "Começar uma partida nova"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Como jogar Quatro em Linha",
+      "p": [
+        "Toque na seta de uma coluna — ou em qualquer casa dela — e sua ficha vermelha cai até o espaço vazio mais baixo daquela coluna. O computador responde com uma ficha amarela, e vocês vão se revezando até alguém alinhar quatro fichas seguidas: na horizontal, na vertical ou na diagonal. Quem conseguir primeiro vence. Se os 42 espaços forem preenchidos sem nenhuma linha de quatro, dá empate.",
+        "Você também pode jogar com um amigo: toque em Jogar online e mande o link para ele, ou abra as opções e mude para 2 jogadores para dividir a mesma tela. O vermelho começa a primeira partida, e depois quem faz a primeira jogada se alterna. O computador tem três dificuldades — o Fácil joga solto e esquece de bloquear, o Médio bloqueia a maioria das ameaças e o Difícil enxerga várias jogadas à frente, então pode esperar armadilhas."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Controles"
+    },
+    {
+      "h": "As quatro formas de vencer",
+      "p": [
+        "Existem 69 linhas de quatro diferentes num tabuleiro de Quatro em Linha: 24 horizontais, 21 verticais e 24 diagonais. A maioria das vitórias é construída, não encontrada — você coloca três fichas com uma ponta aberta e obriga o adversário a escolher qual ameaça bloquear. A linha vertical é a mais simples: soltar quatro fichas na mesma coluna antes que o adversário perceba. A horizontal precisa de uma fileira aberta e de um espaço preenchido embaixo de cada ficha. As diagonais são as que pegam todo mundo de surpresa, porque a ficha da vitória muitas vezes cai duas colunas longe de onde a linha começou."
+      ],
+      "table": {
+        "head": [
+          "Linha",
+          "Como acontece"
+        ],
+        "rows": [
+          [
+            "↔ Horizontal",
+            "Quatro fichas lado a lado na mesma fileira"
+          ],
+          [
+            "↕ Vertical",
+            "Quatro fichas empilhadas na mesma coluna"
+          ],
+          [
+            "↗ Diagonal subindo",
+            "Quatro fichas subindo da esquerda para a direita"
+          ],
+          [
+            "↘ Diagonal descendo",
+            "Quatro fichas descendo da esquerda para a direita"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Um jogo resolvido, com vantagem para quem começa",
+      "p": [
+        "O Connect Four foi lançado pela Milton Bradley em 1974, mas o jogo em si é mais antigo: ele descende de um jogo de mesa chamado The Captain's Mistress, jogado com uma armação de argolas e bolinhas coloridas. A grade de plástico conhecida, com fichas vermelhas e amarelas, quase não mudou desde então.",
+        "Em 1988, o cientista da computação holandês Victor Allis resolveu o Connect Four: com jogo perfeito, o primeiro jogador sempre vence. A primeira jogada vencedora é na coluna do meio. Isso não deixa o jogo sem graça — só faz a abertura importar. Jogue no meio, crie ameaças em duas direções ao mesmo tempo e nunca dê ao adversário uma sequência de três com as duas pontas abertas."
+      ]
+    },
+    {
+      "h": "Dicas para ganhar mais partidas",
+      "ol": [
+        "Comece pela coluna do meio. Ela faz parte de mais linhas vencedoras do que qualquer outra, e é dali que o primeiro jogador vence com jogo perfeito.",
+        "Crie duas ameaças de uma vez. Se você tem dois jeitos diferentes de fazer quatro, o adversário só consegue bloquear um.",
+        "Fique de olho nas diagonais. A maioria dos jogadores vê as ameaças horizontais e verticais; a diagonal que ganha costuma ser aquela que ninguém estava olhando.",
+        "Nunca solte uma ficha logo embaixo da sequência de três do adversário, a não ser que isso te dê a vitória — você estaria entregando a quarta para ele.",
+        "Conte as pontas abertas. Uma sequência de três com as duas pontas abertas é quase impossível de parar; uma com uma ponta bloqueada ainda ameaça vencer pela ponta aberta, então bloqueie essa casa assim que uma ficha puder cair nela.",
+        "No Difícil, não fique trocando jogadas no meio. O computador enxerga armadilhas várias jogadas à frente, então jogue para criar duas ameaças em vez de uma."
+      ]
+    },
+    {
+      "h": "Mais jogos de tabuleiro",
+      "p": [
+        "Para outro clássico que dá para jogar contra o computador ou um amigo, experimente o [[tic-tac-toe]] — ou o tabuleiro maior do [[tic-tac-toe-4x4-4-in-a-row]], em que quatro em linha também vence. Todos os jogos de tabuleiro estão em [[cat:board|jogos de tabuleiro]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Como eu solto uma ficha?",
+          "Toque na seta de uma coluna no topo do tabuleiro, ou em qualquer casa da coluna que você quer. A ficha cai até o espaço vazio mais baixo daquela coluna. As teclas 1 a 7 soltam uma ficha nas colunas 1 a 7."
+        ],
+        [
+          "Quem começa?",
+          "O vermelho começa na primeira partida. No modo Contra o computador, o vermelho é você; no modo 2 jogadores, o primeiro jogador é o vermelho. Depois disso, quem começa se alterna a cada partida nova."
+        ],
+        [
+          "Dá para jogar contra um amigo?",
+          "Sim, de dois jeitos. Para jogar online, toque em Jogar online embaixo do tabuleiro e mande o link para o seu amigo: a partida começa assim que ele abrir. Para dividir a mesma tela, abra as opções e mude para 2 jogadores, e joguem em turnos: vermelho, depois amarelo."
+        ],
+        [
+          "O computador é difícil?",
+          "São três dificuldades. O Fácil esquece de bloquear e joga solto, o Médio bloqueia a maioria das ameaças e o Difícil enxerga várias jogadas à frente e arma ciladas. Comece no Médio."
+        ],
+        [
+          "O que acontece se o tabuleiro encher?",
+          "Se os 42 espaços estiverem ocupados e ninguém tiver quatro em linha, a partida termina empatada e o placar soma um empate."
+        ],
+        [
+          "Meu placar fica salvo?",
+          "Sim. Suas vitórias, empates e derrotas contra o computador ficam salvos neste navegador, neste aparelho, separados por dificuldade, e aparecem no topo da tela."
+        ],
+        [
+          "Este é o Connect Four (Lig 4) oficial?",
+          "Não. Quatro em Linha é um jogo nosso, feito para este site e inspirado num gênero clássico. Ele não tem ligação com a Hasbro nem é endossado por ela. Connect Four e Lig 4 são marcas registradas dos seus donos."
+        ]
+      ],
+      "h": "Perguntas"
+    }
+  ],
+  "nameNote": "Quatro em Linha: nome usado em pt-BR por FRVR (frvr.com/pt-BR), visu.network/br e valorfinal.com.br; Lig 4 é marca, fica no aka."
+}

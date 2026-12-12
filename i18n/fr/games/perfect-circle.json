@@ -1,0 +1,88 @@
+{
+  "title": "Cercle parfait",
+  "aka": ["dessiner un cercle parfait", "jeu du cercle parfait", "test du cercle parfait", "cercle parfait à main levée", "faire un rond parfait", "dessine un cercle parfait", "défi cercle parfait", "perfect circle"],
+  "seoTitle": "Cercle parfait – Saurez-vous dessiner un cercle parfait ?",
+  "description": "Dessinez un cercle autour de la planète d'un seul trait et voyez s'il est rond, au dixième de pour cent près. Badges de Patate au O de Giotto.",
+  "tagline": "Tracez une orbite. Jusqu'où irez-vous dans le rond ?",
+  "time": "1 min",
+  "lede": "Saurez-vous dessiner un cercle parfait à main levée ? C'est l'un des plus vieux tests de main sûre, et ici vous le dessinez comme une orbite : une seule boucle bien fluide autour d'une petite planète bleue, d'un seul trait. Le jeu mesure sa rondeur au dixième de pour cent près, affiche le cercle parfait que vous visiez et lance une petite lune sur votre orbite.",
+  "controls": [
+    ["Appuyez et glissez autour de la planète", "Dessiner votre cercle avec la souris ou un doigt"],
+    ["Faites le tour complet", "Le jeu note le cercle quand vous revenez au point de départ"],
+    ["Levez le doigt ou relâchez le bouton de la souris", "Terminer avant la fin (quelques points en moins)"],
+    ["Redessiner", "Recommencer un essai à tout moment"]
+  ],
+  "sections": [
+    {
+      "h": "Comment jouer à Cercle parfait",
+      "p": [
+        "Appuyez n'importe où dans le ciel et tracez une boucle autour de la planète sans lever le doigt ni relâcher le bouton de la souris. Votre trait brille en vert là où il suit un cercle régulier, puis passe au jaune, à l'orange et enfin au rouge là où il s'en écarte. Le grand nombre en haut indique la rondeur de votre cercle jusqu'ici.",
+        "Dès que vous avez fait le tour complet, le jeu note votre cercle, dessine le cercle parfait en pointillés et lance une lune sur votre orbite. Il n'y a que trois règles : tourner autour de la planète, sans la traverser ; faire un cercle plus de deux fois plus large que la planète ; et faire au moins presque tout le tour. Si vous vous arrêtez un peu avant, chaque degré manquant coûte 0,15 point."
+      ]
+    },
+    { "h": "Commandes", "controls": true },
+    {
+      "h": "Comment le score est calculé",
+      "p": [
+        "Le jeu mesure la distance entre le centre de la planète et des points répartis régulièrement le long de votre trait. La moyenne de ces distances donne le rayon de votre cercle, et le score dépend de l'écart entre le trait et ce rayon. Grâce à cet espacement régulier, les passages lents et appliqués ne comptent pas plus que les passages rapides.",
+        "Un cercle qui suit exactement son rayon obtient 100 %. Chaque pour cent d'écart moyen retire 4,5 points : un cercle dont le rayon varie de 2 % en moyenne obtient donc environ 91 %. S'arrêter avant la fin coûte 0,15 point par degré manquant."
+      ]
+    },
+    {
+      "h": "Badges d'orbite",
+      "table": {
+        "head": ["Badge", "Score"],
+        "rows": [
+          ["🥔 Patate", "Moins de 50 %"],
+          ["🥚 Œuf", "50 % à 69,9 %"],
+          ["🍪 Biscuit", "70 % à 79,9 %"],
+          ["🍊 Orange", "80 % à 87,9 %"],
+          ["🌕 Pleine lune", "88 % à 93,9 %"],
+          ["🔮 Boule de cristal", "94 % à 96,9 %"],
+          ["⭕ Le O de Giotto", "97 % ou plus"]
+        ]
+      }
+    },
+    {
+      "h": "L'histoire du O de Giotto",
+      "p": [
+        "Le badge suprême doit son nom à une anecdote racontée par Giorgio Vasari dans ses Vies des meilleurs peintres, sculpteurs et architectes, publiées en 1550. Le pape Benoît XI, dit l'histoire, envoya un courtisan recueillir des dessins auprès de plusieurs peintres afin de choisir celui qui décorerait Saint-Pierre de Rome. Quand le courtisan arriva chez Giotto, à Florence, le peintre prit une feuille de papier et une plume trempée dans de l'encre rouge, serra son bras contre son flanc pour en faire un compas, et traça un seul cercle.",
+        "Le courtisan crut qu'on se moquait de lui, mais le pape et ses conseillers comprirent : un cercle aussi rond, tracé à main levée d'un seul geste, montrait plus de talent que n'importe quel tableau. L'anecdote a donné à la Toscane une expression, « plus rond que le O de Giotto », qui était une plaisanterie, explique Vasari, car le mot tondo voulait dire à la fois parfaitement rond et lent d'esprit."
+      ]
+    },
+    {
+      "h": "Astuces pour un cercle plus rond",
+      "ol": [
+        "Bougez depuis le coude ou l'épaule, pas depuis le poignet, comme Giotto qui bloquait son bras contre son flanc.",
+        "Dessinez à une vitesse moyenne et régulière. Aller très lentement fait trembler le trait, et se précipiter l'écrase en ovale.",
+        "Regardez la planète au centre plutôt que le bout de votre doigt, et pensez à garder la même distance tout du long.",
+        "Faites-le plus grand. Sur un petit cercle, le moindre tremblement devient un gros pourcentage.",
+        "Sur téléphone, appuyez le côté de la main sur le bord de l'écran ou sur la table pour la stabiliser.",
+        "Respirez et dessinez d'un seul mouvement fluide. Une hésitation au départ se voit sous forme de bosse."
+      ]
+    },
+    {
+      "h": "Pourquoi les cercles sont si difficiles à dessiner",
+      "p": [
+        "Votre bras fonctionne comme une série de charnières. Pour faire décrire un cercle au bout de votre doigt, l'épaule, le coude et le poignet doivent tous accélérer et ralentir exactement au bon moment, et le moindre décalage transforme le cercle en œuf ou en ovale. La plupart des gens dessinent aussi un peu plus vite dans certaines directions que dans d'autres, ce qui étire un côté du cercle.",
+        "Les cercles sont spéciaux en maths aussi : de toutes les formes que l'on peut dessiner avec une ligne d'une longueur donnée, le cercle est celle qui enferme la plus grande surface. Les bulles de savon montrent la même idée en trois dimensions : une bulle ronde contient le plus d'air possible avec le moins de film de savon, et c'est pour cela que les bulles flottent sous forme de sphères."
+      ]
+    },
+    {
+      "h": "Plus de tests d'adresse",
+      "p": [
+        "Avoir la main sûre est une chose ; être rapide en est une autre. Découvrez à quelle vitesse vous réagissez avec le [[reaction-time-test]], ou combien de mots par minute vous tapez dans le [[typing-speed-test]]. Pour quelque chose de plus calme, combinez des éléments pour en créer de nouveaux dans [[endless-craft]]. Tous les tests vous attendent dans [[cat:skill|jeux d'adresse]]."
+      ]
+    },
+    {
+      "h": "Questions",
+      "faq": [
+        ["Où dois-je commencer ?", "Où vous voulez, à n'importe quelle distance de la planète. Dans le sens des aiguilles d'une montre ou dans l'autre sens, les deux fonctionnent."],
+        ["Pourquoi mon cercle n'a-t-il pas reçu de score ?", "Il doit faire le tour de la planète sans la toucher, être plus de deux fois plus large qu'elle et faire au moins presque tout le tour. Le message en haut vous indique quelle règle n'a pas été respectée."],
+        ["Est-ce plus facile à la souris ou au doigt ?", "Les deux fonctionnent. La souris est en général plus stable, le doigt plus naturel. Votre meilleur score est conservé dans les deux cas."],
+        ["Mon meilleur score est-il enregistré ?", "Oui. Votre meilleur score et votre nombre d'essais sont enregistrés dans ce navigateur, sur cet appareil."]
+      ]
+    }
+  ],
+  "nameNote": "« Cercle parfait » : c'est ainsi que les joueurs francophones cherchent ce défi (« dessiner un cercle parfait », « jeu du cercle parfait ») ; l'anecdote du « O de Giotto » est connue en français sous ce nom."
+}

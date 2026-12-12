@@ -302,7 +302,7 @@
       el.classList.toggle('is-win', !!(winLine && winLine.indexOf(i) >= 0));
       el.classList.remove('is-preview'); // a dropped disc must never keep the ghost preview
       el.setAttribute('aria-label', 'Row ' + (((i / COLS) | 0) + 1) + ', column ' + (i % COLS + 1) + ': ' +
-        (v === RED ? 'red' : v === YEL ? 'yellow' : 'empty'));
+        (v === RED ? 'Red disc' : v === YEL ? 'Yellow disc' : 'Empty'));
     }
     if (hoverCol >= 0 && !myTurnLocked()) {
       var pr = lowestEmpty(board, hoverCol);
@@ -318,7 +318,7 @@
       else if (mode === 'online') { var meWon = board[winLine[0]] === me; t = meWon ? 'You win! Four in a row!' : 'Your friend wins'; status.className = 'cf-status' + (meWon ? ' is-good' : ' is-bad'); }
       else { t = (board[winLine[0]] === RED ? 'Red' : 'Yellow') + ' wins! Four in a row!'; status.className = 'cf-status is-good'; }
     } else if (busy) t = 'Computer is thinking…';
-    else if (mode === 'online') t = !netOn ? 'Waiting for your friend…' : turn !== me ? 'Your friend’s turn…' : (moves === 0 ? 'You go first — ' : 'Your turn — ') + 'tap a column to drop a ' + (me === RED ? 'red' : 'yellow') + ' disc';
+    else if (mode === 'online') t = !netOn ? 'Waiting for your friend…' : turn !== me ? 'Your friend’s turn…' : (me === RED ? (moves === 0 ? 'You go first — tap a column to drop a red disc' : 'Your turn — tap a column to drop a red disc') : (moves === 0 ? 'You go first — tap a column to drop a yellow disc' : 'Your turn — tap a column to drop a yellow disc'));
     else if (mode === 'cpu') t = moves === 0 && turn === RED ? 'You go first — tap a column to drop a red disc' : 'Your turn — tap a column';
     else t = (turn === RED ? 'Red' : 'Yellow') + '’s turn — tap a column';
     if (!over) status.className = 'cf-status';

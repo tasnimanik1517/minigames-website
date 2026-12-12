@@ -1,0 +1,194 @@
+{
+  "title": "Blocos Caindo",
+  "aka": [
+    "jogo de blocos",
+    "jogo de blocos caindo",
+    "tetris online",
+    "jogar tetris grátis",
+    "jogo do tetris",
+    "jogo de encaixar blocos",
+    "tetris clássico",
+    "brick game"
+  ],
+  "seoTitle": "Blocos Caindo – Jogo de Blocos Online Grátis",
+  "description": "Jogue Blocos Caindo grátis: mova e gire as peças, complete linhas para limpá-las e faça um Quad de quatro linhas. Acelera a cada 10 linhas.",
+  "tagline": "Encaixe os blocos que caem e limpe linhas inteiras — quatro de uma vez é um Quad.",
+  "time": "5 min",
+  "lede": "O clássico dos blocos caindo, direto no seu navegador. Sete formas — I, O, T, S, Z, J e L — descem uma de cada vez do topo de um poço com 10 casas de largura. Deslize cada peça para a esquerda ou para a direita, gire até encaixar e complete uma fileira inteira para limpá-la. Deixe buracos e a pilha sobe; limpe quatro linhas com uma única peça I e você faz um Quad. O nível 1 começa devagar de propósito, e a cada 10 linhas os blocos caem mais rápido.",
+  "controls": [
+    [
+      "Setas para a esquerda / direita",
+      "Mover o bloco que está caindo"
+    ],
+    [
+      "Seta para cima ou X",
+      "Girar o bloco"
+    ],
+    [
+      "Seta para baixo",
+      "Queda suave (cai mais rápido, +1 ponto por casa)"
+    ],
+    [
+      "Space",
+      "Queda rápida — o bloco despenca de uma vez (+2 pontos por casa)"
+    ],
+    [
+      "Os botões embaixo do tabuleiro",
+      "Mover, girar e soltar no celular"
+    ],
+    [
+      "Botão de pausa no topo",
+      "Pausar o jogo (ele também pausa sozinho se você trocar de aba)"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Como jogar Blocos Caindo",
+      "p": [
+        "Toque em Começar a empilhar e o primeiro bloco começa a cair. Use as setas do teclado — ou os botões grandes embaixo do tabuleiro, no celular — para deslizar a peça para os lados, girá-la e soltá-la. Todo bloco fica onde cai, então pense uma peça à frente: a caixa Próxima, à direita, sempre mostra o que vem depois.",
+        "Quando uma fileira fica completamente cheia, ela some e vale pontos, e tudo o que está acima desce. Uma linha vale 100 pontos, duas valem 300, três valem 500 — e as quatro de uma vez, com uma única peça I reta, valem 800. Essa limpeza de quatro linhas é o Quad, que vale oito vezes uma linha simples, então compensa deixar uma coluna livre em um dos lados esperando a peça I.",
+        "O jogo acaba quando a pilha chega ao topo e um bloco novo não tem onde cair. Seu recorde fica salvo neste navegador, e o contorno fantasma embaixo de cada bloco mostra exatamente onde ele vai parar."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Controles"
+    },
+    {
+      "h": "Pontos e níveis",
+      "p": [
+        "Os pontos vêm das linhas que você limpa, e o valor de cada linha cresce com o nível: a tabela abaixo mostra o valor base, multiplicado pelo nível em que você está. Soltar o bloco rápido também rende — um ponto por casa na queda suave com a seta para baixo, dois por casa na queda rápida com Space.",
+        "No nível 1, um bloco desce mais ou menos uma casa por segundo. A cada 10 linhas que você limpa, o nível sobe e os blocos caem mais rápido — no nível 5 eles descem cerca de duas vezes mais rápido, e no nível 10 umas três vezes. Não existe nível final: a única pergunta é até onde você aguenta."
+      ],
+      "table": {
+        "head": [
+          "O que aconteceu",
+          "Pontos"
+        ],
+        "rows": [
+          [
+            "Uma linha limpa",
+            "100 × nível"
+          ],
+          [
+            "Duas linhas de uma vez",
+            "300 × nível"
+          ],
+          [
+            "Três linhas de uma vez",
+            "500 × nível"
+          ],
+          [
+            "Quatro linhas — um Quad",
+            "800 × nível"
+          ],
+          [
+            "Queda suave, por casa",
+            "1"
+          ],
+          [
+            "Queda rápida, por casa",
+            "2"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Medalhas dos blocos",
+      "table": {
+        "head": [
+          "Medalha",
+          "Pontos"
+        ],
+        "rows": [
+          [
+            "🧱 Empilhador de Blocos",
+            "Menos de 500"
+          ],
+          [
+            "🎯 Limpador de Linhas",
+            "500 a 1.499"
+          ],
+          [
+            "💥 Rei do Combo",
+            "1.500 a 2.999"
+          ],
+          [
+            "🌈 Mestre das Linhas",
+            "3.000 a 4.999"
+          ],
+          [
+            "🏆 Campeão dos Blocos",
+            "5.000 a 7.999"
+          ],
+          [
+            "👑 Grão-Mestre",
+            "8.000 ou mais"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Do fliperama para o navegador",
+      "p": [
+        "O Tetris foi criado em 1985 por Alexey Pajitnov, pesquisador da Academia de Ciências da União Soviética, em Moscou. O nome junta \"tetra\" — quatro, em grego, porque toda peça é formada por quatro quadradinhos — com tênis, o esporte favorito de Pajitnov. A primeira versão rodava num computador Electronika 60, e as peças eram feitas de caracteres de texto.",
+        "O jogo rodou o mundo no Game Boy da Nintendo em 1989, vendido junto com o próprio console, e virou um dos jogos mais vendidos de todos os tempos — mais de 35 milhões de cópias só dessa versão. Os blocos caindo e a caça ao Tetris de quatro linhas foram copiados em centenas de jogos desde então, mas a regra original nunca mudou: complete uma linha, limpe uma linha e não deixe a pilha chegar ao topo."
+      ]
+    },
+    {
+      "h": "Dicas para ir mais longe",
+      "ol": [
+        "Mantenha um poço. Deixe uma coluna vazia em um dos lados da pilha para que uma peça I reta sempre possa entrar e fazer um Quad — quatro linhas de uma vez valem oito linhas simples.",
+        "Fique de olho na caixa Próxima. A peça seguinte aparece à direita; planeje onde as duas vão antes de encaixar a primeira.",
+        "Jogue reto. Um topo plano, sem buracos fundos, é muito mais fácil de preencher do que um horizonte todo recortado — buracos enterrados embaixo de outros blocos só saem quando a linha de cima é limpa.",
+        "Use a peça fantasma. O contorno clarinho embaixo do bloco que está caindo mostra exatamente onde ele vai parar, então dá para conferir uma jogada difícil antes de confirmar.",
+        "Solte rápido e decida mais rápido ainda. A queda suave vale um ponto por casa e a rápida vale dois, mas o ganho de verdade é tempo: uma jogada rápida e segura deixa mais tempo para pensar na próxima peça.",
+        "No celular, segure o botão para continuar andando. Segure ◀ ou ▶ para atravessar o tabuleiro e toque em ⟳ uma vez para cada quarto de volta."
+      ]
+    },
+    {
+      "h": "Mais jogos de quebra-cabeça",
+      "p": [
+        "Para um quebra-cabeça mais tranquilo, deslize e junte as joias em [[2048]] ou encaixe as peças no tabuleiro em [[block-puzzle]]. Se preferir testar a memória em vez da arte de empilhar, vire as cartas no [[memory-match]]. Todos os desafios para a cabeça estão em [[cat:puzzle|jogos de quebra-cabeça]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Como eu giro um bloco?",
+          "Aperte a seta para cima ou X no teclado, ou toque no botão ⟳ embaixo do tabuleiro no celular. O bloco gira no sentido horário e, se estiver encostado numa parede ou em outro bloco, ele dá um passinho para o lado para caber."
+        ],
+        [
+          "O que é um Quad?",
+          "É limpar quatro linhas com uma única peça — só a peça I reta consegue, porque é a única com quatro casas de altura ou de largura. Vale 800 pontos vezes o seu nível, a maior pontuação de uma jogada só."
+        ],
+        [
+          "Com que velocidade os blocos caem?",
+          "No nível 1, mais ou menos uma casa por segundo. A cada 10 linhas que você limpa, o nível sobe e a velocidade aumenta; no nível 5 os blocos já caem cerca de duas vezes mais rápido do que no começo."
+        ],
+        [
+          "O que é a peça fantasma?",
+          "É o contorno clarinho embaixo do bloco que está caindo, que mostra exatamente onde ele vai parar se você soltar agora. Ele acompanha o bloco enquanto você move e gira, então não tem surpresa."
+        ],
+        [
+          "Dá para guardar uma peça para depois?",
+          "Não nesta versão — não existe caixa de reserva. A caixa Próxima mostra a peça que vem aí, então a habilidade está em planejar duas peças à frente em vez de guardar uma."
+        ],
+        [
+          "O que acontece quando a pilha chega ao topo?",
+          "O jogo acaba no momento em que um bloco novo não tem onde cair. Sua pontuação, linhas e nível aparecem no cartão de resultado, e seu recorde fica salvo neste navegador."
+        ],
+        [
+          "Meu recorde fica salvo?",
+          "Sim. Seu recorde fica salvo neste navegador, neste aparelho, e aparece no topo da tela e no cartão inicial."
+        ],
+        [
+          "Este é o Tetris oficial?",
+          "Não. Blocos Caindo é um jogo nosso, feito para este site e inspirado num gênero clássico. Ele não tem ligação com a The Tetris Company nem é endossado por ela. Tetris é uma marca registrada do seu dono."
+        ]
+      ],
+      "h": "Perguntas"
+    }
+  ],
+  "nameNote": "Blocos Caindo: nome usado em portais brasileiros (visu.network/br \"Blocos Caindo\"); Tetris é marca, fica só no aka."
+}

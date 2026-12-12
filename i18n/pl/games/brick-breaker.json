@@ -1,0 +1,85 @@
+{
+  "title": "Rozbijanie cegiełek",
+  "aka": ["arkanoid", "arkanoid online", "breakout", "gra w cegiełki", "zbijanie cegiełek", "rozbijanie klocków", "odbijanie piłeczki paletką", "brick breaker", "gry typu arkanoid"],
+  "seoTitle": "Rozbijanie cegiełek – gra w cegiełki online za darmo",
+  "description": "Rozbijanie cegiełek za darmo: steruj paletką, odbijaj piłeczkę i rozbij każdą cegiełkę. Trzy życia i szybsza piłeczka na każdym poziomie.",
+  "tagline": "Steruj paletką. Rozbij każdą cegiełkę. Nie upuść piłeczki.",
+  "time": "1 min",
+  "lede": "Oryginał z salonu gier, teraz w twojej przeglądarce. Mur kolorowych cegiełek, jedna odbijająca się piłeczka i paletka na dole. Steruj paletką, żeby utrzymać piłeczkę w grze, rozbij każdą cegiełkę, żeby ukończyć poziom, i patrz, jak piłeczka leci coraz szybciej z każdym zburzonym murem. Najwyższy rząd jest wart najwięcej punktów, bo najtrudniej do niego dotrzeć – a krawędzie paletki to twoja kierownica, która posyła piłeczkę pod ostrym kątem w najdalsze rogi.",
+  "controls": [
+    ["Rusz myszą lub przeciągnij palcem", "Sterowanie paletką"],
+    ["Strzałka w lewo / w prawo lub A / D", "Też sterowanie paletką"],
+    ["Stuknij, kliknij lub naciśnij Space", "Wystrzelenie piłeczki"],
+    ["Przycisk pauzy u góry", "Pauza (gra zatrzymuje się też sama, gdy przełączysz kartę)"],
+    ["Przycisk Rozbijaj jeszcze raz", "Nowa gra od początku"]
+  ],
+  "sections": [
+    {
+      "h": "Jak grać w Rozbijanie cegiełek",
+      "p": [
+        "Naciśnij Zacznij rozbijać, a piłeczka czeka na paletce. Stuknij w dowolnym miejscu, kliknij albo naciśnij Space, żeby ją wystrzelić. Leci w górę w stronę muru, a każda cegiełka, której dotknie, rozpada się i daje punkty. Steruj paletką myszą, palcem albo strzałkami, żeby złapać piłeczkę, gdy wraca w dół.",
+        "Jeśli piłeczka prześlizgnie się obok paletki, tracisz jedno z trzech żyć. Rozbij wszystkie cegiełki, a na następnym poziomie pojawi się nowy mur i szybsza piłeczka. Gdy stracisz wszystkie trzy życia, zobaczysz swój wynik, liczbę rozbitych cegiełek i rangę, którą za to dostajesz."
+      ]
+    },
+    { "h": "Sterowanie", "controls": true },
+    {
+      "h": "Punkty, poziomy i prędkość",
+      "p": [
+        "Każdy rząd cegiełek jest wart inną liczbę punktów: najwyższy 50, potem 40, 30, 20, a najniższy 10. Cały mur z 40 cegiełek jest wart 1200 punktów, więc idealny poziom to duży wynik – ale górne rzędy padają dopiero wtedy, gdy znikną rzędy pod nimi, a piłeczka musi przelecieć najdalej, żeby do nich dotrzeć.",
+        "Piłeczka zaczyna od około 265 pikseli na sekundę i przyspiesza o 30 pikseli na sekundę z każdym ukończonym poziomem, maksymalnie do około 480 pikseli na sekundę. Paletka nigdy się nie zmniejsza, więc wyzwaniem jest wyłącznie tempo: na piątym poziomie piłeczka przelatuje przez ekran w mniej niż dwie sekundy."
+      ]
+    },
+    {
+      "h": "Rangi",
+      "table": {
+        "head": ["Ranga", "Punkty"],
+        "rows": [
+          ["🥚 Pierwsze odbicie", "Poniżej 100"],
+          ["🧱 Burzyciel cegiełek", "100 do 299"],
+          ["🔥 Specjalista od rozbijania", "300 do 599"],
+          ["🏆 Gwiazda cegiełek", "600 do 999"],
+          ["💎 Mistrz cegiełek", "1000 do 1499"],
+          ["👑 Czempion cegiełek", "1500 lub więcej"]
+        ]
+      }
+    },
+    {
+      "h": "Od automatu Atari do twojej przeglądarki",
+      "p": [
+        "Breakout wydało Atari w 1976 roku jako następcę Ponga. Nolan Bushnell i Steve Bristow wpadli na pomysł – mur cegiełek zamiast drugiego gracza – a prototyp zbudował, jak głosi słynna historia, młody Steve Wozniak, któremu pomagał Steve Jobs, w cztery dni niemal nieprzerwanej pracy.",
+        "Gra stała się jednym z najważniejszych automatów końca lat 70., a jej pomysł nigdy nie zniknął: każda kolejna gra w rozbijanie cegiełek, od gier dołączanych do pierwszych komputerów domowych po dzisiejsze gry z paletką na telefony, to wersja tego samego muru. Ta wersja to ten sam pomysł, za darmo w przeglądarce, ze świecącą paletką i piłeczką, która zostawia za sobą smugę iskier."
+      ]
+    },
+    {
+      "h": "Porady, jak rozbić więcej cegiełek",
+      "ol": [
+        "Łap piłeczkę krawędzią paletki, nie środkiem. Odbicie pod kątem dociera do górnych rzędów i dalekich rogów, których proste odbicie nigdy nie dosięgnie.",
+        "Trzymaj paletkę w ruchu, nie zostawiaj jej w miejscu. Małe, wczesne ruchy szybciej ustawiają cię pod piłeczką niż jedna duża poprawka w ostatniej chwili.",
+        "Celowo rozbijaj najpierw dolne rzędy: gdy otworzy się luka, piłeczka przez nią przeleci i rozbije cenne górne rzędy od góry.",
+        "Na telefonie przeciągaj palcem jednej ręki i patrz na piłeczkę, nie na paletkę. Paletka podąża za palcem, więc wzrok powinien być na piłeczce.",
+        "Przy górnych rzędach pozwól piłeczce pracować za ciebie. Piłeczka odbijająca się między sufitem a górnym rzędem sama rozbija cegiełki – bądź tylko gotów, gdy wróci w dół."
+      ]
+    },
+    {
+      "h": "Więcej gier arkadowych",
+      "p": [
+        "Jeśli szukasz kolejnej klasyki na „jeszcze jedną rundę”, stukaj i przelatuj między rurami w grze [[flying-bird]]. Jeśli wolisz budować niż burzyć, ułóż tęczową wieżę w grze [[stack]]. Wszystkie szybkie gry na jeszcze jedną rundę znajdziesz w dziale [[cat:arcade|gry arkadowe]]."
+      ]
+    },
+    {
+      "h": "Pytania",
+      "faq": [
+        ["Jak poruszać paletką?", "Rusz myszą, przeciągnij palcem po grze albo użyj strzałek w lewo i w prawo (lub A i D). Na telefonie przeciągaj palcem wzdłuż dołu ekranu."],
+        ["Jak wystrzelić piłeczkę?", "Stuknij w dowolnym miejscu gry, kliknij albo naciśnij Space, gdy piłeczka leży na paletce. Piłeczka wylatuje pod losowym kątem, więc bądź gotów ją złapać."],
+        ["Jak kierować piłeczką?", "Piłeczka odbija się od paletki pod kątem, który zależy od miejsca trafienia: odbij ją środkiem, a poleci prosto w górę, odbij blisko krawędzi, a wyleci pod ostrym kątem. Używaj krawędzi, żeby dosięgnąć dalekich rogów muru."],
+        ["Ile punktów jest warta każda cegiełka?", "Najwyższy rząd jest wart 50 punktów, potem 40, 30, 20, a najniższy 10. Wyższe cegiełki są warte więcej, bo trudniej do nich dotrzeć."],
+        ["Co się stanie, gdy rozbiję wszystkie cegiełki?", "Przechodzisz na następny poziom: pojawia się nowy mur, a piłeczka leci trochę szybciej. Prędkość rośnie z każdym poziomem."],
+        ["Ile mam żyć?", "Trzy. Tracisz jedno za każdym razem, gdy piłeczka prześlizgnie się obok paletki. Strać wszystkie trzy, a gra się skończy."],
+        ["Czy mój rekord się zapisuje?", "Tak. Najlepszy wynik zapisuje się w tej przeglądarce na tym urządzeniu i jest widoczny u góry ekranu oraz na karcie startowej."],
+        ["Czy mogę zatrzymać grę?", "Tak. Użyj przycisku pauzy u góry, a gra zatrzyma się też sama, gdy przełączysz się na inną kartę lub aplikację, więc piłeczka nigdy nie spadnie, gdy nie patrzysz."],
+        ["Czy to oficjalny Breakout?", "Nie. Rozbijanie cegiełek to nasza własna gra, stworzona dla tej strony i zainspirowana klasycznym gatunkiem. Nie jest powiązana z Atari ani przez nie popierana. Breakout jest znakiem towarowym swojego właściciela."]
+      ]
+    }
+  ],
+  "nameNote": "„Rozbijanie cegiełek”: polska nazwa gatunku (seeles.ai/pl: „Klasyczna Gra Arkadowa w Rozbijanie Cegiełek”); w Polsce popularne jest też „gry typu Arkanoid” (FRVR pl), ale Arkanoid to znak towarowy, więc tylko w aka; „breakout” w aka i w odpowiedzi o oficjalnej grze."
+}

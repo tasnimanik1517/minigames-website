@@ -1,0 +1,75 @@
+{
+  "title": "Ping pong",
+  "aka": ["ping pong online", "gioco del ping pong", "ping pong gratis", "ping pong contro il computer", "tennis da tavolo gioco", "gioco della racchetta e pallina", "pong", "pong online"],
+  "seoTitle": "Ping pong – Gioco retrò contro il computer gratis",
+  "description": "Gioca gratis a Ping pong: il duello retrò di racchette contro il computer. Fai passare la pallina oltre la racchetta avversaria: vince chi arriva a 7.",
+  "tagline": "Il duello di racchette retrò. Vince chi arriva a 7.",
+  "time": "2 min",
+  "lede": "Il gioco da cui è partito tutto: una pallina, due racchette e una corsa a 7. Tu difendi la parte bassa del tavolo, il computer quella alta, e ogni scambio diventa un po' più veloce. Trascina la racchetta, o guidala con le frecce, e manda la pallina dove il computer non c'è.",
+  "controls": [
+    ["Trascina con il mouse o il dito", "Muovi la racchetta a sinistra e a destra"],
+    ["Frecce o A / D", "Fai scorrere la racchetta"],
+    ["Pulsante di pausa in alto", "Blocca la partita per un momento"]
+  ],
+  "sections": [
+    {
+      "h": "Come si gioca a Ping pong",
+      "p": [
+        "Premi il pulsante per iniziare la partita e la pallina parte dal centro. Sposta la racchetta per intercettarla e rimandala verso la metà campo del computer. Se la pallina supera la racchetta del computer, fai punto tu; se supera la tua, il punto va al computer. Il primo che arriva a 7 punti vince la partita.",
+        "La pallina accelera a ogni colpo di racchetta, quindi gli scambi partono tranquilli e finiscono frenetici. Il punto in cui la pallina colpisce la racchetta decide dove andrà: col centro va dritta, col bordo parte con un angolo stretto. Sfruttalo per mirare agli angoli che il computer non riesce a raggiungere."
+      ]
+    },
+    { "h": "Comandi", "controls": true },
+    {
+      "h": "Come funziona il punteggio",
+      "p": [
+        "Ogni scambio finisce con un punto per uno dei due. Non ci sono vite né seconde possibilità: la partita è una corsa secca a 7, e il tabellone al centro del tavolo tiene il conto fino alla fine."
+      ],
+      "table": {
+        "head": ["Cosa succede", "Punti"],
+        "rows": [
+          ["La pallina supera la racchetta del computer", "Fai 1 punto"],
+          ["La pallina supera la tua racchetta", "Il computer fa 1 punto"],
+          ["Il primo che arriva a 7 punti", "Vince la partita"],
+          ["Il tuo scambio più lungo", "Mostrato nella schermata dei risultati"]
+        ]
+      }
+    },
+    {
+      "h": "Il primo videogioco che tutti hanno giocato",
+      "p": [
+        "Pong è uscito per Atari nel 1972 ed è stato il primo videogioco a diventare un successo commerciale. Nolan Bushnell e Allan Alcorn lo costruirono come esercizio di prova (un semplice tennis da tavolo con due racchette e una pallina quadrata), e il primo prototipo, installato in un bar di Sunnyvale, in California, incassò così tante monete che nel giro di pochi giorni la cassetta si inceppò.",
+        "Funzionava perché chiunque lo capiva in cinque secondi: muovi la racchetta, colpisci la pallina, non fartela passare. Quella semplicità ha reso Pong il modello di tutta l'era delle sale giochi, ed è ancora il gioco di scambi più puro che ci sia: niente potenziamenti, niente livelli, solo tu, la pallina e la racchetta dall'altra parte."
+      ]
+    },
+    {
+      "h": "Consigli per battere il computer",
+      "ol": [
+        "Resta vicino al centro quando la pallina è nella metà campo del computer: dal centro raggiungi in tempo tutti e due gli angoli.",
+        "Mira con il bordo della racchetta. Una pallina colpita vicino al bordo parte con un angolo ripido che il computer fatica a coprire.",
+        "Non inseguire la pallina: muoviti in anticipo. Guarda dove sta andando, non dove si trova adesso.",
+        "Quando lo scambio accelera, fai piccole correzioni. I movimenti ampi vanno oltre e lasciano scoperta la tua metà del tavolo.",
+        "Il computer torna verso il centro mentre la pallina viene verso di te. Un colpo angolato subito dopo la tua risposta lo coglie fuori posizione."
+      ]
+    },
+    {
+      "h": "Altri giochi arcade",
+      "p": [
+        "Se ti piace far rimbalzare una pallina, abbatti il muro in [[brick-breaker]] o tieni in volo l'uccellino in [[flying-bird]]. Per una prova di riflessi più veloce, prova il [[dino-runner]]. Trovi tutti i giochi arcade nei [[cat:arcade|giochi arcade]]."
+      ]
+    },
+    {
+      "h": "Domande",
+      "faq": [
+        ["Come si muove la racchetta?", "Trascina con il mouse o con il dito in qualsiasi punto del tavolo, oppure usa le frecce sinistra e destra (funzionano anche A e D)."],
+        ["Quanti punti servono per vincere?", "Si arriva a 7. Non ci sono vite: ogni scambio finisce con un punto per uno dei due."],
+        ["La pallina accelera?", "Sì. La pallina va un po' più veloce a ogni colpo di racchetta, quindi gli scambi lunghi diventano una vera prova di riflessi."],
+        ["Posso mirare?", "Sì. Il punto in cui la pallina colpisce la racchetta ne decide l'angolo: il centro la manda dritta, i bordi la fanno partire con un angolo stretto."],
+        ["Le mie vittorie vengono salvate?", "Sì. Le partite che vinci vengono salvate in questo browser su questo dispositivo e sono mostrate in cima allo schermo."],
+        ["Posso mettere in pausa la partita?", "Sì. Il pulsante di pausa blocca la pallina a mezz'aria, e il gioco si ferma da solo anche se passi a un'altra scheda o a un'altra app."],
+        ["È il Pong ufficiale?", "No. Ping pong è un gioco nostro, creato per questo sito e ispirato a un genere classico. Non è affiliato né approvato da Atari. Pong è un marchio del rispettivo proprietario."]
+      ]
+    }
+  ],
+  "nameNote": "«Ping pong»: il nome comune in italiano per il tennis da tavolo giocato per svago (Wikipedia in italiano «Tennistavolo», detto comunemente ping pong; Poki IT «Ping Pong Go», «Ping Pong HTML5»); la marca Pong solo in aka."
+}

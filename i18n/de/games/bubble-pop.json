@@ -1,0 +1,94 @@
+{
+  "title": "Blasen schießen",
+  "aka": ["bubble shooter", "bubble shooter kostenlos", "bubble shooter online", "blasen spiel", "blasenspiel", "blasen platzen lassen", "seifenblasen spiel", "bubbles spiel", "kugeln schießen spiel", "3 gewinnt blasen"],
+  "seoTitle": "Blasen schießen – Bubble-Spiel kostenlos online spielen",
+  "description": "Spiel Blasen schießen gratis: Ziel mit der Kanone, lass drei oder mehr gleichfarbige Blasen platzen und räum das Feld vor der roten Linie ab.",
+  "tagline": "Zielen. Schießen. Drei oder mehr platzen lassen – räum ab, bevor die Decke sinkt.",
+  "time": "2 min",
+  "lede": "Der Gelegenheitsspiel-Klassiker, jetzt im Browser. Ein Spielfeld voller glänzender bunter Blasen hängt oben am Bildschirm, und unten wartet deine Kanone, geladen und bereit. Zielen, schießen und drei oder mehr gleichfarbige Blasen zusammenbringen, damit sie platzen. Dann schau zu, wie die Blasen, die übrig in der Luft hängen, für Bonuspunkte herunterfallen. Räum das ganze Feld ab, um ins nächste Level zu kommen. Aber Vorsicht: Alle paar Schüsse, die nichts zum Platzen bringen, rutscht die Decke eine Reihe näher an die rote Linie.",
+  "controls": [
+    ["Auf dem Spielfeld ziehen oder die Maus bewegen", "Die Kanone ausrichten"],
+    ["Finger loslassen, klicken oder Space drücken", "Eine Blase abschießen"],
+    ["Pfeiltaste links / rechts", "Die Kanone ebenfalls ausrichten"],
+    ["Taste SCHIESSEN unten", "Auf dem Handy schießen"],
+    ["Pause-Taste oben", "Das Spiel pausieren (pausiert auch von selbst, wenn du den Tab wechselst)"]
+  ],
+  "sections": [
+    {
+      "h": "So spielst du Blasen schießen",
+      "p": [
+        "Drück auf „Losschießen“ und ein Feld aus bunten Blasen erscheint, fünf Reihen tief. Zieh Finger oder Maus über das Feld, um die Kanone auszurichten. Eine gepunktete Linie zeigt, wohin deine Blase fliegt, inklusive eines Abprallers an der Seitenwand. Lass los, um zu schießen. Deine Blase bleibt dort am Feld kleben, wo sie landet.",
+        "Bringst du drei oder mehr Blasen derselben Farbe zusammen, platzen sie für je 10 Punkte. Blasen, die danach ohne Halt nach oben in der Luft hängen, fallen ebenfalls herunter und bringen auch je 10 Punkte. Räum alle Blasen vom Feld, um das Level zu beenden: Du bekommst einen Bonus, und ein neues Feld erscheint, etwas tiefer und ab Level drei mit einer fünften Farbe. Doch alle sechs Schüsse, die nichts zum Platzen bringen, rutscht die ganze Decke eine Reihe tiefer, und sobald eine Blase die rote Linie überschreitet, ist das Spiel vorbei."
+      ]
+    },
+    { "controls": true, "h": "Steuerung" },
+    {
+      "h": "Punkte und Level",
+      "p": [
+        "Jede Blase, die du platzen lässt, ist 10 Punkte wert, und eine Gruppe von fünf oder mehr bringt obendrauf 50 Bonuspunkte. Blasen, die herunterfallen, weil sie ihren Halt verloren haben, sind ebenfalls je 10 Punkte wert. Ein gut gesetzter Schuss, der eine ganze Traube löst, kann also weit mehr bringen als die drei Blasen, die er zum Platzen gebracht hat.",
+        "Ein abgeschlossenes Level bringt 150 Punkte plus 50 pro Level, der Bonus für Level eins beträgt also 200. Level eins startet mit fünf Reihen und vier Farben, ab Level drei kommen eine sechste Reihe und eine fünfte Farbe dazu: Lila. Die Decke sinkt alle sechs Schüsse, die nichts zum Platzen bringen. Wer ständig Blasen platzen lässt, hält das Feld also oben."
+      ],
+      "table": {
+        "head": ["Was passiert ist", "Punkte"],
+        "rows": [
+          ["Eine Blase geplatzt", "10"],
+          ["Gruppe von fünf oder mehr", "50 Bonus"],
+          ["Eine Blase heruntergefallen", "10"],
+          ["Bonus für ein abgeschlossenes Level", "150 + 50 pro Level"]
+        ]
+      }
+    },
+    {
+      "h": "Blasen-Abzeichen",
+      "table": {
+        "head": ["Abzeichen", "Punkte"],
+        "rows": [
+          ["🫧 Erster Plopp", "Unter 100"],
+          ["🎯 Scharfschütze", "100 bis 249"],
+          ["💥 Platz-Experte", "250 bis 499"],
+          ["🌈 Blasenmeister", "500 bis 899"],
+          ["🏆 Feldabräumer", "900 bis 1.499"],
+          ["👑 Blasen-Champion", "1.500 oder mehr"]
+        ]
+      }
+    },
+    {
+      "h": "Vom Spielautomaten in den Browser",
+      "p": [
+        "Blasen-Shooter begannen mit Puzzle Bobble, das Taito 1994 herausbrachte und das außerhalb Japans Bust-A-Move hieß. Zwei kleine Blasendrachen schossen bunte Blasen auf ein Spielfeld, und drei gleiche brachten sie zum Platzen, genau die Regel, die auch dieses Spiel nutzt. Die Drachen Bubblun und Bobblun waren schon aus Taitos Bubble Bobble bekannt, dem Arcade-Spiel von 1986, in dem sie Gegner in Blasen einschlossen und platzen ließen.",
+        "Ein Jahrzehnt später wanderte die Idee ins Web, wo ein einfacher Bubble Shooter, mit der Maus gezielt, zu einem der meistgespielten Gelegenheitsspiele der 2000er-Jahre wurde. Keine Leben, kein Zeitlimit, nur zielen und platzen lassen. Die Formel hat sich seitdem kaum verändert, weil sie es nie musste. Die Version hier bleibt bei den klassischen Regeln: vier Farben zum Start, eine fünfte ab Level drei und eine Decke, die sinkt, wenn du nichts mehr platzen lässt."
+      ]
+    },
+    {
+      "h": "Tipps, um mehr Blasen platzen zu lassen",
+      "ol": [
+        "Ziel auf das untere Ende einer Traube, nicht auf das obere. Lässt du die untersten Blasen einer Gruppe platzen, löst sich alles darüber, und herunterfallende Blasen zählen genauso viel wie geplatzte.",
+        "Nutze die Wände. Eine Blase prallt einmal von der Seitenwand ab, ein schräger Schuss erreicht also auch eine Farbe, die hinter einer Säule versteckt ist, die du direkt nicht treffen kannst.",
+        "Folge der gepunkteten Linie. Sie zeigt den Abpraller und endet genau dort, wo deine Blase landet. So kannst du einen kniffligen Schuss prüfen, bevor du dich festlegst.",
+        "Plane mit deinen Farben. Die Kanone lädt immer eine Farbe, die noch auf dem Feld ist, und die nächste Blase wird neben der Kanone angezeigt. Denk zwei Schüsse voraus, nicht nur einen.",
+        "Räum eine Farbe komplett ab, wenn du kannst. Mit weniger Farben auf dem Feld lädt die Kanone öfter die Farben, die du brauchst.",
+        "Zieh auf dem Handy mit einem Daumen zum Zielen und tipp mit dem anderen auf SCHIESSEN. Die Kanone folgt deinem Finger, du kannst also bis zum Schuss nachjustieren."
+      ]
+    },
+    {
+      "h": "Mehr Arcade-Spiele",
+      "p": [
+        "Für einen weiteren Klassiker nach dem Motto „nur noch eine Runde“ zerschlägst du in [[brick-breaker]] die Steine oder zerschneidest in [[fruit-slice]] das Obst. Wenn du lieber dein Gedächtnis testest statt deiner Zielgenauigkeit, wiederhol in [[simon-says]] die Abfolge. Alle schnellen Spiele für zwischendurch findest du unter [[cat:arcade|Arcade-Spiele]]."
+      ]
+    },
+    {
+      "faq": [
+        ["Wie viele Blasen muss ich zusammenbringen?", "Drei oder mehr derselben Farbe, die sich berühren. Ein Paar platzt nicht, die Blase bleibt dann einfach am Feld kleben."],
+        ["Was passiert mit Blasen, die übrig in der Luft hängen?", "Sie fallen herunter. Jede Blase, die nicht mehr mit der Decke verbunden ist, fällt vom Feld, sobald dein Schuss ausgewertet ist, und bringt je 10 Punkte."],
+        ["Wann sinkt die Decke?", "Nach jeweils sechs Schüssen, die nichts zum Platzen bringen. Schüsse, die Blasen platzen lassen, setzen den Zähler zurück, wer also ständig trifft, hält das Feld oben. Der Countdown wird oben als „Sinkt in“ angezeigt."],
+        ["Kann ich Schüsse von den Wänden abprallen lassen?", "Ja. Eine Blase prallt einmal von der linken und rechten Wand ab, und die gepunktete Ziellinie zeigt den Abpraller. So erreichst du Farben, die hinter anderen Blasen versteckt sind."],
+        ["Was passiert, wenn Blasen die rote Linie überschreiten?", "Das Spiel endet sofort. Die rot gestrichelte Linie unten ist die letzte Verteidigungslinie: Jede Blase, die sie berührt, beendet das Spiel, selbst in einem Level, das du gleich geschafft hättest."],
+        ["Wie viele Farben gibt es?", "Am Anfang vier: Rot, Blau, Grün und Gelb. Ab Level drei kommt eine fünfte Farbe dazu, Lila, und das Feld startet eine Reihe tiefer."],
+        ["Wird mein Rekord gespeichert?", "Ja. Dein Rekord wird in diesem Browser auf diesem Gerät gespeichert und oben auf dem Bildschirm sowie auf der Startkarte angezeigt."],
+        ["Ist das der offizielle Bubble Shooter?", "Nein. Blasen schießen ist unser eigenes Spiel, für diese Seite gemacht und von einem klassischen Genre inspiriert. Es steht in keiner Verbindung zu den Inhabern und wird nicht von ihnen unterstützt. Bubble Shooter ist eine Marke des jeweiligen Inhabers."]
+      ],
+      "h": "Fragen"
+    }
+  ],
+  "nameNote": "„Blasen schießen“: beschreibender, markenfreier Name, so wie deutsche Portale das Genre umschreiben (t-online/Poki DE: Bubble-Shooter-Spiele, „Blasen schießen/platzen lassen“); die Marke Bubble Shooter nur in aka."
+}

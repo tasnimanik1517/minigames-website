@@ -1,6 +1,7 @@
 // Cloudflare Workers (static assets) config for minigames.website.
 // Workers Builds runs the Build command (npm run build -> dist/), then deploys dist/ with
-// `npx wrangler deploy` (main) or `npx wrangler preview` (other branches).
+// `npx wrangler deploy` (main) or `npx wrangler preview` (other branches). Version preview URLs
+// are never made for a Worker with Durable Objects, so branch links come from Worker Previews.
 {
   "name": "minigames-website",
   "main": "worker.js",
@@ -13,6 +14,13 @@
     "bindings": [{ "name": "ROOMS", "class_name": "GameRoom" }]
   },
   "migrations": [{ "tag": "v1", "new_sqlite_classes": ["GameRoom"] }],
+  // Worker Previews (branch builds after "Switch to Worker Previews" in the dashboard): each
+  // preview gets its own rooms. Production ignores this block.
+  "previews": {
+    "durable_objects": {
+      "bindings": [{ "name": "ROOMS", "class_name": "GameRoom" }]
+    }
+  },
   "assets": {
     "binding": "ASSETS",
     "directory": "./dist",

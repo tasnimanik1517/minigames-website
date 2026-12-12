@@ -1,0 +1,79 @@
+{
+  "title": "Flipper",
+  "aka": ["flipper online", "gioco del flipper", "flipper gratis", "giocare a flipper", "flipper da sala giochi", "pinball", "pinball online", "flipper classico"],
+  "seoTitle": "Flipper – Gioca gratis online al flipper classico",
+  "description": "Gioca gratis a Flipper: aziona le alette, fai rimbalzare la pallina sui bumper e non perderla. Tre palline e un jackpot da 500 con tre bumper accesi.",
+  "tagline": "Tre palline. Due alette. Non fartela scappare.",
+  "time": "2 min",
+  "lede": "Il classico da sala giochi, rimpicciolito in un unico tavolo luminoso. Una pallina d'argento scende dall'alto, rimbalza su tre bumper colorati, fa vibrare gli slingshot e cade verso lo spazio tra le tue due alette: tocca a te tenerla in gioco. Ogni bumper vale 100 punti, ogni slingshot 10, e se accendi tutti e tre i bumper con la stessa pallina vinci un jackpot da 500 punti. Hai tre palline, e il tavolo non perdona un colpo in ritardo.",
+  "controls": [
+    ["Freccia sinistra o tasto Z", "Aziona l'aletta sinistra"],
+    ["Freccia destra o tasto /", "Aziona l'aletta destra"],
+    ["Tocca la metà sinistra o destra del tavolo", "Aziona l'aletta di quel lato (tieni premuto per tenerla alzata)"],
+    ["Space o tocco", "Lancia la pallina"],
+    ["Pulsante di pausa in alto", "Metti in pausa (il gioco si ferma da solo anche se cambi scheda)"],
+    ["Pulsante per giocare ancora", "Inizia una nuova partita con tre palline"]
+  ],
+  "sections": [
+    {
+      "h": "Come si gioca a Flipper",
+      "p": [
+        "Premi il pulsante per iniziare, poi tocca o premi Space per lanciare la pallina. Sale attraverso i bumper e torna giù verso le tue alette. Colpiscila al momento giusto per rimandarla su per il tavolo: l'aletta sinistra si aziona con la freccia sinistra o il tasto Z, quella destra con la freccia destra o il tasto /, e sul telefono tocchi la metà sinistra o destra del tavolo. Tieni alzata un'aletta per fermare la pallina e lasciarla assestare prima di tirare.",
+        "La pallina va persa quando cade tra le due alette, oltre le guide inclinate. Hai tre palline per partita. Quando perdi la terza, la partita è finita e il punteggio è quello definitivo. Se batti il tuo record, il nuovo punteggio viene salvato su questo dispositivo."
+      ]
+    },
+    { "h": "Comandi", "controls": true },
+    {
+      "h": "Come funziona il punteggio",
+      "p": [
+        "Ogni colpo su un bumper vale 100 punti, e un bumper colpito resta acceso per il resto della pallina. Accendi tutti e tre i bumper con la stessa pallina e vinci un jackpot da 500 punti; poi le luci si azzerano e puoi vincerlo di nuovo. Ogni colpo su uno slingshot vale 10 punti, e passare in una corsia di rollover accende una stella per 50 punti; accendi entrambe le stelle con la stessa pallina per un bonus corsie da 250 punti.",
+        "Non c'è timer e non ci sono livelli: l'unica cosa che chiude una pallina è perderla. Uno scambio lungo vale molto più di un rimbalzo fortunato, perché ogni colpo sui bumper durante la salita sono altri 100 punti."
+      ],
+      "table": {
+        "head": ["Cosa succede", "Punti"],
+        "rows": [
+          ["Colpo su un bumper", "100"],
+          ["Tutti e tre i bumper accesi con una pallina", "Jackpot da 500"],
+          ["Colpo su uno slingshot", "10"],
+          ["Corsia di rollover", "50"],
+          ["Entrambe le corsie accese con una pallina", "Bonus da 250"]
+        ]
+      }
+    },
+    {
+      "h": "Dal primo flipper alla sala giochi",
+      "p": [
+        "Il flipper discende dalla bagatella, un gioco da salotto in cui si lanciavano palline su una tavola inclinata piena di chiodini. La prima macchina a gettoni, Baffle Ball, è comparsa nel 1931, e le alette che oggi definiscono il gioco sono state aggiunte nel 1947, su Humpty Dumpty di Gottlieb: prima di allora i giocatori potevano solo guardare la pallina cadere.",
+        "Negli anni '70 e '80 il flipper era immancabile in ogni sala giochi, con punteggi elettronici, luci lampeggianti ed effetti sonori, e macchine come The Addams Family (1992) sono diventate il flipper più venduto di tutti i tempi. Questo tavolo ne conserva il cuore: due alette, tre bumper e una pallina che vuole sempre scappare in buca."
+      ]
+    },
+    {
+      "h": "Consigli per fare più punti",
+      "ol": [
+        "Colpisci un attimo dopo, non prima. La pallina deve essere vicina all'aletta quando questa scatta, così il colpo la manda in alto e dritta invece che di lato.",
+        "Mira ai bumper, non alle pareti. Una pallina mandata su al centro del tavolo ricade tra i bumper, dove ogni colpo vale 100 punti.",
+        "Ferma la pallina quando rotola piano: tieni alzata un'aletta, lascia che la pallina si assesti, poi colpisci quando sei pronto a mirare.",
+        "Guarda le luci dei bumper. Se due sono accesi, il jackpot è a un buon colpo di distanza: mira il tiro successivo al bumper spento.",
+        "Sul telefono, tieni il dispositivo con due mani e tocca con i pollici: pollice sinistro per l'aletta sinistra, pollice destro per quella destra."
+      ]
+    },
+    {
+      "h": "Altri giochi arcade",
+      "p": [
+        "Se ti piace far rimbalzare una pallina su un tavolo, muovi la racchetta e distruggi i mattoni in [[brick-breaker]]. Per una prova di riflessi più veloce contro una flotta aliena, prova [[alien-attack]]. Trovi tutti i giochi veloci in stile luna park nei [[cat:arcade|giochi arcade]]."
+      ]
+    },
+    {
+      "h": "Domande",
+      "faq": [
+        ["Come si azionano le alette?", "La freccia sinistra o Z aziona l'aletta sinistra, la freccia destra o / quella destra. Sul telefono tocca la metà sinistra o destra del tavolo. Tieni premuto per tenere alzata un'aletta."],
+        ["Quante palline ho?", "Tre palline per partita. Una pallina finisce quando cade tra le alette, e la partita finisce quando perdi la terza."],
+        ["Come si vince il jackpot?", "Colpisci tutti e tre i bumper con la stessa pallina. Ogni bumper resta acceso dopo che l'hai colpito, e accendere il terzo ti dà 500 punti e azzera le luci."],
+        ["Cosa sono le corsie di rollover?", "I due cerchi con la stella a sinistra e a destra del tavolo. Fai passare la pallina in uno per accenderlo e prendere 50 punti; accendili entrambi con la stessa pallina per un bonus da 250 punti."],
+        ["Il mio record viene salvato?", "Sì. Il tuo punteggio migliore viene salvato in questo browser su questo dispositivo, ed è mostrato in cima allo schermo e nella schermata iniziale."],
+        ["Posso mettere in pausa?", "Sì. Usa il pulsante di pausa in alto; il gioco si ferma da solo anche se passi a un'altra scheda o a un'altra app, così non perdi mai la pallina mentre non guardi."]
+      ]
+    }
+  ],
+  "nameNote": "«Flipper»: il nome italiano del gioco (Wikipedia in italiano «Flipper»; Navigaweb «Migliori Flipper online e giochi Pinball gratuiti»; Multiplayer.it «Pinout, il flipper infinito»); «pinball» in aka. Le leve si chiamano «alette» tra i giocatori italiani."
+}

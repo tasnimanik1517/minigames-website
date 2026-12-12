@@ -1,0 +1,97 @@
+{
+  "title": "Kiểm Tra Phản Xạ",
+  "aka": ["test phản xạ", "kiểm tra thời gian phản xạ", "đo tốc độ phản xạ", "test phản xạ online", "đo phản xạ mili giây", "kiểm tra phản xạ đèn xuất phát", "reaction time test", "bài test phản xạ tay"],
+  "seoTitle": "Kiểm Tra Phản Xạ – Đo Tốc Độ Phản Xạ Online Miễn Phí",
+  "description": "Test phản xạ miễn phí: chờ màn hình xanh, năm đèn đỏ xuất phát hoặc tiếng bíp rồi chạm thật nhanh. Năm lượt, tính trung bình bằng mili giây.",
+  "tagline": "Chờ đã… chờ đã… chạm!",
+  "time": "1 phút",
+  "lede": "Bài kiểm tra phản xạ miễn phí này đo xem bạn phản ứng nhanh đến đâu, tính bằng mili giây. Chờ tín hiệu, rồi chạm ngay khi nó xuất hiện. Làm năm lần để có điểm trung bình, kèm một huy hiệu từ Lười Ngủ Gật đến Tia Chớp. Thử sức với màn hình đổi màu, một hàng đèn đỏ xuất phát hoặc tiếng bíp, và xem mắt hay tai của bạn nhanh hơn.",
+  "controls": [
+    ["Chạm hoặc nhấp vào ô lớn", "Bắt đầu một lượt, rồi phản ứng với tín hiệu"],
+    ["Space hoặc Enter", "Hoạt động giống hệt một lần chạm"],
+    ["Nút tín hiệu ở phía trên", "Đổi giữa màu sắc, đèn xuất phát và âm thanh"]
+  ],
+  "sections": [
+    {
+      "h": "Bài kiểm tra phản xạ hoạt động thế nào",
+      "p": [
+        "Chạm vào ô lớn để bắt đầu một lượt. Ô chuyển sang màu đỏ và bạn chờ. Sau một khoảng ngẫu nhiên, tín hiệu xuất hiện và bạn chạm nhanh nhất có thể. Khoảng thời gian từ lúc có tín hiệu đến lúc bạn chạm chính là thời gian phản xạ của lượt đó, đo bằng mili giây, tức phần nghìn giây.",
+        "Chạm sớm quá thì lượt đó không tính: bạn sẽ thấy thông báo Quá sớm và chỉ cần thử lại. Một lần chạm dưới một phần mười giây sau tín hiệu cũng không được tính, vì không ai phản ứng nhanh đến thế, nên chắc chắn đó là đoán mò. Sau năm lượt hợp lệ, bạn sẽ thấy điểm trung bình, lượt nhanh nhất và huy hiệu của mình. Thời gian chờ thay đổi mỗi lượt, từ khoảng một giây rưỡi đến gần năm giây, nên đoán trước chẳng giúp gì."
+      ]
+    },
+    { "h": "Cách điều khiển", "controls": true },
+    {
+      "h": "Ba cách để thử sức",
+      "dl": [
+        ["🟢 Màu sắc", "Bài kiểm tra kinh điển. Ô màu đỏ chuyển sang xanh lá tươi, và bạn chạm. Màu đổi chỉ trong một khung hình, không chuyển dần, nên sự thay đổi đột ngột nhất có thể."],
+        ["🚦 Đèn xuất phát", "Năm cặp đèn đỏ lần lượt bật sáng, rồi tắt cùng lúc sau một khoảng ngẫu nhiên. Phản ứng ngay khi đèn tắt, giống hệt các tay đua lúc xuất phát một cuộc đua xe."],
+        ["👂 Âm thanh", "Ô giữ nguyên và bạn lắng nghe tiếng bíp. Hãy bật âm thanh trước. Chế độ này cho thấy thính giác của bạn so với thị giác thế nào."]
+      ]
+    },
+    {
+      "h": "Huy hiệu phản xạ",
+      "p": [
+        "Huy hiệu phụ thuộc vào thời gian trung bình của năm lượt. Mỗi loại tín hiệu có điểm cao nhất riêng, nên bạn có thể cố giành huy hiệu tốt hơn ở cả ba."
+      ],
+      "table": {
+        "head": ["Huy hiệu", "Thời gian phản xạ trung bình"],
+        "rows": [
+          ["⚡ Tia Chớp", "Dưới 170 ms"],
+          ["🐍 Rắn Vồ Mồi", "170 đến 199 ms"],
+          ["🐸 Ếch Bắt Ruồi", "200 đến 239 ms"],
+          ["🐱 Mèo Chồm Mồi", "240 đến 279 ms"],
+          ["🐶 Cún Tinh Nghịch", "280 đến 329 ms"],
+          ["🐨 Koala Lười Biếng", "330 đến 399 ms"],
+          ["🦥 Lười Ngủ Gật", "400 ms trở lên"]
+        ]
+      }
+    },
+    {
+      "h": "Thế nào là phản xạ tốt?",
+      "p": [
+        "Các nghiên cứu trong phòng thí nghiệm về phản xạ đơn giản, khi bạn đáp lại một tín hiệu đã biết trước bằng một động tác, thường cho thấy người trẻ trưởng thành phản ứng với ánh sáng trung bình khoảng 200 đến 250 mili giây. Hầu hết mọi người phản ứng với âm thanh nhanh hơn một chút so với ánh sáng, điều bạn có thể tự kiểm chứng bằng chế độ âm thanh.",
+        "Phản xạ thường nhanh nhất ở cuối tuổi thiếu niên và tuổi hai mươi, rồi chậm dần theo tuổi tác. Mệt mỏi làm ai cũng chậm đi, và cố làm hai việc cùng lúc cũng vậy. Đó là lý do điểm của bạn có thể thay đổi từ ngày này sang ngày khác, thậm chí từ giờ này sang giờ khác."
+      ]
+    },
+    {
+      "h": "Vì sao thiết bị lại quan trọng",
+      "p": [
+        "Thiết bị nào cũng thêm một độ trễ nhỏ giữa thế giới thực và trò chơi. Một màn hình thông thường hiển thị hình mới 60 lần mỗi giây, tức khoảng 17 mili giây một lần, còn màn hình cảm ứng và chuột cũng cần một chút thời gian để báo lần chạm của bạn. Tai nghe không dây và Bluetooth có thể làm âm thanh trễ một phần mười giây hoặc hơn, nên hãy dùng loa hoặc tai nghe có dây cho bài kiểm tra âm thanh.",
+        "Bài kiểm tra này làm hết sức có thể ở phía nó: đổi màn hình và bắt đầu tính giờ trong cùng một khung hình, và tính thời gian lần chạm từ lúc ngón tay hoặc phím của bạn nhấn xuống, chứ không phải từ lúc game kịp xử lý. Để so sánh công bằng với điểm trước đây, hãy dùng cùng một thiết bị mỗi lần."
+      ]
+    },
+    {
+      "h": "Mẹo để phản xạ nhanh hơn",
+      "ol": [
+        "Ngồi thoải mái trước khi bắt đầu: đặt ngón tay ngay trên màn hình, hoặc giữ sẵn trên nút chuột hay phím cách.",
+        "Nhìn vào giữa ô và thả lỏng. Cơ bắp căng cứng sẽ khởi động chậm hơn.",
+        "Đừng cố đoán lúc tín hiệu xuất hiện. Khoảng chờ là ngẫu nhiên, và một lần chạm sớm làm bạn mất nhiều thời gian hơn là được.",
+        "Chơi vài vòng. Hầu hết mọi người nhanh hơn một chút sau khi đã khởi động.",
+        "So sánh các tín hiệu. Nếu điểm âm thanh chậm hơn hẳn điểm màu sắc, hãy kiểm tra xem tai nghe của bạn có phải loại không dây không."
+      ]
+    },
+    {
+      "h": "Phản xạ trong thể thao",
+      "p": [
+        "Trong chạy nước rút, bàn đạp xuất phát đo xem mỗi vận động viên đạp đi nhanh thế nào sau tiếng súng. Theo luật của World Athletics, phản ứng nhanh hơn một phần mười giây bị tính là xuất phát sai, vì nhanh như vậy được coi là đoán mò chứ không phải phản ứng với âm thanh. Trong đua xe, xe xuất phát khi một hàng đèn đỏ tắt sau một khoảng ngẫu nhiên, để tay đua không thể đoán trước chính xác thời điểm – đó cũng là ý tưởng của chế độ đèn xuất phát ở đây."
+      ]
+    },
+    {
+      "h": "Thêm bài kiểm tra kỹ năng",
+      "p": [
+        "Phản xạ nhanh giúp ích trong rất nhiều game. Xem nó áp dụng lên bàn phím thế nào trong [[typing-speed-test]], hoặc đổi tốc độ lấy độ chính xác và vẽ vòng tròn tròn nhất có thể trong [[perfect-circle]]. Còn nhiều thử thách ngắn khác trong [[cat:skill|game kỹ năng]]."
+      ]
+    },
+    {
+      "h": "Câu hỏi thường gặp",
+      "faq": [
+        ["Sao phản xạ của tôi trên điện thoại lại chậm hơn?", "Màn hình cảm ứng cần lâu hơn một chút để ghi nhận lần chạm so với nút chuột hay phím, và nhiều điện thoại còn thêm độ trễ nhỏ của riêng chúng. Hãy so sánh điểm trên cùng một thiết bị."],
+        ["Chạm sớm có bị trừ điểm không?", "Không. Chạm trước tín hiệu chỉ hiện thông báo Quá sớm, và bạn làm lại lượt đó."],
+        ["Sao điểm âm thanh của tôi khác hẳn?", "Một số người phản ứng với âm thanh nhanh hơn, như các nghiên cứu cho thấy, nhưng tai nghe không dây và một số loa điện thoại làm tiếng bíp bị trễ. Hãy thử với loa hoặc tai nghe có dây."],
+        ["ms nghĩa là gì?", "Mili giây, tức phần nghìn giây. 250 ms là một phần tư giây."],
+        ["Điểm cao nhất có được lưu không?", "Có. Điểm trung bình tốt nhất cho từng loại tín hiệu được lưu trong trình duyệt này trên thiết bị này."]
+      ]
+    }
+  ],
+  "nameNote": "Kiểm Tra Phản Xạ: cách gọi phổ biến trong tiếng Việt (\"test phản xạ\", \"kiểm tra thời gian phản xạ\" trên poyo.ai/vi và bài viết của gearvn.com về luyện phản xạ)."
+}

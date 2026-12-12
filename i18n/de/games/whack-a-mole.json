@@ -1,0 +1,80 @@
+{
+  "title": "Hau den Maulwurf",
+  "aka": ["hau den maulwurf", "hau den maulwurf online", "maulwurf spiel", "maulwurf hauen", "maulwurf klopfen", "whack a mole", "whac-a-mole", "maulwurf jagen", "jahrmarkt maulwurf spiel"],
+  "seoTitle": "Hau den Maulwurf – Den Jahrmarkt-Klassiker online spielen",
+  "description": "Hau den Maulwurf gratis online: 30 Sekunden lang tauchen Maulwürfe aus neun Löchern auf. Hau sie, bevor sie abtauchen, und jag deinen Rekord.",
+  "tagline": "Dreißig Sekunden. Neun Löcher. Wie viele Maulwürfe erwischst du?",
+  "time": "1 min",
+  "lede": "Der Jahrmarkt-Klassiker in deinem Browser. Maulwürfe tauchen aus neun Löchern auf, grinsen dich an und verschwinden wieder, und du hast 30 Sekunden, um so viele wie möglich zu hauen. Es beginnt gemütlich und endet in einem Wirbel: In den letzten Sekunden bleibt jeder Maulwurf weniger als eine halbe Sekunde oben, und es können zwei gleichzeitig auftauchen. Dein Rekord wird gespeichert, es gibt also immer noch einen Maulwurf mehr zu schlagen.",
+  "controls": [
+    ["Einen Maulwurf antippen oder anklicken", "Ihn für einen Punkt hauen"],
+    ["Ein leeres Loch antippen oder anklicken", "Nichts Schlimmes passiert, es zählt nur als Fehlschlag"],
+    ["Pause-Button oben", "Die Runde pausieren (pausiert auch von selbst, wenn du den Tab wechselst)"],
+    ["Button „Nochmal spielen“", "Eine neue 30-Sekunden-Runde starten"]
+  ],
+  "sections": [
+    {
+      "h": "So spielst du Hau den Maulwurf",
+      "p": [
+        "Drück auf „Los geht’s“ und behalte die Löcher im Blick. Ein Maulwurf taucht aus einem zufälligen Loch auf und bleibt kurz oben, anfangs weniger als eine Sekunde. Tipp oder klick ihn an, bevor er wieder abtaucht, und du bekommst einen Punkt. Tippst du auf ein leeres Loch, passiert nichts Schlimmes: Es gibt keine Strafe und keinen Zeitverlust, es zählt nur als Fehlschlag, wenn am Ende deine Trefferquote berechnet wird.",
+        "Eine Runde dauert 30 Sekunden, die oben auf dem Bildschirm angezeigt werden. Ist die Zeit abgelaufen, siehst du, wie viele Maulwürfe du erwischt hast, deine Trefferquote, wie viele entkommen sind, und ein Abzeichen für deine Punktzahl. Schlägst du deinen Rekord, wird der neue auf diesem Gerät gespeichert."
+      ]
+    },
+    { "h": "Steuerung", "controls": true },
+    {
+      "h": "So wird die Runde schneller",
+      "p": [
+        "Am Anfang bleibt ein Maulwurf etwa 950 Millisekunden oben, fast eine ganze Sekunde, und es ist immer nur einer gleichzeitig zu sehen. Je länger die Runde dauert, desto kürzer wird dieser Moment, bis ein Maulwurf gegen Ende weniger als 500 Millisekunden oben bleibt, mit nur einer kurzen Pause, bevor der nächste auftaucht.",
+        "Nach etwa 12 Sekunden wechseln sich die Maulwürfe nicht mehr ab: Zwei können gleichzeitig in verschiedenen Löchern oben sein, und du musst entscheiden, welchen du zuerst haust. Die letzten fünf Sekunden erkennst du daran, dass die Uhr rot wird, und die letzten drei ticken hörbar herunter. Halte also den Finger bereit und den Blick auf die mittleren Löcher, von dort erreichst du die Ecken am schnellsten."
+      ]
+    },
+    {
+      "h": "Abzeichen",
+      "table": {
+        "head": ["Abzeichen", "Erwischte Maulwürfe"],
+        "rows": [
+          ["🌱 Keimling", "Unter 10"],
+          ["🐾 Maulwurf-Späher", "10 bis 14"],
+          ["🔨 Geschickter Hauer", "15 bis 19"],
+          ["⚡ Flinke Hände", "20 bis 24"],
+          ["🏆 Maulwurf-Meister", "25 bis 29"],
+          ["👑 Hau-den-Maulwurf-Champion", "30 oder mehr"]
+        ]
+      }
+    },
+    {
+      "h": "Vom Jahrmarkt in den Browser",
+      "p": [
+        "Hau den Maulwurf begann als Jahrmarkt- und Spielhallenautomat. In Japan gab es schon Mitte der 1970er-Jahre einen Automaten, bei dem man Maulwürfe haut, und 1976 baute Aaron Fechter von Creative Engineering in Florida die amerikanische Version. Sein Automat mit einem weichen Hammer und Maulwürfen, die aus einer Reihe von Löchern auftauchten, verbreitete sich auf Jahrmärkten und in Spielhallen auf der ganzen Welt.",
+        "Im Englischen hat das Spiel sogar eine Redewendung hervorgebracht: Man sagt, ein Problem sei wie „Whack-a-Mole“, wenn es nach der Lösung an einer Stelle an einer anderen wieder auftaucht. Die Maulwürfe hier bestehen aus Pixeln statt aus Mechanik, und dein Finger ist der Hammer, aber das Gefühl ist dasselbe, dem Spieler seit 1976 hinterherjagen."
+      ]
+    },
+    {
+      "h": "Tipps für mehr Treffer",
+      "ol": [
+        "Richte den Blick auf das mittlere Loch und behalte das ganze Feld auf einmal im Auge. Bewegungen am Rand nimmst du aus dem Augenwinkel schneller wahr, als wenn du ein einzelnes Loch anstarrst.",
+        "Halte Finger oder Maus knapp über dem Feld, bereit zur Bewegung, statt sie auf Bildschirm oder Tisch abzulegen.",
+        "Beweg dich in geraden Linien von Loch zu Loch und tipp entschlossen. Wildes Wischen schießt über den Maulwurf hinaus und verschenkt den Moment, in dem er oben ist.",
+        "Sind zwei Maulwürfe oben, hau den, der zuerst aufgetaucht ist: Er ist als Nächstes wieder weg.",
+        "Am Handy halt das Gerät in einer Hand und tipp mit einem Finger der anderen. Ein Daumen allein muss sich zu weit über das Feld strecken."
+      ]
+    },
+    {
+      "h": "Weitere Arcade-Spiele",
+      "p": [
+        "Für einen weiteren Test deiner Reaktionen schau im [[reaction-time-test]], wie schnell du tippst, wenn das Signal kommt. Lenkst du lieber, als zu hauen, friss im klassischen [[snake]] Eier und werde länger. Alle schnellen Spiele im Jahrmarkt-Stil findest du unter [[cat:arcade|Arcade-Spiele]]."
+      ]
+    },
+    {
+      "h": "Fragen",
+      "faq": [
+        ["Was passiert, wenn ich auf ein leeres Loch tippe?", "Nichts Schlimmes. Es gibt keine Strafe, und die Uhr läuft ganz normal weiter. Der Tipp zählt als Fehlschlag, der nur die Trefferquote auf dem Ergebnisbildschirm beeinflusst."],
+        ["Wie lange dauert eine Runde?", "30 Sekunden. Die Uhr oben zählt herunter, wird in den letzten fünf Sekunden rot, und die Runde endet genau dort, wo sie steht, wenn die Uhr null erreicht."],
+        ["Werden die Maulwürfe wirklich schneller?", "Ja. Ein Maulwurf bleibt am Anfang etwa 950 Millisekunden oben und gegen Ende weniger als 500 Millisekunden, und nach etwa 12 Sekunden können zwei Maulwürfe gleichzeitig oben sein."],
+        ["Wird mein Rekord gespeichert?", "Ja. Dein Rekord wird in diesem Browser auf diesem Gerät gespeichert und oben auf dem Bildschirm sowie auf der Startkarte angezeigt."],
+        ["Kann ich die Runde pausieren?", "Ja. Nutze den Pause-Button oben. Die Runde pausiert auch von selbst, wenn du zu einem anderen Tab oder einer anderen App wechselst, die Uhr läuft also nie, während du nicht hinschaust."]
+      ]
+    }
+  ],
+  "nameNote": "„Hau den Maulwurf“: der übliche deutsche Name für das Jahrmarkt-Spiel (deutsche Spieleportale und Spielwarenhändler wie mein-deal.com, mobiflip.de); „Whac-A-Mole“ ist eine Marke – englische Schreibweisen nur in aka."
+}

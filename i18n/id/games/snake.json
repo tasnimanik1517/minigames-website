@@ -1,0 +1,73 @@
+{
+  "title": "Game Ular",
+  "aka": ["snake", "game snake", "ular nokia", "game ular nokia", "game ular klasik", "main game ular online", "game ular makan", "snake game"],
+  "seoTitle": "Game Ular – Main Snake Klasik Online Gratis",
+  "description": "Main Game Ular online gratis: ular realistis di lantai hutan. Makan telur, makin panjang, dan pecahkan rekormu dengan geser layar atau tombol panah.",
+  "tagline": "Makan telurnya, makin panjang, jangan gigit ekor sendiri.",
+  "time": "1–5 menit",
+  "lede": "Game Ular klasik dengan ular realistis di habitat aslinya: lantai hutan berumput yang dikelilingi batu. Geser layar atau pakai tombol panah, makan telurnya, dan lihat setiap telur meluncur di sepanjang tubuh si ular. Skor terbaikmu disimpan di perangkatmu.",
+  "controls": [
+    ["Tombol panah atau WASD", "Mengarahkan ular"],
+    ["Ketuk atau geser", "Mengarahkan di HP atau tablet"],
+    ["Space atau P", "Menjeda dan melanjutkan"],
+    ["Enter", "Memulai permainan baru"]
+  ],
+  "sections": [
+    {
+      "h": "Cara main Game Ular",
+      "p": [
+        "Arahkan ular ke telur. Setiap telur bernilai satu poin dan menambah panjang ular satu ruas, dan kamu bisa melihat telur itu meluncur di sepanjang tubuhnya setelah ditelan.",
+        "Ular tidak pernah berhenti bergerak, dan makin cepat sedikit setiap kali makan telur. Permainan berakhir kalau ular menabrak batu di pinggir papan atau tubuhnya sendiri."
+      ]
+    },
+    { "h": "Kontrol", "controls": true },
+    {
+      "h": "Klasik atau Tanpa Dinding?",
+      "dl": [
+        ["Klasik", "Papan dikelilingi batu. Sentuh batunya dan permainan selesai. Inilah cara main yang asli."],
+        ["Tanpa Dinding", "Rumput tinggi menggantikan batu. Keluar dari satu sisi papan dan kamu muncul lagi di sisi seberang, jadi cuma ekormu sendiri yang bisa menghentikanmu. Mode yang pas untuk latihan main lama."]
+      ],
+      "p": [
+        "Setiap mode menyimpan skor terbaiknya sendiri, jadi kamu bisa mencoba keduanya tanpa kehilangan rekor."
+      ]
+    },
+    {
+      "h": "Telur emas",
+      "p": [
+        "Setiap telur ketujuh memunculkan telur emas yang dikelilingi lingkaran. Lingkaran itu habis dalam sekitar lima detik. Raih telurnya tepat waktu dan kamu dapat 5 poin bonus. Telur emas tidak menambah panjang ular, jadi layak dikejar meskipun papan sudah penuh sesak."
+      ]
+    },
+    {
+      "h": "Tips dapat skor lebih tinggi",
+      "ul": [
+        "Rencanakan belokan beberapa kotak ke depan. Di kecepatan tertinggi reaksimu bakal telat, jadi siapkan setiap belokan lebih awal.",
+        "Kalau ular sudah panjang, bergeraklah memutar dengan rapi di sepanjang pinggir. Dengan begitu bagian tengah tetap kosong untuk telur berikutnya.",
+        "Sebelum masuk ke celah sempit, pastikan ada jalan keluarnya.",
+        "Kamu bisa menekan dua arah dengan cepat, misalnya atas lalu kanan, untuk putar balik dengan tajam. Game ini mengingat keduanya.",
+        "Kalau butuh istirahat, tekan Space. Permainan juga berhenti sendiri kalau kamu pindah tab."
+      ]
+    },
+    {
+      "h": "Asal-usul Game Ular",
+      "p": [
+        "Idenya berawal dari game arcade Blockade tahun 1976. Snake menjadi hit di seluruh dunia pada 1997, ketika Nokia memasang satu versinya di ponsel mereka, dan sejak itu terus menjadi game singkat favorit banyak orang."
+      ]
+    },
+    {
+      "h": "Game lain yang bisa dicoba",
+      "p": [
+        "Suka game yang menguji refleks? Cari tahu seberapa cepat kamu sebenarnya di [[reaction-time-test]], atau coba tantangan yang lebih santai di [[block-puzzle]]. Masih ada game cepat lainnya di [[cat:arcade|game arcade]] dan [[cat:classic|game klasik]]."
+      ]
+    },
+    {
+      "h": "Pertanyaan",
+      "faq": [
+        ["Bisakah aku main Game Ular di HP?", "Bisa. Ketuk papan ke arah yang ingin kamu tuju, atau geser di mana saja di papan untuk berbelok. Game ini jalan di semua browser HP modern."],
+        ["Kenapa telur, bukan apel?", "Ular sungguhan tidak makan buah, tapi banyak ular memang makan telur. Versi ini berlatar di habitat asli ular, jadi makanannya pun yang benar-benar dicari ular."],
+        ["Apakah skor terbaikku disimpan?", "Skor terbaikmu disimpan di browser pada perangkat ini, terpisah untuk setiap mode. Kalau data browser dihapus, skornya ikut ter-reset."],
+        ["Apakah aku perlu mengunduh sesuatu?", "Tidak. Game Ular jalan langsung di browsermu, tanpa perlu instal apa pun dan tanpa membuat akun."]
+      ]
+    }
+  ],
+  "nameNote": "Game Ular: Poki Indonesia memakai judul kategori \"Game Ular\" (poki.com/id/ular); \"snake\" dan \"ular nokia\" masuk aka."
+}

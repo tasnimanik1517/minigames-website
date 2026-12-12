@@ -265,7 +265,7 @@
     overlay.append(h('div', { class: 'mg-card', role: 'dialog', 'aria-label': 'Ping Pong' },
       h('div', { class: 'pg-badge', 'aria-hidden': 'true', text: '🏓' }),
       h('h2', { class: 'mg-title', text: 'Ping Pong' }),
-      h('p', { class: 'mg-sub', text: 'The original arcade duel: bounce the ball past the computer paddle. First to 7 wins the match — drag, or use the arrow keys.' + (wins ? ' You have won ' + wins + (wins === 1 ? ' match.' : ' matches.') : '') }),
+      h('p', { class: 'mg-sub', text: 'The original arcade duel: bounce the ball past the computer paddle. First to 7 wins the match — drag, or use the arrow keys.' + (wins === 1 ? ' You have won 1 match.' : wins ? ' You have won ' + wins + ' matches.' : '') }),
       play));
     overlay.hidden = false;
   }

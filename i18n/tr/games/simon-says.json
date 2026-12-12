@@ -1,0 +1,83 @@
+{
+  "title": "Simon Der Ki",
+  "aka": ["simon says", "simon says oyunu", "simon oyunu", "renk hafıza oyunu", "renk sırası oyunu", "sırayı tekrarla oyunu", "hafıza oyunu renkler", "ışıklı hafıza oyunu", "simon diyor ki"],
+  "seoTitle": "Simon Der Ki – Klasik Renk Hafıza Oyununu Oyna",
+  "description": "Simon Der Ki'yi ücretsiz oyna: dört renkli düğmenin yanışını izle, sonra sırayı tekrarla. Her tur bir adım daha ekliyor — ne kadar dayanabilirsin?",
+  "tagline": "Sırayı izle. Aynen tekrarla. Şaşırma.",
+  "time": "2 dk",
+  "lede": "1978'in masaüstü klasiği, şimdi tarayıcında. Dört büyük renkli düğme, her biri kendi notasıyla bir sıra hâlinde yanıyor ve senin işin bu sırayı birebir tekrarlamak. İlk turda tek bir ışık var. Her tur bir adım daha ekliyor ve sıra uzadıkça biraz daha hızlı çalınıyor. Tek bir yanlış düğme ve sıra bozulur — elinden kaçmadan önce kaç tur tekrarlayabilirsin?",
+  "controls": [
+    ["Bir düğmeye dokun ya da tıkla", "Düğmeyi yak ve notasını çal"],
+    ["1–4 tuşları ya da ok tuşları", "Sırasıyla yeşil, kırmızı, sarı ve mavi"],
+    ["Üstteki duraklat düğmesi", "Oyunu duraklat (sekme değiştirirsen oyun kendiliğinden de durur)"],
+    ["Tekrar oyna düğmesi", "Birinci turdan yeni bir sırayla başla"]
+  ],
+  "sections": [
+    {
+      "h": "Simon Der Ki nasıl oynanır?",
+      "p": [
+        "İzlemeye başla düğmesine bastığında düğmeler çalmaya başlar. Yeşil, kırmızı, sarı ve mavi, her biri kendi notasıyla, aklında tutman gereken bir sırayla tek tek yanar. Sıra bittiğinde mesaj senin sıran olduğunu söyler: düğmelere tam olarak aynı sırayla dokun.",
+        "Doğru yaparsan sıranın sonuna yeni bir adım eklenir; yani ikinci tur iki ışık, üçüncü tur üç ışık olur ve bu böyle devam eder. Yanlış düğmeye dokunursan oyun olduğun yerde biter; tekrarladığın tur sayısını ve hafızan için bir rozet görürsün. Rekorun bu cihaza kaydedilir."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kontroller"
+    },
+    {
+      "h": "Sıra nasıl uzar?",
+      "p": [
+        "İlk sıra tek bir ışıktır, yani herkes başarıyla başlar. Her tur sonuna tam olarak bir adım ekler; bu da sıranın asla sürpriz olmadığı anlamına gelir: en yeni ışık dışında her şeyi zaten tekrarlamışsındır.",
+        "Sıra uzadıkça biraz daha hızlı da çalınır. İlk ışıklar yarım saniyeden biraz fazla yanık kalır; ilerleyen turlarda her ışık saniyenin üçte birine yaklaşır. Işıklar arasındaki boşluk aynı kalır, böylece notalar hızlansa da ritim sabit kalır."
+      ]
+    },
+    {
+      "h": "Simon rozetleri",
+      "table": {
+        "head": ["Rozet", "Tekrarlanan tur"],
+        "rows": [
+          ["🌱 İlk Adım", "3'ün altı"],
+          ["👀 Sıra Gözcüsü", "3–5"],
+          ["🧠 Hafıza Bekçisi", "6–8"],
+          ["🎵 Melodi Takipçisi", "9–11"],
+          ["⚡ Sıra Yıldızı", "12–15"],
+          ["👑 Simon Şampiyonu", "16 ve üzeri"]
+        ]
+      }
+    },
+    {
+      "h": "Her şeyi başlatan oyuncak",
+      "p": [
+        "Simon, 1978'de Milton Bradley tarafından piyasaya sürüldü; tasarımcıları ilk ev video oyun konsolunun mühendisi Ralph Baer ile Howard J. Morrison'dı. Masaüstü oyuncağın dört büyük renkli düğmesi vardı — yeşil, kırmızı, sarı ve mavi — her biri farklı bir nota çalıyordu ve oyunculardan çaldığı sırayı tekrarlamaları isteniyordu. Anında büyük bir başarı oldu: ilk üretim tükendi ve oyuncak o günden beri bir şekilde üretilmeye devam ediyor.",
+        "Buradaki dört nota, orijinalinde kullanılanlarla aynı: yeşil en ince, mavi en kalın notayı çalar. Psikologlar sonradan bu oyunun kısa süreli hafıza için düzgün bir test olduğunu fark etti — çoğu insan yaklaşık yedi adımı rahatça aklında tutabilir; sıranın zorlaşmaya başladığı yer de tam orası. On tura ulaşmak, çoğu insanın tek dinleyişte tekrarlayabileceğinden fazlasını hatırladığın anlamına gelir."
+      ]
+    },
+    {
+      "h": "Daha uzun sıraları hatırlamak için ipuçları",
+      "ol": [
+        "Renkler yandıkça onları yüksek sesle ya da içinden söyle: yeşil, kırmızı, sarı. Sırayı kelimeler olarak duymak, hafızana onu tutmanın ikinci bir yolunu verir.",
+        "Yanan düğmeye değil, alanın ortasına bak. Ortadan dört düğmeyi birden görebilirsin ve ışığın peşinden koşarken ipin ucunu kaçırmazsın.",
+        "Sırayı, bir telefon numarasını hatırlar gibi üçlü ya da dörtlü gruplara böl. On iki adımlık bir sıra, sadece üç kısa gruptur.",
+        "Sıran geldiğinde acele etme. Düğmeler seni bekler; bir nefes al, sırayı kafanda bir kez çal, sonra dokunmaya başla.",
+        "Telefonda cihazı sabit tut ve işaret parmağınla dokun. Büyük düğmeler hataya göz yumar, ama alanın öbür ucuna uzanan bir başparmak yummaz."
+      ]
+    },
+    {
+      "h": "Daha fazla hafıza oyunu",
+      "p": [
+        "Hafızanı sınayacak başka bir oyun için [[memory-match]] ile kartları çevir ve bütün çiftleri bul. Hafıza yerine reflekslerini sınamak istersen [[reaction-time-test]] oyununda ne kadar hızlı dokunabildiğini gör. Eski favorilerin hepsini [[cat:classic|klasik oyunlar]] bölümünde bulabilirsin."
+      ]
+    },
+    {
+      "faq": [
+        ["İlk sıra ne kadar uzun?", "Tek bir ışık. Birinci tur tek düğmedir, ikinci tur ikinci bir ışık ekler ve ondan sonraki her tur, zaten bildiğin sıranın sonuna tam olarak bir adım daha ekler."],
+        ["Sıra hızlanıyor mu?", "Evet, biraz. Her ışık başta yarım saniyeden biraz fazla, ilerleyen turlarda ise saniyenin üçte birine yakın yanık kalır. Işıklar arasındaki boşluk aynı kalır, yani ritim sabittir."],
+        ["Yanlış düğmeye dokunursam ne olur?", "Oyun anında biter. Zaten tekrarladığın turlar senin kalır; sonuç kartı rozetini ve şimdiye kadarki rekorunu gösterir."],
+        ["Klavyeyle oynayabilir miyim?", "Evet. 1'den 4'e kadar tuşlar sırasıyla yeşil, kırmızı, sarı ve maviyi yakar; ok tuşları da aynı işi görür: yukarı yeşil, sağ kırmızı, aşağı sarı, sol mavi."],
+        ["En yüksek skorum kaydediliyor mu?", "Evet. En çok tekrarladığın tur sayısı bu cihazdaki bu tarayıcıya kaydedilir; ekranın üstünde ve başlangıç kartında gösterilir."]
+      ],
+      "h": "Sorular"
+    }
+  ],
+  "nameNote": "\"Simon Der Ki\": Türkçede yerleşik bir ad yok, Türkçe sitelerde oyun İngilizce \"Simon\"/\"Simon Says\" adıyla geçiyor (boardgamefyi Türkçe sayfası); İngilizce adın doğal Türkçe karşılığı seçildi, \"simon says\" ve \"renk hafıza oyunu\" aka'da."
+}

@@ -1,0 +1,109 @@
+{
+  "title": "Jogo da Velha",
+  "aka": [
+    "jogo da velha online",
+    "jogo da velha contra o computador",
+    "jogo da velha 2 jogadores",
+    "jogo da velha grátis",
+    "velha",
+    "x e o",
+    "jogo do galo",
+    "tic tac toe"
+  ],
+  "seoTitle": "Jogo da Velha – Jogar Online contra o PC ou a 2 Jogadores",
+  "description": "Jogue Jogo da Velha grátis contra o computador (Fácil, Médio ou Difícil imbatível) ou com um amigo, online pelo link ou no mesmo aparelho. Sem baixar.",
+  "tagline": "Três em linha vence. Você consegue encarar o modo Difícil?",
+  "time": "1 min",
+  "lede": "O jogo do X e do O contra um computador com três níveis de dificuldade, ou contra um amigo na mesma tela. O modo Difícil nunca perde, então dar velha já é uma vitória.",
+  "controls": [
+    [
+      "Clique ou toque",
+      "Marcar sua jogada"
+    ],
+    [
+      "1 a 9",
+      "Marcar uma casa (1 é a de cima à esquerda)"
+    ],
+    [
+      "Setas e depois Enter",
+      "Andar entre as casas e marcar"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Regras",
+      "p": [
+        "Os jogadores se revezam marcando seu símbolo, X ou O, numa grade 3×3. Quem fizer três em linha primeiro, na horizontal, na vertical ou na diagonal, vence. Se as nove casas forem preenchidas sem nenhuma linha, a rodada dá velha.",
+        "Nesta versão você é o X contra o computador. Quem começa se alterna a cada rodada, então às vezes é o computador que começa."
+      ]
+    },
+    {
+      "h": "Controles",
+      "controls": true
+    },
+    {
+      "h": "Como nunca perder",
+      "p": [
+        "O jogo da velha perfeito sempre termina empatado. Para jogar perfeito, percorra esta lista a cada jogada e faça a primeira que se encaixar:"
+      ],
+      "ol": [
+        "Vença: se você tem duas em linha e a terceira casa está livre, ocupe.",
+        "Bloqueie: se o adversário tem duas em linha, ocupe a terceira casa.",
+        "Garfo: faça uma jogada que crie duas linhas de duas ao mesmo tempo. Só uma pode ser bloqueada.",
+        "Bloqueie o garfo: se o adversário pode fazer um garfo na próxima jogada, impeça, de preferência fazendo duas em linha você mesmo para que ele tenha que responder.",
+        "Ocupe o centro.",
+        "Se o adversário estiver num canto, ocupe o canto oposto.",
+        "Ocupe qualquer canto livre.",
+        "Ocupe qualquer casa livre da lateral."
+      ]
+    },
+    {
+      "h": "Níveis de dificuldade",
+      "dl": [
+        [
+          "Fácil",
+          "Quase sempre aleatório. Às vezes enxerga uma jogada vencedora e raramente bloqueia as suas. Bom para aprender ou para os pequenos."
+        ],
+        [
+          "Médio",
+          "Vence quando vê a chance e geralmente bloqueia suas linhas, mas pode cair num garfo."
+        ],
+        [
+          "Difícil",
+          "Analisa todas as partidas possíveis antes de jogar, então nunca perde. Seu objetivo é dar velha."
+        ]
+      ]
+    },
+    {
+      "h": "Um jogo muito antigo",
+      "p": [
+        "Jogos de três em linha existem há muito tempo. No Império Romano se jogava uma versão chamada terni lapilli, e na Grã-Bretanha o jogo até hoje se chama noughts and crosses.",
+        "Em 1952, uma versão chamada OXO foi programada no computador EDSAC, na Universidade de Cambridge. É um dos primeiros videogames da história."
+      ]
+    },
+    {
+      "h": "Mais jogos para experimentar",
+      "p": [
+        "Pronto para um tabuleiro maior? O [[tic-tac-toe-4x4-4-in-a-row]] é o mesmo jogo numa grade 4×4, em que quatro em linha vence. Para outro jogo com um amigo na mesma tela, experimente [[rock-paper-scissors]] ou revezem no [[memory-match]]. Há mais jogos para dois em [[cat:two-player|jogos de 2 jogadores]] e mais jogos de raciocínio em [[cat:strategy|jogos de estratégia]]."
+      ]
+    },
+    {
+      "h": "Perguntas",
+      "faq": [
+        [
+          "Como eu jogo com um amigo?",
+          "De dois jeitos. Para jogar online, toque em Jogar online embaixo do tabuleiro e mande o link para o seu amigo: a partida começa assim que ele abrir, e vocês podem continuar jogando rodadas juntos. Para dividir o mesmo aparelho, abra as opções e escolha 2 jogadores. O X começa, depois o O."
+        ],
+        [
+          "Qual é a melhor primeira jogada?",
+          "O centro, seguido de um canto. Os dois te dão o maior número de jeitos de fazer três em linha."
+        ],
+        [
+          "Meu placar fica salvo?",
+          "Sim. Vitórias, derrotas e empates são contados no seu aparelho, separados por modo e por dificuldade."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Jogo da Velha: nome brasileiro do tic tac toe (Wikipédia em português \"Jogo da velha\"; \"jogo do galo\" é o nome em Portugal, no aka)."
+}

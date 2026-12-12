@@ -1,0 +1,75 @@
+{
+  "title": "Ping Pong",
+  "aka": ["game ping pong", "ping pong online", "game tenis meja", "tenis meja online", "game pingpong", "pong", "game pong lawan komputer", "game ping pong retro"],
+  "seoTitle": "Ping Pong – Game Retro Lawan Komputer Online Gratis",
+  "description": "Main Ping Pong gratis: duel papan pemukul retro melawan komputer. Lewatkan bola dari papan CPU — yang pertama meraih 7 poin menang. Tanpa unduh.",
+  "tagline": "Duel papan pemukul retro. Yang pertama meraih 7 menang.",
+  "time": "2 menit",
+  "lede": "Game yang mengawali segalanya: satu bola, dua papan pemukul, dan adu cepat meraih 7 poin. Kamu menjaga sisi bawah meja, komputer menjaga sisi atas, dan setiap reli sedikit lebih cepat dari sebelumnya. Geser papanmu — atau kendalikan dengan tombol panah — dan kirim bola ke tempat yang tidak dijaga komputer.",
+  "controls": [
+    ["Geser dengan mouse atau jari", "Menggerakkan papanmu ke kiri dan kanan"],
+    ["Tombol panah atau A / D", "Menggeser papan"],
+    ["Tombol jeda di bagian atas", "Menghentikan pertandingan sejenak"]
+  ],
+  "sections": [
+    {
+      "h": "Cara main Ping Pong",
+      "p": [
+        "Tekan tombol mulai dan bola diservis dari tengah. Geser papanmu untuk menyambutnya dan pantulkan kembali ke sisi komputer. Kalau bola lolos dari papan komputer, kamu dapat poin; kalau lolos dari papanmu, komputer yang dapat poin. Siapa pun yang lebih dulu meraih 7 poin memenangkan pertandingan.",
+        "Bola makin cepat setiap kali kena papan, jadi reli dimulai santai dan berakhir panik. Titik bola mengenai papanmu menentukan arah berikutnya: kena bagian tengah, bola melaju lurus; kena ujungnya, bola melesat dengan sudut tajam. Manfaatkan itu untuk mengincar pojok yang tak terjangkau komputer."
+      ]
+    },
+    { "controls": true, "h": "Kontrol" },
+    {
+      "h": "Cara menghitung skor",
+      "p": [
+        "Setiap reli berakhir dengan satu poin untuk salah satu pihak. Tidak ada nyawa dan tidak ada kesempatan kedua — pertandingan murni adu cepat meraih 7 poin, dan papan skor di tengah meja terus mencatatnya dari awal sampai akhir."
+      ],
+      "table": {
+        "head": ["Kejadian", "Poin"],
+        "rows": [
+          ["Bola lolos dari papan komputer", "Kamu dapat 1 poin"],
+          ["Bola lolos dari papanmu", "CPU dapat 1 poin"],
+          ["Pihak pertama yang meraih 7 poin", "Memenangkan pertandingan"],
+          ["Reli terpanjangmu", "Ditampilkan di kartu hasil"]
+        ]
+      }
+    },
+    {
+      "h": "Video game pertama yang dimainkan banyak orang",
+      "p": [
+        "Pong dirilis Atari pada 1972 dan menjadi video game pertama yang sukses secara komersial. Nolan Bushnell dan Allan Alcorn membuatnya sebagai latihan — game tenis meja sederhana dengan dua papan pemukul dan bola kotak — dan prototipe pertamanya, yang dipasang di sebuah bar di Sunnyvale, California, mendapat begitu banyak koin sampai kotak koinnya macet dalam hitungan hari.",
+        "Game itu berhasil karena siapa pun bisa memahaminya dalam lima detik: gerakkan papan, pukul bola, jangan biarkan bola lewat. Kesederhanaan itu menjadikan Pong cetak biru bagi seluruh era arcade, dan sampai sekarang masih menjadi game reli paling murni yang bisa kamu mainkan — tanpa power-up, tanpa level, hanya kamu, bola, dan papan di seberang sana."
+      ]
+    },
+    {
+      "h": "Tips mengalahkan komputer",
+      "ol": [
+        "Tetaplah di dekat tengah saat bola ada di sisi komputer: dari tengah kamu bisa menjangkau kedua pojok tepat waktu.",
+        "Bidik dengan ujung papanmu. Bola yang dipukul dekat ujung melesat dengan sudut curam yang sulit dijangkau komputer.",
+        "Jangan mengejar bola — bergeraklah lebih awal. Perhatikan ke mana bola menuju, bukan posisinya sekarang.",
+        "Saat reli makin cepat, lakukan penyesuaian kecil. Gerakan besar yang menyapu justru kebablasan dan membuat sisi mejamu terbuka.",
+        "Komputer kembali ke tengah saat bola sedang menuju ke arahmu. Pukulan bersudut tajam tepat setelah kamu mengembalikan bola akan menangkapnya di posisi yang salah."
+      ]
+    },
+    {
+      "h": "Game arcade lainnya",
+      "p": [
+        "Kalau suka memantulkan bola, bersihkan tembok di [[brick-breaker]] atau jaga burung tetap di udara di [[flying-bird]]. Untuk uji refleks yang lebih cepat, coba [[dino-runner]]. Semua game arcade ada di [[cat:arcade|game arcade]]."
+      ]
+    },
+    {
+      "h": "Pertanyaan",
+      "faq": [
+        ["Bagaimana cara menggerakkan papan?", "Geser dengan mouse atau jari di mana saja di meja, atau pakai tombol panah Kiri dan Kanan (A dan D juga bisa)."],
+        ["Berapa poin untuk memenangkan pertandingan?", "Yang pertama meraih 7. Tidak ada nyawa — setiap reli berakhir dengan satu poin untuk salah satu pihak."],
+        ["Apakah bolanya makin cepat?", "Ya. Bola sedikit lebih cepat setiap kali kena papan, jadi reli panjang berubah menjadi ujian refleks yang sesungguhnya."],
+        ["Bisakah aku membidik bola?", "Bisa. Titik bola mengenai papanmu menentukan sudutnya: bagian tengah membuatnya lurus, ujung-ujungnya membuatnya melesat dengan sudut tajam."],
+        ["Apakah jumlah kemenanganku disimpan?", "Ya. Jumlah pertandingan yang kamu menangkan disimpan di browser ini pada perangkat ini dan ditampilkan di bagian atas layar."],
+        ["Bisakah pertandingan dijeda?", "Bisa. Tombol jeda membekukan bola di tengah lajunya, dan permainan juga berhenti sendiri kalau kamu pindah ke tab atau aplikasi lain."],
+        ["Apakah ini Pong resmi?", "Bukan. Ping Pong adalah game buatan kami sendiri untuk situs ini, terinspirasi dari genre klasik. Game ini tidak berafiliasi dengan maupun didukung oleh Atari. Pong adalah merek dagang milik pemiliknya."]
+      ]
+    }
+  ],
+  "nameNote": "Ping Pong: sebutan sehari-hari orang Indonesia untuk tenis meja (KBBI: pingpong) dan dipakai Poki Indonesia untuk game sejenis; \"tenis meja\" dan Pong (merek dagang) masuk aka."
+}

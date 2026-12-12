@@ -1,0 +1,81 @@
+{
+  "title": "Petits chevaux",
+  "aka": ["ludo", "jeu des petits chevaux", "petits chevaux en ligne", "ludo en ligne", "jeu de dada", "petits chevaux contre l'ordinateur", "petits chevaux à plusieurs", "ludo king"],
+  "seoTitle": "Petits chevaux – Jouez au Ludo en ligne gratuit",
+  "description": "Petits chevaux (Ludo) en ligne gratuit : lancez le dé, ramenez vos 4 pions et capturez vos rivaux. Contre l'ordinateur ou à 2–4 sur un appareil.",
+  "tagline": "Faites un six, faites le tour du plateau, ramenez vos quatre pions.",
+  "time": "10–20 min",
+  "lede": "Le jeu de société en famille avec lequel tout le monde a grandi, gratuit dans votre navigateur. Lancez le dé, sortez vos pions sur un six, faites-leur faire le tour du plateau et ramenez-les tous les quatre à la maison avant les autres. Tombez sur un adversaire pour le renvoyer à sa base, ou réfugiez-vous sur une étoile où personne ne peut vous toucher. Jouez contre l'ordinateur, face à un ou trois adversaires, ou faites passer le téléphone entre deux, trois ou quatre amis sur le même appareil.",
+  "controls": [
+    ["Touchez le dé ou appuyez sur Espace", "Lancer le dé"],
+    ["Touchez un pion qui brille", "Déplacer ce pion"],
+    ["Touches 1 à 4", "Choisir un pion au clavier"],
+    ["P ou Esc", "Mettre la partie en pause"]
+  ],
+  "sections": [
+    {
+      "h": "Comment jouer aux petits chevaux",
+      "p": [
+        "Chaque joueur a quatre pions qui attendent dans sa base de couleur, dans un coin du plateau. À votre tour, vous lancez le dé. Il vous faut un 6 pour sortir un pion sur votre case de départ colorée ; ensuite, chaque lancer fait avancer un pion d'autant de cases, dans le sens des aiguilles d'une montre autour du plateau.",
+        "Quand un pion a fait tout le tour, il entre dans le couloir de sa couleur qui mène au centre du plateau. Le premier joueur qui amène ses quatre pions dans le triangle d'arrivée, au centre, gagne la partie."
+      ]
+    },
+    { "h": "Commandes", "controls": true },
+    {
+      "h": "Les règles de ce jeu",
+      "ul": [
+        "Un 6 fait sortir un pion de la base, et un 6 vous donne toujours un lancer de plus.",
+        "Trois 6 d'affilée et votre tour s'arrête immédiatement.",
+        "Arrivez pile sur le pion d'un adversaire pour le capturer : il retourne à sa base, et vous rejouez.",
+        "Les cases de départ colorées et les étoiles grises sont des cases protégées. Personne ne peut y être capturé.",
+        "Il faut le nombre exact pour arriver au centre. Si un lancer ferait dépasser le centre à un pion, ce pion ne peut pas bouger.",
+        "Ramener un pion à l'arrivée vous donne aussi un lancer de plus.",
+        "Si vous n'avez aucun coup possible, la main passe au joueur suivant."
+      ]
+    },
+    {
+      "h": "Modes de jeu",
+      "dl": [
+        ["Vous contre l'ordinateur", "Vous jouez les rouges contre un ordinateur qui joue les jaunes, assis en face. L'ordinateur joue de façon réfléchie : il capture quand il le peut et met ses pions à l'abri."],
+        ["Vous contre 3 ordinateurs", "Une partie complète à quatre couleurs contre trois joueurs contrôlés par l'ordinateur. Plus de pions sur le plateau, c'est plus de captures et plus de chaos."],
+        ["2, 3 ou 4 joueurs", "Tout le monde joue sur le même téléphone, la même tablette ou le même ordinateur, et lance le dé à tour de rôle. La couleur du point à côté du message indique à qui c'est le tour."]
+      ]
+    },
+    {
+      "h": "Astuces pour gagner aux petits chevaux",
+      "ol": [
+        "Sortez vos pions tôt. Avec plus de pions sur le plateau, vous avez plus de choix à chaque lancer.",
+        "Ne vous arrêtez pas juste devant un adversaire. Un pion situé une à six cases devant un rival peut être capturé à son prochain lancer.",
+        "Profitez des cases protégées. Les étoiles et les cases de départ sont parfaites pour attendre.",
+        "Répartissez les risques. Faire faire tout le tour à un seul pion laisse les autres coincés à la base quand vous faites un 6.",
+        "Capturez dès que vous le pouvez, surtout un pion qui a presque fait tout le tour. C'est ce qui coûte le plus à votre adversaire.",
+        "Près de l'arrivée, pensez au compte exact. Gardez un pion à quelques cases du centre pour que les petits lancers restent utiles."
+      ]
+    },
+    {
+      "h": "D'où vient le Ludo",
+      "p": [
+        "Le Ludo, cousin des petits chevaux français, vient du pachisi, un jeu de course pratiqué en Inde depuis des siècles, et resté célèbre pour ses plateaux géants dans les cours des palais, où des personnes servaient de pions. Une version simplifiée, avec un dé et un plateau carré, a été brevetée en Angleterre en 1896 sous le nom de Ludo, du latin « je joue ».",
+        "C'est aujourd'hui l'un des jeux de société les plus joués au monde, surtout en Asie du Sud, où il fait le bonheur des familles et des amis, et où beaucoup le connaissent sous le nom de Ludu."
+      ]
+    },
+    {
+      "h": "Plus de jeux à essayer",
+      "p": [
+        "Pour un autre jeu de plateau à partager avec un ami sur un seul écran, essayez [[four-in-a-row]] ou le [[tic-tac-toe]]. D'autres jeux pour deux vous attendent dans [[cat:two-player|jeux à 2 joueurs]], et d'autres classiques dans [[cat:board|jeux de société]]."
+      ]
+    },
+    {
+      "h": "Questions",
+      "faq": [
+        ["Peut-on jouer aux petits chevaux entre amis ?", "Oui. Choisissez 2, 3 ou 4 joueurs et jouez chacun votre tour sur le même appareil. À son tour, chaque joueur touche le dé, puis le pion qu'il veut déplacer."],
+        ["Peut-on jouer aux petits chevaux contre l'ordinateur ?", "Oui. Choisissez de jouer contre un ou trois adversaires contrôlés par l'ordinateur. L'ordinateur capture vos pions dès qu'il le peut : méfiez-vous."],
+        ["Faut-il un 6 pour commencer ?", "Oui. Un pion ne peut quitter sa base que sur un 6, et chaque 6 vous donne un lancer de plus."],
+        ["Quelles cases sont protégées ?", "Les cases de départ colorées et les cases marquées d'une étoile grise. Un pion sur une case protégée ne peut pas être capturé."],
+        ["Les petits chevaux sont-ils gratuits ici ?", "Oui. Le jeu est gratuit dans votre navigateur, sur téléphone, tablette ou ordinateur, sans rien à télécharger ni compte à créer."],
+        ["Est-ce le jeu officiel Ludo King ?", "Non. C'est notre propre version du jeu de société traditionnel, créée pour ce site. Elle n'a aucun lien avec une quelconque appli de Ludo."]
+      ]
+    }
+  ],
+  "nameNote": "« Petits chevaux » : nom sous lequel ce jeu de course est connu en France et en Belgique (article « Jeu des petits chevaux » de Wikipédia en français, portails comme Gralon « Les petits chevaux en ligne ») ; « ludo » et « jeu de dada » vont dans aka."
+}

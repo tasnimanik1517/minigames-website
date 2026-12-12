@@ -1,0 +1,90 @@
+{
+  "title": "Łączenie owoców",
+  "aka": ["gra arbuzowa", "gra w arbuza", "arbuz gra", "łączenie owoców gra", "suika", "suika game", "owoce łączenie arbuz", "zrzucanie owoców", "merge fruits"],
+  "seoTitle": "Łączenie owoców – gra arbuzowa online za darmo",
+  "description": "Łączenie owoców online za darmo: wrzucaj owoce do słoika, łącz dwa takie same w większy owoc i buduj łańcuchy połączeń aż do arbuza.",
+  "tagline": "Wrzuć, zderz, połącz, wyhoduj arbuza.",
+  "time": "5–15 min",
+  "lede": "Sprężysta, soczysta łamigłówka z prawdziwą fizyką. Wrzucaj małe owoce do słoika; gdy dwa takie same się zetkną, zgniatają się w następny, większy owoc, a jedno połączenie może uruchomić kolejne. Wspinaj się po drabinie od maleńkiej borówki do wielkiego arbuza, zanim słoik się przepełni.",
+  "controls": [
+    ["Rusz myszą lub palcem", "Celowanie owocem nad słoikiem"],
+    ["Kliknij lub oderwij palec", "Zrzucenie owocu"],
+    ["Strzałki lub A i D", "Celowanie klawiaturą"],
+    ["Space, Enter lub strzałka w dół", "Zrzucenie"]
+  ],
+  "sections": [
+    {
+      "h": "Jak grać w Łączenie owoców",
+      "p": [
+        "Wyceluj owocem u góry słoika i go zrzuć. Owoce toczą się, zderzają i układają jak prawdziwe przedmioty. Gdy dwa owoce tego samego rodzaju się zetkną, łączą się w jeden owoc o rozmiar większy, dokładnie tam, gdzie się spotkały, a w słoiku robi się miejsce.",
+        "Wrzucasz zawsze tylko pięć najmniejszych owoców; wszystko większe trzeba wyhodować, łącząc. Gra kończy się, gdy owoce spiętrzą się ponad przerywaną linię u góry i zostaną tam przez około dwie sekundy. Najpierw linia miga na czerwono jako ostrzeżenie."
+      ]
+    },
+    { "h": "Sterowanie", "controls": true },
+    {
+      "h": "Drabina owoców i punkty",
+      "p": [
+        "Każde połączenie daje tyle punktów, ile jest wart owoc, który powstaje. Pasek pod słoikiem pokazuje całą drabinę i podświetla każdy owoc, który udało ci się zrobić w tej grze."
+      ],
+      "table": {
+        "head": ["Stopień", "Owoc", "Punkty za jego zrobienie"],
+        "rows": [
+          ["1", "Borówka", "Wrzucana"],
+          ["2", "Wiśnia", "3"],
+          ["3", "Truskawka", "6"],
+          ["4", "Limonka", "10"],
+          ["5", "Śliwka", "15"],
+          ["6", "Pomarańcza", "21"],
+          ["7", "Jabłko", "28"],
+          ["8", "Brzoskwinia", "36"],
+          ["9", "Mango", "45"],
+          ["10", "Kokos", "55"],
+          ["11", "Melon", "66"],
+          ["12", "Arbuz", "78"],
+          ["Dwa arbuzy", "Oba znikają", "200"]
+        ]
+      }
+    },
+    {
+      "h": "Łańcuchy i kombinacje",
+      "p": [
+        "Nowy owoc pojawia się tam, gdzie spotkali się jego dwaj „rodzice”, i jest większy od każdego z nich, więc często ląduje przy innym owocu swojego rozmiaru i łączy się znowu. Trzy lub więcej połączeń w ciągu około sekundy liczy się jako kombinacja, a każde połączenie w kombinacji daje podwójne punkty.",
+        "Następny owoc widać u góry, więc zawsze wiesz, co nadchodzi. Najczęściej trafiają się borówki i wiśnie; śliwka, największy owoc, jaki można wrzucić, pojawia się mniej więcej raz na dwadzieścia razy."
+      ]
+    },
+    {
+      "h": "Porady na duży wynik",
+      "ol": [
+        "Buduj w jednym rogu. Trzymaj największy owoc na dole z jednej strony i pozwól, by rozmiary malały w miarę oddalania się od niego, jak schody.",
+        "Nie zakopuj małych owoców pod dużymi. Borówka uwięziona na dnie nigdy nie spotka swojej pary.",
+        "Zrzucaj każdy owoc obok jego pary, a nie na szczyt stosu. Owoce zsuwają się z okrągłych wierzchołków w trudny do przewidzenia sposób.",
+        "Trzymaj środek słoika niżej niż boki, żeby nowe owoce staczały się w stronę par, które budujesz.",
+        "Korzystaj z podglądu następnego owocu, żeby planować dwa rzuty naprzód.",
+        "Gdy linia zaczyna migać, zrzucaj małe owoce tam, gdzie od razu się połączą. Szybkie połączenie obniża stos."
+      ]
+    },
+    {
+      "h": "Z własną fizyką",
+      "p": [
+        "Każdy owoc to koło w małej symulacji fizycznej, która działa osiem razy na każde odświeżenie ekranu: grawitacja ciągnie w dół, nachodzące na siebie owoce odpychają się proporcjonalnie do rozmiaru, a ścianki i dno słoika trzymają wszystko w środku. Duże owoce przepychają małe mocniej niż odwrotnie, dlatego świeżo zrobiony melon potrafi podnieść pół słoika.",
+        "Obrazki owoców też są rysowane w kodzie, z własnymi buźkami, i malowane raz dla każdego rozmiaru ekranu, żeby gra działała płynnie na telefonach."
+      ]
+    },
+    {
+      "h": "Więcej gier do wypróbowania",
+      "p": [
+        "Jeśli łączenie to twoja ulubiona część, spróbuj gry [[2048]], w której takie same klejnoty łączą się w większe. Jeśli chcesz łamigłówki bez fizyki, wypełniaj linie w grze [[block-puzzle]]. Więcej spokojnych gier znajdziesz w dziale [[cat:casual|gry relaksujące]]."
+      ]
+    },
+    {
+      "h": "Pytania",
+      "faq": [
+        ["Czy da się zrobić arbuza?", "Tak, choć wymaga to cierpliwości. Potrzeba połączeń wartych 2048 borówek, więc dobre planowanie liczy się bardziej niż szczęście."],
+        ["Czy moja gra się zapisuje?", "Tak. Położenie każdego owocu i twój wynik zapisują się na tym urządzeniu co kilka sekund, więc możesz zamknąć stronę i dokończyć później."],
+        ["Dlaczego gra się skończyła, choć owoc tylko na chwilę wystawał ponad linię?", "Owoc musi zostać nad linią przez około dwie sekundy, a świeżo zrzucony owoc się nie liczy, dopóki spada. Stos, który ułoży się ponad linią, kończy grę."],
+        ["Czy mogę grać na klawiaturze?", "Tak. Celuj strzałkami albo A i D, a zrzucaj Space, Enterem lub strzałką w dół."]
+      ]
+    }
+  ],
+  "nameNote": "„Łączenie owoców”: FRVR pl („Arbuzowa Saga Łączenia Owoców”, funkcja „Łączenie owoców”); Poki pl nazywa gatunek „Gra Arbuzowa” (poki.com/pl/arbuz) – w seoTitle i aka."
+}

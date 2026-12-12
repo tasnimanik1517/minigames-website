@@ -1,0 +1,80 @@
+{
+  "title": "Szymon mówi",
+  "aka": ["simon says", "gra simon", "simon online", "powtórz sekwencję", "gra pamięciowa z kolorami", "zapamiętaj kolejność kolorów", "gra na pamięć online", "kolorowa sekwencja gra", "simon mówi"],
+  "seoTitle": "Szymon mówi – klasyczna gra pamięciowa online",
+  "description": "Szymon mówi online za darmo: patrz, jak zapalają się cztery kolorowe pola, i powtórz sekwencję. Każda runda dokłada jeden krok – jak długo nadążysz?",
+  "tagline": "Patrz na sekwencję. Powtórz ją. Nie pomyl się.",
+  "time": "2 min",
+  "lede": "Klasyczna zabawka z 1978 roku, teraz w twojej przeglądarce. Cztery duże kolorowe pola zapalają się w określonej kolejności, każde z własnym dźwiękiem, a twoim zadaniem jest dokładnie ją powtórzyć. Pierwsza runda to jedno światło. Każda kolejna dokłada jeszcze jeden krok, a sekwencja z każdym krokiem gra trochę szybciej. Jedno złe pole i wszystko się sypie – ile rund powtórzysz, zanim ci umknie?",
+  "controls": [
+    ["Stuknij lub kliknij pole", "Zapala je i gra jego dźwięk"],
+    ["Klawisze 1 do 4 lub strzałki", "Kolejno zielone, czerwone, żółte i niebieskie"],
+    ["Przycisk pauzy u góry", "Pauza (gra zatrzymuje się też sama, gdy przełączysz kartę)"],
+    ["Przycisk Zagraj jeszcze raz", "Nowa sekwencja od pierwszej rundy"]
+  ],
+  "sections": [
+    {
+      "h": "Jak grać w Szymon mówi",
+      "p": [
+        "Naciśnij Zacznij patrzeć, a pola ruszą. Zielone, czerwone, żółte i niebieskie zapalają się po kolei, każde z własnym dźwiękiem, w sekwencji, którą musisz zapamiętać. Gdy sekwencja się skończy, komunikat zmieni się na twoją kolej: stukaj pola dokładnie w tej samej kolejności.",
+        "Jeśli ci się uda, na końcu sekwencji pojawia się nowy krok, więc druga runda to dwa światła, trzecia trzy i tak dalej. Stuknij złe pole, a gra kończy się w miejscu, w którym jesteś, z liczbą powtórzonych rund i odznaką za twoją pamięć. Twój rekord zapisuje się na tym urządzeniu."
+      ]
+    },
+    { "h": "Sterowanie", "controls": true },
+    {
+      "h": "Jak rośnie sekwencja",
+      "p": [
+        "Pierwsza sekwencja to jedno światło, więc każdy zaczyna od sukcesu. Każda runda dokłada dokładnie jeden krok na końcu, czyli sekwencja nigdy nie jest niespodzianką: wszystko oprócz najnowszego światła już raz powtórzyłeś.",
+        "Sekwencja z czasem gra też trochę szybciej. Pierwsze światła świecą nieco ponad pół sekundy, a w późniejszych rundach każde świeci bliżej jednej trzeciej sekundy. Przerwa między światłami się nie zmienia, więc rytm jest równy, nawet gdy dźwięki przychodzą szybciej."
+      ]
+    },
+    {
+      "h": "Odznaki",
+      "table": {
+        "head": ["Odznaka", "Powtórzone rundy"],
+        "rows": [
+          ["🌱 Pierwszy krok", "Poniżej 3"],
+          ["👀 Obserwator", "3 do 5"],
+          ["🧠 Strażnik pamięci", "6 do 8"],
+          ["🎵 Tropiciel melodii", "9 do 11"],
+          ["⚡ Gwiazda sekwencji", "12 do 15"],
+          ["👑 Mistrz Szymona", "16 lub więcej"]
+        ]
+      }
+    },
+    {
+      "h": "Zabawka, od której wszystko się zaczęło",
+      "p": [
+        "Simon trafił do sprzedaży w 1978 roku dzięki firmie Milton Bradley, a zaprojektowali go Ralph Baer – inżynier stojący za pierwszą domową konsolą do gier – i Howard J. Morrison. Zabawka miała cztery duże kolorowe przyciski, zielony, czerwony, żółty i niebieski, każdy z innym dźwiękiem, i kazała graczom powtarzać zagraną sekwencję. Od razu stała się hitem: pierwsza partia wyprzedała się w całości, a zabawka w takiej czy innej formie jest produkowana do dziś.",
+        "Cztery dźwięki w tej grze są takie same jak w oryginale: zielone pole gra najwyższy dźwięk, a niebieskie najniższy. Psychologowie zauważyli później, że gra to zgrabny test pamięci krótkotrwałej – większość ludzi bez trudu zapamiętuje około siedmiu kroków, i właśnie w tym miejscu sekwencja zaczyna robić się trudna. Dojście do dziesiątej rundy oznacza, że pamiętasz więcej, niż większość ludzi potrafi powtórzyć po jednym usłyszeniu."
+      ]
+    },
+    {
+      "h": "Porady, jak zapamiętać dłuższe sekwencje",
+      "ol": [
+        "Mów kolory na głos, gdy się zapalają, albo w myślach: zielony, czerwony, żółty. Słysząc sekwencję jako słowa, dajesz pamięci drugi sposób, żeby ją utrzymać.",
+        "Patrz na środek planszy, a nie na zapalające się pole. Ze środka widzisz wszystkie cztery pola naraz i nie zgubisz wątku, goniąc wzrokiem światło.",
+        "Dziel sekwencję na kawałki po trzy lub cztery, tak jak zapamiętujesz numer telefonu. Sekwencja z dwunastu kroków to tylko trzy krótkie grupy.",
+        "Nie spiesz się w swojej kolejce. Pola na ciebie czekają, więc weź oddech, odtwórz sekwencję w głowie i dopiero wtedy ją wystukaj.",
+        "Na telefonie trzymaj urządzenie stabilnie i stukaj palcem wskazującym. Duże pola wybaczają sporo, ale kciuk wyciągnięty przez całą planszę już nie."
+      ]
+    },
+    {
+      "h": "Więcej gier na pamięć",
+      "p": [
+        "Jeśli chcesz kolejnego testu pamięci, odkrywaj karty i szukaj wszystkich par w grze [[memory-match]]. Jeśli wolisz sprawdzić refleks niż pamięć, zobacz, jak szybko stukasz w grze [[reaction-time-test]]. Wszystkie dawne ulubione gry znajdziesz w dziale [[cat:classic|gry klasyczne]]."
+      ]
+    },
+    {
+      "h": "Pytania",
+      "faq": [
+        ["Jak długa jest pierwsza sekwencja?", "Jedno światło. Pierwsza runda to jedno pole, druga dokłada drugie światło, a każda kolejna dokłada dokładnie jeden krok na końcu sekwencji, którą już znasz."],
+        ["Czy sekwencja przyspiesza?", "Tak, trochę. Na początku każde światło świeci nieco ponad pół sekundy, a w późniejszych rundach bliżej jednej trzeciej sekundy. Przerwa między światłami się nie zmienia, więc rytm jest równy."],
+        ["Co się stanie, gdy stuknę złe pole?", "Gra natychmiast się kończy. Zachowujesz rundy, które już powtórzyłeś, a karta z wynikiem pokazuje twoją odznakę i dotychczasowy rekord."],
+        ["Czy mogę grać na klawiaturze?", "Tak. Klawisze 1 do 4 zapalają kolejno zielone, czerwone, żółte i niebieskie pole, a strzałki robią to samo: w górę zielone, w prawo czerwone, w dół żółte, a w lewo niebieskie."],
+        ["Czy mój rekord się zapisuje?", "Tak. Twoja najlepsza liczba rund zapisuje się w tej przeglądarce na tym urządzeniu i jest widoczna u góry ekranu oraz na karcie startowej."]
+      ]
+    }
+  ],
+  "nameNote": "„Szymon mówi”: przyjęta polska nazwa zabawy „Simon says”; wyszukiwanie (Poki, CrazyGames, sklepy) nie dało osobnej polskiej nazwy dla elektronicznej gry pamięciowej Simon, więc „simon says” i „gra simon” w aka."
+}

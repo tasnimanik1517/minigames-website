@@ -1,0 +1,90 @@
+{
+  "title": "Früchte schneiden",
+  "aka": ["früchte schneiden spiel", "obst schneiden spiel", "fruit ninja", "fruit ninja online", "früchte zerschneiden", "obst zerschneiden", "ninja früchte spiel", "fruit slice", "wischen und schneiden spiel"],
+  "seoTitle": "Früchte schneiden – Obst-Schneidespiel gratis online",
+  "description": "Früchte schneiden gratis online: Saftiges Obst fliegt hoch, wisch drüber und schneide es durch. Drei Leben, doppelte Punkte für Kombos, Bomben meiden.",
+  "tagline": "Wischen. Schneiden. Finger weg von den Bomben.",
+  "time": "1 min",
+  "lede": "Das saftigste Arcade-Spiel in deinem Browser. Wassermelonen, Orangen, Äpfel und Kiwis fliegen vom Schneidebrett hoch, und dein Finger ist die Klinge. Wisch durch sie hindurch und schneide sie in zwei Hälften – drei oder mehr mit einem Streich sind eine Kombo und zählen doppelt. Aber Vorsicht: Verpasst du eine Frucht, verlierst du ein Leben, und eine einzige Berührung einer Bombe kostet ebenfalls eins. Du hast drei Leben, also lass jeden Wisch zählen.",
+  "controls": [
+    ["Über die Frucht wischen oder ziehen", "Sie für Punkte in zwei Hälften schneiden"],
+    ["Pause-Taste oben", "Die Runde pausieren (pausiert auch von selbst, wenn du den Tab wechselst)"],
+    ["Taste Nochmal schneiden", "Eine neue Runde starten"]
+  ],
+  "sections": [
+    {
+      "h": "So spielst du Früchte schneiden",
+      "p": [
+        "Drück auf „Losschneiden“, und die Früchte fliegen vom unteren Rand des Spielfelds hoch. Wisch oder zieh mit Finger oder Maus über eine Frucht, um sie für 10 Punkte zu halbieren. Die Früchte fliegen im Bogen nach oben und fallen durch die Schwerkraft wieder herunter, eine Frucht, die du nicht beachtest, fällt also aus dem Spielfeld – und jede verpasste Frucht kostet dich eins deiner drei Leben. Ausgenommen sind die ersten zehn Sekunden: In dieser Aufwärmphase kosten verpasste Früchte nichts, damit du das Wischen erst einmal lernen kannst.",
+        "Zwischen den Früchten fliegen Bomben mit hoch. Sie sind schwarz, rund und sprühen Funken – wisch niemals durch eine hindurch. Eine Bombe zu berühren kostet ebenfalls ein Leben. Sind alle drei Leben weg, siehst du deine Punktzahl, wie viele Früchte du geschnitten hast und deine beste Kombo."
+      ]
+    },
+    { "controls": true, "h": "Steuerung" },
+    {
+      "h": "Punkte, Kombos und Leben",
+      "p": [
+        "Jede Frucht bringt für sich allein 10 Punkte. Schneidest du drei oder mehr Früchte mit einem einzigen Wisch, ist jede stattdessen 20 Punkte wert – so entstehen hohe Punktzahlen. Ein langer Wisch durch eine Gruppe von Früchten bringt viel mehr als drei vorsichtige kleine Schnitte.",
+        "Du startest mit drei Leben. Eine Frucht, die ungeschnitten aus dem Spielfeld fällt, kostet ein Leben, genauso wie eine Bombe, die du aus Versehen schneidest. Bomben, die von selbst aus dem Spielfeld fallen, kosten nichts, im Zweifel lässt du eine Bombe also einfach fallen."
+      ],
+      "table": {
+        "head": ["Ereignis", "Was passiert"],
+        "rows": [
+          ["🍉 Eine Frucht schneiden", "+10 Punkte"],
+          ["🔪 3+ mit einem Wisch schneiden", "+20 pro Frucht (Kombo)"],
+          ["⬇️ Frucht fällt ungeschnitten", "Ein Leben weg (nicht in der 10-sekündigen Aufwärmphase)"],
+          ["💣 Bombe fällt ungeschnitten", "Nichts – lass sie fallen"]
+        ]
+      }
+    },
+    {
+      "h": "Schneide-Ränge",
+      "table": {
+        "head": ["Rang", "Punkte"],
+        "rows": [
+          ["🌱 Erster Schnitt", "Unter 100"],
+          ["🍊 Obstfan", "100 bis 249"],
+          ["🔪 Scharfschütze", "250 bis 499"],
+          ["🍉 Schneidemeister", "500 bis 799"],
+          ["⚡ Klingenmeister", "800 bis 1.199"],
+          ["👑 Schneide-Champion", "1.200 oder mehr"]
+        ]
+      }
+    },
+    {
+      "h": "Vom Spielautomaten auf den Touchscreen",
+      "p": [
+        "Früchte mit einer Klinge zu zerschneiden wurde 2010 zum Spielehit, als Fruit Ninja auf den Handys erschien und aus einer einfachen Idee – wischen, um zu schneiden – eines der meistgeladenen Handyspiele aller Zeiten machte. Das Geheimnis war das Gefühl: Eine Frucht, die mit einem Saftspritzer in zwei Hälften zerplatzt, ist auf eine Art befriedigend, wie es ein Tastendruck nie sein kann.",
+        "Seitdem wurde die Idee in unzähligen Schneidespielen nachgebaut, denn sie braucht überhaupt keine Anleitung: Wer schon einmal einen Apfel geschnitten hat, versteht sie sofort. Die Version hier behält diese Regel mit nur einer Geste, gibt Kombos für mehrere Früchte mit einem Wisch und behält die Bomben als das Einzige, was du nie berühren darfst."
+      ]
+    },
+    {
+      "h": "Tipps, um mehr Früchte zu schneiden",
+      "ol": [
+        "Warte auf Gruppen. Die Früchte kommen in Wellen, und ein Wisch durch drei Früchte auf einmal zählt pro Frucht doppelt – Geduld bringt mehr als schnelle kleine Schnitte.",
+        "Wisch quer durch die Flugbahn, nicht gezielt auf die Frucht. Ein langer schräger Strich durch die Bildschirmmitte erwischt Früchte in verschiedenen Höhen mit einer Bewegung.",
+        "Lass Bomben fallen. Eine Bombe, die aus dem Spielfeld fällt, kostet dich nichts, jag also nie einer Frucht hinterher, direkt neben der eine Bombe fliegt.",
+        "Schneide oben im Bogen. Am höchsten Punkt werden die Früchte langsamer und schweben kurz in der Luft – der einfachste Moment, zwei oder drei auf einmal zu erwischen.",
+        "Auf dem Handy halt das Gerät in einer Hand und wisch mit einem Finger der anderen. Kurze schnelle Wischer sind schneller und genauer als lange Züge."
+      ]
+    },
+    {
+      "h": "Mehr Arcade-Spiele",
+      "p": [
+        "Für einen weiteren schnellen Klassiker, bei dem man immer noch eine Runde will, hau in [[whack-a-mole]] auf die Maulwürfe. Wenn du lieber kletterst als schneidest, spring in [[sky-jump]] hoch in den Himmel. Alle schnellen Spiele für noch eine Runde findest du unter [[cat:arcade|Arcade-Spiele]]."
+      ]
+    },
+    {
+      "h": "Fragen",
+      "faq": [
+        ["Wie schneide ich die Früchte?", "Wisch oder zieh mit Finger oder Maus über eine Frucht. Die weiße Klingenspur zeigt, wo dein Wisch entlangging – alles, was die Spur kreuzt, wird geschnitten."],
+        ["Wie viele Punkte bringt eine Frucht?", "Für sich allein 10 Punkte. Schneidest du drei oder mehr Früchte mit einem Wisch, ist jede stattdessen 20 Punkte wert."],
+        ["Was passiert, wenn ich eine Frucht verpasse?", "Sie fällt aus dem Spielfeld und du verlierst eins deiner drei Leben – außer in den ersten zehn Sekunden, einer Aufwärmphase, in der verpasste Früchte nichts kosten. Bomben, die aus dem Spielfeld fallen, kosten nie ein Leben."],
+        ["Was passiert, wenn ich eine Bombe schneide?", "Du verlierst ein Leben, der Bildschirm blinkt rot und die Runde geht weiter. Sind alle drei Leben weg, ist die Runde vorbei."],
+        ["Wie viele Leben habe ich?", "Drei. Du verlierst eins für jede Frucht, die ungeschnitten herunterfällt, und für jede Bombe, die du berührst."],
+        ["Wird mein Rekord gespeichert?", "Ja. Dein Rekord wird in diesem Browser auf diesem Gerät gespeichert und oben auf dem Bildschirm sowie auf der Startkarte angezeigt."],
+        ["Kann ich das Spiel pausieren?", "Ja. Nutze die Pause-Taste oben. Die Runde pausiert auch von selbst, wenn du zu einem anderen Tab oder einer anderen App wechselst."]
+      ]
+    }
+  ],
+  "nameNote": "„Früchte schneiden“: beschreibender, markenfreier deutscher Name, so wie deutsche Spieler das Genre umschreiben („Früchte schneiden Spiel“, „Obst schneiden“); die Marke „Fruit Ninja“ steht nur in aka."
+}

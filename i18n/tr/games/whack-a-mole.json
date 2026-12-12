@@ -1,0 +1,83 @@
+{
+  "title": "Köstebek Vurma",
+  "aka": ["köstebek vurma oyunu", "köstebek avı", "köstebek oyunu", "köstebek yakalama oyunu", "çekiçle köstebek vurma", "whack a mole", "whac-a-mole", "lunapark köstebek oyunu"],
+  "seoTitle": "Köstebek Vurma – Klasik Köstebek Oyununu Online Oyna",
+  "description": "Köstebek Vurma'yı ücretsiz oyna: 30 saniye boyunca dokuz delikten köstebekler çıkar. Saklanmadan önce vur, hızlandıkça en yüksek skorunu kovala.",
+  "tagline": "Otuz saniye. Dokuz delik. Kaç köstebek vurabilirsin?",
+  "time": "1 dk",
+  "lede": "Lunaparkların klasiği, şimdi tarayıcında. Köstebekler dokuz delikten fırlar, sana sırıtır ve yeniden saklanır; olabildiğince çoğunu vurmak için 30 saniyen var. Sakin başlar, göz açıp kapayıncaya kadar biter: son saniyelerde her köstebek yarım saniyeden kısa süre dışarıda kalır ve aynı anda iki tanesi çıkabilir. En yüksek skorun kaydedilir, yani vurulacak bir köstebek daha hep vardır.",
+  "controls": [
+    ["Bir köstebeğe dokun ya da tıkla", "Bir puan için vur"],
+    ["Boş bir deliğe dokun ya da tıkla", "Kötü bir şey olmaz, yalnızca ıska sayılır"],
+    ["Üstteki duraklat düğmesi", "Turu duraklat (sekme değiştirirsen oyun kendiliğinden de durur)"],
+    ["Tekrar oyna düğmesi", "Yeni bir 30 saniyelik tur başlat"]
+  ],
+  "sections": [
+    {
+      "h": "Köstebek Vurma nasıl oynanır?",
+      "p": [
+        "Vurmaya başla düğmesine bas ve delikleri izle. Rastgele bir delikten bir köstebek çıkar ve bir an, başta bir saniyeden kısa süre dışarıda kalır. Bir puan almak için yeniden saklanmadan ona dokun ya da tıkla. Boş bir deliğe dokunursan kötü bir şey olmaz: ceza da yok, zaman kaybı da; yalnızca sonda isabet oranın hesaplanırken ıska sayılır.",
+        "Tur, ekranın üstünde gösterilen 30 saniye sürer. Süre bitince kaç köstebek vurduğunu, isabet oranını, kaç tanesinin kaçtığını ve skoruna göre bir rozet görürsün. En yüksek skorunu geçersen yenisi bu cihaza kaydedilir."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kontroller"
+    },
+    {
+      "h": "Tur nasıl hızlanır?",
+      "p": [
+        "Başta bir köstebek yaklaşık 950 milisaniye, yani neredeyse tam bir saniye dışarıda kalır ve aynı anda hep yalnızca bir köstebek çıkar. Tur ilerledikçe bu süre kısalır; sona doğru bir köstebek 500 milisaniyeden kısa süre dışarıda kalana kadar düzenli olarak azalır ve bir sonrakinin çıkmasından önce yalnızca kısa bir ara olur.",
+        "Yaklaşık 12. saniyeden sonra köstebekler sırayla çıkmayı bırakır: farklı deliklerden aynı anda iki tanesi çıkabilir ve önce hangisine gideceğini seçmen gerekir. Son beş saniyede süre kırmızıya döner, son üç saniye de sesli olarak sayılır; parmağını hazırda tut ve gözünü ortadaki deliklere dik, köşelere en hızlı oradan ulaşırsın."
+      ]
+    },
+    {
+      "h": "Köstebek rozetleri",
+      "table": {
+        "head": ["Rozet", "Vurulan köstebek"],
+        "rows": [
+          ["🌱 Fide", "10'un altı"],
+          ["🐾 Köstebek Gözcüsü", "10–14"],
+          ["🔨 Usta Vurucu", "15–19"],
+          ["⚡ Çevik Eller", "20–24"],
+          ["🏆 Köstebek Ustası", "25–29"],
+          ["👑 Köstebek Vurma Şampiyonu", "30 ve üzeri"]
+        ]
+      }
+    },
+    {
+      "h": "Lunaparktan tarayıcıya",
+      "p": [
+        "Köstebek vurma, lunapark ve atari salonu makinesi olarak başladı. Japonya'da 1970'lerin ortasında zaten köstebeğe vurulan bir makine vardı; 1976'da da Florida'daki Creative Engineering'den Aaron Fechter Amerikan sürümünü yaptı. Yumuşak bir tokmağı ve bir sıra delikten fırlayan köstebekleri olan makinesi dünyanın dört bir yanındaki panayırlara ve atari salonlarına yayıldı.",
+        "Oyun gündelik İngilizceye bir deyim de kazandırdı: bir sorunu bir yerde çözünce başka bir yerde ortaya çıkıyorsa, insanlar buna “whack-a-mole” der. Buradaki köstebekler makineden değil piksellerden yapılmış, tokmak da senin parmağın; ama his, oyuncuların 1976'dan beri peşinden koştuğu hissin ta kendisi."
+      ]
+    },
+    {
+      "h": "Daha çok köstebek vurmak için ipuçları",
+      "ol": [
+        "Gözünü ortadaki deliğe dinlendir ve tüm alanı aynı anda izle. Kenarlardaki hareketi tek bir deliğe bakmaktansa çevresel görüşünle daha hızlı fark edersin.",
+        "Parmağını ya da fareni ekrana veya masaya bırakmak yerine alanın hemen üstünde, harekete hazır tut.",
+        "Delikten deliğe düz çizgilerle git ve kararlı dokun. Gelişigüzel savurmalar köstebeği ıskalar ve dışarıda kaldığı anı harcar.",
+        "İki köstebek birden çıktığında önce çıkana vur: saklanmak üzere olan odur.",
+        "Telefonda cihazı bir elinle tut, öbür elinin parmağıyla dokun. Tek bir başparmak alanın öbür ucuna uzanmakta zorlanır."
+      ]
+    },
+    {
+      "h": "Daha fazla arcade oyunu",
+      "p": [
+        "Hızlı refleksleri sınayan başka bir oyun için sinyal geldiğinde ne kadar hızlı dokunabildiğini [[reaction-time-test]] ile öğren. Vurmak yerine yön vermeyi tercih edersen klasik [[snake]] ile yumurtaları ye ve uza. Hızlı, lunapark tadındaki tüm oyunları [[cat:arcade|arcade oyunları]] bölümünde bulabilirsin."
+      ]
+    },
+    {
+      "faq": [
+        ["Boş bir deliğe dokunursam ne olur?", "Kötü bir şey olmaz. Ceza yoktur ve süre normal şekilde akmaya devam eder. Dokunuş ıska sayılır; bu da yalnızca sonuç ekranındaki isabet oranını etkiler."],
+        ["Bir tur ne kadar sürer?", "30 saniye. Üstteki süre geri sayar, son beş saniyede kırmızıya döner ve sıfıra ulaştığında tur olduğu yerde biter."],
+        ["Köstebekler gerçekten hızlanıyor mu?", "Evet. Bir köstebek başta yaklaşık 950 milisaniye, sona doğru 500 milisaniyeden kısa süre dışarıda kalır; yaklaşık 12 saniyeden sonra da aynı anda iki köstebek çıkabilir."],
+        ["En yüksek skorum kaydediliyor mu?", "Evet. En yüksek skorun bu cihazdaki bu tarayıcıya kaydedilir; ekranın üstünde ve başlangıç kartında gösterilir."],
+        ["Turu duraklatabilir miyim?", "Evet. Üstteki duraklat düğmesini kullan; başka bir sekmeye ya da uygulamaya geçersen tur kendiliğinden de durur, yani sen bakmıyorken süre hiç akmaz."]
+      ],
+      "h": "Sorular"
+    }
+  ],
+  "nameNote": "“Köstebek Vurma”: Poki Türkçe sayfası (poki.com/tr/g/whack-em-all) oyunu “deliklerden çıkan sevimli köstebekleri çekiçle vurmak” diye tanımlıyor; Türkçede yaygın “köstebek vurma oyunu” adı seçildi, “köstebek avı” ve “whack a mole” aka'da."
+}

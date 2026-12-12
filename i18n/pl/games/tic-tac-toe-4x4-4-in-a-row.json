@@ -1,0 +1,69 @@
+{
+  "title": "Kółko i krzyżyk 4x4",
+  "aka": ["kółko i krzyżyk 4x4 online", "kółko i krzyżyk 4 w rzędzie", "kółko i krzyżyk na większej planszy", "duże kółko i krzyżyk", "kolko i krzyzyk 4x4", "tic tac toe 4x4", "kółko i krzyżyk cztery w rzędzie", "kółko i krzyżyk 16 pól"],
+  "seoTitle": "Kółko i krzyżyk 4x4 – cztery w rzędzie online za darmo",
+  "description": "Graj za darmo w kółko i krzyżyk 4x4 online. Na większej planszy 4×4 wygrywa cztery w rzędzie. Z komputerem albo ze znajomym. Bez pobierania.",
+  "tagline": "Większa plansza. Wygrywa cztery w rzędzie.",
+  "time": "1 min",
+  "lede": "Kółko i krzyżyk na planszy 4×4, gdzie do wygranej potrzeba czterech w rzędzie. Klasyczna gra (w grze [[tic-tac-toe]]) między dobrymi graczami zawsze kończy się remisem; większa plansza daje miejsce na prawdziwe ataki, pułapki i odwrócenie losów partii.",
+  "controls": [
+    ["Kliknij lub stuknij", "Postaw swój znak"],
+    ["Strzałki, potem Enter", "Przechodzenie między polami i stawianie znaku"]
+  ],
+  "sections": [
+    {
+      "h": "Zasady",
+      "p": [
+        "Gracze na zmianę stawiają swój znak, X albo O, na planszy 4×4. Wygrywa ten, kto pierwszy ułoży cztery w rzędzie – poziomo, pionowo albo po skosie. Zwycięskich linii jest tylko dziesięć: cztery rzędy, cztery kolumny i dwie długie przekątne. Jeśli wszystkie szesnaście pól się zapełni, a nikt nie ułoży czwórki, runda kończy się remisem.",
+        "W tej wersji grasz krzyżykiem (X) przeciwko komputerowi. Pierwszy ruch zmienia się co rundę, więc czasem zaczyna komputer."
+      ]
+    },
+    { "h": "Sterowanie", "controls": true },
+    {
+      "h": "Jak gra się na większej planszy",
+      "ol": [
+        "Wygraj: jeśli masz trzy w rzędzie, a czwarte pole jest wolne, zajmij je.",
+        "Zablokuj: jeśli przeciwnik ma trzy w rzędzie, zajmij czwarte pole. W tym ruchu nic innego się nie liczy.",
+        "Zajmuj pola leżące na trzech liniach: cztery pola w środku i cztery narożniki należą każde do trzech z dziesięciu linii. Pola na bokach należą tylko do dwóch.",
+        "Buduj podwójne zagrożenie: celuj w ruch, który daje trzy w rzędzie w dwóch liniach naraz. Zablokować da się tylko jedną.",
+        "Wcześnie licz przekątne. Są tylko dwie, więc łatwo przeoczyć, że jedna z nich po cichu się zapełnia."
+      ],
+      "p": [
+        "Na planszy 3×3 bezbłędna gra zawsze kończy się remisem. Na 4×4 pojedynczy błąd nie przesądza o porażce, ale trójka z wolnym czwartym polem to odbezpieczone zagrożenie: trzeba na nie odpowiedzieć od razu. Kilka nawyków wygrywa tu partie:"
+      ]
+    },
+    {
+      "h": "Poziomy trudności",
+      "dl": [
+        ["Łatwy", "Gra głównie losowo. Czasem zauważy zwycięski ruch, a rzadko blokuje twoje. Dobry do poznania większej planszy."],
+        ["Średni", "Wygrywa, gdy widzi okazję, i zwykle blokuje twoje linie, ale patrzy tylko kilka ruchów naprzód, więc podwójne zagrożenie może go zaskoczyć."],
+        ["Trudny", "Przed każdym ruchem przeszukuje tysiące pozycji naprzód, w ściśle ograniczonym czasie. Jest bardzo mocny, ale na planszy 4×4 nie jest bezbłędny jak w wersji 3×3, więc da się go pokonać."]
+      ]
+    },
+    {
+      "h": "Dlaczego cztery w rzędzie?",
+      "p": [
+        "Trzy w rzędzie na małej planszy to gra rozwiązana: dwóch uważnych graczy zawsze zremisuje. Wydłużenie celu do czterech w rzędzie na planszy 4×4 zachowuje te same proste zasady, ale otwiera grę – trochę tak, jak Connect Four (1974) zrobiło to z grami w układanie żetonów, i jak Qubic, gra w cztery w rzędzie na kostce 4×4×4 z lat 60.",
+        "Jeśli wolisz oryginał, klasyczna gra 3×3 to [[tic-tac-toe]]."
+      ]
+    },
+    {
+      "h": "Więcej gier do wypróbowania",
+      "p": [
+        "Zacznij od oryginalnej gry [[tic-tac-toe]] albo zagraj ze znajomym na jednym ekranie w grę [[rock-paper-scissors]] i w grę [[memory-match]]. Więcej gier we dwoje znajdziesz w dziale [[cat:two-player|gry dla 2 osób]], a więcej gier do myślenia w dziale [[cat:strategy|gry strategiczne]]."
+      ]
+    },
+    {
+      "h": "Pytania",
+      "faq": [
+        ["Jak wygrać w kółko i krzyżyk 4x4?", "Ułóż cztery swoje znaki w rzędzie – poziomo, pionowo albo po skosie. Plansza ma dziesięć zwycięskich linii: cztery rzędy, cztery kolumny i dwie długie przekątne. Jeśli wszystkie szesnaście pól się zapełni, a nikt nie ułoży czwórki, runda kończy się remisem."],
+        ["Jak wygląda plansza do kółka i krzyżyka 4x4?", "To siatka 4×4 z szesnastoma polami, o siedem więcej niż na klasycznej planszy 3×3. Do wygranej potrzeba czterech znaków w rzędzie zamiast trzech, co daje miejsce na prawdziwe ataki, pułapki i odwrócenie losów partii."],
+        ["Czym to się różni od zwykłego kółka i krzyżyka?", "Plansza ma 4×4 zamiast 3×3, a do wygranej potrzeba czterech znaków w rzędzie zamiast trzech. Wszystko inne (tury, remisy, tryby) działa tak samo."],
+        ["Jak zagrać ze znajomym?", "Na dwa sposoby. Żeby zagrać online, stuknij Graj online pod planszą i wyślij link znajomemu: gra zaczyna się, gdy tylko go otworzy, i możecie grać kolejne rundy razem. Żeby grać na jednym urządzeniu, otwórz opcje i wybierz 2 graczy. Najpierw rusza X, potem O."],
+        ["Czy da się pokonać poziom Trudny?", "Tak. Na dużej planszy komputer przeszukuje grę tak głęboko, jak pozwala mu limit czasu, zamiast rozwiązywać ją w całości, więc dobrze zbudowane podwójne zagrożenie może go pokonać. Na planszy 3×3 poziom Trudny nigdy nie przegrywa."],
+        ["Czy mój wynik się zapisuje?", "Tak. Wygrane, porażki i remisy są liczone na twoim urządzeniu, osobno dla każdego trybu i poziomu trudności."]
+      ]
+    }
+  ],
+  "nameNote": "„Kółko i krzyżyk 4x4”: polska nazwa gry (frvr.com/pl/play/tictactoe – „Kółko i krzyżyk”) z rozmiarem planszy, tak jak wpisują ją gracze; „tic tac toe 4x4” w aka."
+}

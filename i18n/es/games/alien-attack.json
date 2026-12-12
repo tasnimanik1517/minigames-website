@@ -1,0 +1,91 @@
+{
+  "title": "Ataque alienígena",
+  "aka": ["marcianitos", "juego de marcianitos", "matamarcianos", "space invaders", "space invaders online", "invasores del espacio", "juego de naves y marcianos", "juego de disparar a los aliens"],
+  "seoTitle": "Ataque alienígena – Juego de marcianitos online gratis",
+  "description": "Juega gratis a Ataque alienígena: mueve tu cañón y derriba a los alienígenas antes de que aterricen. Tres vidas, oleadas sin fin y un ovni extra.",
+  "tagline": "Un matamarcianos retro: acaba con los alienígenas antes de que aterricen.",
+  "time": "2 min",
+  "lede": "El clásico de los recreativos de 1978, en tu navegador. Filas de invasores pixelados bajan marchando desde arriba de la pantalla, avanzando de lado y bajando un poco más con cada paso, y tu pequeño cañón verde es lo único que se interpone entre ellos y la Tierra. Derríbalos a todos para superar la oleada, pero la siguiente vuelve más rápida, y a veces un ovni rojo cruza la parte de arriba a toda velocidad y vale 100 puntos. Tienes tres vidas, así que haz que cada disparo cuente.",
+  "controls": [
+    ["← → o A / D, o arrastra sobre el tablero", "Mover el cañón"],
+    ["Space o el botón FUEGO", "Disparar"],
+    ["Botón de pausa arriba", "Pausar la partida (también se pausa sola si cambias de pestaña)"]
+  ],
+  "sections": [
+    {
+      "h": "Cómo jugar a Ataque alienígena",
+      "p": [
+        "Pulsa el botón para empezar y los invasores inician su marcha. Mueve el cañón con las flechas o arrastrando sobre el tablero, y pulsa Space (o toca el botón FUEGO) para disparar. Cada bala sube y destruye a un invasor. Los invasores avanzan de lado todos juntos, bajan una fila cada vez que llegan a un borde y te devuelven el fuego.",
+        "Tienes tres vidas. Una bala alienígena que alcanza tu cañón te cuesta una vida, y si algún invasor llega a la línea verde del suelo, la partida termina en el acto. Elimina a todos los invasores para superar la oleada: ganas un bono de 100 puntos y llega una oleada más rápida."
+      ]
+    },
+    { "controls": true, "h": "Controles" },
+    {
+      "h": "Puntos",
+      "p": [
+        "No todos los invasores valen lo mismo. El pequeño calamar de arriba es el que más vale, los cangrejos del medio valen 20 y los pulpos grandes de abajo valen 10. El ovni rojo que de vez en cuando cruza la parte de arriba de la pantalla vale 100 puntos: dispárale siempre que lo veas."
+      ],
+      "table": {
+        "head": ["Objetivo", "Puntos"],
+        "rows": [
+          ["👾 Calamar (fila de arriba)", "30"],
+          ["🦀 Cangrejo (filas del medio)", "20"],
+          ["🐙 Pulpo (filas de abajo)", "10"],
+          ["🛸 Ovni rojo", "100"],
+          ["🏆 Bono por superar la oleada", "100"]
+        ]
+      }
+    },
+    {
+      "h": "Rangos contra los invasores",
+      "table": {
+        "head": ["Rango", "Puntos"],
+        "rows": [
+          ["🚀 Primer disparo", "Menos de 100"],
+          ["👾 Cazainvasores", "De 100 a 299"],
+          ["🛡️ Defensor de la Tierra", "De 300 a 599"],
+          ["🏆 As del espacio", "De 600 a 999"],
+          ["💎 Guardián de la galaxia", "De 1000 a 1499"],
+          ["👑 Campeón contra los alienígenas", "1500 o más"]
+        ]
+      }
+    },
+    {
+      "h": "El juego que desató una fiebre",
+      "p": [
+        "Space Invaders salió en Japón en 1978, de la mano de Taito, y lo diseñó Tomohiro Nishikado. Fue uno de los primeros juegos de disparos con una pantalla fija de enemigos que se movían en grupo, y se convirtió en un fenómeno: los salones recreativos se llenaron de sus máquinas, y cuenta la historia que provocó una escasez de monedas de 100 yenes en Japón, de tantas como echaban los jugadores.",
+        "Nishikado creó el juego con un hardware que apenas podía mover tantos sprites, y la famosa aceleración fue un accidente: a medida que derribas invasores, el procesador tiene menos sprites que dibujar, así que los que quedan se mueven más rápido. Aquí el juego mantiene ese comportamiento: los últimos invasores de cada oleada son los más rápidos y los más peligrosos."
+      ]
+    },
+    {
+      "h": "Trucos para defender la Tierra",
+      "ol": [
+        "Dispara primero a las filas de abajo. Los invasores de abajo son los que están más cerca de aterrizar, y despejar una columna te abre un pasillo hacia las filas de arriba.",
+        "Colócate bajo un hueco, no bajo una columna. Las balas alienígenas salen del invasor más bajo de cada columna, así que el lugar más seguro está debajo de una columna que ya has despejado.",
+        "Aprovecha los bordes. Los invasores bajan una fila al llegar a un borde, así que déjalos marchar: cada giro en el borde los acerca más, y tus disparos se vuelven más fáciles a medida que la formación se estrecha.",
+        "Atento al ovni. Cruza la parte de arriba muy rápido y vale 100 puntos, más que tres calamares, pero nunca lo persigas tanto que acabes metiéndote en una bala alienígena.",
+        "Apunta, no dispares a lo loco. Solo puedes tener tres balas tuyas en pantalla a la vez, así que disparar sin control desperdicia tiros. Espera a tener un invasor en línea y entonces dispara.",
+        "En el teléfono, arrastra con un pulgar para moverte y toca FUEGO con el otro. El cañón sigue a tu dedo, así que puedes seguir moviéndote mientras disparas."
+      ]
+    },
+    {
+      "h": "Más juegos arcade",
+      "p": [
+        "Si quieres otro clásico rápido de los de «una partida más», rompe los ladrillos en [[brick-breaker]] o aplasta a los topos en [[whack-a-mole]]. Si prefieres volar en lugar de disparar, aletea entre las tuberías en [[flying-bird]]. Todos los juegos rápidos y adictivos están en [[cat:arcade|juegos arcade]]."
+      ]
+    },
+    {
+      "faq": [
+        ["¿Cómo me muevo y disparo?", "Muévete con las flechas izquierda y derecha o con A y D, o arrastra el dedo por el tablero. Pulsa Space (o toca el botón amarillo FUEGO) para disparar."],
+        ["¿Cuántas vidas tengo?", "Tres. Una bala alienígena que alcanza tu cañón te cuesta una vida, y el cañón vuelve con un breve momento de protección para que no te den dos veces seguidas."],
+        ["¿Qué pasa si los invasores llegan abajo?", "La partida termina en el acto, aunque todavía te queden vidas. La línea verde de abajo es la última línea de defensa."],
+        ["¿Por qué aceleran los invasores?", "Siempre lo hicieron. A medida que los destruyes, quedan menos por mover, así que los supervivientes avanzan más rápido, y cada oleada nueva empieza más rápida que la anterior."],
+        ["¿Cuánto vale el ovni rojo?", "100 puntos. Cruza la parte de arriba de la pantalla de vez en cuando, muy rápido. Dispárale siempre que lo tengas a tiro."],
+        ["¿Se guarda mi mejor puntuación?", "Sí. Tu mejor puntuación se guarda en este navegador, en este dispositivo, y aparece arriba en la pantalla y en la tarjeta de inicio."],
+        ["¿Es este el Space Invaders oficial?", "No. Ataque alienígena es un juego propio, creado para este sitio e inspirado en un género clásico. No está afiliado a Taito ni cuenta con su respaldo. Space Invaders es una marca registrada de su propietario."]
+      ],
+      "h": "Preguntas frecuentes"
+    }
+  ],
+  "nameNote": "«Ataque alienígena»: traducción natural del nombre original, sin marca; en España el género se busca como «marcianitos» y «matamarcianos», y en Latinoamérica como «juego de naves» o «invasores del espacio»; todos van en aka junto a Space Invaders."
+}

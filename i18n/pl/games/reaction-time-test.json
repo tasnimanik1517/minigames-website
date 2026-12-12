@@ -1,0 +1,97 @@
+{
+  "title": "Test czasu reakcji",
+  "aka": ["test refleksu", "test reakcji", "czas reakcji test", "sprawdź refleks", "test refleksu online", "test szybkości reakcji", "test świateł startowych", "refleks test ms"],
+  "seoTitle": "Test czasu reakcji – sprawdź swój refleks online",
+  "description": "Darmowy test czasu reakcji: czekaj na zielony ekran, zgaśnięcie pięciu czerwonych świateł lub sygnał dźwiękowy i stuknij. Pięć prób, średnia w ms.",
+  "tagline": "Czekaj… czekaj… teraz!",
+  "time": "1 min",
+  "lede": "Ten darmowy test czasu reakcji mierzy w milisekundach, jak szybko reagujesz. Czekaj na sygnał i stuknij w chwili, gdy się pojawi. Zrób to pięć razy, a dostaniesz średnią i odznakę – od Śpiącego leniwca po Błyskawicę. Sprawdź się przy zmianie koloru, rzędzie czerwonych świateł startowych albo sygnale dźwiękowym i przekonaj się, co jest u ciebie szybsze: oczy czy uszy.",
+  "controls": [
+    ["Stuknij lub kliknij duży panel", "Rozpocznij próbę, a potem zareaguj na sygnał"],
+    ["Space lub Enter", "Działa tak samo jak stuknięcie"],
+    ["Przycisk sygnału u góry", "Przełączanie między kolorem, światłami startowymi i dźwiękiem"]
+  ],
+  "sections": [
+    {
+      "h": "Jak działa test czasu reakcji",
+      "p": [
+        "Stuknij panel, żeby zacząć próbę. Panel robi się czerwony i czekasz. Po losowej przerwie pojawia się sygnał, a ty stukasz najszybciej, jak potrafisz. Czas między sygnałem a twoim stuknięciem to twój czas reakcji w tej próbie, mierzony w milisekundach, czyli tysięcznych częściach sekundy.",
+        "Jeśli stukniesz za wcześnie, próba się nie liczy: zobaczysz komunikat Za wcześnie i po prostu spróbujesz jeszcze raz. Nie liczy się też stuknięcie szybsze niż jedna dziesiąta sekundy po sygnale, bo nikt nie reaguje tak szybko, więc to musiało być zgadywanie. Po pięciu udanych próbach zobaczysz swoją średnią, najszybszą próbę i odznakę. Czas oczekiwania zmienia się przy każdej próbie, od około półtorej do prawie pięciu sekund, więc zgadywanie nic nie da."
+      ]
+    },
+    { "h": "Sterowanie", "controls": true },
+    {
+      "h": "Trzy sposoby, żeby się sprawdzić",
+      "dl": [
+        ["🟢 Kolor", "Klasyczny test. Czerwony panel zmienia się na jaskrawozielony, a ty stukasz. Kolor zmienia się w jednej klatce obrazu, bez przejścia, więc zmiana jest tak nagła, jak to tylko możliwe."],
+        ["🚦 Światła startowe", "Pięć par czerwonych świateł zapala się jedna po drugiej, a po losowej przerwie wszystkie gasną naraz. Zareaguj na zgaśnięcie świateł – dokładnie jak kierowcy na starcie wyścigu samochodowego."],
+        ["👂 Dźwięk", "Panel się nie zmienia, a ty nasłuchujesz sygnału. Najpierw włącz dźwięk. Ten tryb pokazuje, jak twój słuch wypada w porównaniu ze wzrokiem."]
+      ]
+    },
+    {
+      "h": "Odznaki za refleks",
+      "p": [
+        "Odznaka zależy od średniej z pięciu prób. Każdy rodzaj sygnału ma osobny rekord, więc możesz powalczyć o lepszą odznakę we wszystkich trzech."
+      ],
+      "table": {
+        "head": ["Odznaka", "Średni czas reakcji"],
+        "rows": [
+          ["⚡ Błyskawica", "Poniżej 170 ms"],
+          ["🐍 Atakujący wąż", "170 do 199 ms"],
+          ["🐸 Żaba łapiąca muchy", "200 do 239 ms"],
+          ["🐱 Kot w skoku", "240 do 279 ms"],
+          ["🐶 Rozbrykany szczeniak", "280 do 329 ms"],
+          ["🐨 Leniwa koala", "330 do 399 ms"],
+          ["🦥 Śpiący leniwiec", "400 ms lub więcej"]
+        ]
+      }
+    },
+    {
+      "h": "Jaki czas reakcji jest dobry?",
+      "p": [
+        "Badania laboratoryjne prostego czasu reakcji, w których odpowiada się jednym ruchem na jeden spodziewany sygnał, zwykle pokazują u młodych dorosłych reagujących na światło średnie w okolicach 200–250 milisekund. Większość ludzi reaguje na dźwięk trochę szybciej niż na światło, co możesz sam sprawdzić w trybie dźwiękowym.",
+        "Czas reakcji jest zwykle najkrótszy pod koniec okresu nastoletniego i w wieku dwudziestu kilku lat, a z wiekiem stopniowo się wydłuża. Zmęczenie spowalnia każdego, podobnie jak robienie dwóch rzeczy naraz. Dlatego twój wynik może się różnić z dnia na dzień, a nawet z godziny na godzinę."
+      ]
+    },
+    {
+      "h": "Dlaczego urządzenie ma znaczenie",
+      "p": [
+        "Każde urządzenie dodaje małe opóźnienie między prawdziwym światem a grą. Typowy ekran wyświetla nowy obraz 60 razy na sekundę, czyli mniej więcej co 17 milisekund, a ekrany dotykowe i myszy potrzebują chwili, żeby zgłosić twoje stuknięcie. Słuchawki bezprzewodowe i Bluetooth potrafią opóźnić dźwięk o jedną dziesiątą sekundy lub więcej, więc do testu dźwiękowego używaj głośników albo słuchawek przewodowych.",
+        "Test robi, co może, po swojej stronie: zmienia ekran i uruchamia zegar w tej samej klatce, a twoje stuknięcie mierzy od chwili, gdy palec dotknął ekranu lub klawisz został wciśnięty, a nie od momentu, w którym gra zdążyła je obsłużyć. Żeby uczciwie porównywać wyniki z wcześniejszymi, za każdym razem korzystaj z tego samego urządzenia."
+      ]
+    },
+    {
+      "h": "Porady na szybszy refleks",
+      "ol": [
+        "Usiądź wygodnie, zanim zaczniesz: trzymaj palec tuż nad ekranem albo na przycisku myszy lub spacji.",
+        "Patrz na środek panelu i rozluźnij się. Napięte mięśnie wolniej ruszają.",
+        "Nie próbuj zgadywać, kiedy pojawi się sygnał. Przerwa jest losowa, a falstart kosztuje więcej czasu, niż oszczędza.",
+        "Zrób kilka rund. Większość ludzi trochę przyspiesza po rozgrzewce.",
+        "Porównaj sygnały. Jeśli wynik z dźwiękiem jest dużo gorszy niż z kolorem, sprawdź, czy twoje słuchawki nie są bezprzewodowe."
+      ]
+    },
+    {
+      "h": "Czas reakcji w sporcie",
+      "p": [
+        "W sprincie bloki startowe mierzą, jak szybko każdy biegacz odbija się po wystrzale. Zgodnie z przepisami World Athletics reakcja szybsza niż jedna dziesiąta sekundy to falstart, bo uważa się, że to zbyt szybko, by była reakcją na dźwięk, a nie zgadywaniem. W wyścigach samochodowych bolidy ruszają, gdy po losowej przerwie gaśnie rząd czerwonych świateł, więc kierowcy nie mogą przewidzieć dokładnego momentu – i na tym pomyśle opiera się tutejszy tryb świateł startowych."
+      ]
+    },
+    {
+      "h": "Więcej testów umiejętności",
+      "p": [
+        "Szybki refleks przydaje się w wielu grach. Sprawdź, jak przekłada się na klawiaturę w grze [[typing-speed-test]], albo zamień szybkość na precyzję i narysuj jak najokrąglejsze koło w grze [[perfect-circle]]. Więcej krótkich wyzwań znajdziesz w dziale [[cat:skill|gry zręcznościowe]]."
+      ]
+    },
+    {
+      "h": "Pytania",
+      "faq": [
+        ["Dlaczego na telefonie mam wolniejszy czas reakcji?", "Ekrany dotykowe rejestrują stuknięcie trochę dłużej niż przycisk myszy czy klawisz, a wiele telefonów dodaje własne małe opóźnienie. Porównuj wyniki z tego samego urządzenia."],
+        ["Czy falstart liczy się na moją niekorzyść?", "Nie. Stuknięcie przed sygnałem pokazuje tylko komunikat Za wcześnie, a ty powtarzasz tę próbę."],
+        ["Dlaczego mój wynik z dźwiękiem tak się różni?", "Niektórzy reagują szybciej na dźwięk, jak sugerują badania, ale słuchawki bezprzewodowe i niektóre głośniki w telefonach opóźniają sygnał. Spróbuj z głośnikami albo słuchawkami przewodowymi."],
+        ["Co oznacza ms?", "Milisekundy, czyli tysięczne części sekundy. 250 ms to ćwierć sekundy."],
+        ["Czy mój rekord się zapisuje?", "Tak. Najlepsza średnia dla każdego sygnału zapisuje się w tej przeglądarce na tym urządzeniu."]
+      ]
+    }
+  ],
+  "nameNote": "„Test czasu reakcji”: tak nazywają to narzędzie polskie strony (np. poyo.ai/pl „Darmowy test czasu reakcji”, coddy.tech/tools/pl); „test refleksu” w aka."
+}

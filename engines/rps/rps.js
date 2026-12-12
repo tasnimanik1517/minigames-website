@@ -12,16 +12,16 @@
     spock: { e: '🖖', name: 'Spock', key: 'k' }
   };
   var RULES = FIVE ? {
-    rock: { scissors: 'crushes', lizard: 'crushes' },
-    paper: { rock: 'covers', spock: 'disproves' },
-    scissors: { paper: 'cuts', lizard: 'decapitates' },
-    lizard: { spock: 'poisons', paper: 'eats' },
-    spock: { scissors: 'smashes', rock: 'vaporizes' }
+    rock: { scissors: 'Rock crushes Scissors.', lizard: 'Rock crushes Lizard.' },
+    paper: { rock: 'Paper covers Rock.', spock: 'Paper disproves Spock.' },
+    scissors: { paper: 'Scissors cuts Paper.', lizard: 'Scissors decapitates Lizard.' },
+    lizard: { spock: 'Lizard poisons Spock.', paper: 'Lizard eats Paper.' },
+    spock: { scissors: 'Spock smashes Scissors.', rock: 'Spock vaporizes Rock.' }
   } : {
-    rock: { scissors: 'crushes' },
-    paper: { rock: 'covers' },
-    scissors: { paper: 'cuts' }
-  };
+    rock: { scissors: 'Rock crushes Scissors.' },
+    paper: { rock: 'Paper covers Rock.' },
+    scissors: { paper: 'Scissors cuts Paper.' }
+  }; // each rule is a whole sentence, so it can be translated
   var MOVES = Object.keys(RULES);
   function beats(a, b) { return !!RULES[a][b]; }
   function counters(m) { return MOVES.filter(function (x) { return beats(x, m); }); }
@@ -226,7 +226,7 @@
       rootEl.classList.add(res === 'w' ? 'is-win' : res === 'l' ? 'is-lose' : 'is-draw');
       var who = opp !== 'pvp' ? (res === 'w' ? 'You win!' : res === 'l' ? (opp === 'online' ? 'Your friend wins' : 'You lose') : 'Draw') : (res === 'w' ? 'Player 1 wins!' : res === 'l' ? 'Player 2 wins!' : 'Draw');
       result.textContent = who;
-      detail.textContent = res === 'd' ? 'Both chose ' + ALL[a].name + '.' : res === 'w' ? ALL[a].name + ' ' + RULES[a][b] + ' ' + ALL[b].name + '.' : ALL[b].name + ' ' + RULES[b][a] + ' ' + ALL[a].name + '.';
+      detail.textContent = res === 'd' ? 'Both chose ' + ALL[a].name + '.' : res === 'w' ? RULES[a][b] : RULES[b][a];
       if (res === 'w') MG.sfx.good(); else if (res === 'l') MG.sfx.bad(); else MG.sfx.draw();
       renderScore(); renderHistory();
       MG.event('round', { result: res });
@@ -297,7 +297,7 @@
     overlay.innerHTML = '';
     var list = h('ul', { class: 'rps-rules' });
     MOVES.forEach(function (w) { Object.keys(RULES[w]).forEach(function (l) {
-      list.append(h('li', null, h('span', { 'aria-hidden': 'true', text: ALL[w].e }), ' ' + ALL[w].name + ' ' + RULES[w][l] + ' ' + ALL[l].name));
+      list.append(h('li', null, h('span', { 'aria-hidden': 'true', text: ALL[w].e }), ' ' + RULES[w][l]));
     }); });
     var close = h('button', { class: 'mg-btn is-small', type: 'button', text: 'Got it' });
     close.addEventListener('click', function () { overlay.hidden = true; });

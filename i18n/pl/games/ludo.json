@@ -1,0 +1,81 @@
+{
+  "title": "Chińczyk",
+  "aka": ["chińczyk online", "gra chińczyk", "chińczyk za darmo", "ludo", "ludo online", "ludo king", "chinczyk", "chińczyk z komputerem", "chińczyk dla 4 graczy"],
+  "seoTitle": "Chińczyk – graj online za darmo z komputerem lub znajomymi",
+  "description": "Graj w Chińczyka online za darmo: rzucaj kostką, prowadź cztery pionki do domku i zbijaj rywali. Z komputerem lub w 2–4 osoby na jednym urządzeniu.",
+  "tagline": "Wyrzuć szóstkę, obiegnij planszę i doprowadź wszystkie cztery pionki do domku.",
+  "time": "10–20 min",
+  "lede": "Rodzinna gra planszowa, na której wszyscy się wychowali, za darmo w twojej przeglądarce. Rzucaj kostką, wyprowadzaj pionki szóstką, ścigaj się nimi dookoła planszy i doprowadź wszystkie cztery do domku przed innymi. Stań na pionku rywala i odeślij go do bazy albo schowaj się na gwiazdce, gdzie nikt cię nie ruszy. Graj z komputerem, z jednym lub trzema przeciwnikami, albo podawajcie sobie telefon we dwoje, troje lub czworo na jednym urządzeniu.",
+  "controls": [
+    ["Stuknij kostkę lub naciśnij Space", "Rzut kostką"],
+    ["Stuknij świecący pionek", "Ruch tym pionkiem"],
+    ["Klawisze od 1 do 4", "Wybór pionka klawiaturą"],
+    ["P lub Esc", "Pauza"]
+  ],
+  "sections": [
+    {
+      "h": "Jak grać w Chińczyka",
+      "p": [
+        "Każdy gracz ma cztery pionki czekające w kolorowej bazie w rogu planszy. W swojej turze rzucasz kostką. Żeby wyprowadzić pionek na swoje kolorowe pole startowe, potrzebujesz szóstki; potem każdy rzut przesuwa pionek do przodu o tyle pól, ile wypadło, zgodnie z ruchem wskazówek zegara dookoła planszy.",
+        "Gdy pionek obejdzie całą planszę, skręca w kolorową ścieżkę prowadzącą do środka planszy. Wygrywa gracz, który pierwszy wprowadzi wszystkie cztery pionki do domku – trójkąta na środku."
+      ]
+    },
+    { "h": "Sterowanie", "controls": true },
+    {
+      "h": "Zasady w tej grze",
+      "ul": [
+        "Szóstka wyprowadza pionek z bazy, a każda szóstka daje dodatkowy rzut.",
+        "Trzy szóstki z rzędu od razu kończą twoją turę.",
+        "Stań dokładnie na pionku rywala, żeby go zbić: wraca do swojej bazy, a ty dostajesz dodatkowy rzut.",
+        "Kolorowe pola startowe i szare gwiazdki to pola bezpieczne. Nikogo nie można na nich zbić.",
+        "Do domku trzeba wejść dokładną liczbą oczek. Jeśli rzut przeniósłby pionek za środek, ten pionek nie może się ruszyć.",
+        "Wprowadzenie pionka do domku też daje dodatkowy rzut.",
+        "Jeśli nie masz żadnego dozwolonego ruchu, tura przechodzi na następnego gracza."
+      ]
+    },
+    {
+      "h": "Tryby gry",
+      "dl": [
+        ["Ty kontra komputer", "Grasz czerwonymi przeciwko jednemu komputerowemu graczowi w kolorze żółtym, siedzącemu naprzeciwko. Komputer gra rozsądnie: zbija, kiedy może, i pilnuje bezpieczeństwa swoich pionków."],
+        ["Ty kontra 3 komputery", "Pełna gra w cztery kolory przeciwko trzem komputerowym graczom. Więcej pionków na planszy to więcej zbijania i więcej zamieszania."],
+        ["2, 3 lub 4 graczy", "Wszyscy grają na tym samym telefonie, tablecie lub komputerze i rzucają kostką po kolei. Kolor kropki obok komunikatu pokazuje, czyja jest tura."]
+      ]
+    },
+    {
+      "h": "Porady, jak wygrywać w Chińczyka",
+      "ol": [
+        "Wyprowadzaj pionki wcześnie. Im więcej pionków na planszy, tym więcej możliwości przy każdym rzucie.",
+        "Nie zatrzymuj się tuż przed rywalem. Pionek od jednego do sześciu pól przed przeciwnikiem może zostać zbity w jego następnym rzucie.",
+        "Korzystaj z pól bezpiecznych. Gwiazdki i pola startowe to idealne miejsca, żeby przeczekać.",
+        "Rozkładaj ryzyko. Prowadzenie jednego pionka przez całą planszę sprawia, że pozostałe utkną w bazie, gdy wyrzucisz szóstkę.",
+        "Zbijaj, kiedy tylko możesz, zwłaszcza pionek, który obszedł już prawie całą planszę. Rywal traci na tym najwięcej.",
+        "Blisko domku myśl o dokładnej liczbie oczek. Trzymaj pionek kilka pól od środka, żeby małe rzuty też się przydawały."
+      ]
+    },
+    {
+      "h": "Skąd pochodzi Chińczyk",
+      "p": [
+        "Chińczyk wywodzi się z pachisi, wyścigowej gry, w którą od wielu stuleci grano w Indiach – słynnie na olbrzymich planszach na dziedzińcach pałaców, gdzie pionkami byli ludzie. Uproszczoną wersję z kostką i kwadratową planszą opatentowano w Anglii w 1896 roku pod nazwą Ludo, od łacińskiego „gram”.",
+        "Dziś to jedna z najpopularniejszych gier planszowych na świecie, zwłaszcza w Azji Południowej, gdzie uwielbiają ją rodziny i przyjaciele, a wielu ludzi zna ją jako Ludu."
+      ]
+    },
+    {
+      "h": "Więcej gier do wypróbowania",
+      "p": [
+        "Jeśli szukasz innej gry planszowej na jeden ekran ze znajomym, spróbuj gry [[four-in-a-row]] albo [[tic-tac-toe]]. Więcej gier we dwoje znajdziesz w dziale [[cat:two-player|gry dla 2 osób]], a więcej klasyki w dziale [[cat:board|gry planszowe]]."
+      ]
+    },
+    {
+      "h": "Pytania",
+      "faq": [
+        ["Czy mogę zagrać w Chińczyka ze znajomymi?", "Tak. Wybierz 2, 3 lub 4 graczy i grajcie na zmianę na tym samym urządzeniu. Każdy gracz w swojej turze stuka kostkę, a potem pionek, którym chce się ruszyć."],
+        ["Czy mogę zagrać w Chińczyka z komputerem?", "Tak. Wybierz grę z jednym albo trzema komputerowymi graczami. Komputer zbija twoje pionki, kiedy tylko może, więc uważaj."],
+        ["Czy na start potrzebuję szóstki?", "Tak. Pionek może opuścić bazę tylko po wyrzuceniu szóstki, a każda szóstka daje kolejny rzut."],
+        ["Które pola są bezpieczne?", "Kolorowe pola startowe i pola oznaczone szarą gwiazdką. Pionka stojącego na bezpiecznym polu nie można zbić."],
+        ["Czy Chińczyk jest tu darmowy?", "Tak. W Chińczyka grasz za darmo w przeglądarce na każdym telefonie, tablecie i komputerze, bez pobierania i bez zakładania konta."],
+        ["Czy to oficjalna gra Ludo King?", "Nie. To nasza własna wersja tradycyjnej gry planszowej, stworzona dla tej strony. Nie jest powiązana z żadną aplikacją Ludo."]
+      ]
+    }
+  ],
+  "nameNote": "„Chińczyk”: tak w Polsce nazywa się ludo (sklepy: Trefl, Empik, Kangur „Chińczyk”; frvr.com/pl/play/ludo – nagłówek „Chińczyk”, tytuł „Chińczyk (Ludo)”); „ludo” i „ludo king” w aka."
+}

@@ -1,0 +1,78 @@
+{
+  "title": "Ping Pong",
+  "aka": ["ping pong oyunu", "pinpon oyunu", "pinpon oyna", "masa tenisi oyunu", "bilgisayara karşı ping pong", "retro raket oyunu", "pong", "pong oyunu", "atari ping pong"],
+  "seoTitle": "Ping Pong – Bilgisayara Karşı Ücretsiz Retro Oyun",
+  "description": "Ping Pong'u ücretsiz oyna: bilgisayara karşı retro raket düellosu. Topu rakip raketin yanından geçir — 7 sayıya ilk ulaşan maçı kazanır. İndirme yok.",
+  "tagline": "Retro raket düellosu. 7'ye ilk ulaşan kazanır.",
+  "time": "2 dk",
+  "lede": "Her şeyi başlatan oyun: bir top, iki raket ve 7'ye ulaşma yarışı. Sen masanın altını, bilgisayar üstünü koruyor ve her ralli biraz daha hızlanıyor. Raketini sürükle — ya da ok tuşlarıyla yönlendir — ve topu bilgisayarın olmadığı yere gönder.",
+  "controls": [
+    ["Fareyle ya da parmağınla sürükle", "Raketini sağa sola hareket ettir"],
+    ["Ok tuşları ya da A / D", "Raketi kaydır"],
+    ["Üstteki duraklat düğmesi", "Maçı bir anlığına dondur"]
+  ],
+  "sections": [
+    {
+      "h": "Ping Pong nasıl oynanır?",
+      "p": [
+        "Maçı başlat düğmesine bastığında top ortadan servis edilir. Raketini kaydırıp topu karşıla ve bilgisayarın tarafına geri sektir. Top bilgisayarın raketinin yanından geçerse sen sayı alırsın; seninkinin yanından geçerse bilgisayar sayı alır. 7 sayıya ilk ulaşan taraf maçı kazanır.",
+        "Top her raket vuruşunda hızlanır; ralliler sakin başlar, çılgın biter. Topun raketine nereden çarptığı, sonra nereye gideceğini belirler: ortasıyla vurursan düz gider, kenarıyla karşılarsan keskin bir açıyla fırlar. Bunu, bilgisayarın yetişemeyeceği köşelere nişan almak için kullan."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kontroller"
+    },
+    {
+      "h": "Sayı nasıl kazanılır?",
+      "p": [
+        "Her ralli bir tarafın sayısıyla biter. Can yok, ikinci şans yok — maç 7'ye kadar düz bir yarıştır ve masanın ortasındaki skor tabelası baştan sona sayıları tutar."
+      ],
+      "table": {
+        "head": ["Ne oluyor?", "Sayı"],
+        "rows": [
+          ["Top bilgisayarın raketini geçti", "Sen 1 sayı alırsın"],
+          ["Top senin raketini geçti", "Bilgisayar 1 sayı alır"],
+          ["7 sayıya ilk ulaşan taraf", "Maçı kazanır"],
+          ["En uzun rallin", "Sonuç kartında gösterilir"]
+        ]
+      }
+    },
+    {
+      "h": "Herkesin oynadığı ilk video oyunu",
+      "p": [
+        "Pong 1972'de Atari tarafından çıkarıldı ve ticari olarak büyük başarı kazanan ilk video oyunu oldu. Nolan Bushnell ve Allan Alcorn onu bir alıştırma projesi olarak yaptı — iki raketli ve kare toplu basit bir masa tenisi oyunu — ve Kaliforniya'nın Sunnyvale kentindeki bir bara konan ilk prototip o kadar çok jeton topladı ki para kutusu birkaç gün içinde tıkandı.",
+        "İşe yaradı, çünkü herkes beş saniyede anlayabiliyordu: raketi hareket ettir, topa vur, yanından geçmesine izin verme. Bu sadelik Pong'u bütün atari döneminin kalıbı yaptı ve o hâlâ oynayabileceğin en saf ralli oyunu — güçlendirme yok, seviye yok; sadece sen, top ve karşı taraftaki raket."
+      ]
+    },
+    {
+      "h": "Bilgisayarı yenmek için ipuçları",
+      "ol": [
+        "Top bilgisayarın tarafındayken ortaya yakın dur: ortadan iki köşeye de zamanında yetişebilirsin.",
+        "Raketinin kenarıyla nişan al. Kenara yakın vurulan top, bilgisayarın kapatmakta zorlandığı dik bir açıyla fırlar.",
+        "Topun peşinden koşma — erken hareket et. Topun şu an nerede olduğuna değil, nereye gittiğine bak.",
+        "Ralli hızlandığında küçük düzeltmeler yap. Büyük, savruk hareketler hedefi aşar ve masanın senin tarafını açık bırakır.",
+        "Top sana doğru gelirken bilgisayar ortaya geri kayar. Karşılamandan hemen sonraki keskin açılı bir vuruş onu yanlış yerde yakalar."
+      ]
+    },
+    {
+      "h": "Daha fazla arcade oyunu",
+      "p": [
+        "Top sektirmeyi seviyorsan [[brick-breaker]] oyununda duvarı temizle ya da [[flying-bird]] oyununda kuşu havada tut. Reflekslerini daha hızlı sınamak için [[dino-runner]] ile şansını dene. Bütün arcade oyunlarını [[cat:arcade|arcade oyunları]] bölümünde bulabilirsin."
+      ]
+    },
+    {
+      "faq": [
+        ["Raketi nasıl hareket ettiririm?", "Masanın herhangi bir yerinde fareyle ya da parmağınla sürükle veya sol ve sağ ok tuşlarını kullan (A ve D de çalışır)."],
+        ["Maçı kaç sayı kazandırır?", "7'ye ilk ulaşan kazanır. Can yok — her ralli bir tarafın sayısıyla biter."],
+        ["Top hızlanıyor mu?", "Evet. Top her raket vuruşunda biraz daha hızlanır; uzun ralliler gerçek bir refleks sınavına dönüşür."],
+        ["Topa nişan alabilir miyim?", "Evet. Topun raketine çarptığı yer açısını belirler: orta düz gönderir, kenarlar keskin bir açıyla fırlatır."],
+        ["Galibiyet sayım kaydediliyor mu?", "Evet. Kazandığın maçlar bu cihazdaki bu tarayıcıya kaydedilir ve ekranın üstünde gösterilir."],
+        ["Maçı duraklatabilir miyim?", "Evet. Duraklat düğmesi topu havada dondurur; başka bir sekmeye ya da uygulamaya geçersen oyun kendiliğinden de durur."],
+        ["Bu resmî Pong mu?", "Hayır. Ping Pong, bu site için yapılmış ve klasik bir türden esinlenmiş kendi oyunumuzdur. Atari ile bir bağlantısı yoktur ve onun tarafından onaylanmamıştır. Pong, sahibinin ticari markasıdır."]
+      ],
+      "h": "Sorular"
+    }
+  ],
+  "nameNote": "\"Ping Pong\": Türkçede masa tenisine gündelik dilde ping pong/pinpon deniyor ve Poki Türkiye bu tür oyunları \"Ping Pong\" adıyla listeliyor (poki.com/tr/g/ping-pong-go); \"pinpon\" yazımı ve Pong (marka) aka'da."
+}

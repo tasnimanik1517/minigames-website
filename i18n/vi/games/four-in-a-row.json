@@ -1,0 +1,77 @@
+{
+  "title": "Cờ 4 Hàng",
+  "aka": ["cờ 4 hàng online", "cờ thả 4 quân", "bốn liên tiếp", "4 quân thẳng hàng", "cờ caro 4 thả quân", "connect 4", "connect four", "four in a row"],
+  "seoTitle": "Cờ 4 Hàng – Chơi Online Miễn Phí với Máy hoặc Bạn Bè",
+  "description": "Chơi Cờ 4 Hàng miễn phí: thả quân đỏ và vàng vào bảy cột, xếp đủ bốn quân thẳng hàng. Đấu với máy, hoặc với bạn qua mạng hay trên một màn hình.",
+  "tagline": "Thả quân. Xếp đủ bốn. Hạ gục máy.",
+  "time": "2 phút",
+  "lede": "Trò chơi bàn cờ kinh điển, ngay trên trình duyệt. Bạn thả quân đỏ, máy thả quân vàng, và ai xếp được bốn quân thẳng hàng trước – theo hàng ngang, hàng dọc hay đường chéo – sẽ thắng. Ván cờ bắt đầu với bàn trống và một ý tưởng rất đơn giản, rồi kết thúc khi bạn phải đếm các nước đe dọa theo ba hướng cùng lúc. Thành tích đấu với máy được lưu lại, nên lúc nào cũng có một trận tái đấu để thắng.",
+  "controls": [
+    ["Chạm mũi tên trên cột hoặc một ô", "Thả quân vào cột đó"],
+    ["Phím 1 đến 7", "Thả quân vào cột tương ứng"],
+    ["Nút Tùy chọn ở phía dưới", "Đổi giữa Đấu với máy và 2 người chơi, hoặc chỉnh độ khó"],
+    ["Nút Chơi lại", "Bắt đầu ván mới"]
+  ],
+  "sections": [
+    {
+      "h": "Cách chơi Cờ 4 Hàng",
+      "p": [
+        "Chạm vào mũi tên trên một cột – hoặc bất kỳ ô nào trong cột – và quân đỏ của bạn sẽ rơi xuống ô trống thấp nhất của cột đó. Máy đáp lại bằng một quân vàng, và hai bên thay phiên nhau cho đến khi có người xếp được bốn quân thẳng hàng: theo hàng ngang, hàng dọc hoặc đường chéo. Ai làm được trước sẽ thắng. Nếu cả 42 ô đều đầy mà không có hàng bốn nào, ván cờ hòa.",
+        "Bạn cũng có thể đấu với bạn bè: chạm Chơi trực tuyến và gửi đường link cho bạn, hoặc mở tùy chọn và chuyển sang 2 người chơi để dùng chung một màn hình. Quân đỏ đi trước ở ván đầu tiên, sau đó lượt đi trước được đổi luân phiên. Máy có ba mức độ khó – Dễ đi khá lỏng và hay quên chặn, Trung bình chặn được hầu hết các nước đe dọa, còn Khó tính trước nhiều nước, nên hãy chuẩn bị tinh thần dính bẫy."
+      ]
+    },
+    { "controls": true, "h": "Cách điều khiển" },
+    {
+      "h": "Bốn cách để thắng",
+      "p": [
+        "Trên bàn Cờ 4 Hàng có tất cả 69 đường bốn ô khác nhau: 24 hàng ngang, 21 hàng dọc và 24 đường chéo. Phần lớn chiến thắng là do xây dựng, không phải tình cờ – bạn đặt ba quân với một đầu còn mở và ép đối thủ phải chọn chặn đường nào. Hàng dọc là đơn giản nhất: thả bốn quân vào cùng một cột trước khi đối thủ kịp nhận ra. Hàng ngang cần một hàng còn trống và có quân đỡ sẵn bên dưới mỗi ô. Đường chéo là kiểu hay đánh úp người chơi nhất, vì quân quyết định thường rơi cách chỗ bắt đầu hai cột."
+      ],
+      "table": {
+        "head": ["Đường", "Cách hình thành"],
+        "rows": [
+          ["↔ Hàng ngang", "Bốn quân nằm cạnh nhau trên một hàng"],
+          ["↕ Hàng dọc", "Bốn quân chồng lên nhau trong một cột"],
+          ["↗ Chéo lên", "Bốn quân leo dần từ trái sang phải"],
+          ["↘ Chéo xuống", "Bốn quân đi xuống từ trái sang phải"]
+        ]
+      }
+    },
+    {
+      "h": "Một trò chơi đã được giải, người đi trước có lợi",
+      "p": [
+        "Connect Four được Milton Bradley bán lần đầu vào năm 1974, nhưng bản thân trò chơi còn lâu đời hơn: nó bắt nguồn từ một trò chơi trên bàn tên là The Captain's Mistress, chơi bằng một khung vòng và những viên bi màu. Tấm lưới nhựa quen thuộc với những quân đỏ và vàng hầu như không thay đổi từ đó đến nay.",
+        "Năm 1988, nhà khoa học máy tính người Hà Lan Victor Allis đã giải được Connect Four: nếu chơi hoàn hảo, người đi trước luôn thắng. Nước đi đầu tiên để thắng là cột giữa. Điều đó không làm trò chơi nhàm chán – nó khiến phần khai cuộc trở nên quan trọng. Đánh vào cột giữa, tạo đe dọa theo hai hướng cùng lúc, và đừng bao giờ cho đối thủ một hàng ba mở cả hai đầu."
+      ]
+    },
+    {
+      "h": "Mẹo để thắng nhiều hơn",
+      "ol": [
+        "Khai cuộc ở cột giữa. Cột này nằm trên nhiều đường thắng hơn bất kỳ cột nào khác, và người đi trước thắng từ đó nếu chơi hoàn hảo.",
+        "Tạo hai đe dọa cùng lúc. Nếu bạn có hai cách khác nhau để xếp đủ bốn, đối thủ chỉ chặn được một.",
+        "Để ý đường chéo. Hầu hết người chơi đều thấy đe dọa ngang và dọc; đường chéo quyết định thường là đường không ai để ý.",
+        "Đừng bao giờ thả quân ngay bên dưới hàng ba của đối thủ trừ khi nước đó giúp bạn thắng – bạn đang dâng cho họ quân thứ tư.",
+        "Đếm số đầu mở. Hàng ba mở cả hai đầu gần như không thể chặn; hàng ba bị chặn một đầu vẫn có thể thắng ở đầu còn mở, nên hãy chặn ô đó ngay khi một quân có thể rơi vào đấy.",
+        "Ở mức Khó, đừng đổi nước qua lại ở giữa bàn. Máy đọc bẫy trước nhiều nước, nên hãy nhắm tới hai đe dọa thay vì một."
+      ]
+    },
+    {
+      "h": "Thêm game cờ",
+      "p": [
+        "Một trò kinh điển khác có thể chơi với máy hoặc với bạn là [[tic-tac-toe]] – hoặc bàn lớn hơn [[tic-tac-toe-4x4-4-in-a-row]], nơi bốn quân thẳng hàng cũng là thắng. Mọi game cờ đều có trong [[cat:board|game cờ]]."
+      ]
+    },
+    {
+      "faq": [
+        ["Thả quân thế nào?", "Chạm vào mũi tên trên đầu một cột, hoặc chạm vào bất kỳ ô nào trong cột bạn muốn. Quân sẽ rơi xuống ô trống thấp nhất của cột đó. Phím 1 đến 7 thả quân vào cột 1 đến 7."],
+        ["Ai đi trước?", "Quân đỏ đi trước ở ván đầu tiên. Ở chế độ Đấu với máy đó là bạn; ở chế độ 2 người chơi, người thứ nhất cầm quân đỏ. Sau đó, người đi trước được đổi luân phiên mỗi khi bắt đầu ván mới."],
+        ["Có chơi với bạn bè được không?", "Được, theo hai cách. Để chơi trực tuyến, chạm Chơi trực tuyến dưới bàn cờ và gửi đường link cho bạn: ván cờ bắt đầu ngay khi họ mở link. Để dùng chung một màn hình, mở tùy chọn và chuyển sang 2 người chơi, rồi thay phiên nhau: Đỏ trước, rồi đến Vàng."],
+        ["Máy chơi giỏi cỡ nào?", "Có ba mức độ khó. Dễ hay quên chặn và đi khá lỏng, Trung bình chặn được hầu hết các nước đe dọa, còn Khó tính trước nhiều nước và biết giăng bẫy. Hãy bắt đầu với Trung bình."],
+        ["Bàn cờ đầy thì sao?", "Nếu cả 42 ô đều đầy mà không ai có bốn quân thẳng hàng, ván cờ hòa và bảng điểm ghi thêm một trận hòa."],
+        ["Thành tích có được lưu không?", "Có. Số trận thắng, hòa và thua với máy được lưu trong trình duyệt này trên thiết bị này, riêng cho từng mức độ khó, và hiện ở đầu màn hình."],
+        ["Đây có phải Connect Four chính thức không?", "Không. Cờ 4 Hàng là game của riêng chúng tôi, làm cho trang này và lấy cảm hứng từ một thể loại kinh điển. Game không liên kết với và không được Hasbro bảo trợ. Connect Four là nhãn hiệu của chủ sở hữu."]
+      ],
+      "h": "Câu hỏi thường gặp"
+    }
+  ],
+  "nameNote": "Cờ 4 Hàng: tên FRVR dùng cho trang tiếng Việt của game này (frvr.com/vi/play/fourinarow – \"Cờ 4 hàng (kiểu Connect 4)\"); app tiếng Việt còn dùng \"Bốn liên tiếp\", để trong aka."
+}

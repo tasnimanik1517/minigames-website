@@ -1,0 +1,103 @@
+{
+  "title": "2048",
+  "aka": ["gra 2048", "2048 online", "2048 za darmo", "łączenie liczb", "łączenie kafelków", "gra w liczby", "przesuwanie liczb", "łamigłówka liczbowa", "dwa tysiące czterdzieści osiem"],
+  "seoTitle": "2048 – graj w łamigłówkę liczbową online za darmo",
+  "description": "Graj w 2048 za darmo: przesuwaj klejnoty, łącz takie same liczby i wykuj diament 2048. Plansze 3×3, 4×4 i 5×5, cofanie ruchów i zapis gry.",
+  "tagline": "Przesuwaj, łącz i wykuj klejnot 2048.",
+  "time": "5–20 min",
+  "lede": "Klasyczna łamigłówka z przesuwaniem liczb, odbudowana z klejnotów. Każde połączenie zamienia dwa takie same klejnoty w rzadszy, aż wykujesz tęczowy diament 2048. Wybierz planszę 3×3, 4×4 lub 5×5, trzymaj w zanadrzu trzy cofnięcia i wracaj do swojej gry, kiedy tylko chcesz.",
+  "controls": [
+    ["Strzałki lub WASD", "Przesunięcie wszystkich klejnotów w tym kierunku"],
+    ["Przesunięcie palcem", "Przesuwanie na telefonie lub tablecie"],
+    ["Przeciągnięcie myszą", "Przesuwanie na komputerze bez klawiszy"],
+    ["U lub Ctrl+Z", "Cofnięcie ostatniego ruchu (trzy na grę)"],
+    ["N", "Nowa gra"]
+  ],
+  "sections": [
+    {
+      "h": "Jak grać w 2048",
+      "p": [
+        "Każdy ruch przesuwa wszystkie klejnoty na planszy tak daleko, jak się da, w jednym kierunku. Gdy dwa klejnoty z tą samą liczbą na siebie wpadną, łączą się w jeden klejnot wart ich sumę, więc dwie 8 dają 16, a dwie 16 dają 32.",
+        "Po każdym ruchu na wolnym polu pojawia się nowy klejnot. Zwykle jest to 2, a raz na dziesięć razy 4. Plansza powoli się zapełnia, więc cała gra polega na robieniu miejsca szybciej, niż go ubywa. Gdy nie da się już niczego przesunąć ani połączyć, gra się kończy."
+      ]
+    },
+    { "h": "Sterowanie", "controls": true },
+    {
+      "h": "Drabina klejnotów",
+      "p": [
+        "W tej wersji każda liczba ma własny kamień, więc planszę możesz czytać po kolorach, zanim przeczytasz cyfry. Im wyższa liczba, tym jaśniejszy blask."
+      ],
+      "table": {
+        "head": ["Liczba", "Klejnot"],
+        "rows": [
+          ["2", "Blady akwamaryn"],
+          ["4", "Miętowy"],
+          ["8", "Topaz"],
+          ["16", "Bursztyn"],
+          ["32", "Rubin"],
+          ["64", "Różowy spinel"],
+          ["128", "Złoto"],
+          ["256", "Szmaragd"],
+          ["512", "Szafir"],
+          ["1024", "Ametyst"],
+          ["2048", "Tęczowy diament"],
+          ["4096 i więcej", "Onyks ze złotymi cyframi"]
+        ]
+      }
+    },
+    {
+      "h": "Trzy rozmiary planszy",
+      "dl": [
+        ["3×3 Mała", "Tylko dziewięć pól, więc liczy się każdy ruch. Celem jest tu szafir 512; 1024 to prawdziwe osiągnięcie."],
+        ["4×4 Klasyczna", "Oryginalne wyzwanie. Wykuj diament 2048, a potem graj dalej o 4096."],
+        ["5×5 Duża", "Dwadzieścia pięć pól daje miejsce na naprawienie błędów. Spokojny sposób na dojście do 2048 i dobra plansza do nauki metody narożnika."]
+      ]
+    },
+    {
+      "h": "Strategia, która naprawdę działa",
+      "p": [
+        "Większość wygranych gier opiera się na tym samym planie: zaparkuj największy klejnot w jednym rogu i nigdy nie pozwól mu z niego wyjść."
+      ],
+      "ol": [
+        "Wybierz róg, na przykład lewy dolny, i przesuwaj głównie w dół i w lewo, żeby największy klejnot tam został.",
+        "Buduj malejący łańcuch wzdłuż dolnego rzędu: największy w rogu, obok następny co do wielkości i tak dalej. Połączenia toczą się wtedy wzdłuż łańcucha jak domino.",
+        "Trzymaj dolny rząd pełny. Jeśli jest w nim dziura, ruch w prawo może wyciągnąć klejnot z rogu.",
+        "Trzeciego kierunku (w tym przykładzie w prawo) używaj, gdy musisz, a czwartego (w górę) unikaj, chyba że nie ma innego ruchu.",
+        "Łącz małe klejnoty wcześnie. Plansza pełna porozrzucanych 2 i 4 szybko się zapełnia.",
+        "Myśl jeden ruch naprzód: po przesunięciu nowy klejnot spada na losowe puste pole i może wylądować tam, gdzie najmniej go chcesz.",
+        "Zachowaj trzy cofnięcia na prawdziwe awarie, na przykład gdy klejnot wyląduje w twoim rogu."
+      ]
+    },
+    {
+      "h": "Ile ruchów i punktów kosztuje 2048",
+      "p": [
+        "Nowe klejnoty pojawiają się jako 2 i 4, średnio warte 2,2, a każdy ruch dokłada dokładnie jeden. Zebranie w jednym klejnocie wartości 2048 wymaga więc co najmniej około 930 ruchów, a prawdziwa gra trwa dłużej, bo na planszy zawsze leżą też inne klejnoty.",
+        "Każde połączenie dodaje do wyniku liczbę nowego klejnotu. Jeśli klejnot 2048 zbudujesz wyłącznie z dwójek, wszystkie połączenia po drodze dadzą razem dokładnie 20 480 punktów – dlatego wynik w okolicach 20 000 zwykle oznacza, że diament jest blisko."
+      ]
+    },
+    {
+      "h": "Skąd się wzięło 2048",
+      "p": [
+        "Oryginalne 2048 stworzył włoski programista Gabriele Cirulli i udostępnił je za darmo w marcu 2014 roku. Zbudował je w jeden weekend, a pomysł z przesuwaniem i łączeniem wziął się z mobilnej gry Threes!, za pośrednictwem jej wcześniejszej przeróbki o nazwie 1024.",
+        "W ciągu kilku tygodni grały w nie miliony ludzi, a otwarty kod źródłowy dał początek niezliczonym wersjom. Ta zachowuje klasyczne zasady i dodaje własną grafikę klejnotów, trzy rozmiary planszy, cofanie ruchów i zapis gry."
+      ]
+    },
+    {
+      "h": "Więcej gier do wypróbowania",
+      "p": [
+        "Lubisz łączyć? Wrzucaj owoce do słoika i wyhoduj arbuza w grze [[fruit-merge]] albo wypełniaj wiersze i kolumny w grze [[block-puzzle]]. Jeśli chcesz łamigłówki zupełnie bez presji czasu, sortuj kolorowe kulki w grze [[ball-sort]]. Więcej zagadek dla głowy znajdziesz w dziale [[cat:puzzle|gry logiczne]]."
+      ]
+    },
+    {
+      "h": "Pytania",
+      "faq": [
+        ["Czy gra kończy się na 2048?", "Nie. Gdy wykujesz diament 2048, możesz grać dalej na tej samej planszy i celować w 4096 i wyżej."],
+        ["Czy moja gra się zapisuje?", "Tak. Bieżąca gra i rekord zapisują się na tym urządzeniu osobno dla każdego rozmiaru planszy, więc możesz zamknąć stronę i wrócić później."],
+        ["Jak działa cofanie?", "Masz trzy cofnięcia na grę. Każde cofa ostatni ruch, razem z punktami, które dał. Nie można cofnąć dwa razy pod rząd."],
+        ["Dlaczego pojawiła się 4 zamiast 2?", "Co dziesiąty nowy klejnot to 4. To losowe, więc bierz to pod uwagę."],
+        ["Czy mogę grać bez klawiatury?", "Tak. Przesuwaj palcem na telefonie lub tablecie albo przeciągaj myszą po planszy."]
+      ]
+    }
+  ],
+  "nameNote": "„2048”: ta sama nazwa w Polsce (Poki pl: „2048 – liczbowa gra logiczna”, CrazyGames pl i FRVR pl „2048”); „łączenie liczb” i „łączenie kafelków” w aka."
+}

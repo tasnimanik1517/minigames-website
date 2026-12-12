@@ -1,0 +1,166 @@
+{
+  "title": "Teste de Tempo de Reação",
+  "aka": [
+    "teste de reação",
+    "teste de reflexo",
+    "teste de reflexos online",
+    "tempo de reação",
+    "teste de velocidade de reação",
+    "teste de reação das luzes da largada",
+    "teste de reação no clique",
+    "reaction time test"
+  ],
+  "seoTitle": "Teste de Tempo de Reação – Quão Rápidos São Seus Reflexos?",
+  "description": "Teste de tempo de reação grátis: espere a tela verde, as cinco luzes vermelhas ou um bipe e toque o mais rápido possível. Cinco tentativas e a média.",
+  "tagline": "Espera… espera… toca!",
+  "time": "1 min",
+  "lede": "Este teste de tempo de reação grátis mede, em milissegundos, a rapidez com que você responde. Espere o sinal e toque no instante em que ele aparecer. Faça isso cinco vezes e veja sua média, mais uma medalha que vai da Preguiça Sonolenta ao Relâmpago. Teste-se com uma troca de cor, uma fileira de luzes vermelhas de largada ou um bipe e descubra se seus olhos ou seus ouvidos são mais rápidos.",
+  "controls": [
+    [
+      "Toque ou clique no painel grande",
+      "Começar uma tentativa e depois reagir ao sinal"
+    ],
+    [
+      "Space ou Enter",
+      "Funciona igualzinho a um toque"
+    ],
+    [
+      "Botão de sinal no topo",
+      "Alternar entre cor, luzes de largada e som"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Como funciona o teste de tempo de reação",
+      "p": [
+        "Toque no painel para começar uma tentativa. Ele fica vermelho e você espera. Depois de uma pausa aleatória vem o sinal, e você toca o mais rápido que conseguir. O tempo entre o sinal e o seu toque é o seu tempo de reação naquela tentativa, medido em milissegundos, ou milésimos de segundo.",
+        "Se tocar cedo demais, a tentativa não vale: aparece a mensagem Cedo demais e é só tentar de novo. Um toque menos de um décimo de segundo depois do sinal também não conta, porque ninguém reage tão rápido assim, então só pode ter sido chute. Depois de cinco tentativas válidas você vê sua média, sua tentativa mais rápida e sua medalha. O tempo de espera muda a cada tentativa, entre cerca de um segundo e meio e quase cinco segundos, então tentar adivinhar não adianta."
+      ]
+    },
+    {
+      "h": "Controles",
+      "controls": true
+    },
+    {
+      "h": "Três jeitos de se testar",
+      "dl": [
+        [
+          "🟢 Cor",
+          "O teste clássico. O painel vermelho fica verde-vivo, e você toca. A cor muda em um único quadro da tela, sem transição, para que a mudança seja a mais repentina possível."
+        ],
+        [
+          "🚦 Luzes de largada",
+          "Cinco pares de luzes vermelhas acendem um depois do outro e, após uma pausa aleatória, todos se apagam juntos. Reaja quando as luzes apagarem, igualzinho aos pilotos na largada de uma corrida de automobilismo."
+        ],
+        [
+          "👂 Som",
+          "O painel continua igual e você espera ouvir um bipe. Ligue o som antes. Esse modo mostra como sua audição se compara com sua visão."
+        ]
+      ]
+    },
+    {
+      "h": "Medalhas de reação",
+      "p": [
+        "Sua medalha depende da média das suas cinco tentativas. Cada sinal guarda o seu próprio recorde, então você pode tentar conquistar uma medalha melhor nos três."
+      ],
+      "table": {
+        "head": [
+          "Medalha",
+          "Tempo médio de reação"
+        ],
+        "rows": [
+          [
+            "⚡ Relâmpago",
+            "Menos de 170 ms"
+          ],
+          [
+            "🐍 Bote de Cobra",
+            "170 a 199 ms"
+          ],
+          [
+            "🐸 Sapo Caçador de Moscas",
+            "200 a 239 ms"
+          ],
+          [
+            "🐱 Gato no Bote",
+            "240 a 279 ms"
+          ],
+          [
+            "🐶 Filhote Brincalhão",
+            "280 a 329 ms"
+          ],
+          [
+            "🐨 Coala Tranquilo",
+            "330 a 399 ms"
+          ],
+          [
+            "🦥 Preguiça Sonolenta",
+            "400 ms ou mais"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "O que é um bom tempo de reação?",
+      "p": [
+        "Estudos de laboratório sobre tempo de reação simples, em que você responde a um único sinal esperado com um único movimento, costumam encontrar médias de cerca de 200 a 250 milissegundos em jovens adultos reagindo a uma luz. A maioria das pessoas reage a um som um pouco mais rápido do que a uma luz, e você mesmo pode conferir isso no modo de som.",
+        "O tempo de reação costuma ser mais rápido no fim da adolescência e na casa dos vinte anos, e vai ficando mais lento aos poucos com a idade. O cansaço deixa todo mundo mais lento, e tentar fazer duas coisas ao mesmo tempo também. É por isso que sua pontuação pode mudar de um dia para o outro, ou até de uma hora para a outra."
+      ]
+    },
+    {
+      "h": "Por que o seu aparelho faz diferença",
+      "p": [
+        "Todo aparelho acrescenta um pequeno atraso entre o mundo real e o jogo. Uma tela comum mostra uma imagem nova 60 vezes por segundo, mais ou menos a cada 17 milissegundos, e telas de toque e mouses precisam de um instante para registrar o seu toque. Fones sem fio e Bluetooth podem atrasar o som em um décimo de segundo ou mais, então use caixas de som ou fones com fio no teste de som.",
+        "Este teste faz o que pode do lado dele: muda a tela e dispara o cronômetro no mesmo quadro, e mede o seu toque a partir do momento em que o dedo ou a tecla desceu, e não de quando o jogo conseguiu processá-lo. Para comparar de forma justa com suas pontuações anteriores, use sempre o mesmo aparelho."
+      ]
+    },
+    {
+      "h": "Dicas para reagir mais rápido",
+      "ol": [
+        "Fique confortável antes de começar: deixe o dedo logo acima da tela, ou apoiado no botão do mouse ou na barra de espaço.",
+        "Olhe para o meio do painel e relaxe. Músculos tensos demoram mais para começar a se mexer.",
+        "Não tente adivinhar quando o sinal vai aparecer. A pausa é aleatória, e queimar a largada custa mais tempo do que economiza.",
+        "Faça algumas rodadas. A maioria das pessoas fica um pouco mais rápida depois de aquecer.",
+        "Compare os sinais. Se sua pontuação no som estiver bem mais lenta do que na cor, veja se o seu fone é sem fio."
+      ]
+    },
+    {
+      "h": "Tempo de reação no esporte",
+      "p": [
+        "Nas provas de velocidade do atletismo, os blocos de partida medem a rapidez com que cada corredor sai depois do tiro. Pelas regras da World Athletics, uma reação mais rápida que um décimo de segundo conta como largada queimada, porque se considera rápida demais para ser uma reação ao som e não um chute. No automobilismo, os carros largam quando uma fileira de luzes vermelhas se apaga depois de uma pausa aleatória, para que os pilotos não consigam prever o momento exato — a ideia por trás do modo de luzes de largada daqui."
+      ]
+    },
+    {
+      "h": "Mais testes de habilidade",
+      "p": [
+        "Reflexos rápidos ajudam em vários jogos. Veja como eles funcionam no teclado no [[typing-speed-test]], ou troque velocidade por precisão e desenhe o círculo mais redondo que conseguir no [[perfect-circle]]. Há mais desafios rápidos em [[cat:skill|jogos de habilidade]]."
+      ]
+    },
+    {
+      "h": "Perguntas",
+      "faq": [
+        [
+          "Por que meu tempo de reação é mais lento no celular?",
+          "Telas de toque demoram um pouquinho mais para registrar um toque do que um botão de mouse ou uma tecla, e muitos celulares acrescentam um pequeno atraso próprio. Compare pontuações feitas no mesmo aparelho."
+        ],
+        [
+          "Queimar a largada conta contra mim?",
+          "Não. Um toque antes do sinal só mostra a mensagem Cedo demais, e você repete aquela vez."
+        ],
+        [
+          "Por que minha pontuação no som é tão diferente?",
+          "Algumas pessoas são mais rápidas com som, como sugerem os estudos, mas fones sem fio e alguns alto-falantes de celular atrasam o bipe. Tente com caixas de som ou fones com fio."
+        ],
+        [
+          "O que significa ms?",
+          "Milissegundos, ou milésimos de segundo. 250 ms é um quarto de segundo."
+        ],
+        [
+          "Meu recorde fica salvo?",
+          "Sim. Sua melhor média em cada sinal fica salva neste navegador, neste aparelho."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Teste de Tempo de Reação: termo descritivo padrão em pt-BR (também \"teste de reflexo\"); sem nome local próprio."
+}

@@ -1,0 +1,98 @@
+{
+  "title": "Fallende Blöcke",
+  "aka": ["fallende blöcke", "tetris", "tetris online", "tetris kostenlos spielen", "blöcke stapeln", "klötzchenspiel", "steine stapeln spiel", "blockspiel", "reihen abräumen", "tetris klassisch"],
+  "seoTitle": "Fallende Blöcke – Klassisches Blockspiel gratis online",
+  "description": "Spiel Fallende Blöcke gratis: Schieb und dreh die fallenden Steine, füll ganze Reihen und hol dir das Quad mit vier Reihen. Alle 10 Reihen schneller.",
+  "tagline": "Staple die fallenden Blöcke, räum volle Reihen ab – vier auf einmal sind ein Quad.",
+  "time": "5 min",
+  "lede": "Der Klassiker mit den fallenden Blöcken in deinem Browser. Sieben Formen – I, O, T, S, Z, J und L – fallen einzeln von oben in einen Schacht, der 10 Felder breit ist. Schieb jede nach links oder rechts, dreh sie passend hin und füll eine ganze Reihe, um sie abzuräumen. Lässt du Lücken, wächst der Stapel; räumst du mit einem einzigen I-Stein vier Reihen ab, gelingt dir ein Quad. Level 1 beginnt absichtlich langsam, dann fallen die Blöcke alle 10 Reihen schneller.",
+  "controls": [
+    ["Pfeiltaste links / rechts", "Den fallenden Block verschieben"],
+    ["Pfeiltaste hoch oder X", "Den Block drehen"],
+    ["Pfeiltaste runter", "Soft Drop (schneller fallen, +1 Punkt pro Feld)"],
+    ["Space", "Hard Drop – den Block sofort runterknallen (+2 Punkte pro Feld)"],
+    ["Die Buttons unter dem Spielfeld", "Am Handy verschieben, drehen und fallen lassen"],
+    ["Pause-Button oben", "Das Spiel pausieren (pausiert auch von selbst, wenn du den Tab wechselst)"]
+  ],
+  "sections": [
+    {
+      "h": "So spielst du Fallende Blöcke",
+      "p": [
+        "Drück auf „Losstapeln“, und der erste Block fällt. Mit den Pfeiltasten – oder am Handy mit den großen Buttons unter dem Spielfeld – schiebst du ihn nach links oder rechts, drehst ihn und lässt ihn fallen. Jeder Block bleibt dort liegen, wo er landet, also denk einen Stein voraus: Das Feld „Nächste“ rechts zeigt immer, was als Nächstes kommt.",
+        "Ist eine Reihe komplett voll, wird sie abgeräumt und bringt Punkte, und alles darüber rutscht nach unten. Eine Reihe bringt 100 Punkte, zwei 300, drei 500 – und alle vier auf einmal mit einem einzigen geraden I-Stein 800. Dieses Abräumen von vier Reihen ist das Quad, und es ist achtmal so viel wert wie eine einzelne Reihe. Es lohnt sich also, an einer Seite eine Spalte für den I-Stein freizuhalten.",
+        "Das Spiel endet, wenn der Stapel oben ankommt und ein neuer Block keinen Platz mehr findet. Dein Rekord wird in diesem Browser gespeichert, und der Geisterumriss unter jedem fallenden Block zeigt genau, wo er landen wird."
+      ]
+    },
+    { "h": "Steuerung", "controls": true },
+    {
+      "h": "Punkte und Level",
+      "p": [
+        "Punkte gibt es fürs Abräumen von Reihen, und der Wert einer Reihe steigt mit deinem Level: Die Tabelle unten zeigt den Grundwert, der mit deinem aktuellen Level multipliziert wird. Schnelles Fallenlassen lohnt sich auch – ein Punkt pro Feld beim Soft Drop mit der Pfeiltaste runter, zwei pro Feld beim Hard Drop mit Space.",
+        "Auf Level 1 fällt ein Block etwa einmal pro Sekunde. Alle 10 abgeräumten Reihen steigt das Level, und die Blöcke fallen schneller – auf Level 5 etwa doppelt so schnell, auf Level 10 etwa dreimal so schnell. Es gibt kein letztes Level: Die einzige Frage ist, wie lange du mithältst."
+      ],
+      "table": {
+        "head": ["Was passiert ist", "Punkte"],
+        "rows": [
+          ["Eine Reihe abgeräumt", "100 × Level"],
+          ["Zwei Reihen auf einmal", "300 × Level"],
+          ["Drei Reihen auf einmal", "500 × Level"],
+          ["Vier Reihen – ein Quad", "800 × Level"],
+          ["Soft Drop, pro Feld", "1"],
+          ["Hard Drop, pro Feld", "2"]
+        ]
+      }
+    },
+    {
+      "h": "Block-Abzeichen",
+      "table": {
+        "head": ["Abzeichen", "Punkte"],
+        "rows": [
+          ["🧱 Blockstapler", "Unter 500"],
+          ["🎯 Reihenräumer", "500 bis 1.499"],
+          ["💥 Kombo-Brecher", "1.500 bis 2.999"],
+          ["🌈 Reihenmeister", "3.000 bis 4.999"],
+          ["🏆 Block-Champion", "5.000 bis 7.999"],
+          ["👑 Großmeister", "8.000 oder mehr"]
+        ]
+      }
+    },
+    {
+      "h": "Von der Spielhalle in den Browser",
+      "p": [
+        "Tetris wurde 1985 von Alexei Paschitnow erfunden, einem Forscher an der Sowjetischen Akademie der Wissenschaften in Moskau. Der Name verbindet „tetra“ – griechisch für vier, weil jeder Stein aus vier Quadraten besteht – mit Tennis, Paschitnows Lieblingssport. Die erste Version lief auf einem Elektronika-60-Computer, und die Steine bestanden aus Textzeichen.",
+        "1989 eroberte das Spiel mit dem Nintendo Game Boy die Welt, wo es der Konsole beilag, und wurde eines der meistverkauften Spiele aller Zeiten – allein diese Version über 35 Millionen Mal. Die fallenden Blöcke und die Jagd nach dem Tetris mit vier Reihen wurden seitdem in Hunderten Spielen nachgeahmt, aber die ursprüngliche Regel hat sich nie geändert: Reihe füllen, Reihe abräumen, den Stapel nicht bis oben wachsen lassen."
+      ]
+    },
+    {
+      "h": "Tipps für höhere Stapel",
+      "ol": [
+        "Halte einen Schacht frei. Lass an einer Seite des Stapels eine Spalte leer, damit ein gerader I-Stein jederzeit für ein Quad hineinfallen kann – vier Reihen auf einmal sind so viel wert wie acht einzelne.",
+        "Behalte das Feld „Nächste“ im Blick. Der Stein nach dem aktuellen wird rechts angezeigt; plane, wohin beide kommen, bevor du den ersten festlegst.",
+        "Spiel flach. Eine flache Oberfläche ohne tiefe Löcher lässt sich viel leichter füllen als eine zackige Skyline – Löcher unter anderen Blöcken lassen sich erst abräumen, wenn die Reihe darüber weg ist.",
+        "Nutze den Geisterstein. Der blasse Umriss unter dem fallenden Block zeigt genau, wo er landen wird, so kannst du einen kniffligen Wurf prüfen, bevor du ihn festlegst.",
+        "Schnell fallen lassen, schneller entscheiden. Soft Drops bringen einen Punkt pro Feld und Hard Drops zwei, aber der eigentliche Gewinn ist Zeit: Ein schneller, sicherer Drop lässt mehr Bedenkzeit für den nächsten Stein.",
+        "Am Handy einen Button gedrückt halten, um weiterzuschieben. Halte ◀ oder ▶ gedrückt, um über das Spielfeld zu gleiten, und tipp einmal auf ⟳ pro Vierteldrehung."
+      ]
+    },
+    {
+      "h": "Weitere Denkspiele",
+      "p": [
+        "Für ein ruhigeres Puzzle schieb und verbinde die Edelsteine in [[2048]] oder setz die Teile in [[block-puzzle]] aufs Spielfeld. Willst du lieber dein Gedächtnis testen als dein Stapeltalent, deck in [[memory-match]] Karten auf. Alle Knobelspiele findest du unter [[cat:puzzle|Denkspiele]]."
+      ]
+    },
+    {
+      "h": "Fragen",
+      "faq": [
+        ["Wie drehe ich einen Block?", "Drück auf der Tastatur die Pfeiltaste hoch oder X, oder tipp am Handy auf den ⟳-Button unter dem Spielfeld. Ein Block dreht sich im Uhrzeigersinn, und liegt er eng an einer Wand oder einem anderen Block, rückt er ein Feld zur Seite, damit er passt."],
+        ["Was ist ein Quad?", "Vier Reihen mit einem einzigen Stein abräumen – das schafft nur der gerade I-Stein, weil nur er vier Felder hoch oder breit ist. Es bringt 800 Punkte mal dein Level, die höchste Einzelwertung im Spiel."],
+        ["Wie schnell fallen die Blöcke?", "Auf Level 1 etwa einmal pro Sekunde. Alle 10 abgeräumten Reihen steigt das Level und das Tempo zieht an, auf Level 5 fallen die Blöcke also etwa doppelt so schnell wie am Anfang."],
+        ["Was ist der Geisterstein?", "Der blasse Umriss unter dem fallenden Block zeigt genau, wo er landen würde, wenn du ihn jetzt fallen lässt. Er folgt dem Block, wenn du ihn verschiebst und drehst, es gibt also keine Überraschungen."],
+        ["Kann ich einen Stein für später aufheben?", "Nicht in dieser Version – es gibt kein Halte-Feld. Das Feld „Nächste“ zeigt den kommenden Stein, die Kunst ist also, zwei Steine vorauszuplanen, statt einen aufzuheben."],
+        ["Was passiert, wenn der Stapel oben ankommt?", "Das Spiel endet in dem Moment, in dem ein neuer Block keinen Platz mehr findet. Punkte, Reihen und Level stehen auf der Ergebniskarte, und dein Rekord wird in diesem Browser gespeichert."],
+        ["Wird mein Rekord gespeichert?", "Ja. Dein Rekord wird in diesem Browser auf diesem Gerät gespeichert und oben auf dem Bildschirm sowie auf der Startkarte angezeigt."],
+        ["Ist das das offizielle Tetris?", "Nein. Fallende Blöcke ist unser eigenes Spiel, gemacht für diese Seite und inspiriert von einem klassischen Genre. Es steht in keiner Verbindung zu The Tetris Company und wird nicht von ihr unterstützt. Tetris ist eine Marke ihres Inhabers."]
+      ]
+    }
+  ],
+  "nameNote": "„Fallende Blöcke“: markenfreie deutsche Beschreibung für Tetris-artige Spiele (desired.de „Falling Blocks: der Tetris-Flashback“, Poki DE „Bausteine“/„Block“-Kategorien); „Tetris“ ist eine Marke – nur in aka und in der Marken-Antwort."
+}

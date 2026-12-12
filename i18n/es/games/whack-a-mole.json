@@ -1,0 +1,83 @@
+{
+  "title": "Golpea al topo",
+  "aka": ["whack a mole", "whac-a-mole", "juego del topo", "golpear topos", "aplasta al topo", "pégale al topo", "atrapa al topo", "juego de topos de feria", "juego de martillar topos"],
+  "seoTitle": "Golpea al topo – Juego del topo online gratis",
+  "description": "Golpea al topo online gratis: los topos salen de nueve agujeros durante 30 segundos. Tócalos antes de que se escondan y bate tu récord.",
+  "tagline": "Treinta segundos. Nueve agujeros. ¿A cuántos topos les darás?",
+  "time": "1 min",
+  "lede": "El clásico de feria, en tu navegador. Los topos asoman por nueve agujeros, te sonríen y vuelven a esconderse, y tienes 30 segundos para golpear a todos los que puedas. Empieza con calma y termina a toda velocidad: en los últimos segundos, cada topo se queda fuera menos de medio segundo y puede haber dos a la vez. Tu mejor puntuación se guarda, así que siempre hay un topo más que superar.",
+  "controls": [
+    ["Toca o haz clic en un topo", "Golpearlo y sumar un punto"],
+    ["Toca o haz clic en un agujero vacío", "No pasa nada malo, solo cuenta como fallo"],
+    ["Botón de pausa arriba", "Pausar la ronda (también se pausa sola si cambias de pestaña)"],
+    ["Botón Jugar otra vez", "Empezar una ronda nueva de 30 segundos"]
+  ],
+  "sections": [
+    {
+      "h": "Cómo jugar a Golpea al topo",
+      "p": [
+        "Pulsa Empezar y vigila los agujeros. Un topo asoma por un agujero al azar y se queda fuera un momento, menos de un segundo al principio. Tócalo o haz clic antes de que se esconda para sumar un punto. Si tocas un agujero vacío no pasa nada malo: no hay penalización ni pierdes tiempo, solo cuenta como fallo cuando se calcula tu precisión al final.",
+        "La ronda dura 30 segundos, que se muestran arriba en la pantalla. Cuando se acaba el tiempo, ves cuántos topos golpeaste, tu precisión, cuántos se escaparon y una insignia según tu puntuación. Si superas tu récord, el nuevo se guarda en este dispositivo."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Controles"
+    },
+    {
+      "h": "Cómo se acelera la ronda",
+      "p": [
+        "Al principio, un topo se queda fuera unos 950 milisegundos, casi un segundo entero, y nunca hay más de un topo fuera a la vez. Cuanto más avanza la ronda, más corto es ese momento, que se reduce poco a poco hasta que, cerca del final, un topo se queda fuera menos de 500 milisegundos, con solo una breve pausa antes de que asome el siguiente.",
+        "A los 12 segundos más o menos, los topos dejan de turnarse: puede haber dos fuera a la vez, en agujeros distintos, y tienes que elegir a cuál ir primero. Los últimos cinco segundos se marcan con el reloj en rojo, y los tres últimos suenan en voz alta, así que mantén el dedo preparado y la vista en los agujeros del centro, desde donde llegas antes a las esquinas."
+      ]
+    },
+    {
+      "h": "Insignias de golpeador",
+      "table": {
+        "head": ["Insignia", "Topos golpeados"],
+        "rows": [
+          ["🌱 Brote", "Menos de 10"],
+          ["🐾 Buscatopos", "De 10 a 14"],
+          ["🔨 Golpeador hábil", "De 15 a 19"],
+          ["⚡ Manos rápidas", "De 20 a 24"],
+          ["🏆 Maestro de los topos", "De 25 a 29"],
+          ["👑 Campeón de Golpea al topo", "30 o más"]
+        ]
+      }
+    },
+    {
+      "h": "De la feria al navegador",
+      "p": [
+        "Whack-a-Mole nació como máquina de feria y de salones recreativos. Japón ya tenía una máquina de golpear topos a mediados de los años setenta, y en 1976 Aaron Fechter, de Creative Engineering, en Florida, construyó la versión estadounidense. Su máquina, con un mazo blando y topos que asomaban por una fila de agujeros, se extendió por ferias y salones recreativos de todo el mundo.",
+        "El juego le dio al inglés de todos los días una expresión: hoy se dice que un problema es como whack-a-mole cuando, al arreglarlo en un sitio, reaparece en otro. Los topos de aquí están hechos de píxeles y no de engranajes, y tu dedo es el mazo, pero la sensación es la misma que los jugadores persiguen desde 1976."
+      ]
+    },
+    {
+      "h": "Consejos para golpear más topos",
+      "ol": [
+        "Fija la vista en el agujero del centro y mira todo el tablero a la vez. Con la visión periférica detectas antes el movimiento en los bordes que mirando fijamente un solo agujero.",
+        "Mantén el dedo o el mouse justo encima del tablero, listo para moverse, en lugar de apoyarlo en la pantalla o en la mesa.",
+        "Muévete en línea recta de agujero a agujero y toca con decisión. Los movimientos descontrolados se pasan del topo y desperdician el momento en que está fuera.",
+        "Cuando haya dos topos fuera, golpea el que salió primero: es el que está a punto de esconderse.",
+        "En el teléfono, sujétalo con una mano y toca con un dedo de la otra. Con un solo pulgar tienes que estirarte demasiado para cubrir todo el tablero."
+      ]
+    },
+    {
+      "h": "Más juegos arcade",
+      "p": [
+        "Si quieres otra prueba de reflejos, mira lo rápido que tocas cuando llega la señal en el [[reaction-time-test]]. Si prefieres guiar en lugar de golpear, come huevos y crece en el clásico [[snake]]. Todos los juegos rápidos y de feria están en [[cat:arcade|juegos arcade]]."
+      ]
+    },
+    {
+      "faq": [
+        ["¿Qué pasa si toco un agujero vacío?", "Nada malo. No hay penalización y el reloj sigue corriendo con normalidad. El toque cuenta como fallo, y eso solo afecta al porcentaje de precisión de la pantalla de resultados."],
+        ["¿Cuánto dura una ronda?", "30 segundos. El reloj de arriba cuenta hacia atrás, se pone rojo en los últimos cinco segundos y la ronda termina tal como esté cuando llega a cero."],
+        ["¿De verdad los topos van más rápido?", "Sí. Al principio un topo se queda fuera unos 950 milisegundos y, cerca del final, menos de 500 milisegundos; y a partir de unos 12 segundos puede haber dos topos fuera a la vez."],
+        ["¿Se guarda mi mejor puntuación?", "Sí. Tu mejor puntuación se guarda en este navegador, en este dispositivo, y aparece arriba en la pantalla y en la tarjeta de inicio."],
+        ["¿Puedo pausar la ronda?", "Sí. Usa el botón de pausa de arriba; la ronda también se pausa sola si cambias a otra pestaña o aplicación, así que el reloj nunca corre mientras no estás mirando."]
+      ],
+      "h": "Preguntas frecuentes"
+    }
+  ],
+  "nameNote": "«Golpea al topo»: nombre usado en portales de juegos en español (p. ej. visu.network, «Golpea al Topo»); Whac-A-Mole es una marca, solo en aka."
+}

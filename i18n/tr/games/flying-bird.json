@@ -1,0 +1,141 @@
+{
+  "title": "Uçan Kuş",
+  "aka": [
+    "kuş oyunu",
+    "kuş oyunları",
+    "uçan kuş oyunu",
+    "borulardan geçen kuş oyunu",
+    "flappy bird",
+    "flappy bird oyna",
+    "sarı kuş oyunu",
+    "kanat çırpma oyunu",
+    "tek dokunuş kuş oyunu"
+  ],
+  "seoTitle": "Uçan Kuş – Ücretsiz Tek Dokunuşla Kuş Oyunu Oyna",
+  "description": "Uçan Kuş'u ücretsiz oyna: dokun, minik sarı kuş kanat çırpsın ve yeşil borulardan geçsin. Her boru bir puan. Ne kadar uçabilirsin? İndirme yok.",
+  "tagline": "Dokun, kanat çırp. Borulardan geç. Ne kadar uçabilirsin?",
+  "time": "1 dk",
+  "lede": "Tek dokunuşla oynanan klasik, şimdi tarayıcında. Minik sarı bir kuş, sıra sıra yeşil borular ve tek bir düğme: dokun, kanat çırp. Arasından geçtiğin her boru bir puan, fazladan her dokunuş bir kaza; uçtukça borular da hızlanıyor. Öğrenmesi on saniye, ustalaşması çok daha uzun sürüyor; en iyi uçuşun da kaydediliyor, yani her zaman geçilecek bir boru daha var.",
+  "controls": [
+    [
+      "Dokun, tıkla ya da Space tuşuna bas",
+      "Kuşun kanat çırpsın"
+    ],
+    [
+      "Yukarı ok ya da W",
+      "Klavyeyle kanat çırp"
+    ],
+    [
+      "Üstteki duraklat düğmesi",
+      "Uçuşu duraklat (sekme değiştirirsen oyun kendiliğinden de durur)"
+    ],
+    [
+      "Yeniden uç düğmesi",
+      "Yeni bir uçuşa başla"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Uçan Kuş nasıl oynanır?",
+      "p": [
+        "Uçmaya başla düğmesine bastığında kuş havadadır. Kanat çırpıp onu biraz yükseltmek için herhangi bir yere dokun, tıkla ya da Space tuşuna bas; dokunuşların arasında yer çekimi onu aşağı çeker. Kuşu her yeşil borudaki boşluktan geçir. Geçtiğin her boru bir puandır ve ekranın üstünde büyük rakamlarla gösterilir.",
+        "Bir boruya ya da yere değersen uçuş biter. Kaç borudan geçtiğini, bunun hangi madalyayı kazandırdığını ve bu cihaza kaydedilen en iyi uçuşunu geçip geçmediğini görürsün."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kontroller"
+    },
+    {
+      "h": "Borular nasıl hızlanıyor?",
+      "p": [
+        "Borular kuşa doğru saniyede yaklaşık 132 piksel hızla kaymaya başlar; aralarından geçilecek boşluk 205 piksel, iki boru arası mesafe ise 265 pikseldir. Geçtiğin her boru sonrakileri biraz daha hızlandırır, saniyede yaklaşık 200 piksele kadar; yani beşinci boruda rahat gelen bir uçuş, otuzuncu boruda bulanık bir koşuşturmaya döner.",
+        "Borular arasındaki boşluk asla daralmaz: zorluk dar bir geçit değil, hızdır. Kuş saniyede 700 piksele kadar hızla düşer; bu yüzden uçuşun ilerleyen anlarında kaçırılan tek bir dokunuş onu beklediğinden çok daha aşağı düşürür."
+      ]
+    },
+    {
+      "h": "Uçuş madalyaları",
+      "table": {
+        "head": [
+          "Madalya",
+          "Geçilen boru"
+        ],
+        "rows": [
+          [
+            "🥚 Yumurta",
+            "10'un altı"
+          ],
+          [
+            "🥉 Bronz Kanat",
+            "10–19"
+          ],
+          [
+            "🥈 Gümüş Kanat",
+            "20–29"
+          ],
+          [
+            "🥇 Altın Kanat",
+            "30–39"
+          ],
+          [
+            "💎 Platin Kanat",
+            "40 ve üzeri"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "İnterneti kasıp kavuran kuş",
+      "p": [
+        "Flappy Bird, .GEARS adıyla çalışan Vietnamlı geliştirici Dong Nguyen tarafından yapıldı. Mayıs 2013'te yayımladı ve aylarca neredeyse kimse fark etmedi. Sonra 2014'ün başında ücretsiz listelerin zirvesine fırladı: 50 milyondan fazla indirildiği bildirildi ve en parlak döneminde reklamlardan günde yaklaşık 50.000 dolar kazandığı söylendi.",
+        "Şubat 2014'te, şöhretinin doruğundayken Nguyen, başarının artık kendisine fazla geldiğini söyleyerek oyunu kaldırdı. Kaldırılması onu daha da ünlü yaptı: oyunun hâlâ yüklü olduğu telefonlar internette satışa çıkarıldı ve mağazaları bir klon dalgası sardı. Buradaki sürüm aynı fikir, tarayıcında ücretsiz: tek dokunuş, tek kuş ve affetmeyen borular."
+      ]
+    },
+    {
+      "h": "Daha uzağa uçmak için ipuçları",
+      "ol": [
+        "Çılgınca dokunmak yerine düzenli bir ritimle kanat çırp. Kısa ve eşit aralıklı dokunuşlar kuşu boşluğun ortasında tutar.",
+        "Boşluğun üstüne değil, ortasına nişan al. Kuş dokunuşların arasında hızla düşer; yüksekten uçmak düşecek yer bırakmaz.",
+        "Kuşa değil, bir sonraki boruya bak. Parmağın ritmi zaten biliyor; gözlerin bir boru ileride olmalı.",
+        "Kuş düşmüyorsa art arda iki kez kanat çırpma. Çift dokunuş onu kurtarmaktan çok üstteki boruya çarptırır.",
+        "Telefonda cihazı iki elinle tut ve başparmağınla dokun. Tek el, ekranı en kötü anda sallar."
+      ]
+    },
+    {
+      "h": "Daha fazla arcade oyunu",
+      "p": [
+        "Hızlı refleksleri sınayan başka bir oyun için [[reaction-time-test]] oyununda işaret geldiğinde ne kadar hızlı dokunabildiğini gör. Kanat çırpmak yerine yönlendirmek istersen klasik [[snake]] ile yumurtaları ye ve uza. Hızlı, lunapark havasındaki tüm oyunları [[cat:arcade|arcade oyunları]] bölümünde bulabilirsin."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Kuşu nasıl uçururum?",
+          "Oyunda herhangi bir yere dokun, tıkla ya da Space, yukarı ok veya W tuşuna bas. Her dokunuş kanatları bir kez çırpar ve kuşu biraz yükseltir; dokunuşların arasında yer çekimi onu aşağı çeker."
+        ],
+        [
+          "Borular ne kadar hızlanıyor?",
+          "Saniyede yaklaşık 132 pikselle başlar, geçtiğin her boru için saniyede 2 piksel hızlanır ve saniyede yaklaşık 200 piksele kadar çıkar. Boşluk hep aynı boyda kalır."
+        ],
+        [
+          "Hangi skor madalya kazandırır?",
+          "10 boru Bronz, 20 boru Gümüş, 30 boru Altın, 40 ve üzeri ise Platin madalya kazandırır. 10 borunun altı Yumurta madalyasıdır."
+        ],
+        [
+          "En yüksek skorum kaydediliyor mu?",
+          "Evet. En iyi uçuşun bu cihazdaki bu tarayıcıya kaydedilir; ekranın üstünde ve başlangıç kartında gösterilir."
+        ],
+        [
+          "Oyunu duraklatabilir miyim?",
+          "Evet. Üstteki duraklat düğmesini kullan; başka bir sekmeye ya da uygulamaya geçersen oyun kendiliğinden de durur, yani sen bakmazken kuş asla çarpmaz."
+        ],
+        [
+          "Bu resmî Flappy Bird mı?",
+          "Hayır. Uçan Kuş, bu site için yapılmış ve klasik bir türden esinlenmiş kendi oyunumuzdur. Hak sahipleriyle bir bağlantısı yoktur ve onlar tarafından onaylanmamıştır. Flappy Bird, sahibinin ticari markasıdır."
+        ]
+      ],
+      "h": "Sorular"
+    }
+  ],
+  "nameNote": "\"Uçan Kuş\": Türkiye'de bu oyunlar marka adının yanında \"kuş oyunları\" diye aranıyor (Playgama Türkçe \"kuş oyunları\" etiketi); marka olmayan açıklayıcı ad seçildi, Flappy Bird yalnızca aka'da."
+}

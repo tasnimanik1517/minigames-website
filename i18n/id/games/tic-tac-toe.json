@@ -1,0 +1,70 @@
+{
+  "title": "Tic Tac Toe",
+  "aka": ["tictactoe", "tic tac toe online", "xox", "game xox", "permainan x o", "silang bulat", "game x dan o", "tic tac toe 3x3", "tic tac toe lawan komputer"],
+  "seoTitle": "Tic Tac Toe – Main Online Lawan Komputer atau 2 Pemain",
+  "description": "Main Tic Tac Toe gratis lawan komputer (Mudah, Sedang, atau Sulit yang tak terkalahkan), atau dengan teman lewat link atau di satu perangkat.",
+  "tagline": "Tiga sebaris menang. Bisakah kamu taklukkan mode Sulit?",
+  "time": "1 menit",
+  "lede": "Permainan X dan O melawan komputer dengan tiga tingkat kesulitan, atau melawan teman di layar yang sama. Mode Sulit tidak pernah kalah, jadi seri pun sudah terhitung menang.",
+  "controls": [
+    ["Klik atau ketuk", "Menaruh tandamu"],
+    ["1 sampai 9", "Menaruh di kotak tertentu (1 = kiri atas)"],
+    ["Tombol panah, lalu Enter", "Pindah antarkotak lalu menaruh tanda"]
+  ],
+  "sections": [
+    {
+      "h": "Aturan",
+      "p": [
+        "Pemain bergantian menaruh tanda, X atau O, di papan 3×3. Yang pertama membuat tiga sebaris secara mendatar, menurun, atau diagonal menang. Kalau kesembilan kotak sudah terisi tanpa ada garis, ronde itu berakhir seri.",
+        "Di versi ini kamu jadi X melawan komputer. Giliran pertama berganti setiap ronde, jadi kadang komputer yang mulai duluan."
+      ]
+    },
+    { "h": "Kontrol", "controls": true },
+    {
+      "h": "Cara supaya tidak pernah kalah",
+      "p": [
+        "Tic Tac Toe yang dimainkan sempurna selalu berakhir seri. Untuk main sempurna, periksa daftar ini dari atas di setiap langkah dan ambil langkah pertama yang cocok:"
+      ],
+      "ol": [
+        "Menang: kalau kamu punya dua sebaris dan kotak ketiganya kosong, ambil kotak itu.",
+        "Blokir: kalau lawan punya dua sebaris, ambil kotak ketiganya.",
+        "Garpu: buat langkah yang sekaligus menciptakan dua garis berisi dua tanda. Lawan cuma bisa memblokir satu.",
+        "Cegah garpu: kalau lawan bisa membuat garpu di giliran berikutnya, hentikan, sebaiknya dengan membuat dua sebaris sendiri supaya lawan terpaksa menjawabnya.",
+        "Ambil kotak tengah.",
+        "Kalau lawan ada di pojok, ambil pojok di seberangnya.",
+        "Ambil pojok mana saja yang masih kosong.",
+        "Ambil kotak sisi mana saja yang masih kosong."
+      ]
+    },
+    {
+      "h": "Tingkat kesulitan",
+      "dl": [
+        ["Mudah", "Kebanyakan asal. Kadang melihat langkah menang dan jarang memblokir langkahmu. Cocok untuk belajar atau untuk pemain cilik."],
+        ["Sedang", "Mengambil kemenangan kalau melihatnya dan biasanya memblokir garismu, tapi bisa kecolongan oleh garpu."],
+        ["Sulit", "Menghitung semua kemungkinan permainan sebelum melangkah, jadi tidak pernah kalah. Targetmu adalah seri."]
+      ]
+    },
+    {
+      "h": "Permainan yang sangat tua",
+      "p": [
+        "Permainan tiga sebaris sudah dimainkan sejak lama. Orang-orang di Kekaisaran Romawi memainkan versi bernama terni lapilli, dan di Inggris permainan ini sampai sekarang disebut noughts and crosses.",
+        "Pada 1952, versi bernama OXO diprogram di komputer EDSAC di University of Cambridge. Itulah salah satu video game paling awal."
+      ]
+    },
+    {
+      "h": "Game lain yang bisa dicoba",
+      "p": [
+        "Siap untuk papan yang lebih besar? [[tic-tac-toe-4x4-4-in-a-row]] memainkan permainan yang sama di papan 4×4, dan empat sebaris yang menang. Untuk game lain yang bisa dimainkan bareng teman di satu layar, coba [[rock-paper-scissors]] atau bergantian main [[memory-match]]. Game untuk berdua lainnya ada di [[cat:two-player|game 2 pemain]], dan game asah otak lainnya di [[cat:strategy|game strategi]]."
+      ]
+    },
+    {
+      "h": "Pertanyaan",
+      "faq": [
+        ["Bagaimana cara main bareng teman?", "Ada dua cara. Untuk main online, ketuk Main online di bawah papan dan kirim link-nya ke temanmu: permainan dimulai begitu mereka membukanya, dan kalian bisa terus main beberapa ronde bersama. Untuk main di satu perangkat, buka opsi dan pilih 2 Pemain. X jalan duluan, lalu O."],
+        ["Apa langkah pertama terbaik?", "Kotak tengah, lalu pojok. Keduanya memberimu paling banyak cara untuk membuat tiga sebaris."],
+        ["Apakah skorku disimpan?", "Ya. Menang, kalah, dan seri dihitung di perangkatmu, terpisah untuk setiap mode dan tingkat kesulitan."]
+      ]
+    }
+  ],
+  "nameNote": "Tic Tac Toe: nama yang dipakai Poki Indonesia (poki.com/id/g/tic-tac-toe) dan CrazyGames Indonesia; sebutan lokal \"XOX\", \"permainan X O\" dan \"silang bulat\" masuk aka."
+}

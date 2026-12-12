@@ -1,0 +1,79 @@
+{
+  "title": "Pinball",
+  "aka": ["fliperama", "jogo de pinball", "pinball online", "pinball grátis", "máquina de pinball", "jogar pinball", "fliperama online", "pinball clássico"],
+  "seoTitle": "Pinball – Jogue o Clássico do Fliperama Online Grátis",
+  "description": "Pinball online grátis: acione os flippers, faça a bola bater nos bumpers e não deixe ela cair. Três bolas — acenda os três bumpers e leve 500 pontos.",
+  "tagline": "Três bolas. Dois flippers. Não deixe a bola cair.",
+  "time": "2 min",
+  "lede": "O clássico do fliperama numa mesa só, toda iluminada. Uma bola prateada cai lá de cima, bate em três bumpers brilhantes, chacoalha nos estilingues e desce rumo ao vão entre os seus dois flippers — e a sua missão é mantê-la viva. Cada bumper vale 100 pontos, cada estilingue 10, e se você acender os três bumpers com a mesma bola leva um jackpot de 500 pontos. São três bolas, e a mesa não perdoa uma batida atrasada.",
+  "controls": [
+    ["Seta para a esquerda ou tecla Z", "Acionar o flipper esquerdo"],
+    ["Seta para a direita ou tecla /", "Acionar o flipper direito"],
+    ["Toque na metade esquerda ou direita da mesa", "Acionar o flipper daquele lado (segure para mantê-lo erguido)"],
+    ["Space ou toque", "Lançar a bola"],
+    ["Botão de pausa, no alto", "Pausar o jogo (ele também pausa sozinho se você trocar de aba)"],
+    ["Botão Jogar de novo", "Começar uma partida nova com três bolas"]
+  ],
+  "sections": [
+    {
+      "h": "Como jogar Pinball",
+      "p": [
+        "Toque em Começar a jogar e depois toque na tela ou aperte Space para lançar a bola. Ela sobe pelos bumpers e volta descendo em direção aos flippers. Acione na hora certa para mandá-la de volta para cima: o flipper esquerdo é a seta para a esquerda ou a tecla Z, o direito é a seta para a direita ou a tecla /, e no celular você toca na metade esquerda ou direita da mesa. Segure um flipper erguido para segurar a bola e deixá-la parar antes de dar a tacada.",
+        "A bola cai quando passa pelo vão entre os dois flippers, depois das guias inclinadas. Você tem três bolas por partida. Quando a terceira cai, o jogo acaba e a pontuação é final. Se você bater o seu recorde, o novo fica salvo neste aparelho."
+      ]
+    },
+    { "controls": true, "h": "Controles" },
+    {
+      "h": "Como funciona a pontuação",
+      "p": [
+        "Cada batida num bumper vale 100 pontos, e o bumper fica aceso até o fim daquela bola depois que você acerta. Acenda os três bumpers com a mesma bola e você ganha um jackpot de 500 pontos — aí as luzes zeram e dá para ganhar de novo. Cada batida num estilingue vale 10 pontos, e passar por uma canaleta de rolagem acende uma estrela por 50 pontos; acenda as duas estrelas com a mesma bola para um bônus de canaletas de 250 pontos.",
+        "Não tem cronômetro nem nível: a única coisa que acaba com uma bola é ela cair. Uma jogada longa vale muito mais que um quique de sorte, porque cada batida num bumper no caminho para cima são mais 100 pontos."
+      ],
+      "table": {
+        "head": ["O que acontece", "Pontos"],
+        "rows": [
+          ["Batida no bumper", "100"],
+          ["Os três bumpers acesos com uma bola", "Jackpot de 500"],
+          ["Batida no estilingue", "10"],
+          ["Canaleta de rolagem", "50"],
+          ["As duas canaletas acesas com uma bola", "250 de bônus"]
+        ]
+      }
+    },
+    {
+      "h": "Da primeira máquina de pinball ao fliperama",
+      "p": [
+        "O pinball nasceu do bagatelle, um jogo de salão em que os jogadores lançavam bolas por uma tábua inclinada cheia de pinos. A primeira máquina de pinball a fichas, Baffle Ball, apareceu em 1931, e os flippers que definem o jogo hoje chegaram em 1947, na Humpty Dumpty da Gottlieb — antes disso, os jogadores só podiam assistir à bola cair.",
+        "Nos anos 1970 e 1980 o pinball estava em todo fliperama, com placar eletrônico, luzes piscando e efeitos sonoros, e máquinas como The Addams Family (1992) se tornaram a máquina de pinball mais vendida de todos os tempos. Esta mesa guarda a essência: dois flippers, três bumpers e uma bola que sempre quer cair."
+      ]
+    },
+    {
+      "h": "Dicas para fazer mais pontos",
+      "ol": [
+        "Acione um pouquinho atrasado, não adiantado. A bola tem que estar perto do flipper quando ele sobe, para a batida mandá-la alta e reta, e não de lado.",
+        "Mire nos bumpers, não nas paredes. Uma bola mandada pelo meio da mesa volta descendo pelos bumpers, onde cada batida vale 100 pontos.",
+        "Segure a bola quando ela estiver rolando devagar: mantenha um flipper erguido, deixe a bola parar e acione quando estiver pronto para mirar.",
+        "Fique de olho nas luzes dos bumpers. Dois acesos quer dizer que o jackpot está a uma boa batida — mire a próxima tacada no bumper apagado.",
+        "No celular, segure o aparelho com as duas mãos e toque com os polegares: polegar esquerdo para o flipper esquerdo, polegar direito para o direito."
+      ]
+    },
+    {
+      "h": "Mais jogos de arcade",
+      "p": [
+        "Se você curte fazer a bola quicar pela mesa, guie a raquete e destrua tijolos em [[brick-breaker]]. Para testar os reflexos contra uma frota alienígena, jogue [[alien-attack]]. Todos os jogos rápidos com cara de parque de diversões estão em [[cat:arcade|jogos de arcade]]."
+      ]
+    },
+    {
+      "h": "Perguntas frequentes",
+      "faq": [
+        ["Como eu aciono os flippers?", "A seta para a esquerda ou Z aciona o flipper esquerdo, a seta para a direita ou / aciona o direito. No celular, toque na metade esquerda ou direita da mesa. Segure para manter o flipper erguido."],
+        ["Quantas bolas eu tenho?", "Três bolas por partida. Uma bola acaba quando cai entre os flippers, e a partida acaba quando a terceira bola cai."],
+        ["Como eu ganho o jackpot?", "Acerte os três bumpers com a mesma bola. Cada bumper fica aceso depois que você acerta, e acender o terceiro paga 500 pontos e zera as luzes."],
+        ["O que são as canaletas de rolagem?", "Os dois círculos com estrela à esquerda e à direita da mesa. Passe a bola por um para acendê-lo e ganhar 50 pontos; acenda os dois com a mesma bola para um bônus de 250 pontos."],
+        ["Meu recorde fica salvo?", "Sim. O seu recorde fica salvo neste navegador, neste aparelho, e aparece no alto da tela e no cartão inicial."],
+        ["Dá para pausar o jogo?", "Sim. Use o botão de pausa no alto, e o jogo também pausa sozinho se você trocar de aba ou de aplicativo, então a bola nunca cai enquanto você não está olhando."]
+      ]
+    }
+  ],
+  "nameNote": "Pinball: é o nome usado no Brasil (Wikipédia pt 'Pinball'); 'fliperama', palavra brasileira para a máquina e o salão de jogos, vai no aka."
+}

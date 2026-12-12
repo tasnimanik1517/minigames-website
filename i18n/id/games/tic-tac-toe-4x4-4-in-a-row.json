@@ -1,0 +1,69 @@
+{
+  "title": "Tic Tac Toe 4x4",
+  "aka": ["tic tac toe 4x4", "xox 4x4", "tic tac toe 4 sebaris", "tic tac toe papan besar", "tic tac toe empat sebaris", "papan tic tac toe 4x4", "google tic tac toe 4x4", "4x4 tic tac toe"],
+  "seoTitle": "Tic Tac Toe 4x4 – Main 4 Sebaris Online Gratis",
+  "description": "Main Tic Tac Toe 4x4 online gratis. Empat sebaris menang di papan 4×4 yang lebih besar. Lawan komputer, atau teman secara online atau di satu layar.",
+  "tagline": "Papan lebih besar. Empat sebaris yang menang.",
+  "time": "1 menit",
+  "lede": "Tic Tac Toe di papan 4×4, dan kamu butuh empat sebaris untuk menang. Versi klasiknya (di [[tic-tac-toe]]) selalu berakhir seri kalau dua pemain sama-sama jago; papan yang lebih besar ini memberi ruang untuk serangan sungguhan, jebakan, dan comeback.",
+  "controls": [
+    ["Klik atau ketuk", "Menaruh tandamu"],
+    ["Tombol panah, lalu Enter", "Pindah antarkotak lalu menaruh tanda"]
+  ],
+  "sections": [
+    {
+      "h": "Aturan",
+      "p": [
+        "Pemain bergantian menaruh tanda, X atau O, di papan 4×4. Yang pertama membuat empat sebaris secara mendatar, menurun, atau diagonal menang. Garis kemenangannya cuma ada sepuluh: empat baris, empat kolom, dan dua diagonal panjang. Kalau keenam belas kotak sudah terisi tanpa garis empat, ronde itu berakhir seri.",
+        "Di versi ini kamu jadi X melawan komputer. Giliran pertama berganti setiap ronde, jadi kadang komputer yang mulai duluan."
+      ]
+    },
+    { "controls": true, "h": "Kontrol" },
+    {
+      "h": "Main di papan yang lebih besar",
+      "ol": [
+        "Menang: kalau kamu punya tiga sebaris dan kotak keempatnya kosong, ambil kotak itu.",
+        "Blokir: kalau lawan punya tiga sebaris, ambil kotak keempatnya. Di giliran itu, tidak ada hal lain yang lebih penting.",
+        "Ambil kotak yang berada di tiga garis: empat kotak tengah dan empat pojok masing-masing termasuk dalam tiga dari sepuluh garis. Kotak sisi cuma termasuk dalam dua.",
+        "Bangun ancaman ganda: incar langkah yang membuat tiga sebaris di dua garis sekaligus. Lawan cuma bisa memblokir satu.",
+        "Perhatikan diagonal sejak awal. Karena cuma ada dua, diagonal yang diam-diam mulai terisi gampang terlewat."
+      ],
+      "p": [
+        "Di papan 3×3, permainan sempurna selalu berakhir seri. Di 4×4, satu kesalahan belum tentu fatal, tapi tiga sebaris dengan kotak keempat yang masih kosong adalah ancaman serius: harus langsung dijawab. Beberapa kebiasaan ini sering membawa kemenangan:"
+      ]
+    },
+    {
+      "dl": [
+        ["Mudah", "Kebanyakan asal. Kadang melihat langkah menang dan jarang memblokir langkahmu. Cocok untuk belajar papan yang lebih besar."],
+        ["Sedang", "Mengambil kemenangan kalau melihatnya dan biasanya memblokir garismu, tapi cuma melihat beberapa langkah ke depan, jadi ancaman ganda bisa menjebaknya."],
+        ["Sulit", "Menelusuri ribuan posisi ke depan sebelum setiap langkah, dengan batas waktu yang ketat. Sangat kuat, tapi di papan 4×4 tidak sempurna seperti versi 3×3, jadi masih bisa dikalahkan."]
+      ],
+      "h": "Tingkat kesulitan"
+    },
+    {
+      "h": "Kenapa empat sebaris?",
+      "p": [
+        "Tiga sebaris di papan kecil sudah terpecahkan: dua pemain yang teliti selalu berakhir seri. Menaikkan target jadi empat sebaris di papan 4×4 tetap mempertahankan aturan yang sederhana, tapi membuat permainan lebih terbuka, mirip yang dilakukan Connect Four (1974) untuk game menyusun keping, dan seperti Qubic, game empat sebaris 4×4×4 dari era 1960-an.",
+        "Kalau kamu lebih suka yang asli, versi klasik 3×3 ada di [[tic-tac-toe]]."
+      ]
+    },
+    {
+      "h": "Game lain yang bisa dicoba",
+      "p": [
+        "Mulai dari versi aslinya, [[tic-tac-toe]], atau main [[rock-paper-scissors]] dan [[memory-match]] bareng teman di satu layar. Game untuk berdua lainnya ada di [[cat:two-player|game 2 pemain]], dan game asah otak lainnya di [[cat:strategy|game strategi]]."
+      ]
+    },
+    {
+      "faq": [
+        ["Bagaimana cara menang di Tic Tac Toe 4x4?", "Buat empat tandamu sebaris — mendatar, menurun, atau diagonal. Papan ini punya sepuluh garis kemenangan: empat baris, empat kolom, dan dua diagonal panjang. Kalau keenam belas kotak sudah terisi tanpa garis empat, ronde itu berakhir seri."],
+        ["Apa itu papan tic tac toe 4x4?", "Papan 4×4 berisi enam belas kotak, tujuh lebih banyak daripada papan klasik 3×3. Kamu butuh empat tanda sebaris untuk menang, bukan tiga, sehingga ada ruang untuk serangan sungguhan, jebakan, dan comeback."],
+        ["Apa bedanya dengan Tic Tac Toe biasa?", "Papannya 4×4, bukan 3×3, dan kamu butuh empat tanda sebaris untuk menang, bukan tiga. Selebihnya (giliran, seri, mode) sama persis."],
+        ["Bagaimana cara main bareng teman?", "Ada dua cara. Untuk main online, ketuk Main online di bawah papan dan kirim link-nya ke temanmu: permainan dimulai begitu mereka membukanya, dan kalian bisa terus main beberapa ronde bersama. Untuk main di satu perangkat, buka opsi dan pilih 2 Pemain. X jalan duluan, lalu O."],
+        ["Apakah mode Sulit bisa dikalahkan?", "Bisa. Di papan besar, komputer menelusuri sedalam yang dimungkinkan batas waktunya, bukan memecahkan seluruh permainan, jadi ancaman ganda yang disusun dengan baik bisa mengalahkannya. Di papan 3×3, mode Sulit tidak pernah kalah."],
+        ["Apakah skorku disimpan?", "Ya. Menang, kalah, dan seri dihitung di perangkatmu, terpisah untuk setiap mode dan tingkat kesulitan."]
+      ],
+      "h": "Pertanyaan"
+    }
+  ],
+  "nameNote": "Tic Tac Toe 4x4: pemain Indonesia memakai nama Tic Tac Toe apa adanya (Poki Indonesia, CrazyGames Indonesia), ditambah ukuran papan; \"xox 4x4\" dan \"tic tac toe 4 sebaris\" masuk aka."
+}

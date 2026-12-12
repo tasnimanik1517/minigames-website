@@ -1,0 +1,90 @@
+{
+  "title": "Juego de la sandía",
+  "aka": ["suika game", "juego de la sandía online", "juegos de sandía", "fusionar frutas", "juego de juntar frutas", "fruit merge", "watermelon game", "juego de frutas que se unen"],
+  "seoTitle": "Juego de la sandía – Fusiona frutas online gratis",
+  "description": "Juega gratis al Juego de la sandía: suelta frutas en el frasco, junta dos iguales para crear una más grande y encadena fusiones hasta la sandía.",
+  "tagline": "Suelta, choca, fusiona y haz crecer una sandía.",
+  "time": "5–15 min",
+  "lede": "Un puzzle jugoso y saltarín con física de verdad. Suelta frutas pequeñas en el frasco: cuando dos del mismo tipo se tocan, se aprietan y se convierten en la siguiente fruta más grande, y una fusión puede provocar la siguiente. Sube por la escalera desde un arándano diminuto hasta una sandía gigante antes de que el frasco se desborde.",
+  "controls": [
+    ["Mueve el mouse o el dedo", "Apuntar la fruta sobre el frasco"],
+    ["Haz clic o levanta el dedo", "Soltar la fruta"],
+    ["Flechas o A y D", "Apuntar con el teclado"],
+    ["Space, Enter o flecha abajo", "Soltar"]
+  ],
+  "sections": [
+    {
+      "h": "Cómo jugar al Juego de la sandía",
+      "p": [
+        "Apunta la fruta en la parte de arriba del frasco y suéltala. Las frutas ruedan, chocan y se apilan como objetos reales. Cuando dos frutas del mismo tipo se tocan, se fusionan en una sola fruta del tamaño siguiente, justo donde se encontraron, y el frasco gana espacio.",
+        "Solo se sueltan las cinco frutas más pequeñas; todas las más grandes hay que conseguirlas fusionando. La partida termina cuando las frutas se apilan por encima de la línea discontinua de arriba y se quedan ahí unos dos segundos. Antes, la línea parpadea en rojo a modo de aviso."
+      ]
+    },
+    { "h": "Controles", "controls": true },
+    {
+      "h": "La escalera de frutas y los puntos",
+      "p": [
+        "Cada fusión suma los puntos de la fruta que crea. La franja bajo el frasco muestra la escalera completa e ilumina cada fruta que has conseguido en esta partida."
+      ],
+      "table": {
+        "head": ["Paso", "Fruta", "Puntos por crearla"],
+        "rows": [
+          ["1", "Arándano", "Se suelta"],
+          ["2", "Cereza", "3"],
+          ["3", "Fresa", "6"],
+          ["4", "Lima", "10"],
+          ["5", "Ciruela", "15"],
+          ["6", "Naranja", "21"],
+          ["7", "Manzana", "28"],
+          ["8", "Durazno", "36"],
+          ["9", "Mango", "45"],
+          ["10", "Coco", "55"],
+          ["11", "Melón", "66"],
+          ["12", "Sandía", "78"],
+          ["Dos sandías", "Desaparecen las dos", "200"]
+        ]
+      }
+    },
+    {
+      "h": "Cadenas y combos",
+      "p": [
+        "Una fruta nueva aparece donde se encontraron sus dos padres, y es más grande que cualquiera de ellos, así que a menudo cae junto a otra fruta de su mismo tamaño y vuelve a fusionarse. Tres o más fusiones en aproximadamente un segundo cuentan como combo, y cada fusión de un combo vale el doble.",
+        "La siguiente fruta aparece arriba, así que siempre sabes lo que viene. Los arándanos y las cerezas son los que más salen; la ciruela, la fruta más grande que se puede soltar, aparece más o menos una de cada veinte veces."
+      ]
+    },
+    {
+      "h": "Trucos para una gran puntuación",
+      "ol": [
+        "Construye en una esquina. Deja tu fruta más grande abajo, en un lado, y que los tamaños vayan bajando a medida que se alejan de ella, como una escalera.",
+        "No entierres frutas pequeñas bajo las grandes. Un arándano atrapado en el fondo nunca encontrará a su pareja.",
+        "Suelta cada fruta junto a su pareja, no encima del montón. Las frutas resbalan por las cimas redondeadas de formas difíciles de prever.",
+        "Mantén el centro del frasco más bajo que los lados, para que la fruta nueva ruede hacia las parejas que estás preparando.",
+        "Usa la vista previa de la siguiente fruta para planear dos jugadas por delante.",
+        "Cuando la línea empiece a parpadear, suelta frutas pequeñas donde puedan fusionarse enseguida. Una fusión rápida baja el montón."
+      ]
+    },
+    {
+      "h": "Con su propia física",
+      "p": [
+        "Cada fruta es un círculo dentro de una pequeña simulación física que se ejecuta ocho veces por cada refresco de pantalla: la gravedad tira hacia abajo, las frutas que se solapan se empujan entre sí en proporción a su tamaño, y las paredes y el fondo del frasco lo mantienen todo dentro. Las frutas grandes empujan a las pequeñas más que al revés, y por eso un melón recién creado puede levantar medio frasco.",
+        "Los dibujos de las frutas también están hechos con código, con sus propias caras, y se pintan una vez por cada tamaño de pantalla para que el juego vaya fluido en los teléfonos."
+      ]
+    },
+    {
+      "h": "Más juegos para probar",
+      "p": [
+        "Si lo que más te gusta es fusionar, prueba [[2048]], donde las joyas iguales se unen en otras más grandes. Para un puzzle sin física, completa líneas en [[block-puzzle]]. Tienes más juegos tranquilos en [[cat:casual|juegos casuales]]."
+      ]
+    },
+    {
+      "h": "Preguntas frecuentes",
+      "faq": [
+        ["¿Se puede conseguir una sandía?", "Sí, aunque requiere paciencia. Hacen falta fusiones equivalentes a 2048 arándanos, así que una buena planificación importa más que la suerte."],
+        ["¿Se guarda mi partida?", "Sí. La posición de cada fruta y tu puntuación se guardan en este dispositivo cada par de segundos, así que puedes cerrar la página y seguir más tarde."],
+        ["¿Por qué perdí si la fruta solo estuvo un momento por encima de la línea?", "Tiene que quedarse por encima de la línea unos dos segundos, y la fruta que acabas de soltar no cuenta mientras está cayendo. Si el montón se asienta por encima de la línea, la partida termina."],
+        ["¿Puedo jugar con el teclado?", "Sí. Apunta con las flechas o con A y D y suelta con Space, Enter o la flecha abajo."]
+      ]
+    }
+  ],
+  "nameNote": "«Juego de la sandía»: así se conoce en español este género nacido con Suika Game (Poki en español tiene la categoría «Juegos de sandía»; Androidphoria: «Suika Game (el juego de la sandía)»); «fusionar frutas» y «Suika Game» van en aka."
+}

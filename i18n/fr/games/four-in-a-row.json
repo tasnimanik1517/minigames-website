@@ -1,0 +1,77 @@
+{
+  "title": "4 en ligne",
+  "aka": ["puissance 4", "puissance 4 en ligne", "jeu puissance 4", "quatre en ligne", "quatre à la suite", "4 à la suite", "aligne 4", "jeu de 4 en ligne contre l'ordinateur", "connect 4"],
+  "seoTitle": "4 en ligne – Jeu gratuit contre l'ordi ou un ami",
+  "description": "Jouez à 4 en ligne gratuitement : lâchez des jetons rouges et jaunes dans 7 colonnes et alignez-en 4. Contre l'ordinateur ou un ami, en ligne ou à 2.",
+  "tagline": "Lâchez un jeton. Alignez-en quatre. Battez l'ordinateur.",
+  "time": "2 min",
+  "lede": "Le grand classique des jeux de société, dans votre navigateur. Vous lâchez les jetons rouges, l'ordinateur les jaunes, et le premier à en aligner quatre – à l'horizontale, à la verticale ou en diagonale – remporte la partie. Tout commence avec une grille vide et une idée toute simple, et tout se termine avec vous en train de compter les menaces dans trois directions à la fois. Votre score contre l'ordinateur est enregistré : il y a toujours une revanche à gagner.",
+  "controls": [
+    ["Touchez une flèche de colonne ou une case", "Lâcher votre jeton dans cette colonne"],
+    ["Touches 1 à 7", "Lâcher un jeton dans cette colonne"],
+    ["Bouton Options en bas", "Passer de Contre l'ordinateur à 2 joueurs, ou changer la difficulté"],
+    ["Bouton Rejouer", "Commencer une nouvelle partie"]
+  ],
+  "sections": [
+    {
+      "h": "Comment jouer à 4 en ligne",
+      "p": [
+        "Touchez une flèche de colonne – ou n'importe quelle case d'une colonne – et votre jeton rouge tombe dans l'emplacement libre le plus bas de cette colonne. L'ordinateur répond avec un jeton jaune, et vous jouez chacun votre tour jusqu'à ce que l'un de vous aligne quatre jetons : à l'horizontale, à la verticale ou en diagonale. Le premier qui y parvient gagne. Si les 42 emplacements sont remplis sans aucun alignement de quatre, la partie est nulle.",
+        "Vous pouvez aussi affronter un ami : touchez Jouer en ligne et envoyez-lui le lien, ou ouvrez les options et passez en mode 2 joueurs pour partager le même écran. Le rouge commence la première partie, puis le premier coup alterne. L'ordinateur a trois niveaux de difficulté : Facile joue sans trop réfléchir et oublie de bloquer, Moyen bloque la plupart des menaces, et Difficile calcule plusieurs coups à l'avance – attendez-vous à des pièges."
+      ]
+    },
+    { "h": "Commandes", "controls": true },
+    {
+      "h": "Les quatre façons de gagner",
+      "p": [
+        "Il existe 69 alignements de quatre différents sur une grille de 4 en ligne : 24 horizontaux, 21 verticaux et 24 diagonaux. La plupart des victoires se construisent, elles ne tombent pas du ciel : vous placez trois jetons avec une extrémité libre et vous obligez l'adversaire à choisir quelle menace bloquer. L'alignement vertical est le plus simple : empiler quatre jetons dans la même colonne avant que l'adversaire ne s'en aperçoive. L'alignement horizontal demande une rangée libre et un emplacement déjà rempli sous chaque jeton. Les diagonales, elles, prennent les joueurs par surprise, car le jeton gagnant tombe souvent à deux colonnes de l'endroit où la ligne a commencé."
+      ],
+      "table": {
+        "head": ["Alignement", "Comment il se forme"],
+        "rows": [
+          ["↔ Horizontal", "Quatre jetons côte à côte sur une rangée"],
+          ["↕ Vertical", "Quatre jetons empilés dans une colonne"],
+          ["↗ Diagonale montante", "Quatre jetons qui montent de gauche à droite"],
+          ["↘ Diagonale descendante", "Quatre jetons qui descendent de gauche à droite"]
+        ]
+      }
+    },
+    {
+      "h": "Un jeu résolu, avec un avantage pour le premier joueur",
+      "p": [
+        "Connect Four a été commercialisé pour la première fois par Milton Bradley en 1974, mais le jeu lui-même est plus ancien : il descend d'un jeu de table appelé The Captain's Mistress, qui se jouait avec un cadre d'anneaux et des billes de couleur. La grille en plastique bien connue, avec ses pions rouges et jaunes, n'a presque pas changé depuis.",
+        "En 1988, l'informaticien néerlandais Victor Allis a résolu Connect Four : si les deux camps jouent parfaitement, le premier joueur gagne toujours. Le premier coup gagnant se joue dans la colonne du milieu. Cela ne rend pas le jeu ennuyeux – cela rend l'ouverture décisive. Jouez au centre, créez des menaces dans deux directions à la fois, et ne laissez jamais à l'adversaire un trois-en-ligne gratuit ouvert des deux côtés."
+      ]
+    },
+    {
+      "h": "Astuces pour gagner plus souvent",
+      "ol": [
+        "Ouvrez dans la colonne du milieu. Elle fait partie de plus d'alignements gagnants que n'importe quelle autre colonne, et c'est depuis là que le premier joueur gagne en jouant parfaitement.",
+        "Créez deux menaces à la fois. Si vous avez deux façons différentes d'aligner quatre, votre adversaire ne peut en bloquer qu'une.",
+        "Surveillez les diagonales. La plupart des joueurs repèrent les menaces horizontales et verticales ; la diagonale qui gagne est en général celle que personne ne surveillait.",
+        "Ne posez jamais un jeton juste sous le trois-en-ligne de votre adversaire, sauf si ce coup vous fait gagner : vous lui offririez le quatrième.",
+        "Comptez les extrémités libres. Un trois-en-ligne ouvert des deux côtés est presque imparable ; un trois-en-ligne bloqué d'un côté menace toujours de gagner par son extrémité libre : bloquez cette case dès qu'un jeton peut y tomber.",
+        "En Difficile, n'échangez pas les coups au centre. L'ordinateur voit les pièges plusieurs coups à l'avance : visez deux menaces plutôt qu'une."
+      ]
+    },
+    {
+      "h": "Plus de jeux de société",
+      "p": [
+        "Pour un autre classique à jouer contre l'ordinateur ou un ami, essayez le [[tic-tac-toe]] – ou sa grande grille, le [[tic-tac-toe-4x4-4-in-a-row]], où il faut aussi en aligner quatre pour gagner. Tous les jeux de plateau vous attendent dans [[cat:board|jeux de société]]."
+      ]
+    },
+    {
+      "h": "Questions",
+      "faq": [
+        ["Comment lâcher un jeton ?", "Touchez une flèche de colonne en haut de la grille, ou n'importe quelle case de la colonne voulue. Le jeton tombe dans l'emplacement libre le plus bas de cette colonne. Les touches 1 à 7 lâchent un jeton dans les colonnes 1 à 7."],
+        ["Qui commence ?", "Le rouge commence la première partie. En mode Contre l'ordinateur, c'est vous ; en mode 2 joueurs, le premier joueur a les rouges. Ensuite, le joueur qui commence change à chaque nouvelle partie."],
+        ["Peut-on jouer contre un ami ?", "Oui, de deux façons. Pour jouer en ligne, touchez Jouer en ligne sous la grille et envoyez le lien à votre ami : la partie commence dès qu'il l'ouvre. Pour partager le même écran, ouvrez les options, passez en mode 2 joueurs et jouez chacun votre tour : rouge, puis jaune."],
+        ["L'ordinateur est-il fort ?", "Il y a trois niveaux de difficulté. Facile oublie de bloquer et joue sans trop réfléchir, Moyen bloque la plupart des menaces, et Difficile calcule plusieurs coups à l'avance et tend des pièges. Commencez en Moyen."],
+        ["Que se passe-t-il si la grille est pleine ?", "Si les 42 emplacements sont remplis et que personne n'a aligné quatre jetons, la partie est nulle et le score compte un match nul."],
+        ["Mon score est-il enregistré ?", "Oui. Vos victoires, matchs nuls et défaites contre l'ordinateur sont enregistrés dans ce navigateur, sur cet appareil, séparément pour chaque niveau de difficulté, et affichés en haut de l'écran."],
+        ["Est-ce le Puissance 4 (Connect Four) officiel ?", "Non. 4 en ligne est notre propre jeu, créé pour ce site et inspiré d'un genre classique. Il n'est ni affilié à Hasbro ni approuvé par Hasbro. Connect Four et Puissance 4 sont des marques de leur propriétaire."]
+      ]
+    }
+  ],
+  "nameNote": "« 4 en ligne » : nom générique utilisé par les applis et portails francophones (appli « 4 En Ligne - Jeu De Société » sur l'App Store français, FRVR) ; « Puissance 4 », le nom que tout le monde cherche en France, est une marque de Hasbro et reste dans aka, comme « quatre à la suite »."
+}

@@ -1,0 +1,80 @@
+{
+  "title": "Dörtlü Sıra",
+  "aka": ["connect 4", "connect 4 oyna", "dört bağla", "dörtlü sıra oyunu", "4 taş oyunu", "dört taş", "lig 4", "4'lü sıra", "bilgisayara karşı connect 4", "iki kişilik dörtlü oyun"],
+  "seoTitle": "Dörtlü Sıra – Bilgisayara ya da Arkadaşına Karşı Oyna",
+  "description": "Dörtlü Sıra'yı ücretsiz oyna: kırmızı ve sarı pulları yedi sütuna bırak, dördünü diz. Bilgisayara ya da online veya aynı ekranda arkadaşına karşı.",
+  "tagline": "Pulunu bırak. Dördünü diz. Bilgisayarı yen.",
+  "time": "2 dk",
+  "lede": "Kutu oyunlarının klasiği, şimdi tarayıcında. Sen kırmızı pulları bırakırsın, bilgisayar sarıları; yatay, dikey ya da çapraz dört pulu yan yana ilk dizen oyunu alır. Boş bir tahta ve tek, apaçık bir fikirle başlar; sonunda kendini aynı anda üç yöndeki tehditleri sayarken bulursun. Bilgisayara karşı skorun kaydedilir, yani kazanılacak bir rövanş hep vardır.",
+  "controls": [
+    ["Bir sütun okuna ya da kareye dokun", "Pulunu o sütuna bırak"],
+    ["1'den 7'ye tuşlar", "O sütuna pul bırak"],
+    ["Alttaki seçenekler düğmesi", "Bilgisayara karşı ile 2 Oyuncu arasında geçiş yap ya da zorluğu değiştir"],
+    ["Tekrar oyna düğmesi", "Yeni bir oyun başlat"]
+  ],
+  "sections": [
+    {
+      "h": "Dörtlü Sıra nasıl oynanır?",
+      "p": [
+        "Bir sütun okuna — ya da bir sütundaki herhangi bir kareye — dokun; kırmızı pulun o sütundaki en alttaki boş yuvaya düşer. Bilgisayar sarı bir pulla karşılık verir ve biri dört pulu yatay, dikey ya da çapraz olarak yan yana dizene kadar sırayla oynarsınız. Bunu ilk yapan kazanır. 42 yuvanın tamamı dörtlü bir sıra oluşmadan dolarsa oyun berabere biter.",
+        "Bir arkadaşınla da oynayabilirsin: Online oyna'ya dokunup bağlantıyı ona gönder ya da seçenekleri açıp 2 Oyuncu'ya geçerek aynı ekranı paylaşın. İlk oyunda kırmızı başlar, sonrasında ilk hamle sırayla değişir. Bilgisayarın üç zorluk seviyesi var — Kolay gevşek oynar ve engellemeleri kaçırır, Orta tehditlerin çoğunu engeller, Zor ise birkaç hamle ilerisini okur; tuzak kurmasını bekle."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kontroller"
+    },
+    {
+      "h": "Kazanmanın dört yolu",
+      "p": [
+        "Dörtlü Sıra tahtasında 69 farklı dörtlü sıra vardır: 24 yatay, 21 dikey ve 24 çapraz. Kazanmaların çoğu bulunmaz, kurulur — ucu açık üç pul yerleştirir ve rakibini hangi tehdidi engelleyeceğini seçmeye zorlarsın. En basiti dikey dörtlüdür: rakibin fark etmeden aynı sütuna dört pul bırak. Yatay dörtlü için boş bir sıra ve her pulun altında dolu bir yuva gerekir. Çapraz dörtlüler ise insanları en çok şaşırtanlardır, çünkü kazandıran pul çoğu zaman sıranın başladığı yerden iki sütun ötede düşer."
+      ],
+      "table": {
+        "head": ["Sıra", "Nasıl oluşur?"],
+        "rows": [
+          ["↔ Yatay", "Aynı sırada yan yana dört pul"],
+          ["↕ Dikey", "Aynı sütunda üst üste dört pul"],
+          ["↗ Yukarı çapraz", "Soldan sağa yükselen dört pul"],
+          ["↘ Aşağı çapraz", "Soldan sağa alçalan dört pul"]
+        ]
+      }
+    },
+    {
+      "h": "İlk oyuncunun avantajlı olduğu çözülmüş bir oyun",
+      "p": [
+        "Connect Four ilk kez 1974'te Milton Bradley tarafından satışa sunuldu, ama oyunun kendisi daha eskidir: halkalardan bir çerçeve ve renkli toplarla oynanan The Captain's Mistress adlı bir masa oyunundan gelir. Kırmızı ve sarı pullu tanıdık plastik ızgara o günden bu yana pek değişmedi.",
+        "1988'de Hollandalı bilgisayar bilimci Victor Allis, Connect Four'u çözdü: kusursuz oyunda ilk oyuncu her zaman kazanır. Kazandıran ilk hamle orta sütundur. Bu, oyunu sıkıcı yapmaz — açılışı önemli kılar. Ortadan başla, aynı anda iki yönde tehdit kur ve rakibine iki ucu da açık bedava bir üçlü asla verme."
+      ]
+    },
+    {
+      "h": "Daha çok kazanmak için ipuçları",
+      "ol": [
+        "Orta sütundan aç. Diğer tüm sütunlardan daha fazla kazanma sırasının parçasıdır ve kusursuz oyunda ilk oyuncu oradan kazanır.",
+        "Aynı anda iki tehdit kur. Dörtlü yapmanın iki farklı yolu varsa rakibin yalnızca birini engelleyebilir.",
+        "Çaprazları izle. Çoğu oyuncu yatay ve dikey tehditleri fark eder; kazandıran çapraz genellikle kimsenin izlemediğidir.",
+        "Oyunu kazandırmıyorsa rakibinin üçlüsünün hemen altındaki yuvaya asla pul bırakma — dördüncüyü ona sen vermiş olursun.",
+        "Açık uçları say. İki ucu da açık bir üçlü neredeyse durdurulamaz; bir ucu kapalı bir üçlü ise açık ucundan hâlâ kazanma tehdidi taşır; o kareye pul düşebilir hâle gelir gelmez orayı kapat.",
+        "Zor seviyede ortada hamle takası yapma. Bilgisayar tuzakları birkaç hamle ilerisinden okur; tek tehdit yerine iki tehdit için oyna."
+      ]
+    },
+    {
+      "h": "Daha fazla masa oyunu",
+      "p": [
+        "Bilgisayara ya da bir arkadaşına karşı oynayabileceğin başka bir klasik için [[tic-tac-toe]] oyununu dene — ya da dörtlü sıranın yine kazandırdığı daha büyük [[tic-tac-toe-4x4-4-in-a-row]] tahtasını. Tüm masa oyunlarını [[cat:board|masa oyunları]] bölümünde bulabilirsin."
+      ]
+    },
+    {
+      "faq": [
+        ["Pulu nasıl bırakırım?", "Tahtanın üstündeki bir sütun okuna ya da istediğin sütundaki herhangi bir kareye dokun. Pul o sütundaki en alttaki boş yuvaya düşer. 1'den 7'ye tuşlar, 1'den 7'ye kadar sütunlara pul bırakır."],
+        ["İlk kim başlar?", "İlk oyunda ilk hamleyi kırmızı yapar. Bilgisayara karşı modda kırmızı sensin; 2 Oyuncu modunda ilk oyuncu kırmızıdır. Sonrasında başlayan oyuncu her yeni oyunda değişir."],
+        ["Bir arkadaşıma karşı oynayabilir miyim?", "Evet, iki şekilde. Online oynamak için tahtanın altındaki Online oyna'ya dokun ve bağlantıyı arkadaşına gönder: o açar açmaz oyun başlar. Aynı ekranı paylaşmak için seçenekleri aç, 2 Oyuncu'ya geç ve sırayla oynayın: önce Kırmızı, sonra Sarı."],
+        ["Bilgisayar ne kadar zor?", "Üç zorluk seviyesi var. Kolay engellemeleri kaçırır ve gevşek oynar, Orta tehditlerin çoğunu engeller, Zor ise birkaç hamle ilerisini okur ve tuzak kurar. Orta ile başla."],
+        ["Tahta dolarsa ne olur?", "42 yuvanın hepsi dolduğunda kimse dörtlü sıra yapmamışsa oyun berabere biter ve skor tablosu beraberliği de sayar."],
+        ["Skorum kaydediliyor mu?", "Evet. Bilgisayara karşı galibiyet, beraberlik ve mağlubiyetlerin bu cihazdaki bu tarayıcıya her zorluk için ayrı ayrı kaydedilir ve ekranın üstünde gösterilir."],
+        ["Bu resmî Connect Four mu?", "Hayır. Dörtlü Sıra, bu site için yapılmış ve klasik bir türden esinlenmiş kendi oyunumuzdur. Hasbro ile bir bağlantısı yoktur ve onun tarafından onaylanmamıştır. Connect Four, sahibinin ticari markasıdır."]
+      ],
+      "h": "Sorular"
+    }
+  ],
+  "nameNote": "“Dörtlü Sıra”: CrazyGames Türkçe “connect” sayfası bu oyunu “Connect 4 (dörtlü sıra)” diye tanımlıyor; FRVR Türkçe “Dört Bağla” adını kullanıyor ama bu marka adının birebir çevirisi olduğu için yalnızca aka'ya kondu. “connect 4”, “4 taş” ve “lig 4” de aka'da."
+}

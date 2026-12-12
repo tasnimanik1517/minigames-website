@@ -1,0 +1,80 @@
+{
+  "title": "Latający ptak",
+  "aka": ["flappy bird", "flappy bird online", "flappy", "latający ptaszek", "gra w ptaka", "ptak między rurami", "gra z ptakiem i rurami", "machający ptak gra", "ptaszek gra za darmo"],
+  "seoTitle": "Latający ptak – gra na jedno stuknięcie online za darmo",
+  "description": "Latający ptak za darmo: stukaj, by żółty ptak machał skrzydłami między zielonymi rurami. Jedna rura to jeden punkt. Jak daleko dolecisz?",
+  "tagline": "Stuknij, by machnąć skrzydłami. Przeleć między rurami. Jak daleko dolecisz?",
+  "time": "1 min",
+  "lede": "Klasyka na jedno stuknięcie, teraz w twojej przeglądarce. Mały żółty ptak, rząd zielonych rur i jeden przycisk: stuknij, żeby machnąć skrzydłami. Każda rura, przez którą przelecisz, to punkt, każde stuknięcie za dużo to zderzenie, a rury nadlatują coraz szybciej, im dalej lecisz. Nauczysz się w dziesięć sekund, a opanowanie zajmie dużo dłużej – twój najlepszy lot się zapisuje, więc zawsze jest jeszcze jedna rura do pobicia.",
+  "controls": [
+    ["Stuknij, kliknij lub naciśnij Space", "Machnięcie skrzydłami"],
+    ["Strzałka w górę lub W", "Też machnięcie skrzydłami"],
+    ["Przycisk pauzy u góry", "Pauza w locie (gra zatrzymuje się też sama, gdy przełączysz kartę)"],
+    ["Przycisk Leć jeszcze raz", "Nowy lot od początku"]
+  ],
+  "sections": [
+    {
+      "h": "Jak grać w Latającego ptaka",
+      "p": [
+        "Naciśnij Zacznij latać, a ptak jest już w powietrzu. Stuknij w dowolnym miejscu, kliknij albo naciśnij Space, żeby machnął skrzydłami i trochę się wzniósł; między machnięciami grawitacja ściąga go w dół. Prowadź ptaka przez szczelinę w każdej zielonej rurze. Każda pokonana rura to jeden punkt, widoczny dużymi cyframi u góry ekranu.",
+        "Dotknij rury albo ziemi, a lot się kończy. Zobaczysz, ile rur pokonałeś, jaki medal za to dostajesz i czy pobiłeś swój najlepszy lot, który zapisuje się na tym urządzeniu."
+      ]
+    },
+    { "h": "Sterowanie", "controls": true },
+    {
+      "h": "Jak przyspieszają rury",
+      "p": [
+        "Na początku rury przesuwają się w stronę ptaka z prędkością około 132 pikseli na sekundę, ze szczeliną o wysokości 205 pikseli, a nowa rura pojawia się co 265 pikseli. Każda pokonana rura trochę przyspiesza następne, maksymalnie do około 200 pikseli na sekundę, więc lot, który przy piątej rurze wydawał się spokojny, przy trzydziestej to już rozmyta smuga.",
+        "Szczelina między rurami nigdy się nie zwęża: wyzwaniem jest prędkość, a nie coraz ciaśniejsze przejście. Ptak spada z prędkością do 700 pikseli na sekundę, więc pod koniec lotu jedno spóźnione stuknięcie zrzuca go niżej, niż się spodziewasz."
+      ]
+    },
+    {
+      "h": "Medale za lot",
+      "table": {
+        "head": ["Medal", "Pokonane rury"],
+        "rows": [
+          ["🥚 Jajko", "Poniżej 10"],
+          ["🥉 Brązowe skrzydła", "10 do 19"],
+          ["🥈 Srebrne skrzydła", "20 do 29"],
+          ["🥇 Złote skrzydła", "30 do 39"],
+          ["💎 Platynowe skrzydła", "40 lub więcej"]
+        ]
+      }
+    },
+    {
+      "h": "Ptak, który zawładnął internetem",
+      "p": [
+        "Flappy Bird stworzył Dong Nguyen, wietnamski programista działający pod szyldem .GEARS. Wydał grę w maju 2013 roku i przez kilka miesięcy prawie nikt jej nie zauważył. Potem, na początku 2014 roku, wystrzeliła na szczyt list darmowych aplikacji: według doniesień pobrano ją ponad 50 milionów razy, a w szczytowym okresie miała zarabiać na reklamach około 50 000 dolarów dziennie.",
+        "W lutym 2014 roku, u szczytu popularności, Nguyen usunął grę ze sklepów, mówiąc, że sukces go przerósł. Usunięcie tylko dodało jej sławy: telefony z wciąż zainstalowaną grą wystawiano na sprzedaż w internecie, a sklepy zalała fala klonów. Ta wersja to ten sam pomysł, za darmo w przeglądarce: jedno stuknięcie, jeden ptak i rury, które nie wybaczają."
+      ]
+    },
+    {
+      "h": "Porady, jak dolecieć dalej",
+      "ol": [
+        "Machaj w równym rytmie, zamiast stukać jak szalony. Krótkie, regularne stuknięcia trzymają ptaka blisko środka szczeliny.",
+        "Celuj w środek każdej szczeliny, a nie w jej górę. Ptak szybko spada między stuknięciami, więc lot wysoko nie zostawia miejsca na opadanie.",
+        "Patrz na następną rurę, nie na ptaka. Palec zna już rytm, a wzrok powinien być o jedną rurę do przodu.",
+        "Nie machaj dwa razy pod rząd, chyba że ptak spada. Podwójne machnięcie częściej wbija go w górną rurę, niż ratuje.",
+        "Na telefonie trzymaj urządzenie oburącz i stukaj kciukiem. Trzymany jedną ręką ekran chwieje się w najgorszym momencie."
+      ]
+    },
+    {
+      "h": "Więcej gier arkadowych",
+      "p": [
+        "Jeśli chcesz kolejnego testu szybkiej reakcji, sprawdź, jak szybko stukniesz na sygnał w grze [[reaction-time-test]]. Jeśli wolisz sterować niż machać skrzydłami, zjadaj jajka i rośnij w klasycznej grze [[snake]]. Wszystkie szybkie gry jak z wesołego miasteczka znajdziesz w dziale [[cat:arcade|gry arkadowe]]."
+      ]
+    },
+    {
+      "h": "Pytania",
+      "faq": [
+        ["Jak sprawić, żeby ptak leciał?", "Stuknij w dowolnym miejscu gry, kliknij albo naciśnij Space, strzałkę w górę lub W. Każde stuknięcie to jedno machnięcie skrzydłami, które trochę unosi ptaka; między stuknięciami grawitacja ściąga go w dół."],
+        ["Jak szybkie robią się rury?", "Zaczynają od około 132 pikseli na sekundę i przyspieszają o 2 piksele na sekundę za każdą pokonaną rurę, maksymalnie do około 200 pikseli na sekundę. Szczelina ma cały czas ten sam rozmiar."],
+        ["Za jaki wynik dostaje się medal?", "10 rur daje brąz, 20 srebro, 30 złoto, a 40 lub więcej platynę. Poniżej 10 rur dostajesz medal Jajko."],
+        ["Czy mój rekord się zapisuje?", "Tak. Twój najlepszy lot zapisuje się w tej przeglądarce na tym urządzeniu i jest widoczny u góry ekranu oraz na karcie startowej."],
+        ["Czy mogę zatrzymać grę?", "Tak. Użyj przycisku pauzy u góry, a gra zatrzyma się też sama, gdy przełączysz się na inną kartę lub aplikację, więc ptak nigdy się nie rozbije, gdy nie patrzysz."],
+        ["Czy to oficjalny Flappy Bird?", "Nie. Latający ptak to nasza własna gra, stworzona dla tej strony i zainspirowana klasycznym gatunkiem. Nie jest powiązana z właścicielami marki ani przez nich popierana. Flappy Bird jest znakiem towarowym swojego właściciela."]
+      ]
+    }
+  ],
+  "nameNote": "„Latający ptak”: polskie portale (Playgama pl „Gry Flappy Bird”: „sterujesz latającą postacią”, tag „Ptaki”) używają tylko nazwy znaku towarowego, więc wybrano opisową nazwę; „flappy bird” tylko w aka i w historii gatunku."
+}

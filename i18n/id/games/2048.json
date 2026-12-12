@@ -1,0 +1,193 @@
+{
+  "title": "2048",
+  "aka": [
+    "game 2048",
+    "2048 online",
+    "main 2048",
+    "puzzle 2048",
+    "game gabung angka",
+    "game geser angka",
+    "game angka 2048",
+    "dua ribu empat puluh delapan"
+  ],
+  "seoTitle": "2048 – Main Game Puzzle Angka Online Gratis",
+  "description": "Main 2048 online gratis: geser permata, gabungkan angka yang sama, dan tempa berlian 2048. Papan 3×3, 4×4 dan 5×5, undo, progres tersimpan.",
+  "tagline": "Geser, gabungkan, dan tempa permata 2048.",
+  "time": "5–20 menit",
+  "lede": "Puzzle geser angka yang terkenal, kini dibangun ulang dengan permata. Setiap penggabungan mengubah dua permata yang sama menjadi satu permata yang lebih langka, sampai kamu berhasil menempa berlian pelangi 2048. Pilih papan 3×3, 4×4, atau 5×5, simpan tiga jatah undo sebagai cadangan, dan lanjutkan permainanmu kapan saja.",
+  "controls": [
+    [
+      "Tombol panah atau WASD",
+      "Menggeser semua permata ke arah itu"
+    ],
+    [
+      "Usap layar",
+      "Menggeser di HP atau tablet"
+    ],
+    [
+      "Seret dengan mouse",
+      "Menggeser di komputer tanpa keyboard"
+    ],
+    [
+      "U atau Ctrl+Z",
+      "Membatalkan langkah terakhir (tiga kali per permainan)"
+    ],
+    [
+      "N",
+      "Memulai permainan baru"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cara main 2048",
+      "p": [
+        "Setiap langkah menggeser semua permata di papan sejauh mungkin ke satu arah. Saat dua permata dengan angka yang sama bertabrakan, keduanya bergabung menjadi satu permata senilai jumlahnya, jadi dua 8 menjadi 16, dan dua 16 menjadi 32.",
+        "Setelah setiap langkah, satu permata baru muncul di kotak yang kosong. Biasanya angka 2, dan satu dari sepuluh kali angka 4. Papan perlahan terisi, jadi intinya adalah membuat ruang lebih cepat daripada habisnya ruang. Saat tidak ada lagi geseran atau penggabungan yang mungkin, permainan berakhir."
+      ]
+    },
+    {
+      "h": "Kontrol",
+      "controls": true
+    },
+    {
+      "h": "Tangga permata",
+      "p": [
+        "Di versi ini setiap angka punya batu permatanya sendiri, jadi kamu bisa membaca papan dari warnanya sebelum membaca angkanya. Makin tinggi angkanya, makin terang kilaunya."
+      ],
+      "table": {
+        "head": [
+          "Angka",
+          "Permata"
+        ],
+        "rows": [
+          [
+            "2",
+            "Akuamarin pucat"
+          ],
+          [
+            "4",
+            "Mint"
+          ],
+          [
+            "8",
+            "Topaz"
+          ],
+          [
+            "16",
+            "Amber"
+          ],
+          [
+            "32",
+            "Rubi"
+          ],
+          [
+            "64",
+            "Spinel merah muda"
+          ],
+          [
+            "128",
+            "Emas"
+          ],
+          [
+            "256",
+            "Zamrud"
+          ],
+          [
+            "512",
+            "Safir"
+          ],
+          [
+            "1024",
+            "Kecubung"
+          ],
+          [
+            "2048",
+            "Berlian pelangi"
+          ],
+          [
+            "4096 ke atas",
+            "Oniks dengan angka emas"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Tiga ukuran papan",
+      "dl": [
+        [
+          "3×3 Kecil",
+          "Hanya sembilan kotak, jadi setiap langkah sangat berarti. Targetnya di sini safir 512; mencapai 1024 sudah prestasi besar."
+        ],
+        [
+          "4×4 Klasik",
+          "Tantangan aslinya. Tempa berlian 2048, lalu terus lanjut menuju 4096."
+        ],
+        [
+          "5×5 Besar",
+          "Dua puluh lima kotak memberimu ruang untuk memperbaiki kesalahan. Cara santai mencapai 2048 dan papan yang pas untuk belajar metode sudut."
+        ]
+      ]
+    },
+    {
+      "h": "Strategi yang benar-benar ampuh",
+      "p": [
+        "Sebagian besar permainan yang menang mengikuti rencana yang sama: parkir permata terbesarmu di satu sudut dan jangan pernah biarkan ia pergi."
+      ],
+      "ol": [
+        "Pilih satu sudut, misalnya kiri bawah, dan lebih sering geser ke bawah dan ke kiri supaya permata terbesarmu tetap di sana.",
+        "Bangun rantai menurun di sepanjang baris bawah: yang terbesar di sudut, lalu yang terbesar berikutnya di sebelahnya, dan seterusnya. Penggabungan kemudian bergulir di sepanjang rantai seperti domino.",
+        "Jaga baris bawah tetap penuh. Kalau ada celah, geseran ke kanan bisa menarik permata sudutmu keluar dari tempatnya.",
+        "Pakai arah ketiga (kanan, dalam contoh ini) kalau terpaksa, dan hindari arah keempat (atas) kecuali tidak ada langkah lain.",
+        "Gabungkan permata kecil lebih awal. Papan yang penuh angka 2 dan 4 yang berserakan cepat sekali terisi.",
+        "Pikirkan satu langkah ke depan: setelah kamu menggeser, permata baru jatuh di kotak kosong acak, dan bisa mendarat tepat di tempat yang paling tidak kamu inginkan.",
+        "Simpan tiga jatah undo untuk keadaan darurat sungguhan, misalnya saat permata baru mendarat di sudutmu."
+      ]
+    },
+    {
+      "h": "Berapa langkah dan poin untuk mencapai 2048",
+      "p": [
+        "Permata baru datang sebagai 2 dan 4, rata-rata bernilai 2,2, dan setiap langkah menambah tepat satu. Jadi untuk mengumpulkan nilai 2048 dalam satu permata, dibutuhkan setidaknya sekitar 930 langkah, dan permainan sungguhan butuh lebih banyak karena selalu ada permata lain di papan.",
+        "Setiap penggabungan menambahkan angka permata baru ke skormu. Kalau permata 2048 dibangun seluruhnya dari angka 2, semua penggabungan di sepanjang jalan berjumlah tepat 20.480 poin — itulah sebabnya skor sekitar 20.000 biasanya berarti berlian sudah dekat."
+      ]
+    },
+    {
+      "h": "Asal-usul 2048",
+      "p": [
+        "2048 yang asli dibuat oleh pengembang asal Italia, Gabriele Cirulli, dan dirilis gratis pada Maret 2014. Ia membuatnya dalam satu akhir pekan, dan ide geser-dan-gabungnya berasal dari game mobile Threes!, lewat versi sebelumnya yang bernama 1024.",
+        "Dalam hitungan minggu game itu dimainkan jutaan orang, dan kode sumber terbukanya melahirkan versi yang tak terhitung jumlahnya. Versi ini mempertahankan aturan klasiknya dan menambahkan desain permatanya sendiri, tiga ukuran papan, undo, dan permainan yang tersimpan."
+      ]
+    },
+    {
+      "h": "Game lain yang bisa dicoba",
+      "p": [
+        "Suka menggabungkan? Jatuhkan buah ke dalam stoples dan tumbuhkan semangka di [[fruit-merge]], atau penuhi baris dan kolom di [[block-puzzle]]. Untuk puzzle tanpa tekanan waktu sama sekali, urutkan bola warna-warni di [[ball-sort]]. Teka-teki asah otak lainnya ada di [[cat:puzzle|game puzzle]]."
+      ]
+    },
+    {
+      "h": "Pertanyaan",
+      "faq": [
+        [
+          "Apakah permainan berakhir di 2048?",
+          "Tidak. Setelah menempa berlian 2048, kamu bisa terus bermain di papan yang sama dan mengejar 4096 dan seterusnya."
+        ],
+        [
+          "Apakah permainanku disimpan?",
+          "Ya. Permainan yang sedang berjalan dan skor terbaikmu disimpan di perangkat ini untuk setiap ukuran papan, jadi kamu bisa menutup halaman dan melanjutkannya nanti."
+        ],
+        [
+          "Bagaimana cara kerja undo?",
+          "Kamu dapat tiga undo per permainan. Masing-masing membatalkan langkah terakhirmu, termasuk poin yang didapat dari langkah itu. Undo tidak bisa dipakai dua kali berturut-turut."
+        ],
+        [
+          "Kenapa yang muncul 4, bukan 2?",
+          "Satu dari sepuluh permata baru adalah 4. Munculnya acak, jadi siapkan rencana untuknya."
+        ],
+        [
+          "Bisakah main tanpa keyboard?",
+          "Bisa. Usap layar di HP atau tablet, atau seret di papan dengan mouse."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "2048: nama aslinya dipakai apa adanya di Indonesia (Poki Indonesia, toko aplikasi Indonesia); variasi pencarian lokal seperti \"game gabung angka\" dimasukkan ke aka."
+}

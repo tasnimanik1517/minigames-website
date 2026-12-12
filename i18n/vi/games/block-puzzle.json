@@ -1,0 +1,99 @@
+{
+  "title": "Xếp Khối",
+  "aka": ["game xếp khối", "xếp khối gỗ", "block puzzle", "xếp hình khối vuông", "xếp khối 8x8", "game xếp gạch không rơi", "xếp khối online", "ghép khối xóa hàng"],
+  "seoTitle": "Xếp Khối – Chơi Game Xếp Khối Online Miễn Phí",
+  "description": "Chơi Xếp Khối miễn phí: kéo khối thạch lên bảng, lấp đầy hàng và cột để xóa, nối combo lớn. Không giới hạn giờ, tự lưu ván, không cần tải.",
+  "tagline": "Lấp đầy một hàng, nghe tiếng nổ, nối dài combo.",
+  "time": "5–15 phút",
+  "lede": "Một game giải đố thư giãn với những tiếng nổ đã tai. Mỗi lần bạn nhận ba khối thạch; thả chúng vào bất kỳ chỗ nào vừa, và mỗi hàng hay cột đầy sẽ nổ tung để dọn chỗ. Không có đồng hồ, không có trọng lực, nên mỗi nước đi bạn đều được thong thả suy nghĩ.",
+  "controls": [
+    ["Kéo một khối", "Nhấc khối từ khay lên và thả xuống bảng"],
+    ["Chạm một khối, rồi chạm vào bảng", "Đặt khối mà không cần kéo"],
+    ["1, 2, 3", "Chọn khối bằng bàn phím"],
+    ["Phím mũi tên, rồi Enter", "Di chuyển khung viền và đặt khối"],
+    ["Esc", "Bỏ khối đang chọn về khay"]
+  ],
+  "sections": [
+    {
+      "h": "Cách chơi Xếp Khối",
+      "p": [
+        "Ba khối đang chờ trong khay dưới bảng. Kéo từng khối vào chỗ trống mà tất cả các ô của nó đều vừa. Khối không xoay được, nên một khối góc mở về bên trái thì luôn mở về bên trái.",
+        "Khi một hàng hoặc một cột được lấp kín hoàn toàn, nó sẽ được xóa và các ô đó lại trống. Đặt xong cả ba khối thì bạn nhận ba khối mới. Game kết thúc khi không còn khối nào trong tay vừa với bất kỳ chỗ nào trên bảng."
+      ]
+    },
+    { "h": "Cách điều khiển", "controls": true },
+    {
+      "h": "Cách tính điểm",
+      "p": [
+        "Mỗi ô bạn đặt xuống được một điểm. Điểm thật sự đến từ việc xóa hàng, và xóa nhiều hàng cùng lúc được nhiều hơn hẳn so với xóa từng hàng một."
+      ],
+      "table": {
+        "head": ["Bạn làm gì", "Bảng 8×8", "Bảng 10×10"],
+        "rows": [
+          ["Đặt một khối", "1 mỗi ô", "1 mỗi ô"],
+          ["Xóa 1 hàng", "80", "100"],
+          ["Xóa 2 hàng cùng lúc", "240", "300"],
+          ["Xóa 3 hàng cùng lúc", "480", "600"],
+          ["Xóa 4 hàng cùng lúc", "800", "1.000"],
+          ["Dọn sạch cả bảng", "+240 thưởng", "+300 thưởng"]
+        ]
+      }
+    },
+    {
+      "h": "Combo",
+      "p": [
+        "Xóa hàng ở nhiều lượt liên tiếp là bạn tạo được combo. Bộ đếm cạnh điểm số sẽ hiện combo, và mỗi bậc cộng thêm một nửa vào điểm xóa hàng: lần xóa thứ hai liên tiếp được nhân 1,5, lần thứ ba nhân 2, lần thứ tư nhân 2,5, và cứ thế tiếp tục.",
+        "Bạn không cần lần đặt nào cũng phải xóa hàng. Combo vẫn giữ qua hai lần đặt không xóa được, và chỉ mất ở lần thứ ba. Như vậy bạn có chỗ để chuẩn bị cho cú xóa lớn tiếp theo mà không mất chuỗi."
+      ]
+    },
+    {
+      "h": "Mẹo để chơi lâu hơn",
+      "ol": [
+        "Luôn chừa một khoảng trống 3×3 ở đâu đó. Khối vuông lớn là thủ phạm kết thúc phần lớn các ván.",
+        "Chừa chỗ cho cả các khối dài: một hàng hoặc cột còn trống năm ô sẽ giữ an toàn cho thanh 1×5.",
+        "Tránh để lại những ô trống lẻ bị khối bao quanh. Chỉ có khối một ô mới lấp được chúng.",
+        "Đặt khối khó xếp nhất trước, khi bảng còn nhiều lựa chọn nhất.",
+        "Xây hàng ở gần mép và góc, giữ khoảng giữa trống, để hình nào cũng còn chỗ đặt.",
+        "Khối màu xám trong khay là khối hiện không có chỗ trên bảng. Hãy xóa một hàng trước khi trong tay chỉ còn toàn khối xám.",
+        "Chuẩn bị hai hàng cùng hoàn thành bằng một khối, rồi xóa chúng một lượt để nhận thưởng gấp đôi."
+      ]
+    },
+    {
+      "h": "Hai kích cỡ bảng",
+      "dl": [
+        ["8×8 Cổ điển", "Bảng tiêu chuẩn. Đủ chật để nước đặt nào cũng quan trọng, xóa một hàng được 80 điểm."],
+        ["10×10 Lớn", "Nhiều chỗ hơn để tính toán và gỡ lại sau một lượt chia khối xấu. Hàng dài hơn, nên mỗi lần xóa được nhiều điểm hơn."]
+      ]
+    },
+    {
+      "h": "Chia khối công bằng và tự lưu ván",
+      "p": [
+        "Mỗi khi chia một bộ ba khối mới, game kiểm tra để chắc chắn ít nhất một khối vừa chỗ, nên bạn không bao giờ thua vì một lượt chia không thể đặt. 37 hình khối, từ khối một ô đến khối vuông 3×3, xuất hiện với tần suất khác nhau; khối nhỏ và vừa là phổ biến nhất.",
+        "Bảng, các khối và điểm số của bạn được lưu trên thiết bị này sau mỗi nước đi, riêng cho từng kích cỡ bảng, cùng với điểm cao nhất."
+      ]
+    },
+    {
+      "h": "Câu đố làm từ polyomino",
+      "p": [
+        "Mọi khối trong game này đều là polyomino: một hình gồm các ô vuông ghép cạnh với cạnh. Nhà toán học Solomon Golomb đặt tên cho chúng năm 1953 và sau đó viết cả một cuốn sách về chúng. Domino có hai ô, tromino ba ô, tetromino bốn ô và pentomino năm ô.",
+        "Các câu đố lấp lưới bằng polyomino đã xuất hiện trên sách báo từ rất lâu. Đặt từng khối một và xóa hàng đầy là ý tưởng mới hơn, trở nên phổ biến trên điện thoại vì có thể dừng game sau bất kỳ nước nào và chơi tiếp sau."
+      ]
+    },
+    {
+      "h": "Thêm game để thử",
+      "p": [
+        "Nếu bạn thích ghép đồ cho vừa khít, hãy thử [[2048]] tiếp theo, hoặc sắp xếp những ống màu sặc sỡ trong [[ball-sort]]. Khi muốn thứ gì vui nhộn hơn, hãy kết hợp ra những thứ mới trong [[endless-craft]]. Còn nhiều game khác trong [[cat:puzzle|game giải đố]]."
+      ]
+    },
+    {
+      "h": "Câu hỏi thường gặp",
+      "faq": [
+        ["Có xoay khối được không?", "Không. Giống phần lớn các game thể loại này, khối luôn giữ nguyên hình bạn thấy trong khay. Tính toán quanh điều đó là một phần của câu đố."],
+        ["Có giới hạn thời gian không?", "Không. Bạn cứ thong thả suy nghĩ từng nước đi."],
+        ["Sao một khối của tôi lại màu xám?", "Khối đó hiện không vừa chỗ nào trên bảng. Nó sẽ dùng lại được khi một hàng được xóa và mở ra chỗ trống."],
+        ["Chơi trên điện thoại thế nào?", "Kéo khối bằng ngón tay. Khối nổi lên một chút phía trên đầu ngón tay để bạn thấy nó sẽ rơi vào đâu, và các ô sẽ sáng lên trước khi bạn thả tay."]
+      ]
+    }
+  ],
+  "nameNote": "Xếp Khối: cách gọi phổ biến của thể loại block puzzle trong tiếng Việt (app store tiếng Việt như \"Xếp Khối Gỗ\", \"Block Puzzle – Xếp Khối\"); \"xếp khối gỗ\" và \"block puzzle\" để trong aka."
+}

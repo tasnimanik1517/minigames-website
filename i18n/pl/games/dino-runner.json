@@ -1,0 +1,93 @@
+{
+  "title": "Dinozaur",
+  "aka": ["gra z dinozaurem", "dinozaur gra", "dinozaur chrome", "dino chrome", "gra w dinozaura", "dinozaur offline", "t-rex gra", "dino run", "dinozaur online za darmo"],
+  "seoTitle": "Dinozaur – gra z dinozaurem online za darmo",
+  "description": "Dinozaur online za darmo: biegnij przez pustynię, przeskakuj kaktusy i schylaj się przed pterodaktylami. Tempo rośnie – jak daleko dobiegniesz?",
+  "tagline": "Przeskakuj kaktusy, schylaj się przed ptakami – jak daleko dobiegnie twój dinozaur?",
+  "time": "2 min",
+  "lede": "Klasyczna nieskończona bieganka, teraz w twojej przeglądarce. Mały zielony dinozaur pędzi przez słoneczną pustynię, która nigdy się nie kończy, a jedyne sterowanie to skok i schylenie się. Kaktusy blokują drogę – przeskakuj je. Pterodaktyle nadlatują na wysokości głowy – pod niskimi się schylaj, a pod wysokimi po prostu biegnij. Zaczyna się od spokojnego truchtu i przyspiesza co 100 punktów, więc każdy bieg kończy się w końcu potknięciem. Pytanie tylko, jak daleko zajdziesz.",
+  "controls": [
+    ["Space, strzałka w górę lub stuknięcie w grę", "Skok przez kaktusy"],
+    ["Strzałka w dół lub S albo przytrzymanie przycisku SCHYL", "Schylenie się pod niskimi pterodaktylami"],
+    ["Przycisk SKOK (w prawym dolnym rogu)", "Skok na telefonie"],
+    ["Przycisk SCHYL (w lewym dolnym rogu)", "Schylenie się na telefonie"],
+    ["Przycisk pauzy u góry", "Pauza (gra zatrzymuje się też sama, gdy przełączysz kartę)"]
+  ],
+  "sections": [
+    {
+      "h": "Jak grać w Dinozaura",
+      "p": [
+        "Naciśnij Zacznij biec, a dinozaur ruszy sam – nigdy nim nie sterujesz, tylko skaczesz i się schylasz. Stuknij w grę, naciśnij Space albo duży przycisk SKOK, żeby skoczyć. Jeden skok przenosi nad kaktusem albo kępą kaktusów, ale im wyższy skok, tym dłużej jesteś w powietrzu, więc przy pojedynczym kaktusie skacz późno i nisko, a przy szerokiej kępie wcześnie.",
+        "Pterodaktyle latają na dwóch wysokościach. Niski nadlatuje na wysokości głowy: przytrzymaj strzałkę w dół albo przycisk SCHYL, a dinozaur przypłaszczy się, aż ptak przeleci. Wysoki leci nad głową dinozaura, więc po prostu biegnij dalej pod nim. Wynik to przebiegnięty dystans, jeden punkt za metr, z fanfarą co 100 punktów."
+      ]
+    },
+    { "h": "Sterowanie", "controls": true },
+    {
+      "h": "Punkty i prędkość",
+      "p": [
+        "Każdy przebiegnięty metr to jeden punkt, więc wynik 250 oznacza 250 metrów. Nie ma monet ani bonusów – jedyną nagrodą jest dystans, a jedynym wrogiem prędkość. Dinozaur zaczyna od spokojnego truchtu i przyspiesza razem z wynikiem: przy 100 punktach biegnie mniej więcej o 20% szybciej niż na starcie, a przy 700 punktach pędzi już pełnym sprintem, prawie dwa i pół raza szybciej niż na początku.",
+        "Gra kończy się w chwili, gdy dotkniesz kaktusa albo ptaka. Nie ma drugiej szansy ani tarczy – ale twój najlepszy dystans zapisuje się w tej przeglądarce, więc każdy bieg to okazja, żeby go pobić."
+      ],
+      "table": {
+        "head": ["Wynik", "Prędkość"],
+        "rows": [
+          ["0 punktów", "1,0× – spokojny trucht"],
+          ["100 punktów", "Około 1,2×"],
+          ["300 punktów", "Około 1,6×"],
+          ["500 punktów", "Około 2,1×"],
+          ["700 punktów i więcej", "2,5× – pełny sprint"]
+        ]
+      }
+    },
+    {
+      "h": "Odznaki",
+      "table": {
+        "head": ["Odznaka", "Punkty"],
+        "rows": [
+          ["🦕 Pisklak", "Poniżej 100"],
+          ["🌵 Unikacz kaktusów", "100 do 299"],
+          ["🏃 Szybki biegacz", "300 do 599"],
+          ["💨 Pustynny sprinter", "600 do 999"],
+          ["🏆 Mistrz dinozaurów", "1000 do 1499"],
+          ["👑 Legenda T-Rexa", "1500 lub więcej"]
+        ]
+      }
+    },
+    {
+      "h": "Z przeglądarki na pustynię",
+      "p": [
+        "Biegający dinozaur zaczął jako gra offline w Chrome: gdy przeglądarka Google traciła połączenie, na stronie błędu pojawiał się mały pikselowy T-Rex, a naciśnięcie Space wysyłało go w bieg przez czarno-białą pustynię. Dodano go w 2014 roku, a w 2018 roku Google podało, że grano w niego 270 milionów razy w miesiącu – głównie ludzie, którym właśnie padł internet.",
+        "Pomysł się przyjął, bo zasada mieści się w jednym zdaniu: przeskakuj kaktusy, schylaj się przed ptakami. Bez samouczka, bez przycisków do nauki, bez liczenia żyć – liczy się tylko wyczucie czasu. Ta wersja zachowuje tę zasadę i dodaje kolorów: słoneczną pustynię, zielone kaktusy, fioletowe pterodaktyle i dinozaura, który schyla się, skacze i potyka z odrobiną więcej charakteru niż pikselowy oryginał."
+      ]
+    },
+    {
+      "h": "Porady, jak dobiec dalej",
+      "ol": [
+        "Skacz późno, nie wcześnie. Skok z za dużej odległości kończy się lądowaniem prosto na kaktusie – poczekaj, aż będzie blisko, i dopiero wtedy stuknij.",
+        "Pod niskimi ptakami się schylaj, nie skacz. Niski pterodaktyl leci na wysokości głowy: wskoczenie w niego to najczęstszy sposób na koniec biegu.",
+        "Pod wysokimi ptakami po prostu biegnij. Jeśli ptak leci wyraźnie nad głową dinozaura, biegnij dalej – skok pod nim grozi tylko lądowaniem na następnym kaktusie.",
+        "Uważaj na przerwę po kępie. Przeszkody przychodzą grupami, a drugi kaktus często jest bliżej niż pierwszy – wyląduj i od razu skacz znowu.",
+        "Na telefonie używaj obu kciuków. Lewy trzyma SCHYL, prawy stuka SKOK – wtedy niski ptak tuż po kaktusie nic cię nie kosztuje.",
+        "Zachowaj spokój, gdy gra przyspiesza. Robi się szybciej, ale skoki mają wciąż tę samą wysokość – wyczucie wyćwiczone przy 1,0× działa też przy 2,0×, tylko przychodzi wcześniej."
+      ]
+    },
+    {
+      "h": "Więcej gier arkadowych",
+      "p": [
+        "Jeśli szukasz kolejnej klasyki na „jeszcze jedną rundę”, przelatuj między rurami w grze [[flying-bird]] albo skacz po platformach w grze [[sky-jump]]. Jeśli wolisz sprawdzić celność niż wyczucie czasu, zbijaj bańki w grze [[bubble-pop]]. Wszystkie szybkie gry na jeszcze jedną rundę znajdziesz w dziale [[cat:arcade|gry arkadowe]]."
+      ]
+    },
+    {
+      "h": "Pytania",
+      "faq": [
+        ["Jak skakać?", "Naciśnij Space, strzałkę w górę lub W na klawiaturze, stuknij w pole gry albo naciśnij duży zielony przycisk SKOK na telefonie. Dinozaur skacze, gdy stoi na ziemi – w powietrzu nie da się wykonać podwójnego skoku."],
+        ["Jak schylić się przed ptakiem?", "Przytrzymaj strzałkę w dół lub S na klawiaturze albo przycisk SCHYL na telefonie. Dinozaur przypłaszcza się, dopóki nie puścisz. Schylanie pomaga tylko przy niskich pterodaktylach – wysokie i tak przelatują nad głową dinozaura."],
+        ["Czy nad wysokimi ptakami trzeba skakać?", "Nie. Wysoki pterodaktyl leci nad głową dinozaura, więc po prostu biegnij pod nim. Schylenia wymagają tylko niskie ptaki, a skoku tylko kaktusy."],
+        ["Jak bardzo gra przyspiesza?", "Dinozaur zaczyna od spokojnego truchtu i przyspiesza razem z wynikiem – przy 100 punktach jest mniej więcej o 20% szybszy, a powyżej 700 punktów biegnie nawet dwa i pół raza szybciej niż na starcie. Skoki przez cały czas mają tę samą wysokość."],
+        ["Co się stanie, gdy uderzę w kaktus?", "Bieg natychmiast się kończy, a twój dystans pojawia się na karcie z wynikiem. Najlepszy wynik zapisuje się w tej przeglądarce, więc w następnym biegu możesz spróbować go pobić."],
+        ["Czy mój rekord się zapisuje?", "Tak. Najlepszy wynik zapisuje się w tej przeglądarce na tym urządzeniu i jest widoczny u góry ekranu oraz na karcie startowej."]
+      ]
+    }
+  ],
+  "nameNote": "„Dinozaur”: tak polscy gracze nazywają tę grę (gry-online.pl: „Dinozaur w Chromie”, „Dinozaur z Chrome'a”, „gra z dinozaurami”); „gra z dinozaurem” w seoTitle, „dinozaur chrome” tylko w aka."
+}

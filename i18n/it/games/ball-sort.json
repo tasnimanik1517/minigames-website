@@ -1,0 +1,99 @@
+{
+  "title": "Ordina le palline",
+  "aka": ["ball sort", "ball sort puzzle", "gioco delle palline colorate", "ordina i colori", "palline nelle provette", "gioco delle provette", "ordina le biglie", "smista le palline"],
+  "seoTitle": "Ordina le palline – Ball Sort Puzzle gratis online",
+  "description": "Gioca gratis a Ordina le palline: sposta le biglie tra le provette finché ognuna ha un solo colore. Livelli infiniti, aiuti, annulla e simboli.",
+  "tagline": "Un colore per provetta. Rilassante, furbo, infinito.",
+  "time": "2–5 min per livello",
+  "lede": "Un rompicapo di ordinamento rilassante ma con vera profondità. Prendi una biglia da una provetta di vetro, posala su una biglia dello stesso colore o in una provetta vuota, e vai avanti finché ogni provetta contiene un solo colore. I livelli non finiscono mai, e ognuno viene verificato da un risolutore prima che tu lo veda, quindi una soluzione c'è sempre.",
+  "controls": [
+    ["Tocca una provetta, poi un'altra", "Prendi la biglia in cima e lasciala nella seconda provetta"],
+    ["Tocca di nuovo la stessa provetta", "Rimetti giù la biglia"],
+    ["Da 1 a 9, 0, Q, W, E, R", "Scegli le provette da 1 a 14 con la tastiera"],
+    ["U o Ctrl+Z", "Annulla una mossa"],
+    ["H", "Mostra un aiuto"],
+    ["Shift+R", "Ricomincia il livello"]
+  ],
+  "sections": [
+    {
+      "h": "Come si gioca a Ordina le palline",
+      "p": [
+        "Tocca una provetta per sollevare la biglia in cima, poi tocca la provetta in cui vuoi spostarla. Una biglia può finire in una provetta vuota, oppure sopra una biglia dello stesso colore, purché quella provetta non sia già piena. Ogni provetta contiene quattro biglie.",
+        "Una provetta è completa quando contiene quattro biglie dello stesso colore: il bordo diventa dorato. Il livello è risolto quando ogni colore ha la sua provetta. Si può spostare solo la biglia in cima a una provetta, quindi gran parte del rompicapo sta nel tirare fuori i colori sepolti sotto."
+      ]
+    },
+    {
+      "h": "Comandi",
+      "controls": true
+    },
+    {
+      "h": "Come diventano più difficili i livelli",
+      "p": [
+        "Con il passare dei livelli si aggiungono colori, mentre le provette di scorta restano sempre due, quindi hai meno spazio di manovra man mano che il campo cresce. Dal livello 22 in poi ogni livello ha tutti e dodici i colori."
+      ],
+      "table": {
+        "head": ["Livelli", "Colori", "Provette"],
+        "rows": [
+          ["1–2", "3", "5"],
+          ["3–4", "4", "6"],
+          ["5–7", "5", "7"],
+          ["8–9", "6", "8"],
+          ["10–12", "7", "9"],
+          ["13–14", "8", "10"],
+          ["15–16", "9", "11"],
+          ["17–19", "10", "12"],
+          ["20–21", "11", "13"],
+          ["22 e oltre", "12", "14"]
+        ]
+      }
+    },
+    {
+      "h": "Ogni livello si può risolvere",
+      "p": [
+        "I livelli non sono disegnati a mano. Ognuno viene costruito a partire dal suo numero: le biglie vengono mescolate nelle provette, poi un risolutore gioca il livello fino in fondo prima che tu lo veda. Se il risolutore non riesce a finirlo, la mescolata viene scartata e se ne prova un'altra. Quindi ogni livello ha almeno una soluzione, e il livello 37 è lo stesso rompicapo per tutti i giocatori, così puoi confrontarti con un amico.",
+        "Vengono scartate anche le mescolate che partono troppo in ordine, con tante biglie uguali già impilate insieme: i primi livelli sono facili perché sono piccoli, non perché sono già mezzi risolti."
+      ]
+    },
+    {
+      "h": "Aiuti, annulla e provetta extra",
+      "dl": [
+        ["Aiuto", "Chiede al risolutore una buona mossa a partire dalla posizione attuale e illumina le due provette. Se dalla posizione attuale non c'è via d'uscita, ti dice di annullare."],
+        ["Annulla", "Annulla le mosse una alla volta, quante ne vuoi. Ogni annullamento conta come mossa nel totale, quindi una soluzione pulita mostra un numero più basso."],
+        ["Provetta extra", "Aggiunge un'altra provetta vuota, una volta per livello. Utile quando sei completamente bloccato; la schermata finale segnala che l'hai usata."]
+      ]
+    },
+    {
+      "h": "Strategia",
+      "ol": [
+        "Considera le provette vuote come il tuo piano di lavoro. Cerca di non riempirle entrambe con colori diversi nello stesso momento, o resti senza spazio.",
+        "Prima di muovere, cerca una biglia che possa andare su un colore uguale. Quelle mosse non costano nulla.",
+        "Dissotterra un colore sepolto alla volta invece di spostare biglie a caso.",
+        "Quando una provetta contiene un solo colore, continua ad aggiungere lì quel colore e completala. Una provetta completa puoi ignorarla per il resto del livello.",
+        "Conta quante biglie di un colore sono ancora sepolte. Un colore con tutte e quattro le biglie vicino alla cima è una vittoria rapida.",
+        "Se giri in tondo, annulla diverse mosse e prova una prima mossa diversa. L'annullamento è illimitato."
+      ]
+    },
+    {
+      "h": "Simboli per daltonici",
+      "p": [
+        "Dodici colori sono tanti da distinguere, soprattutto per chi ha un deficit nella visione dei colori. Attiva i simboli nelle opzioni sotto le provette e ogni biglia riceve anche una piccola forma bianca: un cerchio, un triangolo, un quadrato, un rombo, una stella, un cuore e così via. Così il rompicapo funziona senza dover distinguere i colori. La scelta viene ricordata su questo dispositivo."
+      ]
+    },
+    {
+      "h": "Altri giochi da provare",
+      "p": [
+        "Per un altro rompicapo rilassante e colorato, prova [[block-puzzle]] o unisci le gemme in [[2048]]. Se ti piace scoprire le cose passo dopo passo, [[endless-craft]] ti fa combinare elementi all'infinito. Altri giochi li trovi in [[cat:puzzle|giochi di logica]]."
+      ]
+    },
+    {
+      "h": "Domande",
+      "faq": [
+        ["Posso spostare più di una biglia alla volta?", "No. Si sposta una biglia alla volta, ed è proprio questo che rende i livelli più avanzati un vero rompicapo."],
+        ["I miei progressi vengono salvati?", "Sì. Il livello, la posizione di ogni biglia e le tue mosse vengono salvati su questo dispositivo, quindi puoi chiudere la pagina a metà livello."],
+        ["Cosa faccio se resto bloccato?", "Usa Aiuto per un suggerimento, annulla qualche mossa, aggiungi la provetta extra o ricomincia il livello. Non devi mai saltare un livello."],
+        ["Posso rigiocare un livello precedente?", "Puoi ricominciare dal livello 1 nelle opzioni. Visto che i livelli nascono dal loro numero, saranno esattamente uguali a prima."]
+      ]
+    }
+  ],
+  "nameNote": "«Ordina le palline», descrizione italiana usata per il genere (es. Playgama IT «Sort the balls», App Store IT «Ball Sort»); il nome inglese «ball sort» resta negli aka e nel seoTitle perché molti lo cercano così."
+}

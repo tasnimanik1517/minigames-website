@@ -1,0 +1,80 @@
+{
+  "title": "Uccellino volante",
+  "aka": ["gioco dell'uccellino", "gioco dell'uccellino tra i tubi", "uccellino che vola", "gioco dell'uccello", "flappy bird", "flappy bird online", "flappy bird gratis", "flappy"],
+  "seoTitle": "Uccellino volante – Gioco dell'uccellino online gratis",
+  "description": "Gioca gratis a Uccellino volante: tocca per far sbattere le ali a un uccellino giallo tra i tubi verdi. Ogni tubo superato è un punto. Fin dove voli?",
+  "tagline": "Tocca per volare. Passa tra i tubi. Fin dove arrivi?",
+  "time": "1 min",
+  "lede": "Il classico a un solo tocco, direttamente nel browser. Un uccellino giallo, una fila di tubi verdi e un solo comando: tocca per sbattere le ali. Ogni tubo che superi è un punto, ogni tocco di troppo è uno schianto, e più voli lontano più i tubi arrivano veloci. Si impara in dieci secondi e ci vuole molto di più per diventare bravi; il tuo volo migliore viene salvato, quindi c'è sempre un tubo in più da battere.",
+  "controls": [
+    ["Tocca, fai clic o premi Space", "Fai sbattere le ali all'uccellino"],
+    ["Freccia su o W", "Sbatti le ali anche così"],
+    ["Pulsante di pausa in alto", "Metti in pausa il volo (si ferma da solo anche se cambi scheda)"],
+    ["Pulsante per volare di nuovo", "Inizia un nuovo volo"]
+  ],
+  "sections": [
+    {
+      "h": "Come si gioca a Uccellino volante",
+      "p": [
+        "Premi il pulsante per iniziare e l'uccellino è già in volo. Tocca in qualsiasi punto, fai clic o premi Space per fargli sbattere le ali e sollevarlo un po'; tra un battito e l'altro la gravità lo tira di nuovo giù. Guida l'uccellino attraverso il varco di ogni tubo verde. Ogni tubo superato vale un punto, mostrato a grandi cifre in cima allo schermo.",
+        "Se tocchi un tubo o il terreno, il volo è finito. Vedi quanti tubi hai superato, quale medaglia ti sei guadagnato e se hai battuto il tuo volo migliore, che viene salvato su questo dispositivo."
+      ]
+    },
+    { "h": "Comandi", "controls": true },
+    {
+      "h": "Come accelerano i tubi",
+      "p": [
+        "All'inizio i tubi vanno verso l'uccellino a circa 132 pixel al secondo, con un varco di 205 pixel da attraversare, e ne arriva uno nuovo ogni 265 pixel. Ogni tubo superato rende i successivi un po' più veloci, fino a circa 200 pixel al secondo, quindi un volo che al quinto tubo sembrava tranquillo al trentesimo diventa una scia confusa.",
+        "Il varco tra i tubi non si restringe mai: la sfida è la velocità, non uno spazio più stretto. L'uccellino cade fino a 700 pixel al secondo, quindi a volo inoltrato basta un tocco mancato per farlo scendere più di quanto ti aspetti."
+      ]
+    },
+    {
+      "h": "Medaglie di volo",
+      "table": {
+        "head": ["Medaglia", "Tubi superati"],
+        "rows": [
+          ["🥚 Uovo", "Meno di 10"],
+          ["🥉 Ali di bronzo", "Da 10 a 19"],
+          ["🥈 Ali d'argento", "Da 20 a 29"],
+          ["🥇 Ali d'oro", "Da 30 a 39"],
+          ["💎 Ali di platino", "40 o più"]
+        ]
+      }
+    },
+    {
+      "h": "L'uccellino che mandò in tilt internet",
+      "p": [
+        "Flappy Bird è stato creato da Dong Nguyen, uno sviluppatore vietnamita che lavorava con il nome .GEARS. Lo pubblicò a maggio 2013 e per mesi quasi nessuno se ne accorse. Poi, all'inizio del 2014, schizzò in cima alle classifiche dei giochi gratuiti: si parlava di oltre 50 milioni di download e, al suo apice, di circa 50.000 dollari al giorno di incassi dalla pubblicità.",
+        "A febbraio 2014, all'apice della fama, Nguyen ritirò il gioco, dicendo che il successo era diventato troppo. La rimozione lo rese ancora più famoso: i telefoni con il gioco ancora installato venivano messi in vendita online, e un'ondata di cloni invase gli store. La versione qui è la stessa idea, gratis nel browser: un tocco, un uccellino e dei tubi che non perdonano."
+      ]
+    },
+    {
+      "h": "Consigli per volare più lontano",
+      "ol": [
+        "Sbatti le ali con un ritmo regolare invece di toccare all'impazzata. Tocchi brevi e costanti tengono l'uccellino vicino al centro del varco.",
+        "Punta al centro di ogni varco, non alla parte alta. L'uccellino scende in fretta tra un tocco e l'altro, quindi volare alto non ti lascia spazio per cadere.",
+        "Guarda il tubo successivo, non l'uccellino. Il dito conosce già il ritmo; gli occhi devono stare un tubo più avanti.",
+        "Non toccare due volte di fila a meno che l'uccellino non stia cadendo. Un doppio battito lo manda contro il tubo di sopra più spesso di quanto lo salvi.",
+        "Sul telefono, tieni il dispositivo con due mani e tocca con un pollice. Con una mano sola lo schermo traballa proprio nel momento peggiore."
+      ]
+    },
+    {
+      "h": "Altri giochi arcade",
+      "p": [
+        "Per un'altra prova di riflessi, scopri quanto sei veloce a toccare quando arriva il segnale nel [[reaction-time-test]]. Se preferisci guidare invece di volare, mangia le uova e diventa sempre più lungo nel classico [[snake]]. Trovi tutti i giochi veloci in stile luna park nei [[cat:arcade|giochi arcade]]."
+      ]
+    },
+    {
+      "h": "Domande",
+      "faq": [
+        ["Come faccio volare l'uccellino?", "Tocca in qualsiasi punto del gioco, fai clic o premi Space, freccia su o W. Ogni tocco fa sbattere le ali una volta e solleva un po' l'uccellino; tra un tocco e l'altro la gravità lo tira giù."],
+        ["Quanto diventano veloci i tubi?", "Partono a circa 132 pixel al secondo e accelerano di 2 pixel al secondo per ogni tubo superato, fino a circa 200 pixel al secondo. Il varco resta sempre della stessa misura."],
+        ["Che punteggio serve per una medaglia?", "Con 10 tubi prendi le Ali di bronzo, con 20 le Ali d'argento, con 30 le Ali d'oro e con 40 o più le Ali di platino. Sotto i 10 tubi ottieni la medaglia Uovo."],
+        ["Il mio record viene salvato?", "Sì. Il tuo volo migliore viene salvato in questo browser su questo dispositivo, ed è mostrato in cima allo schermo e nella schermata iniziale."],
+        ["Posso mettere in pausa?", "Sì. Usa il pulsante di pausa in alto; il gioco si ferma da solo anche se passi a un'altra scheda o a un'altra app, così l'uccellino non si schianta mai mentre non guardi."],
+        ["È il Flappy Bird ufficiale?", "No. Uccellino volante è un gioco nostro, creato per questo sito e ispirato a un genere classico. Non è affiliato né approvato dai suoi proprietari. Flappy Bird è un marchio del rispettivo proprietario."]
+      ]
+    }
+  ],
+  "nameNote": "«Uccellino volante»: nome descrittivo senza marchi; in italiano questi giochi si cercano con la marca Flappy Bird (Playgama IT categoria «flappy bird», Multiplayer.it, Sky TG24) o come «gioco dell'uccellino» (iPhoneItalia «uccellini» per i cloni), forme che vanno in aka."
+}

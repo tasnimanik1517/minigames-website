@@ -53,6 +53,7 @@
   document.getElementById('game').append(root);
 
   /* ---------- layout: largest cards that fit ---------- */
+  function pairsCount() { return deck.length / 2; }
   function layout() {
     var cols = SIZES[size][0], rows = SIZES[size][1];
     var W = main.clientWidth - 12, H = main.clientHeight - 8;
@@ -94,7 +95,7 @@
     deck.forEach(function (c, i) {
       c.el.classList.toggle('is-up', c.up || c.done);
       c.el.classList.toggle('is-done', c.done);
-      c.el.setAttribute('aria-label', 'Card ' + (i + 1) + (c.up || c.done ? ': ' + c.pic : ', face down') + (c.done ? ', matched' : ''));
+      c.el.setAttribute('aria-label', (c.done ? 'Card ' + (i + 1) + ', matched: ' + c.pic : c.up ? 'Card ' + (i + 1) + ': ' + c.pic : 'Card ' + (i + 1) + ', face down'));
     });
   }
   function hud() {
@@ -103,7 +104,7 @@
       pillB.innerHTML = ''; pillB.append(h('small', { text: 'Time' }), h('b', { text: clock(elapsed) }));
       pillA.classList.remove('is-turn'); pillB.classList.remove('is-turn');
       var best = MG.store.get('best-' + size, null);
-      status.textContent = matched === deck.length / 2 ? '' : best ? 'Best: ' + best.moves + ' moves · ' + clock(best.time) : 'Find all ' + deck.length / 2 + ' pairs';
+      status.textContent = matched === deck.length / 2 ? '' : best ? 'Best: ' + best.moves + ' moves · ' + clock(best.time) : 'Find all ' + pairsCount() + ' pairs';
     } else {
       pillA.innerHTML = ''; pillA.append(h('small', { text: 'Player 1' }), h('b', { text: String(pts[1]) }));
       pillB.innerHTML = ''; pillB.append(h('small', { text: 'Player 2' }), h('b', { text: String(pts[2]) }));

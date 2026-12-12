@@ -1,0 +1,80 @@
+{
+  "title": "Jeu de Simon",
+  "aka": ["simon", "jeu simon en ligne", "simon jeu de mémoire", "jeu de mémoire couleurs", "répéter la séquence", "jeu de séquence de couleurs", "simon dit", "jeu simon gratuit"],
+  "seoTitle": "Jeu de Simon – Jeu de mémoire classique en ligne gratuit",
+  "description": "Jeu de Simon gratuit : regardez quatre touches de couleur s'allumer, puis répétez la séquence. Chaque manche ajoute une étape : tiendrez-vous ?",
+  "tagline": "Regardez la séquence. Répétez-la. Sans vous tromper.",
+  "time": "2 min",
+  "lede": "Le classique de 1978, directement dans votre navigateur. Quatre grandes touches de couleur s'allument dans un certain ordre, chacune avec sa propre note, et vous devez rejouer la séquence à l'identique. La première manche, c'est une seule lumière. Chaque manche ajoute une étape, et la séquence défile un peu plus vite à mesure qu'elle s'allonge. Une seule mauvaise touche et c'est fini : combien de manches tiendrez-vous avant que la séquence ne vous échappe ?",
+  "controls": [
+    ["Touchez ou cliquez sur une touche de couleur", "L'allumer et jouer sa note"],
+    ["Touches 1 à 4, ou les flèches", "Vert, rouge, jaune et bleu, dans cet ordre"],
+    ["Bouton pause en haut", "Mettre le jeu en pause (il se met aussi en pause tout seul si vous changez d'onglet)"],
+    ["Bouton Rejouer", "Recommencer une séquence depuis la première manche"]
+  ],
+  "sections": [
+    {
+      "h": "Comment jouer au jeu de Simon",
+      "p": [
+        "Appuyez sur Commencer et les touches se mettent en route. Vert, rouge, jaune et bleu s'allument l'une après l'autre, chacune avec sa note, dans un ordre que vous devez retenir. Quand la séquence est finie, le message indique que c'est à vous : touchez les couleurs exactement dans le même ordre.",
+        "Si vous réussissez, une nouvelle étape s'ajoute à la fin de la séquence : la manche 2 compte deux lumières, la manche 3 en compte trois, et ainsi de suite. Une mauvaise touche et la partie s'arrête là, avec le nombre de manches réussies et un badge pour votre mémoire. Votre record est enregistré sur cet appareil."
+      ]
+    },
+    { "h": "Commandes", "controls": true },
+    {
+      "h": "Comment la séquence s'allonge",
+      "p": [
+        "La première séquence est une seule lumière : tout le monde commence par une réussite. Chaque manche ajoute exactement une étape à la fin, si bien que la séquence ne vous surprend jamais : vous avez déjà répété tout, sauf la dernière lumière.",
+        "La séquence défile aussi un peu plus vite à mesure qu'elle s'allonge. Au début, chaque lumière reste allumée un peu plus d'une demi-seconde ; dans les manches avancées, c'est plutôt un tiers de seconde. L'intervalle entre deux lumières reste le même : le rythme est régulier, même quand les notes s'enchaînent plus vite."
+      ]
+    },
+    {
+      "h": "Badges de Simon",
+      "table": {
+        "head": ["Badge", "Manches réussies"],
+        "rows": [
+          ["🌱 Premier pas", "Moins de 3"],
+          ["👀 Observateur", "De 3 à 5"],
+          ["🧠 Gardien de mémoire", "De 6 à 8"],
+          ["🎵 Pisteur de mélodies", "De 9 à 11"],
+          ["⚡ Star des séquences", "De 12 à 15"],
+          ["👑 Champion de Simon", "16 ou plus"]
+        ]
+      }
+    },
+    {
+      "h": "Le jouet à l'origine de tout",
+      "p": [
+        "Simon est sorti en 1978 chez Milton Bradley (MB), conçu par Ralph Baer, l'ingénieur à l'origine de la première console de jeux vidéo de salon, et Howard J. Morrison. Ce jouet à poser sur la table avait quatre grands boutons de couleur, vert, rouge, jaune et bleu, qui jouaient chacun une note différente, et il demandait aux joueurs de répéter la séquence qu'il jouait. Le succès a été immédiat : le premier tirage s'est arraché, et le jouet n'a jamais cessé d'être produit sous une forme ou une autre.",
+        "Les quatre notes de ce jeu sont celles de l'original : le vert joue la note la plus aiguë et le bleu la plus grave. Les psychologues ont ensuite remarqué que le jeu est un excellent test de mémoire à court terme : la plupart des gens retiennent sans difficulté environ sept étapes, et c'est justement là que la séquence commence à devenir dure. Atteindre dix manches, c'est retenir plus que ce que la plupart des gens peuvent répéter après une seule écoute."
+      ]
+    },
+    {
+      "h": "Astuces pour retenir des séquences plus longues",
+      "ol": [
+        "Dites les couleurs à voix haute pendant qu'elles s'allument, ou dans votre tête : vert, rouge, jaune. Entendre la séquence sous forme de mots donne à votre mémoire une deuxième façon de la retenir.",
+        "Regardez le centre du plateau, pas la touche qui s'allume. Depuis le milieu, vous voyez les quatre touches à la fois, et vous ne perdez pas le fil en courant après la lumière.",
+        "Découpez la séquence en groupes de trois ou quatre, comme pour retenir un numéro de téléphone. Une séquence de douze étapes, ce ne sont que trois petits groupes.",
+        "Ne vous précipitez pas. Les touches vous attendent : respirez, rejouez la séquence dans votre tête, puis tapez-la.",
+        "Sur téléphone, tenez l'appareil bien stable et touchez avec l'index. Les grandes touches pardonnent beaucoup, mais pas un pouce tendu en travers de l'écran."
+      ]
+    },
+    {
+      "h": "Plus de jeux de mémoire",
+      "p": [
+        "Pour un autre test de mémoire, retournez les cartes dans [[memory-match]] et retrouvez toutes les paires. Si vous préférez tester vos réflexes plutôt que votre mémoire, voyez à quelle vitesse vous réagissez dans le [[reaction-time-test]]. Retrouvez tous les grands classiques dans [[cat:classic|jeux classiques]]."
+      ]
+    },
+    {
+      "h": "Questions",
+      "faq": [
+        ["Quelle est la longueur de la première séquence ?", "Une lumière. La manche 1 n'a qu'une touche, la manche 2 ajoute une deuxième lumière, et chaque manche suivante ajoute exactement une étape à la fin de la séquence que vous connaissez déjà."],
+        ["La séquence accélère-t-elle ?", "Oui, un peu. Chaque lumière reste allumée un peu plus d'une demi-seconde au début, et plutôt un tiers de seconde dans les manches avancées. L'intervalle entre deux lumières ne change pas : le rythme reste régulier."],
+        ["Que se passe-t-il si je touche la mauvaise couleur ?", "La partie s'arrête aussitôt. Vous gardez les manches déjà réussies, et l'écran de résultat affiche votre badge et votre meilleur score jusqu'ici."],
+        ["Peut-on jouer au clavier ?", "Oui. Les touches 1 à 4 allument le vert, le rouge, le jaune et le bleu, dans cet ordre, et les flèches font de même : haut pour le vert, droite pour le rouge, bas pour le jaune et gauche pour le bleu."],
+        ["Mon meilleur score est-il enregistré ?", "Oui. Votre meilleur nombre de manches est enregistré dans ce navigateur, sur cet appareil, et il est affiché en haut de l'écran et sur l'écran de départ."]
+      ]
+    }
+  ],
+  "nameNote": "« Jeu de Simon » : en français ce jeu de mémoire est connu sous le nom du jouet, « Simon » (Hasbro, vendu sous ce nom par Cdiscount et Smyths Toys France et Belgique), et se cherche comme « jeu de Simon » ou « Simon jeu de mémoire » ; « Simon dit » (calque de l'anglais) va dans aka."
+}

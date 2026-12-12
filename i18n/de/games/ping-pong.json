@@ -1,0 +1,75 @@
+{
+  "title": "Pingpong",
+  "aka": ["ping pong", "ping pong spiel", "pong", "pong spiel", "pong online spielen", "tischtennis spiel", "tischtennis online", "retro pong", "pong gegen computer"],
+  "seoTitle": "Pingpong – Retro-Schlägerduell gegen den Computer gratis",
+  "description": "Spiel Pingpong gratis: das Retro-Schlägerduell gegen den Computer. Spiel den Ball am Computer vorbei – wer zuerst 7 hat, gewinnt. Ohne Download.",
+  "tagline": "Das Retro-Schlägerduell. Wer zuerst 7 hat, gewinnt.",
+  "time": "2 min",
+  "lede": "Das Spiel, mit dem alles anfing: ein Ball, zwei Schläger und ein Wettlauf bis 7. Du verteidigst die untere Tischseite, der Computer die obere, und jeder Ballwechsel wird ein bisschen schneller. Zieh deinen Schläger oder steuer mit den Pfeiltasten, und spiel den Ball dorthin, wo der Computer nicht ist.",
+  "controls": [
+    ["Mit Maus oder Finger ziehen", "Deinen Schläger nach links und rechts bewegen"],
+    ["Pfeiltasten oder A / D", "Den Schläger verschieben"],
+    ["Pause-Taste oben", "Das Match kurz anhalten"]
+  ],
+  "sections": [
+    {
+      "h": "So spielst du Pingpong",
+      "p": [
+        "Drück auf „Match starten“ und der Ball wird aus der Mitte aufgeschlagen. Schieb deinen Schläger hin und lass den Ball zurück auf die Seite des Computers prallen. Rutscht der Ball am Schläger des Computers vorbei, punktest du, rutscht er an deinem vorbei, punktet der Computer. Wer zuerst 7 Punkte hat, gewinnt das Match.",
+        "Der Ball wird mit jedem Schlägertreffer schneller, die Ballwechsel beginnen also gemütlich und enden hektisch. Wo der Ball deinen Schläger trifft, bestimmt, wohin er als Nächstes fliegt: Triffst du ihn mit der Mitte, fliegt er gerade, fängst du ihn mit dem Rand, schießt er in einem steilen Winkel davon. Nutze das, um auf die Ecken zu zielen, die der Computer nicht erreicht."
+      ]
+    },
+    { "controls": true, "h": "Steuerung" },
+    {
+      "h": "So funktioniert die Punktewertung",
+      "p": [
+        "Jeder Ballwechsel endet mit einem Punkt für eine Seite. Es gibt keine Leben und keine zweite Chance: Das Match ist ein reines Rennen bis 7, und die Anzeige in der Tischmitte zählt die ganze Zeit mit."
+      ],
+      "table": {
+        "head": ["Was passiert", "Punkte"],
+        "rows": [
+          ["Ball geht am Computer-Schläger vorbei", "Du bekommst 1 Punkt"],
+          ["Ball geht an deinem Schläger vorbei", "Der Computer bekommt 1 Punkt"],
+          ["Wer zuerst 7 Punkte hat", "Gewinnt das Match"],
+          ["Dein längster Ballwechsel", "Wird auf der Ergebniskarte angezeigt"]
+        ]
+      }
+    },
+    {
+      "h": "Das erste Videospiel, das alle spielten",
+      "p": [
+        "Pong erschien 1972 bei Atari und war das erste Videospiel, das ein kommerzieller Erfolg wurde. Nolan Bushnell und Allan Alcorn bauten es als Übungsprojekt, ein einfaches Tischtennisspiel mit zwei Schlägern und einem eckigen Ball, und der erste Prototyp, aufgestellt in einer Bar im kalifornischen Sunnyvale, nahm so viele Vierteldollarmünzen ein, dass der Münzbehälter nach wenigen Tagen verstopfte.",
+        "Es funktionierte, weil jeder es in fünf Sekunden verstand: Schläger bewegen, Ball treffen, nicht vorbeilassen. Diese Einfachheit machte Pong zur Vorlage für die ganze Arcade-Ära, und es ist bis heute das puristischste Ballwechsel-Spiel überhaupt: keine Power-ups, keine Level, nur du, der Ball und der Schläger auf der anderen Seite."
+      ]
+    },
+    {
+      "h": "Tipps, um den Computer zu schlagen",
+      "ol": [
+        "Bleib nahe der Mitte, solange der Ball auf der Seite des Computers ist: Von der Mitte aus erreichst du beide Ecken rechtzeitig.",
+        "Ziel mit dem Rand deines Schlägers. Ein Ball, der nah am Rand getroffen wird, fliegt in einem steilen Winkel weg, den der Computer kaum abdecken kann.",
+        "Lauf dem Ball nicht hinterher, beweg dich früh. Achte darauf, wohin der Ball fliegt, nicht wo er gerade ist.",
+        "Wenn der Ballwechsel schneller wird, korrigiere nur in kleinen Schritten. Große, ausladende Bewegungen schießen übers Ziel hinaus und lassen deine Tischseite offen.",
+        "Der Computer rutscht zurück zur Mitte, während der Ball auf dich zukommt. Ein steil angewinkelter Schlag direkt nach deinem Return erwischt ihn auf dem falschen Fuß."
+      ]
+    },
+    {
+      "h": "Mehr Arcade-Spiele",
+      "p": [
+        "Wenn du gern einen Ball herumspringen lässt, räum in [[brick-breaker]] die Mauer ab oder halte in [[flying-bird]] den Vogel in der Luft. Für einen schnelleren Reaktionstest probier [[dino-runner]]. Alle Arcade-Spiele findest du unter [[cat:arcade|Arcade-Spiele]]."
+      ]
+    },
+    {
+      "faq": [
+        ["Wie bewege ich den Schläger?", "Zieh mit Maus oder Finger irgendwo auf dem Tisch, oder nutze die Pfeiltasten links und rechts (A und D gehen auch)."],
+        ["Wie viele Punkte braucht man zum Sieg?", "Wer zuerst 7 hat. Es gibt keine Leben, jeder Ballwechsel endet mit einem Punkt für eine Seite."],
+        ["Wird der Ball schneller?", "Ja. Der Ball wird mit jedem Schlägertreffer ein bisschen schneller, lange Ballwechsel werden so zu einem echten Reaktionstest."],
+        ["Kann ich den Ball gezielt spielen?", "Ja. Wo der Ball deinen Schläger trifft, bestimmt seinen Winkel: Die Mitte schickt ihn gerade los, die Ränder in einem steilen Winkel."],
+        ["Werden meine Siege gespeichert?", "Ja. Deine gewonnenen Matches werden in diesem Browser auf diesem Gerät gespeichert und oben auf dem Bildschirm angezeigt."],
+        ["Kann ich das Match pausieren?", "Ja. Die Pause-Taste friert den Ball mitten im Flug ein, und das Spiel pausiert auch von selbst, wenn du zu einem anderen Tab oder einer anderen App wechselst."],
+        ["Ist das das offizielle Pong?", "Nein. Pingpong ist unser eigenes Spiel, für diese Seite gemacht und von einem klassischen Genre inspiriert. Es steht in keiner Verbindung zu Atari und wird nicht von Atari unterstützt. Pong ist eine Marke des jeweiligen Inhabers."]
+      ],
+      "h": "Fragen"
+    }
+  ],
+  "nameNote": "„Pingpong“: im Deutschen gängiges Wort für (Freizeit-)Tischtennis (Duden-Schreibung „Pingpong“, auch „Ping Pong“); die Marke Pong und „Tischtennis Spiel“ in aka."
+}

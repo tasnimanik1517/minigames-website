@@ -1,0 +1,85 @@
+{
+  "title": "Casse-briques",
+  "aka": ["casse brique", "jeu de casse-briques", "casse-briques gratuit", "casse-briques en ligne", "jeu de briques et balle", "breakout", "arkanoid", "brick breaker"],
+  "seoTitle": "Casse-briques – Jeu de casse-briques gratuit en ligne",
+  "description": "Jouez au casse-briques gratuitement : dirigez la raquette, renvoyez la balle et cassez toutes les briques. 3 vies et une balle de plus en plus rapide.",
+  "tagline": "Dirigez la raquette. Cassez toutes les briques. Ne laissez pas tomber la balle.",
+  "time": "1 min",
+  "lede": "Le classique d'arcade original, directement dans votre navigateur. Un mur de briques colorées, une balle qui rebondit et une raquette en bas. Déplacez la raquette pour garder la balle en jeu, cassez toutes les briques pour terminer le niveau, et regardez la balle filer plus vite à chaque mur détruit. La rangée du haut rapporte le plus parce que c'est la plus dure à atteindre, et les bords de la raquette sont votre volant : ils envoient la balle en angle aigu pour aller chercher les coins les plus éloignés.",
+  "controls": [
+    ["Bougez la souris ou faites glisser le doigt", "Diriger la raquette"],
+    ["Flèches gauche / droite ou A / D", "Diriger la raquette aussi"],
+    ["Touchez, cliquez ou appuyez sur Espace", "Lancer la balle"],
+    ["Bouton pause en haut", "Mettre le jeu en pause (il se met aussi en pause tout seul si vous changez d'onglet)"],
+    ["Bouton Rejouer", "Recommencer une partie"]
+  ],
+  "sections": [
+    {
+      "h": "Comment jouer au casse-briques",
+      "p": [
+        "Appuyez sur Commencer et la balle attend, posée sur la raquette. Touchez n'importe où, cliquez ou appuyez sur Espace pour la lancer. Elle monte vers le mur de briques, et chaque brique touchée vole en éclats et rapporte des points. Dirigez la raquette avec la souris, le doigt ou les flèches pour rattraper la balle quand elle redescend.",
+        "Si la balle passe sous la raquette, vous perdez l'une de vos trois vies. Cassez toutes les briques et un nouveau mur apparaît pour le niveau suivant, avec une balle plus rapide. Quand vous avez perdu vos trois vies, vous voyez votre score, le nombre de briques cassées et le rang de casseur obtenu."
+      ]
+    },
+    { "h": "Commandes", "controls": true },
+    {
+      "h": "Points, niveaux et vitesse",
+      "p": [
+        "Chaque rangée de briques vaut un nombre de points différent : la rangée du haut vaut 50, puis 40, 30, 20, et la rangée du bas 10. Un mur complet de 40 briques vaut 1 200 points, donc un niveau parfait fait un gros score. Mais les rangées du haut ne tombent qu'une fois celles du dessous parties, et la balle doit aller le plus loin pour les atteindre.",
+        "La balle démarre à environ 265 pixels par seconde et accélère de 30 pixels par seconde à chaque niveau terminé, jusqu'à environ 480 pixels par seconde. La raquette ne rétrécit jamais : la difficulté vient uniquement de la vitesse. Au niveau 5, la balle traverse l'écran en moins de deux secondes."
+      ]
+    },
+    {
+      "h": "Rangs de casseur",
+      "table": {
+        "head": ["Rang", "Points"],
+        "rows": [
+          ["🥚 Premier rebond", "Moins de 100"],
+          ["🧱 Casse-briques", "De 100 à 299"],
+          ["🔥 Spécialiste de la casse", "De 300 à 599"],
+          ["🏆 Star des briques", "De 600 à 999"],
+          ["💎 Maître des briques", "De 1 000 à 1 499"],
+          ["👑 Champion des briques", "1 500 ou plus"]
+        ]
+      }
+    },
+    {
+      "h": "D'une borne Atari à votre navigateur",
+      "p": [
+        "Breakout est sorti chez Atari en 1976, comme suite de Pong. Nolan Bushnell et Steve Bristow en ont eu l'idée, un mur de briques à la place d'un deuxième joueur, et le prototype a été, c'est bien connu, construit par un jeune Steve Wozniak, épaulé par Steve Jobs, en quatre jours de travail presque sans interruption.",
+        "Le jeu est devenu l'une des bornes d'arcade emblématiques de la fin des années 1970, et son idée n'a jamais disparu : tous les casse-briques qui ont suivi, des jeux fournis avec les premiers ordinateurs familiaux aux jeux de raquette sur téléphone d'aujourd'hui, sont des variantes de ce même mur. La version proposée ici reprend la même idée, gratuite dans votre navigateur, avec une raquette lumineuse et une balle qui laisse une traînée d'étincelles."
+      ]
+    },
+    {
+      "h": "Astuces pour casser plus de briques",
+      "ol": [
+        "Rattrapez la balle avec le bord de la raquette, pas avec le milieu. Un rebond en angle atteint les rangées du haut et les coins éloignés qu'un rebond droit ne touche jamais.",
+        "Gardez la raquette en mouvement, ne la laissez pas immobile. De petits déplacements anticipés vous placent sous la balle plus tôt qu'une grande correction au dernier moment.",
+        "Cassez exprès les rangées du bas en premier : dès qu'une brèche s'ouvre, la balle s'y faufile et détruit par le dessus les rangées du haut, celles qui rapportent le plus.",
+        "Sur téléphone, faites glisser un doigt et regardez la balle, pas la raquette. La raquette suit votre doigt : vos yeux doivent rester sur la balle.",
+        "Laissez la balle travailler dans les rangées du haut. Une balle qui rebondit entre le plafond et la rangée du haut casse des briques toute seule : soyez juste prêt quand elle redescend."
+      ]
+    },
+    {
+      "h": "Plus de jeux d'arcade",
+      "p": [
+        "Pour un autre classique dont on relance toujours une partie, battez des ailes entre les tuyaux dans [[flying-bird]]. Si vous préférez construire plutôt que casser, empilez une tour arc-en-ciel dans [[stack]]. Retrouvez tous les jeux rapides et addictifs dans [[cat:arcade|jeux d'arcade]]."
+      ]
+    },
+    {
+      "h": "Questions",
+      "faq": [
+        ["Comment déplacer la raquette ?", "Bougez la souris, faites glisser le doigt sur le jeu ou utilisez les flèches gauche et droite (ou A et D). Sur téléphone, faites glisser le doigt le long du bas de l'écran."],
+        ["Comment lancer la balle ?", "Touchez n'importe où sur le jeu, cliquez ou appuyez sur Espace quand la balle est posée sur la raquette. Elle part dans un angle au hasard : soyez prêt à la rattraper."],
+        ["Comment contrôler la direction de la balle ?", "L'angle du rebond dépend de l'endroit où la balle touche la raquette : au milieu, elle repart tout droit vers le haut ; près d'un bord, elle part en angle aigu. Servez-vous des bords pour atteindre les coins éloignés du mur."],
+        ["Combien de points vaut chaque brique ?", "La rangée du haut vaut 50 points, puis 40, 30, 20, et la rangée du bas 10. Les briques du haut valent plus parce qu'elles sont plus difficiles à atteindre."],
+        ["Que se passe-t-il quand j'ai cassé toutes les briques ?", "Vous passez au niveau suivant : un nouveau mur apparaît et la balle va un peu plus vite. La vitesse continue d'augmenter à chaque niveau."],
+        ["Combien de vies ai-je ?", "Trois. Vous en perdez une chaque fois que la balle passe sous la raquette. Quand vous les avez toutes perdues, la partie est terminée."],
+        ["Mon meilleur score est-il enregistré ?", "Oui. Votre meilleur score est enregistré dans ce navigateur, sur cet appareil, et il est affiché en haut de l'écran et sur l'écran de départ."],
+        ["Peut-on mettre le jeu en pause ?", "Oui. Utilisez le bouton pause en haut. Le jeu se met aussi en pause tout seul si vous passez à un autre onglet ou à une autre appli : la balle ne tombe jamais pendant que vous ne regardez pas."],
+        ["Est-ce le Breakout officiel ?", "Non. Casse-briques est notre propre jeu, créé pour ce site et inspiré d'un genre classique. Il n'est ni affilié à Atari ni approuvé par Atari. Breakout est une marque de son propriétaire."]
+      ]
+    }
+  ],
+  "nameNote": "« Casse-briques » : nom générique du genre en français (article « Casse-briques » de Wikipédia en français, portails de jeux) ; « casse brique » sans s, ainsi que les marques Breakout et Arkanoid, vont dans aka."
+}

@@ -1,0 +1,172 @@
+{
+  "title": "Quebra-Cabeça de Blocos",
+  "aka": [
+    "block puzzle",
+    "block puzzle online",
+    "jogo de blocos",
+    "jogo de encaixar blocos",
+    "quebra-cabeça de blocos online",
+    "jogo de blocos 8x8",
+    "block blast",
+    "jogo de completar linhas"
+  ],
+  "seoTitle": "Quebra-Cabeça de Blocos – Jogue Online Grátis, Sem Tempo",
+  "description": "Jogue Quebra-Cabeça de Blocos grátis: arraste blocos de gelatina, complete linhas e colunas e encadeie combos. Sem relógio, jogo salvo e sem download.",
+  "tagline": "Complete a linha, veja estourar, encadeie o combo.",
+  "time": "5–15 min",
+  "lede": "Um quebra-cabeça tranquilo com um estouro bem gostoso. Você recebe três peças de gelatina por vez; coloque cada uma onde couber, e toda fileira ou coluna completa estoura e abre espaço. Não tem relógio nem gravidade, então cada jogada é sua para pensar com calma.",
+  "controls": [
+    [
+      "Arraste uma peça",
+      "Pegar da bandeja e soltar no tabuleiro"
+    ],
+    [
+      "Toque numa peça e depois no tabuleiro",
+      "Colocar sem precisar arrastar"
+    ],
+    [
+      "1, 2, 3",
+      "Escolher uma peça pelo teclado"
+    ],
+    [
+      "Setas e depois Enter",
+      "Mover o contorno e colocar a peça"
+    ],
+    [
+      "Esc",
+      "Devolver a peça escolhida"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Como jogar Quebra-Cabeça de Blocos",
+      "p": [
+        "Três peças esperam na bandeja embaixo do tabuleiro. Arraste cada uma para um espaço onde todos os blocos dela caibam. As peças não giram, então uma peça de canto que abre para a esquerda sempre abre para a esquerda.",
+        "Quando uma fileira ou uma coluna fica completamente cheia, ela some e aquelas casas ficam livres de novo. Depois que as três peças são colocadas, você ganha três novas. O jogo acaba quando nenhuma das peças que você tem cabe em lugar nenhum do tabuleiro."
+      ]
+    },
+    {
+      "h": "Controles",
+      "controls": true
+    },
+    {
+      "h": "Pontuação",
+      "p": [
+        "Cada bloco que você coloca vale um ponto. Os pontos de verdade vêm de limpar linhas, e limpar várias de uma vez vale muito mais do que limpar uma por uma."
+      ],
+      "table": {
+        "head": [
+          "O que você faz",
+          "Tabuleiro 8×8",
+          "Tabuleiro 10×10"
+        ],
+        "rows": [
+          [
+            "Colocar uma peça",
+            "1 por bloco",
+            "1 por bloco"
+          ],
+          [
+            "Limpar 1 linha",
+            "80",
+            "100"
+          ],
+          [
+            "Limpar 2 linhas de uma vez",
+            "240",
+            "300"
+          ],
+          [
+            "Limpar 3 linhas de uma vez",
+            "480",
+            "600"
+          ],
+          [
+            "Limpar 4 linhas de uma vez",
+            "800",
+            "1.000"
+          ],
+          [
+            "Esvaziar o tabuleiro inteiro",
+            "+240 de bônus",
+            "+300 de bônus"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Combos",
+      "p": [
+        "Limpe linhas em várias jogadas seguidas e você monta um combo. O contador ao lado da sua pontuação mostra o combo, e cada degrau soma mais metade aos pontos das linhas: a segunda limpeza seguida paga 1,5 vez, a terceira paga o dobro, a quarta duas vezes e meia, e assim por diante.",
+        "Você não precisa limpar linha em toda jogada. O combo sobrevive a duas peças colocadas sem limpar nada e acaba na terceira. Isso dá espaço para preparar a próxima grande limpeza sem perder a sequência."
+      ]
+    },
+    {
+      "h": "Dicas para partidas longas",
+      "ol": [
+        "Mantenha um espaço de 3×3 livre em algum lugar. O quadradão é a peça que encerra a maioria das partidas.",
+        "Deixe espaço também para as peças compridas: uma fileira ou coluna livre de cinco casas garante a barra de 1×5.",
+        "Evite deixar casinhas vazias isoladas, cercadas de blocos. Só a peça de um bloco consegue preenchê-las.",
+        "Coloque primeiro a peça mais difícil, enquanto o tabuleiro ainda tem mais opções.",
+        "Monte linhas perto das bordas e dos cantos e deixe o meio livre, para que toda forma ainda tenha onde entrar.",
+        "Uma peça cinza na bandeja não tem lugar no tabuleiro naquele momento. Limpe uma linha antes de ficar só com peças cinza na mão.",
+        "Prepare duas linhas que se completam com a mesma peça e limpe as duas juntas para ganhar o bônus em dobro."
+      ]
+    },
+    {
+      "h": "Dois tamanhos de tabuleiro",
+      "dl": [
+        [
+          "8×8 Clássico",
+          "O tabuleiro padrão. Apertado o bastante para cada jogada importar, com 80 pontos por linha simples."
+        ],
+        [
+          "10×10 Grande",
+          "Mais espaço para planejar e para se recuperar de uma rodada de peças ruins. As linhas são mais longas, então cada limpeza vale mais."
+        ]
+      ]
+    },
+    {
+      "h": "Peças justas e jogo salvo",
+      "p": [
+        "Quando sai um novo trio de peças, o jogo confere se pelo menos uma delas cabe, então você nunca perde por causa de peças impossíveis de jogar. As 37 formas, do bloco único ao quadrado de 3×3, aparecem com frequências diferentes; peças pequenas e médias são as mais comuns.",
+        "Seu tabuleiro, suas peças e sua pontuação ficam salvos neste aparelho depois de cada jogada, separados por tamanho de tabuleiro, junto com o seu recorde."
+      ]
+    },
+    {
+      "h": "Um quebra-cabeça feito de poliminós",
+      "p": [
+        "Todas as peças deste jogo são poliminós: formas feitas de quadrados unidos lado a lado. O matemático Solomon Golomb deu esse nome a elas em 1953 e depois escreveu um livro inteiro sobre o assunto. Dominós têm dois quadrados, triminós três, tetraminós quatro e pentaminós cinco.",
+        "Quebra-cabeças em que você preenche uma grade com poliminós existem há muito tempo em revistas e livros. Colocar as peças uma de cada vez e limpar linhas completas é uma ideia mais recente, que ficou popular nos celulares, porque dá para pausar depois de qualquer jogada e continuar mais tarde."
+      ]
+    },
+    {
+      "h": "Mais jogos para experimentar",
+      "p": [
+        "Se você gosta de encaixar coisas, experimente o [[2048]] em seguida, ou organize tubos coloridos no [[ball-sort]]. Quando quiser algo mais descontraído, misture coisas novas no [[endless-craft]]. Há mais em [[cat:puzzle|jogos de quebra-cabeça]]."
+      ]
+    },
+    {
+      "h": "Perguntas",
+      "faq": [
+        [
+          "Dá para girar as peças?",
+          "Não. Como na maioria dos jogos desse tipo, as peças sempre mantêm o formato que você vê na bandeja. Planejar em volta disso faz parte do desafio."
+        ],
+        [
+          "Tem limite de tempo?",
+          "Não. Pense o quanto quiser em cada jogada."
+        ],
+        [
+          "Por que uma das minhas peças está cinza?",
+          "Ela não cabe em lugar nenhum do tabuleiro naquele momento. Ela volta a ficar disponível quando uma linha é limpa e abre espaço."
+        ],
+        [
+          "Como eu jogo no celular?",
+          "Arraste a peça com o dedo. Ela fica flutuando um pouco acima da ponta do dedo para você ver onde vai cair, e as casas se acendem antes de você soltar."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Quebra-Cabeça de Blocos: forma usada em pt-BR em listagens de apps (\"Blocos: Jogos de Quebra-Cabeça\", \"quebra-cabeça de blocos de cor\"); \"block puzzle\" também é muito buscado e fica no aka."
+}

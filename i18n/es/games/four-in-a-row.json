@@ -1,0 +1,80 @@
+{
+  "title": "Cuatro en raya",
+  "aka": ["4 en raya", "cuatro en línea", "4 en línea", "conecta 4", "conecta cuatro", "connect 4", "cuatro en raya online", "4 en raya contra la computadora", "juego de fichas rojas y amarillas"],
+  "seoTitle": "Cuatro en raya – Juega online gratis contra la computadora",
+  "description": "Juega gratis a Cuatro en raya: suelta fichas rojas y amarillas en siete columnas y alinea cuatro. Contra la computadora o con un amigo.",
+  "tagline": "Suelta una ficha. Alinea cuatro. Gánale a la computadora.",
+  "time": "2 min",
+  "lede": "El clásico de mesa, en tu navegador. Tú sueltas fichas rojas, la computadora suelta amarillas, y gana quien primero alinee cuatro seguidas: en horizontal, en vertical o en diagonal. Empieza con un tablero vacío y una idea muy sencilla, y acaba contigo contando amenazas en tres direcciones a la vez. Tu marcador contra la computadora se guarda, así que siempre hay una revancha que ganar.",
+  "controls": [
+    ["Toca una flecha de columna o una casilla", "Soltar tu ficha en esa columna"],
+    ["Teclas 1 a 7", "Soltar una ficha en esa columna"],
+    ["Botón de opciones abajo", "Cambiar entre contra la computadora y 2 jugadores, o cambiar la dificultad"],
+    ["Botón Jugar otra vez", "Empezar una partida nueva"]
+  ],
+  "sections": [
+    {
+      "h": "Cómo jugar a Cuatro en raya",
+      "p": [
+        "Toca una flecha de columna, o cualquier casilla de una columna, y tu ficha roja cae hasta el hueco libre más bajo de esa columna. La computadora responde con una ficha amarilla, y los turnos se van alternando hasta que alguien alinea cuatro fichas seguidas: en horizontal, en vertical o en diagonal. Quien lo consigue primero gana. Si los 42 huecos se llenan sin ninguna línea de cuatro, la partida acaba en empate.",
+        "También puedes jugar con un amigo: toca Jugar online y mándale el enlace, o abre las opciones y cambia a 2 jugadores para compartir una pantalla. El rojo empieza la primera partida, y después el primer turno se va alternando. La computadora tiene tres dificultades: Fácil juega suelto y se le escapan bloqueos, Medio bloquea casi todas las amenazas y Difícil calcula varias jugadas por delante, así que prepárate para caer en trampas."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Controles"
+    },
+    {
+      "h": "Las cuatro formas de ganar",
+      "p": [
+        "En un tablero de Cuatro en raya hay 69 líneas de cuatro distintas: 24 horizontales, 21 verticales y 24 diagonales. La mayoría de las victorias se construyen, no se encuentran: colocas tres fichas con un extremo abierto y obligas al rival a elegir qué amenaza bloquear. Un cuatro vertical es lo más sencillo: soltar cuatro fichas en la misma columna antes de que el rival se dé cuenta. Un cuatro horizontal necesita una fila abierta y que cada ficha tenga apoyo debajo. Los cuatros en diagonal son los que más sorprenden, porque la ficha ganadora suele caer a dos columnas de donde empezó la línea."
+      ],
+      "table": {
+        "head": ["Línea", "Cómo se forma"],
+        "rows": [
+          ["↔ Horizontal", "Cuatro fichas una al lado de otra en una fila"],
+          ["↕ Vertical", "Cuatro fichas apiladas en una columna"],
+          ["↗ Diagonal ascendente", "Cuatro fichas que suben de izquierda a derecha"],
+          ["↘ Diagonal descendente", "Cuatro fichas que bajan de izquierda a derecha"]
+        ]
+      }
+    },
+    {
+      "h": "Un juego resuelto con ventaja para quien empieza",
+      "p": [
+        "Milton Bradley empezó a vender Connect Four en 1974, pero el juego en sí es más antiguo: desciende de un juego de mesa llamado The Captain's Mistress, que se jugaba con un marco de anillas y bolas de colores. La conocida rejilla de plástico con fichas rojas y amarillas apenas ha cambiado desde entonces.",
+        "En 1988, el informático neerlandés Victor Allis resolvió el juego: con un juego perfecto, el primer jugador siempre gana. La primera jugada ganadora es la columna central. Eso no lo vuelve aburrido; hace que la apertura importe. Juega al centro, crea amenazas en dos direcciones a la vez y nunca le regales al rival un tres en raya libre con los dos extremos abiertos."
+      ]
+    },
+    {
+      "h": "Consejos para ganar más partidas",
+      "ol": [
+        "Abre en la columna central. Forma parte de más líneas ganadoras que cualquier otra columna, y desde ahí el primer jugador gana con un juego perfecto.",
+        "Crea dos amenazas a la vez. Si tienes dos formas distintas de hacer cuatro, el rival solo puede bloquear una.",
+        "Vigila las diagonales. Casi todo el mundo ve las amenazas horizontales y verticales; la diagonal ganadora suele ser la que nadie estaba mirando.",
+        "Nunca sueltes una ficha justo debajo del tres en raya del rival, salvo que con ella ganes la partida: le estarías dejando el hueco para la cuarta.",
+        "Cuenta los extremos abiertos. Un tres en raya con los dos extremos abiertos es casi imparable; uno con un extremo bloqueado sigue amenazando con ganar por su extremo abierto, así que bloquea esa casilla en cuanto una ficha pueda caer ahí.",
+        "En Difícil, no intercambies jugadas en el centro. La computadora ve las trampas con varias jugadas de antelación, así que busca dos amenazas en lugar de una."
+      ]
+    },
+    {
+      "h": "Más juegos de mesa",
+      "p": [
+        "Si quieres otro clásico para jugar contra la computadora o con un amigo, prueba el [[tic-tac-toe]], o el tablero más grande de [[tic-tac-toe-4x4-4-in-a-row]], donde también gana quien hace cuatro en raya. Todos los juegos de mesa están en [[cat:board|juegos de mesa]]."
+      ]
+    },
+    {
+      "faq": [
+        ["¿Cómo suelto una ficha?", "Toca una flecha de columna encima del tablero, o cualquier casilla de la columna que quieras. La ficha cae hasta el hueco libre más bajo de esa columna. Las teclas 1 a 7 sueltan una ficha en las columnas 1 a 7."],
+        ["¿Quién empieza?", "El rojo empieza en la primera partida. En el modo contra la computadora, el rojo eres tú; en el modo 2 jugadores, el primer jugador es el rojo. Después, el jugador que empieza se alterna en cada partida nueva."],
+        ["¿Puedo jugar contra un amigo?", "Sí, de dos formas. Para jugar online, toca Jugar online bajo el tablero y envíale el enlace a tu amigo: la partida empieza en cuanto lo abre. Para compartir una pantalla, abre las opciones y cambia a 2 jugadores, y a jugar por turnos: primero el rojo y después el amarillo."],
+        ["¿Es muy difícil la computadora?", "Hay tres dificultades. Fácil deja escapar bloqueos y juega suelto, Medio bloquea casi todas las amenazas y Difícil calcula varias jugadas por delante y tiende trampas. Empieza en Medio."],
+        ["¿Qué pasa si se llena el tablero?", "Si los 42 huecos están llenos y nadie tiene cuatro en raya, la partida es un empate y el marcador suma un empate."],
+        ["¿Se guarda mi marcador?", "Sí. Tus victorias, empates y derrotas contra la computadora se guardan en este navegador, en este dispositivo, por separado para cada dificultad, y aparecen arriba en la pantalla."],
+        ["¿Es este el Connect Four oficial?", "No. Cuatro en raya es un juego propio, creado para este sitio e inspirado en un género clásico. No está afiliado a Hasbro ni cuenta con su respaldo. Connect Four es una marca registrada de su propietario."]
+      ],
+      "h": "Preguntas frecuentes"
+    }
+  ],
+  "nameNote": "«Cuatro en raya»: es el nombre común en España y aparece también en las tiendas de apps de México y Paraguay («4 en Raya (Cuatro en Línea)»); «cuatro en línea» y la marca «Conecta 4» van en aka. Confirmado en listados de App Store en español."
+}

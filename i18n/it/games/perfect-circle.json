@@ -1,0 +1,91 @@
+{
+  "title": "Cerchio perfetto",
+  "aka": ["disegna un cerchio perfetto", "cerchio perfetto gioco", "gioco del cerchio perfetto", "test del cerchio", "cerchio a mano libera", "la O di Giotto", "quanto è rotondo il tuo cerchio", "sfida del cerchio perfetto"],
+  "seoTitle": "Cerchio perfetto – Riesci a disegnare un cerchio perfetto?",
+  "description": "Disegna un cerchio intorno al pianeta in un colpo solo e scopri quanto è rotondo, al decimo di punto. Medaglie dalla Patata alla O di Giotto.",
+  "tagline": "Disegna un'orbita. Quanto rotonda riesci a farla?",
+  "time": "1 min",
+  "lede": "Riesci a disegnare un cerchio perfetto a mano libera? È una delle prove più antiche per una mano ferma, e qui lo disegni come un'orbita: un unico giro morbido intorno a un piccolo pianeta blu, tutto d'un fiato. Il gioco misura quanto è rotondo al decimo di punto percentuale, ti mostra il cerchio perfetto a cui puntavi e fa volare una piccola luna lungo la tua orbita.",
+  "controls": [
+    ["Premi e trascina intorno al pianeta", "Disegna il cerchio con il mouse o con un dito"],
+    ["Fai il giro completo", "Il gioco valuta il cerchio quando torni al punto di partenza"],
+    ["Solleva il dito o rilascia il tasto del mouse", "Chiudi prima (perdi qualche punto)"],
+    ["Disegna di nuovo", "Inizia un nuovo tentativo quando vuoi"]
+  ],
+  "sections": [
+    {
+      "h": "Come si gioca a Cerchio perfetto",
+      "p": [
+        "Premi in un punto qualsiasi del cielo e disegna un giro intorno al pianeta senza sollevare il dito né rilasciare il tasto del mouse. La linea si illumina di verde dove segue un cerchio regolare e diventa gialla, arancione e infine rossa dove se ne allontana. Il numero grande in alto mostra quanto è rotondo il tuo cerchio fin lì.",
+        "Appena hai completato il giro, il gioco dà il punteggio al cerchio, disegna il cerchio perfetto con una linea tratteggiata e fa volare una luna lungo la tua orbita. Le regole sono solo tre: gira intorno al pianeta, senza attraversarlo; fai un cerchio largo più del doppio del pianeta; e completa almeno la maggior parte del giro. Se ti fermi un po' prima, ogni grado mancante costa 0,15 punti."
+      ]
+    },
+    {
+      "h": "Comandi",
+      "controls": true
+    },
+    {
+      "h": "Come funziona il punteggio",
+      "p": [
+        "Il gioco misura la distanza dal centro del pianeta a una serie di punti distribuiti in modo uniforme lungo la tua linea. La media di queste distanze è il raggio del tuo cerchio, e il punteggio dipende da quanto la linea se ne allontana. Grazie alla distribuzione uniforme, i tratti lenti e attenti non contano più di quelli veloci.",
+        "Un cerchio che segue esattamente il suo raggio fa 100%. Ogni 1% di oscillazione media toglie 4,5 punti, quindi un cerchio il cui raggio varia in media del 2% fa circa 91%. Fermarsi prima costa 0,15 punti per ogni grado lasciato fuori."
+      ]
+    },
+    {
+      "h": "Medaglie dell'orbita",
+      "table": {
+        "head": ["Medaglia", "Punteggio"],
+        "rows": [
+          ["🥔 Patata", "Meno del 50%"],
+          ["🥚 Uovo", "Dal 50% al 69,9%"],
+          ["🍪 Biscotto", "Dal 70% al 79,9%"],
+          ["🍊 Arancia", "Dall'80% all'87,9%"],
+          ["🌕 Luna piena", "Dall'88% al 93,9%"],
+          ["🔮 Sfera di cristallo", "Dal 94% al 96,9%"],
+          ["⭕ La O di Giotto", "97% o più"]
+        ]
+      }
+    },
+    {
+      "h": "La storia della O di Giotto",
+      "p": [
+        "La medaglia più alta prende il nome da un aneddoto raccontato da Giorgio Vasari nelle sue Vite, pubblicate nel 1550. Papa Benedetto XI, si narra, mandò un cortigiano a raccogliere disegni di prova dai pittori, per scegliere chi avrebbe decorato San Pietro a Roma. Quando il cortigiano arrivò da Giotto a Firenze, il pittore prese un foglio e un pennello intinto nel rosso, strinse il braccio al fianco per farne un compasso e disegnò un unico cerchio.",
+        "Il cortigiano pensò di essere preso in giro, ma il Papa e i suoi consiglieri capirono: un cerchio così rotondo, tracciato a mano libera con un solo gesto, dimostrava più bravura di qualsiasi dipinto. Da quella storia nacque in Toscana il detto «più tondo che l'O di Giotto», che secondo Vasari era una battuta, perché «tondo» voleva dire sia perfettamente rotondo sia duro di comprendonio."
+      ]
+    },
+    {
+      "h": "Consigli per un cerchio più rotondo",
+      "ol": [
+        "Muovi il gomito o la spalla, non il polso, proprio come Giotto bloccò il braccio contro il fianco.",
+        "Disegna a velocità costante e media. Andando molto piano la linea trema, e se hai fretta il cerchio si schiaccia in un ovale.",
+        "Guarda il pianeta al centro invece della punta del dito, e pensa a mantenere sempre la stessa distanza da lui per tutto il giro.",
+        "Fallo più grande. Nei cerchi piccoli ogni minima oscillazione diventa una percentuale enorme.",
+        "Da telefono, appoggia il lato della mano sul bordo dello schermo o sul tavolo per tenerla ferma.",
+        "Fai un respiro e disegna con un solo movimento fluido. Un'esitazione all'inizio si vede come un bernoccolo."
+      ]
+    },
+    {
+      "h": "Perché i cerchi sono così difficili da disegnare",
+      "p": [
+        "Il braccio funziona come una serie di cerniere. Per muovere la punta di un dito in cerchio, spalla, gomito e polso devono accelerare e rallentare nei momenti giusti, e qualsiasi sfasatura trasforma il cerchio in un uovo o in un ovale. Inoltre quasi tutti disegnano un po' più velocemente in alcune direzioni che in altre, e questo tira fuori un lato del cerchio.",
+        "Il cerchio è speciale anche in matematica: tra tutte le figure che puoi disegnare con una linea di una data lunghezza, è quella che racchiude l'area maggiore. Le bolle di sapone mostrano la stessa idea in tre dimensioni: una bolla rotonda contiene più aria con meno pellicola di sapone, ed è per questo che le bolle volano come sfere."
+      ]
+    },
+    {
+      "h": "Altri test di abilità",
+      "p": [
+        "La mano ferma è un'abilità, la velocità un'altra. Scopri quanto sei rapido a reagire nel [[reaction-time-test]], o quante parole al minuto riesci a scrivere nel [[typing-speed-test]]. Per qualcosa di più rilassante, combina nuovi elementi in [[endless-craft]]. Trovi tutti i test in [[cat:skill|giochi di abilità]]."
+      ]
+    },
+    {
+      "h": "Domande",
+      "faq": [
+        ["Da dove devo partire?", "Da dove vuoi, a qualsiasi distanza dal pianeta. Vanno bene sia il senso orario sia quello antiorario."],
+        ["Perché il mio cerchio non ha ricevuto un punteggio?", "Deve girare intorno al pianeta senza toccarlo, essere largo più del doppio del pianeta e completare almeno la maggior parte del giro. Il messaggio in alto ti dice quale regola non hai rispettato."],
+        ["È più facile con il mouse o con il dito?", "Funzionano entrambi. Il mouse di solito è più stabile, il dito sembra più naturale. Il tuo record viene salvato in ogni caso."],
+        ["Il mio record viene salvato?", "Sì. Il tuo record e il numero di tentativi vengono salvati in questo browser su questo dispositivo."]
+      ]
+    }
+  ],
+  "nameNote": "«Cerchio perfetto», traduzione diretta e frase che si cerca in italiano («disegna un cerchio perfetto»); il riferimento alla O di Giotto è italiano in origine (Vasari)."
+}

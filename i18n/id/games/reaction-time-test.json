@@ -1,0 +1,97 @@
+{
+  "title": "Tes Waktu Reaksi",
+  "aka": ["tes reaksi", "tes refleks", "tes kecepatan reaksi", "reaction time test", "tes refleks online", "uji refleks", "tes lampu start", "tes reaksi klik"],
+  "seoTitle": "Tes Waktu Reaksi – Seberapa Cepat Refleksmu?",
+  "description": "Tes waktu reaksi gratis: tunggu layar hijau, lima lampu start merah, atau bunyi bip, lalu ketuk secepatnya. Lima percobaan, rata-rata dalam milidetik.",
+  "tagline": "Tunggu… tunggu dulu… ketuk!",
+  "time": "1 menit",
+  "lede": "Tes waktu reaksi gratis ini mengukur seberapa cepat kamu merespons, dalam milidetik. Tunggu sinyalnya, lalu ketuk begitu sinyal muncul. Lakukan lima kali dan dapatkan rata-ratamu, plus lencana dari Kungkang Ngantuk sampai Kilat. Uji dirimu dengan perubahan warna, deretan lampu start merah, atau bunyi bip, dan cari tahu mana yang lebih cepat: mata atau telingamu.",
+  "controls": [
+    ["Ketuk atau klik panel besar", "Memulai percobaan, lalu bereaksi pada sinyal"],
+    ["Space atau Enter", "Sama seperti ketukan"],
+    ["Tombol sinyal di bagian atas", "Beralih antara warna, lampu start, dan suara"]
+  ],
+  "sections": [
+    {
+      "h": "Cara kerja tes waktu reaksi",
+      "p": [
+        "Ketuk panel untuk memulai percobaan. Panel berubah merah dan kamu menunggu. Setelah jeda acak, sinyal muncul dan kamu mengetuk secepat mungkin. Selang waktu antara sinyal dan ketukanmu adalah waktu reaksimu untuk percobaan itu, diukur dalam milidetik, atau seperseribu detik.",
+        "Kalau kamu mengetuk terlalu cepat, percobaan itu tidak dihitung: muncul pesan Terlalu cepat dan kamu tinggal mencoba lagi. Ketukan kurang dari sepersepuluh detik setelah sinyal juga tidak dihitung, karena tidak ada orang yang bereaksi secepat itu, jadi pasti hasil tebakan. Setelah lima percobaan yang sah, kamu melihat rata-rata, percobaan tercepat, dan lencanamu. Waktu tunggunya berubah setiap percobaan, antara sekitar satu setengah sampai hampir lima detik, jadi menebak tidak ada gunanya."
+      ]
+    },
+    { "h": "Kontrol", "controls": true },
+    {
+      "h": "Tiga cara menguji diri",
+      "dl": [
+        ["🟢 Warna", "Tes klasik. Panel merah berubah jadi hijau terang, dan kamu mengetuk. Warnanya berubah dalam satu frame layar, tanpa transisi, jadi perubahannya semendadak mungkin."],
+        ["🚦 Lampu start", "Lima pasang lampu merah menyala satu per satu, lalu semuanya padam bersamaan setelah jeda acak. Bereaksilah saat lampu padam, persis seperti pembalap di garis start balapan."],
+        ["👂 Suara", "Panel tetap sama dan kamu mendengarkan bunyi bip. Nyalakan suara dulu. Mode ini menunjukkan perbandingan pendengaranmu dengan penglihatanmu."]
+      ]
+    },
+    {
+      "h": "Lencana reaksi",
+      "p": [
+        "Lencanamu tergantung pada rata-rata kelima percobaan. Setiap sinyal menyimpan skor terbaiknya sendiri, jadi kamu bisa mengejar lencana yang lebih baik di ketiganya."
+      ],
+      "table": {
+        "head": ["Lencana", "Rata-rata waktu reaksi"],
+        "rows": [
+          ["⚡ Kilat", "Di bawah 170 ms"],
+          ["🐍 Ular Mematuk", "170 sampai 199 ms"],
+          ["🐸 Katak Penangkap Lalat", "200 sampai 239 ms"],
+          ["🐱 Kucing Menerkam", "240 sampai 279 ms"],
+          ["🐶 Anak Anjing Lincah", "280 sampai 329 ms"],
+          ["🐨 Koala Santai", "330 sampai 399 ms"],
+          ["🦥 Kungkang Ngantuk", "400 ms atau lebih"]
+        ]
+      }
+    },
+    {
+      "h": "Berapa waktu reaksi yang bagus?",
+      "p": [
+        "Penelitian laboratorium tentang waktu reaksi sederhana, saat kamu merespons satu sinyal yang sudah ditunggu dengan satu gerakan, biasanya menemukan rata-rata sekitar 200 sampai 250 milidetik untuk orang dewasa muda yang bereaksi terhadap cahaya. Kebanyakan orang bereaksi terhadap suara sedikit lebih cepat daripada terhadap cahaya, dan kamu bisa membuktikannya sendiri dengan mode suara.",
+        "Waktu reaksi biasanya paling cepat di akhir usia belasan dan usia dua puluhan, lalu perlahan melambat seiring bertambahnya usia. Rasa lelah membuat semua orang lebih lambat, begitu juga mencoba melakukan dua hal sekaligus. Itulah sebabnya skormu bisa berubah dari hari ke hari, bahkan dari jam ke jam."
+      ]
+    },
+    {
+      "h": "Kenapa perangkatmu berpengaruh",
+      "p": [
+        "Setiap perangkat menambah sedikit jeda antara dunia nyata dan game. Layar biasa menampilkan gambar baru 60 kali per detik, sekitar setiap 17 milidetik, dan layar sentuh maupun mouse butuh sesaat untuk melaporkan ketukanmu. Headphone nirkabel dan Bluetooth bisa menunda suara sepersepuluh detik atau lebih, jadi pakai speaker atau headphone kabel untuk tes suara.",
+        "Tes ini melakukan apa yang bisa dilakukan dari sisinya: mengubah layar dan memulai penghitung waktu di frame yang sama, dan mengukur ketukanmu sejak jari atau tombolmu ditekan, bukan sejak game sempat memprosesnya. Supaya perbandingan dengan skor sebelumnya adil, pakai perangkat yang sama setiap kali."
+      ]
+    },
+    {
+      "h": "Tips bereaksi lebih cepat",
+      "ol": [
+        "Atur posisi senyaman mungkin sebelum mulai: taruh jarimu tepat di atas layar, atau tetap di tombol mouse atau tombol Space.",
+        "Lihat ke tengah panel dan rileks. Otot yang tegang lebih lambat mulai bergerak.",
+        "Jangan coba menebak kapan sinyal muncul. Jedanya acak, dan start curi-curi justru membuang lebih banyak waktu daripada yang dihemat.",
+        "Main beberapa ronde. Kebanyakan orang jadi sedikit lebih cepat setelah pemanasan.",
+        "Bandingkan sinyalnya. Kalau skor suaramu jauh lebih lambat daripada skor warna, cek apakah headphone-mu nirkabel."
+      ]
+    },
+    {
+      "h": "Waktu reaksi dalam olahraga",
+      "p": [
+        "Dalam lari sprint, start block mengukur seberapa cepat setiap pelari menolak setelah pistol berbunyi. Menurut aturan World Athletics, reaksi yang lebih cepat dari sepersepuluh detik dianggap start salah, karena dinilai terlalu cepat untuk menjadi reaksi terhadap bunyi dan pasti tebakan. Di balap mobil, mobil-mobil mulai melaju saat deretan lampu merah padam setelah jeda acak, jadi pembalap tidak bisa menebak momen tepatnya — itulah ide di balik mode lampu start di sini."
+      ]
+    },
+    {
+      "h": "Tes ketangkasan lainnya",
+      "p": [
+        "Reaksi cepat berguna di banyak game. Lihat bagaimana kecepatanmu di keyboard lewat [[typing-speed-test]], atau tukar kecepatan dengan ketelitian dan gambar lingkaran sebulat mungkin di [[perfect-circle]]. Tantangan singkat lainnya ada di [[cat:skill|game ketangkasan]]."
+      ]
+    },
+    {
+      "h": "Pertanyaan",
+      "faq": [
+        ["Kenapa waktu reaksiku lebih lambat di HP?", "Layar sentuh butuh waktu sedikit lebih lama untuk mendeteksi ketukan daripada tombol mouse atau keyboard, dan banyak HP menambah jeda kecilnya sendiri. Bandingkan skor dari perangkat yang sama."],
+        ["Apakah start curi-curi merugikanku?", "Tidak. Ketukan sebelum sinyal cuma memunculkan pesan Terlalu cepat, dan kamu mengulang giliran itu."],
+        ["Kenapa skor suaraku jauh berbeda?", "Sebagian orang memang lebih cepat bereaksi terhadap suara, seperti yang ditunjukkan penelitian, tapi headphone nirkabel dan sebagian speaker HP menambah jeda pada bunyi bip. Coba pakai speaker atau headphone kabel."],
+        ["Apa arti ms?", "Milidetik, atau seperseribu detik. 250 ms sama dengan seperempat detik."],
+        ["Apakah skor terbaikku disimpan?", "Ya. Rata-rata terbaikmu untuk setiap sinyal disimpan di browser ini pada perangkat ini."]
+      ]
+    }
+  ],
+  "nameNote": "Tes Waktu Reaksi: istilah yang dipakai alat Indonesia seperti PoYo (\"Tes waktu reaksi: ukur refleks Anda dalam ms\") dan Coddy (coddy.tech/tools/id/reaction-time-test); \"tes refleks\" dan \"tes reaksi\" masuk aka."
+}

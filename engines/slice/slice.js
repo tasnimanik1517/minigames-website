@@ -20,7 +20,7 @@
     { kind: 'plum', r: 24, skin: '#8B5CF6', flesh: '#FFD166', label: '🍇' },
   ];
   var RANKS = [[0, '🌱', 'First Slice'], [100, '🍊', 'Fruit Fan'], [250, '🔪', 'Sharp Shooter'],
-    [500, '🍉', 'Slice Master'], [800, '⚡', 'Fruit Ninja'], [1200, '👑', 'Slice Champion']];
+    [500, '🍉', 'Slice Master'], [800, '⚡', 'Blade Master'], [1200, '👑', 'Slice Champion']];
   var best = +MG.store.get('best', 0) || 0;
 
   /* ---------- state ---------- */

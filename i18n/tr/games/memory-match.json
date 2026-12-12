@@ -1,0 +1,90 @@
+{
+  "title": "Hafıza Oyunu",
+  "aka": ["kart eşleştirme oyunu", "eşini bul oyunu", "hafıza kartları", "hafıza oyunu oyna", "resim eşleştirme", "çift bulma oyunu", "memory oyunu", "hafıza geliştirme oyunu", "iki kişilik hafıza oyunu"],
+  "seoTitle": "Hafıza Oyunu – 1 ya da 2 Kişilik Ücretsiz Kart Eşleştirme",
+  "description": "Hafıza Oyunu'nu ücretsiz oyna: iki kart çevir, çiftleri bul, üç yıldız kazan. Dört boyut, dört resim seti; tek başına ya da aynı ekranda iki kişi.",
+  "tagline": "Çevir, hatırla, eşleştir. Üç yıldızı alabilir misin?",
+  "time": "1–4 dk",
+  "lede": "Klasik eşini bul oyunu, güler yüzlü hâliyle. Her seferinde iki kart çevir ve bulduğun her çifti al. Tek başına süreye ve hamle sayına karşı oyna ya da aynı ekranda bir arkadaşınla sırayla; kartlarda hayvanlar, tatlılar, deniz canlıları ya da uzay resimleri var.",
+  "controls": [
+    ["Bir karta tıkla ya da dokun", "Kartı çevir"],
+    ["Ok tuşları", "Kartlar arasında gezin"],
+    ["Enter ya da Space", "Seçili kartı çevir"]
+  ],
+  "sections": [
+    {
+      "h": "Hafıza Oyunu nasıl oynanır?",
+      "p": [
+        "Tüm kartlar ters başlar ve her resim tam olarak iki kartta bulunur. Herhangi iki kartı çevir. Resimler eşleşirse çift açık kalır. Eşleşmezse iki kart da yeniden kapanır ve senin işin neyin nerede olduğunu hatırlamaktır.",
+        "Tek kişilik oyunda çevirdiğin her iki kart bir hamle sayılır ve süre ilk kartınla başlar. Bütün çiftleri olabildiğince az hamlede bul."
+      ]
+    },
+    {
+      "h": "Kontroller",
+      "controls": true
+    },
+    {
+      "h": "Boyutlar ve yıldızlar",
+      "p": [
+        "Kaç kartla oynayacağını tahtanın altındaki seçeneklerden seç. Yıldızların, çift sayısına göre kaç hamleye ihtiyaç duyduğuna bağlıdır."
+      ],
+      "table": {
+        "head": ["Boyut", "Kart", "Çift", "3 yıldız", "2 yıldız"],
+        "rows": [
+          ["Kolay", "12", "6", "9 hamle ya da daha az", "14 ya da daha az"],
+          ["Normal", "16", "8", "12 ya da daha az", "18 ya da daha az"],
+          ["Zor", "20", "10", "15 ya da daha az", "22 ya da daha az"],
+          ["Uzman", "30", "15", "23 ya da daha az", "33 ya da daha az"]
+        ]
+      }
+    },
+    {
+      "h": "Aynı ekranda iki oyuncu",
+      "p": [
+        "2 oyuncuya geç ve cihazı elden ele ver. Üstteki hap şeklindeki gösterge, sırası gelen oyuncu için parlar. Bir çift bulursan bir puan alır ve yeniden oynarsın; bulamazsan sıra öbür oyuncuya geçer. Son çift bulunduğunda daha çok çifti olan oyuncu kazanır, eşitlikte oyun berabere biter.",
+        "İki kişilik oyunlar yalnızca kendi hafızanla ilgili değildir: rakibinin çevirdiği her kart senin için bedava bilgidir; onun sırasını da kendi sıran kadar dikkatle izle."
+      ]
+    },
+    {
+      "h": "Resim setleri",
+      "dl": [
+        ["Hayvanlar", "Pandalar, tilkiler, baykuşlar, kurbağalar, tek boynuzlu atlar ve daha fazlası. Her resmin adını bildikleri için küçük oyuncular için en kolay set."],
+        ["Tatlılar", "Donutlar, cupcake'ler, lolipoplar ve pastalar. Bazı resimlerin renkleri ortak, bu da bu seti biraz daha çetrefilli yapar."],
+        ["Okyanus", "Yumuşak mavi kartlarda balıklar, ahtapotlar, yengeçler, kaplumbağalar ve balinalar."],
+        ["Uzay", "Koyu kartlarda roketler, gezegenler, kuyruklu yıldızlar ve astronotlar; bazı resimler bilerek birbirine benzetilmiş."]
+      ]
+    },
+    {
+      "h": "Daha çok kart hatırlamanın yolları",
+      "ol": [
+        "Bir kart açıldığında resmin adını içinden söyle: “tilki, sol üst”. Kelimeler yalnızca görüntülerden daha iyi akılda kalır.",
+        "Kartları belli bir sırayla, örneğin satır satır çevir; böylece hangi kartları gördüğünü hep bilirsin.",
+        "İlk kartın daha önce gördüğün bir resmi gösteriyorsa eşini çevir. Yeni bir resimse henüz görmediğin bir kartı çevir: şansın yaver gidebilir, gitmezse de bir kart daha öğrenmiş olursun.",
+        "Bildiğin kartları küçük gruplara ayır; örneğin “köşedeki çift” ya da “orta sıradaki iki kedi”.",
+        "Eşleşmediğini zaten bildiğin kartlarla hamle harcama."
+      ]
+    },
+    {
+      "h": "Göründüğünden neden daha zor?",
+      "p": [
+        "Çalışma belleğin, yani o an olan biteni takip eden kısım, aynı anda yalnızca bir avuç şey tutabilir. Araştırmacılar bu sayıyı uzun zamandır tartışıyor: George Miller'ın 1956 tarihli ünlü makalesi yaklaşık yedi olduğunu öne sürdü, sonraki çalışmalar ise çoğu insan için dört gruba daha yakın olduğuna işaret ediyor. 30 kartlık bir tahta bunun çok ötesindedir; yukarıdaki adlandırma ve gruplama hilelerinin bu kadar fark yaratmasının nedeni de budur.",
+        "Oyunun kendisi eskidir ve birçok adı vardır. Çoğu zaman Concentration diye anılır; bu, aynı zamanda bu oyun üzerine kurulu bir Amerikan televizyon yarışmasının da adıydı. Britanya'da ise Pairs ya da Pelmanism olarak bilinir."
+      ]
+    },
+    {
+      "h": "Denenecek başka oyunlar",
+      "p": [
+        "Farklı bir beceriyi [[reaction-time-test]] ile çalıştır ya da [[tic-tac-toe]] oyununda bir arkadaşına karşı oyna. Rahat bir keşif oyunu için [[endless-craft]] oyununu dene. İki kişilik başka oyunlar [[cat:two-player|2 kişilik oyunlar]] bölümünde."
+      ]
+    },
+    {
+      "h": "Sorular",
+      "faq": [
+        ["En iyi skorlarım kaydediliyor mu?", "Evet. Her boyut için en iyi sonucun — önce en az hamle, sonra en kısa süre — bu cihaza kaydedilir."],
+        ["Çocuklar için uygun mu?", "Evet. Hayvanlar setiyle Kolay mod nazik bir başlangıçtır ve oyunu bitiren bir süre sınırı yoktur; kimsenin süresi dolmaz."],
+        ["Tahta her oyunda değişiyor mu?", "Evet. Resimler setten rastgele seçilir ve her seferinde karıştırılır."]
+      ]
+    }
+  ],
+  "nameNote": "“Hafıza Oyunu”: Türkçede bu kart eşleştirme oyunu için en yaygın ad; “kart eşleştirme”, “eşini bul” ve “memory oyunu” aka'da (web araması kotası dolduğu için ayrıca doğrulanamadı)."
+}

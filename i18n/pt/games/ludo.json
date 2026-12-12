@@ -1,0 +1,132 @@
+{
+  "title": "Ludo",
+  "aka": [
+    "ludo online",
+    "jogo de ludo",
+    "ludo grátis",
+    "jogar ludo",
+    "ludo com amigos",
+    "ludo contra o computador",
+    "ludo king",
+    "ludo de tabuleiro"
+  ],
+  "seoTitle": "Ludo – Jogar Ludo Online Grátis contra o PC ou Amigos",
+  "description": "Jogue Ludo online grátis: role o dado, leve seus quatro peões até a chegada e capture os rivais. Contra o computador ou 2–4 amigos no mesmo aparelho.",
+  "tagline": "Tire um seis, dê a volta no tabuleiro, leve os quatro peões para casa.",
+  "time": "10–20 min",
+  "lede": "O jogo de tabuleiro de família com que todo mundo cresceu, grátis no seu navegador. Role o dado, tire seus peões da base com um seis, corra com eles pelo tabuleiro e leve os quatro até a chegada antes de todo mundo. Caia em cima de um rival e mande ele de volta para a base, ou se esconda numa estrela onde ninguém pode te pegar. Jogue contra o computador, contra um ou três adversários, ou passe o celular entre dois, três ou quatro amigos no mesmo aparelho.",
+  "controls": [
+    [
+      "Toque no dado ou aperte Space",
+      "Rolar o dado"
+    ],
+    [
+      "Toque num peão brilhando",
+      "Mover esse peão"
+    ],
+    [
+      "Teclas 1 a 4",
+      "Escolher um peão pelo teclado"
+    ],
+    [
+      "P ou Esc",
+      "Pausar o jogo"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Como jogar Ludo",
+      "p": [
+        "Cada jogador tem quatro peões esperando na sua base colorida, num canto do tabuleiro. Na sua vez, você rola o dado. É preciso tirar 6 para colocar um peão na sua casa de saída colorida; depois disso, cada rolagem faz um peão andar esse número de casas, no sentido horário, em volta do tabuleiro.",
+        "Quando um peão dá a volta completa, ele entra no corredor colorido que leva ao centro do tabuleiro. O primeiro jogador a levar os quatro peões para o triângulo de chegada, no centro, vence."
+      ]
+    },
+    {
+      "h": "Controles",
+      "controls": true
+    },
+    {
+      "h": "As regras deste jogo",
+      "ul": [
+        "Um 6 tira um peão da base, e um 6 sempre dá direito a rolar de novo.",
+        "Três 6 seguidos e a sua vez acaba na hora.",
+        "Caia exatamente em cima de um peão rival para capturá-lo: ele volta para a base, e você ganha uma rolagem extra.",
+        "As casas de saída coloridas e as estrelas cinza são casas seguras. Ninguém pode ser capturado nelas.",
+        "Você precisa do número exato para chegar. Se a rolagem fizer um peão passar do centro, aquele peão não pode andar.",
+        "Levar um peão até a chegada também dá uma rolagem extra.",
+        "Se você não tiver nenhuma jogada válida, a vez passa para o próximo jogador."
+      ]
+    },
+    {
+      "h": "Modos de jogo",
+      "dl": [
+        [
+          "Você contra o computador",
+          "Você joga com o vermelho contra um jogador do computador com o amarelo, sentado à sua frente. O computador joga com bom senso: captura quando pode e protege os próprios peões."
+        ],
+        [
+          "Você contra 3 computadores",
+          "Uma partida completa com as quatro cores contra três jogadores do computador. Mais peões no tabuleiro significam mais capturas e mais bagunça."
+        ],
+        [
+          "2, 3 ou 4 jogadores",
+          "Todo mundo joga no mesmo celular, tablet ou computador e reveza a vez de rolar. A cor da bolinha ao lado da mensagem mostra de quem é a vez."
+        ]
+      ]
+    },
+    {
+      "h": "Dicas para ganhar no Ludo",
+      "ol": [
+        "Tire os peões cedo. Com mais peões no tabuleiro, você tem mais opções a cada rolagem.",
+        "Não pare logo na frente de um rival. Um peão de uma a seis casas à frente de um adversário pode ser capturado na próxima rolagem dele.",
+        "Use as casas seguras. As estrelas e as casas de saída são lugares perfeitos para esperar.",
+        "Divida o risco. Levar um peão só até o fim deixa os outros presos na base quando você tira um 6.",
+        "Capture sempre que puder, principalmente um peão que já deu quase a volta toda. É o que mais custa para o rival.",
+        "Perto da chegada, pense nas contas exatas. Deixe um peão a poucas casas do centro para que rolagens baixas ainda sirvam."
+      ]
+    },
+    {
+      "h": "De onde vem o Ludo",
+      "p": [
+        "O Ludo vem do Pachisi, um jogo de corrida jogado na Índia há muitos séculos, famoso por ser disputado em tabuleiros gigantes nos pátios dos palácios, com pessoas fazendo o papel das peças. Uma versão simplificada, com dado e tabuleiro quadrado, foi patenteada na Inglaterra em 1896 com o nome de Ludo, do latim para \"eu jogo\".",
+        "Hoje ele é um dos jogos de tabuleiro mais jogados do mundo, principalmente no Sul da Ásia, onde é o favorito de famílias e amigos, e muita gente o conhece como Ludu."
+      ]
+    },
+    {
+      "h": "Mais jogos para experimentar",
+      "p": [
+        "Para outro jogo de tabuleiro que dá para jogar com um amigo na mesma tela, experimente o [[four-in-a-row]] ou o [[tic-tac-toe]]. Há mais jogos para duas pessoas em [[cat:two-player|jogos de 2 jogadores]] e mais clássicos em [[cat:board|jogos de tabuleiro]]."
+      ]
+    },
+    {
+      "h": "Perguntas",
+      "faq": [
+        [
+          "Dá para jogar Ludo com amigos?",
+          "Sim. Escolha 2, 3 ou 4 jogadores e revezem no mesmo aparelho. Cada jogador toca no dado na sua vez e depois toca no peão que quer mover."
+        ],
+        [
+          "Dá para jogar Ludo contra o computador?",
+          "Sim. Escolha jogar contra um ou três jogadores do computador. O computador captura seus peões quando pode, então fique esperto."
+        ],
+        [
+          "Preciso tirar 6 para começar?",
+          "Sim. Um peão só sai da base com um 6 no dado, e cada 6 te dá mais uma rolagem."
+        ],
+        [
+          "Quais casas são seguras?",
+          "As casas de saída coloridas e as casas marcadas com uma estrela cinza. Um peão numa casa segura não pode ser capturado."
+        ],
+        [
+          "O Ludo é grátis aqui?",
+          "Sim. O Ludo é grátis para jogar no navegador de qualquer celular, tablet ou computador, sem baixar nada e sem criar conta."
+        ],
+        [
+          "Este é o jogo oficial Ludo King?",
+          "Não. Esta é a nossa própria versão do jogo de tabuleiro tradicional, feita para este site. Ela não tem ligação com nenhum aplicativo de Ludo."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Ludo: mesmo nome no Brasil (Wikipédia em português \"Ludo (jogo de tabuleiro)\", jogo vendido com esse nome); Ludo King é marca, fica no aka."
+}

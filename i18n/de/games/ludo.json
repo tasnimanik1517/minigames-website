@@ -1,0 +1,81 @@
+{
+  "title": "Ludo",
+  "aka": ["ludo", "ludo online", "ludo spielen", "mensch ärgere dich nicht", "mensch ärgere dich nicht online", "eile mit weile", "ludo gegen computer", "ludo mit freunden", "ludo king", "ludu"],
+  "seoTitle": "Ludo – Gratis online gegen Computer oder Freunde",
+  "description": "Spiel Ludo gratis online: Würfle, bring deine vier Figuren ins Ziel und schlag deine Gegner. Gegen den Computer oder mit 2–4 Freunden an einem Gerät.",
+  "tagline": "Würfle eine 6, lauf ums Brett und bring alle vier Figuren ins Ziel.",
+  "time": "10–20 min",
+  "lede": "Das Familien-Brettspiel, mit dem alle aufgewachsen sind, gratis in deinem Browser. Würfle, bring deine Figuren mit einer 6 ins Spiel, lauf mit ihnen ums Brett und bring alle vier vor allen anderen ins Ziel. Landest du auf einem Gegner, schickst du ihn zurück ins Haus, oder du versteckst dich auf einem Stern, wo dir niemand etwas kann. Spiel gegen einen oder drei Computergegner, oder reicht das Handy zwischen zwei, drei oder vier Freunden an einem Gerät weiter.",
+  "controls": [
+    ["Auf den Würfel tippen oder Space drücken", "Würfeln"],
+    ["Auf eine leuchtende Figur tippen", "Diese Figur ziehen"],
+    ["Tasten 1 bis 4", "Eine Figur mit der Tastatur wählen"],
+    ["P oder Esc", "Das Spiel pausieren"]
+  ],
+  "sections": [
+    {
+      "h": "So spielst du Ludo",
+      "p": [
+        "Jeder Spieler hat vier Figuren, die in seinem farbigen Haus in einer Ecke des Spielbretts warten. Bist du dran, würfelst du. Du brauchst eine 6, um eine Figur auf dein farbiges Startfeld zu bringen; danach zieht jeder Wurf eine Figur um so viele Felder vorwärts, im Uhrzeigersinn ums Brett.",
+        "Hat eine Figur die ganze Runde geschafft, biegt sie in die farbige Bahn ab, die zur Mitte des Spielbretts führt. Wer zuerst alle vier Figuren in das Zieldreieck in der Mitte bringt, gewinnt."
+      ]
+    },
+    { "h": "Steuerung", "controls": true },
+    {
+      "h": "Die Regeln in diesem Spiel",
+      "ul": [
+        "Eine 6 bringt eine Figur aus dem Haus, und nach einer 6 darfst du immer noch einmal würfeln.",
+        "Bei drei 6ern hintereinander endet dein Zug sofort.",
+        "Landest du genau auf der Figur eines Gegners, schlägst du sie: Sie muss zurück in ihr Haus, und du darfst noch einmal würfeln.",
+        "Die farbigen Startfelder und die grauen Sterne sind sichere Felder. Dort kann niemand geschlagen werden.",
+        "Ins Ziel kommst du nur mit der genauen Augenzahl. Würde ein Wurf eine Figur über die Mitte hinaus ziehen, kann diese Figur nicht ziehen.",
+        "Bringst du eine Figur ins Ziel, darfst du ebenfalls noch einmal würfeln.",
+        "Hast du keinen gültigen Zug, ist der nächste Spieler dran."
+      ]
+    },
+    {
+      "h": "Spielmodi",
+      "dl": [
+        ["Du gegen den Computer", "Du spielst Rot gegen einen Computerspieler in Gelb, der dir gegenübersitzt. Der Computer spielt vernünftig: Er schlägt, wenn er kann, und hält seine Figuren in Sicherheit."],
+        ["Du gegen 3 Computer", "Ein volles Spiel mit vier Farben gegen drei Computerspieler. Mehr Figuren auf dem Brett heißt mehr Rauswürfe und mehr Chaos."],
+        ["2, 3 oder 4 Spieler", "Alle spielen am selben Handy, Tablet oder Computer und würfeln abwechselnd. Die Farbe des Punkts neben der Meldung zeigt, wer dran ist."]
+      ]
+    },
+    {
+      "h": "Tipps zum Gewinnen",
+      "ol": [
+        "Bring früh Figuren raus. Mit mehr Figuren auf dem Brett hast du bei jedem Wurf mehr Auswahl.",
+        "Bleib nicht direkt vor einem Gegner stehen. Eine Figur, die ein bis sechs Felder vor einem Gegner steht, kann bei seinem nächsten Wurf geschlagen werden.",
+        "Nutze die sicheren Felder. Die Sterne und Startfelder sind perfekte Plätze zum Warten.",
+        "Verteil das Risiko. Ziehst du nur eine Figur einmal ganz herum, sitzen die anderen im Haus fest, wenn du eine 6 würfelst.",
+        "Schlag, wann immer du kannst, besonders eine Figur, die schon fast die ganze Runde geschafft hat. Das kostet deinen Gegner am meisten.",
+        "Kurz vor dem Ziel zählt die genaue Augenzahl. Halte eine Figur ein paar Felder vor der Mitte, damit auch kleine Würfe noch nützen."
+      ]
+    },
+    {
+      "h": "Woher Ludo kommt",
+      "p": [
+        "Ludo stammt von Pachisi ab, einem Wettlaufspiel, das in Indien seit vielen Jahrhunderten gespielt wird, berühmt auf riesigen Spielbrettern in königlichen Innenhöfen, mit Menschen als Spielfiguren. Eine vereinfachte Version mit einem Würfel und einem quadratischen Brett wurde 1896 in England unter dem Namen Ludo patentiert, vom lateinischen Wort für „ich spiele“.",
+        "Heute ist es eines der meistgespielten Brettspiele der Welt, besonders in Südasien, wo es bei Familien und Freunden sehr beliebt ist und viele es als Ludu kennen."
+      ]
+    },
+    {
+      "h": "Weitere Spiele zum Ausprobieren",
+      "p": [
+        "Für ein weiteres Brettspiel, das du mit einem Freund an einem Bildschirm spielen kannst, probier [[four-in-a-row]] oder [[tic-tac-toe]]. Mehr Spiele für zwei findest du unter [[cat:two-player|2-Spieler-Spiele]], mehr Klassiker unter [[cat:board|Brettspiele]]."
+      ]
+    },
+    {
+      "h": "Fragen",
+      "faq": [
+        ["Kann ich Ludo mit Freunden spielen?", "Ja. Wähl 2, 3 oder 4 Spieler und spielt abwechselnd am selben Gerät. Wer dran ist, tippt auf den Würfel und dann auf die Figur, die er ziehen will."],
+        ["Kann ich Ludo gegen den Computer spielen?", "Ja. Du kannst gegen einen oder drei Computerspieler antreten. Der Computer schlägt deine Figuren, wenn er kann, also pass auf."],
+        ["Brauche ich eine 6 zum Start?", "Ja. Eine Figur kann ihr Haus nur mit einer 6 verlassen, und jede 6 bringt dir einen weiteren Wurf."],
+        ["Welche Felder sind sicher?", "Die farbigen Startfelder und die Felder mit einem grauen Stern. Eine Figur auf einem sicheren Feld kann nicht geschlagen werden."],
+        ["Ist Ludo hier kostenlos?", "Ja. Ludo spielst du gratis im Browser auf jedem Handy, Tablet oder Computer, ohne Download und ohne Konto."],
+        ["Ist das das offizielle Ludo King oder „Mensch ärgere dich nicht“?", "Nein. Das ist unsere eigene Version des traditionellen Brettspiels, gemacht für diese Seite. Sie hat nichts mit einer Ludo-App oder mit „Mensch ärgere dich nicht“ zu tun."]
+      ]
+    }
+  ],
+  "nameNote": "„Ludo“: markenfreier Name des Spiels, auch im Deutschen gebräuchlich (de.wikipedia „Ludo (Spiel)“); „Mensch ärgere dich nicht“ (Marke von Schmidt Spiele) und das Schweizer „Eile mit Weile“ nur in aka bzw. in der Marken-Antwort."
+}

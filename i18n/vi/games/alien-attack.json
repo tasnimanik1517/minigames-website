@@ -1,0 +1,91 @@
+{
+  "title": "Bắn Người Ngoài Hành Tinh",
+  "aka": ["game bắn người ngoài hành tinh", "game bắn ruồi", "bắn ruồi cổ điển", "bắn quái vật vũ trụ", "game bắn súng vũ trụ", "game bắn phi thuyền", "space invaders", "space invaders online"],
+  "seoTitle": "Bắn Người Ngoài Hành Tinh – Game Bắn Súng Vũ Trụ Online",
+  "description": "Chơi Bắn Người Ngoài Hành Tinh miễn phí: di chuyển khẩu pháo, bắn hạ đám người ngoài hành tinh trước khi chúng đổ bộ. 3 mạng, đĩa bay thưởng điểm.",
+  "tagline": "Game bắn súng arcade cổ điển – hạ gục người ngoài hành tinh trước khi chúng đổ bộ.",
+  "time": "2 phút",
+  "lede": "Game thùng kinh điển năm 1978, chơi ngay trên trình duyệt. Từng hàng quái vật pixel diễu hành từ đỉnh màn hình xuống, bước ngang rồi hạ thấp dần sau mỗi lượt, và khẩu pháo xanh nhỏ của bạn là thứ duy nhất ngăn chúng với Trái Đất. Bắn hạ tất cả để qua đợt – nhưng đợt sau quay lại nhanh hơn, và thỉnh thoảng một đĩa bay đỏ vụt ngang phía trên, đáng giá 100 điểm. Bạn có ba mạng, nên hãy để phát bắn nào cũng có giá trị.",
+  "controls": [
+    ["← → hoặc A / D, hoặc kéo trên bảng chơi", "Di chuyển khẩu pháo"],
+    ["Space, hoặc nút BẮN", "Bắn"],
+    ["Nút tạm dừng ở phía trên", "Tạm dừng game (game cũng tự dừng khi bạn chuyển tab)"]
+  ],
+  "sections": [
+    {
+      "h": "Cách chơi Bắn Người Ngoài Hành Tinh",
+      "p": [
+        "Nhấn nút bắt đầu và đám quái vật bắt đầu tiến quân. Di chuyển khẩu pháo bằng phím mũi tên hoặc kéo trên bảng chơi, rồi nhấn Space – hoặc chạm nút BẮN – để bắn. Mỗi viên đạn bay lên và tiêu diệt một con. Đám quái vật cùng bước ngang, hạ xuống một hàng mỗi khi chạm mép màn hình, và bắn trả lại bạn.",
+        "Bạn có ba mạng. Mỗi viên đạn của người ngoài hành tinh trúng khẩu pháo làm mất một mạng, và nếu bất kỳ con nào chạm tới vạch đất màu xanh, game kết thúc ngay. Tiêu diệt hết để qua đợt: bạn được thưởng 100 điểm và một đợt nhanh hơn kéo tới thay thế."
+      ]
+    },
+    { "controls": true, "h": "Cách điều khiển" },
+    {
+      "h": "Điểm",
+      "p": [
+        "Không phải con nào cũng có giá như nhau. Con mực nhỏ ở hàng trên cùng đáng giá nhất, con cua ở giữa được 20 điểm, còn con bạch tuộc to ở dưới được 10 điểm. Đĩa bay đỏ thỉnh thoảng bay ngang đỉnh màn hình đáng giá 100 điểm – thấy là bắn ngay."
+      ],
+      "table": {
+        "head": ["Mục tiêu", "Điểm"],
+        "rows": [
+          ["👾 Mực (hàng trên cùng)", "30"],
+          ["🦀 Cua (các hàng giữa)", "20"],
+          ["🐙 Bạch tuộc (các hàng dưới)", "10"],
+          ["🛸 Đĩa bay đỏ", "100"],
+          ["🏆 Thưởng qua đợt", "100"]
+        ]
+      }
+    },
+    {
+      "h": "Cấp bậc chiến binh",
+      "table": {
+        "head": ["Cấp bậc", "Điểm"],
+        "rows": [
+          ["🚀 Phát Bắn Đầu Tiên", "Dưới 100"],
+          ["👾 Thợ Săn Quái Vật", "100 đến 299"],
+          ["🛡️ Người Bảo Vệ Trái Đất", "300 đến 599"],
+          ["🏆 Át Chủ Bài Vũ Trụ", "600 đến 999"],
+          ["💎 Hộ Vệ Thiên Hà", "1.000 đến 1.499"],
+          ["👑 Vua Diệt Người Ngoài Hành Tinh", "1.500 trở lên"]
+        ]
+      }
+    },
+    {
+      "h": "Trò chơi khởi đầu một cơn sốt",
+      "p": [
+        "Space Invaders được Taito phát hành tại Nhật Bản năm 1978, do Tomohiro Nishikado thiết kế. Đây là một trong những game bắn súng đầu tiên có cả một màn hình kẻ địch di chuyển theo khối, và nó trở thành hiện tượng: các khu trò chơi chật kín máy của nó, và có chuyện kể rằng game từng gây thiếu đồng xu 100 yên ở Nhật vì người chơi nhét hết vào máy.",
+        "Nishikado làm game trên phần cứng gần như không kéo nổi chừng ấy hình động, và việc tăng tốc nổi tiếng là do tình cờ: khi bạn bắn hạ quái vật, bộ xử lý có ít hình phải vẽ hơn, nên những con còn sống di chuyển nhanh hơn. Game ở đây giữ nguyên đặc điểm đó – vài con cuối cùng của mỗi đợt là nhanh nhất, và nguy hiểm nhất."
+      ]
+    },
+    {
+      "h": "Mẹo bảo vệ Trái Đất",
+      "ol": [
+        "Bắn các hàng dưới trước. Những con ở dưới là con gần đổ bộ nhất, và dọn sạch một cột sẽ mở ra lối bắn lên các hàng trên.",
+        "Đứng dưới khoảng trống, đừng đứng dưới một cột. Đạn của người ngoài hành tinh bắn ra từ con thấp nhất trong mỗi cột, nên chỗ an toàn nhất là dưới cột bạn đã dọn sạch.",
+        "Tận dụng mép màn hình. Đám quái vật hạ xuống một hàng khi chạm mép, nên cứ để chúng diễu hành – mỗi lần quay đầu chúng xuống thấp hơn, và khi đội hình hẹp lại thì bắn càng dễ.",
+        "Để ý đĩa bay. Nó vụt ngang phía trên rất nhanh và đáng 100 điểm, hơn cả ba con mực – nhưng đừng đuổi theo nó tới mức lao thẳng vào đạn địch.",
+        "Ngắm, đừng xả đạn bừa. Trên màn hình chỉ có tối đa ba viên đạn của bạn, nên bắn loạn xạ là phí đạn. Đợi một con vào đúng đường ngắm rồi hãy bắn.",
+        "Trên điện thoại, kéo bằng một ngón cái để di chuyển và chạm BẮN bằng ngón còn lại. Khẩu pháo đi theo ngón tay bạn, nên bạn có thể vừa di chuyển vừa bắn."
+      ]
+    },
+    {
+      "h": "Thêm game arcade",
+      "p": [
+        "Muốn thêm một game kinh điển nhanh, chơi mãi không chán, hãy đập gạch trong [[brick-breaker]] hoặc đập chuột trong [[whack-a-mole]]. Nếu thích bay hơn bắn, hãy vỗ cánh bay qua các ống trong [[flying-bird]]. Mọi game nhanh, chơi thêm ván nữa đều có trong [[cat:arcade|game arcade]]."
+      ]
+    },
+    {
+      "faq": [
+        ["Di chuyển và bắn thế nào?", "Di chuyển bằng phím mũi tên Trái và Phải hoặc A và D, hoặc kéo ngón tay trên bảng chơi. Nhấn Space – hoặc chạm nút BẮN màu vàng – để bắn."],
+        ["Tôi có bao nhiêu mạng?", "Ba mạng. Mỗi viên đạn địch trúng khẩu pháo làm mất một mạng, và khẩu pháo quay lại với một khoảnh khắc được bảo vệ ngắn để bạn không bị trúng hai lần liền."],
+        ["Nếu quái vật xuống tới đáy thì sao?", "Game kết thúc ngay, kể cả khi bạn vẫn còn mạng. Vạch xanh ở dưới cùng là tuyến phòng thủ cuối cùng."],
+        ["Vì sao quái vật lại nhanh dần?", "Xưa nay vẫn vậy. Khi bạn tiêu diệt bớt, số con phải di chuyển ít đi nên những con còn sống bước nhanh hơn – và mỗi đợt mới bắt đầu nhanh hơn đợt trước."],
+        ["Đĩa bay đỏ được bao nhiêu điểm?", "100 điểm. Thỉnh thoảng nó bay vụt ngang đỉnh màn hình rất nhanh. Có đường bắn thoáng là bắn ngay."],
+        ["Điểm cao nhất có được lưu không?", "Có. Điểm cao nhất được lưu trong trình duyệt này trên thiết bị này, và hiện ở phía trên màn hình cũng như trên thẻ bắt đầu."],
+        ["Đây có phải Space Invaders chính thức không?", "Không. Bắn Người Ngoài Hành Tinh là game của riêng chúng tôi, làm cho trang này và lấy cảm hứng từ một thể loại kinh điển. Game không liên kết với và không được Taito bảo trợ. Space Invaders là nhãn hiệu của chủ sở hữu."]
+      ],
+      "h": "Câu hỏi thường gặp"
+    }
+  ],
+  "nameNote": "Bắn Người Ngoài Hành Tinh: cách báo chí tiếng Việt gọi thể loại Space Invaders (gearvn.com \"game bắn người ngoài hành tinh ... Space Invaders\", fptshop.com.vn); \"game bắn ruồi\" là tên người Việt gọi cả dòng game bắn phi thuyền (app store), để trong aka."
+}
