@@ -150,6 +150,13 @@ export default {
       h.set('Cache-Control', 'public, max-age=3600');
       return new Response(request.method === 'HEAD' ? null : res.body, { status: 410, statusText: 'Gone', headers: h });
     }
+    // Copies on workers.dev (preview links, the default workers.dev address) stay out of search
+    // results; only minigames.website is indexed.
+    if (url.hostname.endsWith('.workers.dev')) {
+      const h = new Headers(res.headers);
+      h.set('X-Robots-Tag', 'noindex');
+      return new Response(res.body, { status: res.status, statusText: res.statusText, headers: h });
+    }
     return res;
   },
 };
