@@ -820,5 +820,9 @@
   "Your turn: play from {x}": "Giliranmu: mainkan dari kartu {x}",
   "{x} is choosing trump…": "{x} sedang memilih truf…",
   "{x} is offline…": "{x} sedang offline…",
-  "{x} is thinking…": "{x} sedang berpikir…"
+  "{x} is thinking…": "{x} sedang berpikir…",
+  "Close": "Tutup",
+  "Open in Chrome": "Buka di Chrome",
+  "Voice chat does not work inside this app. To talk, open the game in your browser.": "Obrolan suara tidak berfungsi di dalam aplikasi ini. Untuk bicara, buka game di browser kamu.",
+  "Tap ⋯ in this app and choose Open in browser, or copy the link and open it in Safari.": "Ketuk ⋯ di aplikasi ini lalu pilih Buka di browser, atau salin tautan dan buka di Safari."
 }

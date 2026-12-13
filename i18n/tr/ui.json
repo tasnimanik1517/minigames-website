@@ -136,5 +136,10 @@
   "mood_word": "Kelime oyunları",
   "mood_word_sub": "{n} kelime oyunu",
   "site_nav": "Site",
-  "share_pin": "{title} – {tagline} {site} üzerinde ücretsiz online oyna."
+  "share_pin": "{title} – {tagline} {site} üzerinde ücretsiz online oyna.",
+  "install_title": "Ücretsiz uygulamayı edinin",
+  "install_text": "Oyunlar tek dokunuşla, çevrimdışı bile açılır. Uygulama mağazası gerekmez.",
+  "install_button": "Yükle",
+  "install_ios": "Paylaş düğmesine, ardından “Ana Ekrana Ekle”ye dokunun.",
+  "install_close": "Kapat"
 }

@@ -136,5 +136,10 @@
   "mood_word": "ওয়ার্ড গেমস",
   "mood_word_sub": "{n}টি ওয়ার্ড গেম",
   "site_nav": "সাইট",
-  "share_pin": "{title} – {tagline} {site}-এ অনলাইনে ফ্রি খেলুন"
+  "share_pin": "{title} – {tagline} {site}-এ অনলাইনে ফ্রি খেলুন",
+  "install_title": "ফ্রি অ্যাপটি নিন",
+  "install_text": "এক ট্যাপেই গেম খুলবে, ইন্টারনেট না থাকলেও। অ্যাপ স্টোর লাগবে না।",
+  "install_button": "ইনস্টল করুন",
+  "install_ios": "শেয়ার বোতামে ট্যাপ করুন, তারপর “Add to Home Screen” বেছে নিন।",
+  "install_close": "বন্ধ করুন"
 }

@@ -136,5 +136,10 @@
   "mood_word": "Game chữ",
   "mood_word_sub": "{n} game chữ",
   "site_nav": "Trang",
-  "share_pin": "{title} – {tagline} Chơi online miễn phí tại {site}"
+  "share_pin": "{title} – {tagline} Chơi online miễn phí tại {site}",
+  "install_title": "Tải ứng dụng miễn phí",
+  "install_text": "Mở trò chơi chỉ bằng một chạm, kể cả khi ngoại tuyến. Không cần kho ứng dụng.",
+  "install_button": "Cài đặt",
+  "install_ios": "Nhấn nút Chia sẻ, rồi chọn “Thêm vào MH chính”.",
+  "install_close": "Đóng"
 }

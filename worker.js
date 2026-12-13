@@ -161,6 +161,11 @@ export default {
     const room = ROOM_PATH.exec(url.pathname);
     if (room) return openRoom(request, env, url, room[1], room[2]);
     if (url.pathname === '/api/ice') return iceServers(env);
+    const join = JOIN_PATH.exec(url.pathname);
+    if (join && ONLINE_GAMES.has(join[2])) {
+      const page = await joinPage(env, url, join[1], join[2], join[3].toUpperCase());
+      if (page) return page;
+    }
     if (url.pathname === '/api/craft') {
       if (request.method !== 'GET') return json({ error: 'bad_input' }, 400);
       return craft(url, env, ctx);
@@ -196,6 +201,45 @@ export default {
  * seat only (a card game deals each player's hand that way). Rooms forget
  * everything a day after their last message. */
 const ROOM_PATH = /^\/api\/room\/([a-z0-9-]{1,40})\/([A-Z0-9]{4,8})$/;
+
+/* ---------- invite links: /<lang>/<game>/join/<CODE> ----------
+ * A link pasted into Messenger, WhatsApp, Telegram and the like is shown as a preview card. Tapping the
+ * card opens the page's og:url, and a game page's og:url is the game itself, without the room. So the
+ * invite link is an address of its own: this answers it with the game's preview (title, picture) and an
+ * og:url that is the invite link again, then sends the browser on to the room (/<lang>/<game>/?room=CODE).
+ * Preview robots do not run scripts, so they never open the room. */
+const JOIN_PATH = /^\/(?:([a-z]{2,3}(?:-[a-z]{2,4})?)\/)?([a-z0-9-]{1,40})\/join\/([A-Za-z0-9]{4,8})\/?$/;
+async function joinPage(env, url, lang, game, code) {
+  let path = (lang ? '/' + lang : '') + '/' + game + '/';
+  let res = await env.ASSETS.fetch(new Request(new URL(path, url.origin)));
+  if (!res.ok && lang) { path = '/' + game + '/'; lang = ''; res = await env.ASSETS.fetch(new Request(new URL(path, url.origin))); }
+  if (!res.ok) return null;
+  const html = await res.text();
+  const meta = (p) => { const m = new RegExp('<meta (?:property|name)="' + p + '" content="([^"]*)"').exec(html); return m ? m[1] : ''; };
+  const htmlLang = (/<html lang="([a-zA-Z-]{2,12})"/.exec(html) || [])[1] || 'en';
+  const title = meta('og:title') || 'MiniGames';
+  const self = url.origin + (lang ? '/' + lang : '') + '/' + game + '/join/' + code;
+  const target = path + '?room=' + code;
+  const tags = ['og:site_name', 'og:description', 'og:image', 'og:image:width', 'og:image:height', 'og:image:alt', 'og:locale']
+    .map(p => [p, meta(p)]).filter(x => x[1]).map(([p, v]) => `<meta property="${p}" content="${v}">`).join('\n');
+  const body = `<!doctype html>
+<html lang="${htmlLang}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${title}</title>
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="${title}">
+<meta property="og:url" content="${self}">
+${tags}
+<meta name="twitter:card" content="summary_large_image">
+<script>location.replace(${JSON.stringify(target)});</script>
+</head>
+<body style="font-family:system-ui,sans-serif;text-align:center;padding:40px 16px"><p><a href="${target}">${title}</a></p></body>
+</html>`;
+  return new Response(body, { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex' } });
+}
 const DAY = 24 * 60 * 60 * 1000;
 // games that have an online mode; any other name gets a 404, so rooms are only made for real games
 const ONLINE_GAMES = new Set(['tic-tac-toe', 'tic-tac-toe-4x4-4-in-a-row', 'four-in-a-row', 'rock-paper-scissors', 'ludo', 'bridge']);

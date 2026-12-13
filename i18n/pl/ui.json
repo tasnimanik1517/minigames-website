@@ -136,5 +136,10 @@
   "mood_word": "Gry słowne",
   "mood_word_sub": "Gry słowne: {n}",
   "site_nav": "Strona",
-  "share_pin": "{title} – {tagline} Graj za darmo online na {site}"
+  "share_pin": "{title} – {tagline} Graj za darmo online na {site}",
+  "install_title": "Pobierz darmową aplikację",
+  "install_text": "Gry otwierają się jednym dotknięciem, nawet offline. Bez sklepu z aplikacjami.",
+  "install_button": "Zainstaluj",
+  "install_ios": "Stuknij przycisk Udostępnij, a potem „Do ekranu początkowego”.",
+  "install_close": "Zamknij"
 }

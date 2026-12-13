@@ -194,8 +194,14 @@ button { font: inherit; color: inherit; }
 
 .mg-confetti { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 40; }
 
-.mg-chip.is-online { gap: 6px; padding: 7px 14px 7px 11px; background: var(--g-brand); color: var(--g-brand-ink); box-shadow: inset 0 -2px 0 var(--g-brand-edge); }
-.mg-chip.is-online:hover { background: var(--g-brand-edge); }
+/* the class is doubled so a game's own chip colours (".ld .mg-chip" and the like) never wash this button out */
+/* a deeper shade of the brand colour, so white text on it is easy to read in light and dark themes */
+.mg-chip.mg-chip.is-online, .mg-chip.mg-voice-join.is-invite {
+  background: var(--g-brand-edge); background: color-mix(in srgb, var(--g-brand) 72%, #000); color: #fff;
+  box-shadow: inset 0 -2px 0 color-mix(in srgb, var(--g-brand) 50%, #000);
+}
+.mg-chip.mg-chip.is-online { gap: 6px; padding: 7px 14px 7px 11px; }
+.mg-chip.mg-chip.is-online:hover { background: color-mix(in srgb, var(--g-brand) 62%, #000); }
 .mg-chip.is-online svg { width: 17px; height: 17px; flex: none; }
 .mg-chip.is-online[hidden] { display: none; }
 /* online play: invite card, waiting spinner, "friend is offline" bar */
@@ -221,7 +227,7 @@ button { font: inherit; color: inherit; }
 .mg-voice [hidden] { display: none; }
 .mg-voice-join { gap: 6px; padding: 7px 13px 7px 10px; }
 .mg-voice-join svg { width: 17px; height: 17px; flex: none; }
-.mg-voice-join.is-invite { background: var(--g-brand); color: var(--g-brand-ink); box-shadow: inset 0 -2px 0 var(--g-brand-edge); animation: mg-voice-call 1.6s ease-in-out infinite; }
+.mg-chip.mg-voice-join.is-invite { animation: mg-voice-call 1.6s ease-in-out infinite; }
 .mg-voice-join:disabled { opacity: .7; cursor: default; }
 .mg-voice-mute.is-off { color: #C2322B; }
 .mg-voice-mute:disabled { opacity: .55; cursor: default; }
@@ -236,6 +242,18 @@ button { font: inherit; color: inherit; }
   text-align: center; box-shadow: var(--g-shadow); pointer-events: none;
 }
 .mg-voice-note[hidden], .mg-voice-sink { display: none; }
+/* inside an app's own browser (Messenger, Facebook, Instagram): how to get voice chat */
+.mg-voice-app {
+  position: absolute; left: 50%; top: 58px; transform: translateX(-50%); z-index: 27; width: 340px; max-width: calc(100% - 20px); box-sizing: border-box;
+  background: var(--g-surface); color: var(--g-ink); padding: 12px 34px 12px 14px; border-radius: 16px; box-shadow: var(--g-shadow), inset 0 0 0 1.5px var(--g-line);
+  font-size: 14px; font-weight: 700; text-align: left;
+}
+.mg-voice-app[hidden] { display: none; }
+.mg-voice-app p { margin: 0 0 8px; line-height: 1.35; }
+.mg-voice-app .mg-voice-app-how { font-weight: 600; font-size: 13px; color: var(--g-muted); }
+.mg-voice-app .mg-row { justify-content: flex-start; gap: 8px; margin: 0; }
+.mg-voice-app a.mg-btn { text-decoration: none; }
+.mg-voice-app-x { position: absolute; top: 4px; right: 4px; width: 30px; height: 30px; border: 0; border-radius: 50%; background: none; color: var(--g-muted); font-size: 22px; line-height: 1; cursor: pointer; }
 @keyframes mg-voice-call { 50% { transform: scale(1.05); } }
 @media (max-width: 400px) {
   .mg-voice { gap: 4px; }

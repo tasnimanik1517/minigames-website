@@ -136,5 +136,10 @@
   "mood_word": "Game kata",
   "mood_word_sub": "{n} game kata",
   "site_nav": "Situs",
-  "share_pin": "{title} – {tagline} Main gratis online di {site}"
+  "share_pin": "{title} – {tagline} Main gratis online di {site}",
+  "install_title": "Dapatkan aplikasi gratis",
+  "install_text": "Game terbuka dengan sekali ketuk, bahkan saat offline. Tanpa toko aplikasi.",
+  "install_button": "Pasang",
+  "install_ios": "Ketuk tombol Bagikan, lalu “Tambah ke Layar Utama”.",
+  "install_close": "Tutup"
 }

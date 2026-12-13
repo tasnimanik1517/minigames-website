@@ -820,5 +820,9 @@
   "Your turn: play from {x}": "آپ کی باری: {x} کے پتوں سے چلیں",
   "{x} is choosing trump…": "{x} ترپ چن رہا ہے…",
   "{x} is offline…": "{x} آف لائن ہے…",
-  "{x} is thinking…": "{x} سوچ رہا ہے…"
+  "{x} is thinking…": "{x} سوچ رہا ہے…",
+  "Close": "بند کریں",
+  "Open in Chrome": "Chrome میں کھولیں",
+  "Voice chat does not work inside this app. To talk, open the game in your browser.": "اس ایپ کے اندر وائس چیٹ کام نہیں کرتی۔ بات کرنے کے لیے گیم اپنے براؤزر میں کھولیں۔",
+  "Tap ⋯ in this app and choose Open in browser, or copy the link and open it in Safari.": "اس ایپ میں ⋯ دبائیں اور Open in browser منتخب کریں، یا لنک کاپی کر کے Safari میں کھولیں۔"
 }

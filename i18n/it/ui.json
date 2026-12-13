@@ -136,5 +136,10 @@
   "mood_word": "Giochi di parole",
   "mood_word_sub": "{n} giochi di parole",
   "site_nav": "Sito",
-  "share_pin": "{title} – {tagline} Gioca gratis online su {site}"
+  "share_pin": "{title} – {tagline} Gioca gratis online su {site}",
+  "install_title": "Scarica l'app gratuita",
+  "install_text": "I giochi si aprono con un tocco, anche offline. Nessuno store necessario.",
+  "install_button": "Installa",
+  "install_ios": "Tocca il pulsante Condividi, poi “Aggiungi alla schermata Home”.",
+  "install_close": "Chiudi"
 }

@@ -136,5 +136,10 @@
   "mood_word": "ألعاب الكلمات",
   "mood_word_sub": "{n} لعبة كلمات",
   "site_nav": "الموقع",
-  "share_pin": "{title} – {tagline} العب مجانا اون لاين على {site}"
+  "share_pin": "{title} – {tagline} العب مجانا اون لاين على {site}",
+  "install_title": "احصل على التطبيق المجاني",
+  "install_text": "تُفتح الألعاب بلمسة واحدة، حتى دون اتصال. لا حاجة إلى متجر التطبيقات.",
+  "install_button": "تثبيت",
+  "install_ios": "اضغط على زر المشاركة، ثم «إضافة إلى الشاشة الرئيسية».",
+  "install_close": "إغلاق"
 }

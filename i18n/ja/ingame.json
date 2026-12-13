@@ -821,5 +821,9 @@
   "Your turn: play from {x}": "あなたの番：{x}の手札から出す",
   "{x} is choosing trump…": "{x}が切り札を選んでいます…",
   "{x} is offline…": "{x}はオフラインです…",
-  "{x} is thinking…": "{x}が考え中…"
+  "{x} is thinking…": "{x}が考え中…",
+  "Close": "閉じる",
+  "Open in Chrome": "Chrome で開く",
+  "Voice chat does not work inside this app. To talk, open the game in your browser.": "このアプリ内ではボイスチャットが使えません。話すにはブラウザでゲームを開いてください。",
+  "Tap ⋯ in this app and choose Open in browser, or copy the link and open it in Safari.": "このアプリの ⋯ をタップして「ブラウザで開く」を選ぶか、リンクをコピーして Safari で開いてください。"
 }

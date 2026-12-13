@@ -820,5 +820,9 @@
   "Your turn: play from {x}": "Tocca a te: gioca le carte di {x}",
   "{x} is choosing trump…": "{x} sceglie l'atout…",
   "{x} is offline…": "{x} è offline…",
-  "{x} is thinking…": "{x} sta pensando…"
+  "{x} is thinking…": "{x} sta pensando…",
+  "Close": "Chiudi",
+  "Open in Chrome": "Apri in Chrome",
+  "Voice chat does not work inside this app. To talk, open the game in your browser.": "La chat vocale non funziona dentro questa app. Per parlare, apri il gioco nel tuo browser.",
+  "Tap ⋯ in this app and choose Open in browser, or copy the link and open it in Safari.": "Tocca ⋯ in questa app e scegli Apri nel browser, oppure copia il link e aprilo in Safari."
 }

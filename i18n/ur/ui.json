@@ -136,5 +136,10 @@
   "mood_word": "ورڈ گیمز",
   "mood_word_sub": "{n} ورڈ گیمز",
   "site_nav": "سائٹ",
-  "share_pin": "{title} – {tagline} {site} پر مفت آن لائن کھیلیں"
+  "share_pin": "{title} – {tagline} {site} پر مفت آن لائن کھیلیں",
+  "install_title": "مفت ایپ حاصل کریں",
+  "install_text": "گیمز ایک ٹیپ میں کھلتی ہیں، آف لائن بھی۔ ایپ اسٹور کی ضرورت نہیں۔",
+  "install_button": "انسٹال کریں",
+  "install_ios": "شیئر بٹن دبائیں، پھر “Add to Home Screen” منتخب کریں۔",
+  "install_close": "بند کریں"
 }
