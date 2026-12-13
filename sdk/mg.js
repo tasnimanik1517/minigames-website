@@ -135,7 +135,10 @@
     var h = MG.h, n = Math.min(4, Math.max(2, cfg.seats || 2));
     var code = (online.code || randCode(6)).toUpperCase(), me = playerId();
     var ws = null, tries = 0, timer = 0, ping = 0, left = false, started = false, everConnected = false, gone = {};
-    var api = { seat: -1, seats: n, code: code, link: '', send: send, seal: seal, leave: leave, players: [] };
+    var api = { seat: -1, seats: n, code: code, link: '', send: send, seal: seal, leave: leave, players: [], signal: signal, on: on };
+    var subs = { sig: [], welcome: [], presence: [], leave: [] };
+    function on(type, fn) { if (subs[type]) subs[type].push(fn); }
+    function emit(type, a, b) { subs[type].forEach(function (fn) { try { fn(a, b); } catch (e) { /* a listener's error must not stop the game */ } }); }
     var u = pageUrl();
     api.link = u.protocol + '//' + u.host + gamePath() + '?room=' + code;
     online.code = code; setRoomInUrl(code);
@@ -227,7 +230,7 @@
           var first = !started; started = true; ov.hidden = true;
           if (cfg.onStart) cfg.onStart({ seat: api.seat, seats: n, log: m.log || [], resumed: !first });
         }
-        update();
+        update(); emit('welcome', m);
       } else if (m.t === 'left') {
         gone[m.seat] = true; update();
       } else if (m.t === 'presence') {
@@ -240,7 +243,9 @@
           if (cfg.onStart) cfg.onStart({ seat: api.seat, seats: n, log: [], resumed: false });
         }
         if (cfg.onPresence) cfg.onPresence(api.players);
-      } else if (m.t === 'msg') { if (cfg.onMsg) cfg.onMsg(m.d, m.from); }
+        emit('presence', api.players);
+      } else if (m.t === 'sig') { emit('sig', m.d, m.from); }
+      else if (m.t === 'msg') { if (cfg.onMsg) cfg.onMsg(m.d, m.from); }
       else if (m.t === 'unseal') { if (cfg.onUnseal) cfg.onUnseal(m.k, m.d); }
       else if (m.t === 'sealed') { if (cfg.onSealed) cfg.onSealed(m.k, m.from); }
     }
@@ -248,7 +253,11 @@
     // moves since the last new game, and when both players start the same one, the second is dropped.
     function send(d, newGame) { return raw(newGame ? { t: 'msg', d: d, reset: String(newGame) } : { t: 'msg', d: d }); }
     function seal(k, d) { return raw({ t: 'seal', k: String(k), d: d }); }
+    // signal: a message for one seat (or every seat when `to` is null) that the room passes on but never
+    // keeps, used to set up voice chat.
+    function signal(to, d) { return raw(typeof to === 'number' ? { t: 'sig', to: to, d: d } : { t: 'sig', d: d }); }
     function leave() {
+      emit('leave');
       raw({ t: 'bye' }); leftQuietly();
       try { if (ws) ws.close(1000, 'left'); } catch (e) { /* ignore */ }
       ov.remove(); bar.remove();
@@ -260,6 +269,244 @@
     return api;
   }
   online.code = roomMatch ? roomMatch[1].toUpperCase() : null;
+
+  /* ---------- voice chat: players talk to each other while they play online ----------
+   * Peer to peer (WebRTC): each player's microphone goes straight to every other player in the chat
+   * (a mesh; works well for up to 6 players). The game's online room only carries the set-up messages.
+   * A free public STUN server helps the browsers find each other; /api/ice adds a TURN relay when the
+   * site has one set up, for networks that block a direct link. */
+  var VOICE_ICONS = {
+    mic: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg>',
+    micOff: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 9.3V6a3 3 0 0 0-5.7-1.3M9 9v2a3 3 0 0 0 4.6 2.5M5.5 11a6.5 6.5 0 0 0 10.4 5.2M18.5 11c0 .8-.1 1.5-.4 2.2M12 17.5V21M3 3l18 18"/></svg>',
+    leave: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 14.5c4.8-4.6 12.2-4.6 17 0l-2.4 2.6-3.3-1.4v-2.6a10 10 0 0 0-5.6 0v2.6l-3.3 1.4Z" fill="currentColor"/></svg>',
+    speaker: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5Z" fill="currentColor"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg>'
+  };
+  var STUN = [{ urls: ['stun:stun.cloudflare.com:3478', 'stun:stun.l.google.com:19302'] }];
+  var iceAsk = null, iceAt = 0;
+  function iceServers() { // asked once, again after 5 hours (relay passwords last 6)
+    if (!iceAsk || Date.now() - iceAt > 5 * 3600 * 1000) {
+      iceAt = Date.now();
+      var ask;
+      try { ask = fetch('/api/ice', { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }); } catch (e) { ask = Promise.resolve(null); }
+      var slow = new Promise(function (res) { setTimeout(function () { res(null); }, 4000); }); // never keep a player waiting on it
+      iceAsk = Promise.race([ask, slow])
+        .then(function (j) { if (j && Array.isArray(j.iceServers) && j.iceServers.length) return j.iceServers; iceAt = 0; return STUN; }, function () { iceAt = 0; return STUN; });
+    }
+    return iceAsk;
+  }
+  /** Voice chat for an online game. net: what MG.online returned. cfg: { root } (where the notes show).
+   *  Returns { el, leave } : el holds the buttons for the game's top bar. */
+  function voice(net, cfg) {
+    cfg = cfg || {};
+    var h = MG.h, MAX = 6;
+    var on = false, joining = false, stream = null, muted = false, ice = STUN, peers = {}, others = {}, gone = false, noteTimer = 0;
+    var sid = randCode(8); // this voice chat on this page; a reload gets a new one, so the others know to call again
+    var el = h('div', { class: 'mg-voice' });
+    var joinBtn = h('button', { class: 'mg-chip mg-voice-join', type: 'button' });
+    var muteBtn = h('button', { class: 'mg-icon-btn mg-voice-mute', type: 'button', hidden: true });
+    var count = h('span', { class: 'mg-pill mg-voice-count', hidden: true });
+    var leaveBtn = h('button', { class: 'mg-icon-btn mg-voice-leave', type: 'button', hidden: true, 'aria-label': 'Leave voice chat', title: 'Leave voice chat', html: VOICE_ICONS.leave });
+    var note = h('div', { class: 'mg-voice-note', role: 'status', hidden: true });
+    var sink = h('div', { class: 'mg-voice-sink', hidden: true });
+    el.append(joinBtn, count, muteBtn, leaveBtn);
+    (cfg.root || document.body).append(note, sink);
+
+    function track() { return stream ? stream.getAudioTracks()[0] || null : null; }
+    function say(text, ms) {
+      clearTimeout(noteTimer);
+      note.textContent = text || ''; note.hidden = !text;
+      if (text) noteTimer = setTimeout(function () { note.hidden = true; }, ms || 6000);
+    }
+    function connected() { var n = 0; for (var k in peers) if (peers[k].live) n++; return n; }
+    function othersIn() { var n = 0; for (var k in others) n++; return n; }
+    function render() {
+      if (gone) return;
+      joinBtn.hidden = on; muteBtn.hidden = !on; leaveBtn.hidden = !on; count.hidden = !on;
+      joinBtn.disabled = joining;
+      var waiting = othersIn();
+      joinBtn.classList.toggle('is-invite', !joining && waiting > 0);
+      joinBtn.innerHTML = VOICE_ICONS.mic + '<span></span>';
+      joinBtn.lastChild.textContent = joining ? 'Connecting…' : waiting > 0 ? 'Join voice chat' : 'Voice chat';
+      joinBtn.setAttribute('aria-label', joining ? 'Connecting…' : waiting > 0 ? 'Join voice chat' : 'Start voice chat');
+      if (on) {
+        var off = !track() || muted;
+        muteBtn.innerHTML = off ? VOICE_ICONS.micOff : VOICE_ICONS.mic;
+        muteBtn.classList.toggle('is-off', off);
+        muteBtn.disabled = !track();
+        var lbl = !track() ? 'Microphone off' : muted ? 'Turn microphone on' : 'Mute microphone';
+        muteBtn.setAttribute('aria-label', lbl); muteBtn.setAttribute('title', lbl);
+        count.innerHTML = VOICE_ICONS.speaker + '<b></b>';
+        count.lastChild.textContent = String(connected());
+        count.setAttribute('title', 'Players you can hear'); count.setAttribute('aria-label', 'Players you can hear: ' + connected());
+      }
+    }
+
+    /* one connection per other player */
+    function drop(seat) {
+      var p = peers[seat]; if (!p) return;
+      delete peers[seat]; clearTimeout(p.fix);
+      try { p.pc.close(); } catch (e) { /* closed */ }
+      if (p.audio) { p.audio.srcObject = null; p.audio.remove(); }
+      render();
+    }
+    function peer(seat, id) {
+      drop(seat);
+      var pc = new RTCPeerConnection({ iceServers: ice });
+      var p = peers[seat] = { pc: pc, id: id || randCode(6), sid: others[seat] || '', audio: null, wait: [], live: false, tries: 0, fix: 0 };
+      pc.onicecandidate = function (e) { if (e.candidate && peers[seat] === p) net.signal(seat, { k: 'ice', i: p.id, c: e.candidate.toJSON ? e.candidate.toJSON() : { candidate: e.candidate.candidate, sdpMid: e.candidate.sdpMid, sdpMLineIndex: e.candidate.sdpMLineIndex } }); };
+      pc.ontrack = function (e) {
+        if (peers[seat] !== p) return;
+        if (!p.audio) { p.audio = h('audio', { autoplay: true, playsinline: true }); sink.append(p.audio); }
+        p.audio.srcObject = e.streams && e.streams[0] ? e.streams[0] : new MediaStream([e.track]);
+        play(p.audio);
+      };
+      pc.onconnectionstatechange = function () {
+        if (peers[seat] !== p) return;
+        var st = pc.connectionState;
+        p.live = st === 'connected';
+        clearTimeout(p.fix);
+        if (st === 'connected') p.tries = 0;
+        else if (st === 'disconnected' || st === 'failed') mend(seat, p, st === 'failed' ? 300 : 2500);
+        render();
+      };
+      return p;
+    }
+    // A dropped link: the player with the lower seat first restarts the network path on the same call
+    // (voices come back in a second or two); if that does not work, both start a fresh call.
+    function mend(seat, p, wait) {
+      clearTimeout(p.fix);
+      p.fix = setTimeout(function () {
+        if (peers[seat] !== p || p.pc.connectionState === 'connected') return;
+        p.tries++;
+        if (p.tries <= 2) {
+          if (net.seat < seat && p.pc.signalingState === 'stable') offer(seat, p, true);
+          mend(seat, p, 4000);
+        } else {
+          drop(seat);
+          if (on && others[seat]) net.signal(seat, { k: 'join', s: sid });
+        }
+      }, wait);
+    }
+    function useMic(pc) {
+      pc.getTransceivers().forEach(function (t) {
+        if (t.stopped || !t.sender) return;
+        try { t.direction = 'sendrecv'; } catch (e) { /* ignore */ }
+        t.sender.replaceTrack(track()).catch(function () { /* ignore */ });
+      });
+    }
+    function call(seat) { // the player with the lower seat makes the offer
+      var p = peer(seat), pc = p.pc;
+      pc.addTransceiver('audio', { direction: 'sendrecv' });
+      useMic(pc);
+      offer(seat, p, false);
+    }
+    function offer(seat, p, restart) {
+      var pc = p.pc;
+      pc.createOffer(restart ? { iceRestart: true } : undefined).then(function (o) { return pc.setLocalDescription({ type: 'offer', sdp: tune(o.sdp) }); })
+        .then(function () { if (peers[seat] === p) net.signal(seat, { k: 'offer', i: p.id, s: pc.localDescription.sdp, r: restart ? 1 : 0 }); })
+        .catch(function () { if (peers[seat] === p && !restart) drop(seat); });
+    }
+    function answer(seat, id, sdp, restart) {
+      var old = peers[seat];
+      var p = restart && old && old.id === id && old.pc.signalingState === 'stable' ? old : peer(seat, id), pc = p.pc;
+      pc.setRemoteDescription({ type: 'offer', sdp: sdp })
+        .then(function () { useMic(pc); flush(p); return pc.createAnswer(); })
+        .then(function (a) { return pc.setLocalDescription({ type: 'answer', sdp: tune(a.sdp) }); })
+        .then(function () { if (peers[seat] === p) net.signal(seat, { k: 'answer', i: p.id, s: pc.localDescription.sdp }); })
+        .catch(function () { if (peers[seat] === p) drop(seat); });
+    }
+    // Opus for speech: forward error correction (a lost packet is rebuilt from the next one), steady
+    // bitrate, mono. Keeps voices clear on a weak mobile connection.
+    function tune(sdp) {
+      var m = /a=rtpmap:(\d+) opus\/48000/i.exec(sdp); if (!m) return sdp;
+      var re = new RegExp('a=fmtp:' + m[1] + ' ([^\r\n]*)');
+      var want = { useinbandfec: '1', usedtx: '0', stereo: '0', maxaveragebitrate: '32000' };
+      if (re.test(sdp)) return sdp.replace(re, function (all, params) {
+        var have = {}; params.split(';').forEach(function (kv) { var i = kv.indexOf('='); if (i > 0) have[kv.slice(0, i).trim()] = kv.slice(i + 1).trim(); });
+        for (var k in want) have[k] = want[k];
+        return 'a=fmtp:' + m[1] + ' ' + Object.keys(have).map(function (k) { return k + '=' + have[k]; }).join(';');
+      });
+      return sdp.replace(/(a=rtpmap:\d+ opus\/48000[^\r\n]*\r?\n)/i, '$1a=fmtp:' + m[1] + ' minptime=10;useinbandfec=1;usedtx=0;stereo=0;maxaveragebitrate=32000\r\n');
+    }
+    function flush(p) { var w = p.wait; p.wait = []; w.forEach(function (c) { p.pc.addIceCandidate(c).catch(function () { /* ignore */ }); }); }
+    function link(seat) { if (on && net.seat >= 0 && net.seat < seat) call(seat); }
+    function play(a) {
+      var pr; try { pr = a.play(); } catch (e) { /* ignore */ }
+      if (pr && pr.catch) pr.catch(function () { // the browser wants a tap before it plays sound
+        say('Tap the game to hear the other players.', 9000);
+        var go = function () { document.removeEventListener('pointerdown', go, true); note.hidden = true; [].forEach.call(sink.querySelectorAll('audio'), function (x) { try { x.play(); } catch (e) { /* ignore */ } }); };
+        document.addEventListener('pointerdown', go, true);
+      });
+    }
+
+    net.on('sig', function (d, from) {
+      if (gone || !d || typeof from !== 'number' || from === net.seat || from < 0 || from >= MAX) return;
+      var their = typeof d.s === 'string' && d.s.length <= 12 ? d.s : '1', cur = peers[from];
+      if (d.k === 'join') {
+        var was = others[from]; others[from] = their;
+        if (!on) { if (!was) say('A player joined voice chat. Tap the microphone to join.', 7000); render(); return; }
+        net.signal(from, { k: 'here', s: sid });
+        // the same voice chat coming back after a blip keeps its call; a new one (a reload) gets a new call
+        var keep = cur && cur.sid === their && cur.pc.connectionState !== 'failed' && cur.pc.connectionState !== 'closed';
+        if (!keep) { drop(from); link(from); }
+        render();
+      }
+      else if (d.k === 'here') { var fresh = others[from] !== their; others[from] = their; if (on && (fresh || !cur)) link(from); render(); }
+      else if (d.k === 'bye') { delete others[from]; drop(from); render(); }
+      else if (d.k === 'who') { if (on) net.signal(from, { k: 'here', s: sid }); }
+      else if (!on) return;
+      else if (d.k === 'offer' && typeof d.s === 'string' && typeof d.i === 'string') { if (!others[from]) others[from] = '1'; answer(from, d.i, d.s, !!d.r); }
+      else if (d.k === 'answer' && typeof d.s === 'string' && cur && cur.id === d.i) {
+        cur.pc.setRemoteDescription({ type: 'answer', sdp: d.s }).then(function () { flush(cur); }).catch(function () { if (peers[from] === cur) drop(from); });
+      } else if (d.k === 'ice' && d.c && cur && cur.id === d.i) {
+        if (cur.pc.remoteDescription) cur.pc.addIceCandidate(d.c).catch(function () { /* ignore */ }); else cur.wait.push(d.c);
+      }
+    });
+    // After (re)connecting to the room: find who is talking, or say we are. Calls that are still up stay
+    // up, because voice goes straight between the players and not through the room.
+    net.on('welcome', function () { net.signal(null, on ? { k: 'join', s: sid } : { k: 'who' }); });
+    net.on('presence', function (seats) { // someone who left the room: end calls that are not working
+      (seats || []).forEach(function (s) { if (!s.online && !(peers[s.seat] && peers[s.seat].live)) { delete others[s.seat]; drop(s.seat); } });
+      render();
+    });
+    net.on('leave', function () { leave(); destroy(); });
+
+    function join() {
+      if (on || joining || gone) return;
+      if (!window.RTCPeerConnection) { say('Voice chat does not work in this browser.'); return; }
+      joining = true; render();
+      var md = navigator.mediaDevices;
+      var mic = md && md.getUserMedia ? md.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true }, video: false }) : Promise.reject({ name: 'NotSupportedError' });
+      var why = '';
+      Promise.all([iceServers(), mic.then(function (s) { return s; }, function (e) { why = (e && e.name) || ''; return null; })]).then(function (r) {
+        joining = false;
+        if (gone) { if (r[1]) r[1].getTracks().forEach(function (t) { t.stop(); }); return; }
+        ice = r[0]; stream = r[1]; muted = false; on = true;
+        if (!stream) say(/^(NotAllowed|Security)Error$/.test(why) ? 'Microphone blocked. You can still listen. To talk, allow the microphone for this site in your browser.' : 'No microphone found. You can still listen to the other players.', 9000);
+        else say('Voice chat is on. The others hear you once they join.', 5000);
+        net.signal(null, { k: 'join', s: sid });
+        MG.event('voice_join', { mic: !!stream });
+        render();
+      });
+    }
+    function leave() {
+      if (!on) return;
+      on = false; net.signal(null, { k: 'bye' });
+      for (var k in peers) drop(+k);
+      if (stream) stream.getTracks().forEach(function (t) { t.stop(); });
+      stream = null; muted = false; say(''); render();
+    }
+    function destroy() { gone = true; for (var k in peers) drop(+k); el.remove(); note.remove(); sink.remove(); }
+    joinBtn.addEventListener('click', function () { MG.sfx.tap(); join(); });
+    leaveBtn.addEventListener('click', function () { MG.sfx.tap(); leave(); });
+    muteBtn.addEventListener('click', function () {
+      var t = track(); if (!t) return;
+      muted = !muted; t.enabled = !muted; MG.sfx.tap(); render();
+    });
+    window.addEventListener('pagehide', function () { if (on) net.signal(null, { k: 'bye' }); });
+    render();
+    return { el: el, leave: leave };
+  }
 
   var MG = {
     slug: slug,
@@ -473,6 +720,8 @@
      *          onPresence(seats)    [{ seat, online }],
      *          onLeave()            the player chose to stop playing online } */
     online: online,
+    /** Voice chat for an online game: MG.voice(net, { root }) -> { el, leave }. See voice() above. */
+    voice: voice,
     /** The "Play online" chip that sits next to the options chip. */
     onlineButton: function (onClick) {
       var b = MG.h('button', { class: 'mg-chip is-online', type: 'button', 'aria-label': 'Play online with a friend',

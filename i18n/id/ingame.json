@@ -724,5 +724,26 @@
  "_skip": [
   "{x} ms",
   "{x} vs {x}"
- ]
+ ],
+ "A player joined voice chat. Tap the microphone to join.": "Ada pemain yang masuk obrolan suara. Ketuk mikrofon untuk ikut.",
+ "Back": "Kembali",
+ "Each player plays on their own phone or computer, and you can talk to each other with voice chat while you play.": "Setiap pemain main di HP atau komputernya sendiri, dan kalian bisa ngobrol lewat obrolan suara sambil main.",
+ "Join voice chat": "Ikut obrolan suara",
+ "Leave voice chat": "Keluar dari obrolan suara",
+ "Make the invite link": "Buat link undangan",
+ "Microphone blocked. You can still listen. To talk, allow the microphone for this site in your browser.": "Mikrofon diblokir. Kamu tetap bisa mendengar. Untuk bicara, izinkan mikrofon untuk situs ini di browsermu.",
+ "Microphone off": "Mikrofon mati",
+ "Mute microphone": "Bisukan mikrofon",
+ "No microphone found. You can still listen to the other players.": "Mikrofon tidak ditemukan. Kamu tetap bisa mendengar pemain lain.",
+ "Online with friends": "Online bersama teman",
+ "Players you can hear": "Pemain yang terdengar",
+ "Players you can hear: {x}": "Pemain yang terdengar: {x}",
+ "Start voice chat": "Mulai obrolan suara",
+ "Tap the game to hear the other players.": "Ketuk game untuk mendengar pemain lain.",
+ "Turn microphone on": "Nyalakan mikrofon",
+ "Voice chat": "Obrolan suara",
+ "Voice chat does not work in this browser.": "Obrolan suara tidak bisa dipakai di browser ini.",
+ "Voice chat is on. The others hear you once they join.": "Obrolan suara aktif. Pemain lain akan mendengarmu begitu mereka ikut.",
+ "Waiting for players…": "Menunggu pemain…",
+ "{x} rolled {x}: choosing a token…": "{x} dapat {x}: memilih bidak…"
 }

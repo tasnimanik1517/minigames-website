@@ -2,10 +2,10 @@
   "title": "Kızma Birader",
   "aka": ["kızma birader oyna", "kızma birader online", "kızma birader oyunu", "ludo", "ludo oyna", "ludo online", "ludo king", "bilgisayara karşı kızma birader", "arkadaşlarla kızma birader", "ludu"],
   "seoTitle": "Kızma Birader – Ücretsiz Online Ludo Oyna",
-  "description": "Kızma Birader'i ücretsiz oyna: zarı at, dört piyonunu eve yarıştır, rakiplerini kır. Bilgisayara ya da aynı cihazda 2–4 arkadaşına karşı. İndirme yok.",
+  "description": "Kızma Birader'i ücretsiz oyna: dört piyonunu eve yarıştır, rakiplerini kır. Bilgisayara karşı, bağlantıyla sesli sohbetli 2–4 arkadaşla ya da aynı cihazda.",
   "tagline": "6 at, tahtayı dolaş, dört piyonunu da eve getir.",
   "time": "10–20 dk",
-  "lede": "Herkesin çocukluğundan bildiği aile oyunu, tarayıcında ücretsiz. Zarı at, 6 ile piyonlarını çıkar, tahtanın etrafında yarıştır ve dördünü de herkesten önce eve getir. Bir rakibin üstüne gelip onu evine geri gönder ya da kimsenin dokunamayacağı bir yıldıza saklan. Bilgisayara karşı bir ya da üç rakiple oyna veya telefonu aynı cihazda iki, üç ya da dört arkadaş arasında elden ele dolaştır.",
+  "lede": "Herkesin çocukluğundan bildiği aile oyunu, tarayıcında ücretsiz. Zarı at, 6 ile piyonlarını çıkar, tahtanın etrafında yarıştır ve dördünü de herkesten önce eve getir. Bir rakibin üstüne gelip onu evine geri gönder ya da kimsenin dokunamayacağı bir yıldıza saklan. Bilgisayara karşı bir ya da üç rakiple oyna veya telefonu aynı cihazda iki, üç ya da dört arkadaş arasında elden ele dolaştır. Arkadaşlarınla online da oynayabilirsin; herkes kendi telefonunda oynar, oynarken sesli sohbetle konuşursunuz.",
   "controls": [
     ["Zara dokun ya da Space tuşuna bas", "Zarı at"],
     ["Parlayan bir piyona dokun", "O piyonu ilerlet"],
@@ -41,7 +41,8 @@
       "dl": [
         ["Sen ve bilgisayar", "Kırmızı piyonlarla, karşında oturan sarı renkli bir bilgisayar oyuncusuna karşı oynarsın. Bilgisayar akıllıca oynar: fırsat buldukça kırar ve piyonlarını güvende tutar."],
         ["Sen ve 3 bilgisayar", "Üç bilgisayar oyuncusuna karşı dört renkli tam bir oyun. Tahtada daha çok piyon, daha çok kırma ve daha çok kargaşa demek."],
-        ["2, 3 ya da 4 oyuncu", "Herkes aynı telefon, tablet ya da bilgisayarda oynar ve zarı sırayla atar. Mesajın yanındaki noktanın rengi sıranın kimde olduğunu gösterir."]
+        ["2, 3 ya da 4 oyuncu", "Herkes aynı telefon, tablet ya da bilgisayarda oynar ve zarı sırayla atar. Mesajın yanındaki noktanın rengi sıranın kimde olduğunu gösterir."],
+        ["Arkadaşlarla online", "2, 3 ya da 4 oyuncu için bir davet bağlantısı oluştur ve arkadaşlarına gönder. Herkes kendi telefonunda ya da bilgisayarında oynar, oyunun üstündeki Sesli sohbet düğmesiyle konuşabilirsiniz."]
       ]
     },
     {
@@ -71,7 +72,8 @@
     {
       "h": "Sorular",
       "faq": [
-        ["Kızma Birader'i arkadaşlarımla oynayabilir miyim?", "Evet. 2, 3 ya da 4 oyuncuyu seç ve aynı cihazda sırayla oynayın. Her oyuncu kendi sırasında zara, sonra ilerletmek istediği piyona dokunur."],
+        ["Kızma Birader'i arkadaşlarımla oynayabilir miyim?", "Evet. Online oyna'yı seç, bir davet bağlantısı oluştur ve arkadaşlarına gönder; böylece herkes kendi telefonunda ya da bilgisayarında oynar. Ya da 2, 3 veya 4 oyuncuyu seçip aynı cihazda sırayla oynayın."],
+        ["Oynarken birbirimizle konuşabilir miyiz?", "Evet. Online oyunda üstteki Sesli sohbet'e dokun ve mikrofona izin ver. Sesiniz doğrudan cihazlarınız arasında gider; ücretsizdir, uygulama ya da hesap gerekmez ve mikrofonunu istediğin an sessize alabilirsin."],
         ["Kızma Birader'i bilgisayara karşı oynayabilir miyim?", "Evet. Bir ya da üç bilgisayar oyuncusuna karşı oynamayı seç. Bilgisayar fırsat buldukça piyonlarını kırar, dikkatli ol."],
         ["Başlamak için 6 atmam gerekiyor mu?", "Evet. Bir piyon evinden ancak 6 atınca çıkabilir ve her 6 sana bir zar hakkı daha verir."],
         ["Hangi kareler güvenli?", "Renkli başlangıç kareleri ve gri yıldızla işaretli kareler. Güvenli karedeki bir piyon kırılamaz."],

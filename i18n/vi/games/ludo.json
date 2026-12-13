@@ -2,10 +2,10 @@
   "title": "Cờ Cá Ngựa",
   "aka": ["cờ cá ngựa online", "chơi cờ cá ngựa", "cờ cá ngựa với máy", "cờ cá ngựa 4 người", "ludo", "ludo online", "ludo king", "cờ ludo"],
   "seoTitle": "Cờ Cá Ngựa – Chơi Ludo Online Miễn Phí với Máy hoặc Bạn Bè",
-  "description": "Chơi Cờ Cá Ngựa miễn phí: gieo xúc xắc, đưa bốn quân về chuồng và đá quân đối thủ. Đấu với máy hoặc 2–4 bạn trên một máy. Không cần tải.",
+  "description": "Chơi Cờ Cá Ngựa miễn phí: đưa bốn quân về chuồng và đá quân đối thủ. Đấu với máy, với 2–4 bạn qua link kèm trò chuyện thoại, hoặc trên một máy.",
   "tagline": "Gieo được 6, chạy quanh bàn cờ, đưa cả bốn quân về đích.",
   "time": "10–20 phút",
-  "lede": "Trò chơi bàn cờ gia đình mà ai cũng từng chơi hồi nhỏ, miễn phí ngay trên trình duyệt. Gieo xúc xắc, ra quân bằng một con 6, chạy vòng quanh bàn cờ và đưa cả bốn quân về đích trước mọi người. Đứng đúng ô quân đối thủ là đá nó về chuồng, hoặc nấp trên ô ngôi sao nơi không ai đụng được bạn. Đấu với máy, một hoặc ba đối thủ, hoặc chuyền điện thoại cho hai, ba hay bốn người bạn trên cùng một thiết bị.",
+  "lede": "Trò chơi bàn cờ gia đình mà ai cũng từng chơi hồi nhỏ, miễn phí ngay trên trình duyệt. Gieo xúc xắc, ra quân bằng một con 6, chạy vòng quanh bàn cờ và đưa cả bốn quân về đích trước mọi người. Đứng đúng ô quân đối thủ là đá nó về chuồng, hoặc nấp trên ô ngôi sao nơi không ai đụng được bạn. Đấu với máy, một hoặc ba đối thủ, hoặc chuyền điện thoại cho hai, ba hay bốn người bạn trên cùng một thiết bị. Bạn cũng có thể chơi trực tuyến với bạn bè, mỗi người trên điện thoại của mình, và nói chuyện qua trò chuyện thoại trong lúc chơi.",
   "controls": [
     ["Chạm vào xúc xắc, hoặc nhấn Space", "Gieo xúc xắc"],
     ["Chạm vào quân đang phát sáng", "Di chuyển quân đó"],
@@ -38,7 +38,8 @@
       "dl": [
         ["Bạn đấu với máy", "Bạn cầm quân đỏ đấu với một người chơi máy cầm quân vàng, ngồi đối diện. Máy chơi khá hợp lý: đá quân khi có thể và giữ quân của mình an toàn."],
         ["Bạn đấu với 3 máy", "Một ván đủ bốn màu với ba người chơi máy. Càng nhiều quân trên bàn thì càng nhiều lần đá quân và càng hỗn loạn."],
-        ["2, 3 hoặc 4 người chơi", "Mọi người chơi chung trên một điện thoại, máy tính bảng hay máy tính và thay phiên nhau gieo. Màu của chấm tròn cạnh dòng thông báo cho biết đang đến lượt ai."]
+        ["2, 3 hoặc 4 người chơi", "Mọi người chơi chung trên một điện thoại, máy tính bảng hay máy tính và thay phiên nhau gieo. Màu của chấm tròn cạnh dòng thông báo cho biết đang đến lượt ai."],
+        ["Trực tuyến với bạn bè", "Tạo link mời cho 2, 3 hoặc 4 người chơi rồi gửi cho bạn bè. Mỗi người chơi trên điện thoại hoặc máy tính của mình, và các bạn có thể nói chuyện bằng nút Trò chuyện thoại ở phía trên trò chơi."]
       ]
     },
     {
@@ -68,7 +69,8 @@
     {
       "h": "Câu hỏi thường gặp",
       "faq": [
-        ["Có chơi Cờ Cá Ngựa với bạn bè được không?", "Được. Chọn 2, 3 hoặc 4 người chơi và thay phiên nhau trên cùng một thiết bị. Đến lượt ai thì người đó chạm vào xúc xắc rồi chạm vào quân muốn đi."],
+        ["Có chơi Cờ Cá Ngựa với bạn bè được không?", "Được. Chọn Chơi trực tuyến, tạo link mời rồi gửi cho bạn bè, như vậy mỗi người chơi trên điện thoại hoặc máy tính của mình. Hoặc chọn 2, 3 hoặc 4 người chơi và thay phiên nhau trên cùng một thiết bị."],
+        ["Chúng tôi có thể nói chuyện trong lúc chơi không?", "Được. Trong ván trực tuyến, chạm vào Trò chuyện thoại ở phía trên và cho phép micro. Giọng nói đi thẳng giữa các thiết bị của các bạn, miễn phí, không cần ứng dụng hay tài khoản, và bạn có thể tắt tiếng micro bất cứ lúc nào."],
         ["Có chơi Cờ Cá Ngựa với máy được không?", "Được. Chọn đấu với một hoặc ba người chơi máy. Máy sẽ đá quân bạn khi có thể, nên hãy cẩn thận."],
         ["Có cần con 6 để ra quân không?", "Có. Quân chỉ rời chuồng khi gieo được 6, và mỗi lần ra 6 bạn được gieo thêm một lần."],
         ["Ô nào là ô an toàn?", "Các ô xuất phát có màu và các ô có ngôi sao xám. Quân đứng trên ô an toàn không thể bị đá."],
