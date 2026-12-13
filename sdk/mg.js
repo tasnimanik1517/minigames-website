@@ -119,6 +119,11 @@
       w.history.replaceState(w.history.state, '', u.pathname + u.search + u.hash);
     } catch (e) { /* ignore */ }
   }
+  function gamePath() { // the game's page in the language being played, so a friend who opens the link gets that language too
+    try { var pp = window.parent.location.pathname; if (inFrame && /\/$/.test(pp) && pp.indexOf('/' + slug + '/') >= 0) return pp; } catch (e) { /* other origin */ }
+    var hl = /[?&]hl=([a-z-]+)/.exec(location.search);
+    return '/' + (hl ? hl[1] + '/' : '') + slug + '/';
+  }
   function playerId() { // one id per browser tab: two tabs are two players
     var k = 'mg:player', v = null;
     try { v = sessionStorage.getItem(k); if (!v) { v = randCode(20); sessionStorage.setItem(k, v); } } catch (e) { v = v || randCode(20); }
@@ -132,7 +137,7 @@
     var ws = null, tries = 0, timer = 0, ping = 0, left = false, started = false, everConnected = false, gone = {};
     var api = { seat: -1, seats: n, code: code, link: '', send: send, seal: seal, leave: leave, players: [] };
     var u = pageUrl();
-    api.link = u.protocol + '//' + u.host + '/' + slug + '/?room=' + code;
+    api.link = u.protocol + '//' + u.host + gamePath() + '?room=' + code;
     online.code = code; setRoomInUrl(code);
 
     /* the invite / waiting card and the "friend is offline" bar */
