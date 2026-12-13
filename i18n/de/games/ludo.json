@@ -2,10 +2,10 @@
   "title": "Ludo",
   "aka": ["ludo", "ludo online", "ludo spielen", "mensch ärgere dich nicht", "mensch ärgere dich nicht online", "eile mit weile", "ludo gegen computer", "ludo mit freunden", "ludo king", "ludu"],
   "seoTitle": "Ludo – Gratis online gegen Computer oder Freunde",
-  "description": "Spiel Ludo gratis online: Würfle, bring deine vier Figuren ins Ziel und schlag deine Gegner. Gegen den Computer oder mit 2–4 Freunden an einem Gerät.",
+  "description": "Spiel Ludo gratis online: Bring deine vier Figuren ins Ziel und schlag Gegner. Gegen den Computer, mit 2–4 Freunden per Link mit Sprachchat oder an einem Gerät.",
   "tagline": "Würfle eine 6, lauf ums Brett und bring alle vier Figuren ins Ziel.",
   "time": "10–20 min",
-  "lede": "Das Familien-Brettspiel, mit dem alle aufgewachsen sind, gratis in deinem Browser. Würfle, bring deine Figuren mit einer 6 ins Spiel, lauf mit ihnen ums Brett und bring alle vier vor allen anderen ins Ziel. Landest du auf einem Gegner, schickst du ihn zurück ins Haus, oder du versteckst dich auf einem Stern, wo dir niemand etwas kann. Spiel gegen einen oder drei Computergegner, oder reicht das Handy zwischen zwei, drei oder vier Freunden an einem Gerät weiter.",
+  "lede": "Das Familien-Brettspiel, mit dem alle aufgewachsen sind, gratis in deinem Browser. Würfle, bring deine Figuren mit einer 6 ins Spiel, lauf mit ihnen ums Brett und bring alle vier vor allen anderen ins Ziel. Landest du auf einem Gegner, schickst du ihn zurück ins Haus, oder du versteckst dich auf einem Stern, wo dir niemand etwas kann. Spiel gegen einen oder drei Computergegner, oder reicht das Handy zwischen zwei, drei oder vier Freunden an einem Gerät weiter. Du kannst auch online mit Freunden spielen, jeder auf seinem eigenen Handy, und euch beim Spielen im Sprachchat unterhalten.",
   "controls": [
     ["Auf den Würfel tippen oder Space drücken", "Würfeln"],
     ["Auf eine leuchtende Figur tippen", "Diese Figur ziehen"],
@@ -38,7 +38,8 @@
       "dl": [
         ["Du gegen den Computer", "Du spielst Rot gegen einen Computerspieler in Gelb, der dir gegenübersitzt. Der Computer spielt vernünftig: Er schlägt, wenn er kann, und hält seine Figuren in Sicherheit."],
         ["Du gegen 3 Computer", "Ein volles Spiel mit vier Farben gegen drei Computerspieler. Mehr Figuren auf dem Brett heißt mehr Rauswürfe und mehr Chaos."],
-        ["2, 3 oder 4 Spieler", "Alle spielen am selben Handy, Tablet oder Computer und würfeln abwechselnd. Die Farbe des Punkts neben der Meldung zeigt, wer dran ist."]
+        ["2, 3 oder 4 Spieler", "Alle spielen am selben Handy, Tablet oder Computer und würfeln abwechselnd. Die Farbe des Punkts neben der Meldung zeigt, wer dran ist."],
+        ["Online mit Freunden", "Erstelle einen Einladungslink für 2, 3 oder 4 Spieler und schick ihn deinen Freunden. Jeder spielt auf seinem eigenen Handy oder Computer, und mit der Taste Sprachchat oben im Spiel könnt ihr miteinander reden."]
       ]
     },
     {
@@ -68,7 +69,8 @@
     {
       "h": "Fragen",
       "faq": [
-        ["Kann ich Ludo mit Freunden spielen?", "Ja. Wähl 2, 3 oder 4 Spieler und spielt abwechselnd am selben Gerät. Wer dran ist, tippt auf den Würfel und dann auf die Figur, die er ziehen will."],
+        ["Kann ich Ludo mit Freunden spielen?", "Ja. Wähle Online spielen, erstelle einen Einladungslink und schick ihn deinen Freunden, dann spielt jeder auf seinem eigenen Handy oder Computer. Oder wähle 2, 3 oder 4 Spieler und spielt abwechselnd an einem Gerät."],
+        ["Können wir beim Spielen miteinander reden?", "Ja. Tippe in einem Online-Spiel oben auf Sprachchat und erlaube das Mikrofon. Eure Stimmen gehen direkt zwischen euren Geräten hin und her, kostenlos, ohne App und ohne Konto, und du kannst dein Mikrofon jederzeit stummschalten."],
         ["Kann ich Ludo gegen den Computer spielen?", "Ja. Du kannst gegen einen oder drei Computerspieler antreten. Der Computer schlägt deine Figuren, wenn er kann, also pass auf."],
         ["Brauche ich eine 6 zum Start?", "Ja. Eine Figur kann ihr Haus nur mit einer 6 verlassen, und jede 6 bringt dir einen weiteren Wurf."],
         ["Welche Felder sind sicher?", "Die farbigen Startfelder und die Felder mit einem grauen Stern. Eine Figur auf einem sicheren Feld kann nicht geschlagen werden."],

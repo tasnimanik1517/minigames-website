@@ -724,5 +724,26 @@
  "_skip": [
   "{x} ms",
   "{x} vs {x}"
- ]
+ ],
+ "A player joined voice chat. Tap the microphone to join.": "एक खिलाड़ी वॉइस चैट में आया है। जुड़ने के लिए माइक्रोफ़ोन पर टैप करें।",
+ "Back": "वापस",
+ "Each player plays on their own phone or computer, and you can talk to each other with voice chat while you play.": "हर खिलाड़ी अपने फ़ोन या कंप्यूटर पर खेलता है, और खेलते हुए आप वॉइस चैट से एक-दूसरे से बात कर सकते हैं।",
+ "Join voice chat": "वॉइस चैट में जुड़ें",
+ "Leave voice chat": "वॉइस चैट छोड़ें",
+ "Make the invite link": "न्योता लिंक बनाएँ",
+ "Microphone blocked. You can still listen. To talk, allow the microphone for this site in your browser.": "माइक्रोफ़ोन बंद है। आप फिर भी सुन सकते हैं। बोलने के लिए ब्राउज़र में इस साइट को माइक्रोफ़ोन की अनुमति दें।",
+ "Microphone off": "माइक्रोफ़ोन बंद",
+ "Mute microphone": "माइक्रोफ़ोन म्यूट करें",
+ "No microphone found. You can still listen to the other players.": "कोई माइक्रोफ़ोन नहीं मिला। आप फिर भी दूसरों को सुन सकते हैं।",
+ "Online with friends": "दोस्तों के साथ ऑनलाइन",
+ "Players you can hear": "जिन्हें आप सुन पा रहे हैं",
+ "Players you can hear: {x}": "जिन्हें आप सुन पा रहे हैं: {x}",
+ "Start voice chat": "वॉइस चैट शुरू करें",
+ "Tap the game to hear the other players.": "दूसरों को सुनने के लिए गेम पर टैप करें।",
+ "Turn microphone on": "माइक्रोफ़ोन चालू करें",
+ "Voice chat": "वॉइस चैट",
+ "Voice chat does not work in this browser.": "इस ब्राउज़र में वॉइस चैट नहीं चलती।",
+ "Voice chat is on. The others hear you once they join.": "वॉइस चैट चालू है। दूसरे जुड़ते ही आपको सुनेंगे।",
+ "Waiting for players…": "खिलाड़ियों का इंतज़ार…",
+ "{x} rolled {x}: choosing a token…": "{x} का {x} आया: गोटी चुन रहा है…"
 }

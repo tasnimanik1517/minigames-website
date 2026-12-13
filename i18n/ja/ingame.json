@@ -725,5 +725,26 @@
  "_skip": [
   "{x} ms",
   "{x} vs {x}"
- ]
+ ],
+ "A player joined voice chat. Tap the microphone to join.": "ボイスチャットに参加したプレイヤーがいます。マイクをタップして参加しましょう。",
+ "Back": "戻る",
+ "Each player plays on their own phone or computer, and you can talk to each other with voice chat while you play.": "それぞれ自分のスマホやパソコンで遊びます。遊びながらボイスチャットで話せます。",
+ "Join voice chat": "ボイスチャットに参加",
+ "Leave voice chat": "ボイスチャットを退出",
+ "Make the invite link": "招待リンクを作る",
+ "Microphone blocked. You can still listen. To talk, allow the microphone for this site in your browser.": "マイクがブロックされています。聞くことはできます。話すには、ブラウザでこのサイトのマイクを許可してください。",
+ "Microphone off": "マイクオフ",
+ "Mute microphone": "マイクをミュート",
+ "No microphone found. You can still listen to the other players.": "マイクが見つかりません。ほかのプレイヤーの声は聞けます。",
+ "Online with friends": "友だちとオンライン",
+ "Players you can hear": "声が聞こえるプレイヤー",
+ "Players you can hear: {x}": "声が聞こえるプレイヤー：{x}",
+ "Start voice chat": "ボイスチャットを始める",
+ "Tap the game to hear the other players.": "ゲームをタップすると、ほかのプレイヤーの声が聞こえます。",
+ "Turn microphone on": "マイクをオン",
+ "Voice chat": "ボイスチャット",
+ "Voice chat does not work in this browser.": "このブラウザではボイスチャットを使えません。",
+ "Voice chat is on. The others hear you once they join.": "ボイスチャットがオンになりました。ほかの人が参加すると声が届きます。",
+ "Waiting for players…": "プレイヤーを待っています…",
+ "{x} rolled {x}: choosing a token…": "{x}は{x}：コマを選んでいます…"
 }

@@ -2,10 +2,10 @@
   "title": "Chińczyk",
   "aka": ["chińczyk online", "gra chińczyk", "chińczyk za darmo", "ludo", "ludo online", "ludo king", "chinczyk", "chińczyk z komputerem", "chińczyk dla 4 graczy"],
   "seoTitle": "Chińczyk – graj online za darmo z komputerem lub znajomymi",
-  "description": "Graj w Chińczyka online za darmo: rzucaj kostką, prowadź cztery pionki do domku i zbijaj rywali. Z komputerem lub w 2–4 osoby na jednym urządzeniu.",
+  "description": "Graj w Chińczyka online za darmo: prowadź cztery pionki do domku i zbijaj rywali. Z komputerem, w 2–4 osoby przez link z czatem głosowym lub na jednym urządzeniu.",
   "tagline": "Wyrzuć szóstkę, obiegnij planszę i doprowadź wszystkie cztery pionki do domku.",
   "time": "10–20 min",
-  "lede": "Rodzinna gra planszowa, na której wszyscy się wychowali, za darmo w twojej przeglądarce. Rzucaj kostką, wyprowadzaj pionki szóstką, ścigaj się nimi dookoła planszy i doprowadź wszystkie cztery do domku przed innymi. Stań na pionku rywala i odeślij go do bazy albo schowaj się na gwiazdce, gdzie nikt cię nie ruszy. Graj z komputerem, z jednym lub trzema przeciwnikami, albo podawajcie sobie telefon we dwoje, troje lub czworo na jednym urządzeniu.",
+  "lede": "Rodzinna gra planszowa, na której wszyscy się wychowali, za darmo w twojej przeglądarce. Rzucaj kostką, wyprowadzaj pionki szóstką, ścigaj się nimi dookoła planszy i doprowadź wszystkie cztery do domku przed innymi. Stań na pionku rywala i odeślij go do bazy albo schowaj się na gwiazdce, gdzie nikt cię nie ruszy. Graj z komputerem, z jednym lub trzema przeciwnikami, albo podawajcie sobie telefon we dwoje, troje lub czworo na jednym urządzeniu. Możesz też grać online ze znajomymi, każdy na swoim telefonie, i rozmawiać podczas gry na czacie głosowym.",
   "controls": [
     ["Stuknij kostkę lub naciśnij Space", "Rzut kostką"],
     ["Stuknij świecący pionek", "Ruch tym pionkiem"],
@@ -38,7 +38,8 @@
       "dl": [
         ["Ty kontra komputer", "Grasz czerwonymi przeciwko jednemu komputerowemu graczowi w kolorze żółtym, siedzącemu naprzeciwko. Komputer gra rozsądnie: zbija, kiedy może, i pilnuje bezpieczeństwa swoich pionków."],
         ["Ty kontra 3 komputery", "Pełna gra w cztery kolory przeciwko trzem komputerowym graczom. Więcej pionków na planszy to więcej zbijania i więcej zamieszania."],
-        ["2, 3 lub 4 graczy", "Wszyscy grają na tym samym telefonie, tablecie lub komputerze i rzucają kostką po kolei. Kolor kropki obok komunikatu pokazuje, czyja jest tura."]
+        ["2, 3 lub 4 graczy", "Wszyscy grają na tym samym telefonie, tablecie lub komputerze i rzucają kostką po kolei. Kolor kropki obok komunikatu pokazuje, czyja jest tura."],
+        ["Online ze znajomymi", "Utwórz link z zaproszeniem dla 2, 3 lub 4 graczy i wyślij go znajomym. Każdy gra na swoim telefonie lub komputerze, a rozmawiać możecie przyciskiem Czat głosowy u góry gry."]
       ]
     },
     {
@@ -68,7 +69,8 @@
     {
       "h": "Pytania",
       "faq": [
-        ["Czy mogę zagrać w Chińczyka ze znajomymi?", "Tak. Wybierz 2, 3 lub 4 graczy i grajcie na zmianę na tym samym urządzeniu. Każdy gracz w swojej turze stuka kostkę, a potem pionek, którym chce się ruszyć."],
+        ["Czy mogę zagrać w Chińczyka ze znajomymi?", "Tak. Wybierz Graj online, utwórz link z zaproszeniem i wyślij go znajomym, a każdy zagra na swoim telefonie lub komputerze. Możesz też wybrać 2, 3 lub 4 graczy i grać na zmianę na jednym urządzeniu."],
+        ["Czy możemy rozmawiać podczas gry?", "Tak. W grze online stuknij Czat głosowy u góry i zezwól na mikrofon. Głos idzie bezpośrednio między waszymi urządzeniami, za darmo, bez aplikacji i bez konta, a mikrofon możesz wyciszyć w każdej chwili."],
         ["Czy mogę zagrać w Chińczyka z komputerem?", "Tak. Wybierz grę z jednym albo trzema komputerowymi graczami. Komputer zbija twoje pionki, kiedy tylko może, więc uważaj."],
         ["Czy na start potrzebuję szóstki?", "Tak. Pionek może opuścić bazę tylko po wyrzuceniu szóstki, a każda szóstka daje kolejny rzut."],
         ["Które pola są bezpieczne?", "Kolorowe pola startowe i pola oznaczone szarą gwiazdką. Pionka stojącego na bezpiecznym polu nie można zbić."],

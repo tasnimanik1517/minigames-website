@@ -147,8 +147,9 @@ async function iceServers(env) {
     });
     if (!res.ok) return plain();
     const data = await res.json();
-    if (!data || !Array.isArray(data.iceServers)) return plain();
-    return json({ iceServers: data.iceServers }, 200, { 'Cache-Control': 'no-store' });
+    const list = data && (Array.isArray(data.iceServers) ? data.iceServers : data.iceServers ? [data.iceServers] : null);
+    if (!list || !list.length) return plain();
+    return json({ iceServers: list }, 200, { 'Cache-Control': 'no-store' });
   } catch (e) {
     return plain();
   }

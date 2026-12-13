@@ -2,10 +2,10 @@
   "title": "Petits chevaux",
   "aka": ["ludo", "jeu des petits chevaux", "petits chevaux en ligne", "ludo en ligne", "jeu de dada", "petits chevaux contre l'ordinateur", "petits chevaux à plusieurs", "ludo king"],
   "seoTitle": "Petits chevaux – Jouez au Ludo en ligne gratuit",
-  "description": "Petits chevaux (Ludo) en ligne gratuit : lancez le dé, ramenez vos 4 pions et capturez vos rivaux. Contre l'ordinateur ou à 2–4 sur un appareil.",
+  "description": "Petits chevaux (Ludo) en ligne gratuit : ramenez vos 4 pions et capturez vos rivaux. Contre l'ordinateur, à 2–4 par lien avec chat vocal, ou sur un appareil.",
   "tagline": "Faites un six, faites le tour du plateau, ramenez vos quatre pions.",
   "time": "10–20 min",
-  "lede": "Le jeu de société en famille avec lequel tout le monde a grandi, gratuit dans votre navigateur. Lancez le dé, sortez vos pions sur un six, faites-leur faire le tour du plateau et ramenez-les tous les quatre à la maison avant les autres. Tombez sur un adversaire pour le renvoyer à sa base, ou réfugiez-vous sur une étoile où personne ne peut vous toucher. Jouez contre l'ordinateur, face à un ou trois adversaires, ou faites passer le téléphone entre deux, trois ou quatre amis sur le même appareil.",
+  "lede": "Le jeu de société en famille avec lequel tout le monde a grandi, gratuit dans votre navigateur. Lancez le dé, sortez vos pions sur un six, faites-leur faire le tour du plateau et ramenez-les tous les quatre à la maison avant les autres. Tombez sur un adversaire pour le renvoyer à sa base, ou réfugiez-vous sur une étoile où personne ne peut vous toucher. Jouez contre l'ordinateur, face à un ou trois adversaires, ou faites passer le téléphone entre deux, trois ou quatre amis sur le même appareil. Vous pouvez aussi jouer en ligne entre amis, chacun sur son téléphone, et vous parler avec le chat vocal pendant la partie.",
   "controls": [
     ["Touchez le dé ou appuyez sur Espace", "Lancer le dé"],
     ["Touchez un pion qui brille", "Déplacer ce pion"],
@@ -38,7 +38,8 @@
       "dl": [
         ["Vous contre l'ordinateur", "Vous jouez les rouges contre un ordinateur qui joue les jaunes, assis en face. L'ordinateur joue de façon réfléchie : il capture quand il le peut et met ses pions à l'abri."],
         ["Vous contre 3 ordinateurs", "Une partie complète à quatre couleurs contre trois joueurs contrôlés par l'ordinateur. Plus de pions sur le plateau, c'est plus de captures et plus de chaos."],
-        ["2, 3 ou 4 joueurs", "Tout le monde joue sur le même téléphone, la même tablette ou le même ordinateur, et lance le dé à tour de rôle. La couleur du point à côté du message indique à qui c'est le tour."]
+        ["2, 3 ou 4 joueurs", "Tout le monde joue sur le même téléphone, la même tablette ou le même ordinateur, et lance le dé à tour de rôle. La couleur du point à côté du message indique à qui c'est le tour."],
+        ["En ligne avec des amis", "Créez un lien d'invitation pour 2, 3 ou 4 joueurs et envoyez-le à vos amis. Chacun joue sur son téléphone ou son ordinateur, et vous pouvez vous parler avec le bouton Chat vocal en haut du jeu."]
       ]
     },
     {
@@ -68,7 +69,8 @@
     {
       "h": "Questions",
       "faq": [
-        ["Peut-on jouer aux petits chevaux entre amis ?", "Oui. Choisissez 2, 3 ou 4 joueurs et jouez chacun votre tour sur le même appareil. À son tour, chaque joueur touche le dé, puis le pion qu'il veut déplacer."],
+        ["Peut-on jouer aux petits chevaux entre amis ?", "Oui. Choisissez Jouer en ligne, créez un lien d'invitation et envoyez-le à vos amis : chacun joue sur son téléphone ou son ordinateur. Ou choisissez 2, 3 ou 4 joueurs et jouez à tour de rôle sur le même appareil."],
+        ["Peut-on se parler pendant la partie ?", "Oui. Dans une partie en ligne, touchez Chat vocal en haut et autorisez le micro. La voix passe directement entre vos appareils, gratuitement, sans application ni compte, et vous pouvez couper votre micro à tout moment."],
         ["Peut-on jouer aux petits chevaux contre l'ordinateur ?", "Oui. Choisissez de jouer contre un ou trois adversaires contrôlés par l'ordinateur. L'ordinateur capture vos pions dès qu'il le peut : méfiez-vous."],
         ["Faut-il un 6 pour commencer ?", "Oui. Un pion ne peut quitter sa base que sur un 6, et chaque 6 vous donne un lancer de plus."],
         ["Quelles cases sont protégées ?", "Les cases de départ colorées et les cases marquées d'une étoile grise. Un pion sur une case protégée ne peut pas être capturé."],
