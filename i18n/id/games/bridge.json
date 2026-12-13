@@ -1,0 +1,79 @@
+{
+  "title": "Bridge & Italia",
+  "aka": ["bridge", "kartu bridge", "main bridge online", "bridge online", "contract bridge", "permainan kartu bridge", "bridge bareng teman", "bridge lawan komputer", "kartu italia"],
+  "seoTitle": "Bridge & Italia – Kartu Online Gratis dengan Obrolan Suara",
+  "description": "Main Bridge atau Italia online gratis: menawar, tentukan truf, ambil trik bersama pasangan. Lawan komputer atau sampai 4 teman dengan obrolan suara.",
+  "tagline": "Dua permainan kartu berpasangan di satu meja: menawar, tentukan truf, ambil trik.",
+  "time": "5–10 menit per babak",
+  "lede": "Dua permainan kartu berpasangan klasik di satu meja hijau yang tenang. Di Bridge, kamu dan pasanganmu menawar sebuah kontrak, lalu berusaha mengambil trik sebanyak yang kalian janjikan. Di Italia, kamu melihat lima kartu, menawar berapa dari 13 trik yang akan diambil pihakmu, menentukan truf, lalu memainkan satu tangan sampai habis. Lawan komputer, atau kirim link dan main online dengan sampai tiga teman, masing-masing di HP atau komputernya sendiri, sambil ngobrol lewat obrolan suara selama bermain.",
+  "controls": [
+    ["Klik kartu", "Memainkannya (kartu yang boleh dimainkan tampak terang)"],
+    ["Ketuk kartu, lalu ketuk lagi", "Memainkannya di HP atau tablet"],
+    ["Kotak tawaran", "Pilih level, lalu jenis, atau Pas"],
+    ["Tab, lalu Enter", "Memilih dan memainkan kartu dengan keyboard"]
+  ],
+  "sections": [
+    {
+      "h": "Cara main Bridge",
+      "p": [
+        "Empat pemain duduk dalam dua pasangan: kamu dan pemain di seberangmu melawan dua pemain di kiri dan kananmu. Semua kartu dibagikan, jadi setiap pemain memegang 13 kartu.",
+        "Pertama ada lelang (bidding). Setiap tawaran menyebutkan berapa trik di atas enam yang akan diambil pihakmu dan jenis apa yang jadi truf, atau NT untuk tanpa truf (no trump). Setiap tawaran harus lebih tinggi dari tawaran sebelumnya, dan kamu juga bisa pas, dobel, atau redobel. Kalau tiga pemain pas berturut-turut, tawaran terakhir menjadi kontrak.",
+        "Lalu permainan: pemain di kiri pemegang kontrak (declarer) memimpin kartu pertama, pasangan pemegang kontrak membuka kartunya menghadap ke atas sebagai dummy, dan pemegang kontrak memainkan kedua tangan itu. Setiap pemain wajib mengikuti jenis kartu yang dimainkan pertama kalau bisa. Kartu tertinggi dari jenis itu memenangkan trik, kecuali ada yang memainkan truf."
+      ]
+    },
+    {
+      "h": "Cara main Italia",
+      "p": [
+        "Italia adalah permainan kartu berpasangan untuk mengumpulkan trik yang dimainkan di seluruh Asia Selatan. Giliran berjalan ke kanan. Setiap pemain mendapat lima kartu dulu, dan lelang dimulai dari lima kartu itu.",
+        "Pemain sesudah pembagi kartu wajib membuka dengan tawaran minimal 7, yaitu jumlah trik dari 13 yang dijanjikan akan diambil pihaknya. Setiap pemain bergiliran bisa menaikkan tawaran atau pas, dan pemain yang pas keluar dari lelang. Penawar tertinggi menentukan truf, semua pemain mendapat delapan kartu sisanya, dan penawar memimpin trik pertama. Ke-13 trik dimainkan semuanya."
+      ]
+    },
+    {
+      "h": "Kontrol",
+      "controls": true
+    },
+    {
+      "h": "Skor",
+      "dl": [
+        ["Bridge", "Setiap babak dihitung seperti bridge duplikat: poin trik untuk kontrak, bonus untuk partscore, game, small slam, dan grand slam, serta penalti kalau kontrak gagal. Siapa yang rentan (vulnerable) berganti dari babak ke babak, mengikuti urutan Chicago."],
+        ["Italia", "Kalau pihak penawar mengambil trik paling sedikit sebanyak tawarannya, pihak itu mendapat poin sebanyak itu; kalau tidak, poinnya berkurang sebanyak itu. Pihak lawan wajib mengambil paling sedikit 5 trik, atau kehilangan 5 poin. Pihak pertama yang mencapai target, 50 atau 100 poin, memenangkan permainan."]
+      ]
+    },
+    {
+      "h": "Mode permainan",
+      "dl": [
+        ["Lawan komputer", "Kamu berpasangan dengan komputer melawan dua pemain komputer. Komputer menawar dengan gaya yang sederhana dan alami, dan bermain dengan masuk akal."],
+        ["Online bareng teman", "Pilih 2, 3, atau 4 orang lalu kirim link undangan. Setiap orang main di perangkatnya sendiri dan hanya melihat kartunya sendiri. Dua orang pertama main sebagai pasangan, dan komputer mengisi kursi yang kosong."],
+        ["Obrolan suara", "Di permainan online, semua yang duduk di meja bisa ngobrol lewat obrolan suara. Browsermu meminta izin mikrofon sekali saja, dan kamu bisa membisukan mikrofonmu kapan saja."]
+      ]
+    },
+    {
+      "h": "Tips",
+      "ol": [
+        "Hitung poin kartu tinggimu sebelum menawar di Bridge: As 4, King 3, Queen 2, Jack 1. Sekitar 12 poin sudah cukup untuk membuka.",
+        "Melawan kontrak tanpa truf, pimpin dari jenis terpanjangmu, dan dari kartu teratas deretan honor, seperti K-Q-J.",
+        "Di Italia, lihat berapa kartu dari satu jenis yang kamu pegang di lima kartu pertamamu. Tiga kartu atau lebih dari satu jenis jadi truf yang bagus.",
+        "Jangan menawar di atas pasanganmu di Italia kalau kartumu tidak kuat. Tawaran yang gagal membuat pihakmu kehilangan poin sebanyak tawaran itu.",
+        "Perhatikan kartu yang sudah keluar. Kalau kartu-kartu tinggi suatu jenis sudah habis, kartu kecilmu di jenis itu jadi pemenang."
+      ]
+    },
+    {
+      "h": "Game lain yang bisa dicoba",
+      "p": [
+        "Untuk game lain yang bisa dimainkan online bareng teman dengan obrolan suara, coba [[ludo]]. Game klasik lainnya ada di [[cat:board|game papan]]."
+      ]
+    },
+    {
+      "h": "Pertanyaan",
+      "faq": [
+        ["Bisakah aku main Bridge online bareng teman?", "Bisa. Pilih Main online, pilih berapa orang yang ikut, lalu kirim link-nya ke mereka. Semua main di HP atau komputernya sendiri, dan komputer mengisi kursi yang kosong."],
+        ["Bisakah kami ngobrol sambil main?", "Bisa. Permainan online punya obrolan suara untuk sampai empat orang. Paling lancar dengan Wi-Fi atau koneksi seluler yang stabil."],
+        ["Bisakah aku main melawan komputer?", "Bisa. Pilih Main lawan komputer. Kamu mendapat pasangan komputer dan dua lawan komputer, dan bisa langsung mulai."],
+        ["Apa itu Italia?", "Permainan kartu berpasangan yang dimainkan di Asia Selatan. Kamu menawar 7 sampai 13 trik setelah melihat lima kartu, penawar tertinggi menentukan truf, dan pihak pertama yang mencapai 50 atau 100 poin menang."],
+        ["Apakah skorku disimpan?", "Saat melawan komputer, skor berjalan dari permainan yang sedang kamu mainkan disimpan di browsermu, jadi kamu bisa melanjutkannya nanti."],
+        ["Apakah gratis?", "Ya. Kedua game gratis dimainkan di browser pada HP, tablet, atau komputer apa pun, tanpa perlu mengunduh apa pun dan tanpa membuat akun."]
+      ]
+    }
+  ],
+  "nameNote": "Bridge: nama yang dipakai di Indonesia (GABSI; Orami \"cara bermain bridge\"), dengan istilah trik, truf, kontrak, declarer/pemegang kontrak, dummy, pas, dobel, redobel. Permainan kedua memakai kata Indonesia untuk Italian: Italia, sama di halaman dan di dalam game."
+}

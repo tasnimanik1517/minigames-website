@@ -1,0 +1,79 @@
+{
+  "title": "Briç ve İtalyan",
+  "aka": ["briç", "briç oyna", "online briç", "briç oyunu", "kontrat briç", "bric oyna", "bilgisayara karşı briç", "arkadaşlarla briç", "italyan kart oyunu", "bridge"],
+  "seoTitle": "Briç ve İtalyan – Sesli Sohbetle Ücretsiz Online Kart Oyunu",
+  "description": "Briç ya da İtalyan'ı ücretsiz online oyna: ihaleye gir, kozu söyle, partnerinle löve al. Bilgisayara karşı ya da sesli sohbetle 4 kişiye kadar.",
+  "tagline": "Tek masada iki eşli kart oyunu: ihale ver, kozu söyle, löveleri topla.",
+  "time": "El başına 5–10 dk",
+  "lede": "Sakin, yeşil bir masada iki klasik eşli kart oyunu. Briçte partnerinle bir kontrat için deklarasyon yaparsınız, sonra söz verdiğiniz löveleri almaya çalışırsınız. İtalyan'da beş kartını görür, 13 lövenin kaçını tarafının alacağına dair ihale verir, kozu söyler ve elin tamamını oynarsın. Bilgisayara karşı oyna ya da bir bağlantı gönderip en fazla üç arkadaşınla online oyna: herkes kendi telefonunda ya da bilgisayarında oynar, oyun boyunca da sesli sohbetle konuşabilirsiniz.",
+  "controls": [
+    ["Bir karta tıkla", "Kartı oyna (oynayabileceğin kartlar parlak görünür)"],
+    ["Bir karta dokun, sonra yine dokun", "Telefonda ya da tablette kartı oyna"],
+    ["Deklarasyon kutusu", "Önce seviyeyi, sonra rengi seç ya da Pas de"],
+    ["Tab, sonra Enter", "Klavyeyle kart seçip oyna"]
+  ],
+  "sections": [
+    {
+      "h": "Briç nasıl oynanır?",
+      "p": [
+        "Dört oyuncu iki eş olarak oturur: sen ve karşındaki oyuncu, solundaki ve sağındaki iki oyuncuya karşı oynarsınız. Kartların hepsi dağıtılır, böylece her oyuncunun elinde 13 kart olur.",
+        "Önce ihale yapılır. Her deklarasyon, tarafının altının üzerinde kaç löve alacağını ve hangi rengin koz olacağını, ya da NT ile kozsuz (sanzatu) oynanacağını söyler. Her deklarasyon bir öncekinden yüksek olmalıdır; pas da diyebilir, kontr ya da sürkontr da yapabilirsin. Üç oyuncu art arda pas deyince son deklarasyon kontrat olur.",
+        "Sonra oyun başlar: deklaranın solundaki oyuncu ilk kartı atar, deklaranın partneri kartlarını masaya açık serer ve ölü olur, deklaran da iki eli birden oynar. Herkes elinde varsa açılan renkten kart vermek zorundadır. Löveyi o rengin en büyük kartı alır; tabii biri koz çakmadıysa."
+      ]
+    },
+    {
+      "h": "İtalyan nasıl oynanır?",
+      "p": [
+        "İtalyan, Güney Asya'nın dört bir yanında oynanan, löve almaya dayalı eşli bir kart oyunudur. Oyun sağa doğru döner. Önce herkes beş kart alır ve ihale bu beş karta bakılarak başlar.",
+        "Dağıtıcıdan sonraki oyuncu en az 7 ile açmak zorundadır; bu sayı, 13 lövenin kaçını tarafının alacağına söz verdiğidir. Sonra her oyuncu sırası gelince teklifi yükseltebilir ya da pas diyebilir; pas diyen ihaleden çekilir. En yüksek teklifi veren kozu söyler, herkes kalan sekiz kartı alır ve ilk löveye ihaleyi alan başlar. 13 lövenin hepsi oynanır."
+      ]
+    },
+    {
+      "h": "Kontroller",
+      "controls": true
+    },
+    {
+      "h": "Puanlama",
+      "dl": [
+        ["Briç", "Her el düplike briçteki gibi puanlanır: kontrat için löve puanları, kısmi skor, manş, küçük şlem ve büyük şlem için primler, kontrat battığında da ceza puanları. Hangi tarafın zonlu olduğu, Chicago sırasına göre elden ele değişir."],
+        ["İtalyan", "İhaleyi alan taraf en az teklif ettiği kadar löve alırsa o kadar puan kazanır; alamazsa o kadar puan kaybeder. Diğer taraf en az 5 löve almalıdır, yoksa 5 puan kaybeder. Hedefe, yani 50 ya da 100 puana ilk ulaşan taraf oyunu kazanır."]
+      ]
+    },
+    {
+      "h": "Oyun modları",
+      "dl": [
+        ["Bilgisayarla", "Bilgisayar partnerinle birlikte iki bilgisayar oyuncusuna karşı oynarsın. Bilgisayar basit ve doğal bir tarzda deklarasyon yapar ve mantıklı oynar."],
+        ["Arkadaşlarla online", "2, 3 ya da 4 kişiyi seç ve davet bağlantısını gönder. Herkes kendi cihazında oynar ve yalnızca kendi kartlarını görür. İlk iki kişi partner olarak oynar, boş koltukları bilgisayar doldurur."],
+        ["Sesli sohbet", "Online oyunda masadaki herkes sesli sohbetle konuşabilir. Tarayıcın mikrofon için bir kez izin ister ve sesini istediğin an kapatabilirsin."]
+      ]
+    },
+    {
+      "h": "İpuçları",
+      "ol": [
+        "Briçte deklarasyon yapmadan önce onör puanlarını say: as 4, papaz 3, kız 2, vale 1. Açış için yaklaşık 12 puan yeterlidir.",
+        "Kozsuz bir kontrata karşı en uzun renginden başla; papaz-kız-vale gibi sıralı onörlerin de en büyüğünü oyna.",
+        "İtalyan'da ilk beş kartında aynı renkten kaç kart olduğuna bak. Aynı renkten üç ya da daha fazla kart iyi bir koz olur.",
+        "İtalyan'da güçlü bir elin yoksa partnerinin teklifinin üstüne çıkma. Tutmayan bir ihale tarafına teklifin tamamına mal olur.",
+        "Hangi kartların çıktığını takip et. Bir rengin büyük kartları çıkınca o renkteki küçük kartların löve almaya başlar."
+      ]
+    },
+    {
+      "h": "Denenecek başka oyunlar",
+      "p": [
+        "Arkadaşlarınla sesli sohbet ederek online oynayabileceğin başka bir oyun için [[ludo]] oyununu dene. Başka klasikler de [[cat:board|masa oyunları]] bölümünde."
+      ]
+    },
+    {
+      "h": "Sorular",
+      "faq": [
+        ["Briçi arkadaşlarımla online oynayabilir miyim?", "Evet. Online oyna'yı seç, kaç kişinin katılacağını belirle ve onlara bağlantıyı gönder. Herkes kendi telefonunda ya da bilgisayarında oynar, boş koltukları bilgisayar doldurur."],
+        ["Oynarken konuşabilir miyiz?", "Evet. Online oyunlarda en fazla dört kişilik sesli sohbet var. En iyi, sabit bir Wi-Fi ya da mobil bağlantıda çalışır."],
+        ["Bilgisayara karşı oynayabilir miyim?", "Evet. Bilgisayarla oyna'yı seç. Bir bilgisayar partnerin ve iki bilgisayar rakibin olur, hemen başlayabilirsin."],
+        ["İtalyan nedir?", "Güney Asya'da oynanan eşli bir kart oyunudur. Beş kartını gördükten sonra 7 ile 13 arasında löve için ihale verirsin, en yüksek teklifi veren kozu söyler ve 50 ya da 100 puana ilk ulaşan taraf kazanır."],
+        ["Skorum kaydediliyor mu?", "Bilgisayara karşı oynarken, oynadığın oyunun güncel skoru tarayıcında saklanır; böylece daha sonra kaldığın yerden devam edebilirsin."],
+        ["Ücretsiz mi?", "Evet. İki oyun da herhangi bir telefon, tablet ya da bilgisayarda tarayıcında ücretsizdir; indirecek bir şey yok, hesap açman da gerekmez."]
+      ]
+    }
+  ],
+  "nameNote": "“Briç”: Türkiye'de oyunun yerleşik adı (Türkiye Briç Federasyonu). Terimler Türk briççilerinin kullandığı gibi: löve, koz, sanzatu/kozsuz, kontrat, deklaran, ölü, kontr, sürkontr, ihale/deklarasyon, zonlu, manş, şlem, kısmi skor; ODTÜ briç notlarında “Koz”, “Sanzatu (Kozsuz)”, “Pas”, “Şilem” doğrulandı. İkinci oyun, oyunun sahibinin verdiği adın Türkçesiyle “İtalyan”; sayfada ve oyunda aynı ad."
+}

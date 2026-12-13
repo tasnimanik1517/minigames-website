@@ -1,0 +1,146 @@
+{
+  "slug": "bridge",
+  "title": "Bridge & Italian",
+  "seoTitle": "Bridge & Italian – Free Card Games Online with Voice Chat",
+  "description": "Play contract bridge or Italian free online: bid, call trump and win tricks with a partner. Play the computer, or up to 4 friends with voice chat. No download.",
+  "tagline": "Two partnership card games at one table: bid, call trump, take tricks.",
+  "categories": [
+    "card",
+    "classic",
+    "strategy"
+  ],
+  "engine": "cards",
+  "options": {},
+  "aspect": "4 / 3",
+  "aspectMobile": "3 / 4",
+  "players": "1–4",
+  "time": "5–10 min a deal",
+  "controls": [
+    [
+      "Click a card",
+      "Play it (cards you may play are bright)"
+    ],
+    [
+      "Tap a card, then tap it again",
+      "Play it on a phone or tablet"
+    ],
+    [
+      "Bidding box",
+      "Pick a level, then a suit, or Pass"
+    ],
+    [
+      "Tab, then Enter",
+      "Choose and play a card with the keyboard"
+    ]
+  ],
+  "added": "2026-12-13",
+  "updated": "2026-12-13",
+  "popularity": 90,
+  "color": "#3E7A61",
+  "aka": [
+    "bridge",
+    "contract bridge",
+    "bridge card game",
+    "bridge online",
+    "italian card game",
+    "play bridge with friends",
+    "bridge vs computer"
+  ],
+  "lede": "Two classic partnership card games at one calm green table. In Bridge you and your partner bid for a contract, then try to take the tricks you promised. In Italian you see five cards, bid how many of the 13 tricks your side will take, call trump and play the whole hand. Play against the computer, or send a link and play online with up to three friends, each on their own phone or computer, and talk to each other with voice chat while you play.",
+  "sections": [
+    {
+      "h": "How to play Bridge",
+      "p": [
+        "Four players sit in two partnerships: you and the player opposite against the two players on your left and right. Every card is dealt, so each player holds 13.",
+        "First comes the bidding. Each bid says how many tricks over six your side will take and which suit will be trump, or NT for no trump. Every bid must be higher than the one before, and you can also pass, double or redouble. When three players pass in a row, the last bid becomes the contract.",
+        "Then the play: the player on the declarer's left leads, the declarer's partner lays their cards face up as the dummy, and the declarer plays both hands. Everyone must follow the suit that was led if they can. The highest card of that suit wins the trick, unless someone plays a trump."
+      ]
+    },
+    {
+      "h": "How to play Italian",
+      "p": [
+        "Italian is a partnership trick-taking game played across South Asia. Play goes round to the right. Everyone gets five cards first, and the bidding starts from those five cards.",
+        "The player after the dealer must open with at least 7, the number of tricks out of 13 that their side promises to take. Each player in turn can raise the bid or pass, and a player who passes is out of the bidding. The highest bidder calls trump, everyone gets the other eight cards, and the bidder leads to the first trick. All 13 tricks are played."
+      ]
+    },
+    {
+      "h": "Controls",
+      "controls": true
+    },
+    {
+      "h": "Scoring",
+      "dl": [
+        [
+          "Bridge",
+          "Each deal is scored like duplicate bridge: trick points for the contract, bonuses for a part score, game, small slam and grand slam, and penalties when a contract goes down. Who is vulnerable changes from deal to deal, in the Chicago order."
+        ],
+        [
+          "Italian",
+          "If the bidding side takes at least as many tricks as it bid, it scores that many points; if not, it loses that many. The other side must take at least 5 tricks, or it loses 5 points. The first side to reach the target, 50 or 100 points, wins the game."
+        ]
+      ]
+    },
+    {
+      "h": "Playing modes",
+      "dl": [
+        [
+          "With the computer",
+          "You play with a computer partner against two computer players. The computer bids in a simple, natural style and plays a sensible game."
+        ],
+        [
+          "Online with friends",
+          "Choose 2, 3 or 4 people and send the invite link. Each person plays on their own device and sees only their own cards. The first two people play as partners, and the computer takes any empty seat."
+        ],
+        [
+          "Voice chat",
+          "In an online game, everyone at the table can talk with voice chat. Your browser asks once for the microphone, and you can mute yourself at any time."
+        ]
+      ]
+    },
+    {
+      "h": "Tips",
+      "ol": [
+        "Count your high-card points before you bid in Bridge: ace 4, king 3, queen 2, jack 1. About 12 points are enough to open.",
+        "Lead from your longest suit against a no-trump contract, and from the top of a run of honours, such as K-Q-J.",
+        "In Italian, look at how many cards of one suit you hold in your first five. Three or more of a suit make a good trump.",
+        "Do not bid over your partner in Italian without a strong hand. A missed bid costs your side the full amount.",
+        "Watch which cards have gone. When the high cards of a suit are out, your smaller cards in that suit become winners."
+      ]
+    },
+    {
+      "h": "More games to try",
+      "p": [
+        "For another game you can play online with friends and voice chat, try [[ludo]]. There are more classics in [[cat:board|board games]]."
+      ]
+    },
+    {
+      "h": "Questions",
+      "faq": [
+        [
+          "Can I play Bridge online with friends?",
+          "Yes. Choose Play online, pick how many people are joining, and send them the link. Everyone plays on their own phone or computer, and the computer fills any empty seat."
+        ],
+        [
+          "Can we talk while we play?",
+          "Yes. Online games have voice chat for up to four people. It works best on a steady Wi-Fi or mobile connection."
+        ],
+        [
+          "Can I play against the computer?",
+          "Yes. Choose Play with the computer. You get a computer partner and two computer opponents, and you can start right away."
+        ],
+        [
+          "What is Italian?",
+          "A partnership card game played in South Asia. You bid 7 to 13 tricks after seeing five cards, the highest bidder calls trump, and the first side to reach 50 or 100 points wins."
+        ],
+        [
+          "Is my score saved?",
+          "Against the computer, the running score of the game you are playing is kept in your browser, so you can come back to it later."
+        ],
+        [
+          "Is it free?",
+          "Yes. Both games are free in your browser on any phone, tablet or computer, with nothing to download and no account to create."
+        ]
+      ]
+    }
+  ]
+}

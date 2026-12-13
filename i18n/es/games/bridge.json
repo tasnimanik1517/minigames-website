@@ -1,0 +1,134 @@
+{
+  "title": "Bridge e Italiano",
+  "aka": [
+    "bridge",
+    "bridge online",
+    "jugar bridge",
+    "bridge de contrato",
+    "bridge juego de cartas",
+    "bridge con amigos",
+    "bridge contra la computadora",
+    "juego de cartas italiano",
+    "italiano juego de cartas"
+  ],
+  "seoTitle": "Bridge e Italiano – Juegos de cartas online con chat de voz",
+  "description": "Juega gratis online al Bridge o al Italiano: puja, elige el triunfo y gana bazas en pareja. Contra la computadora o con hasta 4 amigos y chat de voz.",
+  "tagline": "Dos juegos de cartas por parejas en una misma mesa: puja, elige el triunfo, gana bazas.",
+  "time": "5–10 min por mano",
+  "lede": "Dos clásicos juegos de cartas por parejas en una tranquila mesa verde. En el Bridge, cada pareja puja por un contrato y después intenta ganar las bazas que prometió. En el Italiano ves cinco cartas, pujas cuántas de las 13 bazas ganará tu pareja, eliges el triunfo y juegas la mano completa. Juega contra la computadora, o envía un enlace y juega online con hasta tres amigos, cada uno en su propio teléfono o computadora, con chat de voz para hablar mientras juegas.",
+  "controls": [
+    [
+      "Haz clic en una carta",
+      "Jugarla (las cartas que puedes jugar brillan)"
+    ],
+    [
+      "Toca una carta y vuelve a tocarla",
+      "Jugarla en el teléfono o la tableta"
+    ],
+    [
+      "Caja de subasta",
+      "Elegir un nivel y luego un palo, o Paso"
+    ],
+    [
+      "Tab y luego Enter",
+      "Elegir y jugar una carta con el teclado"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cómo jugar al Bridge",
+      "p": [
+        "Cuatro jugadores forman dos parejas: tú y el jugador de enfrente contra los dos jugadores a tu izquierda y a tu derecha. Se reparten todas las cartas, así que cada jugador tiene 13.",
+        "Primero viene la subasta. Cada puja dice cuántas bazas por encima de seis ganará tu pareja y qué palo será el triunfo, o ST para sin triunfo. Cada puja tiene que ser más alta que la anterior, y también puedes pasar, doblar o redoblar. Cuando tres jugadores pasan seguidos, la última puja se convierte en el contrato.",
+        "Después viene el carteo: el jugador a la izquierda del declarante sale, el compañero del declarante pone sus cartas boca arriba sobre la mesa como muerto, y el declarante juega las dos manos. Todos deben seguir el palo de salida si pueden. La carta más alta de ese palo gana la baza, salvo que alguien juegue un triunfo."
+      ]
+    },
+    {
+      "h": "Cómo jugar al Italiano",
+      "p": [
+        "El Italiano es un juego de bazas por parejas que se juega en todo el sur de Asia. El turno avanza hacia la derecha. Primero cada jugador recibe cinco cartas, y la subasta se hace con esas cinco cartas.",
+        "El jugador que sigue al dador tiene que abrir con al menos 7, el número de bazas de las 13 que su pareja promete ganar. Por turnos, cada jugador puede subir la puja o pasar, y quien pasa queda fuera de la subasta. Quien hace la puja más alta elige el triunfo, todos reciben las otras ocho cartas y quien ganó la subasta sale a la primera baza. Se juegan las 13 bazas."
+      ]
+    },
+    {
+      "h": "Controles",
+      "controls": true
+    },
+    {
+      "h": "Puntuación",
+      "dl": [
+        [
+          "Bridge",
+          "Cada mano se anota como en el bridge duplicado: puntos de bazas por el contrato, primas por parcial, manga, pequeño slam y gran slam, y penalizaciones cuando el contrato no se cumple. Quién está vulnerable cambia de una mano a otra, en el orden Chicago."
+        ],
+        [
+          "Italiano",
+          "Si la pareja que ganó la subasta consigue al menos tantas bazas como pujó, suma esa cantidad de puntos; si no, la pierde. La otra pareja tiene que ganar al menos 5 bazas o pierde 5 puntos. Gana la partida la primera pareja que llega a la meta: 50 o 100 puntos."
+        ]
+      ]
+    },
+    {
+      "h": "Modos de juego",
+      "dl": [
+        [
+          "Con la computadora",
+          "Juegas con un compañero de la computadora contra dos jugadores de la computadora. La computadora puja con un estilo sencillo y natural y juega con sensatez."
+        ],
+        [
+          "Online con amigos",
+          "Elige 2, 3 o 4 personas y envía el enlace de invitación. Cada persona juega en su propio dispositivo y solo ve sus propias cartas. Las dos primeras personas juegan como compañeros, y la computadora ocupa los asientos vacíos."
+        ],
+        [
+          "Chat de voz",
+          "En una partida online, todos en la mesa pueden hablar por chat de voz. Tu navegador pide el micrófono una sola vez, y puedes silenciarte cuando quieras."
+        ]
+      ]
+    },
+    {
+      "h": "Consejos",
+      "ol": [
+        "En el Bridge, cuenta tus puntos de honor antes de pujar: as 4, rey 3, dama 2, jota 1. Con unos 12 puntos ya puedes abrir.",
+        "Contra un contrato a sin triunfo, sal de tu palo más largo, y de la carta más alta de una secuencia de honores, como rey, dama y jota.",
+        "En el Italiano, fíjate en cuántas cartas de un mismo palo tienes entre tus cinco primeras. Tres o más de un palo son un buen triunfo.",
+        "En el Italiano, no subas la puja de tu compañero sin una mano fuerte. Una puja fallida le cuesta a tu pareja la cantidad completa.",
+        "Fíjate en qué cartas ya salieron. Cuando las cartas altas de un palo ya no están, tus cartas más bajas de ese palo se vuelven ganadoras."
+      ]
+    },
+    {
+      "h": "Más juegos para probar",
+      "p": [
+        "Si quieres otro juego para jugar online con amigos y chat de voz, prueba [[ludo]]. Hay más clásicos en [[cat:board|juegos de mesa]]."
+      ]
+    },
+    {
+      "h": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Puedo jugar al Bridge online con amigos?",
+          "Sí. Elige Jugar online, indica cuántas personas se unen y envíales el enlace. Cada uno juega en su propio teléfono o computadora, y la computadora ocupa los asientos vacíos."
+        ],
+        [
+          "¿Podemos hablar mientras jugamos?",
+          "Sí. Las partidas online tienen chat de voz para hasta cuatro personas. Funciona mejor con una conexión wifi o móvil estable."
+        ],
+        [
+          "¿Puedo jugar contra la computadora?",
+          "Sí. Elige Jugar con la computadora. Tendrás un compañero de la computadora y dos rivales de la computadora, y puedes empezar enseguida."
+        ],
+        [
+          "¿Qué es el Italiano?",
+          "Un juego de cartas por parejas que se juega en el sur de Asia. Después de ver cinco cartas se pujan de 7 a 13 bazas, quien hace la puja más alta elige el triunfo, y gana la primera pareja que llega a 50 o 100 puntos."
+        ],
+        [
+          "¿Se guarda mi puntuación?",
+          "Contra la computadora, el marcador de la partida en curso se guarda en tu navegador, así que puedes volver a ella más tarde."
+        ],
+        [
+          "¿Es gratis?",
+          "Sí. Los dos juegos son gratis en tu navegador, en cualquier teléfono, tableta o computadora, sin nada que descargar y sin crear ninguna cuenta."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Bridge: el mismo nombre en España y Latinoamérica; términos según las «Reglas básicas» de la Asociación Española de Bridge (aebridge.com): baza, triunfo, sin triunfo (ST), declarante, muerto, doblar/redoblar, vulnerable, parcial, manga, slam, gran slam, subasta, dador. «Puja» se usa como palabra común para la voz/declaración, entendida en todos los países. Italiano: traducción del nombre con que se conoce el juego en el sur de Asia («Italian»; ইতালিয়ান en bengalí), igual en la página y en el juego; «Bridge e Italiano» con «e» porque sigue una palabra que empieza por i."
+}

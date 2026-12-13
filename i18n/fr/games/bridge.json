@@ -1,0 +1,76 @@
+{
+  "title": "Bridge et Italien",
+  "aka": ["bridge", "bridge en ligne", "jeu de bridge", "bridge gratuit", "bridge contrat", "jouer au bridge en ligne", "bridge contre l'ordinateur", "bridge entre amis", "italien jeu de cartes", "bridge et italien"],
+  "seoTitle": "Bridge et Italien – Jeux de cartes gratuits, chat vocal",
+  "description": "Jouez au bridge ou à l'Italien en ligne : enchérissez, choisissez l'atout et faites des plis avec un partenaire. Contre l'ordi ou entre amis.",
+  "tagline": "Deux jeux de cartes en équipe à la même table : enchérir, choisir l'atout, faire des plis.",
+  "time": "5–10 min par donne",
+  "lede": "Deux grands classiques des jeux de cartes en équipe, sur un tapis vert tout en douceur. Au bridge, vous et votre partenaire annoncez un contrat, puis tentez de réaliser les plis promis. À l'Italien, vous voyez cinq cartes, annoncez combien des 13 plis votre camp va remporter, choisissez l'atout et jouez toute la donne. Jouez contre l'ordinateur, ou envoyez un lien et jouez en ligne avec jusqu'à trois amis, chacun sur son téléphone ou son ordinateur, en vous parlant grâce au chat vocal pendant la partie.",
+  "controls": [
+    ["Cliquez sur une carte", "La jouer (les cartes jouables sont en surbrillance)"],
+    ["Touchez une carte, puis touchez-la à nouveau", "La jouer sur téléphone ou tablette"],
+    ["Boîte à enchères", "Choisir un palier, puis une couleur, ou Passe"],
+    ["Tab, puis Enter", "Choisir et jouer une carte au clavier"]
+  ],
+  "sections": [
+    {
+      "h": "Comment jouer au bridge",
+      "p": [
+        "Quatre joueurs forment deux camps : vous et le joueur assis en face, contre les deux joueurs à votre gauche et à votre droite. Toutes les cartes sont distribuées, chacun en reçoit donc 13.",
+        "Viennent d'abord les enchères. Chaque enchère indique combien de plis au-delà de six votre camp va réaliser, et quelle couleur sera l'atout, ou NT pour sans-atout. Chaque enchère doit être plus forte que la précédente, et vous pouvez aussi passer, contrer ou surcontrer. Quand trois joueurs passent à la suite, la dernière enchère devient le contrat.",
+        "Vient ensuite le jeu de la carte : le joueur à gauche du déclarant entame, le partenaire du déclarant étale ses cartes face visible – c'est le mort – et le déclarant joue les deux mains. Chacun doit fournir à la couleur demandée s'il le peut. La plus forte carte de cette couleur remporte le pli, sauf si quelqu'un coupe avec un atout."
+      ]
+    },
+    {
+      "h": "Comment jouer à l'Italien",
+      "p": [
+        "L'Italien est un jeu de plis en équipe, joué dans toute l'Asie du Sud. Le jeu tourne vers la droite. Chacun reçoit d'abord cinq cartes, et les enchères se font à partir de ces cinq cartes.",
+        "Le joueur qui suit le donneur doit ouvrir à 7 au moins : c'est le nombre de plis, sur 13, que son camp s'engage à remporter. Chaque joueur, à son tour, peut monter l'enchère ou passer, et un joueur qui passe ne participe plus aux enchères. Le joueur qui a fait la plus forte enchère, le preneur, choisit l'atout, chacun reçoit les huit autres cartes, et le preneur entame le premier pli. Les 13 plis sont joués."
+      ]
+    },
+    { "h": "Commandes", "controls": true },
+    {
+      "h": "Décompte des points",
+      "dl": [
+        ["Bridge", "Chaque donne est marquée comme au bridge de compétition (duplicate) : points de levées pour le contrat, primes de partielle, de manche, de petit chelem et de grand chelem, et pénalités quand un contrat chute. La vulnérabilité change d'une donne à l'autre, dans l'ordre du Chicago."],
+        ["Italien", "Si le camp du preneur fait au moins autant de plis qu'il en a annoncé, il marque autant de points ; sinon, il en perd autant. L'autre camp doit faire au moins 5 plis, sinon il perd 5 points. Le premier camp à atteindre l'objectif, 50 ou 100 points, gagne la partie."]
+      ]
+    },
+    {
+      "h": "Modes de jeu",
+      "dl": [
+        ["Avec l'ordinateur", "Vous jouez avec un partenaire contrôlé par l'ordinateur contre deux adversaires contrôlés par l'ordinateur. L'ordinateur enchérit dans un style simple et naturel, et joue de façon sensée."],
+        ["En ligne avec des amis", "Choisissez 2, 3 ou 4 personnes et envoyez le lien d'invitation. Chacun joue sur son propre appareil et ne voit que ses propres cartes. Les deux premières personnes jouent ensemble, et l'ordinateur prend les places libres."],
+        ["Chat vocal", "Dans une partie en ligne, tout le monde à la table peut se parler grâce au chat vocal. Votre navigateur demande une seule fois l'accès au micro, et vous pouvez couper votre micro à tout moment."]
+      ]
+    },
+    {
+      "h": "Astuces",
+      "ol": [
+        "Au bridge, comptez vos points d'honneur avant d'enchérir : as 4, roi 3, dame 2, valet 1. Environ 12 points suffisent pour ouvrir.",
+        "Contre un contrat à sans-atout, entamez dans votre couleur la plus longue, et en tête d'une séquence d'honneurs, comme R-D-V.",
+        "À l'Italien, regardez combien de cartes d'une même couleur vous avez parmi vos cinq premières. Trois cartes ou plus dans une couleur font un bon atout.",
+        "À l'Italien, ne surenchérissez pas sur votre partenaire sans une main solide. Une enchère ratée coûte à votre camp la totalité des points annoncés.",
+        "Suivez les cartes déjà tombées. Quand les grosses cartes d'une couleur sont sorties, vos petites cartes dans cette couleur deviennent maîtresses."
+      ]
+    },
+    {
+      "h": "Plus de jeux à essayer",
+      "p": [
+        "Pour un autre jeu à partager en ligne entre amis avec le chat vocal, essayez les [[ludo]]. D'autres classiques vous attendent dans [[cat:board|jeux de société]]."
+      ]
+    },
+    {
+      "h": "Questions",
+      "faq": [
+        ["Peut-on jouer au bridge en ligne entre amis ?", "Oui. Choisissez Jouer en ligne, indiquez combien de personnes vous rejoignent et envoyez-leur le lien. Chacun joue sur son téléphone ou son ordinateur, et l'ordinateur prend les places libres."],
+        ["Peut-on se parler pendant la partie ?", "Oui. Les parties en ligne ont un chat vocal pour quatre personnes au maximum. Il fonctionne mieux avec une connexion Wi-Fi ou mobile stable."],
+        ["Peut-on jouer contre l'ordinateur ?", "Oui. Choisissez Jouer avec l'ordinateur. Vous avez un partenaire et deux adversaires contrôlés par l'ordinateur, et vous pouvez commencer tout de suite."],
+        ["Qu'est-ce que l'Italien ?", "Un jeu de cartes en équipe pratiqué en Asie du Sud. Vous annoncez de 7 à 13 plis après avoir vu cinq cartes, le preneur choisit l'atout, et le premier camp à atteindre 50 ou 100 points gagne."],
+        ["Mon score est-il enregistré ?", "Contre l'ordinateur, le score de la partie en cours est conservé dans votre navigateur : vous pouvez la reprendre plus tard."],
+        ["Est-ce gratuit ?", "Oui. Les deux jeux sont gratuits dans votre navigateur, sur téléphone, tablette ou ordinateur, sans rien à télécharger ni compte à créer."]
+      ]
+    }
+  ],
+  "nameNote": "« Bridge » : nom du jeu en français (Wikipédia « Bridge (jeu) », Fédération française de bridge) ; termes FFB : pli, atout, contrat, déclarant, mort, contre, surcontre, sans-atout, vulnérable, partielle, manche, petit et grand chelem. Le second jeu s'appelle « Italien », traduction directe du nom « Italian » donné par le propriétaire (bengali ইতালিয়ান), même mot dans la page et dans le jeu ; « preneur » pour le joueur qui a fait la plus forte enchère."
+}

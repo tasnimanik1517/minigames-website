@@ -192,12 +192,13 @@ export default {
  * takes seat 0, the next seat 1, and so on up to `seats` (2-4). The room only relays: each
  * move a player sends is passed to the others and kept in a short log, so a player who
  * reloads or loses signal gets the game back. `seal` messages stay hidden until every seat
- * has sent one (Rock Paper Scissors: nobody sees the other's pick first). Rooms forget
+ * has sent one (Rock Paper Scissors: nobody sees the other's pick first). A `msg` with `to` goes to one
+ * seat only (a card game deals each player's hand that way). Rooms forget
  * everything a day after their last message. */
 const ROOM_PATH = /^\/api\/room\/([a-z0-9-]{1,40})\/([A-Z0-9]{4,8})$/;
 const DAY = 24 * 60 * 60 * 1000;
 // games that have an online mode; any other name gets a 404, so rooms are only made for real games
-const ONLINE_GAMES = new Set(['tic-tac-toe', 'tic-tac-toe-4x4-4-in-a-row', 'four-in-a-row', 'rock-paper-scissors', 'ludo']);
+const ONLINE_GAMES = new Set(['tic-tac-toe', 'tic-tac-toe-4x4-4-in-a-row', 'four-in-a-row', 'rock-paper-scissors', 'ludo', 'bridge']);
 
 function openRoom(request, env, url, game, code) {
   if (!ONLINE_GAMES.has(game)) return json({ error: 'not_found' }, 404);
@@ -242,7 +243,9 @@ export class GameRoom extends DurableObject {
     room.touched = now;
     await this.ctx.storage.put('room', room);
     await this.ctx.storage.setAlarm(now + DAY + 60000);
-    server.send(JSON.stringify({ t: 'welcome', seat, max: room.max, log: room.log, seats: this.seatInfo(room, server) }));
+    // a move sent to one seat only (a card game's hand) is replayed only to that seat and to its sender
+    const log = room.log.filter(e => typeof e.to !== 'number' || e.to === seat || e.from === seat);
+    server.send(JSON.stringify({ t: 'welcome', seat, max: room.max, log, seats: this.seatInfo(room, server) }));
     this.broadcast({ t: 'presence', seats: this.seatInfo(room, server) }, server);
     return new Response(null, { status: 101, webSocket: client });
   }
@@ -294,10 +297,13 @@ export class GameRoom extends DurableObject {
         if (ep === room.epoch) return;
         room.epoch = ep; room.log = []; room.sealed = {};
       }
-      room.log.push({ from: a.seat, d: m.d });
+      const to = typeof m.to === 'number' && m.to >= 0 && m.to < room.max ? m.to : -1; // -1: every seat
+      room.log.push(to < 0 ? { from: a.seat, d: m.d } : { from: a.seat, to, d: m.d });
       if (room.log.length > 600) room.log.splice(0, room.log.length - 600);
       await this.ctx.storage.put('room', room);
-      this.broadcast({ t: 'msg', from: a.seat, d: m.d, reset: !!m.reset }, ws);
+      const out = { t: 'msg', from: a.seat, d: m.d, reset: !!m.reset };
+      if (to < 0) this.broadcast(out, ws);
+      else for (const o of this.ctx.getWebSockets('s' + to)) { if (o !== ws && o.readyState === 1) try { o.send(JSON.stringify(out)); } catch (e) { /* closing */ } }
     } else if (m.t === 'seal') {
       const k = String(m.k || '').slice(0, 40);
       const box = room.sealed[k] || (room.sealed[k] = {});

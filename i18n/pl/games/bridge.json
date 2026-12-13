@@ -1,0 +1,76 @@
+{
+  "title": "Brydż i Włoski",
+  "aka": ["brydż", "brydż online", "brydż za darmo", "gra w brydża", "brydż z komputerem", "brydż ze znajomymi", "brydż sportowy", "brydz online", "bridge", "włoski gra karciana"],
+  "seoTitle": "Brydż i Włoski – darmowe gry karciane z czatem głosowym",
+  "description": "Graj online za darmo w brydża i Włoskiego: licytuj, wybieraj atut i bierz lewy z partnerem. Z komputerem lub ze znajomymi na czacie głosowym.",
+  "tagline": "Dwie gry karciane w parach przy jednym stole: licytuj, wybierz atut, bierz lewy.",
+  "time": "5–10 min na rozdanie",
+  "lede": "Dwie klasyczne gry karciane dla dwóch par przy spokojnym zielonym stole. W brydżu razem z partnerem licytujesz kontrakt, a potem starasz się wziąć obiecane lewy. We Włoskim widzisz pięć kart, licytujesz, ile z 13 lew weźmie twoja para, wybierasz atut i rozgrywasz całe rozdanie. Graj z komputerem albo wyślij link i zagraj online z maksymalnie trzema znajomymi – każdy na swoim telefonie lub komputerze – i rozmawiajcie podczas gry na czacie głosowym.",
+  "controls": [
+    ["Kliknij kartę", "Zagranie jej (karty, które możesz zagrać, są jaśniejsze)"],
+    ["Stuknij kartę, a potem stuknij ją jeszcze raz", "Zagranie jej na telefonie lub tablecie"],
+    ["Pudełko licytacyjne", "Wybór wysokości, a potem koloru, albo pas"],
+    ["Tab, a potem Enter", "Wybór i zagranie karty klawiaturą"]
+  ],
+  "sections": [
+    {
+      "h": "Jak grać w brydża",
+      "p": [
+        "Czterech graczy tworzy dwie pary: ty i gracz naprzeciwko przeciwko dwóm graczom po twojej lewej i prawej stronie. Rozdaje się wszystkie karty, więc każdy ma ich 13.",
+        "Najpierw jest licytacja. Każda odzywka mówi, ile lew ponad sześć weźmie twoja para i który kolor będzie atutowy, albo NT, czyli bez atu. Każda odzywka musi być wyższa od poprzedniej; możesz też spasować, skontrować lub zrekontrować. Gdy trzech graczy z rzędu spasuje, ostatnia odzywka staje się kontraktem.",
+        "Potem rozgrywka: gracz po lewej stronie rozgrywającego wychodzi do pierwszej lewy, partner rozgrywającego wykłada karty odkryte na stół jako dziadek, a rozgrywający gra obiema rękami. Każdy musi dołożyć do koloru wyjścia, jeśli może. Lewę bierze najwyższa karta w tym kolorze, chyba że ktoś zagra atut."
+      ]
+    },
+    {
+      "h": "Jak grać we Włoskiego",
+      "p": [
+        "Włoski to gra w lewy dla dwóch par, w którą gra się w całej Azji Południowej. Gra toczy się w prawo. Każdy dostaje najpierw pięć kart i na ich podstawie zaczyna się licytacja.",
+        "Gracz po rozdającym musi otworzyć co najmniej 7 – tyle z 13 lew obiecuje wziąć jego para. Każdy gracz po kolei może podbić odzywkę albo spasować, a kto spasuje, odpada z licytacji. Najwyżej licytujący wybiera atut, wszyscy dostają pozostałe osiem kart, a on wychodzi do pierwszej lewy. Rozgrywa się wszystkie 13 lew."
+      ]
+    },
+    { "h": "Sterowanie", "controls": true },
+    {
+      "h": "Punktacja",
+      "dl": [
+        ["Brydż", "Każde rozdanie liczy się jak w brydżu sportowym: punkty za lewy kontraktowe, premie za częściówkę, końcówkę, szlemika i szlema oraz kary, gdy kontrakt upadnie. Założenia zmieniają się z rozdania na rozdanie, w kolejności Chicago."],
+        ["Włoski", "Jeśli para, która wygrała licytację, weźmie co najmniej tyle lew, ile zgłosiła, dostaje tyle punktów; jeśli nie, tyle samo traci. Druga para musi wziąć co najmniej 5 lew, inaczej traci 5 punktów. Wygrywa para, która pierwsza osiągnie cel: 50 lub 100 punktów."]
+      ]
+    },
+    {
+      "h": "Tryby gry",
+      "dl": [
+        ["Z komputerem", "Grasz z komputerowym partnerem przeciwko dwóm komputerowym graczom. Komputer licytuje prosto i naturalnie, a gra rozsądnie."],
+        ["Online ze znajomymi", "Wybierz 2, 3 lub 4 osoby i wyślij link z zaproszeniem. Każdy gra na swoim urządzeniu i widzi tylko swoje karty. Pierwsze dwie osoby grają jako partnerzy, a wolne miejsca zajmuje komputer."],
+        ["Czat głosowy", "W grze online wszyscy przy stole mogą rozmawiać na czacie głosowym. Przeglądarka raz poprosi o dostęp do mikrofonu, a wyciszyć się możesz w każdej chwili."]
+      ]
+    },
+    {
+      "h": "Porady",
+      "ol": [
+        "W brydżu przed licytacją policz swoje punkty honorowe: as 4, król 3, dama 2, walet 1. Do otwarcia wystarczy około 12 punktów.",
+        "Przeciwko kontraktowi bez atu wychodź w swój najdłuższy kolor, a z sekwensu honorów – od najwyższej karty, na przykład z K-D-W króla.",
+        "We Włoskim sprawdź, ile kart w jednym kolorze masz wśród pierwszych pięciu. Trzy lub więcej kart w jednym kolorze to dobry atut.",
+        "We Włoskim nie przelicytowuj partnera bez silnej ręki. Nieugrana odzywka kosztuje waszą parę pełną liczbę punktów.",
+        "Pamiętaj, które karty już wyszły. Gdy wysokie karty w danym kolorze są już zagrane, twoje niskie karty w tym kolorze zaczynają brać lewy."
+      ]
+    },
+    {
+      "h": "Więcej gier do wypróbowania",
+      "p": [
+        "Jeśli szukasz innej gry online ze znajomymi i czatem głosowym, spróbuj gry [[ludo]]. Więcej klasyki znajdziesz w dziale [[cat:board|gry planszowe]]."
+      ]
+    },
+    {
+      "h": "Pytania",
+      "faq": [
+        ["Czy mogę zagrać w brydża online ze znajomymi?", "Tak. Wybierz Graj online, zaznacz, ile osób dołącza, i wyślij im link. Każdy gra na swoim telefonie lub komputerze, a wolne miejsca zajmuje komputer."],
+        ["Czy możemy rozmawiać podczas gry?", "Tak. Gry online mają czat głosowy dla maksymalnie czterech osób. Najlepiej działa przy stabilnym połączeniu Wi-Fi lub komórkowym."],
+        ["Czy mogę zagrać z komputerem?", "Tak. Wybierz Graj z komputerem. Dostajesz komputerowego partnera i dwóch komputerowych przeciwników i możesz od razu zaczynać."],
+        ["Co to jest Włoski?", "Gra karciana dla dwóch par, w którą gra się w Azji Południowej. Po obejrzeniu pięciu kart licytujesz od 7 do 13 lew, najwyżej licytujący wybiera atut, a wygrywa para, która pierwsza zdobędzie 50 lub 100 punktów."],
+        ["Czy mój wynik jest zapisywany?", "W grze z komputerem bieżący wynik rozgrywanej partii jest zapisywany w przeglądarce, więc możesz do niej wrócić później."],
+        ["Czy to jest darmowe?", "Tak. Obie gry są darmowe w przeglądarce na każdym telefonie, tablecie i komputerze, bez pobierania i bez zakładania konta."]
+      ]
+    }
+  ],
+  "nameNote": "„Brydż”: polska nazwa gry (pl.wikipedia „Brydż”, Polski Związek Brydża Sportowego); terminy jak w polskim brydżu: lewa, atut, kontrakt, rozgrywający, dziadek, kontra, rekontra, bez atu (w grze widoczne jako NT), założenia/po partii, częściówka, końcówka, szlemik, szlem, odzywka, pas. Druga gra to „Włoski”, polski odpowiednik nazwy „Italian” (bengalskie ইতালিয়ান), ta sama nazwa na stronie i w grze; „bridge” i „brydz” w aka."
+}

@@ -1,0 +1,76 @@
+{
+  "title": "Bridge & Italienisch",
+  "aka": ["bridge", "bridge online", "bridge spielen", "bridge online spielen", "bridge kostenlos", "kontrakt bridge", "bridge kartenspiel", "bridge gegen computer", "bridge mit freunden", "italienisch kartenspiel"],
+  "seoTitle": "Bridge & Italienisch – Kartenspiele gratis mit Sprachchat",
+  "description": "Spiel Bridge oder Italienisch gratis online: Biete, bestimme Trumpf und mach Stiche mit Partner. Gegen den Computer oder mit Freunden im Sprachchat.",
+  "tagline": "Zwei Kartenspiele für Paare an einem Tisch: bieten, Trumpf bestimmen, Stiche machen.",
+  "time": "5–10 min pro Hand",
+  "lede": "Zwei klassische Kartenspiele für zwei Paare an einem ruhigen grünen Tisch. Beim Bridge reizt du mit deinem Partner einen Kontrakt und versuchst dann, die versprochenen Stiche zu machen. Bei Italienisch siehst du fünf Karten, bietest, wie viele der 13 Stiche ihr zu zweit macht, bestimmst Trumpf und spielst die ganze Hand. Spiel gegen den Computer oder schick einen Link und spiel online mit bis zu drei Freunden, jeder an seinem eigenen Handy oder Computer – und redet beim Spielen im Sprachchat miteinander.",
+  "controls": [
+    ["Auf eine Karte klicken", "Sie ausspielen (spielbare Karten leuchten)"],
+    ["Auf eine Karte tippen, dann noch einmal tippen", "Sie am Handy oder Tablet ausspielen"],
+    ["Bietbox", "Erst eine Stufe, dann eine Farbe wählen, oder Passe"],
+    ["Tab, dann Enter", "Eine Karte mit der Tastatur wählen und ausspielen"]
+  ],
+  "sections": [
+    {
+      "h": "So spielst du Bridge",
+      "p": [
+        "Vier Spieler bilden zwei Paare: du und der Spieler gegenüber gegen die beiden Spieler links und rechts von dir. Alle Karten werden ausgeteilt, jeder hat also 13.",
+        "Zuerst kommt die Reizung. Jedes Gebot sagt, wie viele Stiche über sechs dein Paar machen will und welche Farbe Trumpf ist, oder NT für Sans Atout, also ohne Trumpf. Jedes Gebot muss höher sein als das vorige, und du kannst auch passen, kontrieren oder rekontrieren. Passen drei Spieler nacheinander, wird das letzte Gebot zum Kontrakt.",
+        "Dann wird gespielt: Der Spieler links vom Alleinspieler spielt aus, der Partner des Alleinspielers legt seine Karten offen als Dummy auf den Tisch, und der Alleinspieler spielt beide Hände. Alle müssen die ausgespielte Farbe bedienen, wenn sie können. Die höchste Karte dieser Farbe gewinnt den Stich, es sei denn, jemand sticht mit Trumpf."
+      ]
+    },
+    {
+      "h": "So spielst du Italienisch",
+      "p": [
+        "Italienisch ist ein Stichspiel für zwei Paare, das in ganz Südasien gespielt wird. Gespielt wird nach rechts herum. Jeder bekommt zuerst fünf Karten, und geboten wird mit diesen fünf Karten.",
+        "Der Spieler nach dem Teiler muss mit mindestens 7 eröffnen: So viele der 13 Stiche verspricht sein Paar zu machen. Reihum kann jeder das Gebot erhöhen oder passen, und wer passt, ist aus der Reizung raus. Der Höchstbietende bestimmt Trumpf, alle bekommen die übrigen acht Karten, und der Höchstbietende spielt zum ersten Stich aus. Alle 13 Stiche werden gespielt."
+      ]
+    },
+    { "h": "Steuerung", "controls": true },
+    {
+      "h": "Wertung",
+      "dl": [
+        ["Bridge", "Jede Hand wird wie im Turnierbridge gewertet: Stichpunkte für den Kontrakt, Prämien für Teilkontrakt, Vollspiel, Kleinschlemm und Großschlemm, und Strafpunkte, wenn ein Kontrakt fällt. Wer in Gefahr ist, wechselt von Hand zu Hand in der Chicago-Reihenfolge."],
+        ["Italienisch", "Macht das Paar mit dem Höchstgebot mindestens so viele Stiche wie geboten, bekommt es so viele Punkte; sonst verliert es so viele. Das andere Paar muss mindestens 5 Stiche machen, sonst verliert es 5 Punkte. Das Paar, das zuerst das Ziel von 50 oder 100 Punkten erreicht, gewinnt die Partie."]
+      ]
+    },
+    {
+      "h": "Spielmodi",
+      "dl": [
+        ["Mit dem Computer", "Du spielst mit einem Computerpartner gegen zwei Computerspieler. Der Computer reizt einfach und natürlich und spielt vernünftig."],
+        ["Online mit Freunden", "Wähl 2, 3 oder 4 Personen und schick den Einladungslink. Jeder spielt an seinem eigenen Gerät und sieht nur seine eigenen Karten. Die ersten beiden Personen spielen als Partner, und der Computer übernimmt jeden freien Platz."],
+        ["Sprachchat", "In einem Online-Spiel können alle am Tisch im Sprachchat miteinander reden. Dein Browser fragt einmal nach dem Mikrofon, und du kannst dich jederzeit stummschalten."]
+      ]
+    },
+    {
+      "h": "Tipps",
+      "ol": [
+        "Zähl beim Bridge vor dem Bieten deine Figurenpunkte: Ass 4, König 3, Dame 2, Bube 1. Mit etwa 12 Punkten kannst du eröffnen.",
+        "Spiel gegen einen Sans-Atout-Kontrakt aus deiner längsten Farbe aus, und aus einer Folge von Figuren die oberste, etwa aus K-D-B den König.",
+        "Schau bei Italienisch, wie viele Karten einer Farbe du unter deinen ersten fünf hast. Drei oder mehr Karten einer Farbe ergeben einen guten Trumpf.",
+        "Überbiete bei Italienisch deinen Partner nicht ohne starkes Blatt. Ein verfehltes Gebot kostet dein Paar den vollen Betrag.",
+        "Merk dir, welche Karten schon gefallen sind. Sind die hohen Karten einer Farbe weg, machen auch deine kleinen Karten in dieser Farbe Stiche."
+      ]
+    },
+    {
+      "h": "Weitere Spiele zum Ausprobieren",
+      "p": [
+        "Für ein weiteres Spiel, das du online mit Freunden und Sprachchat spielen kannst, probier [[ludo]]. Mehr Klassiker findest du unter [[cat:board|Brettspiele]]."
+      ]
+    },
+    {
+      "h": "Fragen",
+      "faq": [
+        ["Kann ich Bridge online mit Freunden spielen?", "Ja. Wähl Online spielen, gib an, wie viele mitspielen, und schick ihnen den Link. Jeder spielt an seinem eigenen Handy oder Computer, und der Computer besetzt jeden freien Platz."],
+        ["Können wir beim Spielen miteinander reden?", "Ja. Online-Spiele haben einen Sprachchat für bis zu vier Personen. Am besten funktioniert er mit einer stabilen WLAN- oder Mobilfunkverbindung."],
+        ["Kann ich gegen den Computer spielen?", "Ja. Wähl Mit dem Computer spielen. Du bekommst einen Computerpartner und zwei Computergegner und kannst sofort loslegen."],
+        ["Was ist Italienisch?", "Ein Kartenspiel für zwei Paare, das in Südasien gespielt wird. Du bietest 7 bis 13 Stiche, nachdem du fünf Karten gesehen hast, der Höchstbietende bestimmt Trumpf, und das Paar, das zuerst 50 oder 100 Punkte erreicht, gewinnt."],
+        ["Wird mein Punktestand gespeichert?", "Gegen den Computer wird der Punktestand der laufenden Partie in deinem Browser gespeichert, sodass du später weiterspielen kannst."],
+        ["Ist es kostenlos?", "Ja. Beide Spiele sind gratis in deinem Browser auf jedem Handy, Tablet oder Computer, ohne Download und ohne Konto."]
+      ]
+    }
+  ],
+  "nameNote": "„Bridge“: deutscher Name des Spiels (de.wikipedia „Bridge (Kartenspiel)“, Deutscher Bridge-Verband); Begriffe wie im deutschen Turnierbridge: Stich, Trumpf, Kontrakt, Alleinspieler, Dummy, Kontra, Rekontra, Sans Atout (im Spiel als NT angezeigt), in Gefahr, Teilkontrakt, Vollspiel, Klein- und Großschlemm, Teiler. Das zweite Spiel heißt „Italienisch“, die deutsche Entsprechung des Namens „Italian“ (bengalisch ইতালিয়ান), gleich auf der Seite und im Spiel."
+}
