@@ -69,3 +69,8 @@
   .ld-face i { width: 8px; height: 8px; }
 }
 .ld.is-showcase .mg-hud { visibility: hidden; }
+
+/* online: "You" pill with the player's own colour */
+.ld-me { align-items: center; }
+.ld-me[hidden] { display: none; }
+.ld-me-dot { width: 14px; height: 14px; border-radius: 50%; display: inline-block; box-shadow: 0 0 0 2px #fff, 0 1px 4px rgba(0, 0, 0, .3); align-self: center; }

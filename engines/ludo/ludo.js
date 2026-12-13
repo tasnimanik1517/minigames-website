@@ -1,7 +1,8 @@
 /* Ludo engine: race your four tokens round the board and home before anyone else.
  * Roll a 6 to bring a token out, land on an opponent to send it back to base, and
- * reach home by exact count. Play against the computer (1 or 3 opponents) or with
- * friends on one device (2 to 4 players). Coloured start squares and stars are safe.
+ * reach home by exact count. Play against the computer (1 or 3 opponents), with
+ * friends on one device (2 to 4 players), or online with 2 to 4 friends, each on their own
+ * device, with voice chat. Coloured start squares and stars are safe.
  * Options: { showcase: true } still frame for cover art. */
 (function () {
   'use strict';
@@ -60,6 +61,11 @@
     p4: { label: '4 players', seats: [0, 1, 2, 3], cpu: [false, false, false, false] }
   };
   var mode = MG.store.get('mode', 'cpu1'); if (!MODES[mode]) mode = 'cpu1';
+  // online: seat i of the room plays NET_COLORS[seats][i]. Each player rolls their own dice and picks their
+  // own token; the others get { a: 'r', v: roll } and { a: 'm', k: token } and play the same turn. A new
+  // game is { a: 'new', g }. The room's log replays a game for a player who reloads or reconnects.
+  var NET_COLORS = { 2: [0, 2], 3: [0, 1, 2], 4: [0, 1, 2, 3] };
+  var net = null, netOn = false, netSeats = 2, mySeat = 0, gameNo = 0, pending = [], fast = false, fastQ = [], talk = null, offlineMode = mode;
   var stats = MG.store.get('stats', null) || { played: 0, won: 0 };
   var players = [], turn = 0, dice = 0, sixes = 0, state = 'idle', busy = false, timers = [];
 
@@ -80,15 +86,21 @@
   var overlay = h('div', { class: 'mg-overlay', hidden: true });
   var opts = MG.options({
     overlay: overlay, title: 'Game options',
-    summary: function () { return MODES[mode].label; },
-    groups: [{ label: 'Players', items: [['cpu1', 'vs 1 computer'], ['cpu3', 'vs 3 computers'], ['p2', '2 players'], ['p3', '3 players'], ['p4', '4 players']],
-      get: function () { return mode; }, set: function (v) { mode = v; MG.store.set('mode', v); newGame(); } }]
+    summary: function () { return mode === 'online' ? 'Online with friends' : MODES[mode].label; },
+    groups: [{ label: 'Players', items: [['cpu1', 'vs 1 computer'], ['cpu3', 'vs 3 computers'], ['p2', '2 players'], ['p3', '3 players'], ['p4', '4 players'], ['online', 'Online']],
+      get: function () { return mode; },
+      set: function (v) {
+        if (v === 'online') { if (!net) setTimeout(showOnline, 0); return; }
+        if (net) { net.leave(); offline(); }
+        mode = v; offlineMode = v; MG.store.set('mode', v); newGame();
+      } }]
   });
   var main = h('div', { class: 'ld-main' }, board);
   var bar = h('div', { class: 'ld-bar' }, h('div', { class: 'ld-turn' }, turnDot, statusEl), diceBtn);
-  var root = h('div', { class: 'mg-root ld' + (SHOW ? ' is-showcase' : '') },
-    h('div', { class: 'mg-hud' }, opts.el, h('span', { class: 'mg-spacer' }), newBtn, pauseBtn, soundBtn),
-    main, bar, overlay);
+  var meDot = h('span', { class: 'ld-me-dot', 'aria-hidden': 'true' });
+  var meEl = h('span', { class: 'mg-pill ld-me', hidden: true }, h('small', { text: 'You' }), meDot);
+  var hud = h('div', { class: 'mg-hud' }, opts.el, meEl, h('span', { class: 'mg-spacer' }), newBtn, pauseBtn, soundBtn);
+  var root = h('div', { class: 'mg-root ld' + (SHOW ? ' is-showcase' : '') }, hud, main, bar, overlay);
   document.getElementById('game').append(root);
 
   function layout() {
@@ -208,13 +220,17 @@
   function clearPickable() { players.forEach(function (pl) { pl.tokens.forEach(function (tk) { tk.el.classList.remove('is-pickable'); tk.el.disabled = true; }); }); }
 
   /* ---------- game flow ---------- */
-  function later(fn, ms) { var id = setTimeout(function () { timers = timers.filter(function (x) { return x !== id; }); fn(); }, reduce ? Math.min(ms, 120) : ms); timers.push(id); }
-  function clearTimers() { timers.forEach(clearTimeout); timers = []; }
+  function later(fn, ms) { if (fast) { fastQ.push(fn); return; } var id = setTimeout(function () { timers = timers.filter(function (x) { return x !== id; }); fn(); }, reduce ? Math.min(ms, 120) : ms); timers.push(id); }
+  function clearTimers() { timers.forEach(clearTimeout); timers = []; fastQ = []; }
+  function fx(fn) { if (!fast) fn(); } // sounds and sparks, skipped while an online game is replayed
+  function isOnline() { return mode === 'online'; }
+  function mine(pl) { return !pl.cpu && (!isOnline() || pl.seat === mySeat); }
   function newGame() {
     clearTimers();
-    var m = MODES[mode];
+    var m = isOnline() ? { seats: NET_COLORS[netSeats] || NET_COLORS[2], cpu: [] } : MODES[mode];
     players = m.seats.map(function (c, i) {
-      return { color: c, cpu: m.cpu[i], name: m.cpu[i] ? COLORS[c].name + ' (computer)' : (mode.charAt(0) === 'c' ? 'You' : COLORS[c].name), finished: 0,
+      var name = isOnline() ? (i === mySeat ? 'You' : COLORS[c].name) : m.cpu[i] ? COLORS[c].name + ' (computer)' : (mode.charAt(0) === 'c' ? 'You' : COLORS[c].name);
+      return { color: c, seat: i, cpu: !!m.cpu[i], name: name, finished: 0,
         tokens: [0, 1, 2, 3].map(function () { return { p: -1 }; }) };
     });
     buildTokens(); placeAll(); clearPickable();
@@ -222,8 +238,9 @@
     root.classList.toggle('is-cpu-game', mode.charAt(0) === 'c');
     if (mode.charAt(0) === 'c') { stats.played++; MG.store.set('stats', stats); }
     showDice(0);
+    if (isOnline()) { meDot.style.background = COLORS[(NET_COLORS[netSeats] || NET_COLORS[2])[mySeat] || 0].hex; if (!netOn) { state = 'idle'; diceBtn.disabled = true; setStatus('Waiting for players…'); return; } }
     beginTurn();
-    MG.event('game_start', { mode: mode });
+    if (!fast) MG.event('game_start', { mode: mode });
   }
   function cur() { return players[turn]; }
   function beginTurn() {
@@ -232,10 +249,12 @@
     root.style.setProperty('--turn', COLORS[pl.color].hex);
     turnDot.style.background = COLORS[pl.color].hex;
     board.setAttribute('data-turn', COLORS[pl.color].key);
-    diceBtn.disabled = pl.cpu;
-    diceBtn.classList.toggle('is-ready', !pl.cpu);
-    setStatus(pl.cpu ? COLORS[pl.color].name + ' is rolling…' : (pl.name === 'You' ? 'Your turn: roll the dice' : pl.name + ': roll the dice'));
+    var me = mine(pl);
+    diceBtn.disabled = !me;
+    diceBtn.classList.toggle('is-ready', me);
+    setStatus(pl.cpu || !me ? COLORS[pl.color].name + ' is rolling…' : (pl.name === 'You' ? 'Your turn: roll the dice' : pl.name + ': roll the dice'));
     if (pl.cpu) later(roll, 500);
+    else if (isOnline()) feed();
   }
   function setStatus(t) { statusEl.textContent = t; }
   function showDice(v) {
@@ -245,43 +264,55 @@
     for (var i = 0; i < 9; i++) face.append(h('i', { class: pips.indexOf(i) >= 0 ? 'on' : '' }));
     diceBtn.setAttribute('aria-label', v ? 'Dice shows ' + v + (diceBtn.disabled ? '' : '. Roll the dice') : 'Roll the dice');
   }
-  function roll() {
+  function roll(given) {
     if (state !== 'playing' || busy) return;
-    busy = true; diceBtn.disabled = true; diceBtn.classList.remove('is-ready');
     var pl = cur(), n = 0, spins = reduce ? 1 : 7;
+    var final = given >= 1 && given <= 6 ? given : 1 + Math.floor(Math.random() * 6);
+    if (isOnline() && !given) { // my roll: the others see the same number
+      if (pl.seat !== mySeat || !net || !net.send({ a: 'r', v: final, g: gameNo })) return;
+    }
+    busy = true; diceBtn.disabled = true; diceBtn.classList.remove('is-ready');
     diceBtn.classList.add('is-rolling');
     (function spin() {
       if (state !== 'playing') { busy = false; return; }
-      showDice(1 + Math.floor(Math.random() * 6)); MG.tone(300 + n * 40, 0.03, 'square', 0.025);
-      if (++n < spins) { later(spin, 60); return; }
+      if (!fast) { showDice(1 + Math.floor(Math.random() * 6)); MG.tone(300 + n * 40, 0.03, 'square', 0.025); }
+      if (++n < spins && !fast) { later(spin, 60); return; }
       diceBtn.classList.remove('is-rolling');
-      dice = 1 + Math.floor(Math.random() * 6);
-      showDice(dice); MG.sfx.tap();
+      dice = final;
+      showDice(dice); fx(MG.sfx.tap);
       afterRoll(pl);
     })();
   }
   function afterRoll(pl) {
     if (dice === 6) sixes++; else sixes = 0;
     if (sixes === 3) {
-      setStatus('Three sixes in a row: turn passes.'); MG.sfx.bad(); sixes = 0;
+      setStatus('Three sixes in a row: turn passes.'); fx(MG.sfx.bad); sixes = 0;
       later(function () { busy = false; nextTurn(); }, 850); return;
     }
     var mv = movable(pl, dice);
     if (!mv.length) {
-      setStatus(dice === 6 ? 'No move with that 6. Roll again!' : (pl.cpu ? COLORS[pl.color].name : (pl.name === 'You' ? 'You' : pl.name)) + ' rolled ' + dice + ': no move.');
+      setStatus(dice === 6 ? 'No move with that 6. Roll again!' : (pl.cpu ? COLORS[pl.color].name : pl.name) + ' rolled ' + dice + ': no move.');
       later(function () { busy = false; if (dice === 6) beginTurn(); else nextTurn(); }, 700); return;
     }
     if (pl.cpu) { later(function () { move(pl, choose(pl, mv), dice); }, 350); return; }
     // one choice, or all choices land the same: move it for the player
     var distinct = {}; mv.forEach(function (tk) { distinct[tk.p] = 1; });
     if (Object.keys(distinct).length === 1) { later(function () { move(pl, mv[0], dice); }, 350); return; }
-    setStatus('You rolled ' + dice + ': tap a token to move.');
     busy = false; state = 'picking';
+    if (!mine(pl)) { // online: wait for that player's choice
+      setStatus(COLORS[pl.color].name + ' rolled ' + dice + ': choosing a token…');
+      feed(); return;
+    }
+    setStatus('You rolled ' + dice + ': tap a token to move.');
     mv.forEach(function (tk) { tk.el.disabled = false; tk.el.classList.add('is-pickable'); });
-    try { mv[0].el.focus({ preventScroll: true }); } catch (e) { /* ignore */ }
+    if (!fast) { try { mv[0].el.focus({ preventScroll: true }); } catch (e) { /* ignore */ } }
+    if (isOnline()) feed(); // a replayed game: my own choice is in the log
   }
-  function pick(pl, tk) {
+  function pick(pl, tk, fromNet) {
     if (state !== 'picking' || pl !== cur() || !canMove(pl, tk, dice)) return;
+    if (isOnline() && !fromNet) {
+      if (pl.seat !== mySeat || !net || !net.send({ a: 'm', k: pl.tokens.indexOf(tk), g: gameNo })) return;
+    }
     state = 'playing'; move(pl, tk, dice);
   }
   function choose(pl, mv) { // computer: score every legal move
@@ -309,7 +340,7 @@
     (function hop() {
       if (state !== 'playing') { later(hop, 200); return; }
       tk.p = tk.p < 0 ? 0 : tk.p + 1; steps--;
-      placeAll(); MG.tone(500 + (tk.p % 8) * 30, 0.04, 'triangle', 0.04);
+      if (!fast) { placeAll(); MG.tone(500 + (tk.p % 8) * 30, 0.04, 'triangle', 0.04); }
       if (steps > 0 && tk.p < target) { later(hop, 120); return; }
       land(pl, tk);
     })();
@@ -323,13 +354,13 @@
         if (hit.length) {
           hit.forEach(function (v) { v.tk.p = -1; });
           bonus = true; msg = COLORS[pl.color].name + ' captured ' + COLORS[hit[0].pl.color].name + '!';
-          MG.sfx.bad(); MG.vibrate(30); burst(tk.el, COLORS[pl.color].hex);
+          fx(function () { MG.sfx.bad(); MG.vibrate(30); burst(tk.el, COLORS[pl.color].hex); });
         }
       }
     }
     if (tk.p === LAST) {
-      tk.fin = pl.finished++; bonus = true; msg = COLORS[pl.color].name + ' token home!'; MG.sfx.good(); burst(tk.el, '#FFC22E');
-    } else if (!msg) MG.sfx.place();
+      tk.fin = pl.finished++; bonus = true; msg = COLORS[pl.color].name + ' token home!'; fx(function () { MG.sfx.good(); burst(tk.el, '#FFC22E'); });
+    } else if (!msg) fx(MG.sfx.place);
     placeAll();
     if (pl.finished === 4) { busy = false; return win(pl); }
     if (msg) setStatus(bonus ? msg + ' Extra roll.' : msg);
@@ -341,12 +372,23 @@
   function nextTurn() { sixes = 0; turn = (turn + 1) % players.length; beginTurn(); }
   function win(pl) {
     state = 'over'; clearTimers(); diceBtn.disabled = true; diceBtn.classList.remove('is-ready');
-    var human = !pl.cpu, vsCpu = mode.charAt(0) === 'c';
+    var human = !pl.cpu, vsCpu = mode.charAt(0) === 'c', meWon = isOnline() && pl.seat === mySeat;
     if (vsCpu && human) { stats.won++; MG.store.set('stats', stats); }
-    if (human) { MG.sfx.win(); MG.confetti(150); } else MG.sfx.lose();
-    MG.event(vsCpu ? (human ? 'win' : 'lose') : 'game_over', { mode: mode });
+    if (!fast) {
+      if (isOnline() ? meWon : human) { MG.sfx.win(); MG.confetti(150); } else MG.sfx.lose();
+      MG.event(isOnline() ? (meWon ? 'win' : 'lose') : vsCpu ? (human ? 'win' : 'lose') : 'game_over', { mode: mode });
+    }
     var again = h('button', { class: 'mg-btn', type: 'button', text: 'Play again' });
-    again.addEventListener('click', function () { MG.adBreak('next', 'ludo-again', newGame); });
+    again.addEventListener('click', function () { if (isOnline()) netNewGame(); else MG.adBreak('next', 'ludo-again', newGame); });
+    if (isOnline()) { // the online result card
+      later(function () {
+        card([h('div', { class: 'ld-crown', 'aria-hidden': 'true', style: 'background:' + COLORS[pl.color].hex, text: '👑' }),
+          h('h2', { class: 'mg-title', text: meWon ? 'You win!' : COLORS[pl.color].name + ' wins!' }),
+          h('p', { class: 'mg-sub', text: COLORS[pl.color].home }), again]);
+        if (!fast) MG.focusSafe(again, 700);
+      }, 700);
+      return;
+    }
     later(function () {
       card([h('div', { class: 'ld-crown', 'aria-hidden': 'true', style: 'background:' + COLORS[pl.color].hex, text: vsCpu && !human ? '🤖' : '👑' }),
         h('h2', { class: 'mg-title', text: vsCpu ? (human ? 'You win!' : COLORS[pl.color].name + ' wins') : COLORS[pl.color].name + ' wins!' }),
@@ -371,6 +413,7 @@
 
   var resumeState = '';
   function pauseGame() {
+    if (isOnline()) return; // the others keep playing, so an online game never pauses
     if (state !== 'playing' && state !== 'picking') return;
     resumeState = state; state = 'paused';
     var resume = h('button', { class: 'mg-btn', type: 'button', text: 'Resume' });
@@ -395,23 +438,111 @@
       b.addEventListener('click', function () { mode = m[0]; MG.store.set('mode', mode); opts.refresh(); seg.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); }); MG.sfx.tap(); });
       seg.append(b);
     });
+    var web = MG.onlineButton(showOnline);
     card([h('div', { class: 'ld-crown', 'aria-hidden': 'true', text: '🎲' }), h('h2', { class: 'mg-title', text: 'Ludo' }),
       h('p', { class: 'mg-sub', text: 'Roll a 6 to bring a token out, race round the board and get all four home first. Land on an opponent to send it back to base.' }),
-      h('div', { class: 'mg-field' }, h('span', { class: 'mg-label', text: 'Players' }), seg), play]);
+      h('div', { class: 'mg-field' }, h('span', { class: 'mg-label', text: 'Players' }), seg), play, web]);
     MG.focusSafe(play, 300);
   }
 
+  /* ---------- online play: 2 to 4 friends, each on their own device, with voice chat ---------- */
+  function showOnline() {
+    if (net) return;
+    var count = Math.min(4, Math.max(2, MG.store.get('netSeats', 2) | 0));
+    var seg = h('div', { class: 'mg-seg', role: 'group', 'aria-label': 'Players' });
+    [[2, '2 players'], [3, '3 players'], [4, '4 players']].forEach(function (m) {
+      var b = h('button', { type: 'button', 'aria-pressed': String(count === m[0]), text: m[1] });
+      b.addEventListener('click', function () { count = m[0]; seg.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); }); MG.sfx.tap(); });
+      seg.append(b);
+    });
+    var go = h('button', { class: 'mg-btn', type: 'button', text: 'Make the invite link' });
+    go.addEventListener('click', function () { MG.store.set('netSeats', count); goOnline(count); });
+    var back = h('button', { class: 'mg-linkbtn', type: 'button', text: 'Back' });
+    back.addEventListener('click', function () { if (state === 'idle') showStart(); else overlay.hidden = true; });
+    card([h('div', { class: 'ld-crown', 'aria-hidden': 'true', text: '🔗' }), h('h2', { class: 'mg-title', text: 'Play online' }),
+      h('p', { class: 'mg-sub', text: 'Each player plays on their own phone or computer, and you can talk to each other with voice chat while you play.' }),
+      h('div', { class: 'mg-field' }, h('span', { class: 'mg-label', text: 'Players' }), seg), go, back]);
+    MG.focusSafe(go, 300);
+  }
+  function goOnline(seats) {
+    if (net) return;
+    clearTimers(); overlay.hidden = true;
+    if (!isOnline()) offlineMode = mode;
+    mode = 'online'; netOn = false; mySeat = 0; netSeats = seats || 2; gameNo = 0; pending = [];
+    root.classList.add('is-online');
+    newBtn.hidden = true; pauseBtn.hidden = true; meEl.hidden = false;
+    net = MG.online({
+      root: root, seats: netSeats, what: 'Ludo',
+      onStart: function (info) { netOn = true; mySeat = info.seat; netSeats = info.seats; rebuild(info.log || []); if (!info.resumed) MG.event('game_start', { mode: 'online', seats: netSeats }); },
+      onMsg: onNet,
+      onLeave: function () { offline(); showStart(); },
+      onRestart: function () { var n = netSeats; offline(); goOnline(n); }
+    });
+    talk = MG.voice(net, { root: root });
+    hud.insertBefore(talk.el, soundBtn);
+    opts.refresh();
+    newGame();
+  }
+  function offline() {
+    if (talk) { talk.el.remove(); talk = null; }
+    net = null; netOn = false; pending = [];
+    mode = offlineMode; root.classList.remove('is-online');
+    newBtn.hidden = false; pauseBtn.hidden = false; meEl.hidden = true;
+    opts.refresh();
+  }
+  function rebuild(log) { // play the room's log at once (no waiting, no sounds), then carry on live
+    fast = true; gameNo = 0; pending = [];
+    newGame(); drain();
+    log.forEach(function (e) { if (e && e.d) apply(e.d, e.from); drain(); });
+    fast = false;
+    placeAll();
+    if (state === 'over') { var b = overlay.querySelector('.mg-btn'); if (b) MG.focusSafe(b, 300); }
+  }
+  function drain() { var guard = 0; while (fastQ.length && guard++ < 100000) fastQ.shift()(); }
+  function onNet(d, from) { if (isOnline()) apply(d, from); }
+  function apply(d, from) {
+    if (!d || typeof d.a !== 'string' || typeof from !== 'number') return;
+    if (d.a === 'new') { // a new game, from any player ("Play again")
+      var g = d.g | 0; if (g <= gameNo && !fast) return;
+      gameNo = g; pending = []; overlay.hidden = true; newGame(); return;
+    }
+    if ((d.g | 0) !== gameNo) return; // a move from a game that is over
+    pending.push({ a: d.a, v: d.v | 0, k: d.k | 0, from: from });
+    feed();
+  }
+  function feed() { // play the next waiting move once the game is ready for it
+    while (pending.length && isOnline()) {
+      var e = pending[0], pl = cur();
+      if (!pl || e.from !== pl.seat) { if (state === 'over') pending = []; return; }
+      if (e.a === 'r') {
+        if (state !== 'playing' || busy) return;
+        pending.shift();
+        if (e.v >= 1 && e.v <= 6) roll(e.v);
+      } else if (e.a === 'm') {
+        if (state !== 'picking') return;
+        pending.shift();
+        var tk = pl.tokens[e.k];
+        if (tk) pick(pl, tk, true);
+      } else pending.shift();
+    }
+  }
+  function netNewGame() {
+    if (!net) return;
+    var g = gameNo + 1;
+    if (net.send({ a: 'new', g: g }, 'g' + g)) { gameNo = g; pending = []; overlay.hidden = true; newGame(); }
+  }
+
   /* ---------- input ---------- */
-  diceBtn.addEventListener('click', function () { if (state === 'playing' && !busy && !cur().cpu) roll(); });
-  newBtn.addEventListener('click', function () { if (state === 'idle') return; MG.adBreak('next', 'ludo-new', newGame); });
+  diceBtn.addEventListener('click', function () { if (state === 'playing' && !busy && mine(cur())) roll(); });
+  newBtn.addEventListener('click', function () { if (state === 'idle' || isOnline()) return; MG.adBreak('next', 'ludo-new', newGame); });
   pauseBtn.addEventListener('click', function () { if (state === 'paused') doResume(); else pauseGame(); });
   soundBtn.addEventListener('click', function () { MG.sound.toggle(); renderSound(); });
   function renderSound() { soundBtn.innerHTML = MG.sound.muted ? ICON.soundOff : ICON.soundOn; soundBtn.setAttribute('aria-label', MG.sound.muted ? 'Turn sound on' : 'Turn sound off'); }
   document.addEventListener('keydown', function (e) {
     if (e.metaKey || e.ctrlKey || e.altKey) return;
     if (!overlay.hidden) return;
-    if ((e.code === 'Space' || e.code === 'Enter' || e.key === 'r' || e.key === 'R') && state === 'playing' && !busy && !cur().cpu) { e.preventDefault(); roll(); }
-    else if (state === 'picking' && /^[1-4]$/.test(e.key)) { e.preventDefault(); pick(cur(), cur().tokens[+e.key - 1]); }
+    if ((e.code === 'Space' || e.code === 'Enter' || e.key === 'r' || e.key === 'R') && state === 'playing' && !busy && mine(cur())) { e.preventDefault(); roll(); }
+    else if (state === 'picking' && mine(cur()) && /^[1-4]$/.test(e.key)) { e.preventDefault(); pick(cur(), cur().tokens[+e.key - 1]); }
     else if (e.key === 'p' || e.key === 'P' || e.key === 'Escape') { e.preventDefault(); pauseGame(); }
   });
   MG.onPause(function () { pauseGame(); });
@@ -427,6 +558,7 @@
     turnDot.style.background = COLORS[0].hex; setStatus('You rolled 6: tap a token to move.');
     showDice(6); players[0].tokens[0].el.classList.add('is-pickable'); players[0].tokens[1].el.classList.add('is-pickable');
     requestAnimationFrame(function () { document.documentElement.setAttribute('data-ready', '1'); });
-  } else showStart();
+  } else if (MG.online.code) goOnline(2); // opened from a friend's invite link
+  else showStart();
   MG.ready();
 })();

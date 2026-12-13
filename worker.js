@@ -130,11 +130,36 @@ async function craft(url, env, ctx) {
   return response;
 }
 
+/* ---------- voice chat connection help ----------
+ * Players' browsers talk to each other directly (WebRTC). A free public STUN server helps them find
+ * each other. Some mobile networks still block a direct link; a TURN relay fixes that. Cloudflare's
+ * TURN service is used only when TURN_KEY_ID and TURN_KEY_API_TOKEN are set as Worker secrets
+ * (Realtime > TURN Server in the Cloudflare dashboard); without them, voice works on most networks. */
+const STUN_ONLY = { iceServers: [{ urls: ['stun:stun.cloudflare.com:3478', 'stun:stun.l.google.com:19302'] }] };
+async function iceServers(env) {
+  const plain = () => json(STUN_ONLY, 200, { 'Cache-Control': 'no-store' });
+  if (!env.TURN_KEY_ID || !env.TURN_KEY_API_TOKEN) return plain();
+  try {
+    const res = await fetch('https://rtc.live.cloudflare.com/v1/turn/keys/' + env.TURN_KEY_ID + '/credentials/generate-ice-servers', {
+      method: 'POST',
+      headers: { Authorization: 'Bearer ' + env.TURN_KEY_API_TOKEN, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ ttl: 6 * 60 * 60 }),
+    });
+    if (!res.ok) return plain();
+    const data = await res.json();
+    if (!data || !Array.isArray(data.iceServers)) return plain();
+    return json({ iceServers: data.iceServers }, 200, { 'Cache-Control': 'no-store' });
+  } catch (e) {
+    return plain();
+  }
+}
+
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
     const room = ROOM_PATH.exec(url.pathname);
     if (room) return openRoom(request, env, url, room[1], room[2]);
+    if (url.pathname === '/api/ice') return iceServers(env);
     if (url.pathname === '/api/craft') {
       if (request.method !== 'GET') return json({ error: 'bad_input' }, 400);
       return craft(url, env, ctx);
@@ -171,7 +196,7 @@ export default {
 const ROOM_PATH = /^\/api\/room\/([a-z0-9-]{1,40})\/([A-Z0-9]{4,8})$/;
 const DAY = 24 * 60 * 60 * 1000;
 // games that have an online mode; any other name gets a 404, so rooms are only made for real games
-const ONLINE_GAMES = new Set(['tic-tac-toe', 'tic-tac-toe-4x4-4-in-a-row', 'four-in-a-row', 'rock-paper-scissors']);
+const ONLINE_GAMES = new Set(['tic-tac-toe', 'tic-tac-toe-4x4-4-in-a-row', 'four-in-a-row', 'rock-paper-scissors', 'ludo']);
 
 function openRoom(request, env, url, game, code) {
   if (!ONLINE_GAMES.has(game)) return json({ error: 'not_found' }, 404);
@@ -239,13 +264,25 @@ export class GameRoom extends DurableObject {
   }
 
   async webSocketMessage(ws, raw) {
-    if (typeof raw !== 'string' || raw.length > 4096) return;
+    if (typeof raw !== 'string' || raw.length > 16384) return;
     let m;
     try { m = JSON.parse(raw); } catch (e) { return; }
     if (!m || typeof m.t !== 'string') return;
     if (m.t === 'ping') { ws.send('{"t":"pong"}'); return; }
     const a = ws.deserializeAttachment();
     if (!a || typeof a.seat !== 'number') return;
+    if (m.t === 'sig') { // voice chat set-up between two players: passed on at once, never stored
+      const text = JSON.stringify({ t: 'sig', from: a.seat, d: m.d });
+      const to = typeof m.to === 'number' ? this.ctx.getWebSockets('s' + m.to) : this.ctx.getWebSockets();
+      for (const o of to) {
+        if (o === ws || o.readyState !== 1) continue;
+        const oa = o.deserializeAttachment();
+        if (!oa || typeof oa.seat !== 'number') continue;
+        try { o.send(text); } catch (e) { /* closing */ }
+      }
+      return;
+    }
+    if (raw.length > 4096) return; // game moves are small; only voice set-up needs more room
     if (m.t === 'bye') { this.broadcast({ t: 'left', seat: a.seat }, ws); return; } // chose to stop, not a lost connection
     const room = await this.ctx.storage.get('room');
     if (!room) return;

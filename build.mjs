@@ -355,7 +355,7 @@ write('/manifest.webmanifest', JSON.stringify({
 write('/_headers', `/*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
-  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  Permissions-Policy: camera=(), microphone=(self), geolocation=(), payment=(), usb=()
   X-Frame-Options: SAMEORIGIN
 
 /assets/*

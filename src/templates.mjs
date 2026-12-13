@@ -444,7 +444,7 @@ ${header({ cats: false })}
   <div class="game-top">
     <div class="game-stage">
       <div class="game-frame" id="game-frame" style="--aw:${aw};--ah:${ah};--mw:${mw};--mh:${mh}" data-slug="${g.slug}" data-title="${esc(g.title)}" data-color="${g.color}">
-        <iframe src="${frameSrc}" title="${esc(t('game_frame_title', { title: g.title }))}" allow="fullscreen; autoplay; gamepad" allowfullscreen loading="eager"></iframe>
+        <iframe src="${frameSrc}" title="${esc(t('game_frame_title', { title: g.title }))}" allow="fullscreen; autoplay; gamepad; microphone" allowfullscreen loading="eager"></iframe>
         <button class="fs-exit" type="button" hidden>${I.close}<span>${esc(t('exit_fullscreen'))}</span></button>
       </div>
     </div>
