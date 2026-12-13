@@ -135,7 +135,7 @@
     var h = MG.h, n = Math.min(4, Math.max(2, cfg.seats || 2));
     var code = (online.code || randCode(6)).toUpperCase(), me = playerId();
     var ws = null, tries = 0, timer = 0, ping = 0, left = false, started = false, everConnected = false, gone = {};
-    var api = { seat: -1, seats: n, code: code, link: '', send: send, seal: seal, leave: leave, players: [], signal: signal, on: on };
+    var api = { seat: -1, seats: n, code: code, link: '', send: send, sendTo: sendTo, seal: seal, leave: leave, players: [], signal: signal, on: on };
     var subs = { sig: [], welcome: [], presence: [], leave: [] };
     function on(type, fn) { if (subs[type]) subs[type].push(fn); }
     function emit(type, a, b) { subs[type].forEach(function (fn) { try { fn(a, b); } catch (e) { /* a listener's error must not stop the game */ } }); }
@@ -252,6 +252,8 @@
     // newGame: a name for the game this message starts (such as 'r3' for round 3). The room keeps only the
     // moves since the last new game, and when both players start the same one, the second is dropped.
     function send(d, newGame) { return raw(newGame ? { t: 'msg', d: d, reset: String(newGame) } : { t: 'msg', d: d }); }
+    // sendTo: a move only one seat gets (and sees again after a reload), such as the cards dealt to that player
+    function sendTo(seat, d) { return raw({ t: 'msg', d: d, to: seat }); }
     function seal(k, d) { return raw({ t: 'seal', k: String(k), d: d }); }
     // signal: a message for one seat (or every seat when `to` is null) that the room passes on but never
     // keeps, used to set up voice chat.

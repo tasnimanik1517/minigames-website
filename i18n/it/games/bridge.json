@@ -1,0 +1,134 @@
+{
+  "title": "Bridge e Italiano",
+  "aka": [
+    "bridge",
+    "bridge online",
+    "giocare a bridge",
+    "bridge contratto",
+    "gioco di carte bridge",
+    "bridge con amici",
+    "bridge contro il computer",
+    "gioco di carte italiano",
+    "italiano gioco di carte"
+  ],
+  "seoTitle": "Bridge e Italiano – Giochi di carte online con chat vocale",
+  "description": "Gioca gratis online a Bridge o a Italiano: dichiara, scegli l'atout e fai prese in coppia. Contro il computer o con fino a 4 amici in chat vocale.",
+  "tagline": "Due giochi di carte a coppie allo stesso tavolo: dichiara, scegli l'atout, fai prese.",
+  "time": "5–10 min a smazzata",
+  "lede": "Due classici giochi di carte a coppie su un tranquillo tavolo verde. Nel Bridge tu e il tuo compagno dichiarate un contratto e poi cercate di fare le prese promesse. Nell'Italiano vedi cinque carte, dichiari quante delle 13 prese farà la tua coppia, scegli l'atout e giochi tutta la mano. Gioca contro il computer, oppure manda un link e gioca online con fino a tre amici, ognuno sul proprio telefono o computer, parlando in chat vocale mentre giocate.",
+  "controls": [
+    [
+      "Clicca su una carta",
+      "Giocala (le carte che puoi giocare sono illuminate)"
+    ],
+    [
+      "Tocca una carta, poi toccala di nuovo",
+      "Giocala da telefono o tablet"
+    ],
+    [
+      "Pannello delle dichiarazioni",
+      "Scegli un livello, poi un seme, oppure Passo"
+    ],
+    [
+      "Tab, poi Enter",
+      "Scegli e gioca una carta con la tastiera"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Come si gioca a Bridge",
+      "p": [
+        "Quattro giocatori formano due coppie: tu e il giocatore di fronte contro i due giocatori alla tua sinistra e alla tua destra. Si distribuiscono tutte le carte, quindi ognuno ne ha 13.",
+        "Prima viene la licita. Ogni dichiarazione indica quante prese oltre le sei farà la tua coppia e quale seme sarà l'atout, oppure SA per senza atout. Ogni dichiarazione deve essere più alta della precedente, e puoi anche passare, contrare o surcontrare. Quando tre giocatori passano di fila, l'ultima dichiarazione diventa il contratto.",
+        "Poi si gioca: il giocatore alla sinistra del dichiarante attacca, il compagno del dichiarante stende le sue carte scoperte sul tavolo come morto, e il dichiarante gioca entrambe le mani. Tutti devono rispondere al seme giocato, se possono. La carta più alta di quel seme vince la presa, a meno che qualcuno non giochi un atout."
+      ]
+    },
+    {
+      "h": "Come si gioca a Italiano",
+      "p": [
+        "L'Italiano è un gioco di prese a coppie diffuso in tutta l'Asia meridionale. Il gioco gira verso destra. Ognuno riceve prima cinque carte, e la licita parte da quelle cinque carte.",
+        "Il giocatore dopo il mazziere deve aprire con almeno 7, il numero di prese su 13 che la sua coppia promette di fare. A turno ogni giocatore può alzare la dichiarazione o passare, e chi passa esce dalla licita. Chi fa la dichiarazione più alta sceglie l'atout, tutti ricevono le altre otto carte e chi ha vinto la licita attacca alla prima presa. Si giocano tutte le 13 prese."
+      ]
+    },
+    {
+      "h": "Comandi",
+      "controls": true
+    },
+    {
+      "h": "Punteggio",
+      "dl": [
+        [
+          "Bridge",
+          "Ogni smazzata si segna come nel bridge duplicato: punti presa per il contratto, premi per parziale, manche, piccolo slam e grande slam, e penalità quando il contratto va sotto. Chi è in zona cambia da una smazzata all'altra, secondo la rotazione Chicago."
+        ],
+        [
+          "Italiano",
+          "Se la coppia che ha vinto la licita fa almeno le prese dichiarate, guadagna altrettanti punti; altrimenti ne perde altrettanti. L'altra coppia deve fare almeno 5 prese, altrimenti perde 5 punti. Vince la partita la prima coppia che raggiunge l'obiettivo, 50 o 100 punti."
+        ]
+      ]
+    },
+    {
+      "h": "Modalità di gioco",
+      "dl": [
+        [
+          "Con il computer",
+          "Giochi con un compagno computer contro due giocatori computer. Il computer dichiara in modo semplice e naturale e gioca in modo sensato."
+        ],
+        [
+          "Online con gli amici",
+          "Scegli 2, 3 o 4 persone e manda il link di invito. Ognuno gioca sul proprio dispositivo e vede solo le proprie carte. Le prime due persone giocano in coppia, e il computer prende i posti vuoti."
+        ],
+        [
+          "Chat vocale",
+          "In una partita online tutti al tavolo possono parlare in chat vocale. Il browser chiede una sola volta il permesso per il microfono, e puoi silenziarti quando vuoi."
+        ]
+      ]
+    },
+    {
+      "h": "Consigli",
+      "ol": [
+        "Nel Bridge conta i punti onori prima di dichiarare: asso 4, re 3, donna 2, fante 1. Con circa 12 punti puoi aprire.",
+        "Contro un contratto a senza atout attacca nel tuo seme più lungo, e da una sequenza di onori, come re, donna e fante, attacca con la carta più alta.",
+        "Nell'Italiano guarda quante carte dello stesso seme hai tra le prime cinque. Tre o più carte di un seme sono un buon atout.",
+        "Nell'Italiano non superare la dichiarazione del tuo compagno senza una mano forte. Una dichiarazione mancata costa alla tua coppia l'intero valore.",
+        "Tieni conto delle carte già uscite. Quando le carte alte di un seme sono finite, le tue carte più basse in quel seme diventano vincenti."
+      ]
+    },
+    {
+      "h": "Altri giochi da provare",
+      "p": [
+        "Per un altro gioco da fare online con gli amici e la chat vocale, prova [[ludo]]. Trovi altri classici in [[cat:board|giochi da tavolo]]."
+      ]
+    },
+    {
+      "h": "Domande",
+      "faq": [
+        [
+          "Posso giocare a Bridge online con gli amici?",
+          "Sì. Scegli Gioca online, indica quante persone partecipano e manda loro il link. Ognuno gioca sul proprio telefono o computer, e il computer prende i posti vuoti."
+        ],
+        [
+          "Possiamo parlare mentre giochiamo?",
+          "Sì. Le partite online hanno la chat vocale fino a quattro persone. Funziona meglio con una connessione Wi-Fi o mobile stabile."
+        ],
+        [
+          "Posso giocare contro il computer?",
+          "Sì. Scegli Gioca con il computer. Avrai un compagno computer e due avversari computer, e puoi iniziare subito."
+        ],
+        [
+          "Che cos'è l'Italiano?",
+          "Un gioco di carte a coppie diffuso nell'Asia meridionale. Dopo aver visto cinque carte si dichiarano da 7 a 13 prese, chi fa la dichiarazione più alta sceglie l'atout, e vince la prima coppia che arriva a 50 o 100 punti."
+        ],
+        [
+          "Il punteggio viene salvato?",
+          "Contro il computer, il punteggio della partita in corso resta salvato nel browser, così puoi riprenderla più tardi."
+        ],
+        [
+          "È gratis?",
+          "Sì. Entrambi i giochi sono gratis nel browser su qualsiasi telefono, tablet o computer, senza niente da scaricare e senza account da creare."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Bridge: nome usato in Italia, con i termini del bridge italiano (FIGB): licita, dichiarazione, presa, atout, senza atout (SA), dichiarante, morto, contro, surcontro, in zona, parziale, manche, smazzata, mazziere. Italiano: il gioco dell'Asia meridionale si chiama «Italian» (ইতালিয়ান in bengali); in italiano si usa il nome del gioco al maschile, «Italiano» («giocare a Italiano», «l'Italiano»), come si dice «giocare a Bridge», scelto invece di «all'italiana» perché funziona come nome proprio in titolo, menu e frasi; uguale nella pagina e nel gioco."
+}

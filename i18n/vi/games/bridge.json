@@ -1,0 +1,79 @@
+{
+  "title": "Bridge & Bài Ý",
+  "aka": ["bridge", "bài bridge", "chơi bridge online", "contract bridge", "bridge hợp đồng", "bài bridge online", "chơi bridge với bạn bè", "bridge với máy", "bài ý"],
+  "seoTitle": "Bridge & Bài Ý – Chơi Bài Online Miễn Phí, Có Chat Thoại",
+  "description": "Chơi Bridge hoặc Bài Ý online miễn phí: đấu giá, chọn chất chủ và ăn nước cùng đồng đội. Đấu với máy hoặc tối đa 4 bạn có chat thoại. Không cần tải.",
+  "tagline": "Hai trò chơi bài theo cặp trên cùng một bàn: đấu giá, chọn chất chủ, ăn nước.",
+  "time": "5–10 phút mỗi ván",
+  "lede": "Hai trò chơi bài theo cặp kinh điển trên một bàn xanh êm dịu. Trong Bridge, bạn và đồng đội đấu giá để giành một hợp đồng, rồi cố ăn đủ số nước đã hứa. Trong Bài Ý, bạn xem năm lá bài, gọi số nước trong 13 nước mà phe mình sẽ ăn, chọn chất chủ và đánh hết cả ván. Đấu với máy, hoặc gửi link và chơi trực tuyến với tối đa ba người bạn, mỗi người trên điện thoại hay máy tính của mình, và nói chuyện với nhau bằng chat thoại trong lúc chơi.",
+  "controls": [
+    ["Nhấp vào một lá bài", "Đánh lá đó (các lá được phép đánh sẽ sáng lên)"],
+    ["Chạm vào lá bài, rồi chạm lần nữa", "Đánh lá đó trên điện thoại hoặc máy tính bảng"],
+    ["Hộp đấu giá", "Chọn mức, rồi chọn chất, hoặc Bỏ qua"],
+    ["Tab, rồi Enter", "Chọn và đánh lá bài bằng bàn phím"]
+  ],
+  "sections": [
+    {
+      "h": "Cách chơi Bridge",
+      "p": [
+        "Bốn người chơi chia thành hai cặp: bạn và người ngồi đối diện đấu với hai người ngồi bên trái và bên phải. Cả bộ bài được chia hết, nên mỗi người cầm 13 lá.",
+        "Đầu tiên là phần đấu giá. Mỗi lời gọi cho biết phe bạn sẽ ăn bao nhiêu nước trên sáu và chất nào làm chủ, hoặc NT nếu không chủ. Mỗi lời gọi phải cao hơn lời gọi trước, và bạn cũng có thể bỏ qua, nhân đôi hoặc nhân bốn. Khi ba người liên tiếp bỏ qua, lời gọi cuối cùng trở thành hợp đồng.",
+        "Sau đó là phần đánh bài: người ngồi bên trái người cái đánh lá đầu tiên, đồng đội của người cái ngửa hết bài ra làm bài chết, và người cái đánh cả hai tay bài. Ai cũng phải đánh cùng chất với lá dẫn nếu có. Lá cao nhất của chất đó ăn nước, trừ khi có người đánh chủ."
+      ]
+    },
+    {
+      "h": "Cách chơi Bài Ý",
+      "p": [
+        "Bài Ý là một trò chơi bài ăn nước theo cặp, phổ biến khắp Nam Á. Lượt chơi đi vòng sang phải. Mỗi người được chia năm lá trước, và phần đấu giá bắt đầu từ năm lá đó.",
+        "Người ngồi sau người chia bài phải mở với ít nhất 7, tức số nước trong 13 nước mà phe mình hứa sẽ ăn. Lần lượt từng người có thể nâng mức gọi hoặc bỏ qua, và ai đã bỏ qua thì ra khỏi phần đấu giá. Người gọi cao nhất chọn chất chủ, mọi người nhận tám lá còn lại, và người gọi đánh dẫn nước đầu tiên. Cả 13 nước đều được đánh."
+      ]
+    },
+    {
+      "h": "Cách điều khiển",
+      "controls": true
+    },
+    {
+      "h": "Cách tính điểm",
+      "dl": [
+        ["Bridge", "Mỗi ván được tính điểm như bridge đấu đôi (duplicate): điểm nước cho hợp đồng, thưởng cho partscore, game, slam nhỏ và slam lớn, và điểm phạt khi hợp đồng thất bại. Phe nào ở vùng nguy hiểm (vulnerable) thay đổi theo từng ván, theo thứ tự kiểu Chicago."],
+        ["Bài Ý", "Nếu phe gọi ăn được ít nhất bằng số nước đã gọi, phe đó được cộng đúng bấy nhiêu điểm; nếu không, bị trừ bấy nhiêu điểm. Phe còn lại phải ăn ít nhất 5 nước, nếu không sẽ bị trừ 5 điểm. Phe đầu tiên đạt mục tiêu, 50 hoặc 100 điểm, thắng chung cuộc."]
+      ]
+    },
+    {
+      "h": "Chế độ chơi",
+      "dl": [
+        ["Chơi với máy", "Bạn chơi cặp với một đồng đội máy, đấu với hai người chơi máy. Máy đấu giá theo lối đơn giản, tự nhiên và đánh khá hợp lý."],
+        ["Trực tuyến với bạn bè", "Chọn 2, 3 hoặc 4 người và gửi link mời. Mỗi người chơi trên thiết bị của mình và chỉ thấy bài của mình. Hai người đầu tiên là đồng đội, và máy sẽ ngồi vào ghế trống."],
+        ["Chat thoại", "Trong ván trực tuyến, mọi người trong bàn đều có thể nói chuyện bằng chat thoại. Trình duyệt chỉ hỏi quyền dùng micro một lần, và bạn có thể tắt tiếng mình bất cứ lúc nào."]
+      ]
+    },
+    {
+      "h": "Mẹo chơi",
+      "ol": [
+        "Trong Bridge, hãy đếm điểm lá cao trước khi gọi: át 4, già 3, đầm 2, bồi 1. Khoảng 12 điểm là đủ để mở.",
+        "Khi phòng thủ hợp đồng không chủ, hãy dẫn từ chất dài nhất của bạn, và dẫn lá trên cùng của một dãy lá lớn liền nhau như K-Q-J.",
+        "Trong Bài Ý, hãy xem năm lá đầu tiên có bao nhiêu lá cùng một chất. Có từ ba lá cùng chất trở lên là chất chủ tốt.",
+        "Đừng gọi đè lên đồng đội trong Bài Ý nếu bài không mạnh. Gọi hụt sẽ khiến phe bạn mất trọn số điểm đã gọi.",
+        "Để ý những lá đã ra. Khi các lá lớn của một chất đã ra hết, những lá nhỏ của bạn trong chất đó sẽ thành lá ăn nước."
+      ]
+    },
+    {
+      "h": "Thêm game để thử",
+      "p": [
+        "Muốn thêm một game chơi trực tuyến với bạn bè và có chat thoại, hãy thử [[ludo]]. Còn nhiều game kinh điển khác trong [[cat:board|game cờ]]."
+      ]
+    },
+    {
+      "h": "Câu hỏi thường gặp",
+      "faq": [
+        ["Có chơi Bridge trực tuyến với bạn bè được không?", "Được. Chọn Chơi trực tuyến, chọn số người tham gia và gửi link cho họ. Mỗi người chơi trên điện thoại hay máy tính của mình, và máy sẽ ngồi vào ghế trống."],
+        ["Có nói chuyện được trong lúc chơi không?", "Được. Ván trực tuyến có chat thoại cho tối đa bốn người. Chat chạy tốt nhất với Wi-Fi hoặc kết nối di động ổn định."],
+        ["Có chơi với máy được không?", "Được. Chọn Chơi với máy. Bạn có một đồng đội máy và hai đối thủ máy, và có thể bắt đầu ngay."],
+        ["Bài Ý là gì?", "Một trò chơi bài theo cặp phổ biến ở Nam Á. Bạn gọi từ 7 đến 13 nước sau khi xem năm lá, người gọi cao nhất chọn chất chủ, và phe đầu tiên đạt 50 hoặc 100 điểm sẽ thắng."],
+        ["Điểm có được lưu không?", "Khi chơi với máy, điểm tích lũy của ván đang chơi được lưu trong trình duyệt, nên bạn có thể quay lại chơi tiếp sau."],
+        ["Có miễn phí không?", "Có. Cả hai trò đều miễn phí trên trình duyệt ở mọi điện thoại, máy tính bảng hay máy tính, không cần tải gì và không cần tạo tài khoản."]
+      ]
+    }
+  ],
+  "nameNote": "Bridge: người chơi Việt Nam gọi thẳng là bridge (bài bridge); thuật ngữ theo các trang hướng dẫn tiếng Việt: nước (trick), chất chủ, không chủ (NT), hợp đồng, người cái, bài chết, nhân đôi/nhân bốn, bỏ qua. Trò thứ hai dùng từ Ý (Italian) thành tên Bài Ý, giống nhau ở trang và trong game."
+}

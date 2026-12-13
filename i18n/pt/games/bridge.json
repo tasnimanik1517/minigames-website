@@ -1,0 +1,134 @@
+{
+  "title": "Bridge e Italiano",
+  "aka": [
+    "bridge",
+    "bridge online",
+    "jogar bridge",
+    "bridge de contrato",
+    "bridge jogo de cartas",
+    "bridge com amigos",
+    "bridge contra o computador",
+    "jogo de cartas italiano",
+    "italiano jogo de cartas"
+  ],
+  "seoTitle": "Bridge e Italiano – Jogos de Cartas Online com Chat de Voz",
+  "description": "Jogue Bridge ou Italiano online grátis: dê lances, escolha o trunfo e ganhe vazas em dupla. Contra o computador ou até 4 amigos com chat de voz.",
+  "tagline": "Dois jogos de cartas em dupla na mesma mesa: dê seu lance, escolha o trunfo, ganhe vazas.",
+  "time": "5–10 min por mão",
+  "lede": "Dois jogos de cartas clássicos em dupla, numa mesa verde e tranquila. No Bridge, você e seu parceiro disputam o leilão por um contrato e depois tentam fazer as vazas que prometeram. No Italiano, você vê cinco cartas, diz quantas das 13 vazas a sua dupla vai fazer, escolhe o trunfo e joga a mão inteira. Jogue contra o computador ou mande um link e jogue online com até três amigos, cada um no seu celular ou computador, conversando pelo chat de voz enquanto jogam.",
+  "controls": [
+    [
+      "Clique numa carta",
+      "Jogar a carta (as cartas que você pode jogar ficam destacadas)"
+    ],
+    [
+      "Toque numa carta e toque de novo",
+      "Jogar a carta no celular ou tablet"
+    ],
+    [
+      "Caixa de lances",
+      "Escolher um nível, depois um naipe, ou Passo"
+    ],
+    [
+      "Tab e depois Enter",
+      "Escolher e jogar uma carta pelo teclado"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Como jogar Bridge",
+      "p": [
+        "Quatro jogadores formam duas duplas: você e o jogador à sua frente contra os dois jogadores à sua esquerda e à sua direita. Todas as cartas são distribuídas, então cada jogador fica com 13.",
+        "Primeiro vem o leilão. Cada lance diz quantas vazas acima de seis a sua dupla vai fazer e qual naipe será o trunfo, ou ST para sem trunfo. Cada lance precisa ser maior que o anterior, e você também pode passar, dobrar ou redobrar. Quando três jogadores passam seguidos, o último lance vira o contrato.",
+        "Depois vem o jogo das cartas: o jogador à esquerda do carteador faz a saída, o parceiro do carteador abre as cartas na mesa como morto, e o carteador joga as duas mãos. Todos precisam seguir o naipe puxado, se puderem. A carta mais alta desse naipe ganha a vaza, a não ser que alguém jogue um trunfo."
+      ]
+    },
+    {
+      "h": "Como jogar Italiano",
+      "p": [
+        "O Italiano é um jogo de vazas em dupla jogado em todo o Sul da Ásia. O jogo gira para a direita. Cada um recebe primeiro cinco cartas, e o leilão começa com base nessas cinco cartas.",
+        "O jogador depois do dador precisa abrir com pelo menos 7, o número de vazas, das 13, que a sua dupla promete fazer. Cada jogador, na sua vez, pode aumentar o lance ou passar, e quem passa sai do leilão. Quem der o maior lance escolhe o trunfo, todos recebem as outras oito cartas, e quem ganhou o leilão faz a saída da primeira vaza. As 13 vazas são jogadas."
+      ]
+    },
+    {
+      "h": "Controles",
+      "controls": true
+    },
+    {
+      "h": "Pontuação",
+      "dl": [
+        [
+          "Bridge",
+          "Cada mão é marcada como no bridge duplicado: pontos de vaza pelo contrato, bônus por parcial, game, pequeno slam e grand slam, e penalidades quando o contrato cai. Quem está vulnerável muda de uma mão para a outra, na ordem do Chicago."
+        ],
+        [
+          "Italiano",
+          "Se a dupla que ganhou o leilão fizer pelo menos tantas vazas quanto o seu lance, ela marca esse número de pontos; se não, perde esse número. A outra dupla precisa fazer pelo menos 5 vazas, ou perde 5 pontos. A primeira dupla a chegar à meta, 50 ou 100 pontos, vence a partida."
+        ]
+      ]
+    },
+    {
+      "h": "Modos de jogo",
+      "dl": [
+        [
+          "Com o computador",
+          "Você joga com um parceiro do computador contra dois jogadores do computador. O computador dá lances num estilo simples e natural e joga com bom senso."
+        ],
+        [
+          "Online com amigos",
+          "Escolha 2, 3 ou 4 pessoas e mande o link de convite. Cada pessoa joga no próprio aparelho e vê só as próprias cartas. As duas primeiras pessoas jogam como parceiras, e o computador ocupa os lugares vazios."
+        ],
+        [
+          "Chat de voz",
+          "Numa partida online, todos na mesa podem conversar pelo chat de voz. O navegador pede o microfone uma vez, e você pode se silenciar quando quiser."
+        ]
+      ]
+    },
+    {
+      "h": "Dicas",
+      "ol": [
+        "No Bridge, conte seus pontos de honra antes de dar um lance: ás 4, rei 3, dama 2, valete 1. Uns 12 pontos bastam para abrir.",
+        "Contra um contrato em sem trunfo, saia do seu naipe mais longo, e de uma sequência de honras, como rei, dama e valete, saia pela mais alta.",
+        "No Italiano, veja quantas cartas de um mesmo naipe você tem entre as cinco primeiras. Três ou mais de um naipe dão um bom trunfo.",
+        "No Italiano, não cubra o lance do seu parceiro sem uma mão forte. Um lance não cumprido custa à sua dupla o valor inteiro.",
+        "Preste atenção nas cartas que já saíram. Quando as cartas altas de um naipe acabam, as suas cartas menores desse naipe viram vencedoras."
+      ]
+    },
+    {
+      "h": "Mais jogos para experimentar",
+      "p": [
+        "Para outro jogo que dá para jogar online com amigos e chat de voz, experimente o [[ludo]]. Há mais clássicos em [[cat:board|jogos de tabuleiro]]."
+      ]
+    },
+    {
+      "h": "Perguntas",
+      "faq": [
+        [
+          "Dá para jogar Bridge online com amigos?",
+          "Sim. Escolha Jogar online, diga quantas pessoas vão entrar e mande o link para elas. Cada um joga no próprio celular ou computador, e o computador ocupa os lugares vazios."
+        ],
+        [
+          "Dá para conversar enquanto a gente joga?",
+          "Sim. As partidas online têm chat de voz para até quatro pessoas. Funciona melhor com um Wi-Fi ou uma conexão móvel estável."
+        ],
+        [
+          "Dá para jogar contra o computador?",
+          "Sim. Escolha Jogar com o computador. Você ganha um parceiro do computador e dois adversários do computador, e pode começar na hora."
+        ],
+        [
+          "O que é o Italiano?",
+          "Um jogo de cartas em dupla jogado no Sul da Ásia. Você dá um lance de 7 a 13 vazas depois de ver cinco cartas, quem der o maior lance escolhe o trunfo, e a primeira dupla a chegar a 50 ou 100 pontos vence."
+        ],
+        [
+          "Minha pontuação fica salva?",
+          "Contra o computador, o placar da partida em andamento fica guardado no seu navegador, então você pode voltar a ela depois."
+        ],
+        [
+          "É grátis?",
+          "Sim. Os dois jogos são grátis no navegador de qualquer celular, tablet ou computador, sem baixar nada e sem criar conta."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Bridge: nome usado no Brasil; termos conferidos no Regulamento Brasileiro de Bridge (bridge.esp.br): leilão, voz/lances, vaza, carteador, morto, dobre, dador, Passo, ST. No Brasil se diz também game, parcial e slam. Italiano: tradução direta do nome que os jogadores do Sul da Ásia dão ao jogo (Italian; ইতালিয়ান em bengali), igual na página e no jogo."
+}
