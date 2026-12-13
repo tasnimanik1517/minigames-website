@@ -2,7 +2,7 @@
   "slug": "ludo",
   "title": "Ludo",
   "seoTitle": "Ludo – Play Ludo Online Free vs Computer or Friends",
-  "description": "Play Ludo online free: roll the dice, race your four tokens home and capture your rivals. Play the computer or 2–4 friends on one device. No download.",
+  "description": "Play Ludo online free: race your four tokens home and capture your rivals. Play the computer, or 2–4 friends by link with voice chat or on one device.",
   "tagline": "Roll a six, race round the board, bring all four tokens home.",
   "categories": [
     "board",
@@ -35,7 +35,7 @@
     ]
   ],
   "added": "2026-12-05",
-  "updated": "2026-12-05",
+  "updated": "2026-12-13",
   "popularity": 95,
   "color": "#E5483B",
   "aka": [
@@ -48,7 +48,7 @@
     "ludo vs computer",
     "ludu"
   ],
-  "lede": "The family board game everyone grew up with, free in your browser. Roll the dice, bring your tokens out with a six, race them round the board and get all four home before anyone else. Land on a rival and send them back to base, or hide on a star where nobody can touch you. Play against the computer, one or three opponents, or pass the phone between two, three or four friends on one device.",
+  "lede": "The family board game everyone grew up with, free in your browser. Roll the dice, bring your tokens out with a six, race them round the board and get all four home before anyone else. Land on a rival and send them back to base, or hide on a star where nobody can touch you. Play against the computer, one or three opponents, or pass the phone between two, three or four friends on one device. You can also play with friends online, each on their own phone, and talk to each other with voice chat while you play.",
   "sections": [
     {
       "h": "How to play Ludo",
@@ -87,6 +87,10 @@
         [
           "2, 3 or 4 players",
           "Everyone plays on the same phone, tablet or computer and takes turns to roll. The colour of the dot next to the message shows whose turn it is."
+        ],
+        [
+          "Online with friends",
+          "Make an invite link for 2, 3 or 4 players and send it to your friends. Everyone plays on their own phone or computer, and you can talk to each other with the Voice chat button at the top of the game."
         ]
       ]
     },
@@ -119,7 +123,11 @@
       "faq": [
         [
           "Can I play Ludo with friends?",
-          "Yes. Choose 2, 3 or 4 players and take turns on the same device. Each player taps the dice on their turn and then taps the token they want to move."
+          "Yes. Choose Play online, make an invite link and send it to your friends, so each of you plays on your own phone or computer. Or choose 2, 3 or 4 players and take turns on the same device."
+        ],
+        [
+          "Can we talk to each other while we play?",
+          "Yes. In an online game, tap Voice chat at the top and allow the microphone. Your voices go straight between your devices, free, with no app and no account, and you can mute your microphone at any time."
         ],
         [
           "Can I play Ludo against the computer?",

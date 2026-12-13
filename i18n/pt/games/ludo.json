@@ -11,10 +11,10 @@
     "ludo de tabuleiro"
   ],
   "seoTitle": "Ludo – Jogar Ludo Online Grátis contra o PC ou Amigos",
-  "description": "Jogue Ludo online grátis: role o dado, leve seus quatro peões até a chegada e capture os rivais. Contra o computador ou 2–4 amigos no mesmo aparelho.",
+  "description": "Jogue Ludo online grátis: leve seus quatro peões até a chegada e capture os rivais. Contra o computador, ou 2–4 amigos por link com chat de voz ou no mesmo aparelho.",
   "tagline": "Tire um seis, dê a volta no tabuleiro, leve os quatro peões para casa.",
   "time": "10–20 min",
-  "lede": "O jogo de tabuleiro de família com que todo mundo cresceu, grátis no seu navegador. Role o dado, tire seus peões da base com um seis, corra com eles pelo tabuleiro e leve os quatro até a chegada antes de todo mundo. Caia em cima de um rival e mande ele de volta para a base, ou se esconda numa estrela onde ninguém pode te pegar. Jogue contra o computador, contra um ou três adversários, ou passe o celular entre dois, três ou quatro amigos no mesmo aparelho.",
+  "lede": "O jogo de tabuleiro de família com que todo mundo cresceu, grátis no seu navegador. Role o dado, tire seus peões da base com um seis, corra com eles pelo tabuleiro e leve os quatro até a chegada antes de todo mundo. Caia em cima de um rival e mande ele de volta para a base, ou se esconda numa estrela onde ninguém pode te pegar. Jogue contra o computador, contra um ou três adversários, ou passe o celular entre dois, três ou quatro amigos no mesmo aparelho. Você também pode jogar online com amigos, cada um no próprio celular, e conversar pelo chat de voz enquanto jogam.",
   "controls": [
     [
       "Toque no dado ou aperte Space",
@@ -71,6 +71,10 @@
         [
           "2, 3 ou 4 jogadores",
           "Todo mundo joga no mesmo celular, tablet ou computador e reveza a vez de rolar. A cor da bolinha ao lado da mensagem mostra de quem é a vez."
+        ],
+        [
+          "Online com amigos",
+          "Crie um link de convite para 2, 3 ou 4 jogadores e mande para os seus amigos. Cada um joga no próprio celular ou computador, e vocês conversam pelo botão Chat de voz no alto do jogo."
         ]
       ]
     },
@@ -103,7 +107,11 @@
       "faq": [
         [
           "Dá para jogar Ludo com amigos?",
-          "Sim. Escolha 2, 3 ou 4 jogadores e revezem no mesmo aparelho. Cada jogador toca no dado na sua vez e depois toca no peão que quer mover."
+          "Sim. Escolha Jogar online, crie um link de convite e mande para os seus amigos, assim cada um joga no próprio celular ou computador. Ou escolha 2, 3 ou 4 jogadores e revezem no mesmo aparelho."
+        ],
+        [
+          "Dá para conversar enquanto jogamos?",
+          "Sim. Numa partida online, toque em Chat de voz no alto e permita o microfone. A voz vai direto entre os aparelhos, de graça, sem app e sem conta, e você pode silenciar o microfone quando quiser."
         ],
         [
           "Dá para jogar Ludo contra o computador?",

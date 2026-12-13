@@ -288,8 +288,11 @@
   function iceServers() { // asked once, again after 5 hours (relay passwords last 6)
     if (!iceAsk || Date.now() - iceAt > 5 * 3600 * 1000) {
       iceAt = Date.now();
-      iceAsk = fetch('/api/ice', { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; })
-        .then(function (j) { return j && Array.isArray(j.iceServers) && j.iceServers.length ? j.iceServers : STUN; }, function () { return STUN; });
+      var ask;
+      try { ask = fetch('/api/ice', { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }); } catch (e) { ask = Promise.resolve(null); }
+      var slow = new Promise(function (res) { setTimeout(function () { res(null); }, 4000); }); // never keep a player waiting on it
+      iceAsk = Promise.race([ask, slow])
+        .then(function (j) { if (j && Array.isArray(j.iceServers) && j.iceServers.length) return j.iceServers; iceAt = 0; return STUN; }, function () { iceAt = 0; return STUN; });
     }
     return iceAsk;
   }
@@ -299,6 +302,7 @@
     cfg = cfg || {};
     var h = MG.h, MAX = 6;
     var on = false, joining = false, stream = null, muted = false, ice = STUN, peers = {}, others = {}, gone = false, noteTimer = 0;
+    var sid = randCode(8); // this voice chat on this page; a reload gets a new one, so the others know to call again
     var el = h('div', { class: 'mg-voice' });
     var joinBtn = h('button', { class: 'mg-chip mg-voice-join', type: 'button' });
     var muteBtn = h('button', { class: 'mg-icon-btn mg-voice-mute', type: 'button', hidden: true });
@@ -347,11 +351,11 @@
       if (p.audio) { p.audio.srcObject = null; p.audio.remove(); }
       render();
     }
-    function peer(seat) {
+    function peer(seat, id) {
       drop(seat);
       var pc = new RTCPeerConnection({ iceServers: ice });
-      var p = peers[seat] = { pc: pc, audio: null, wait: [], live: false, tries: 0, fix: 0 };
-      pc.onicecandidate = function (e) { if (e.candidate && peers[seat] === p) net.signal(seat, { k: 'ice', c: e.candidate.toJSON ? e.candidate.toJSON() : { candidate: e.candidate.candidate, sdpMid: e.candidate.sdpMid, sdpMLineIndex: e.candidate.sdpMLineIndex } }); };
+      var p = peers[seat] = { pc: pc, id: id || randCode(6), sid: others[seat] || '', audio: null, wait: [], live: false, tries: 0, fix: 0 };
+      pc.onicecandidate = function (e) { if (e.candidate && peers[seat] === p) net.signal(seat, { k: 'ice', i: p.id, c: e.candidate.toJSON ? e.candidate.toJSON() : { candidate: e.candidate.candidate, sdpMid: e.candidate.sdpMid, sdpMLineIndex: e.candidate.sdpMLineIndex } }); };
       pc.ontrack = function (e) {
         if (peers[seat] !== p) return;
         if (!p.audio) { p.audio = h('audio', { autoplay: true, playsinline: true }); sink.append(p.audio); }
@@ -364,21 +368,26 @@
         p.live = st === 'connected';
         clearTimeout(p.fix);
         if (st === 'connected') p.tries = 0;
-        else if (st === 'disconnected' || st === 'failed') { // a dropped link: the player with the lower seat
-          // first restarts the network path on the same call (voices come back in a second or two)...
-          p.fix = setTimeout(function () {
-            if (peers[seat] !== p || pc.connectionState === 'connected') return;
-            p.tries = (p.tries || 0) + 1;
-            if (p.tries <= 2 && net.seat < seat && pc.signalingState === 'stable') offer(seat, p, true);
-            else if (p.tries > 2) { // ...and after that starts a fresh call
-              drop(seat);
-              if (on && others[seat]) net.signal(seat, { k: 'join' });
-            }
-          }, st === 'failed' ? 300 : 2500);
-        }
+        else if (st === 'disconnected' || st === 'failed') mend(seat, p, st === 'failed' ? 300 : 2500);
         render();
       };
       return p;
+    }
+    // A dropped link: the player with the lower seat first restarts the network path on the same call
+    // (voices come back in a second or two); if that does not work, both start a fresh call.
+    function mend(seat, p, wait) {
+      clearTimeout(p.fix);
+      p.fix = setTimeout(function () {
+        if (peers[seat] !== p || p.pc.connectionState === 'connected') return;
+        p.tries++;
+        if (p.tries <= 2) {
+          if (net.seat < seat && p.pc.signalingState === 'stable') offer(seat, p, true);
+          mend(seat, p, 4000);
+        } else {
+          drop(seat);
+          if (on && others[seat]) net.signal(seat, { k: 'join', s: sid });
+        }
+      }, wait);
     }
     function useMic(pc) {
       pc.getTransceivers().forEach(function (t) {
@@ -396,15 +405,16 @@
     function offer(seat, p, restart) {
       var pc = p.pc;
       pc.createOffer(restart ? { iceRestart: true } : undefined).then(function (o) { return pc.setLocalDescription({ type: 'offer', sdp: tune(o.sdp) }); })
-        .then(function () { if (peers[seat] === p) net.signal(seat, { k: 'offer', s: pc.localDescription.sdp, r: restart ? 1 : 0 }); })
+        .then(function () { if (peers[seat] === p) net.signal(seat, { k: 'offer', i: p.id, s: pc.localDescription.sdp, r: restart ? 1 : 0 }); })
         .catch(function () { if (peers[seat] === p && !restart) drop(seat); });
     }
-    function answer(seat, sdp, restart) {
-      var p = restart && peers[seat] && peers[seat].pc.signalingState === 'stable' ? peers[seat] : peer(seat), pc = p.pc;
+    function answer(seat, id, sdp, restart) {
+      var old = peers[seat];
+      var p = restart && old && old.id === id && old.pc.signalingState === 'stable' ? old : peer(seat, id), pc = p.pc;
       pc.setRemoteDescription({ type: 'offer', sdp: sdp })
         .then(function () { useMic(pc); flush(p); return pc.createAnswer(); })
         .then(function (a) { return pc.setLocalDescription({ type: 'answer', sdp: tune(a.sdp) }); })
-        .then(function () { if (peers[seat] === p) net.signal(seat, { k: 'answer', s: pc.localDescription.sdp }); })
+        .then(function () { if (peers[seat] === p) net.signal(seat, { k: 'answer', i: p.id, s: pc.localDescription.sdp }); })
         .catch(function () { if (peers[seat] === p) drop(seat); });
     }
     // Opus for speech: forward error correction (a lost packet is rebuilt from the next one), steady
@@ -433,26 +443,32 @@
 
     net.on('sig', function (d, from) {
       if (gone || !d || typeof from !== 'number' || from === net.seat || from < 0 || from >= MAX) return;
-      if (d.k === 'join') { others[from] = 1; if (on) { net.signal(from, { k: 'here' }); drop(from); link(from); } else say('A player joined voice chat. Tap the microphone to join.', 7000); render(); }
-      else if (d.k === 'here') { var fresh = !others[from]; others[from] = 1; if (on && (fresh || !peers[from])) link(from); render(); }
+      var their = typeof d.s === 'string' && d.s.length <= 12 ? d.s : '1', cur = peers[from];
+      if (d.k === 'join') {
+        var was = others[from]; others[from] = their;
+        if (!on) { if (!was) say('A player joined voice chat. Tap the microphone to join.', 7000); render(); return; }
+        net.signal(from, { k: 'here', s: sid });
+        // the same voice chat coming back after a blip keeps its call; a new one (a reload) gets a new call
+        var keep = cur && cur.sid === their && cur.pc.connectionState !== 'failed' && cur.pc.connectionState !== 'closed';
+        if (!keep) { drop(from); link(from); }
+        render();
+      }
+      else if (d.k === 'here') { var fresh = others[from] !== their; others[from] = their; if (on && (fresh || !cur)) link(from); render(); }
       else if (d.k === 'bye') { delete others[from]; drop(from); render(); }
-      else if (d.k === 'who') { if (on) net.signal(from, { k: 'here' }); }
+      else if (d.k === 'who') { if (on) net.signal(from, { k: 'here', s: sid }); }
       else if (!on) return;
-      else if (d.k === 'offer' && typeof d.s === 'string') { others[from] = 1; answer(from, d.s, !!d.r); }
-      else if (d.k === 'answer' && typeof d.s === 'string' && peers[from]) {
-        var p = peers[from];
-        p.pc.setRemoteDescription({ type: 'answer', sdp: d.s }).then(function () { flush(p); }).catch(function () { if (peers[from] === p) drop(from); });
-      } else if (d.k === 'ice' && d.c && peers[from]) {
-        var q = peers[from];
-        if (q.pc.remoteDescription) q.pc.addIceCandidate(d.c).catch(function () { /* ignore */ }); else q.wait.push(d.c);
+      else if (d.k === 'offer' && typeof d.s === 'string' && typeof d.i === 'string') { if (!others[from]) others[from] = '1'; answer(from, d.i, d.s, !!d.r); }
+      else if (d.k === 'answer' && typeof d.s === 'string' && cur && cur.id === d.i) {
+        cur.pc.setRemoteDescription({ type: 'answer', sdp: d.s }).then(function () { flush(cur); }).catch(function () { if (peers[from] === cur) drop(from); });
+      } else if (d.k === 'ice' && d.c && cur && cur.id === d.i) {
+        if (cur.pc.remoteDescription) cur.pc.addIceCandidate(d.c).catch(function () { /* ignore */ }); else cur.wait.push(d.c);
       }
     });
-    net.on('welcome', function () { // after (re)connecting to the room: find who is talking, or say we are
-      for (var k in peers) drop(+k);
-      net.signal(null, { k: on ? 'join' : 'who' });
-    });
-    net.on('presence', function (seats) {
-      (seats || []).forEach(function (s) { if (!s.online) { delete others[s.seat]; drop(s.seat); } });
+    // After (re)connecting to the room: find who is talking, or say we are. Calls that are still up stay
+    // up, because voice goes straight between the players and not through the room.
+    net.on('welcome', function () { net.signal(null, on ? { k: 'join', s: sid } : { k: 'who' }); });
+    net.on('presence', function (seats) { // someone who left the room: end calls that are not working
+      (seats || []).forEach(function (s) { if (!s.online && !(peers[s.seat] && peers[s.seat].live)) { delete others[s.seat]; drop(s.seat); } });
       render();
     });
     net.on('leave', function () { leave(); destroy(); });
@@ -464,13 +480,13 @@
       var md = navigator.mediaDevices;
       var mic = md && md.getUserMedia ? md.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true }, video: false }) : Promise.reject({ name: 'NotSupportedError' });
       var why = '';
-      Promise.all([iceServers(), mic.then(function (s) { return s; }, function (e) { why = (e && e.name) || 'Error'; return null; })]).then(function (r) {
+      Promise.all([iceServers(), mic.then(function (s) { return s; }, function (e) { why = (e && e.name) || ''; return null; })]).then(function (r) {
         joining = false;
         if (gone) { if (r[1]) r[1].getTracks().forEach(function (t) { t.stop(); }); return; }
         ice = r[0]; stream = r[1]; muted = false; on = true;
-        if (!stream) say(why === 'NotAllowedError' || why === 'SecurityError' ? 'Microphone blocked. You can listen; to talk, allow the microphone for this site in your browser.' : 'No microphone found. You can still listen to the other players.', 9000);
+        if (!stream) say(/^(NotAllowed|Security)Error$/.test(why) ? 'Microphone blocked. You can still listen. To talk, allow the microphone for this site in your browser.' : 'No microphone found. You can still listen to the other players.', 9000);
         else say('Voice chat is on. The others hear you once they join.', 5000);
-        net.signal(null, { k: 'join' });
+        net.signal(null, { k: 'join', s: sid });
         MG.event('voice_join', { mic: !!stream });
         render();
       });

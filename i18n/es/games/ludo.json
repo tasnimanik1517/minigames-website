@@ -2,10 +2,10 @@
   "title": "Ludo",
   "aka": ["ludo online", "juego de ludo", "parchís", "parchís online", "parqués", "ludo king", "ludo con amigos", "ludo contra la computadora", "ludo gratis"],
   "seoTitle": "Ludo online gratis – Contra la computadora o con amigos",
-  "description": "Juega gratis a Ludo online: tira el dado, lleva tus cuatro fichas a casa y come las de tus rivales. Contra la computadora o de 2 a 4 en un dispositivo.",
+  "description": "Ludo online gratis: lleva tus cuatro fichas a casa y come las de tus rivales. Contra la computadora, o de 2 a 4 amigos por enlace con chat de voz o en un móvil.",
   "tagline": "Saca un seis, da la vuelta al tablero y lleva tus cuatro fichas a casa.",
   "time": "10–20 min",
-  "lede": "El juego de mesa familiar con el que todos crecimos, gratis en tu navegador. Tira el dado, saca tus fichas con un seis, hazlas correr por el tablero y lleva las cuatro a la meta antes que nadie. Cae sobre un rival y mándalo de vuelta a su casa, o refúgiate en una estrella donde nadie puede tocarte. Juega contra la computadora, contra uno o tres rivales, o pásate el teléfono entre dos, tres o cuatro amigos en un mismo dispositivo.",
+  "lede": "El juego de mesa familiar con el que todos crecimos, gratis en tu navegador. Tira el dado, saca tus fichas con un seis, hazlas correr por el tablero y lleva las cuatro a la meta antes que nadie. Cae sobre un rival y mándalo de vuelta a su casa, o refúgiate en una estrella donde nadie puede tocarte. Juega contra la computadora, contra uno o tres rivales, o pásate el teléfono entre dos, tres o cuatro amigos en un mismo dispositivo. También puedes jugar online con amigos, cada uno en su propio teléfono, y hablar por chat de voz mientras jugáis.",
   "controls": [
     ["Toca el dado o pulsa Space", "Tirar el dado"],
     ["Toca una ficha que brille", "Mover esa ficha"],
@@ -41,7 +41,8 @@
       "dl": [
         ["Tú contra la computadora", "Juegas con el rojo contra un jugador de la computadora con el amarillo, sentado enfrente. La computadora juega con cabeza: come cuando puede y mantiene sus fichas a salvo."],
         ["Tú contra 3 computadoras", "Una partida completa a cuatro colores contra tres jugadores de la computadora. Más fichas en el tablero significa más capturas y más caos."],
-        ["2, 3 o 4 jugadores", "Todos juegan en el mismo teléfono, tableta o computadora y tiran por turnos. El color del punto junto al mensaje indica a quién le toca."]
+        ["2, 3 o 4 jugadores", "Todos juegan en el mismo teléfono, tableta o computadora y tiran por turnos. El color del punto junto al mensaje indica a quién le toca."],
+        ["Online con amigos", "Crea un enlace de invitación para 2, 3 o 4 jugadores y envíalo a tus amigos. Cada uno juega en su propio teléfono u ordenador, y podéis hablar con el botón Chat de voz de la parte de arriba del juego."]
       ]
     },
     {
@@ -71,7 +72,8 @@
     {
       "h": "Preguntas frecuentes",
       "faq": [
-        ["¿Puedo jugar al Ludo con amigos?", "Sí. Elige 2, 3 o 4 jugadores y se juega por turnos en el mismo dispositivo. Cada jugador toca el dado en su turno y luego la ficha que quiere mover."],
+        ["¿Puedo jugar al Ludo con amigos?", "Sí. Elige Jugar online, crea un enlace de invitación y envíalo a tus amigos, así cada uno juega en su propio teléfono u ordenador. O elige 2, 3 o 4 jugadores y turnaos en el mismo dispositivo."],
+        ["¿Podemos hablar mientras jugamos?", "Sí. En una partida online, toca Chat de voz arriba y permite el micrófono. La voz va directamente entre vuestros dispositivos, gratis, sin app ni cuenta, y puedes silenciar el micrófono cuando quieras."],
         ["¿Puedo jugar al Ludo contra la computadora?", "Sí. Elige jugar contra uno o tres jugadores de la computadora. La computadora se come tus fichas cuando puede, así que ten cuidado."],
         ["¿Necesito un 6 para empezar?", "Sí. Una ficha solo puede salir de casa con un 6, y cada 6 te da otra tirada."],
         ["¿Qué casillas son seguras?", "Las casillas de salida de color y las marcadas con una estrella gris. Una ficha en una casilla segura no se puede comer."],
