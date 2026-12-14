@@ -486,3 +486,20 @@ body.is-fs-lock { overflow: hidden; }
 /* Right-to-left languages (Arabic, Urdu, Persian): arrows point the other way */
 [dir="rtl"] .see-all svg, [dir="rtl"] .crumbs svg, [dir="rtl"] .btn-big svg, [dir="rtl"] .shelf-btn svg { transform: scaleX(-1); }
 [dir="rtl"] body { font-family: var(--font); }
+
+/* ---------- install the app (shown at most twice, never on game pages) ---------- */
+.install-bar {
+  position: fixed; left: 50%; bottom: max(14px, env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 60;
+  display: flex; align-items: center; gap: 12px; width: min(460px, calc(100% - 24px)); padding: 10px 10px 10px 12px;
+  background: var(--surface, #fff); color: var(--ink, #171A2B); border: 1px solid var(--line, #D9DCE7); border-radius: 16px;
+  box-shadow: 0 12px 34px -12px rgba(0,0,0,.45); animation: install-in .35s ease-out;
+}
+.install-bar img { width: 40px; height: 40px; border-radius: 10px; flex: none; }
+.install-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; font-size: .9rem; line-height: 1.3; }
+.install-text span { color: var(--muted, #5A6079); font-size: .84rem; }
+.install-go { flex: none; border: 0; border-radius: 999px; padding: 9px 16px; font: inherit; font-weight: 700; cursor: pointer;
+  background: #B9350F; color: #fff; }
+.install-x { flex: none; width: 34px; height: 34px; border: 0; border-radius: 50%; background: transparent; color: inherit; font-size: 1.4rem; line-height: 1; cursor: pointer; }
+.install-x:hover { background: rgba(127,127,127,.15); }
+@keyframes install-in { from { opacity: 0; transform: translate(-50%, 12px); } to { opacity: 1; transform: translate(-50%, 0); } }
+@media (prefers-reduced-motion: reduce) { .install-bar { animation: none; } }

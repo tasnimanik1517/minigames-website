@@ -136,5 +136,10 @@
   "mood_word": "Jeux de lettres",
   "mood_word_sub": "{n} jeux de lettres",
   "site_nav": "Site",
-  "share_pin": "{title} – {tagline} Jouez gratuitement en ligne sur {site}"
+  "share_pin": "{title} – {tagline} Jouez gratuitement en ligne sur {site}",
+  "install_title": "Obtenez l'appli gratuite",
+  "install_text": "Les jeux s'ouvrent d'un toucher, même hors ligne. Pas besoin de store.",
+  "install_button": "Installer",
+  "install_ios": "Touchez le bouton Partager, puis « Sur l'écran d'accueil ».",
+  "install_close": "Fermer"
 }

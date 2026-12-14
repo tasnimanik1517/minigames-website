@@ -110,26 +110,38 @@
     try { if (!/[?&]room=/.test(q) && inFrame) q = window.parent.location.search; } catch (e) { /* other origin */ }
     return q;
   }
+  function pagePath() { try { return inFrame ? window.parent.location.pathname : location.pathname; } catch (e) { return location.pathname; } }
+  // Invite links look like /bn/ludo/join/ABC123. The site's worker answers that address with its own
+  // link preview, so a link pasted into Messenger, WhatsApp and the like opens the game room, not just
+  // the game page. On a computer without that worker (localhost) the plain ?room= form is used.
+  function joinLinks() { return !/^(localhost|127\.|0\.0\.0\.0|\[)/.test(location.hostname) && location.protocol === 'https:'; }
+  function onGamePage(path) { return new RegExp('/' + slug + '/(join/[A-Za-z0-9]{4,8}/?)?$').test(path); }
   function pageUrl() { try { return inFrame ? window.parent.location : location; } catch (e) { return location; } }
   function setRoomInUrl(code) { // keeps the link in the address bar, so a reload rejoins the same game
     var w = window; try { if (inFrame) w = window.parent; void w.location.pathname; } catch (e) { w = window; }
     try {
       var u = new URL(w.location.href);
-      if (code) u.searchParams.set('room', code); else u.searchParams.delete('room');
+      u.searchParams.delete('room'); u.searchParams.delete('pid');
+      if (onGamePage(u.pathname)) { // the game's page: show the invite link itself, so a copied address works too
+        var gp = u.pathname.replace(/join\/[A-Za-z0-9]{4,8}\/?$/, '');
+        if (code && joinLinks()) u.pathname = gp + 'join/' + code; else { u.pathname = gp; if (code) u.searchParams.set('room', code); }
+      } else if (code) u.searchParams.set('room', code);
       w.history.replaceState(w.history.state, '', u.pathname + u.search + u.hash);
     } catch (e) { /* ignore */ }
   }
   function gamePath() { // the game's page in the language being played, so a friend who opens the link gets that language too
-    try { var pp = window.parent.location.pathname; if (inFrame && /\/$/.test(pp) && pp.indexOf('/' + slug + '/') >= 0) return pp; } catch (e) { /* other origin */ }
+    try { var pp = window.parent.location.pathname.replace(/join\/[A-Za-z0-9]{4,8}\/?$/, ''); if (inFrame && /\/$/.test(pp) && pp.indexOf('/' + slug + '/') >= 0) return pp; } catch (e) { /* other origin */ }
     var hl = /[?&]hl=([a-z-]+)/.exec(location.search);
     return '/' + (hl ? hl[1] + '/' : '') + slug + '/';
   }
   function playerId() { // one id per browser tab: two tabs are two players
     var k = 'mg:player', v = null;
-    try { v = sessionStorage.getItem(k); if (!v) { v = randCode(20); sessionStorage.setItem(k, v); } } catch (e) { v = v || randCode(20); }
+    // a game moved from an app's built-in browser to the real browser keeps the same seat ("Open in browser")
+    var moved = /[?&]pid=([A-Za-z0-9]{12,32})(&|$)/.exec(pageSearch());
+    try { v = moved ? moved[1] : sessionStorage.getItem(k); if (!v) v = randCode(20); sessionStorage.setItem(k, v); } catch (e) { v = v || (moved ? moved[1] : randCode(20)); }
     return v;
   }
-  var roomMatch = /[?&]room=([A-Za-z0-9]{4,8})/.exec(pageSearch());
+  var roomMatch = /[?&]room=([A-Za-z0-9]{4,8})/.exec(pageSearch()) || /\/join\/([A-Za-z0-9]{4,8})\/?$/.exec(pagePath());
 
   function online(cfg) {
     var h = MG.h, n = Math.min(4, Math.max(2, cfg.seats || 2));
@@ -140,7 +152,7 @@
     function on(type, fn) { if (subs[type]) subs[type].push(fn); }
     function emit(type, a, b) { subs[type].forEach(function (fn) { try { fn(a, b); } catch (e) { /* a listener's error must not stop the game */ } }); }
     var u = pageUrl();
-    api.link = u.protocol + '//' + u.host + gamePath() + '?room=' + code;
+    api.link = u.protocol + '//' + u.host + gamePath() + (joinLinks() ? 'join/' + code : '?room=' + code);
     online.code = code; setRoomInUrl(code);
 
     /* the invite / waiting card and the "friend is offline" bar */
@@ -295,6 +307,33 @@
         .then(function (j) { if (j && Array.isArray(j.iceServers) && j.iceServers.length) return j.iceServers; iceAt = 0; return STUN; }, function () { iceAt = 0; return STUN; });
     }
     return iceAsk;
+  }
+  // Apps such as Messenger, Facebook and Instagram open links in their own small browser, where the
+  // microphone is usually not allowed. The game still works there; voice chat needs the real browser.
+  var UA = navigator.userAgent || '';
+  var IN_APP = /FBAN|FBAV|FB_IAB|FBIOS|FB4A|FBMD|Messenger|Instagram|Line\/|MicroMessenger|Snapchat|musical_ly|BytedanceWebview|TikTok/i.test(UA);
+  var ANDROID = /Android/i.test(UA);
+  function appNotice(net, root) {
+    var h = MG.h, url = location.protocol + '//' + location.host + gamePath() + '?room=' + net.code + '&pid=' + playerId();
+    var box = h('div', { class: 'mg-voice-app', role: 'status' });
+    var close = h('button', { class: 'mg-voice-app-x', type: 'button', 'aria-label': 'Close', html: '&times;' });
+    close.addEventListener('click', function () { box.hidden = true; });
+    var row = h('div', { class: 'mg-row' });
+    if (ANDROID) {
+      var host = url.replace(/^https?:\/\//, '');
+      row.append(h('a', { class: 'mg-btn is-small', target: '_top', rel: 'noopener', text: 'Open in Chrome',
+        href: 'intent://' + host + '#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=' + encodeURIComponent(url) + ';end' }));
+    }
+    var copy = h('button', { class: 'mg-btn is-small' + (ANDROID ? ' is-secondary' : ''), type: 'button', text: 'Copy link' });
+    copy.addEventListener('click', function () {
+      function ok() { copy.textContent = 'Copied!'; setTimeout(function () { copy.textContent = 'Copy link'; }, 1800); }
+      try { navigator.clipboard.writeText(url).then(ok, function () { window.prompt('', url); }); } catch (e) { window.prompt('', url); }
+    });
+    row.append(copy);
+    box.append(close, h('p', { text: 'Voice chat does not work inside this app. To talk, open the game in your browser.' }),
+      ANDROID ? '' : h('p', { class: 'mg-voice-app-how', text: 'Tap ⋯ in this app and choose Open in browser, or copy the link and open it in Safari.' }), row);
+    (root || document.body).append(box);
+    return box;
   }
   /** Voice chat for an online game. net: what MG.online returned. cfg: { root } (where the notes show).
    *  Returns { el, leave } : el holds the buttons for the game's top bar. */
@@ -498,8 +537,9 @@
       if (stream) stream.getTracks().forEach(function (t) { t.stop(); });
       stream = null; muted = false; say(''); render();
     }
-    function destroy() { gone = true; for (var k in peers) drop(+k); el.remove(); note.remove(); sink.remove(); }
-    joinBtn.addEventListener('click', function () { MG.sfx.tap(); join(); });
+    function destroy() { gone = true; for (var k in peers) drop(+k); el.remove(); note.remove(); sink.remove(); if (notice) notice.remove(); }
+    var notice = IN_APP ? appNotice(net, cfg.root) : null;
+    joinBtn.addEventListener('click', function () { MG.sfx.tap(); if (notice) notice.hidden = false; join(); });
     leaveBtn.addEventListener('click', function () { MG.sfx.tap(); leave(); });
     muteBtn.addEventListener('click', function () {
       var t = track(); if (!t) return;

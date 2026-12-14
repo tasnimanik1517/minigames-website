@@ -840,5 +840,9 @@
  "Voice chat does not work in this browser.": "O chat de voz não funciona neste navegador.",
  "Voice chat is on. The others hear you once they join.": "Chat de voz ligado. Os outros vão ouvir você assim que entrarem.",
  "Waiting for players…": "Esperando os jogadores…",
- "{x} rolled {x}: choosing a token…": "{x} tirou {x}: escolhendo um peão…"
+ "{x} rolled {x}: choosing a token…": "{x} tirou {x}: escolhendo um peão…",
+ "Close": "Fechar",
+ "Open in Chrome": "Abrir no Chrome",
+ "Voice chat does not work inside this app. To talk, open the game in your browser.": "O chat de voz não funciona dentro deste app. Para conversar, abra o jogo no seu navegador.",
+ "Tap ⋯ in this app and choose Open in browser, or copy the link and open it in Safari.": "Toque em ⋯ neste app e escolha Abrir no navegador, ou copie o link e abra no Safari."
 }

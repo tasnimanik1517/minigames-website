@@ -347,10 +347,14 @@ ${[...games].sort((a, b) => b.added.localeCompare(a.added)).map(g => `<item>
 `);
 
 write('/manifest.webmanifest', JSON.stringify({
-  name: site.name, short_name: site.shortName, start_url: '/', display: 'standalone', background_color: '#F3F4F8', theme_color: '#E8481C',
+  id: '/', name: site.name, short_name: site.shortName, start_url: '/?source=app', scope: '/', display: 'standalone', background_color: '#F3F4F8', theme_color: '#E8481C',
   description: site.tagline,
   icons: [{ src: '/icon-192.png', sizes: '192x192', type: 'image/png' }, { src: '/icon-512.png', sizes: '512x512', type: 'image/png' }, { src: '/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' }],
 }, null, 2));
+
+// Service worker: makes the site an installable app and keeps played games working offline (src/scripts/sw.js).
+// Its version follows the site's own scripts and styles, so a new release replaces the old kept copies.
+write('/sw.js', minJs(rd('src/scripts/sw.js').replace('__VERSION__', hash(js + css + rd('sdk/mg.js') + rd('sdk/mg.css')))));
 
 write('/_headers', `/*
   X-Content-Type-Options: nosniff
@@ -360,6 +364,9 @@ write('/_headers', `/*
 
 /assets/*
   Cache-Control: public, max-age=31536000, immutable
+
+/sw.js
+  Cache-Control: no-cache
 
 /*.avif
   Cache-Control: public, max-age=604800, stale-while-revalidate=86400

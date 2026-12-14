@@ -136,5 +136,10 @@
   "mood_word": "वर्ड गेम",
   "mood_word_sub": "{n} वर्ड गेम",
   "site_nav": "साइट",
-  "share_pin": "{title} – {tagline} {site} पर ऑनलाइन फ्री खेलें"
+  "share_pin": "{title} – {tagline} {site} पर ऑनलाइन फ्री खेलें",
+  "install_title": "मुफ़्त ऐप पाएँ",
+  "install_text": "गेम एक टैप में खुलते हैं, ऑफ़लाइन भी। ऐप स्टोर की ज़रूरत नहीं।",
+  "install_button": "इंस्टॉल करें",
+  "install_ios": "शेयर बटन दबाएँ, फिर “Add to Home Screen” चुनें।",
+  "install_close": "बंद करें"
 }

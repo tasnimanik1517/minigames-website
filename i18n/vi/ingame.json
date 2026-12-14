@@ -820,5 +820,9 @@
   "Your turn: play from {x}": "Lượt của bạn: đánh bài của {x}",
   "{x} is choosing trump…": "{x} đang chọn chất chủ…",
   "{x} is offline…": "{x} đang mất kết nối…",
-  "{x} is thinking…": "{x} đang suy nghĩ…"
+  "{x} is thinking…": "{x} đang suy nghĩ…",
+  "Close": "Đóng",
+  "Open in Chrome": "Mở trong Chrome",
+  "Voice chat does not work inside this app. To talk, open the game in your browser.": "Trò chuyện thoại không hoạt động trong ứng dụng này. Để nói chuyện, hãy mở trò chơi trong trình duyệt.",
+  "Tap ⋯ in this app and choose Open in browser, or copy the link and open it in Safari.": "Nhấn ⋯ trong ứng dụng này và chọn Mở trong trình duyệt, hoặc sao chép liên kết và mở trong Safari."
 }

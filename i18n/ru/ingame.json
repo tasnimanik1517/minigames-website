@@ -818,5 +818,9 @@
   "Your turn: play from {x}": "Ваш ход — играйте из руки: {x}",
   "{x} is choosing trump…": "{x} выбирает козырь…",
   "{x} is offline…": "{x} не в сети…",
-  "{x} is thinking…": "{x} думает…"
+  "{x} is thinking…": "{x} думает…",
+  "Close": "Закрыть",
+  "Open in Chrome": "Открыть в Chrome",
+  "Voice chat does not work inside this app. To talk, open the game in your browser.": "Голосовой чат не работает внутри этого приложения. Чтобы говорить, откройте игру в браузере.",
+  "Tap ⋯ in this app and choose Open in browser, or copy the link and open it in Safari.": "Нажмите ⋯ в этом приложении и выберите «Открыть в браузере» или скопируйте ссылку и откройте её в Safari."
 }

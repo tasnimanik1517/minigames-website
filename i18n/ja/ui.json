@@ -136,5 +136,10 @@
   "mood_word": "英単語ゲーム",
   "mood_word_sub": "英単語ゲーム{n}種類",
   "site_nav": "サイト",
-  "share_pin": "{title} – {tagline} {site}で無料オンラインプレイ"
+  "share_pin": "{title} – {tagline} {site}で無料オンラインプレイ",
+  "install_title": "無料アプリを入手",
+  "install_text": "ワンタップでゲームが開き、オフラインでも遊べます。アプリストアは不要です。",
+  "install_button": "インストール",
+  "install_ios": "共有ボタンをタップし、「ホーム画面に追加」を選んでください。",
+  "install_close": "閉じる"
 }

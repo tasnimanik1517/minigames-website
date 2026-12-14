@@ -51,6 +51,20 @@ function alternates(alt) {
     + (en ? `\n<link rel="alternate" hreflang="x-default" href="${site.url}${en.path}">` : '') + '\n';
 }
 
+/* The installed app opens at /?source=app. There it goes to the language the person chose on the site
+ * before, or else to the first language in their phone's settings that the site has; English otherwise.
+ * Only the app start does this: people and search engines who open the home page stay on it. */
+function appLangScript(langs) {
+  const list = langs.filter(l => l.code !== 'en').map(l => [l.code, l.hreflang.toLowerCase()]);
+  return `(function(){try{if(!/[?&]source=app/.test(location.search))return;var L=${JSON.stringify(list)},c=null;
+try{c=JSON.parse(localStorage.getItem('mg:lang'))}catch(e){}
+if(!c){var n=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];
+for(var i=0;i<n.length&&!c;i++){var x=String(n[i]).toLowerCase(),p=x.split('-')[0];if(p==='en'){c='en';break}
+for(var j=0;j<L.length;j++)if(L[j][1]===x){c=L[j][0];break}
+for(j=0;j<L.length&&!c;j++)if(L[j][0]===p||L[j][1].split('-')[0]===p)c=L[j][0]}}
+for(var k=0;k<L.length;k++)if(L[k][0]===c){location.replace('/'+c+'/');return}}catch(e){}})();`;
+}
+
 /* ------------------------------------------------------------------ head */
 export function head(p) {
   const canonical = site.url + (p.path || '/');
@@ -72,7 +86,8 @@ ${p.noindex ? '' : alternates(p.alternates)}<meta name="p:domain_verify" content
 <link rel="icon" href="${u('/favicon.ico')}" sizes="32x32">
 <link rel="icon" href="${u('/icon.svg')}" type="image/svg+xml">
 <link rel="apple-touch-icon" href="${u('/apple-touch-icon.png')}">
-<link rel="manifest" href="${u('/manifest.webmanifest')}">
+<link rel="manifest" href="${u('/manifest.webmanifest')}">${isEn() && (p.path || '/') === '/' && C && C.languages.length > 1 ? `
+<script>${appLangScript(C.languages)}</script>` : ''}
 <meta property="og:site_name" content="${esc(site.name)}">
 <meta property="og:type" content="${p.ogType || 'website'}">
 <meta property="og:title" content="${esc(p.ogTitle || p.title)}">
@@ -193,7 +208,7 @@ export function adSlot(name) {
 
 function scripts(ctx) {
   // Strings the site script shows (search, share), for pages that are not in English.
-  const strings = isEn() ? '' : `<script>window.MG_T=${JSON.stringify(Object.fromEntries(['search_none', 'search_count_1', 'search_count_n', 'link_copied', 'copy_prompt', 'badge_new'].map(k => [k, t(k)]))).replace(/</g, '\\u003c')}</script>\n`;
+  const strings = isEn() ? '' : `<script>window.MG_T=${JSON.stringify(Object.fromEntries(['search_none', 'search_count_1', 'search_count_n', 'link_copied', 'copy_prompt', 'badge_new', 'install_title', 'install_text', 'install_button', 'install_ios', 'install_close'].map(k => [k, t(k)]))).replace(/</g, '\\u003c')}</script>\n`;
   return `${strings}<script src="${u(ctx.assets.js)}" defer></script>
 ${site.adsenseClient ? `<script>window.MG_ADS=${JSON.stringify(site.adsenseClient)}</script>` : ''}`;
 }

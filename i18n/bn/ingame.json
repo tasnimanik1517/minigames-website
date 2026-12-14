@@ -820,5 +820,9 @@
   "Your turn: play from {x}": "আপনার পালা: {x}-এর তাস থেকে খেলুন",
   "{x} is choosing trump…": "{x} তুরুপ ঠিক করছে…",
   "{x} is offline…": "{x} অফলাইনে…",
-  "{x} is thinking…": "{x} ভাবছে…"
+  "{x} is thinking…": "{x} ভাবছে…",
+  "Close": "বন্ধ করুন",
+  "Open in Chrome": "Chrome-এ খুলুন",
+  "Voice chat does not work inside this app. To talk, open the game in your browser.": "এই অ্যাপের ভেতরে ভয়েস চ্যাট কাজ করে না। কথা বলতে গেমটি আপনার ব্রাউজারে খুলুন।",
+  "Tap ⋯ in this app and choose Open in browser, or copy the link and open it in Safari.": "এই অ্যাপে ⋯ ট্যাপ করে Open in browser বেছে নিন, অথবা লিঙ্ক কপি করে Safari-তে খুলুন।"
 }

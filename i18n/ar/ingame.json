@@ -819,5 +819,9 @@
   "Your turn: play from {x}": "دورك: العب من يد {x}",
   "{x} is choosing trump…": "{x} يختار الأتو…",
   "{x} is offline…": "{x} غير متصل…",
-  "{x} is thinking…": "{x} يفكر…"
+  "{x} is thinking…": "{x} يفكر…",
+  "Close": "إغلاق",
+  "Open in Chrome": "فتح في Chrome",
+  "Voice chat does not work inside this app. To talk, open the game in your browser.": "الدردشة الصوتية لا تعمل داخل هذا التطبيق. للتحدث، افتح اللعبة في متصفحك.",
+  "Tap ⋯ in this app and choose Open in browser, or copy the link and open it in Safari.": "اضغط على ⋯ في هذا التطبيق واختر الفتح في المتصفح، أو انسخ الرابط وافتحه في Safari."
 }

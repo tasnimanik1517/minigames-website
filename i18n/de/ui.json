@@ -136,5 +136,10 @@
   "mood_word": "Wortspiele",
   "mood_word_sub": "{n} Wortspiele",
   "site_nav": "Website",
-  "share_pin": "{title} – {tagline} Kostenlos online spielen auf {site}"
+  "share_pin": "{title} – {tagline} Kostenlos online spielen auf {site}",
+  "install_title": "Hol dir die kostenlose App",
+  "install_text": "Spiele öffnen sich mit einem Tipp, auch offline. Kein App Store nötig.",
+  "install_button": "Installieren",
+  "install_ios": "Tippe auf Teilen und dann auf „Zum Home-Bildschirm“.",
+  "install_close": "Schließen"
 }

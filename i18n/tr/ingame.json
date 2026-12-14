@@ -825,5 +825,9 @@
   "Your turn: play from {x}": "Sıra sende: {x} adına oyna",
   "{x} is choosing trump…": "{x} kozu seçiyor…",
   "{x} is offline…": "{x} çevrimdışı…",
-  "{x} is thinking…": "{x} düşünüyor…"
+  "{x} is thinking…": "{x} düşünüyor…",
+  "Close": "Kapat",
+  "Open in Chrome": "Chrome'da aç",
+  "Voice chat does not work inside this app. To talk, open the game in your browser.": "Sesli sohbet bu uygulamanın içinde çalışmaz. Konuşmak için oyunu tarayıcınızda açın.",
+  "Tap ⋯ in this app and choose Open in browser, or copy the link and open it in Safari.": "Bu uygulamada ⋯ simgesine dokunup Tarayıcıda aç'ı seçin ya da bağlantıyı kopyalayıp Safari'de açın."
 }

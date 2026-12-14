@@ -138,5 +138,10 @@
   "mood_word_sub": "{n} word games",
   "_examples": "home_description {examples} is a list of four game names joined with commas, e.g. 'Snake, 2048, Tic Tac Toe, Dino Runner'.",
   "site_nav": "Site",
-  "share_pin": "{title} – {tagline} Play free online at {site}"
+  "share_pin": "{title} – {tagline} Play free online at {site}",
+  "install_title": "Get the free app",
+  "install_text": "Games open in one tap, even offline. No app store needed.",
+  "install_button": "Install",
+  "install_ios": "Tap the Share button, then “Add to Home Screen”.",
+  "install_close": "Close"
 }

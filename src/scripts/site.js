@@ -217,6 +217,54 @@
     });
   }
 
+  /* ---------------------------------------------------------------- app: offline support, language and install prompt */
+  // The language the person picks in the language list is the one the installed app opens in (see appLangScript).
+  d.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[hreflang]');
+    if (!a || !a.closest('.footer-langs, .lang-switch')) return;
+    var m = /^\/([a-z]{2,3}(?:-[a-z]{2,4})?)\//.exec(new URL(a.href, location.href).pathname);
+    lsSet('mg:lang', m && m[1] !== 'join' ? m[1] : 'en');
+  });
+  var STANDALONE = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+  if (!PREVIEW && 'serviceWorker' in navigator && location.protocol === 'https:') {
+    addEventListener('load', function () { navigator.serviceWorker.register('/sw.js').catch(function () { /* the site works without it */ }); });
+  }
+  (function installPrompt() {
+    if (PREVIEW || STANDALONE || d.getElementById('game-frame') || lsGet('mg:install', 0) === 'done') return;
+    var ua = navigator.userAgent || '';
+    if (/FBAN|FBAV|FB_IAB|FBIOS|FB4A|Messenger|Instagram|Line\/|MicroMessenger|Snapchat|musical_ly|BytedanceWebview|TikTok/.test(ua)) return; // in-app browsers can't install
+    var IOS = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+    var deferred = null, bar = null;
+    function done() { lsSet('mg:install', 'done'); if (bar) { bar.remove(); bar = null; } }
+    function keepLang() { if (lsGet('mg:lang', null) === null) lsSet('mg:lang', LANG || 'en'); }
+    function show(ios) {
+      var n = lsGet('mg:install-n', 0);
+      if (bar || n >= 2) return; // shown at most twice, never again once closed or installed
+      lsSet('mg:install-n', n + 1);
+      bar = d.createElement('div'); bar.className = 'install-bar'; bar.setAttribute('role', 'dialog'); bar.setAttribute('aria-live', 'polite');
+      bar.innerHTML = '<img src="/icon-192.png" alt="" width="40" height="40"><div class="install-text"><b></b><span></span></div>'
+        + (ios ? '' : '<button type="button" class="install-go"></button>') + '<button type="button" class="install-x"></button>';
+      bar.querySelector('b').textContent = tx('install_title', 'Get the free app');
+      bar.querySelector('span').textContent = ios ? tx('install_ios', 'Tap the Share button, then “Add to Home Screen”.') : tx('install_text', 'Games open in one tap, even offline. No app store needed.');
+      var x = bar.querySelector('.install-x'); x.setAttribute('aria-label', tx('install_close', 'Close')); x.textContent = '×';
+      x.addEventListener('click', done);
+      var go = bar.querySelector('.install-go');
+      if (go) {
+        go.textContent = tx('install_button', 'Install');
+        go.addEventListener('click', function () {
+          if (!deferred) return done();
+          keepLang(); deferred.prompt();
+          deferred.userChoice.then(function () { deferred = null; done(); }, done);
+        });
+      }
+      d.body.appendChild(bar);
+      if (ios) keepLang();
+    }
+    addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); deferred = e; setTimeout(function () { show(false); }, 3000); });
+    addEventListener('appinstalled', function () { keepLang(); done(); });
+    if (IOS && /Safari/.test(ua)) setTimeout(function () { show(true); }, 4000);
+  })();
+
   /* ---------------------------------------------------------------- ads (only when AdSense is configured) */
   if (window.MG_ADS && d.querySelector('.adsbygoogle')) {
     var loaded = false;
