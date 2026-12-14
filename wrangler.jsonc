@@ -25,6 +25,10 @@
     "binding": "ASSETS",
     "directory": "./dist",
     "html_handling": "auto-trailing-slash",
-    "not_found_handling": "404-page"
+    "not_found_handling": "404-page",
+    // Invite links (/<game>/join/<CODE>, /<lang>/<game>/join/<CODE>) are answered by worker.js. Without
+    // this, Cloudflare serves the 404 page to a browser that opens them, before the Worker runs
+    // (navigation requests prefer asset serving since compatibility date 2025-04-01).
+    "run_worker_first": ["/*/join/*", "/*/*/join/*"]
   }
 }
