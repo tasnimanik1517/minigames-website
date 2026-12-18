@@ -146,7 +146,15 @@
   function online(cfg) {
     var h = MG.h, n = Math.min(4, Math.max(2, cfg.seats || 2));
     var code = (online.code || randCode(6)).toUpperCase(), me = playerId();
-    var ws = null, tries = 0, timer = 0, ping = 0, left = false, started = false, everConnected = false, gone = {};
+    var joining = !!(roomMatch && online.code && online.code.toUpperCase() === roomMatch[1].toUpperCase());
+    // rooms this browser made, so the maker who opens their own link again is noticed (see ownLinkCard)
+    var hosted = lsGet('mg:hosted', {}), hostId = joining ? hosted[slug + ':' + code] : null;
+    if (!online.code) {
+      hosted[slug + ':' + code] = me;
+      var hk = Object.keys(hosted); if (hk.length > 20) delete hosted[hk[0]];
+      lsSet('mg:hosted', hosted);
+    }
+    var ws = null, dialed = false, tries = 0, timer = 0, ping = 0, left = false, started = false, everConnected = false, gone = {};
     var api = { seat: -1, seats: n, code: code, link: '', send: send, sendTo: sendTo, seal: seal, leave: leave, players: [], signal: signal, on: on };
     var subs = { sig: [], welcome: [], presence: [], leave: [] };
     function on(type, fn) { if (subs[type]) subs[type].push(fn); }
@@ -194,12 +202,25 @@
       card([h('div', { class: 'mg-net-emoji', 'aria-hidden': 'true', text: '🎮' }),
         h('h2', { class: 'mg-title', text: 'Joining the game' }), waitLine(text || 'Connecting…'), stopBtn()]);
     }
-    function problemCard(title, text) {
-      var again = h('button', { class: 'mg-btn is-small', type: 'button', text: 'Start a new online game' });
-      again.addEventListener('click', function () { leave(); online.code = null; if (cfg.onRestart) cfg.onRestart(); else if (cfg.onLeave) cfg.onLeave(); });
+    function problemCard(title, text, tryAgain) {
+      var again = h('button', { class: 'mg-btn is-small', type: 'button', text: tryAgain ? 'Try again' : 'Start a new online game' });
+      again.addEventListener('click', tryAgain || function () { leave(); online.code = null; if (cfg.onRestart) cfg.onRestart(); else if (cfg.onLeave) cfg.onLeave(); });
       card([h('div', { class: 'mg-net-emoji', 'aria-hidden': 'true', text: '😕' }), h('h2', { class: 'mg-title', text: title }),
         h('p', { class: 'mg-sub', text: text }), h('div', { class: 'mg-row' }, again), stopBtn()]);
     }
+    // The person who made the link opened it again (in another tab, or pasted it into their own browser).
+    // Joining from here would take the friend's seat, so ask first.
+    function ownLinkCard() {
+      var here = h('button', { class: 'mg-btn is-small', type: 'button', text: 'Continue my game here' });
+      here.addEventListener('click', function () { me = hostId; try { sessionStorage.setItem('mg:player', me); } catch (e) { /* ignore */ } showWaiting(); connect(); });
+      var other = h('button', { class: 'mg-linkbtn', type: 'button', text: 'Join as the other player' });
+      other.addEventListener('click', function () { showWaiting(); connect(); });
+      card([h('div', { class: 'mg-net-emoji', 'aria-hidden': 'true', text: '🔗' }), h('h2', { class: 'mg-title', text: 'This is your own invite link' }),
+        h('p', { class: 'mg-sub', text: 'You started this game in another tab. Send the link to your friend: the game starts when they open it.' }),
+        h('div', { class: 'mg-row' }, here), other, stopBtn()]);
+      MG.focusSafe(here);
+    }
+    function showWaiting() { if (api.seat === 0 || !joining) inviteCard(); else joiningCard(); }
     function update() {
       if (left) return;
       var filled = api.players.length >= n;
@@ -216,23 +237,44 @@
     function wsUrl() { return (location.protocol === 'https:' ? 'wss://' : 'ws://') + location.host + '/api/room/' + slug + '/' + code + '?cid=' + me + '&seats=' + n; }
     function connect() {
       if (left) return;
-      try { ws = new WebSocket(wsUrl()); } catch (e) { retry(); return; }
-      ws.onopen = function () { tries = 0; clearInterval(ping); ping = setInterval(function () { raw({ t: 'ping' }); }, 25000); };
-      ws.onmessage = function (e) { var m; try { m = JSON.parse(e.data); } catch (x) { return; } handle(m); };
-      ws.onclose = function (e) {
-        clearInterval(ping);
+      clearTimeout(timer); dialed = true;
+      var sock;
+      try { sock = ws = new WebSocket(wsUrl()); } catch (e) { retry(); return; }
+      // every handler checks that its socket is still the current one: a socket that was given up on
+      // (the page came back from the background) must not close the new one's game
+      sock.onopen = function () { if (sock !== ws) return; tries = 0; clearInterval(ping); ping = setInterval(function () { raw({ t: 'ping' }); }, 25000); };
+      sock.onmessage = function (e) { if (sock !== ws) return; var m; try { m = JSON.parse(e.data); } catch (x) { return; } handle(m); };
+      sock.onclose = function (e) {
+        if (sock !== ws) return;
+        clearInterval(ping); ws = null;
         if (left) return;
-        if (e.code === 4000) { problemCard('This game is full', 'Everyone this link was for has already joined. Start your own online game and send your friend the new link.'); return; }
+        if (e.code === 4000) { problemCard('This game is full', 'Everyone this link was for is already playing. Start your own online game and send your friend the new link.'); return; }
         if (e.code === 4001) { leftQuietly(); problemCard('Opened in another tab', 'This game is now running in your other tab or window.'); return; }
         retry();
       };
     }
     function retry() {
       tries++;
-      if (!everConnected && tries >= 4) { problemCard('Online play is not available', 'We could not reach the game server. Check your connection and try again.'); return; }
+      if (!everConnected && tries >= 7) { // about half a minute of tries
+        problemCard('Online play is not available', 'We could not reach the game server. Check your connection and try again.', function () { tries = 0; showWaiting(); connect(); });
+        return;
+      }
       if (started) { bar.hidden = false; bar.textContent = 'Connection lost. Reconnecting…'; }
-      clearTimeout(timer); timer = setTimeout(connect, Math.min(8000, 400 * Math.pow(2, tries)));
+      clearTimeout(timer); timer = setTimeout(connect, Math.min(6000, 400 * Math.pow(2, tries)));
     }
+    // A phone stops a page's connection while another app (Messenger, WhatsApp) is open. Reconnect at
+    // once when the page is back, instead of waiting for the next try, so a friend who joined meanwhile
+    // starts the game right away.
+    function wake() {
+      if (left || !dialed || document.hidden) return;
+      if (ws && ws.readyState === 1) { raw({ t: 'ping' }); return; }
+      if (ws && ws.readyState === 0) return;
+      tries = 0; connect();
+    }
+    document.addEventListener('visibilitychange', wake);
+    window.addEventListener('online', wake);
+    window.addEventListener('pageshow', wake);
+    window.addEventListener('focus', wake);
     function leftQuietly() { left = true; clearInterval(ping); clearTimeout(timer); }
     function raw(m) { if (ws && ws.readyState === 1) { ws.send(JSON.stringify(m)); return true; } return false; }
     function handle(m) {
@@ -278,8 +320,8 @@
       online.code = null; setRoomInUrl(null);
     }
 
-    if (roomMatch && online.code === roomMatch[1].toUpperCase()) joiningCard(); else inviteCard();
-    connect();
+    if (hostId && hostId !== me) ownLinkCard();
+    else { showWaiting(); connect(); }
     return api;
   }
   online.code = roomMatch ? roomMatch[1].toUpperCase() : null;
