@@ -431,9 +431,7 @@ export function pageGame(ctx, g) {
   const others = alt.filter(a => a.hreflang !== env.lang.hreflang);
   return `${head({
     css: ctx.css, path, alternates: alt,
-    // Search results cut titles at about 60 characters and show the site name on their own, so a
-    // long SEO title goes out without the " | MiniGames.website" suffix rather than cut off.
-    title: (x => x.length > 65 ? g.seoTitle : x)(t('game_title_suffix', { seo: g.seoTitle, site: site.name })),
+    title: t('game_title_suffix', { seo: g.seoTitle, site: site.name }),
     ogTitle: t('game_og_title', { title: g.title, site: site.name }),
     description: g.description,
     ogImage: og, ogType: 'article', ogAlt: t('game_frame_title', { title: g.title }),

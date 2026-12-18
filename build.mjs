@@ -138,8 +138,7 @@ function languageView(L) {
   const tt = k => L.ui[k] ?? uiEn[k];
   const cats = categories.map(c => L.code === 'en'
     ? { ...c, games: c.name + ' games', title: c.name + ' Games',
-      // Search results show about 160 characters; a longer one falls back to the short text in ui.json.
-      description: (d => d.length > 160 && uiEn[`cat_${c.slug}_description`] || d)(`Play free ${c.name.toLowerCase()} games online at ${site.name}. ${c.intro.split('. ')[0]}. No download, works on phone and computer.`) }
+      description: `Play free ${c.name.toLowerCase()} games online at ${site.name}. ${c.intro.split('. ')[0]}. No download, works on phone and computer.` }
     : { ...c, name: tt(`cat_${c.slug}_name`), games: tt(`cat_${c.slug}_games`), title: tt(`cat_${c.slug}_games`), intro: tt(`cat_${c.slug}_intro`), description: tt(`cat_${c.slug}_description`) });
   for (const c of cats) c.count = list.filter(g => g.categories.includes(c.slug)).length;
   const related = {};
