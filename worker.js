@@ -273,6 +273,14 @@ export class GameRoom extends DurableObject {
     const client = pair[0], server = pair[1];
     let seat = room.seats.indexOf(cid);
     if (seat < 0 && room.seats.length >= room.max) {
+      // Every seat is taken, but a player who is not connected gives theirs up to the newcomer. A friend
+      // who opened the link in Messenger's own browser and then moved to Chrome, or on another phone,
+      // is a new player to the room; without this they would be told the game is full.
+      for (let s = room.max - 1; s >= 0 && seat < 0; s--) {
+        if (!this.online(s)) { seat = s; room.seats[s] = cid; }
+      }
+    }
+    if (seat < 0 && room.seats.length >= room.max) {
       // everyone is already here: say so, then close
       this.ctx.acceptWebSocket(server, ['full']);
       server.send(JSON.stringify({ t: 'full' }));
