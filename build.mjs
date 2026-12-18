@@ -328,7 +328,21 @@ write('/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 ${built.map(L => `  <sitemap><loc>${site.url}${smFile(L.code)}</loc><lastmod>${newestOf(views[L.code].list)}</lastmod></sitemap>`).join('\n')}
 </sitemapindex>
 `);
-write('/robots.txt', `User-agent: *\nAllow: /\nDisallow: /*?q=\n\nSitemap: ${site.url}/sitemap.xml\n`);
+// AI-training crawlers we keep out. This replaces Cloudflare's managed robots.txt
+// (Bot Preference Sync), whose fixed list also blocked the Baidu and Petal search engines.
+const blockedCrawlers = ['Amazonbot', 'Applebot-Extended', 'Bytespider', 'CCBot', 'ClaudeBot', 'Diffbot',
+  'Google-Extended', 'GPTBot', 'omgili', 'anthropic-ai', 'Claude-Web', 'cohere-ai', 'MistralAI-Training',
+  'meta-externalagent', 'GoogleOther', 'AwarioSmartBot', 'AwarioRssBot', 'Google-CloudVertexBot',
+  'QualifiedBot', 'Cotoyogi', 'ICC-Crawler', 'atlassian-bot', 'FishBot', 'BorderxBot', 'NavuBot',
+  'SemrushBot-SWA', 'WARDBot', 'magpie-crawler', 'KimiBot', 'CitibotSiteCrawler'];
+write('/robots.txt', `User-agent: *
+Content-Signal: search=yes,ai-train=no,use=reference
+Allow: /
+Disallow: /*?q=
+
+${blockedCrawlers.map(b => `User-agent: ${b}\nDisallow: /\n`).join('\n')}
+Sitemap: ${site.url}/sitemap.xml
+`);
 
 // RSS feed: lets Pinterest (and any feed reader) pick up new games automatically.
 const rssDate = d => new Date(d + 'T09:00:00Z').toUTCString();
