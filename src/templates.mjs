@@ -66,17 +66,26 @@ for(var k=0;k<L.length;k++)if(L[k][0]===c){location.replace('/'+c+'/');return}}c
 }
 
 /* ------------------------------------------------------------------ head */
+/* Search results show about 60 characters of a title. When the page's own title already fills that, the
+ * " | MiniGames.website" ending is left off, so the words people search for are the ones that stay visible
+ * (Google shows the site name above the result anyway). */
+const TITLE_MAX = 60;
+export function fitTitle(title) {
+  const tail = ' | ' + site.name;
+  return [...title].length > TITLE_MAX && title.endsWith(tail) ? title.slice(0, -tail.length) : title;
+}
+
 export function head(p) {
   const canonical = site.url + (p.path || '/');
   const og = p.ogImage || site.url + '/og-default.jpg';
-  const robots = p.noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large';
+  const robots = p.noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
   const L = env.lang;
   return `<!doctype html>
 <html lang="${L.hreflang}"${L.dir ? ` dir="${L.dir}"` : ''}${isEn() ? '' : ` data-l="${L.code}"`}${env.preview ? ` data-base="${base()}" data-preview="1"` : ''}>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>${esc(p.title)}</title>
+<title>${esc(fitTitle(p.title))}</title>
 <meta name="description" content="${esc(p.description)}">
 <meta name="robots" content="${robots}">${p.noCanonical ? '' : `
 <link rel="canonical" href="${canonical}">`}
@@ -86,7 +95,8 @@ ${p.noindex ? '' : alternates(p.alternates)}<meta name="p:domain_verify" content
 <link rel="icon" href="${u('/favicon.ico')}" sizes="32x32">
 <link rel="icon" href="${u('/icon.svg')}" type="image/svg+xml">
 <link rel="apple-touch-icon" href="${u('/apple-touch-icon.png')}">
-<link rel="manifest" href="${u('/manifest.webmanifest')}">${isEn() && (p.path || '/') === '/' && C && C.languages.length > 1 ? `
+<link rel="manifest" href="${u('/manifest.webmanifest')}">${isEn() ? `
+<link rel="alternate" type="application/rss+xml" title="${esc(site.name)} – new games" href="${site.url}/feed.xml">` : ''}${isEn() && (p.path || '/') === '/' && C && C.languages.length > 1 ? `
 <script>${appLangScript(C.languages)}</script>` : ''}
 <meta property="og:site_name" content="${esc(site.name)}">
 <meta property="og:type" content="${p.ogType || 'website'}">
@@ -347,6 +357,10 @@ ${header({ active: cat.slug })}
   </section>
   <section class="wrap" aria-label="${esc(catGames(cat))}">${grid(list, { eagerCount: 6 })}</section>
   ${adSlot('category')}
+  <section class="wrap prose cat-about" aria-labelledby="cat-about-h">
+    <h2 id="cat-about-h">${esc(t('cat_list_h'))}</h2>
+    <ul>${list.map(g => `<li><a href="${lu('/' + g.slug + '/')}">${esc(g.title)}</a>: ${esc(g.description)}</li>`).join('')}</ul>
+  </section>
 </main>
 ${footer(alt)}
 ${scripts(ctx)}
@@ -429,6 +443,11 @@ export function pageGame(ctx, g) {
   const frameSrc = env.preview ? u(p0 + 'game.html') + (isEn() ? '' : '?hl=' + env.lang.code) : p0 + 'game' + (isEn() ? '' : '?hl=' + env.lang.code);
   const shareUrl = site.url + path;
   const others = alt.filter(a => a.hreflang !== env.lang.hreflang);
+  // "1", "1–2", "1–4": the players range for the structured data (Ludo and Bridge seat four).
+  const [minP, maxP = minP] = String(g.players).split(/[–-]/).map(n => +n.trim());
+  // On a translated page the game's English name is a second name of the same game. (The "aka" search words
+  // are not used here: many are other companies' trademarks, kept only for the site search.)
+  const names = g.enTitle && g.enTitle !== g.title ? [g.enTitle] : [];
   return `${head({
     css: ctx.css, path, alternates: alt,
     title: t('game_title_suffix', { seo: g.seoTitle, site: site.name }),
@@ -445,8 +464,10 @@ export function pageGame(ctx, g) {
         datePublished: g.added, dateModified: g.updated,
         mainEntity: {
           '@type': 'Game', name: g.title, description: g.description, url: site.url + path, image: og,
+          ...(names.length ? { alternateName: names } : {}),
           genre: g.categories.map(c => catOf(c)?.name).filter(Boolean),
-          numberOfPlayers: { '@type': 'QuantitativeValue', minValue: 1, maxValue: g.players === '1' ? 1 : 2 },
+          numberOfPlayers: { '@type': 'QuantitativeValue', minValue: minP, maxValue: maxP },
+          inLanguage: env.lang.hreflang,
           isAccessibleForFree: true, publisher: { '@id': site.url + '/#org' },
         },
       },

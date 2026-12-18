@@ -135,10 +135,17 @@ function languageView(L) {
     return { ...g, title: x.title, shortTitle: x.shortTitle, seoTitle: x.seoTitle, description: x.description, tagline: x.tagline,
       lede: x.lede, sections: x.sections, controls: x.controls, time: x.time || g.time, aka: x.aka || [], enTitle: g.title };
   });
+  // English category descriptions are put together from the intro; the intro's first sentence is left
+  // out when it would push the description past 160 characters (search results cut it there).
+  const catDescription = c => {
+    const head = `Play free ${c.name.toLowerCase()} games online at ${site.name}.`, tail = 'No download, works on phone and computer.';
+    const full = `${head} ${c.intro.split('. ')[0].replace(/\.$/, '')}. ${tail}`;
+    return full.length <= 160 ? full : `${head} ${tail}`;
+  };
   const tt = k => L.ui[k] ?? uiEn[k];
   const cats = categories.map(c => L.code === 'en'
     ? { ...c, games: c.name + ' games', title: c.name + ' Games',
-      description: `Play free ${c.name.toLowerCase()} games online at ${site.name}. ${c.intro.split('. ')[0]}. No download, works on phone and computer.` }
+      description: catDescription(c) }
     : { ...c, name: tt(`cat_${c.slug}_name`), games: tt(`cat_${c.slug}_games`), title: tt(`cat_${c.slug}_games`), intro: tt(`cat_${c.slug}_intro`), description: tt(`cat_${c.slug}_description`) });
   for (const c of cats) c.count = list.filter(g => g.categories.includes(c.slug)).length;
   const related = {};

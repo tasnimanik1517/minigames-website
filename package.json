@@ -6,7 +6,8 @@
     "build": "node build.mjs",
     "preview": "node build.mjs --preview",
     "images": "node tools/make-images.mjs && node tools/logos.mjs",
-    "check": "node build.mjs --all && node tools/check.mjs"
+    "check": "node build.mjs --all && node tools/seo-check.mjs && node tools/check.mjs",
+    "seo": "node build.mjs && node tools/seo-check.mjs"
   },
   "engines": {
     "node": ">=20"
