@@ -18,7 +18,7 @@ The site is in English plus 30 languages (`src/languages.mjs`): 15 went live on 
 
 - `.github/workflows/daily-release.yml` runs every day at 00:05 Dhaka time. When a game or a language is due, it pushes an empty commit to `main` so Cloudflare rebuilds, then sends the new pages to IndexNow.
 - `.github/workflows/indexnow.yml` sends changed pages to IndexNow (Bing, Yandex, Seznam, Naver, Yep) after each push to `main`. Run it by hand with `all` to send every page.
-- `worker.js` answers 410 Gone for URLs that are not pages of this site (the old owner's URLs in Search Console).
+- Missing pages (including the old owner's URLs in Search Console) answer 404 with the site's noindex 404 page. Cloudflare serves it straight from the static assets (`not_found_handling: "404-page"`), so the Worker never sees those requests and its 404-to-410 rule in `worker.js` only runs for paths routed to the Worker (`run_worker_first`). This is on purpose: Google drops 404 and 410 URLs the same way, and sending every path through the Worker would spend Worker requests on the free plan.
 
 ## Adding a game
 1. `engines/<engine>/<engine>.js` + `.css`: the game, built on the shared SDK in `sdk/` (scores, sound, pause, ad breaks).
