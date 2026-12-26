@@ -1,0 +1,137 @@
+{
+  "title": "Toista kuvio",
+  "aka": [
+    "simon says",
+    "simon peli",
+    "värimuistipeli",
+    "toista värit",
+    "muistipeli väreillä"
+  ],
+  "seoTitle": "Toista kuvio – Pelaa klassista muistipeliä netissä",
+  "description": "Pelaa Toista kuvio -peliä ilmaiseksi: katso, kun neljä värillistä painiketta syttyy, ja toista järjestys. Jokainen kierros lisää yhden askeleen.",
+  "tagline": "Katso kuviota. Toista se. Älä lipsahda.",
+  "time": "2 min",
+  "lede": "Vuoden 1978 pöytäklassikko selaimessasi. Neljä isoa väripainiketta syttyy tietyssä järjestyksessä, jokainen omalla sävelellään, ja sinun on toistettava se täsmälleen. Ensimmäinen kierros on yksi ainoa valo. Jokainen kierros lisää yhden askeleen, ja kuvio soi hieman nopeammin kasvaessaan. Yksi väärä painike ja kuvio katkeaa. Montako kierrosta toistat, ennen kuin se karkaa?",
+  "controls": [
+    [
+      "Napauta tai klikkaa painiketta",
+      "Se syttyy ja soittaa sävelensä"
+    ],
+    [
+      "Näppäimet 1–4 tai nuolinäppäimet",
+      "Vihreä, punainen, keltainen ja sininen järjestyksessä"
+    ],
+    [
+      "Taukopainike ylhäällä",
+      "Pelin tauko (peli pysähtyy myös itsestään, jos vaihdat välilehteä)"
+    ],
+    [
+      "”Pelaa uudelleen” -painike",
+      "Aloittaa uuden kuvion ensimmäisestä kierroksesta"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Miten Toista kuvio -peliä pelataan",
+      "p": [
+        "Paina ”Ala katsoa”, niin painikkeet aloittavat. Vihreä, punainen, keltainen ja sininen syttyvät yksi kerrallaan, jokainen omalla sävelellään, kuviossa, joka sinun on muistettava. Kun kuvio päättyy, viesti vaihtuu sinun vuoroksesi: napauta painikkeita täsmälleen samassa järjestyksessä.",
+        "Jos onnistut, kuvion loppuun lisätään uusi askel, joten toinen kierros on kaksi valoa, kolmas kolme ja niin edelleen. Jos napautat väärää painiketta, peli päättyy siihen, ja näet toistamiesi kierrosten määrän ja muistimerkkisi. Ennätyksesi tallentuu tälle laitteelle."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Ohjaimet"
+    },
+    {
+      "h": "Miten kuvio kasvaa",
+      "p": [
+        "Ensimmäinen kuvio on yksi ainoa valo, joten jokainen aloittaa onnistumisella. Jokainen kierros lisää loppuun täsmälleen yhden askeleen, joten kuvio ei koskaan yllätä: olet jo toistanut kaiken paitsi uusimman valon.",
+        "Kuvio myös nopeutuu hieman kasvaessaan. Ensimmäiset valot palavat hieman yli puoli sekuntia, ja myöhemmillä kierroksilla valo kestää enää noin kolmasosasekunnin. Valojen väli pysyy samana, joten rytmi on tasainen, vaikka sävelet tulevat nopeammin."
+      ]
+    },
+    {
+      "h": "Muistimerkit",
+      "table": {
+        "head": [
+          "Merkki",
+          "Toistetut kierrokset"
+        ],
+        "rows": [
+          [
+            "🌱 Ensiaskel",
+            "Alle 3"
+          ],
+          [
+            "👀 Kuvion tarkkailija",
+            "3–5"
+          ],
+          [
+            "🧠 Muistin vartija",
+            "6–8"
+          ],
+          [
+            "🎵 Sävelen seuraaja",
+            "9–11"
+          ],
+          [
+            "⚡ Sarjatähti",
+            "12–15"
+          ],
+          [
+            "👑 Kuviomestari",
+            "16 tai enemmän"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Lelu, josta se alkoi",
+      "p": [
+        "Milton Bradley julkaisi Simonin vuonna 1978, ja sen suunnittelivat Ralph Baer, ensimmäisen kotikonsolin takana ollut insinööri, ja Howard J. Morrison. Pöytälelussa oli neljä isoa väripainiketta, vihreä, punainen, keltainen ja sininen, joista jokainen soitti eri sävelen, ja se pyysi pelaajia toistamaan soittamansa sarjan. Siitä tuli heti hitti: ensimmäinen erä myytiin loppuun, ja lelua on siitä lähtien valmistettu muodossa tai toisessa.",
+        "Neljä säveltä ovat samat kuin alkuperäisessä: vihreä soittaa korkeimman ja sininen matalimman. Psykologit huomasivat myöhemmin, että peli on oiva lyhytkestoisen muistin testi. Useimmat pitävät mielessään mukavasti noin seitsemän askelta, ja juuri siinä kohdassa kuvio alkaa tuntua vaikealta. Jos pääset kymmenenteen kierrokseen, muistat enemmän kuin useimmat pystyvät toistamaan yhden kuulemisen jälkeen."
+      ]
+    },
+    {
+      "h": "Vinkkejä pidempien kuvioiden muistamiseen",
+      "ol": [
+        "Sano värit ääneen tai mielessäsi niiden syttyessä: vihreä, punainen, keltainen. Kun kuulet kuvion sanoina, muistisi saa toisen tavan pitää siitä kiinni.",
+        "Katso laudan keskelle, älä syttyvää painiketta. Keskeltä näet kaikki neljä yhtä aikaa etkä kadota lankaa valoa jahdatessasi.",
+        "Jaa kuvio kolmen tai neljän ryhmiin, kuten muistat puhelinnumeron. Kahdentoista askeleen kuvio on vain kolme lyhyttä ryhmää.",
+        "Älä hätiköi omalla vuorollasi. Painikkeet odottavat, joten hengitä, soita kuvio mielessäsi ja napauta se sitten.",
+        "Puhelimella pidä laitetta vakaana ja napauta etusormella. Isot painikkeet antavat paljon anteeksi, laudan yli kurkottava peukalo ei."
+      ]
+    },
+    {
+      "h": "Lisää muistipelejä",
+      "p": [
+        "Jos haluat toisen muistitestin, käännä kortteja ja etsi kaikki parit: [[memory-match]]. Jos testaat mieluummin refleksejäsi, katso, kuinka nopeasti napautat: [[reaction-time-test]]. Kaikki vanhat suosikit löydät kohdasta [[cat:classic|klassikkopelit]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Kuinka pitkä ensimmäinen kuvio on?",
+          "Yksi valo. Ensimmäinen kierros on yksi painike, toinen lisää toisen, ja jokainen sen jälkeen lisää täsmälleen yhden askeleen jo tuntemasi kuvion loppuun."
+        ],
+        [
+          "Nopeutuuko kuvio?",
+          "Kyllä, hieman. Valo palaa aluksi hieman yli puoli sekuntia ja myöhemmillä kierroksilla noin kolmasosasekunnin. Valojen väli pysyy samana, joten rytmi on tasainen."
+        ],
+        [
+          "Mitä tapahtuu, jos napautan väärää painiketta?",
+          "Peli päättyy heti. Saat pitää jo toistamasi kierrokset, ja tuloskortti näyttää merkkisi ja tähänastisen ennätyksesi."
+        ],
+        [
+          "Voinko pelata näppäimistöllä?",
+          "Kyllä. Näppäimet 1–4 sytyttävät järjestyksessä vihreän, punaisen, keltaisen ja sinisen, ja nuolinäppäimet tekevät saman: ylös on vihreä, oikealle punainen, alas keltainen ja vasemmalle sininen."
+        ],
+        [
+          "Tallentuuko ennätykseni?",
+          "Kyllä. Suurin kierrosmääräsi tallentuu tähän selaimeen tällä laitteella, ja näet sen näytön yläreunassa ja aloituskortissa."
+        ]
+      ],
+      "h": "Kysymyksiä"
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Finnish players name this game; not checked against Finnish portals or search data yet."
+}

@@ -1,0 +1,134 @@
+{
+  "title": "Neljän suora",
+  "aka": [
+    "connect 4",
+    "connect four",
+    "4 rivissä",
+    "neljä rivissä",
+    "neljän suora netissä"
+  ],
+  "seoTitle": "Neljän suora – Pelaa netissä tietokonetta tai kaveria",
+  "description": "Pelaa Neljän suoraa ilmaiseksi: pudota punaisia ja keltaisia nappuloita seitsemään sarakkeeseen ja tee neljän rivi. Tietokone tai kaveri vastassa.",
+  "tagline": "Pudota nappula. Tee neljän suora. Voita tietokone.",
+  "time": "2 min",
+  "lede": "Lautapeliklassikko selaimessasi. Sinä pudotat punaisia nappuloita, tietokone keltaisia, ja se voittaa, joka saa ensin neljä riviin: vaakaan, pystyyn tai vinoon. Alussa on tyhjä lauta ja yksi selvä ajatus, lopussa lasket uhkia kolmeen suuntaan yhtä aikaa. Tilanteesi tietokonetta vastaan tallentuu, joten revanssi on aina tarjolla.",
+  "controls": [
+    [
+      "Napauta sarakkeen nuolta tai ruutua",
+      "Nappulasi putoaa siihen sarakkeeseen"
+    ],
+    [
+      "Näppäimet 1–7",
+      "Nappulan pudotus kyseiseen sarakkeeseen"
+    ],
+    [
+      "Asetukset-painike alhaalla",
+      "Vaihto tietokoneen ja 2 pelaajan välillä tai vaikeustason muutos"
+    ],
+    [
+      "”Pelaa uudelleen” -painike",
+      "Aloita uusi peli alusta"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Miten Neljän suoraa pelataan",
+      "p": [
+        "Napauta sarakkeen nuolta tai mitä tahansa sen ruutua, niin punainen nappulasi putoaa alimpaan vapaaseen paikkaan. Tietokone vastaa keltaisella, ja pelaatte vuorotellen, kunnes joku saa neljä riviin: vaakaan, pystyyn tai vinoon. Ensimmäinen voittaa. Jos kaikki 42 paikkaa täyttyvät ilman neljän suoraa, peli on tasan.",
+        "Voit pelata myös kaverin kanssa: napauta ”Pelaa netissä” ja lähetä linkki, tai avaa asetukset ja valitse ”2 pelaajaa”, niin pelaatte samalla näytöllä. Punainen aloittaa ensimmäisen pelin, ja sen jälkeen aloittaja vaihtuu. Tietokoneella on kolme vaikeustasoa: ”Helppo” pelaa löysästi ja jättää torjumatta, ”Keskitaso” torjuu useimmat uhat, ja ”Vaikea” näkee monta siirtoa eteenpäin, joten varaudu ansoihin."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Ohjaimet"
+    },
+    {
+      "h": "Neljä tapaa voittaa",
+      "p": [
+        "Laudalla on 69 erilaista neljän suoraa: 24 vaakaan, 21 pystyyn ja 24 vinoon. Useimmat voitot rakennetaan, ei löydetä: asetat kolme nappulaa, joiden päässä on vapaata, ja pakotat vastustajan valitsemaan, minkä uhan hän torjuu. Pystysuora on yksinkertaisin: pudota neljä nappulaa samaan sarakkeeseen ennen kuin vastustaja huomaa. Vaakasuora vaatii avoimen rivin ja täytetyn paikan jokaisen nappulan alle. Vinot yllättävät useimmin, koska voittava nappula osuu usein kahden sarakkeen päähän linjan alusta."
+      ],
+      "table": {
+        "head": [
+          "Linja",
+          "Miten se syntyy"
+        ],
+        "rows": [
+          [
+            "↔ Vaaka",
+            "Neljä nappulaa vierekkäin samalla rivillä"
+          ],
+          [
+            "↕ Pysty",
+            "Neljä nappulaa päällekkäin samassa sarakkeessa"
+          ],
+          [
+            "↗ Vino ylös",
+            "Neljä nappulaa nousee vasemmalta oikealle"
+          ],
+          [
+            "↘ Vino alas",
+            "Neljä nappulaa laskee vasemmalta oikealle"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Ratkaistu peli, jossa aloittajalla on etu",
+      "p": [
+        "Milton Bradley toi Connect Fourin myyntiin vuonna 1974, mutta itse peli on vanhempi: se polveutuu pöytäpelistä nimeltä The Captain's Mistress, jota pelattiin kehikolla ja värillisillä palloilla. Tuttu muoviristikko punaisine ja keltaisine nappuloineen ei ole juuri muuttunut.",
+        "Vuonna 1988 hollantilainen tietojenkäsittelytieteilijä Victor Allis ratkaisi Connect Fourin: täydellisellä pelillä aloittaja voittaa aina. Voittava ensisiirto on keskimmäinen sarake. Se ei tee pelistä tylsää, vaan avauksesta tärkeän. Pelaa keskelle, rakenna uhkia kahteen suuntaan yhtä aikaa äläkä koskaan anna vastustajalle kolmen riviä, jonka molemmat päät ovat auki."
+      ]
+    },
+    {
+      "h": "Vinkkejä useampiin voittoihin",
+      "ol": [
+        "Avaa keskimmäiseen sarakkeeseen. Se kuuluu useampaan voittolinjaan kuin mikään muu, ja täydellisellä pelillä aloittaja voittaa sieltä.",
+        "Rakenna kaksi uhkaa yhtä aikaa. Jos sinulla on kaksi eri tapaa saada neljän suora, vastustaja voi torjua vain toisen.",
+        "Tarkkaile vinoja linjoja. Useimmat huomaavat vaaka- ja pystyuhat, mutta voittava vinorivi on yleensä se, jota kukaan ei katsonut.",
+        "Älä koskaan pudota nappulaa suoraan sen paikan alle, jonka vastustaja tarvitsee neljän suoraansa, ellet voita sillä: annat hänelle neljännen.",
+        "Laske avoimet päät. Molemmista päistä avoin kolmen rivi on lähes pysäyttämätön. Yhdestä päästä suljettu uhkaa yhä toisesta, joten tuki se paikka heti, kun siihen mahtuu nappula.",
+        "Älä vaihtele siirtoja keskustassa, kun vastassa on ”Vaikea”. Tietokone näkee ansat monta siirtoa etukäteen, joten pelaa kahdesta uhasta, älä yhdestä."
+      ]
+    },
+    {
+      "h": "Lisää lautapelejä",
+      "p": [
+        "Jos haluat toisen klassikon tietokonetta tai kaveria vastaan, kokeile tätä: [[tic-tac-toe]], tai isompaa lautaa, jolla neljä rivissä niin ikään voittaa: [[tic-tac-toe-4x4-4-in-a-row]]. Kaikki löydät kohdasta [[cat:board|lautapelit]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Miten pudotan nappulan?",
+          "Napauta sarakkeen nuolta laudan yläpuolella tai mitä tahansa ruutua haluamassasi sarakkeessa. Nappula putoaa sarakkeen alimpaan vapaaseen paikkaan. Näppäimet 1–7 pudottavat nappulan sarakkeisiin 1–7."
+        ],
+        [
+          "Kuka aloittaa?",
+          "Punainen aloittaa ensimmäisen pelin. Tietokonetta vastaan se olet sinä, ja ”2 pelaajaa” -tilassa ensimmäinen pelaaja on punainen. Sen jälkeen aloittaja vaihtuu joka uudessa pelissä."
+        ],
+        [
+          "Voinko pelata kaveria vastaan?",
+          "Kyllä, kahdella tavalla. Jos haluat pelata netissä, napauta laudan alta ”Pelaa netissä” ja lähetä linkki kaverillesi: peli alkaa heti, kun hän avaa sen. Yhdellä näytöllä avaa asetukset, valitse ”2 pelaajaa” ja pelatkaa vuorotellen: punainen, sitten keltainen."
+        ],
+        [
+          "Kuinka vaikea tietokone on?",
+          "Vaikeustasoja on kolme. ”Helppo” jättää torjumatta ja pelaa löysästi, ”Keskitaso” torjuu useimmat uhat, ja ”Vaikea” näkee monta siirtoa eteenpäin ja virittää ansoja. Aloita keskitasolta."
+        ],
+        [
+          "Mitä tapahtuu, jos lauta täyttyy?",
+          "Jos kaikki 42 paikkaa ovat täynnä eikä kenelläkään ole neljän suoraa, peli on tasan, ja se lasketaan tasapeleihin."
+        ],
+        [
+          "Tallentuvatko pisteeni?",
+          "Kyllä. Voittosi, tasapelisi ja tappiosi tietokonetta vastaan tallentuvat tähän selaimeen tällä laitteella, erikseen joka vaikeustasolle, ja näkyvät näytön yläreunassa."
+        ],
+        [
+          "Onko tämä virallinen Connect Four?",
+          "Ei. Neljän suora on oma pelimme, joka on tehty tälle sivustolle ja jonka innoittajana on klassinen pelityyppi. Hasbro ei ole siinä mukana eikä ole hyväksynyt sitä. Connect Four on omistajansa tavaramerkki."
+        ]
+      ],
+      "h": "Kysymyksiä"
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Finnish players name this game; not checked against Finnish portals or search data yet."
+}

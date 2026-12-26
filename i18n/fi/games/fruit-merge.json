@@ -1,0 +1,179 @@
+{
+  "title": "Yhdistä hedelmät",
+  "aka": [
+    "vesimelonipeli",
+    "suika",
+    "watermelon game",
+    "hedelmäpeli",
+    "fruit merge"
+  ],
+  "seoTitle": "Yhdistä hedelmät – Ilmainen vesimelonipeli netissä",
+  "description": "Pelaa Yhdistä hedelmät -peliä ilmaiseksi: pudota hedelmiä purkkiin, tee kahdesta samasta isompi ja ketjuta yhdistämisiä aina vesimeloniin asti.",
+  "tagline": "Pudota, töni, yhdistä, kasvata vesimeloni.",
+  "time": "5–15 min",
+  "lede": "Pomppiva, mehukas pulma oikealla fysiikalla. Pudota pieniä hedelmiä purkkiin. Kun kaksi samaa koskettaa toisiaan, niistä tulee seuraavaksi suurempi hedelmä, ja yksi yhdistäminen voi laukaista seuraavan. Kiipeä tikkaita pikkuruisesta mustikasta jättimäiseen vesimeloniin, ennen kuin purkki tulvii yli.",
+  "controls": [
+    [
+      "Liikuta hiirtä tai sormea",
+      "Hedelmällä tähtääminen purkin yläpuolella"
+    ],
+    [
+      "Klikkaa tai nosta sormi",
+      "Hedelmän pudotus"
+    ],
+    [
+      "Nuolinäppäimet tai A ja D",
+      "Tähtääminen näppäimistöllä"
+    ],
+    [
+      "Space, Enter tai alanuoli",
+      "Pudotus"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Miten Yhdistä hedelmät -peliä pelataan",
+      "p": [
+        "Tähtää hedelmällä purkin suulla ja pudota se. Hedelmät vierivät, tönivät ja kasautuvat kuin oikeat esineet. Kun kaksi samanlaista koskettaa toisiaan, ne yhdistyvät kohtaamispaikassaan seuraavan koon hedelmäksi, ja purkkiin tulee tilaa.",
+        "Purkkiin putoaa vain viittä pienintä hedelmää, ja kaikki isommat on kasvatettava yhdistämällä. Peli päättyy, kun kasa ylittää yläreunan katkoviivan ja pysyy siellä noin kaksi sekuntia. Viiva vilkkuu ensin punaisena varoitukseksi."
+      ]
+    },
+    {
+      "h": "Ohjaimet",
+      "controls": true
+    },
+    {
+      "h": "Hedelmätikkaat ja pisteet",
+      "p": [
+        "Jokaisesta yhdistämisestä saa syntyvän hedelmän pisteet. Purkin alla oleva nauha näyttää koko tikkaat ja valaisee jokaisen hedelmän, jonka olet tehnyt tässä pelissä."
+      ],
+      "table": {
+        "head": [
+          "Askelma",
+          "Hedelmä",
+          "Pisteet tekemisestä"
+        ],
+        "rows": [
+          [
+            "1",
+            "Mustikka",
+            "Putoaa valmiina"
+          ],
+          [
+            "2",
+            "Kirsikka",
+            "3"
+          ],
+          [
+            "3",
+            "Mansikka",
+            "6"
+          ],
+          [
+            "4",
+            "Limetti",
+            "10"
+          ],
+          [
+            "5",
+            "Luumu",
+            "15"
+          ],
+          [
+            "6",
+            "Appelsiini",
+            "21"
+          ],
+          [
+            "7",
+            "Omena",
+            "28"
+          ],
+          [
+            "8",
+            "Persikka",
+            "36"
+          ],
+          [
+            "9",
+            "Mango",
+            "45"
+          ],
+          [
+            "10",
+            "Kookospähkinä",
+            "55"
+          ],
+          [
+            "11",
+            "Meloni",
+            "66"
+          ],
+          [
+            "12",
+            "Vesimeloni",
+            "78"
+          ],
+          [
+            "Kaksi vesimelonia",
+            "Molemmat katoavat",
+            "200"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Ketjut ja kombot",
+      "p": [
+        "Uusi hedelmä ilmestyy siihen, missä sen kaksi edeltäjää kohtasivat, ja se on molempia suurempi, joten se osuu usein toiseen samankokoiseen ja yhdistyy uudelleen. Kolme tai useampi yhdistäminen noin sekunnin sisällä on kombo, ja kombossa jokaisesta yhdistämisestä saa tuplapisteet.",
+        "Seuraava hedelmä näkyy ylhäällä, joten tiedät aina, mitä on tulossa. Mustikoita ja kirsikoita tulee useimmin. Luumu, suurin purkkiin putoava hedelmä, tulee vastaan noin kerran kahdestakymmenestä."
+      ]
+    },
+    {
+      "h": "Vinkkejä isoon tulokseen",
+      "ol": [
+        "Rakenna yhteen nurkkaan. Pidä suurin hedelmä pohjalla toisella reunalla ja anna kokojen pienentyä siitä poispäin kuin portaissa.",
+        "Älä hautaa pieniä hedelmiä isojen alle. Pohjalle jäänyt mustikka ei löydä koskaan pariaan.",
+        "Pudota jokainen hedelmä parinsa viereen, älä kasan huipulle. Pyöreiltä huipuilta hedelmät liukuvat vaikeasti ennustettaviin suuntiin.",
+        "Pidä purkin keskikohta reunoja matalampana, niin uudet hedelmät vierivät kohti pareja, joita rakennat.",
+        "Käytä seuraavan hedelmän esikatselua ja suunnittele kaksi pudotusta eteenpäin.",
+        "Kun viiva alkaa vilkkua, pudota pieni hedelmä kohtaan, jossa se yhdistyy heti. Nopea yhdistäminen madaltaa kasaa."
+      ]
+    },
+    {
+      "h": "Omalla fysiikalla",
+      "p": [
+        "Jokainen hedelmä on ympyrä pienessä fysiikkasimulaatiossa, joka lasketaan kahdeksan kertaa jokaista ruudunpäivitystä kohden: painovoima vetää, päällekkäiset hedelmät työntävät toisiaan kokonsa suhteessa, ja purkin seinät ja pohja pitävät kaiken sisällä. Isot tönivät pieniä enemmän kuin päinvastoin, minkä vuoksi tuore meloni voi nostaa puoli purkkia.",
+        "Myös hedelmien kuvat piirretään koodilla, omine kasvoineen, kerran jokaista näyttökokoa varten, jotta peli pysyy sulavana puhelimissa."
+      ]
+    },
+    {
+      "h": "Lisää pelejä kokeiltavaksi",
+      "p": [
+        "Jos yhdistäminen on lempiosasi, kokeile tätä, jossa samat jalokivet muuttuvat suuremmiksi: [[2048]]. Jos haluat pulman ilman fysiikkaa, täytä rivejä: [[block-puzzle]]. Lisää rauhallisia pelejä löydät kohdasta [[cat:casual|rennot pelit]]."
+      ]
+    },
+    {
+      "h": "Kysymyksiä",
+      "faq": [
+        [
+          "Onko vesimelonin tekeminen mahdollista?",
+          "On, vaikka se vaatii kärsivällisyyttä. Siihen tarvitaan 2 048 mustikan verran yhdistämisiä, joten hyvä suunnittelu ratkaisee enemmän kuin tuuri."
+        ],
+        [
+          "Tallentuuko pelini?",
+          "Kyllä. Jokaisen hedelmän paikka ja pisteesi tallentuvat tälle laitteelle parin sekunnin välein, joten voit sulkea sivun ja jatkaa myöhemmin."
+        ],
+        [
+          "Miksi hävisin, vaikka hedelmä kävi viivan yli vain hetken?",
+          "Sen on pysyttävä viivan yläpuolella noin kaksi sekuntia, eikä juuri pudotettua hedelmää lasketa sen pudotessa. Peli päättyy, kun kasa asettuu viivan yläpuolelle."
+        ],
+        [
+          "Voinko pelata näppäimistöllä?",
+          "Kyllä. Tähtää nuolinäppäimillä tai A- ja D-näppäimillä ja pudota painamalla Space, Enter tai alanuoli."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Finnish players name this game; not checked against Finnish portals or search data yet."
+}

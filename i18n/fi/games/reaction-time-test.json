@@ -1,0 +1,163 @@
+{
+  "title": "Reaktiotesti",
+  "aka": [
+    "reaktioaikatesti",
+    "refleksitesti",
+    "reaktionopeustesti",
+    "reaction test",
+    "lähtövalotesti"
+  ],
+  "seoTitle": "Reaktiotesti – Kuinka nopeat refleksisi ovat?",
+  "description": "Ilmainen reaktiotesti: odota vihreää ruutua, viittä punaista lähtövaloa tai piippausta ja napauta heti. Viisi yritystä, keskiarvo millisekunteina.",
+  "tagline": "Odota… odota… napauta!",
+  "time": "1 min",
+  "lede": "Tämä ilmainen reaktiotesti mittaa, kuinka nopeasti reagoit, millisekunteina. Odota merkkiä ja napauta heti, kun se tulee. Tee se viisi kertaa, niin saat keskiarvosi ja merkin väliltä Uninen laiskiainen ja Salama. Testaa itseäsi värinvaihdolla, punaisten lähtövalojen rivillä tai piippauksella ja selvitä, ovatko silmäsi vai korvasi nopeammat.",
+  "controls": [
+    [
+      "Napauta tai klikkaa isoa paneelia",
+      "Aloita yritys ja reagoi sitten merkkiin"
+    ],
+    [
+      "Space tai Enter",
+      "Toimii samoin kuin napautus"
+    ],
+    [
+      "Merkkipainike ylhäällä",
+      "Vaihto värin, lähtövalojen ja äänen välillä"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Miten reaktiotesti toimii",
+      "p": [
+        "Aloita yritys napauttamalla paneelia. Se muuttuu punaiseksi, ja sinä odotat. Satunnaisen tauon jälkeen tulee merkki, ja napautat niin nopeasti kuin pystyt. Merkin ja napautuksen välinen aika on reaktioaikasi, ja se mitataan millisekunteina eli sekunnin tuhannesosina.",
+        "Jos napautat liian aikaisin, yritystä ei lasketa: saat viestin ”Liian aikaisin!” ja yrität vain uudelleen. Alle sekunnin kymmenesosassa merkin jälkeen tullutta napautusta ei lasketa myöskään, koska kukaan ei reagoi niin nopeasti, joten sen täytyi olla arvaus. Viiden hyvän yrityksen jälkeen näet keskiarvosi, nopeimman yrityksesi ja merkkisi. Odotusaika vaihtuu joka yrityksellä noin puolestatoista lähes viiteen sekuntiin, joten arvaamisesta ei ole apua."
+      ]
+    },
+    {
+      "h": "Ohjaimet",
+      "controls": true
+    },
+    {
+      "h": "Kolme tapaa testata itseään",
+      "dl": [
+        [
+          "🟢 Väri",
+          "Klassinen testi. Punainen paneeli muuttuu kirkkaanvihreäksi, ja sinä napautat. Väri vaihtuu yhden ainoan ruudunpäivityksen aikana ilman häivytystä, joten muutos on niin äkillinen kuin mahdollista."
+        ],
+        [
+          "🚦 Lähtövalot",
+          "Viisi paria punaisia valoja syttyy yksi toisensa jälkeen, ja satunnaisen tauon jälkeen ne kaikki sammuvat yhtä aikaa. Reagoi sammumiseen, aivan kuten kuljettajat autokilpailun lähdössä."
+        ],
+        [
+          "👂 Ääni",
+          "Paneeli pysyy ennallaan, ja sinä kuuntelet piippausta. Laita ääni ensin päälle. Tämä tila näyttää, miten kuulosi pärjää näöllesi."
+        ]
+      ]
+    },
+    {
+      "h": "Reaktiomerkit",
+      "p": [
+        "Merkkisi riippuu viiden yrityksesi keskiarvosta. Jokaisella merkkitavalla on oma ennätys, joten voit tavoitella parempaa merkkiä kaikissa kolmessa."
+      ],
+      "table": {
+        "head": [
+          "Merkki",
+          "Keskimääräinen reaktioaika"
+        ],
+        "rows": [
+          [
+            "⚡ Salama",
+            "Alle 170 ms"
+          ],
+          [
+            "🐍 Iskevä käärme",
+            "170–199 ms"
+          ],
+          [
+            "🐸 Kärpäsiä nappaava sammakko",
+            "200–239 ms"
+          ],
+          [
+            "🐱 Syöksyvä kissa",
+            "240–279 ms"
+          ],
+          [
+            "🐶 Leikkisä koiranpentu",
+            "280–329 ms"
+          ],
+          [
+            "🐨 Köllöttelevä koala",
+            "330–399 ms"
+          ],
+          [
+            "🦥 Uninen laiskiainen",
+            "400 ms tai enemmän"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Mikä on hyvä reaktioaika?",
+      "p": [
+        "Yksinkertaista reaktioaikaa mittaavissa laboratoriotutkimuksissa, joissa yhteen odotettuun merkkiin vastataan yhdellä liikkeellä, nuorten aikuisten keskiarvo valoon reagoidessa on yleensä noin 200–250 millisekuntia. Useimmat reagoivat ääneen hieman nopeammin kuin valoon, ja sen voit tarkistaa itse äänitilassa.",
+        "Reaktioajat ovat yleensä parhaimmillaan myöhäisteini-iässä ja parikymppisenä ja hidastuvat vähitellen iän myötä. Väsymys hidastaa kaikkia, samoin kahden asian tekeminen yhtä aikaa. Siksi tuloksesi voi vaihdella päivästä tai jopa tunnista toiseen."
+      ]
+    },
+    {
+      "h": "Miksi laitteellasi on väliä",
+      "p": [
+        "Jokainen laite lisää pienen viiveen todellisen maailman ja pelin väliin. Tavallinen näyttö näyttää uuden kuvan 60 kertaa sekunnissa, noin 17 millisekunnin välein, ja kosketusnäytöt ja hiiret tarvitsevat hetken ilmoittaakseen napautuksesi. Langattomat ja Bluetooth-kuulokkeet voivat viivästää ääntä sekunnin kymmenesosan tai enemmänkin, joten käytä äänitestissä kaiuttimia tai johdollisia kuulokkeita.",
+        "Testi tekee omalta osaltaan sen, minkä voi: se vaihtaa näytön ja käynnistää kellon samalla ruudunpäivityksellä ja ajoittaa napautuksesi siitä hetkestä, kun sormesi tai näppäin painui alas, ei siitä, kun peli ehti käsitellä sen. Jos haluat verrata tuloksiasi reilusti aiempiin, käytä joka kerta samaa laitetta."
+      ]
+    },
+    {
+      "h": "Vinkkejä nopeampiin reaktioihin",
+      "ol": [
+        "Asetu mukavasti ennen aloitusta: pidä sormea aivan näytön yläpuolella tai lepuuta sitä hiiren painikkeella tai Space-näppäimellä.",
+        "Katso paneelin keskelle ja rentoudu. Jännittyneet lihakset lähtevät hitaammin liikkeelle.",
+        "Älä yritä arvata, milloin merkki tulee. Tauko on satunnainen, ja varaslähtö maksaa enemmän aikaa kuin säästää.",
+        "Pelaa muutama kierros. Useimmat nopeutuvat hieman lämmetessään.",
+        "Vertaa merkkejä. Jos äänituloksesi on paljon hitaampi kuin väritulos, tarkista, ovatko kuulokkeesi langattomat."
+      ]
+    },
+    {
+      "h": "Reaktioaika urheilussa",
+      "p": [
+        "Pikajuoksussa lähtötelineet mittaavat, kuinka nopeasti juoksija ponnistaa laukauksen jälkeen. World Athleticsin sääntöjen mukaan alle sekunnin kymmenesosan reaktio on varaslähtö, koska sitä pidetään liian nopeana ollakseen reaktio ääneen eikä arvaus. Autourheilussa lähdetään, kun rivi punaisia valoja sammuu satunnaisen tauon jälkeen, joten kuljettajat eivät voi ennakoida tarkkaa hetkeä. Siitä tulee lähtövalotilan idea."
+      ]
+    },
+    {
+      "h": "Lisää taitotestejä",
+      "p": [
+        "Nopeista reaktioista on apua monessa pelissä. Katso, miten ne siirtyvät näppäimistölle: [[typing-speed-test]], tai vaihda nopeus tarkkuuteen ja piirrä mahdollisimman pyöreä ympyrä: [[perfect-circle]]. Lisää lyhyitä haasteita löydät kohdasta [[cat:skill|taitopelit]]."
+      ]
+    },
+    {
+      "h": "Kysymyksiä",
+      "faq": [
+        [
+          "Miksi reaktioaikani on puhelimella hitaampi?",
+          "Kosketusnäyttö tarvitsee napautuksen havaitsemiseen hieman enemmän aikaa kuin hiiren painike tai näppäin, ja moni puhelin lisää oman pienen viiveensä. Vertaa samalla laitteella saatuja tuloksia."
+        ],
+        [
+          "Lasketaanko varaslähtö minua vastaan?",
+          "Ei. Ennen merkkiä tullut napautus näyttää vain viestin ”Liian aikaisin!”, ja teet kyseisen yrityksen uudelleen."
+        ],
+        [
+          "Miksi äänitulokseni on niin erilainen?",
+          "Jotkut ovat äänellä nopeampia, kuten tutkimuksetkin viittaavat, mutta langattomat kuulokkeet ja eräiden puhelinten kaiuttimet viivästävät piippausta. Kokeile kaiuttimilla tai johdollisilla kuulokkeilla."
+        ],
+        [
+          "Mitä ms tarkoittaa?",
+          "Millisekunteja eli sekunnin tuhannesosia. 250 ms on neljännessekunti."
+        ],
+        [
+          "Tallentuuko ennätykseni?",
+          "Kyllä. Paras keskiarvosi jokaiselle merkille tallentuu tähän selaimeen tällä laitteella."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Finnish players name this game; not checked against Finnish portals or search data yet."
+}

@@ -1,0 +1,129 @@
+{
+  "title": "Pingis",
+  "aka": [
+    "pong",
+    "pingis netissä",
+    "pöytätennispeli",
+    "ping pong peli",
+    "pingis tietokonetta vastaan"
+  ],
+  "seoTitle": "Pingis – Ilmainen retro mailapeli tietokonetta vastaan",
+  "description": "Pelaa Pingistä ilmaiseksi: retro mailakaksintaistelu tietokonetta vastaan. Kimmota pallo CPU:n mailan ohi. Ensimmäisenä 7 pisteeseen päässyt voittaa.",
+  "tagline": "Retro mailakaksintaistelu. Ensimmäisenä 7 pisteessä voittaa.",
+  "time": "2 min",
+  "lede": "Peli, josta kaikki alkoi: yksi pallo, kaksi mailaa ja kilpajuoksu 7 pisteeseen. Sinä vartioit pöydän alareunaa, tietokone yläreunaa, ja jokainen pallottelu nopeutuu hieman. Vedä mailaasi tai ohjaa nuolinäppäimillä ja lähetä pallo sinne, missä tietokone ei ole.",
+  "controls": [
+    [
+      "Vedä hiirellä tai sormella",
+      "Mailan liike vasemmalle ja oikealle"
+    ],
+    [
+      "Nuolinäppäimet tai A / D",
+      "Mailan liu’utus"
+    ],
+    [
+      "Taukopainike ylhäällä",
+      "Pysäyttää ottelun hetkeksi"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Miten Pingistä pelataan",
+      "p": [
+        "Paina ”Aloita ottelu”, niin pallo syötetään keskeltä. Liu’uta mailasi sen eteen ja kimmota se takaisin tietokoneen puolelle. Jos pallo menee tietokoneen mailan ohi, saat pisteen, ja jos se menee sinun ohitsesi, tietokone saa. Ottelun voittaa se, joka on ensin 7 pisteessä.",
+        "Pallo nopeutuu joka lyönnistä, joten pallottelut alkavat lempeästi ja päättyvät hurjasti. Se, mihin kohtaan mailaa pallo osuu, ratkaisee suunnan: keskeltä se lentää suoraan, reunasta se sinkoaa jyrkässä kulmassa. Tähtää sillä nurkkiin, joihin tietokone ei yllä."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Ohjaimet"
+    },
+    {
+      "h": "Miten pisteet lasketaan",
+      "p": [
+        "Jokainen pallottelu päättyy jommankumman pisteeseen. Elämiä tai toisia mahdollisuuksia ei ole. Ottelu on suora kilpajuoksu 7 pisteeseen, ja pöydän keskellä oleva tulostaulu pitää lukua koko ajan."
+      ],
+      "table": {
+        "head": [
+          "Mitä tapahtuu",
+          "Pisteet"
+        ],
+        "rows": [
+          [
+            "Pallo menee tietokoneen mailan ohi",
+            "Saat 1 pisteen"
+          ],
+          [
+            "Pallo menee mailasi ohi",
+            "CPU saa 1 pisteen"
+          ],
+          [
+            "Ensimmäisenä 7 pisteessä",
+            "Voittaa ottelun"
+          ],
+          [
+            "Pisin pallottelusi",
+            "Näkyy tuloskortissa"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Ensimmäinen koko kansan videopeli",
+      "p": [
+        "Atari julkaisi Pongin vuonna 1972, ja se oli ensimmäinen videopeli, josta tuli kaupallinen menestys. Nolan Bushnell ja Allan Alcorn rakensivat sen harjoitustyönä, yksinkertaisena pöytätennispelinä, jossa oli kaksi mailaa ja neliön muotoinen pallo. Ensimmäinen prototyyppi, joka asennettiin baariin Sunnyvalessa Kaliforniassa, keräsi niin paljon kolikoita, että rahalipas tukkeutui muutamassa päivässä.",
+        "Se toimi, koska kuka tahansa ymmärsi sen viidessä sekunnissa: liikuta mailaa, lyö palloa, älä päästä sitä ohitsesi. Yksinkertaisuus teki Pongista mallin koko pelihallien aikakaudelle, ja se on yhä puhtain pallottelupeli: ei tehosteita, ei tasoja, vain sinä, pallo ja vastapuolen maila."
+      ]
+    },
+    {
+      "h": "Vinkkejä tietokoneen voittamiseen",
+      "ol": [
+        "Pysy lähellä keskustaa, kun pallo on tietokoneen puolella: keskeltä ehdit kumpaan nurkkaan tahansa.",
+        "Tähtää mailan reunalla. Reunan läheltä lyöty pallo lähtee jyrkässä kulmassa, ja sen kanssa tietokoneella on vaikeuksia.",
+        "Älä jahtaa palloa, vaan liiku ajoissa. Katso, minne pallo on menossa, älä missä se on nyt.",
+        "Kun pallottelu kiihtyy, tee pieniä korjauksia. Isot liikkeet menevät yli ja jättävät puolesi auki.",
+        "Tietokone valuu takaisin keskelle, kun pallo tulee sinua kohti. Jyrkkä lyönti heti palautuksen jälkeen yllättää sen väärästä paikasta."
+      ]
+    },
+    {
+      "h": "Lisää arcade-pelejä",
+      "p": [
+        "Jos pidät pallon kimmottelusta, tyhjennä muuri: [[brick-breaker]], tai pidä lintu ilmassa: [[flying-bird]]. Nopeampi refleksitesti on täällä: [[dino-runner]]. Kaikki löydät kohdasta [[cat:arcade|arcade-pelit]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Miten liikutan mailaa?",
+          "Vedä hiirellä tai sormella mistä tahansa pöydältä tai käytä vasenta ja oikeaa nuolta (myös A ja D toimivat)."
+        ],
+        [
+          "Montako pistettä ottelun voittoon tarvitaan?",
+          "Ensimmäisenä 7 pisteeseen päässyt voittaa. Elämiä ei ole, ja jokainen pallottelu päättyy pisteeseen."
+        ],
+        [
+          "Nopeutuuko pallo?",
+          "Kyllä. Se nopeutuu hieman joka lyönnistä, joten pitkät pallottelut ovat oikea refleksitesti."
+        ],
+        [
+          "Voinko tähdätä pallolla?",
+          "Kyllä. Osumakohta mailassa määrää kulman: keskeltä pallo lähtee suoraan, reunoista jyrkässä kulmassa."
+        ],
+        [
+          "Tallentuvatko voittoni?",
+          "Kyllä. Otteluvoittosi tallentuvat tähän selaimeen tällä laitteella ja näkyvät näytön yläreunassa."
+        ],
+        [
+          "Voinko keskeyttää ottelun?",
+          "Kyllä. Taukopainike pysäyttää pallon ilmaan, ja peli pysähtyy myös itsestään, jos vaihdat toiseen välilehteen tai sovellukseen."
+        ],
+        [
+          "Onko tämä virallinen Pong?",
+          "Ei. Pingis on oma pelimme, joka on tehty tälle sivustolle ja jonka innoittajana on klassinen pelityyppi. Atari ei ole siinä mukana eikä ole hyväksynyt sitä. Pong on omistajansa tavaramerkki."
+        ]
+      ],
+      "h": "Kysymyksiä"
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Finnish players name this game; not checked against Finnish portals or search data yet."
+}

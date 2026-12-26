@@ -1,0 +1,142 @@
+{
+  "title": "Flipperi",
+  "aka": [
+    "flipperipeli",
+    "pinball",
+    "flipperi netissä",
+    "flipperi ilmaiseksi",
+    "flipperikone"
+  ],
+  "seoTitle": "Flipperi – Pelaa klassista flipperiä netissä ilmaiseksi",
+  "description": "Pelaa flipperiä netissä ilmaiseksi: lyö flippereillä, kimmota palloa puskureista äläkä päästä sitä pois. Kolme palloa ja 500 pisteen jättipotti.",
+  "tagline": "Kolme palloa. Kaksi flipperiä. Älä päästä palloa pois.",
+  "time": "2 min",
+  "lede": "Pelihalliklassikko yhdellä hohtavalla pöydällä. Hopeinen pallo putoaa ylhäältä, kimpoaa kolmesta kirkkaasta puskurista, kolistelee sivukuminauhoja ja vierii kohti kahden flipperisi välistä aukkoa. Sinun tehtäväsi on pitää se pelissä. Jokaisesta puskurista saa 100 pistettä, sivukuminauhasta 10, ja jos sytytät kaikki kolme puskuria samalla pallolla, voitat 500 pisteen jättipotin. Sinulla on kolme palloa, eikä pöytä anna myöhäistä lyöntiä anteeksi.",
+  "controls": [
+    [
+      "Vasen nuoli tai Z-näppäin",
+      "Vasemman flipperin lyönti"
+    ],
+    [
+      "Oikea nuoli tai /-näppäin",
+      "Oikean flipperin lyönti"
+    ],
+    [
+      "Napauta pöydän vasenta tai oikeaa puoliskoa",
+      "Sen puolen flipperi (pidä pohjassa, niin se pysyy ylhäällä)"
+    ],
+    [
+      "Space tai napautus",
+      "Laukaise pallo"
+    ],
+    [
+      "Taukopainike ylhäällä",
+      "Pelin tauko (peli pysähtyy myös itsestään, jos vaihdat välilehteä)"
+    ],
+    [
+      "”Pelaa uudelleen” -painike",
+      "Uusi peli kolmella pallolla"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Miten flipperiä pelataan",
+      "p": [
+        "Paina ”Ala pelata” ja laukaise pallo napauttamalla tai painamalla Space. Se syöksyy ylös puskurien läpi ja palaa kohti flippereitäsi. Lyö oikealla hetkellä, niin se lähtee takaisin ylös: vasen flipperi on vasen nuoli tai Z, oikea flipperi oikea nuoli tai /, ja puhelimella napautat pöydän vasenta tai oikeaa puoliskoa. Pidä flipperiä ylhäällä, niin pallo jää siihen lepäämään ja rauhoittuu ennen laukausta.",
+        "Pallo on menetetty, kun se putoaa flippereiden välistä. Palloja on kolme per peli. Kun kolmas on mennyt, peli on ohi ja tuloksesi on lopullinen. Jos paransit ennätystäsi, uusi tallentuu tälle laitteelle."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Ohjaimet"
+    },
+    {
+      "h": "Miten pisteytys toimii",
+      "p": [
+        "Jokaisesta puskuriosumasta saa 100 pistettä, ja puskuri palaa pallon loppuun asti, kun olet osunut siihen. Sytytä kaikki kolme samalla pallolla, niin voitat 500 pisteen jättipotin. Sitten valot sammuvat ja voit voittaa sen uudelleen. Sivukuminauhasta saa 10 pistettä osumalta, ja tähtiradan läpi kulkeminen sytyttää tähden 50 pisteellä. Sytytä molemmat tähdet samalla pallolla, niin saat 250 pisteen bonuksen.",
+        "Kelloa tai tasoja ei ole: pallo päättyy vain, kun se putoaa. Pitkä pelirupeama on paljon arvokkaampi kuin onnekas kimmahdus, sillä jokainen puskuri matkalla ylös on taas 100 pistettä."
+      ],
+      "table": {
+        "head": [
+          "Mitä tapahtuu",
+          "Pisteet"
+        ],
+        "rows": [
+          [
+            "Puskuriosuma",
+            "100"
+          ],
+          [
+            "Kaikki kolme puskuria palaa samalla pallolla",
+            "500 jättipotti"
+          ],
+          [
+            "Sivukuminauha",
+            "10"
+          ],
+          [
+            "Tähtirata",
+            "50"
+          ],
+          [
+            "Molemmat radat palavat samalla pallolla",
+            "250 bonus"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Ensimmäisestä flipperikoneesta pelihalliin",
+      "p": [
+        "Flipperi kehittyi bagatellesta, salonkipelistä, jossa pelaajat ampuivat palloja viistoa, nastoilla täytettyä lautaa ylös. Ensimmäinen kolikolla toimiva kone, Baffle Ball, ilmestyi vuonna 1931, ja peliä nykyään määrittävät flipperit lisättiin vuonna 1947 Gottliebin Humpty Dumpty -koneeseen. Sitä ennen pelaajat saattoivat vain katsoa pallon putoamista.",
+        "1970- ja 1980-luvuilla flipperi kuului jokaiseen pelihalliin elektronisine pistelaskuineen, vilkkuvaloineen ja ääniefekteineen, ja The Addams Familystä (1992) tuli kaikkien aikojen myydyin flipperikone. Tämä pöytä pitää ytimen: kaksi flipperiä, kolme puskuria ja pallo, joka haluaa aina pudota."
+      ]
+    },
+    {
+      "h": "Vinkkejä parempaan tulokseen",
+      "ol": [
+        "Lyö hitusen myöhässä, älä etuajassa. Pallon pitää olla lähellä flipperiä, kun se heilahtaa ylös, niin se lähtee korkealle ja suoraan eikä sivulle.",
+        "Tähtää puskureihin, älä seiniin. Keskeltä ylös lähetetty pallo putoaa takaisin puskurien läpi, ja jokaisesta osumasta saa 100 pistettä.",
+        "Ota pallo lepäämään, kun se vierii hitaasti: pidä flipperi ylhäällä, anna pallon rauhoittua ja lyö, kun olet valmis tähtäämään.",
+        "Tarkkaile puskurien valoja. Kun kaksi palaa, jättipotti on yhden hyvän osuman päässä: tähtää seuraava pimeään puskuriin.",
+        "Puhelimella pidä laitetta kaksin käsin ja napauta peukaloilla: vasen peukalo vasemmalle flipperille, oikea oikealle."
+      ]
+    },
+    {
+      "h": "Lisää arcade-pelejä",
+      "p": [
+        "Jos pidät pallon kimmottelusta, ohjaa mailaa ja murskaa tiiliä: [[brick-breaker]]. Nopeampi refleksitesti alienlaivastoa vastaan on täällä: [[alien-attack]]. Kaikki nopeat pelit löydät kohdasta [[cat:arcade|arcade-pelit]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Miten lyön flippereillä?",
+          "Vasen nuoli tai Z liikuttaa vasenta flipperiä, oikea nuoli tai / oikeaa. Puhelimella napauta pöydän vasenta tai oikeaa puoliskoa. Pidä pohjassa, niin flipperi pysyy ylhäällä."
+        ],
+        [
+          "Montako palloa saan?",
+          "Kolme per peli. Pallo päättyy, kun se putoaa flippereiden välistä, ja peli päättyy kolmannen pallon jälkeen."
+        ],
+        [
+          "Miten voitan jättipotin?",
+          "Osu kaikkiin kolmeen puskuriin samalla pallolla. Jokainen jää palamaan osuman jälkeen, ja kolmas tuo 500 pistettä ja nollaa valot."
+        ],
+        [
+          "Mitä tähtiradat ovat?",
+          "Kaksi tähtiympyrää pöydän vasemmalla ja oikealla puolella. Vie pallo toisen läpi, niin se syttyy ja saat 50 pistettä. Sytytä molemmat samalla pallolla, niin saat 250 pisteen bonuksen."
+        ],
+        [
+          "Tallentuuko ennätykseni?",
+          "Kyllä. Ennätyksesi tallentuu tähän selaimeen tällä laitteella, ja näet sen näytön yläreunassa ja aloituskortissa."
+        ],
+        [
+          "Voinko keskeyttää pelin?",
+          "Kyllä. Käytä yläreunan taukopainiketta. Peli pysähtyy myös itsestään, jos vaihdat toiseen välilehteen tai sovellukseen, joten pallo ei putoa silloin, kun et katso."
+        ]
+      ],
+      "h": "Kysymyksiä"
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Finnish players name this game; not checked against Finnish portals or search data yet."
+}

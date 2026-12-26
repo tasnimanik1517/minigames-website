@@ -1,0 +1,137 @@
+{
+  "title": "Lentävä lintu",
+  "aka": [
+    "flappy bird",
+    "lintupeli",
+    "lintu putkien välissä",
+    "flappy",
+    "flappy bird netissä"
+  ],
+  "seoTitle": "Lentävä lintu – Ilmainen yhden napautuksen lintupeli",
+  "description": "Pelaa Lentävää lintua ilmaiseksi: räpytä napauttamalla ja ohjaa pieni keltainen lintu vihreiden putkien välistä. Yksi putki, yksi piste.",
+  "tagline": "Räpytä napauttamalla. Pujottele putket. Kuinka pitkälle lennät?",
+  "time": "1 min",
+  "lede": "Yhden napautuksen klassikko selaimessasi. Pieni keltainen lintu, rivi vihreitä putkia ja yksi painike: räpytä napauttamalla. Jokainen ohitettu putki on piste, jokainen liika napautus on törmäys, ja putket tulevat sitä nopeammin, mitä pidemmälle lennät. Oppiminen vie kymmenen sekuntia, hallitseminen paljon kauemmin. Paras lentosi tallentuu, joten aina on vielä yksi putki voitettavana.",
+  "controls": [
+    [
+      "Napauta, klikkaa tai paina Space",
+      "Linnun siipien räpytys"
+    ],
+    [
+      "Ylänuoli tai W",
+      "Räpyttää myös"
+    ],
+    [
+      "Taukopainike ylhäällä",
+      "Lennon tauko (lento pysähtyy myös itsestään, jos vaihdat välilehteä)"
+    ],
+    [
+      "”Lennä taas” -painike",
+      "Aloittaa uuden lennon"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Miten Lentävää lintua pelataan",
+      "p": [
+        "Paina ”Ala lentää”, niin lintu on ilmassa. Napauta mitä tahansa kohtaa, klikkaa tai paina Space, niin se räpyttää siipiään ja nousee hieman. Räpytysten välillä painovoima vetää sitä alas. Ohjaa lintu jokaisen vihreän putken raosta. Jokaisesta ohitetusta putkesta saa pisteen, joka näkyy isoin numeroin näytön yläreunassa.",
+        "Jos osut putkeen tai maahan, lento on ohi. Näet, montako putkea ohitit, minkä mitalin sait ja paransitko parasta lentoasi, joka on tallennettu tälle laitteelle."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Ohjaimet"
+    },
+    {
+      "h": "Miten putket nopeutuvat",
+      "p": [
+        "Putket lähtevät liikkumaan lintua kohti noin 132 pikseliä sekunnissa, rako on 205 pikseliä, ja uusi putki tulee 265 pikselin välein. Jokainen ohitettu putki nopeuttaa seuraavia hieman, enintään noin 200 pikseliin sekunnissa, joten lento, joka viidennellä putkella tuntui lempeältä, on kolmannellakymmenennellä pelkkää viuhunaa.",
+        "Putkien rako ei koskaan kapene: haaste on vauhti, ei ahtaampi väli. Lintu putoaa jopa 700 pikseliä sekunnissa, joten lennon lopulla yksi väliin jäänyt napautus pudottaa sen alemmas kuin odotat."
+      ]
+    },
+    {
+      "h": "Lentomitalit",
+      "table": {
+        "head": [
+          "Mitali",
+          "Ohitetut putket"
+        ],
+        "rows": [
+          [
+            "🥚 Muna",
+            "Alle 10"
+          ],
+          [
+            "🥉 Pronssilentäjä",
+            "10–19"
+          ],
+          [
+            "🥈 Hopealentäjä",
+            "20–29"
+          ],
+          [
+            "🥇 Kultalentäjä",
+            "30–39"
+          ],
+          [
+            "💎 Platinalentäjä",
+            "40 tai enemmän"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Lintu, joka sekoitti netin",
+      "p": [
+        "Flappy Birdin teki vietnamilainen kehittäjä Dong Nguyen, joka työskenteli nimellä .GEARS. Hän julkaisi sen toukokuussa 2013, ja kuukausiin juuri kukaan ei huomannut sitä. Sitten, vuoden 2014 alussa, se syöksyi ilmaislistojen kärkeen: sen kerrottiin ladatun yli 50 miljoonaa kertaa, ja huipullaan sen sanottiin tuottavan mainoksilla noin 50 000 dollaria päivässä.",
+        "Helmikuussa 2014, maineensa huipulla, Nguyen poisti pelin ja sanoi menestyksen käyneen liian suureksi. Poistaminen teki siitä vain kuuluisamman: puhelimia, joissa peli oli vielä asennettuna, myytiin netissä, ja kopiot täyttivät sovelluskaupat. Meidän versiomme on sama idea ilmaiseksi selaimessasi: yksi napautus, yksi lintu ja putket, jotka eivät anna anteeksi."
+      ]
+    },
+    {
+      "h": "Vinkkejä pidemmälle lentämiseen",
+      "ol": [
+        "Räpytä tasaisessa rytmissä äläkä hakkaa villisti. Lyhyet, tasaiset napautukset pitävät linnun lähellä raon keskikohtaa.",
+        "Tähtää raon keskelle, älä yläreunaan. Jos lennät korkealla, seuraava räpytys vie helposti yläputkeen.",
+        "Katso seuraavaa putkea, älä lintua. Sormesi osaa jo rytmin, joten silmien pitää olla putken verran edellä.",
+        "Älä räpytä kahdesti peräkkäin, ellei lintu ole putoamassa. Kaksoisräpytys vie sen yläputkeen useammin kuin pelastaa.",
+        "Puhelimella pidä laitetta kaksin käsin ja napauta peukalolla. Yhdellä kädellä näyttö heilahtaa pahimmalla hetkellä."
+      ]
+    },
+    {
+      "h": "Lisää arcade-pelejä",
+      "p": [
+        "Jos haluat toisen testin nopeille reaktioille, katso, kuinka nopeasti napautat merkin tullessa: [[reaction-time-test]]. Jos ohjaat mieluummin kuin räpytät, syö munia ja kasva pitkäksi klassikossa: [[snake]]. Kaikki nopeat pelit löydät kohdasta [[cat:arcade|arcade-pelit]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Miten saan linnun lentämään?",
+          "Napauta peliä mistä tahansa, klikkaa tai paina Space, ylänuolta tai W-näppäintä. Jokainen napautus räpyttää siipiä kerran ja nostaa lintua hieman. Napautusten välillä painovoima vetää sitä alas."
+        ],
+        [
+          "Kuinka nopeiksi putket muuttuvat?",
+          "Ne aloittavat noin 132 pikselistä sekunnissa ja nopeutuvat 2 pikseliä sekunnissa jokaisesta ohitetusta putkesta, enintään noin 200 pikseliin sekunnissa. Rako pysyy samankokoisena."
+        ],
+        [
+          "Millä tuloksella saa mitalin?",
+          "10 putkesta saa pronssia, 20:stä hopeaa, 30:stä kultaa ja 40:stä tai useammasta platinaa. Alle 10 putkesta saa munan."
+        ],
+        [
+          "Tallentuuko ennätykseni?",
+          "Kyllä. Paras lentosi tallentuu tähän selaimeen tällä laitteella, ja näet sen näytön yläreunassa ja aloituskortissa."
+        ],
+        [
+          "Voinko keskeyttää pelin?",
+          "Kyllä. Käytä yläreunan taukopainiketta. Peli pysähtyy myös itsestään, jos vaihdat toiseen välilehteen tai sovellukseen, joten lintu ei törmää silloin, kun et katso."
+        ],
+        [
+          "Onko tämä virallinen Flappy Bird?",
+          "Ei. Lentävä lintu on oma pelimme, joka on tehty tälle sivustolle ja jonka innoittajana on klassinen pelityyppi. Flappy Birdin omistajat eivät ole siinä mukana eivätkä ole hyväksyneet sitä. Flappy Bird on omistajansa tavaramerkki."
+        ]
+      ],
+      "h": "Kysymyksiä"
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Finnish players name this game; not checked against Finnish portals or search data yet."
+}

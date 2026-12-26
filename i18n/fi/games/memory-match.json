@@ -1,0 +1,156 @@
+{
+  "title": "Etsi parit",
+  "aka": [
+    "muistipeli",
+    "memory peli",
+    "parinetsintäpeli",
+    "muistipeli lapsille",
+    "korttimuistipeli"
+  ],
+  "seoTitle": "Etsi parit – Ilmainen muistipeli 1 tai 2 pelaajalle",
+  "description": "Pelaa Etsi parit -muistipeliä ilmaiseksi: käännä kaksi korttia, löydä parit ja ansaitse kolme tähteä. Neljä kokoa, neljä kuvasarjaa, yksin tai kaksin.",
+  "tagline": "Käännä, muista, yhdistä. Saatko kolme tähteä?",
+  "time": "1–4 min",
+  "lede": "Klassinen parinetsintä ystävällisin kasvoin. Käännä kaksi korttia kerrallaan ja pidä jokainen löytämäsi pari. Pelaa yksin kelloa ja siirtomäärääsi vastaan tai vuorotellen kaverin kanssa samalla näytöllä. Korteissa on eläimiä, herkkuja, meren olentoja tai avaruuskuvia.",
+  "controls": [
+    [
+      "Klikkaa tai napauta korttia",
+      "Käännät sen"
+    ],
+    [
+      "Nuolinäppäimet",
+      "Liiku korttien välillä"
+    ],
+    [
+      "Enter tai Space",
+      "Valitun kortin kääntäminen"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Miten Etsi parit -peliä pelataan",
+      "p": [
+        "Alussa kaikki kortit ovat kuvapuoli alaspäin, ja jokainen kuva on täsmälleen kahdessa kortissa. Käännä mitkä tahansa kaksi. Jos kuvat ovat samat, pari jää näkyviin. Jos eivät, molemmat kääntyvät takaisin, ja tehtäväsi on muistaa, mikä oli missä.",
+        "Yksinpelissä jokainen käännetty korttipari lasketaan yhdeksi siirroksi, ja kello käynnistyy ensimmäisestä kortista. Etsi kaikki parit mahdollisimman vähillä siirroilla."
+      ]
+    },
+    {
+      "h": "Ohjaimet",
+      "controls": true
+    },
+    {
+      "h": "Koot ja tähdet",
+      "p": [
+        "Valitse korttien määrä laudan alla olevista asetuksista. Tähtesi riippuvat siitä, montako siirtoa tarvitsit parien määrään nähden."
+      ],
+      "table": {
+        "head": [
+          "Koko",
+          "Kortit",
+          "Parit",
+          "3 tähteä",
+          "2 tähteä"
+        ],
+        "rows": [
+          [
+            "Helppo",
+            "12",
+            "6",
+            "9 siirtoa tai vähemmän",
+            "14 tai vähemmän"
+          ],
+          [
+            "Normaali",
+            "16",
+            "8",
+            "12 tai vähemmän",
+            "18 tai vähemmän"
+          ],
+          [
+            "Vaikea",
+            "20",
+            "10",
+            "15 tai vähemmän",
+            "22 tai vähemmän"
+          ],
+          [
+            "Ekspertti",
+            "30",
+            "15",
+            "23 tai vähemmän",
+            "33 tai vähemmän"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Kaksi pelaajaa samalla näytöllä",
+      "p": [
+        "Vaihda tilaan ”2 pelaajaa” ja antakaa laitteen kulkea edestakaisin. Yläreunan merkki hohtaa sen kohdalla, jonka vuoro on. Jos löydät parin, saat pisteen ja uuden vuoron, muuten vuoro siirtyy toiselle. Kun viimeinen pari on löytynyt, enemmän pareja kerännyt voittaa, ja yhtä suuri määrä on tasapeli.",
+        "Kaksinpelissä ei ole kyse vain omasta muististasi: jokainen vastustajan kääntämä kortti on sinulle ilmaista tietoa, joten seuraa hänen vuorojaan yhtä tarkasti kuin omiasi."
+      ]
+    },
+    {
+      "h": "Kuvasarjat",
+      "dl": [
+        [
+          "Eläimet",
+          "Pandoja, kettuja, pöllöjä, sammakoita, yksisarvisia ja muita. Helpoin sarja pienille pelaajille, koska jokaisella kuvalla on tuttu nimi."
+        ],
+        [
+          "Herkut",
+          "Munkkeja, kuppikakkuja, tikkareita ja kakkuja. Monissa kuvissa on samoja värejä, mikä tekee sarjasta hieman hankalamman."
+        ],
+        [
+          "Meri",
+          "Kaloja, mustekaloja, rapuja, kilpikonnia ja valaita pehmeän sinisillä korteilla."
+        ],
+        [
+          "Avaruus",
+          "Raketteja, planeettoja, komeettoja ja astronautteja tummilla korteilla, ja mukana on tarkoituksella samannäköisiä kuvia."
+        ]
+      ]
+    },
+    {
+      "h": "Miten muistat useampia kortteja",
+      "ol": [
+        "Sano kuvan nimi mielessäsi, kun kortti kääntyy: ”kettu, vasen yläkulma”. Sanat jäävät mieleen paremmin kuin pelkät kuvat.",
+        "Käännä kortteja aina samassa järjestyksessä, esimerkiksi rivi kerrallaan, niin tiedät aina, mitkä olet jo nähnyt.",
+        "Jos ensimmäinen korttisi näyttää kuvan, jonka olet jo nähnyt, käännä sen pari. Jos se on uusi, käännä kortti, jota et ole vielä nähnyt: voi käydä tuuri, ja jos ei, opit taas yhden kortin lisää.",
+        "Jaa tuntemasi kortit pieniin ryhmiin, kuten ”kulman pari” tai ”keskirivin kaksi kissaa”.",
+        "Älä tuhlaa siirtoja kortteihin, joiden tiedät jo olevan eri paria."
+      ]
+    },
+    {
+      "h": "Miksi se on vaikeampaa kuin miltä näyttää",
+      "p": [
+        "Työmuistisi, joka pitää kirjaa siitä, mitä juuri nyt tapahtuu, jaksaa vain kourallisen asioita kerrallaan. Tutkijat ovat väitelleet määrästä pitkään: George Millerin kuuluisa artikkeli vuodelta 1956 ehdotti noin seitsemää, ja myöhempi tutkimus viittaa useimmilla lähemmäs neljää ryhmää. 30 kortin lauta on kaukana sen yläpuolella, minkä vuoksi edellä kuvatut nimeämis- ja ryhmittelykikat auttavat niin paljon.",
+        "Itse peli on vanha ja monella nimellä tunnettu. Englanniksi sitä kutsutaan usein nimellä Concentration, joka oli myös sen ympärille rakennetun amerikkalaisen tietovisan nimi, ja Britanniassa se tunnetaan nimillä Pairs ja Pelmanism."
+      ]
+    },
+    {
+      "h": "Lisää pelejä kokeiltavaksi",
+      "p": [
+        "Harjoita toista taitoa: [[reaction-time-test]], tai pelaa kaverin kanssa: [[tic-tac-toe]]. Jos haluat rauhallisen löytöretken, kokeile tätä: [[endless-craft]]. Lisää pelejä kahdelle on kohdassa [[cat:two-player|kaksinpelit]]."
+      ]
+    },
+    {
+      "h": "Kysymyksiä",
+      "faq": [
+        [
+          "Tallentuvatko parhaat tulokseni?",
+          "Kyllä. Jokaisen koon paras tuloksesi, ensin vähimmät siirrot ja sitten nopein aika, tallentuu tälle laitteelle."
+        ],
+        [
+          "Sopiiko se lapsille?",
+          "Kyllä. Helppo taso eläinkuvilla on lempeä alku, eikä mikään kello päätä peliä, joten kenenkään aika ei lopu kesken."
+        ],
+        [
+          "Muuttuuko lauta joka pelissä?",
+          "Kyllä. Kuvat arvotaan sarjasta ja sekoitetaan joka kerta."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Generic \"find the pairs\" title; \"Memory\" is a trademark for this kind of game, so it is in aka only."
+}

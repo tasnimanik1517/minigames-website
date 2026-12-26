@@ -1,0 +1,165 @@
+{
+  "title": "Viipaloi hedelmät",
+  "aka": [
+    "fruit ninja",
+    "hedelmien viipalointi",
+    "hedelmäninja",
+    "hedelmäpeli",
+    "fruit slice"
+  ],
+  "seoTitle": "Viipaloi hedelmät – Ilmainen hedelmäpeli netissä",
+  "description": "Pelaa Viipaloi hedelmät -peliä ilmaiseksi: mehukkaat hedelmät lentävät ilmaan, viipaloi ne pyyhkäisemällä. Kolme elämää, tuplapisteet ja pommit.",
+  "tagline": "Pyyhkäise. Viipaloi. Älä koske pommeihin.",
+  "time": "1 min",
+  "lede": "Selaimesi mehukkain arcade-peli. Vesimeloneja, appelsiineja, omenoita ja kiivejä lentää leikkuulaudalta, ja sormesi on terä. Pyyhkäise niiden läpi ja halkaise ne. Kolme tai useampi yhdellä vedolla on kombo, josta saa tuplapisteet. Mutta varo: jos hedelmä jää väliin, menetät elämän, ja pommin kosketuskin maksaa yhden. Sinulla on kolme elämää, joten jokaisella pyyhkäisyllä on väliä.",
+  "controls": [
+    [
+      "Pyyhkäise tai vedä hedelmän yli",
+      "Halkaiset sen ja saat pisteitä"
+    ],
+    [
+      "Taukopainike ylhäällä",
+      "Kierroksen tauko (kierros pysähtyy myös itsestään, jos vaihdat välilehteä)"
+    ],
+    [
+      "”Viipaloi taas” -painike",
+      "Aloittaa uuden kierroksen"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Miten Viipaloi hedelmät -peliä pelataan",
+      "p": [
+        "Paina ”Ala viipaloida”, niin hedelmiä alkaa lentää laudan alareunasta. Pyyhkäise sormella tai hiirellä hedelmän yli, niin se halkeaa ja saat 10 pistettä. Hedelmät nousevat kaaressa ja putoavat takaisin, joten huomiotta jäänyt hedelmä putoaa laudalta ja vie yhden kolmesta elämästäsi. Poikkeus on ensimmäiset kymmenen sekuntia: lämmittelyssä väliin jääneet eivät maksa mitään, joten ehdit oppia liikkeen.",
+        "Hedelmien seassa lentää pommeja. Ne ovat mustia, pyöreitä ja kipinöiviä. Älä koskaan pyyhkäise niiden läpi, sillä pomminkin kosketus maksaa elämän. Kun kaikki kolme on menetetty, näet pisteesi, viipaloitujen hedelmien määrän ja parhaan kombosi."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Ohjaimet"
+    },
+    {
+      "h": "Pisteet, kombot ja elämät",
+      "p": [
+        "Yksittäisestä hedelmästä saa 10 pistettä. Viipaloi kolme tai useampi yhdellä pyyhkäisyllä, niin jokaisesta saa 20. Niin isot tulokset syntyvät. Pitkä veto hedelmärykelmän läpi tuo paljon enemmän kuin kolme varovaista pikkuviiltoa.",
+        "Aloitat kolmella elämällä. Viipaloimatta pudonnut hedelmä maksaa yhden elämän, samoin vahingossa viipaloitu pommi. Itsestään putoavat pommit eivät maksa mitään, joten jos epäröit, anna pommin pudota."
+      ],
+      "table": {
+        "head": [
+          "Tapahtuma",
+          "Mitä tapahtuu"
+        ],
+        "rows": [
+          [
+            "🍉 Hedelmän viipalointi",
+            "+10 pistettä"
+          ],
+          [
+            "🔪 3+ yhdellä pyyhkäisyllä",
+            "+20 per hedelmä (kombo)"
+          ],
+          [
+            "⬇️ Hedelmä putoaa viipaloimatta",
+            "Menetät elämän (ei 10 sekunnin lämmittelyssä)"
+          ],
+          [
+            "💣 Pommi putoaa viipaloimatta",
+            "Ei mitään, anna pudota"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Viipaloijan arvonimet",
+      "table": {
+        "head": [
+          "Arvonimi",
+          "Pisteet"
+        ],
+        "rows": [
+          [
+            "🌱 Ensiviipale",
+            "Alle 100"
+          ],
+          [
+            "🍊 Hedelmäfani",
+            "100–249"
+          ],
+          [
+            "🔪 Tarkka-ampuja",
+            "250–499"
+          ],
+          [
+            "🍉 Viipalointivirtuoosi",
+            "500–799"
+          ],
+          [
+            "⚡ Terämestari",
+            "800–1 199"
+          ],
+          [
+            "👑 Viipalointimestari",
+            "1 200 tai enemmän"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Pelihallin koneista kosketusnäytölle",
+      "p": [
+        "Hedelmien viipaloinnista tuli villitys vuonna 2010, kun Fruit Ninja julkaistiin puhelimille ja teki yksinkertaisesta ideasta, pyyhkäise ja viipaloi, yhden ladatuimmista mobiilipeleistä. Sen salaisuus oli tunne: mehua roiskuttaen halkeava hedelmä palkitsee tavalla, johon napin painallus ei koskaan pysty.",
+        "Ideaa on sittemmin kopioitu lukemattomissa viipalointipeleissä, koska ohjeita ei tarvita: jokainen omenan leikannut ymmärtää sen heti. Meidän versiomme pitää saman yhden eleen säännön, lisää kombot usean hedelmän viipaloinnista ja säilyttää pommit ainoana asiana, johon ei saa koskaan koskea."
+      ]
+    },
+    {
+      "h": "Vinkkejä useampiin hedelmiin",
+      "ol": [
+        "Odota rykelmiä. Hedelmät tulevat aaltoina, ja kolmen läpi kulkeva pyyhkäisy tuo tuplapisteet jokaisesta. Kärsivällisyys kannattaa enemmän kuin nopeat pikkuviillot.",
+        "Pyyhkäise kaaren poikki, älä hedelmää kohti. Pitkä vino veto näytön keskeltä nappaa hedelmiä eri korkeuksilta yhdellä liikkeellä.",
+        "Anna pommien pudota. Laudalta putoava pommi ei maksa mitään, joten älä koskaan jahtaa hedelmää, jonka vieressä on pommi.",
+        "Viipaloi lähellä kaaren huippua. Hedelmä hidastuu lentonsa huipulla ja leijuu hetken, ja silloin on helpointa napata kaksi tai kolme kerralla.",
+        "Puhelimella pidä laitetta toisessa kädessä ja pyyhkäise toisen sormella. Lyhyet näpäytykset ovat nopeampia ja tarkempia kuin pitkät vedot."
+      ]
+    },
+    {
+      "h": "Lisää arcade-pelejä",
+      "p": [
+        "Jos haluat toisen nopean klassikon, mätki myyriä: [[whack-a-mole]]. Jos kiipeät mieluummin kuin viipaloit, pompi taivaalle: [[sky-jump]]. Kaikki nopeat pelit löydät kohdasta [[cat:arcade|arcade-pelit]]."
+      ]
+    },
+    {
+      "h": "Kysymyksiä",
+      "faq": [
+        [
+          "Miten viipaloin hedelmän?",
+          "Pyyhkäise sormella tai hiirellä hedelmän yli. Terän valkoinen jälki näyttää, mistä pyyhkäisysi kulki, ja kaikki sen ylittämä viipaloituu."
+        ],
+        [
+          "Montako pistettä hedelmästä saa?",
+          "Yksittäisestä 10 pistettä. Jos viipaloit kolme tai useamman yhdellä pyyhkäisyllä, jokaisesta saa 20 pistettä."
+        ],
+        [
+          "Mitä tapahtuu, jos hedelmä jää väliin?",
+          "Se putoaa laudalta ja menetät yhden kolmesta elämästäsi, paitsi ensimmäisten kymmenen sekunnin lämmittelyssä, jossa väliin jääneet eivät maksa mitään. Laudalta putoavat pommit eivät koskaan vie elämää."
+        ],
+        [
+          "Mitä tapahtuu, jos viipaloin pommin?",
+          "Menetät yhden elämän, näyttö välähtää punaisena ja kierros jatkuu. Kun kaikki kolme elämää on menetetty, kierros on ohi."
+        ],
+        [
+          "Montako elämää minulla on?",
+          "Kolme. Menetät yhden jokaisesta viipaloimatta putoavasta hedelmästä ja jokaisesta pommista, johon kosket."
+        ],
+        [
+          "Tallentuuko ennätykseni?",
+          "Kyllä. Ennätyksesi tallentuu tähän selaimeen tällä laitteella, ja näet sen näytön yläreunassa ja aloituskortissa."
+        ],
+        [
+          "Voinko keskeyttää pelin?",
+          "Kyllä. Käytä yläreunan taukopainiketta. Kierros pysähtyy myös itsestään, jos vaihdat toiseen välilehteen tai sovellukseen."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Finnish players name this game; not checked against Finnish portals or search data yet."
+}

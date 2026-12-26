@@ -1,0 +1,77 @@
+{
+  "title": "Kivi, paperi, sakset",
+  "aka": [
+    "kivi sakset paperi",
+    "kivi paperi sakset netissä",
+    "kps",
+    "rock paper scissors"
+  ],
+  "seoTitle": "Kivi, paperi, sakset – Pelaa netissä tietokonetta vastaan",
+  "description": "Pelaa kivi, paperi, sakset -peliä netissä tietokonetta vastaan, joka oppii tapasi, tai kaverin kanssa netissä tai samalla laitteella. Ei latausta.",
+  "tagline": "Pystytkö huijaamaan tietokonetta, joka oppii?",
+  "time": "1–3 min",
+  "lede": "Kivi, paperi, sakset tietokonetta vastaan, joka voi oppia tapasi. Pelaa loputtomasti kierroksia tai ottelu tiettyyn voittomäärään tai anna laite kaverille.",
+  "controls": [
+    [
+      "R, P tai S",
+      "Pelaa kivi, paperi tai sakset"
+    ],
+    [
+      "Klikkaus tai napautus",
+      "Siirron valinta"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Säännöt",
+      "p": [
+        "Sinä ja vastustajasi valitsette kumpikin: kivi, paperi tai sakset, ja sitten molemmat kädet näytetään. Kivi murskaa sakset, sakset leikkaavat paperin ja paperi peittää kiven. Kaksi samaa siirtoa on tasapeli.",
+        "Pelaa loputtomasti kierroksia tai valitse asetuksista ”Paras kolmesta” tai ”Paras viidestä”. Tietokonetta vastaan peli laskee voittoputkesi ja pisimmän putkesi."
+      ]
+    },
+    {
+      "h": "Ohjaimet",
+      "controls": true
+    },
+    {
+      "h": "Miten tietokone valitsee",
+      "dl": [
+        [
+          "Helppo",
+          "Valitsee täysin satunnaisesti, joten jokaisella siirrolla on sama mahdollisuus."
+        ],
+        [
+          "Normaali",
+          "Huomaa muutaman kierroksen jälkeen, mitä siirtoa käytät eniten, ja pelaa usein sen, joka voittaa sen."
+        ],
+        [
+          "Vaikea",
+          "Muistaa, mitä sinulla on tapana pelata yhden tai kahden viime siirtosi jälkeen, ja pelaa vastasiirron. Se lisää hieman sattumaa, jottei sitäkään voi ennustaa."
+        ]
+      ],
+      "p": [
+        "Vaikean tason voitat välttämällä kaavoja. Nopeimmin se oppii kaksi tapaa: saman siirron toistamisen voiton jälkeen ja vaihtamisen aina siihen, joka olisi voittanut edellisen siirtosi."
+      ]
+    },
+    {
+      "h": "Pelaaminen kaverin kanssa",
+      "p": [
+        "Jos haluat pelata netissä, napauta ”Pelaa netissä” ja lähetä linkki kaverillesi. Kumpikin valitsee siirron, eikä kumpikaan näe toisen valintaa, ennen kuin molemmat ovat valinneet. Sitten kädet paljastuvat yhtä aikaa, ja pisteet lasketaan molemmille.",
+        "Samalla laitteella valitse asetuksista ”2 pelaajaa”. Pelaaja 1 napauttaa siirtoa, joka pysyy piilossa. Sitten pelaaja 2 valitsee, ja molemmat kädet paljastuvat yhtä aikaa."
+      ]
+    },
+    {
+      "h": "Mistä se on peräisin",
+      "p": [
+        "Tällaisia käsipelejä on pelattu Itä-Aasiassa vuosisatoja. Useimmille tuttu versio levisi 1900-luvulla Japanista, jossa sen nimi on janken. Nykyään sillä ratkotaan pikapäätöksiä kaikkialla."
+      ]
+    },
+    {
+      "h": "Lisää pelejä kokeiltavaksi",
+      "p": [
+        "Jos pidät tietokoneen huijaamisesta, tässä on luonteva seuraava askel: [[tic-tac-toe]]. Jos haluat puhtaan nopeustestin, katso, kuinka nopeasti reagoit: [[reaction-time-test]]. Lisää pelejä kahdelle on kohdassa [[cat:two-player|kaksinpelit]]."
+      ]
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Finnish players name this game; not checked against Finnish portals or search data yet."
+}

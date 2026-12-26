@@ -1,0 +1,112 @@
+{
+  "title": "Ristinolla 4x4",
+  "aka": [
+    "4x4 ristinolla",
+    "tic tac toe 4x4",
+    "ristinolla 4 rivissä",
+    "iso ristinolla",
+    "ristinolla 4x4 lauta",
+    "ristinolla 4x4 netissä"
+  ],
+  "seoTitle": "Ristinolla 4x4 – Neljä rivissä, pelaa netissä ilmaiseksi",
+  "description": "Pelaa Ristinolla 4x4 -peliä netissä ilmaiseksi. Isommalla 4×4-laudalla neljä rivissä voittaa. Tietokone tai kaveri, netissä tai samalla näytöllä.",
+  "tagline": "Isompi lauta. Neljä rivissä voittaa.",
+  "time": "1 min",
+  "lede": "Ristinolla 4×4-laudalla, jolla voittoon tarvitaan neljä rivissä. Klassinen peli ([[tic-tac-toe]]) päättyy hyvien pelaajien välillä aina tasan. Isommalla laudalla on tilaa oikeille hyökkäyksille, ansoille ja käänteille.",
+  "controls": [
+    [
+      "Klikkaus tai napautus",
+      "Aseta merkkisi"
+    ],
+    [
+      "Nuolinäppäimet ja sitten Enter",
+      "Liiku ruudusta toiseen ja aseta merkki"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Säännöt",
+      "p": [
+        "Pelaajat asettavat vuorotellen merkkinsä, X tai O, 4×4-ruudukkoon. Se voittaa, joka saa ensin neljä riviin vaakaan, pystyyn tai vinoon. Voittolinjoja on vain kymmenen: neljä riviä, neljä saraketta ja kaksi pitkää vinoriviä. Jos kaikki kuusitoista ruutua täyttyvät ilman neljän riviä, kierros on tasapeli.",
+        "Tässä versiossa sinä olet X tietokonetta vastaan. Aloittaja vaihtuu joka kierroksella, joten joskus tietokone aloittaa."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Ohjaimet"
+    },
+    {
+      "h": "Miten isommalla laudalla pelataan",
+      "ol": [
+        "Voita: jos sinulla on kolme rivissä ja neljäs ruutu on vapaa, ota se.",
+        "Torju: jos vastustajalla on kolme rivissä, ota neljäs ruutu. Millään muulla ei ole sillä vuorolla väliä.",
+        "Ota ruutuja, jotka ovat kolmella linjalla: neljä keskiruutua ja neljä kulmaa kuuluvat jokainen kolmeen kymmenestä linjasta. Sivuruudut kuuluvat vain kahteen.",
+        "Rakenna kaksoisuhka: etsi siirto, joka tekee kolme riviin kahdella linjalla yhtä aikaa. Vain toisen voi torjua.",
+        "Laske vinorivit ajoissa. Niitä on vain kaksi, joten hiljaa täyttyvä vinorivi jää helposti huomaamatta."
+      ],
+      "p": [
+        "3×3-laudalla täydellinen peli päättyy aina tasan. 4×4-laudalla yksi virhe ei ole kohtalokas, mutta kolmen rivi, jonka neljäs ruutu on vapaa, on vakava uhka: siihen on vastattava heti. Muutamalla tavalla voittaa täällä pelejä:"
+      ]
+    },
+    {
+      "dl": [
+        [
+          "Helppo",
+          "Enimmäkseen satunnainen. Huomaa joskus voittosiirron ja torjuu sinun siirtosi harvoin. Hyvä isomman laudan opetteluun."
+        ],
+        [
+          "Keskitaso",
+          "Voittaa, kun näkee tilaisuuden, ja torjuu yleensä rivisi, mutta katsoo vain pari siirtoa eteenpäin, joten kaksoisuhka voi yllättää sen."
+        ],
+        [
+          "Vaikea",
+          "Käy ennen jokaista siirtoa läpi tuhansia asemia eteenpäin tiukassa aikarajassa. Todella vahva, mutta 4×4-laudalla se ei ole täydellinen kuten 3×3-versio, joten sen voi voittaa."
+        ]
+      ],
+      "h": "Vaikeustasot"
+    },
+    {
+      "h": "Miksi neljä rivissä?",
+      "p": [
+        "Kolme rivissä pienellä laudalla on ratkaistu peli: kaksi huolellista pelaajaa pelaa aina tasan. Kun tavoite on neljä rivissä 4×4-laudalla, säännöt pysyvät yhtä yksinkertaisina mutta peli avautuu, vähän kuten Connect Four (1974) teki pudotuspeleille ja Qubic, 1960-luvun 4×4×4-laudan neljä rivissä -peli.",
+        "Jos pidät enemmän alkuperäisestä, klassinen 3×3-peli on täällä: [[tic-tac-toe]]."
+      ]
+    },
+    {
+      "h": "Lisää pelejä kokeiltavaksi",
+      "p": [
+        "Aloita alkuperäisestä: [[tic-tac-toe]], tai pelaa kaverin kanssa samalla näytöllä: [[rock-paper-scissors]] ja [[memory-match]]. Lisää on kohdissa [[cat:two-player|kaksinpelit]] ja [[cat:strategy|strategiapelit]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Miten Ristinolla 4x4 voitetaan?",
+          "Saa neljä merkkiäsi riviin, vaakaan, pystyyn tai vinoon. Laudalla on kymmenen voittolinjaa: neljä riviä, neljä saraketta ja kaksi pitkää vinoriviä. Jos kaikki kuusitoista ruutua täyttyvät ilman neljän riviä, kierros on tasapeli."
+        ],
+        [
+          "Mikä on 4x4-ristinollalauta?",
+          "4×4-ruudukko, jossa on kuusitoista ruutua, seitsemän enemmän kuin klassisella 3×3-laudalla. Voittoon tarvitaan kolmen sijaan neljä merkkiä rivissä, joten tilaa on oikeille hyökkäyksille, ansoille ja käänteille."
+        ],
+        [
+          "Miten tämä eroaa tavallisesta ristinollasta?",
+          "Lauta on 4×4 eikä 3×3, ja voittoon tarvitaan neljä merkkiä rivissä kolmen sijaan. Kaikki muu (vuorot, tasapelit, pelitavat) toimii samoin."
+        ],
+        [
+          "Miten pelaan kaverin kanssa?",
+          "Kahdella tavalla. Jos haluat pelata netissä, napauta laudan alta ”Pelaa netissä” ja lähetä linkki kaverillesi: peli alkaa heti, kun hän avaa sen, ja voitte pelata kierroksen toisensa perään. Yhdellä laitteella avaa asetukset ja valitse ”2 pelaajaa”. X aloittaa, sitten O."
+        ],
+        [
+          "Voiko vaikean tason voittaa?",
+          "Kyllä. Isolla laudalla tietokone etsii niin syvältä kuin aikaraja sallii eikä ratkaise koko peliä, joten hyvin rakennettu kaksoisuhka voi voittaa sen. 3×3-laudalla vaikea taso ei koskaan häviä."
+        ],
+        [
+          "Tallentuvatko pisteeni?",
+          "Kyllä. Voitot, tappiot ja tasapelit lasketaan laitteellasi, erikseen jokaiselle pelitavalle ja vaikeustasolle."
+        ]
+      ],
+      "h": "Kysymyksiä"
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Finnish players name this game; not checked against Finnish portals or search data yet."
+}

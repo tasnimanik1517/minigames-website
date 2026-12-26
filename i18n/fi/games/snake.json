@@ -1,0 +1,112 @@
+{
+  "title": "Matopeli",
+  "aka": [
+    "matopeli netissä",
+    "snake",
+    "nokia matopeli",
+    "käärmepeli",
+    "klassinen matopeli"
+  ],
+  "seoTitle": "Matopeli – Pelaa klassista matopeliä netissä ilmaiseksi",
+  "description": "Pelaa Matopeliä netissä ilmaiseksi: aidon näköinen käärme metsän pohjalla. Syö munia, kasva pitkäksi ja paranna ennätystäsi. Ei latausta.",
+  "tagline": "Syö munat, kasva pitkäksi, älä puraise häntääsi.",
+  "time": "1–5 min",
+  "lede": "Klassinen matopeli, jossa aidon näköinen käärme luikertelee luonnollisessa ympäristössään: ruohoisella metsänpohjalla kivien ympäröimänä. Pyyhkäise tai käytä nuolinäppäimiä, syö munat ja katso, kuinka jokainen kulkee käärmeen vartaloa pitkin. Ennätyksesi tallentuu laitteellesi.",
+  "controls": [
+    [
+      "Nuolinäppäimet tai WASD",
+      "Käärmeen ohjaus"
+    ],
+    [
+      "Napautus tai pyyhkäisy",
+      "Ohjaus puhelimella tai tabletilla"
+    ],
+    [
+      "Space tai P",
+      "Tauko ja jatkaminen"
+    ],
+    [
+      "Enter",
+      "Aloita uusi peli"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Miten Matopeliä pelataan",
+      "p": [
+        "Ohjaa käärme munan luo. Jokaisesta munasta saa yhden pisteen, ja se kasvattaa käärmettä yhdellä jaokkeella. Näet munan liukuvan vartaloa pitkin nielaisun jälkeen.",
+        "Käärme ei koskaan pysähdy, ja se nopeutuu hieman jokaisesta munasta. Peli päättyy, kun se törmää reunan kiviin tai omaan vartaloonsa."
+      ]
+    },
+    {
+      "h": "Ohjaimet",
+      "controls": true
+    },
+    {
+      "h": "Klassinen vai ilman seiniä?",
+      "dl": [
+        [
+          "Klassinen",
+          "Lautaa ympäröivät kivet. Jos kosketat niitä, peli on ohi. Tämä on alkuperäinen pelitapa."
+        ],
+        [
+          "Ilman seiniä",
+          "Kivien tilalla on korkeaa ruohoa. Kun poistut laudalta yhdeltä sivulta, palaat toiselta, joten vain oma häntäsi voi pysäyttää sinut. Hyvä tila pitkien kierrosten harjoitteluun."
+        ]
+      ],
+      "p": [
+        "Kummallakin tilalla on oma ennätys, joten voit kokeilla molempia menettämättä kumpaakaan."
+      ]
+    },
+    {
+      "h": "Kultainen muna",
+      "p": [
+        "Joka seitsemäs muna tuo mukanaan kultaisen munan, jonka ympärillä on rengas. Rengas tyhjenee noin viidessä sekunnissa. Jos ehdit ajoissa, saat 5 bonuspistettä. Kultainen muna ei pidennä käärmettä, joten se on mutkan arvoinen, vaikka lauta olisi ahdas."
+      ]
+    },
+    {
+      "h": "Vinkkejä parempiin pisteisiin",
+      "ul": [
+        "Suunnittele käännökset muutaman ruudun päähän. Huippuvauhdissa reagoit myöhään, joten valmistele jokainen käännös ajoissa.",
+        "Kun käärme on pitkä, liiku siisteissä mutkissa reunoja pitkin. Niin keskusta pysyy auki seuraavalle munalle.",
+        "Ennen kuin käännyt ahtaaseen väliin, varmista, että sieltä pääsee myös pois.",
+        "Voit painaa nopeasti kahta suuntaa, kuten ylös ja sitten oikealle, ja tehdä tiukan U-käännöksen. Peli muistaa molemmat.",
+        "Jos tarvitset tauon, paina Space. Peli pysähtyy myös itsestään, kun vaihdat välilehteä."
+      ]
+    },
+    {
+      "h": "Mistä matopeli on peräisin",
+      "p": [
+        "Idea juontaa pelihallipeli Blockadeen vuodelta 1976. Maailmanlaajuinen hitti siitä tuli vuonna 1997, kun Nokia laittoi oman versionsa matkapuhelimiinsa, ja siitä lähtien se on ollut rakastetuimpia pikapelejä."
+      ]
+    },
+    {
+      "h": "Lisää pelejä kokeiltavaksi",
+      "p": [
+        "Pidätkö nopeista refleksipeleistä? Selvitä, kuinka nopea oikeasti olet: [[reaction-time-test]], tai kokeile rauhallisempaa haastetta: [[block-puzzle]]. Lisää löydät kohdista [[cat:arcade|arcade-pelit]] ja [[cat:classic|klassikkopelit]]."
+      ]
+    },
+    {
+      "h": "Kysymyksiä",
+      "faq": [
+        [
+          "Voinko pelata Matopeliä puhelimella?",
+          "Kyllä. Napauta lautaa siihen suuntaan, johon haluat mennä, tai käänny pyyhkäisemällä mistä tahansa. Peli toimii kaikissa nykyaikaisissa mobiiliselaimissa."
+        ],
+        [
+          "Miksi munia eikä omenoita?",
+          "Oikeat käärmeet eivät syö hedelmiä, mutta monet syövät munia. Tämä versio sijoittuu käärmeen luonnolliseen ympäristöön, joten siinä on ruokaa, jota käärme oikeasti etsisi."
+        ],
+        [
+          "Tallentuuko paras tulokseni?",
+          "Ennätyksesi tallentuu selaimeesi tällä laitteella, erikseen kummallekin tilalle. Selaimen tietojen tyhjentäminen nollaa sen."
+        ],
+        [
+          "Pitääkö minun ladata jotain?",
+          "Ei. Matopeli toimii selaimessasi ilman asennusta ja ilman tiliä."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "\"Matopeli\" is the usual Finnish name for snake games since the Nokia phones. Not checked against search data yet."
+}

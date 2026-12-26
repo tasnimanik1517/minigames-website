@@ -1,0 +1,173 @@
+{
+  "title": "Taivashyppy",
+  "aka": [
+    "doodle jump",
+    "hyppypeli",
+    "pomppupeli",
+    "tasohyppely ylöspäin",
+    "doodle jump netissä"
+  ],
+  "seoTitle": "Taivashyppy – Ilmainen loputon hyppypeli netissä",
+  "description": "Pelaa Taivashyppyä ilmaiseksi: hyppijä pomppii itsestään, sinä vain ohjaat. Nouse alustoja pitkin pilvien läpi, nappaa jousia ja kiipeä korkealle.",
+  "tagline": "Pompi korkeammalle. Ohjaa hyppijää. Älä katso alas.",
+  "time": "1 min",
+  "lede": "Taskuklassikko selaimessasi. Pieni vihreä hyppijäsi pomppii itsestään ylös kirkkaalle, pilviä täynnä olevalle taivaalle, ja sinun tarvitsee vain ohjata. Vihreät alustat ovat turvallisia, siniset liukuvat sivuttain, ruskeat murenevat jalkojen alla, ja jousi lennättää sinut kaksi kertaa korkeammalle. Alku on lempeä, leveitä alustoja lähekkäin, ja mitä korkeammalle kiipeät, sitä kauemmas ne ajautuvat toisistaan. Yksi hukattu laskeutuminen, ja painovoima voittaa.",
+  "controls": [
+    [
+      "Vasen / oikea nuoli tai A / D",
+      "Hyppijän ohjaus ilmassa"
+    ],
+    [
+      "Vedä sormella tai hiirellä",
+      "Ohjaus kohti sormeasi"
+    ],
+    [
+      "Taukopainike ylhäällä",
+      "Kiipeämisen tauko (peli pysähtyy myös itsestään, jos vaihdat välilehteä)"
+    ],
+    [
+      "”Hyppää taas” -painike",
+      "Aloittaa uuden kiipeämisen"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Miten Taivashyppyä pelataan",
+      "p": [
+        "Paina ”Ala hyppiä”, niin hyppijä alkaa pomppia alimmalla alustalla. Se pomppii itsestään, eikä hyppäämiseen tarvitse koskaan painaa mitään. Ohjaa vasemmalle ja oikealle nuolinäppäimillä (tai A- ja D-näppäimillä) tai vedä sormella tai hiirellä pelin yli, niin hyppijä kulkee sormeasi kohti. Kun se osuu alustalle, se pomppaa heti takaisin ylös, joten tehtäväsi on olla seuraavan alustan yläpuolella, kun se tulee alas.",
+        "Kamera seuraa sinua ylöspäin, ja korkeus lasketaan pisteinä: yksi piste jokaista kymmentä kiivettyä pikseliä kohden. Jos alusta jää väliin ja putoat näytön alareunan alle, kiipeäminen on ohi. Ennätyksesi tallentuu tälle laitteelle, joten aina on parannettavaa."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Ohjaimet"
+    },
+    {
+      "h": "Alustat, jouset ja värit",
+      "p": [
+        "Alustoja on kolmea lajia. Vihreät ovat tukevia ja turvallisia, niihin voit luottaa. Siniset liukuvat puolelta toiselle, joten laskeutuminen on ajoitettava: tähtää sinne, missä alusta tulee olemaan, älä missä se on. Ruskeat ovat halkeilleita: ne murenevat heti, kun kosketat niitä, ja putoat suoraan läpi, joten käytä niitä vain, kun muuta ei ole.",
+        "Joillakin vihreillä alustoilla on jousi. Laskeudu jouselle, niin sinkoat noin kaksi kertaa niin korkealle kuin tavallisella pompulla. Niin ylität ylempänä avautuvat isot aukot. Jousia ilmestyy vasta, kun olet kiivennyt vähän matkaa, ja niihin kannattaa ohjata, vaikka ne olisivat sivussa."
+      ],
+      "table": {
+        "head": [
+          "Alusta",
+          "Mitä se tekee"
+        ],
+        "rows": [
+          [
+            "🟢 Vihreä",
+            "Tukeva ja turvallinen, tavallinen pomppu"
+          ],
+          [
+            "🔵 Sininen",
+            "Liukuu sivuttain, ajoita laskeutuminen"
+          ],
+          [
+            "🟤 Ruskea",
+            "Murenee laskeutuessa, putoat läpi"
+          ],
+          [
+            "🌀 Jousi",
+            "Laukaisee noin kaksi kertaa niin korkealle"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Kiipeilijän arvonimet",
+      "table": {
+        "head": [
+          "Arvonimi",
+          "Pisteet"
+        ],
+        "rows": [
+          [
+            "🌱 Ensihyppy",
+            "Alle 100"
+          ],
+          [
+            "🐸 Pikku loikkija",
+            "100–299"
+          ],
+          [
+            "☁️ Pilvikiipeilijä",
+            "300–599"
+          ],
+          [
+            "🚀 Taivasraketti",
+            "600–999"
+          ],
+          [
+            "💎 Korkealla liitäjä",
+            "1 000–1 499"
+          ],
+          [
+            "👑 Taivaan mestari",
+            "1 500 tai enemmän"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Puhelinluonnoksesta ilmiöksi",
+      "p": [
+        "Doodle Jumpin julkaisi vuonna 2009 kroatialainen studio Lima Sky, jonka perustivat veljekset Igor ja Marko Pušenjak. Se oli ensimmäisiä pelejä, jotka tuntuivat puhelimelle tehdyiltä: hahmo pomppii itsestään ja sinä ohjaat kallistamalla laitetta, joten sitä saattoi pelata bussissa yhdellä kädellä ilman ainuttakaan painiketta.",
+        "Siitä tuli aikansa myydyimpiä mobiilipelejä, ja sen yksinkertaista ideaa, kiipeä niin korkealle kuin pystyt pomppu kerrallaan, on sittemmin kopioitu lukemattomissa hyppypeleissä. Meidän versiomme pitää saman idean: ei hyppypainiketta, vain ohjausta, jousia ja yhä kauemmas karkaava taivas."
+      ]
+    },
+    {
+      "h": "Vinkkejä korkeammalle kiipeämiseen",
+      "ol": [
+        "Ohjaa ajoissa. Hyppijä on aina matkalla ylös tai alas, joten päätä seuraavan alustan paikka vielä noustessa, älä vasta laskeutuessa.",
+        "Käytä reunojen läpikulkua. Hyppijä ilmestyy näytön toiselle puolelle, joten vasemman reunan takana olevan alustan tavoittaa myös ohjaamalla oikean reunan yli.",
+        "Tähtää sinisten alustojen keskelle. Liukuva alusta liikkuu koko ajan, joten reunaan tähdätessä se jää helposti väliin.",
+        "Ota jousi, vaikka se olisi sivussa. Jousipomppu nostaa noin kaksi kertaa tavallisen verran ja antaa aikaa etsiä seuraava alusta.",
+        "Seuraa katkoviivoitettuja korkeusmerkkejä. Niitä tulee 500 pisteen välein, ja ne kertovat, kuinka korkealla olet ja kuinka paljon kauemmas alustat ovat ajautuneet."
+      ]
+    },
+    {
+      "h": "Lisää arcade-pelejä",
+      "p": [
+        "Jos haluat toisen nopean klassikon, pujottele putkien välistä: [[flying-bird]]. Jos murskaat mieluummin kuin kiipeät, tyhjennä muuri: [[brick-breaker]]. Kaikki nopeat pelit löydät kohdasta [[cat:arcade|arcade-pelit]]."
+      ]
+    },
+    {
+      "h": "Kysymyksiä",
+      "faq": [
+        [
+          "Miten liikutan hyppijää?",
+          "Käytä vasenta ja oikeaa nuolta (tai A- ja D-näppäimiä) tai vedä sormella tai hiirellä pelin yli. Hyppijä kulkee sormeasi kohti, ja näytön reunan ylitettyään se tulee esiin toiselta puolelta."
+        ],
+        [
+          "Pitääkö minun painaa jotain hypätäkseni?",
+          "Ei. Hyppijä pomppaa itsestään aina alustalle osuessaan. Sinun tehtäväsi on vain ohjata se seuraavalle alustalle."
+        ],
+        [
+          "Mitä alustojen värit tarkoittavat?",
+          "Vihreät alustat ovat turvallisia ja tukevia. Siniset liukuvat puolelta toiselle. Ruskeat murenevat heti, kun laskeudut niille, joten putoat suoraan läpi. Käytä niitä vain viimeisenä keinona."
+        ],
+        [
+          "Mitä jousi tekee?",
+          "Alustalla oleva jousi laukaisee sinut paljon tavallista pomppua korkeammalle, noin kaksi kertaa niin korkealle. Laskeudu jouselle, kun yläpuolen alustat ovat kaukana toisistaan."
+        ],
+        [
+          "Mitä tapahtuu, jos alusta jää väliin?",
+          "Putoat. Jos putoat näytön alareunan alle, kiipeäminen on ohi, ja näet korkeutesi, pisteesi ja kiipeilijän arvonimesi."
+        ],
+        [
+          "Miten tulos lasketaan?",
+          "Yksi piste jokaista kymmentä kiivettyä pikseliä kohden, joten 100 pistettä on suunnilleen tuhat pikseliä. Ennätyksesi tallentuu tähän selaimeen tällä laitteella."
+        ],
+        [
+          "Voinko keskeyttää pelin?",
+          "Kyllä. Käytä yläreunan taukopainiketta. Kiipeäminen pysähtyy myös itsestään, jos vaihdat toiseen välilehteen tai sovellukseen, joten et putoa silloin, kun et katso."
+        ],
+        [
+          "Onko tämä virallinen Doodle Jump?",
+          "Ei. Taivashyppy on oma pelimme, joka on tehty tälle sivustolle ja jonka innoittajana on klassinen pelityyppi. Lima Sky ei ole siinä mukana eikä ole hyväksynyt sitä. Doodle Jump on omistajansa tavaramerkki."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Finnish players name this game; not checked against Finnish portals or search data yet."
+}
