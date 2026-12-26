@@ -91,6 +91,14 @@ button { font: inherit; color: inherit; }
   .mg-icon-btn { width: 34px; height: 34px; border-radius: 10px; }
   .mg-icon-btn svg { width: 18px; height: 18px; }
 }
+@media (max-width: 430px) { /* long labels in some languages: shorten the label with "…" instead of pushing the buttons off screen */
+  .mg-hud .mg-pill { min-width: 0; }
+  .mg-hud .mg-pill small { min-width: 0; overflow: hidden; text-overflow: ellipsis; letter-spacing: .02em; }
+  .mg-hud .mg-pill b, .mg-hud .mg-icon-btn { flex: none; }
+  /* four pills in a translated game (and Alien Attack, whose lives take more room): the label goes above the number, so most labels fit in full */
+  html:not(:lang(en)) .mg-root .mg-hud:has(> .mg-pill:nth-child(4)) .mg-pill, .mg-root.iv .mg-hud .mg-pill { flex-direction: column; align-items: center; gap: 1px; padding: 5px 8px 4px; border-radius: 12px; line-height: 1; }
+  html:not(:lang(en)) .mg-root .mg-hud:has(> .mg-pill:nth-child(4)) .mg-pill small, .mg-root.iv .mg-hud .mg-pill small { max-width: 100%; font-size: 8.5px; line-height: 1.25; letter-spacing: 0; }
+}
 @media (max-width: 340px) { /* .mg-root .mg-hud: wins over engines' own small-screen pill sizes */
   .mg-root .mg-hud { gap: 3px; padding: 6px 5px; }
   .mg-root .mg-hud .mg-pill { padding: 4px 6px; gap: 3px; font-size: 13px; }

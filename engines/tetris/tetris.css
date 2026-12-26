@@ -1,13 +1,15 @@
 /* Tetris: deep purple night sky, glowing blocks, chunky thumb buttons. */
 .tt {
   --g-bg: #241B47; --g-surface: #FFFFFF; --g-surface-2: #EDE9FE; --g-ink: #F5F3FF; --g-muted: #C4B5FD; --g-line: #4C3A86;
-  --g-brand: #FACC15; --g-brand-edge: #A16207; --g-accent: #22D3EE; --g-focus: #FACC15;
+  --g-brand: #FACC15; --g-brand-ink: #241B47; --g-brand-edge: #A16207; --g-accent: #22D3EE; --g-focus: #FACC15;
   color-scheme: dark; color: var(--g-ink); overflow: hidden;
   background: linear-gradient(180deg, #1B1440 0%, #241B47 60%, #17112E 100%);
 }
 .tt .mg-hud { flex-wrap: nowrap; position: relative; z-index: 3; }
 .tt .mg-pill, .tt .mg-icon-btn { background: rgba(255, 255, 255, .12); box-shadow: 0 1px 0 rgba(255, 255, 255, .08), inset 0 0 0 1px rgba(255, 255, 255, .14); color: #F5F3FF; }
 .tt .mg-pill small { color: #C4B5FD; }
+/* start, pause and result cards are white, so their text has to be dark */
+.tt .mg-card { --g-ink: #241B47; --g-muted: #5F5388; --g-line: #D9D2F5; color: var(--g-ink); }
 .tt .mg-pill b { color: #FACC15; }
 .tt .mg-icon-btn { color: #F5F3FF; }
 @media (max-width: 430px) { .tt .mg-pill { padding: 6px 8px; font-size: 14px; } .tt .mg-icon-btn { width: 34px; height: 34px; } }

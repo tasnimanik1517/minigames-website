@@ -65,7 +65,7 @@
 .rt-waves i:nth-child(3) { animation-delay: 1.8s; }
 
 /* the row of five tries */
-.rt-slots { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; flex: 0 0 auto; }
+.rt-slots { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; flex: 0 0 auto; }
 .rt-slot {
   display: grid; justify-items: center; gap: 1px; padding: 8px 4px 7px; border-radius: 15px; background: #fff;
   box-shadow: 0 1px 0 rgba(30, 24, 56, .05), 0 6px 14px -9px rgba(80, 60, 160, .5), inset 0 0 0 1px rgba(106, 75, 255, .1);
