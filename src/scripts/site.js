@@ -154,6 +154,16 @@
     exitBtn.addEventListener('click', exitFs);
     d.addEventListener('keydown', function (e) { if (e.key === 'Escape' && frameWrap.classList.contains('is-pseudo-fs')) exitFs(); });
 
+    // "Play online with friends": opens the invite screen in the game
+    var onlineBtn = d.querySelector('.play-online');
+    if (onlineBtn) onlineBtn.addEventListener('click', function (e) {
+      e.preventDefault();
+      var ready = false; try { ready = !!iframe.contentWindow.MG; } catch (x) { /* ignore */ }
+      if (ready) post({ type: 'online' }); else history.replaceState(history.state, '', '#online'); // the game reads it when it starts
+      frameWrap.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+      focusGame();
+    });
+
     // share
     var sheet = d.getElementById('share-sheet');
     function openShare() {

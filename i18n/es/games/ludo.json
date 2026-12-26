@@ -1,9 +1,17 @@
 {
   "title": "Ludo",
   "aka": ["ludo online", "juego de ludo", "parchís", "parchís online", "parqués", "ludo king", "ludo con amigos", "ludo contra la computadora", "ludo gratis"],
-  "seoTitle": "Ludo online gratis – Contra la computadora o con amigos",
-  "description": "Ludo online gratis: lleva tus cuatro fichas a casa y come las de tus rivales. Contra la computadora, o de 2 a 4 amigos por enlace con chat de voz o en un móvil.",
+  "seoTitle": "Ludo online con amigos – Multijugador gratis, sin app",
+  "description": "Juega al Ludo online con amigos: envía un enlace y entran de 2 a 4 jugadores, cada uno en su móvil, con chat de voz gratis. Sin app. O contra la computadora.",
   "tagline": "Saca un seis, da la vuelta al tablero y lleva tus cuatro fichas a casa.",
+  "online": {
+    "button": "Jugar online con amigos",
+    "sub": "2–4 jugadores · chat de voz · sin app",
+    "cta": "Jugar al Ludo con amigos",
+    "inviteTitle": "¡Juega al Ludo conmigo!",
+    "inviteText": "Abre el enlace y ya estás en la partida. Cada uno juega en su propio teléfono, sin app y sin registro.",
+    "homeFaq": ["¿Puedo jugar online con mis amigos?", "Sí. Abre el Ludo, crea un enlace de invitación y envíalo a uno, dos o tres amigos. Cada uno juega en su propio teléfono u ordenador, y podéis hablar por el chat de voz."]
+  },
   "time": "10–20 min",
   "lede": "El juego de mesa familiar con el que todos crecimos, gratis en tu navegador. Tira el dado, saca tus fichas con un seis, hazlas correr por el tablero y lleva las cuatro a la meta antes que nadie. Cae sobre un rival y mándalo de vuelta a su casa, o refúgiate en una estrella donde nadie puede tocarte. Juega contra la computadora, contra uno o tres rivales, o pásate el teléfono entre dos, tres o cuatro amigos en un mismo dispositivo. También puedes jugar online con amigos, cada uno en su propio teléfono, y hablar por chat de voz mientras jugáis.",
   "controls": [
@@ -18,6 +26,18 @@
       "p": [
         "Cada jugador tiene cuatro fichas esperando en su casa de color, en una esquina del tablero. En tu turno tiras el dado. Necesitas un 6 para sacar una ficha a tu casilla de salida de color; a partir de ahí, cada tirada hace avanzar una ficha ese número de casillas, en el sentido de las agujas del reloj alrededor del tablero.",
         "Cuando una ficha ha dado la vuelta completa, entra en el pasillo de su color que lleva al centro del tablero. Gana el primer jugador que consigue meter sus cuatro fichas en el triángulo de meta del centro."
+      ]
+    },
+    {
+      "h": "Cómo jugar al Ludo online con amigos",
+      "ol": [
+        "Toca «Jugar online con amigos» y elige 2, 3 o 4 jugadores.",
+        "Toca «Crear el enlace de invitación» y envía el enlace por WhatsApp, Messenger o cualquier otra app.",
+        "Tus amigos abren el enlace en su propio teléfono u ordenador. La partida empieza en cuanto han entrado todos.",
+        "Toca «Chat de voz» en la parte de arriba del juego para hablar mientras jugáis."
+      ],
+      "after": [
+        "No hay que instalar ninguna app ni crear una cuenta. Si alguien recarga la página o pierde la conexión, vuelve a la misma partida, en el mismo punto."
       ]
     },
     {

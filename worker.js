@@ -217,10 +217,12 @@ async function joinPage(env, url, lang, game, code) {
   const html = await res.text();
   const meta = (p) => { const m = new RegExp('<meta (?:property|name)="' + p + '" content="([^"]*)"').exec(html); return m ? m[1] : ''; };
   const htmlLang = (/<html lang="([a-zA-Z-]{2,12})"/.exec(html) || [])[1] || 'en';
-  const title = meta('og:title') || 'MiniGames';
+  // The page of a game with an online mode carries its own words for an invite ("Play Ludo with me!").
+  const title = meta('mg:invite-title') || meta('og:title') || 'MiniGames';
+  const text = meta('mg:invite-text') || meta('og:description');
   const self = url.origin + (lang ? '/' + lang : '') + '/' + game + '/join/' + code;
   const target = path + '?room=' + code;
-  const tags = ['og:site_name', 'og:description', 'og:image', 'og:image:width', 'og:image:height', 'og:image:alt', 'og:locale']
+  const tags = ['og:site_name', 'og:image', 'og:image:width', 'og:image:height', 'og:image:alt', 'og:locale']
     .map(p => [p, meta(p)]).filter(x => x[1]).map(([p, v]) => `<meta property="${p}" content="${v}">`).join('\n');
   const body = `<!doctype html>
 <html lang="${htmlLang}">
@@ -232,7 +234,9 @@ async function joinPage(env, url, lang, game, code) {
 <meta property="og:type" content="website">
 <meta property="og:title" content="${title}">
 <meta property="og:url" content="${self}">
-${tags}
+${text ? `<meta property="og:description" content="${text}">
+<meta name="description" content="${text}">
+` : ''}${tags}
 <meta name="twitter:card" content="summary_large_image">
 <script>location.replace(${JSON.stringify(target)});</script>
 </head>

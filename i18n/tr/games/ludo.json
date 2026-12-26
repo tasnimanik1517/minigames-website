@@ -1,9 +1,17 @@
 {
   "title": "Kızma Birader",
   "aka": ["kızma birader oyna", "kızma birader online", "kızma birader oyunu", "ludo", "ludo oyna", "ludo online", "ludo king", "bilgisayara karşı kızma birader", "arkadaşlarla kızma birader", "ludu"],
-  "seoTitle": "Kızma Birader – Ücretsiz Online Ludo Oyna",
-  "description": "Kızma Birader'i ücretsiz oyna: dört piyonunu eve yarıştır, rakiplerini kır. Bilgisayara karşı, bağlantıyla sesli sohbetli 2–4 arkadaşla ya da aynı cihazda.",
+  "seoTitle": "Kızma Birader – Arkadaşlarla Online Ludo, Ücretsiz",
+  "description": "Arkadaşlarınla online Kızma Birader oyna: bağlantı gönder, 2–4 kişi kendi telefonundan katılsın, sesli sohbet ücretsiz. Uygulama yok. Bilgisayara karşı da oynanır.",
   "tagline": "6 at, tahtayı dolaş, dört piyonunu da eve getir.",
+  "online": {
+    "button": "Arkadaşlarınla online oyna",
+    "sub": "2–4 oyuncu · sesli sohbet · uygulama yok",
+    "cta": "Arkadaşlarınla Kızma Birader oyna",
+    "inviteTitle": "Gel, birlikte Kızma Birader oynayalım!",
+    "inviteText": "Bağlantıyı aç, hemen oyundasın. Herkes kendi telefonunda oynar; uygulama da üyelik de gerekmez.",
+    "homeFaq": ["Arkadaşlarımla online oynayabilir miyim?", "Evet. Kızma Birader'i aç, bir davet bağlantısı oluştur ve bir, iki ya da üç arkadaşına gönder. Herkes kendi telefonunda ya da bilgisayarında oynar, sesli sohbetle konuşabilirsiniz."]
+  },
   "time": "10–20 dk",
   "lede": "Herkesin çocukluğundan bildiği aile oyunu, tarayıcında ücretsiz. Zarı at, 6 ile piyonlarını çıkar, tahtanın etrafında yarıştır ve dördünü de herkesten önce eve getir. Bir rakibin üstüne gelip onu evine geri gönder ya da kimsenin dokunamayacağı bir yıldıza saklan. Bilgisayara karşı bir ya da üç rakiple oyna veya telefonu aynı cihazda iki, üç ya da dört arkadaş arasında elden ele dolaştır. Arkadaşlarınla online da oynayabilirsin; herkes kendi telefonunda oynar, oynarken sesli sohbetle konuşursunuz.",
   "controls": [
@@ -18,6 +26,18 @@
       "p": [
         "Her oyuncunun, tahtanın bir köşesindeki kendi renkli evinde bekleyen dört piyonu vardır. Sıran geldiğinde zarı atarsın. Bir piyonu renkli başlangıç karene çıkarmak için 6 atman gerekir; ondan sonra her atış, bir piyonu tahtanın etrafında saat yönünde o kadar kare ilerletir.",
         "Bir piyon tahtanın etrafını tamamen dolaşınca tahtanın ortasına giden renkli yola sapar. Dört piyonunun hepsini ortadaki ev üçgenine ilk getiren oyuncu kazanır."
+      ]
+    },
+    {
+      "h": "Arkadaşlarla online Kızma Birader nasıl oynanır?",
+      "ol": [
+        "“Arkadaşlarınla online oyna” düğmesine dokun ve 2, 3 ya da 4 oyuncu seç.",
+        "“Davet bağlantısını oluştur” düğmesine dokun, bağlantıyı WhatsApp, Messenger ya da başka bir uygulamayla gönder.",
+        "Arkadaşların bağlantıyı kendi telefonunda ya da bilgisayarında açar. Herkes katılınca oyun başlar.",
+        "Oynarken konuşmak için oyunun üstündeki “Sesli sohbet” düğmesine dokun."
+      ],
+      "after": [
+        "Uygulama yüklemek ya da hesap açmak gerekmez. Biri sayfayı yenilerse ya da bağlantısı koparsa aynı oyuna, kaldığı yerden döner."
       ]
     },
     {

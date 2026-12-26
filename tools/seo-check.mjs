@@ -5,6 +5,7 @@
  *   - description missing, over 165 characters, or the same on two pages
  *   - not exactly one <h1>, no canonical link, hreflang links that point to pages that do not exist
  *   - sitemap URLs that are missing from dist/ or carry noindex
+ *   - a link preview picture (og:image) that does not exist, or JSON-LD that does not parse
  * Warns about thin pages (under 200 words of visible text; skipped for Chinese and Japanese). */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -46,6 +47,11 @@ for (const f of pages) {
   if (!/<link rel="canonical" href="[^"]+">/.test(html)) errors.push(`${u}: no canonical link`);
   for (const m of html.matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)">/g)) {
     if (!exists(m[2])) errors.push(`${u}: hreflang ${m[1]} points to a missing page ${m[2]}`);
+  }
+  const og = (html.match(/<meta property="og:image" content="([^"]*)"/) || [])[1] || '';
+  if (!og || !fs.existsSync(path.join(DIST, og.replace(SITE, '')))) errors.push(`${u}: og:image is missing (${og || 'none'})`);
+  for (const m of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
+    try { JSON.parse(m[1]); } catch (e) { errors.push(`${u}: JSON-LD does not parse (${e.message})`); }
   }
   if (!/^(ja|zh)/.test(lang)) {
     const words = html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, ' ').replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length;

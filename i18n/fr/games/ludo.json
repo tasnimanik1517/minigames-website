@@ -1,9 +1,17 @@
 {
   "title": "Petits chevaux",
   "aka": ["ludo", "jeu des petits chevaux", "petits chevaux en ligne", "ludo en ligne", "jeu de dada", "petits chevaux contre l'ordinateur", "petits chevaux à plusieurs", "ludo king"],
-  "seoTitle": "Petits chevaux – Jouez au Ludo en ligne gratuit",
-  "description": "Petits chevaux (Ludo) en ligne gratuit : ramenez vos 4 pions et capturez vos rivaux. Contre l'ordinateur, à 2–4 par lien avec chat vocal, ou sur un appareil.",
+  "seoTitle": "Petits chevaux en ligne entre amis – Ludo gratuit",
+  "description": "Jouez aux petits chevaux (Ludo) en ligne entre amis : envoyez un lien, jouez à 2–4, chacun sur son téléphone, avec chat vocal gratuit. Ou contre l'ordinateur.",
   "tagline": "Faites un six, faites le tour du plateau, ramenez vos quatre pions.",
+  "online": {
+    "button": "Jouer en ligne avec des amis",
+    "sub": "2–4 joueurs · chat vocal · sans appli",
+    "cta": "Jouer aux petits chevaux entre amis",
+    "inviteTitle": "Viens jouer aux petits chevaux avec moi !",
+    "inviteText": "Ouvrez le lien et vous êtes dans la partie. Chacun joue sur son téléphone, sans application ni inscription.",
+    "homeFaq": ["Peut-on jouer en ligne avec ses amis ?", "Oui. Ouvrez les petits chevaux, créez un lien d'invitation et envoyez-le à un, deux ou trois amis. Chacun joue sur son téléphone ou son ordinateur, et vous pouvez vous parler avec le chat vocal."]
+  },
   "time": "10–20 min",
   "lede": "Le jeu de société en famille avec lequel tout le monde a grandi, gratuit dans votre navigateur. Lancez le dé, sortez vos pions sur un six, faites-leur faire le tour du plateau et ramenez-les tous les quatre à la maison avant les autres. Tombez sur un adversaire pour le renvoyer à sa base, ou réfugiez-vous sur une étoile où personne ne peut vous toucher. Jouez contre l'ordinateur, face à un ou trois adversaires, ou faites passer le téléphone entre deux, trois ou quatre amis sur le même appareil. Vous pouvez aussi jouer en ligne entre amis, chacun sur son téléphone, et vous parler avec le chat vocal pendant la partie.",
   "controls": [
@@ -18,6 +26,18 @@
       "p": [
         "Chaque joueur a quatre pions qui attendent dans sa base de couleur, dans un coin du plateau. À votre tour, vous lancez le dé. Il vous faut un 6 pour sortir un pion sur votre case de départ colorée ; ensuite, chaque lancer fait avancer un pion d'autant de cases, dans le sens des aiguilles d'une montre autour du plateau.",
         "Quand un pion a fait tout le tour, il entre dans le couloir de sa couleur qui mène au centre du plateau. Le premier joueur qui amène ses quatre pions dans le triangle d'arrivée, au centre, gagne la partie."
+      ]
+    },
+    {
+      "h": "Comment jouer aux petits chevaux en ligne entre amis",
+      "ol": [
+        "Touchez « Jouer en ligne avec des amis » et choisissez 2, 3 ou 4 joueurs.",
+        "Touchez « Créer le lien d'invitation » et envoyez le lien par WhatsApp, Messenger ou une autre application.",
+        "Vos amis ouvrent le lien sur leur téléphone ou leur ordinateur. La partie commence dès que tout le monde est là.",
+        "Touchez « Chat vocal » en haut du jeu pour vous parler pendant la partie."
+      ],
+      "after": [
+        "Aucune application à installer, aucun compte à créer. Si quelqu'un recharge la page ou perd la connexion, il retrouve la même partie, au même point."
       ]
     },
     { "h": "Commandes", "controls": true },

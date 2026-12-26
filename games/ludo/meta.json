@@ -1,9 +1,17 @@
 {
   "slug": "ludo",
   "title": "Ludo",
-  "seoTitle": "Ludo – Play Ludo Online Free vs Computer or Friends",
-  "description": "Play Ludo online free: race your four tokens home and capture your rivals. Play the computer, or 2–4 friends by link with voice chat or on one device.",
+  "seoTitle": "Ludo Online with Friends – Free Multiplayer, No App",
+  "description": "Play Ludo online with friends: send a link and 2–4 players join on their own phones, with free voice chat. No app, no sign-up. Or play the computer.",
   "tagline": "Roll a six, race round the board, bring all four tokens home.",
+  "online": {
+    "button": "Play online with friends",
+    "sub": "2–4 players · voice chat · no app",
+    "cta": "Play Ludo with friends",
+    "inviteTitle": "Play Ludo with me!",
+    "inviteText": "Open the link and you are in the game. Everyone plays on their own phone, with no app and no sign-up.",
+    "homeFaq": ["Can I play online with my friends?", "Yes. Open Ludo, make an invite link and send it to one, two or three friends. Each of you plays on your own phone or computer, and you can talk to each other with voice chat."]
+  },
   "categories": [
     "board",
     "two-player",
@@ -35,7 +43,7 @@
     ]
   ],
   "added": "2026-12-05",
-  "updated": "2026-12-13",
+  "updated": "2026-12-26",
   "popularity": 95,
   "color": "#E5483B",
   "aka": [
@@ -55,6 +63,18 @@
       "p": [
         "Each player has four tokens waiting in their coloured base in a corner of the board. On your turn you roll the dice. You need a 6 to bring a token out onto your coloured start square; after that, every roll moves a token forward that many squares, clockwise round the board.",
         "Once a token has gone all the way round, it turns into the coloured lane that leads to the middle of the board. The first player to get all four tokens into the home triangle in the middle wins."
+      ]
+    },
+    {
+      "h": "How to play Ludo online with friends",
+      "ol": [
+        "Tap “Play online with friends” and choose 2, 3 or 4 players.",
+        "Tap “Make the invite link” and send the link by WhatsApp, Messenger or any other app.",
+        "Your friends open the link on their own phone or computer. The game starts as soon as everyone has joined.",
+        "Tap “Voice chat” at the top of the game to talk while you play."
+      ],
+      "after": [
+        "There is no app to install and no account to create. If someone reloads the page or loses the connection, they come back to the same game at the same point."
       ]
     },
     {

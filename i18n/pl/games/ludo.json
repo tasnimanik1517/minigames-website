@@ -1,9 +1,17 @@
 {
   "title": "Chińczyk",
   "aka": ["chińczyk online", "gra chińczyk", "chińczyk za darmo", "ludo", "ludo online", "ludo king", "chinczyk", "chińczyk z komputerem", "chińczyk dla 4 graczy"],
-  "seoTitle": "Chińczyk – graj online za darmo z komputerem lub znajomymi",
-  "description": "Graj w Chińczyka online za darmo: prowadź cztery pionki do domku i zbijaj rywali. Z komputerem, w 2–4 osoby przez link z czatem głosowym lub na jednym urządzeniu.",
+  "seoTitle": "Chińczyk online ze znajomymi – za darmo, bez aplikacji",
+  "description": "Graj w Chińczyka online ze znajomymi: wyślij link, a 2–4 graczy dołączy ze swoich telefonów. Darmowy czat głosowy, bez aplikacji. Albo zagraj z komputerem.",
   "tagline": "Wyrzuć szóstkę, obiegnij planszę i doprowadź wszystkie cztery pionki do domku.",
+  "online": {
+    "button": "Graj online ze znajomymi",
+    "sub": "2–4 graczy · czat głosowy · bez aplikacji",
+    "cta": "Zagraj w Chińczyka ze znajomymi",
+    "inviteTitle": "Zagraj ze mną w Chińczyka!",
+    "inviteText": "Otwórz link i już jesteś w grze. Każdy gra na swoim telefonie, bez aplikacji i bez rejestracji.",
+    "homeFaq": ["Czy mogę grać online ze znajomymi?", "Tak. Otwórz Chińczyka, utwórz link z zaproszeniem i wyślij go jednej, dwóm lub trzem osobom. Każdy gra na swoim telefonie lub komputerze, a rozmawiać możecie na czacie głosowym."]
+  },
   "time": "10–20 min",
   "lede": "Rodzinna gra planszowa, na której wszyscy się wychowali, za darmo w twojej przeglądarce. Rzucaj kostką, wyprowadzaj pionki szóstką, ścigaj się nimi dookoła planszy i doprowadź wszystkie cztery do domku przed innymi. Stań na pionku rywala i odeślij go do bazy albo schowaj się na gwiazdce, gdzie nikt cię nie ruszy. Graj z komputerem, z jednym lub trzema przeciwnikami, albo podawajcie sobie telefon we dwoje, troje lub czworo na jednym urządzeniu. Możesz też grać online ze znajomymi, każdy na swoim telefonie, i rozmawiać podczas gry na czacie głosowym.",
   "controls": [
@@ -18,6 +26,18 @@
       "p": [
         "Każdy gracz ma cztery pionki czekające w kolorowej bazie w rogu planszy. W swojej turze rzucasz kostką. Żeby wyprowadzić pionek na swoje kolorowe pole startowe, potrzebujesz szóstki; potem każdy rzut przesuwa pionek do przodu o tyle pól, ile wypadło, zgodnie z ruchem wskazówek zegara dookoła planszy.",
         "Gdy pionek obejdzie całą planszę, skręca w kolorową ścieżkę prowadzącą do środka planszy. Wygrywa gracz, który pierwszy wprowadzi wszystkie cztery pionki do domku – trójkąta na środku."
+      ]
+    },
+    {
+      "h": "Jak grać w Chińczyka online ze znajomymi",
+      "ol": [
+        "Stuknij „Graj online ze znajomymi” i wybierz 2, 3 lub 4 graczy.",
+        "Stuknij „Utwórz link z zaproszeniem” i wyślij link przez WhatsApp, Messenger lub dowolną inną aplikację.",
+        "Znajomi otwierają link na swoim telefonie lub komputerze. Gra zaczyna się, gdy wszyscy dołączą.",
+        "Stuknij „Czat głosowy” u góry gry, żeby rozmawiać podczas grania."
+      ],
+      "after": [
+        "Nie trzeba instalować aplikacji ani zakładać konta. Jeśli ktoś odświeży stronę lub straci połączenie, wraca do tej samej gry w tym samym miejscu."
       ]
     },
     { "h": "Sterowanie", "controls": true },
