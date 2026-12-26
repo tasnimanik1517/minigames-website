@@ -10,9 +10,17 @@
     "ludo king",
     "ludo de tabuleiro"
   ],
-  "seoTitle": "Ludo – Jogar Ludo Online Grátis contra o PC ou Amigos",
-  "description": "Jogue Ludo online grátis: leve seus quatro peões até a chegada e capture os rivais. Contra o computador, ou 2–4 amigos por link com chat de voz ou no mesmo aparelho.",
+  "seoTitle": "Ludo Online com Amigos – Jogar Grátis, Sem Baixar",
+  "description": "Jogue Ludo online com amigos: mande um link e 2–4 jogadores entram, cada um no seu celular, com chat de voz grátis. Sem app nem cadastro. Ou jogue contra o PC.",
   "tagline": "Tire um seis, dê a volta no tabuleiro, leve os quatro peões para casa.",
+  "online": {
+    "button": "Jogar online com amigos",
+    "sub": "2–4 jogadores · chat de voz · sem app",
+    "cta": "Jogar Ludo com amigos",
+    "inviteTitle": "Vem jogar Ludo comigo!",
+    "inviteText": "Abra o link e você já está na partida. Cada um joga no próprio celular, sem app e sem cadastro.",
+    "homeFaq": ["Posso jogar online com meus amigos?", "Sim. Abra o Ludo, crie um link de convite e mande para um, dois ou três amigos. Cada um joga no próprio celular ou computador, e vocês podem conversar pelo chat de voz."]
+  },
   "time": "10–20 min",
   "lede": "O jogo de tabuleiro de família com que todo mundo cresceu, grátis no seu navegador. Role o dado, tire seus peões da base com um seis, corra com eles pelo tabuleiro e leve os quatro até a chegada antes de todo mundo. Caia em cima de um rival e mande ele de volta para a base, ou se esconda numa estrela onde ninguém pode te pegar. Jogue contra o computador, contra um ou três adversários, ou passe o celular entre dois, três ou quatro amigos no mesmo aparelho. Você também pode jogar online com amigos, cada um no próprio celular, e conversar pelo chat de voz enquanto jogam.",
   "controls": [
@@ -39,6 +47,18 @@
       "p": [
         "Cada jogador tem quatro peões esperando na sua base colorida, num canto do tabuleiro. Na sua vez, você rola o dado. É preciso tirar 6 para colocar um peão na sua casa de saída colorida; depois disso, cada rolagem faz um peão andar esse número de casas, no sentido horário, em volta do tabuleiro.",
         "Quando um peão dá a volta completa, ele entra no corredor colorido que leva ao centro do tabuleiro. O primeiro jogador a levar os quatro peões para o triângulo de chegada, no centro, vence."
+      ]
+    },
+    {
+      "h": "Como jogar Ludo online com amigos",
+      "ol": [
+        "Toque em “Jogar online com amigos” e escolha 2, 3 ou 4 jogadores.",
+        "Toque em “Criar o link de convite” e mande o link por WhatsApp, Messenger ou qualquer outro app.",
+        "Seus amigos abrem o link no próprio celular ou computador. A partida começa assim que todos entrarem.",
+        "Toque em “Chat de voz” no alto do jogo para conversar enquanto jogam."
+      ],
+      "after": [
+        "Não precisa instalar app nem criar conta. Se alguém recarregar a página ou perder a conexão, volta para a mesma partida, no mesmo ponto."
       ]
     },
     {

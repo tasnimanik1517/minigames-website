@@ -11,6 +11,17 @@
   "seoTitle": "Ludo online barátokkal – Ingyen, app nélkül",
   "description": "Játssz Ludót online a barátaiddal: küldj egy linket, és 2–4 játékos lép be a saját telefonjáról, hangcsevegéssel. App nélkül, vagy a gép ellen.",
   "tagline": "Dobj 6-ost, fuss körbe a táblán, és vidd haza mind a négy bábudat.",
+  "online": {
+    "button": "Játssz online barátokkal",
+    "sub": "2–4 játékos · hangcsevegés · app nélkül",
+    "cta": "Ludózz a barátaiddal",
+    "inviteTitle": "Gyere ludózni velem!",
+    "inviteText": "Nyisd meg a linket, és már benne is vagy a játékban. Mindenki a saját telefonján játszik, app és regisztráció nélkül.",
+    "homeFaq": [
+      "Játszhatok online a barátaimmal?",
+      "Igen. Nyisd meg a Ludót, készíts egy meghívólinket, és küldd el egy, két vagy három barátodnak. Mindenki a saját telefonján vagy számítógépén játszik, és hangcsevegéssel beszélgethettek is."
+    ]
+  },
   "time": "10–20 perc",
   "lede": "A családi társasjáték, amelyen mindenki felnőtt, ingyen a böngésződben. Dobj a kockával, hatossal hozd ki a bábuidat, futtasd körbe őket a táblán, és vidd haza mind a négyet mindenki más előtt. Lépj rá egy ellenfélre, és küldd vissza a bázisára, vagy bújj meg egy csillagon, ahol senki sem érhet hozzád. Játssz a számítógép ellen egy vagy három ellenféllel, vagy add körbe a telefont két, három vagy négy barát között. Online is játszhatsz a barátaiddal, mindenki a saját telefonján, és játék közben hangcsevegéssel beszélgethettek.",
   "controls": [
@@ -37,6 +48,18 @@
       "p": [
         "Minden játékosnak négy bábuja vár a saját színű bázisán, a tábla egyik sarkában. A körödben dobsz a kockával. Ahhoz, hogy egy bábut kihozz a színes startmezőre, 6-os kell. Utána minden dobással egy bábu lép annyi mezőt az óramutató járása szerint, amennyit dobtál.",
         "Ha egy bábu körbeért, befordul a középre vezető színes sávba. Az nyer, aki elsőként viszi be mind a négy bábuját a középen lévő célháromszögbe."
+      ]
+    },
+    {
+      "h": "Így ludózhatsz online a barátaiddal",
+      "ol": [
+        "Koppints a „Játssz online barátokkal” gombra, és válassz 2, 3 vagy 4 játékost.",
+        "Koppints a „Meghívólink készítése” gombra, és küldd el a linket WhatsAppon, Messengeren vagy bármelyik más alkalmazásban.",
+        "A barátaid a saját telefonjukon vagy számítógépükön nyitják meg a linket. A játék elindul, amint mindenki csatlakozott.",
+        "Koppints a játék tetején a „Hangcsevegés” gombra, hogy játék közben beszélgessetek."
+      ],
+      "after": [
+        "Nem kell appot telepíteni, és fiók sem kell. Ha valaki újratölti az oldalt, vagy megszakad a kapcsolata, ugyanabba a játékba, ugyanoda tér vissza."
       ]
     },
     {

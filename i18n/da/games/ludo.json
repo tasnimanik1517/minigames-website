@@ -11,6 +11,17 @@
   "seoTitle": "Ludo online med venner – Gratis og uden app",
   "description": "Spil Ludo online med venner: send et link, så er 2–4 spillere med på deres egen mobil, med gratis stemmechat. Ingen app. Eller spil mod computeren.",
   "tagline": "Slå en sekser, løb rundt på brættet, og få alle fire brikker hjem.",
+  "online": {
+    "button": "Spil online med venner",
+    "sub": "2–4 spillere · stemmechat · ingen app",
+    "cta": "Spil Ludo med venner",
+    "inviteTitle": "Spil Ludo med mig!",
+    "inviteText": "Åbn linket, så er du med i spillet. Alle spiller på deres egen mobil, uden app og uden tilmelding.",
+    "homeFaq": [
+      "Kan jeg spille online med mine venner?",
+      "Ja. Åbn Ludo, lav et invitationslink, og send det til én, to eller tre venner. I spiller hver på jeres egen mobil eller computer, og I kan snakke sammen i stemmechatten."
+    ]
+  },
   "time": "10–20 min",
   "lede": "Familiespillet, som alle er vokset op med, gratis i din browser. Slå med terningen, få dine brikker ud med en sekser, løb rundt på brættet, og få alle fire hjem før de andre. Land på en modstander, og send brikken hjem igen, eller gem dig på en stjerne, hvor ingen kan røre dig. Spil mod computeren, med én eller tre modstandere, eller giv mobilen videre mellem to, tre eller fire venner. I kan også spille online, hver på jeres egen mobil, og snakke sammen i stemmechatten imens.",
   "controls": [
@@ -37,6 +48,18 @@
       "p": [
         "Hver spiller har fire brikker, der venter i deres farvede hjem i et hjørne af brættet. Når det er din tur, slår du med terningen. Du skal bruge en 6’er for at få en brik ud på dit farvede startfelt; derefter flytter hvert slag en brik så mange felter frem, med uret rundt om brættet.",
         "Når en brik er nået hele vejen rundt, drejer den ind på den farvede bane, der fører ind til midten. Den første, der får alle fire brikker ind i trekanten i midten, vinder."
+      ]
+    },
+    {
+      "h": "Sådan spiller du Ludo online med venner",
+      "ol": [
+        "Tryk på “Spil online med venner”, og vælg 2, 3 eller 4 spillere.",
+        "Tryk på “Lav invitationslinket”, og send linket via WhatsApp, Messenger eller en anden app.",
+        "Dine venner åbner linket på deres egen mobil eller computer. Spillet starter, så snart alle er med.",
+        "Tryk på “Stemmechat” øverst i spillet for at snakke, mens I spiller."
+      ],
+      "after": [
+        "Du skal hverken installere en app eller oprette en konto. Hvis nogen genindlæser siden eller mister forbindelsen, kommer de tilbage til samme spil på samme sted."
       ]
     },
     {

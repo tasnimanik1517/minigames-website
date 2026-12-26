@@ -10,6 +10,17 @@
   "seoTitle": "Ludo online cu prietenii – gratis, fără aplicație",
   "description": "Joacă Ludo online cu prietenii: trimite un link și 2–4 jucători intră de pe telefonul lor, cu chat vocal. Fără aplicație. Sau joacă cu calculatorul.",
   "tagline": "Dă un șase, ocolește tabla, adu toți pionii acasă.",
+  "online": {
+    "button": "Joacă online cu prietenii",
+    "sub": "2–4 jucători · chat vocal · fără aplicație",
+    "cta": "Joacă Ludo cu prietenii",
+    "inviteTitle": "Joacă Ludo cu mine!",
+    "inviteText": "Deschide linkul și ești în joc. Fiecare joacă pe telefonul lui, fără aplicație și fără cont.",
+    "homeFaq": [
+      "Pot juca online cu prietenii mei?",
+      "Da. Deschide Ludo, creează un link de invitație și trimite-l unuia, la doi sau la trei prieteni. Fiecare joacă pe telefonul sau calculatorul lui și puteți vorbi între voi prin chat vocal."
+    ]
+  },
   "time": "10–20 min",
   "lede": "Jocul de societate cu care au crescut generații întregi, gratis în browserul tău. Aruncă zarul, scoate pionii cu un șase, aleargă în jurul tablei și adu-i pe toți patru acasă înaintea celorlalți. Cazi peste pionul unui adversar și îl trimiți în bază sau te adăpostești pe o stea, unde nimeni nu te atinge. Joacă împotriva calculatorului, cu unul sau trei adversari, sau dați telefonul din mână în mână între doi, trei ori patru prieteni. Se poate și online, fiecare pe telefonul lui, vorbind prin chat vocal.",
   "controls": [
@@ -36,6 +47,18 @@
       "p": [
         "Fiecare jucător are patru pioni care așteaptă în baza colorată din colțul tablei. Când îți vine rândul, arunci zarul. Ca să scoți un pion pe pătratul tău colorat de start ai nevoie de un 6; apoi fiecare aruncare mută un pion înainte cu atâtea pătrate, în sensul acelor de ceasornic, în jurul tablei.",
         "După ce a ocolit tabla, pionul intră pe culoarul colorat spre centru. Câștigă primul jucător care își duce toți cei patru pioni în triunghiul de acasă, din mijloc."
+      ]
+    },
+    {
+      "h": "Cum joci Ludo online cu prietenii",
+      "ol": [
+        "Apasă „Joacă online cu prietenii” și alege 2, 3 sau 4 jucători.",
+        "Apasă „Creează linkul de invitație” și trimite linkul pe WhatsApp, Messenger sau orice altă aplicație.",
+        "Prietenii deschid linkul pe telefonul sau calculatorul lor. Jocul pornește imediat ce au intrat toți.",
+        "Apasă „Chat vocal” în partea de sus a jocului ca să vorbiți în timp ce jucați."
+      ],
+      "after": [
+        "Nu ai nicio aplicație de instalat și niciun cont de creat. Dacă cineva reîncarcă pagina sau pierde conexiunea, revine în același joc, în același punct."
       ]
     },
     {

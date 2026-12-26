@@ -37,7 +37,15 @@ language, released or not. A language is built only once it has its `ui.json` an
 }
 ```
 
-Sections keep the English keys: `h` (heading), `p` (paragraphs), `ol`/`ul` (lists), `dl`
+`ludo.json` also has `online` (the same keys as in `games/ludo/meta.json`): the texts of its online mode on
+the home page, the button under the game, the link preview card and the invite. `online.button` and
+`online.sub` must read the same as those two texts in `ingame.json`, and the steps in the "online with
+friends" section name the buttons exactly as `ingame.json` does. Then make the card:
+`node tools/online-cards.mjs <code>` (without the texts or the card, the language is built
+without the online extras).
+
+Sections keep the English keys: `h` (heading), `p` (paragraphs), `ol`/`ul` (lists), `after`
+(paragraphs below a list), `dl`
 (pairs), `table` (`head` and `rows`), `faq` (question/answer pairs) and `"controls": true`
 (the controls table is filled from `controls`). `[[slug]]` and `[[cat:slug|label]]` are links: keep
 them exactly, translate only the label after `|`. `[[slug]]` with no label shows the game's name in

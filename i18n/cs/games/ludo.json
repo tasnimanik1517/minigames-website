@@ -10,6 +10,17 @@
   "seoTitle": "Ludo online s přáteli – zdarma a bez aplikace",
   "description": "Hraj Ludo online s přáteli: pošli odkaz a 2–4 hráči se připojí ze svých mobilů, s hlasovým chatem. Bez aplikace. Nebo hraj proti počítači.",
   "tagline": "Hoď šestku, oběhni plán, doveď všechny figurky domů.",
+  "online": {
+    "button": "Hrát online s přáteli",
+    "sub": "2–4 hráči · hlasový chat · bez aplikace",
+    "cta": "Zahraj si Ludo s přáteli",
+    "inviteTitle": "Zahraj si se mnou Ludo!",
+    "inviteText": "Otevři odkaz a jsi ve hře. Každý hraje na svém mobilu, bez aplikace a bez registrace.",
+    "homeFaq": [
+      "Můžu hrát online s přáteli?",
+      "Ano. Otevři Ludo, vytvoř odkaz s pozvánkou a pošli ho jednomu, dvěma nebo třem přátelům. Každý hraje na svém mobilu nebo počítači a můžete si povídat přes hlasový chat."
+    ]
+  },
   "time": "10–20 min",
   "lede": "Rodinná desková hra, na které vyrostly celé generace, zdarma v tvém prohlížeči. Házej kostkou, šestkou nasaď figurku, oběhni plán a doveď všechny čtyři domů dřív než ostatní. Stoupni na soupeřovu figurku a pošleš ji do domečku, nebo se schovej na hvězdě, kde na tebe nikdo nemůže. Hraj proti počítači s jedním nebo třemi soupeři, nebo si předávejte mobil ve dvou, třech či čtyřech. Jde to i online, každý na svém mobilu a s povídáním přes hlasový chat.",
   "controls": [
@@ -36,6 +47,18 @@
       "p": [
         "Každý hráč má čtyři figurky, které čekají v barevném domečku v rohu plánu. Když jsi na tahu, hodíš kostkou. K nasazení figurky na barevné startovní pole potřebuješ 6; potom každý hod posune jednu figurku o tolik polí dopředu, po směru hodinových ručiček kolem plánu.",
         "Po oběhnutí plánu figurka odbočí na barevnou cestu ke středu. Vyhrává hráč, který první dovede všechny čtyři figurky do cílového trojúhelníku uprostřed."
+      ]
+    },
+    {
+      "h": "Jak hrát Ludo online s přáteli",
+      "ol": [
+        "Klepni na „Hrát online s přáteli“ a vyber 2, 3 nebo 4 hráče.",
+        "Klepni na „Vytvořit odkaz s pozvánkou“ a pošli odkaz přes WhatsApp, Messenger nebo jinou aplikaci.",
+        "Přátelé otevřou odkaz na svém mobilu nebo počítači. Hra začne, jakmile se všichni připojí.",
+        "Klepni nahoře ve hře na „Hlasový chat“ a při hře si povídejte."
+      ],
+      "after": [
+        "Žádnou aplikaci neinstaluješ a žádný účet nezakládáš. Když někdo načte stránku znovu nebo ztratí spojení, vrátí se do stejné hry na stejné místo."
       ]
     },
     {

@@ -110,6 +110,11 @@ function loadLanguage(L) {
     for (const m of JSON.stringify(x).matchAll(LINK)) {
       if (m[1] ? !categoryBySlug[m[2]] : !allGames.some(g => g.slug === m[2])) errors.push(`${where}: link to unknown ${m[1] ? 'category' : 'game'} "${m[2]}"`);
     }
+    // Without all its "online" texts and its preview card, a language shows the game without the online extras.
+    if (en.online && !(x.online && Object.keys(en.online).every(k => x.online[k]) && fs.existsSync(path.join(ROOT, 'public', slug, `online-${L.code}.jpg`)))) {
+      console.log(`${where}: "online" texts or public/${slug}/online-${L.code}.jpg missing, built without them (see i18n/README.md)`);
+      delete x.online;
+    }
     tr[slug] = x;
   }
   let ingame = {};
@@ -133,7 +138,7 @@ function languageView(L) {
   const list = L.code === 'en' ? games : games.filter(g => L.tr[g.slug]).map(g => {
     const x = L.tr[g.slug];
     return { ...g, title: x.title, shortTitle: x.shortTitle, seoTitle: x.seoTitle, description: x.description, tagline: x.tagline,
-      lede: x.lede, sections: x.sections, controls: x.controls, time: x.time || g.time, aka: x.aka || [], enTitle: g.title };
+      lede: x.lede, sections: x.sections, controls: x.controls, online: x.online, time: x.time || g.time, aka: x.aka || [], enTitle: g.title };
   });
   // English category descriptions are put together from the intro; the intro's first sentence is left
   // out when it would push the description past 160 characters (search results cut it there).

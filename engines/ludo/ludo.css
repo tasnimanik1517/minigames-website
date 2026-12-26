@@ -56,6 +56,11 @@
 .ld-face i.on { background: #1E2433; box-shadow: inset 0 1px 1px rgba(255, 255, 255, .3); }
 .ld-face.is-idle i.on { opacity: .28; }
 .ld-crown { width: 58px; height: 58px; border-radius: 50%; display: grid; place-items: center; font-size: 32px; background: #FFE9B0; }
+/* a card taller than a small phone's frame scrolls from its top instead of losing it */
+.ld .mg-overlay > .mg-card { margin: auto; }
+/* the main button of the start card: online play with friends */
+.ld-online { display: grid; gap: 3px; justify-items: center; width: 100%; max-width: 320px; padding: 11px 16px; line-height: 1.2; }
+.ld-online small { font-size: 12.5px; font-weight: 650; }
 .ld-spark { position: absolute; width: 8px; height: 8px; margin: -4px 0 0 -4px; border-radius: 50%; z-index: 20; pointer-events: none; animation: ld-spark .65s ease-out forwards; }
 
 @keyframes ld-bob { 0%, 100% { transform: scale(var(--s)) translateY(0); } 50% { transform: scale(var(--s)) translateY(-14%); } }

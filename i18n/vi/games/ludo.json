@@ -1,9 +1,17 @@
 {
   "title": "Cờ Cá Ngựa",
   "aka": ["cờ cá ngựa online", "chơi cờ cá ngựa", "cờ cá ngựa với máy", "cờ cá ngựa 4 người", "ludo", "ludo online", "ludo king", "cờ ludo"],
-  "seoTitle": "Cờ Cá Ngựa – Chơi Ludo Online Miễn Phí với Máy hoặc Bạn Bè",
-  "description": "Chơi Cờ Cá Ngựa miễn phí: đưa bốn quân về chuồng và đá quân đối thủ. Đấu với máy, với 2–4 bạn qua link kèm trò chuyện thoại, hoặc trên một máy.",
+  "seoTitle": "Cờ Cá Ngựa Online với Bạn Bè – Chơi Ludo Miễn Phí",
+  "description": "Chơi Cờ Cá Ngựa online với bạn bè: gửi link, 2–4 người vào chơi trên điện thoại của mình, trò chuyện thoại miễn phí. Không cần ứng dụng. Hoặc đấu với máy.",
   "tagline": "Gieo được 6, chạy quanh bàn cờ, đưa cả bốn quân về đích.",
+  "online": {
+    "button": "Chơi trực tuyến cùng bạn bè",
+    "sub": "2–4 người · trò chuyện thoại · không cần app",
+    "cta": "Chơi Cờ Cá Ngựa cùng bạn bè",
+    "inviteTitle": "Chơi Cờ Cá Ngựa với mình nhé!",
+    "inviteText": "Mở link là vào ván ngay. Mỗi người chơi trên điện thoại của mình, không cần ứng dụng, không cần đăng ký.",
+    "homeFaq": ["Có chơi trực tuyến với bạn bè được không?", "Được. Mở Cờ Cá Ngựa, tạo link mời rồi gửi cho một, hai hoặc ba người bạn. Mỗi người chơi trên điện thoại hoặc máy tính của mình, và các bạn có thể nói chuyện qua trò chuyện thoại."]
+  },
   "time": "10–20 phút",
   "lede": "Trò chơi bàn cờ gia đình mà ai cũng từng chơi hồi nhỏ, miễn phí ngay trên trình duyệt. Gieo xúc xắc, ra quân bằng một con 6, chạy vòng quanh bàn cờ và đưa cả bốn quân về đích trước mọi người. Đứng đúng ô quân đối thủ là đá nó về chuồng, hoặc nấp trên ô ngôi sao nơi không ai đụng được bạn. Đấu với máy, một hoặc ba đối thủ, hoặc chuyền điện thoại cho hai, ba hay bốn người bạn trên cùng một thiết bị. Bạn cũng có thể chơi trực tuyến với bạn bè, mỗi người trên điện thoại của mình, và nói chuyện qua trò chuyện thoại trong lúc chơi.",
   "controls": [
@@ -18,6 +26,18 @@
       "p": [
         "Mỗi người có bốn quân chờ trong chuồng cùng màu ở một góc bàn cờ. Đến lượt, bạn gieo xúc xắc. Bạn cần một con 6 để đưa quân ra ô xuất phát cùng màu; sau đó, mỗi lần gieo sẽ đưa một quân đi tới đúng bấy nhiêu ô, theo chiều kim đồng hồ quanh bàn cờ.",
         "Khi một quân đã đi hết một vòng, nó rẽ vào đường màu dẫn vào giữa bàn cờ. Người đầu tiên đưa được cả bốn quân vào tam giác đích ở giữa sẽ thắng."
+      ]
+    },
+    {
+      "h": "Cách chơi Cờ Cá Ngựa online với bạn bè",
+      "ol": [
+        "Chạm vào “Chơi trực tuyến cùng bạn bè” rồi chọn 2, 3 hoặc 4 người chơi.",
+        "Chạm vào “Tạo link mời” rồi gửi link qua Zalo, Messenger hoặc bất kỳ ứng dụng nào khác.",
+        "Bạn bè mở link trên điện thoại hoặc máy tính của họ. Ván chơi bắt đầu ngay khi mọi người đã vào đủ.",
+        "Chạm vào “Trò chuyện thoại” ở phía trên trò chơi để vừa chơi vừa nói chuyện."
+      ],
+      "after": [
+        "Không cần cài ứng dụng, không cần tạo tài khoản. Nếu ai đó tải lại trang hoặc mất kết nối, họ sẽ quay lại đúng ván đó, đúng chỗ đang chơi."
       ]
     },
     { "h": "Cách điều khiển", "controls": true },

@@ -11,6 +11,17 @@
   "seoTitle": "Ludo online med kompisar – Gratis, utan app",
   "description": "Spela Ludo online med kompisar: skicka en länk så är 2–4 spelare med på sina egna mobiler, med gratis röstchatt. Ingen app. Eller spela mot datorn.",
   "tagline": "Slå en sexa, spring runt brädet och få hem alla fyra pjäserna.",
+  "online": {
+    "button": "Spela online med kompisar",
+    "sub": "2–4 spelare · röstchatt · ingen app",
+    "cta": "Spela Ludo med kompisar",
+    "inviteTitle": "Spela Ludo med mig!",
+    "inviteText": "Öppna länken så är du med i spelet. Alla spelar på sin egen mobil, utan app och utan registrering.",
+    "homeFaq": [
+      "Kan jag spela online med mina kompisar?",
+      "Ja. Öppna Ludo, skapa en inbjudningslänk och skicka den till en, två eller tre kompisar. Alla spelar på sin egen mobil eller dator, och ni kan prata med varandra i röstchatten."
+    ]
+  },
   "time": "10–20 min",
   "lede": "Familjespelet som alla har vuxit upp med, gratis i din webbläsare. Slå tärningen, få ut dina pjäser med en sexa, spring runt brädet och få hem alla fyra före de andra. Hamna på en motståndare och skicka hem pjäsen till boet, eller göm dig på en stjärna där ingen kan röra dig. Spela mot datorn, med en eller tre motståndare, eller skicka runt mobilen mellan två, tre eller fyra kompisar. Ni kan också spela online, var och en på sin egen mobil, och prata i röstchatten under tiden.",
   "controls": [
@@ -37,6 +48,18 @@
       "p": [
         "Varje spelare har fyra pjäser som väntar i sitt färgade bo i ett hörn av brädet. När det är din tur slår du tärningen. Du behöver en 6:a för att få ut en pjäs på din färgade startruta; därefter flyttar varje slag en pjäs så många rutor framåt, medurs runt brädet.",
         "När en pjäs har gått hela varvet svänger den in på den färgade banan som leder mot mitten. Den som först får in alla fyra pjäserna i triangeln i mitten vinner."
+      ]
+    },
+    {
+      "h": "Så spelar du Ludo online med kompisar",
+      "ol": [
+        "Tryck på ”Spela online med kompisar” och välj 2, 3 eller 4 spelare.",
+        "Tryck på ”Skapa inbjudningslänken” och skicka länken via WhatsApp, Messenger eller någon annan app.",
+        "Dina kompisar öppnar länken på sin egen mobil eller dator. Spelet startar så fort alla är med.",
+        "Tryck på ”Röstchatt” högst upp i spelet för att prata medan ni spelar."
+      ],
+      "after": [
+        "Du behöver varken installera en app eller skapa ett konto. Om någon laddar om sidan eller tappar anslutningen kommer hen tillbaka till samma spel på samma ställe."
       ]
     },
     {

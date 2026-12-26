@@ -11,6 +11,17 @@
   "seoTitle": "Ludo Online dengan Kawan – Percuma, Tanpa Aplikasi",
   "description": "Main Ludo dalam talian dengan kawan: hantar pautan, 2–4 pemain sertai di telefon sendiri dengan sembang suara. Tanpa aplikasi, atau lawan komputer.",
   "tagline": "Baling enam, lumba keliling papan, bawa semua buah pulang.",
+  "online": {
+    "button": "Main dalam talian dengan kawan-kawan",
+    "sub": "2–4 pemain · sembang suara · tanpa aplikasi",
+    "cta": "Main Ludo dengan kawan",
+    "inviteTitle": "Jom main Ludo dengan saya!",
+    "inviteText": "Buka pautan dan anda terus masuk ke permainan. Semua orang bermain di telefon sendiri, tanpa aplikasi dan tanpa daftar.",
+    "homeFaq": [
+      "Bolehkah saya bermain dalam talian dengan kawan-kawan?",
+      "Ya. Buka Ludo, buat pautan jemputan dan hantar kepada seorang, dua atau tiga kawan. Setiap orang bermain di telefon atau komputer sendiri, dan anda boleh berbual melalui sembang suara."
+    ]
+  },
   "time": "10–20 minit",
   "lede": "Permainan papan keluarga yang semua orang membesar dengannya, percuma dalam pelayar anda. Baling dadu, keluarkan buah dengan angka enam, lumba mengelilingi papan dan bawa keempat-empatnya pulang sebelum orang lain. Mendarat di atas lawan untuk menghantarnya balik ke pangkalan, atau berlindung di atas bintang di mana tiada siapa boleh menyentuh anda. Lawan komputer, seorang atau tiga lawan, atau hulurkan telefon antara dua, tiga atau empat kawan pada satu peranti. Anda juga boleh bermain dalam talian dengan kawan, masing-masing di telefon sendiri, sambil berbual melalui sembang suara.",
   "controls": [
@@ -37,6 +48,18 @@
       "p": [
         "Setiap pemain ada empat buah yang menunggu di pangkalan berwarna di sudut papan. Pada giliran anda, baling dadu. Anda perlukan 6 untuk mengeluarkan buah ke petak mula berwarna; selepas itu setiap balingan menggerakkan satu buah ke hadapan sebanyak itu, ikut arah jam mengelilingi papan.",
         "Apabila satu buah sudah mengelilingi papan, ia masuk ke lorong berwarna yang menuju ke tengah. Pemain pertama yang membawa keempat-empat buah ke segi tiga rumah di tengah menang."
+      ]
+    },
+    {
+      "h": "Cara bermain Ludo dalam talian dengan kawan",
+      "ol": [
+        "Ketik “Main dalam talian dengan kawan-kawan” dan pilih 2, 3 atau 4 pemain.",
+        "Ketik “Buat pautan jemputan” dan hantar pautan melalui WhatsApp, Telegram atau aplikasi lain.",
+        "Kawan-kawan membuka pautan di telefon atau komputer sendiri. Permainan bermula sebaik sahaja semua orang menyertai.",
+        "Ketik “Sembang suara” di bahagian atas permainan untuk berbual sambil bermain."
+      ],
+      "after": [
+        "Tiada aplikasi untuk dipasang dan tiada akaun untuk dibuat. Jika seseorang memuat semula halaman atau terputus sambungan, dia kembali ke permainan yang sama di tempat yang sama."
       ]
     },
     {

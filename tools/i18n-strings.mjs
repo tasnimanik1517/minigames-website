@@ -23,7 +23,7 @@ const NOTTEXT = /^\(.*:.*\)$|^use strict$|^[a-z0-9]+(-[a-z0-9{}]+)+( [a-z0-9{}-]
 function keep(s) {
   const t = s.trim();
   if (NOTTEXT.test(t)) return false;
-  if (CAPS.test(t) || /^\d+ \p{L}{2}/u.test(t) && !/[{}<>;=]/.test(t)) return true;
+  if (CAPS.test(t) || /^\d+(?:–\d+)? \p{L}{2}/u.test(t) && !/[{}<>;=]/.test(t)) return true;
   if (t.length < 2 || !/\p{L}{2}/u.test(t)) return false;
   if (CODEY.test(t)) return false;
   if (!/\s/.test(t) && !/^[A-Z][a-z’']+[!?.]?$/.test(t) && !/^[A-Z][a-z]+([A-Z][a-z]+)?$/.test(t)) return false;

@@ -87,6 +87,7 @@
     if (d.type === 'theme') applyTheme(d.theme);
     else if (d.type === 'pause') firePause();
     else if (d.type === 'resume') fireResume();
+    else if (d.type === 'online') { if (playOnline) playOnline(); } // the online button under the game
     else if (d.type === 'key' && d.key) {
       // Keys pressed on the host page while the game is the main focus are forwarded here.
       document.dispatchEvent(new KeyboardEvent('keydown', { key: d.key, code: d.code || '', bubbles: true, cancelable: true }));
@@ -141,6 +142,20 @@
     try { v = moved ? moved[1] : sessionStorage.getItem(k); if (!v) v = randCode(20); sessionStorage.setItem(k, v); } catch (e) { v = v || (moved ? moved[1] : randCode(20)); }
     return v;
   }
+  var playOnline = null; // opens the game's own online screen, see MG.onPlayOnline
+  /** True when the page was opened at /<game>/#online (the home page links there). The mark is then taken
+   *  off the address, so a reload or a copied address opens the game as usual. */
+  function openedOnline() {
+    var w = window; try { if (inFrame) w = window.parent; void w.location.hash; } catch (e) { w = window; }
+    try {
+      if (w.location.hash !== '#online') return false;
+      w.history.replaceState(w.history.state, '', w.location.pathname + w.location.search);
+      return true;
+    } catch (e) { return false; }
+  }
+  function pageMeta(name) { // text the game's page carries in the language being played
+    try { var m = window.parent.document.querySelector('meta[name="' + name + '"]'); return m ? m.content : ''; } catch (e) { return ''; }
+  }
   var roomMatch = /[?&]room=([A-Za-z0-9]{4,8})/.exec(pageSearch()) || /\/join\/([A-Za-z0-9]{4,8})\/?$/.exec(pagePath());
 
   function online(cfg) {
@@ -186,7 +201,7 @@
       var row = h('div', { class: 'mg-row' }, copy);
       if (navigator.share) {
         var sh = h('button', { class: 'mg-btn is-small is-secondary', type: 'button', text: 'Share' });
-        sh.addEventListener('click', function () { navigator.share({ title: cfg.what || document.title, text: 'Play ' + (cfg.what || 'a game') + ' with me!', url: api.link }).catch(function () {}); });
+        sh.addEventListener('click', function () { navigator.share({ title: cfg.what || document.title, text: pageMeta('mg:invite-title') || 'Play ' + (cfg.what || 'a game') + ' with me!', url: api.link }).catch(function () {}); });
         row.append(sh);
       }
       var need = n - api.players.length;
@@ -806,6 +821,9 @@
     online: online,
     /** Voice chat for an online game: MG.voice(net, { root }) -> { el, leave }. See voice() above. */
     voice: voice,
+    /** Registers the function that opens the game's "play online" screen: the button on the game's page calls it. */
+    onPlayOnline: function (cb) { playOnline = cb; },
+    openedOnline: openedOnline,
     /** The "Play online" chip that sits next to the options chip. */
     onlineButton: function (onClick) {
       var b = MG.h('button', { class: 'mg-chip is-online', type: 'button', 'aria-label': 'Play online with a friend',

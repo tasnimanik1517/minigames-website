@@ -58,6 +58,7 @@ for (const code of codes) {
     let x; try { x = rj(`${dir}/${w}`); } catch (e) { out.push(`${w}: ${e.message}`); continue; }
     const en = rj(`games/${slug}/meta.json`);
     for (const k of ['title', 'seoTitle', 'description', 'tagline', 'lede', 'time', 'aka', 'controls', 'sections']) if (x[k] === undefined || x[k] === '' || (Array.isArray(x[k]) && !x[k].length)) out.push(`${w}: missing "${k}"`);
+    if (en.online) for (const k of Object.keys(en.online)) if (!x.online || !x.online[k]) out.push(`${w}: missing "online.${k}"`);
     if (len(x.seoTitle) > 65) warn.push(`${w}: seoTitle is ${len(x.seoTitle)} characters (aim for 60 or fewer)`);
     if (len(x.description) > 165) out.push(`${w}: description is ${len(x.description)} characters (165 at most, aim for 150)`);
     if (Array.isArray(x.controls) && x.controls.length !== en.controls.length) out.push(`${w}: ${x.controls.length} controls, English has ${en.controls.length}`);
@@ -66,7 +67,7 @@ for (const code of codes) {
       if (x.sections.length !== en.sections.length) out.push(`${w}: ${x.sections.length} sections, English has ${en.sections.length}`);
       x.sections.forEach((s, i) => {
         const e = en.sections[i] || {};
-        const kinds = o => ['p', 'ol', 'ul', 'dl', 'table', 'faq', 'controls'].filter(k => o[k]).join('+');
+        const kinds = o => ['p', 'ol', 'ul', 'dl', 'table', 'faq', 'controls', 'after'].filter(k => o[k]).join('+');
         if (kinds(s) !== kinds(e)) out.push(`${w}: section ${i + 1} has ${kinds(s) || 'nothing'}, English has ${kinds(e)}`);
         if (!s.h) out.push(`${w}: section ${i + 1} has no heading "h"`);
       });

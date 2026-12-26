@@ -11,6 +11,17 @@
   "seoTitle": "Ludo netissä kavereiden kanssa – Ilmaiseksi, ei sovellusta",
   "description": "Pelaa Ludoa netissä kavereiden kanssa: lähetä linkki, ja 2–4 pelaajaa liittyy omalla puhelimellaan äänipuhelun kera. Tai pelaa tietokonetta vastaan.",
   "tagline": "Heitä 6, kierrä lauta ja vie kaikki neljä nappulaa kotiin.",
+  "online": {
+    "button": "Pelaa netissä kavereiden kanssa",
+    "sub": "2–4 pelaajaa · äänipuhelu · ei sovellusta",
+    "cta": "Pelaa Ludoa kavereiden kanssa",
+    "inviteTitle": "Pelaa Ludoa kanssani!",
+    "inviteText": "Avaa linkki, niin olet pelissä. Jokainen pelaa omalla puhelimellaan ilman sovellusta ja rekisteröitymistä.",
+    "homeFaq": [
+      "Voinko pelata netissä kavereideni kanssa?",
+      "Kyllä. Avaa Ludo, luo kutsulinkki ja lähetä se yhdelle, kahdelle tai kolmelle kaverille. Jokainen pelaa omalla puhelimellaan tai tietokoneellaan, ja voitte jutella äänipuhelussa."
+    ]
+  },
   "time": "10–20 min",
   "lede": "Koko perheen lautapeli, jonka parissa kaikki kasvoivat, ilmaiseksi selaimessasi. Heitä noppaa, tuo nappulasi peliin kutosella, kierrä lauta ja vie kaikki neljä kotiin ennen muita. Osu vastustajaan ja lähetä hänet lähtöpesään, tai piiloudu tähdelle, jossa kukaan ei voi koskea sinuun. Pelaa tietokonetta vastaan, yhtä tai kolmea vastustajaa, tai anna puhelimen kiertää kahden, kolmen tai neljän kaverin kesken. Voit pelata kavereiden kanssa myös netissä, jokainen omalla puhelimellaan, ja jutella äänipuhelussa pelatessa.",
   "controls": [
@@ -37,6 +48,18 @@
       "p": [
         "Jokaisella pelaajalla on neljä nappulaa, jotka odottavat omanvärisessä lähtöpesässä laudan kulmassa. Vuorollasi heität noppaa. Tarvitset 6:n, jotta nappula pääsee värilliseen lähtöruutuun. Sen jälkeen jokainen heitto siirtää yhtä nappulaa silmäluvun verran eteenpäin, myötäpäivään laudan ympäri.",
         "Kun nappula on kiertänyt koko matkan, se kääntyy värilliselle kaistalle, joka johtaa laudan keskelle. Voittaja on se, joka saa ensimmäisenä kaikki neljä nappulaa keskellä olevaan kotikolmioon."
+      ]
+    },
+    {
+      "h": "Näin pelaat Ludoa netissä kavereiden kanssa",
+      "ol": [
+        "Napauta ”Pelaa netissä kavereiden kanssa” ja valitse 2, 3 tai 4 pelaajaa.",
+        "Napauta ”Luo kutsulinkki” ja lähetä linkki WhatsAppilla, Messengerillä tai millä tahansa muulla sovelluksella.",
+        "Kaverisi avaavat linkin omalla puhelimellaan tai tietokoneellaan. Peli alkaa heti, kun kaikki ovat mukana.",
+        "Napauta pelin yläreunasta ”Äänipuhelu”, niin voitte jutella pelatessanne."
+      ],
+      "after": [
+        "Sovellusta ei tarvitse asentaa eikä tiliä luoda. Jos joku lataa sivun uudelleen tai yhteys katkeaa, hän palaa samaan peliin samaan kohtaan."
       ]
     },
     {
