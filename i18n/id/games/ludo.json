@@ -1,9 +1,17 @@
 {
   "title": "Ludo",
   "aka": ["ludo", "game ludo", "ludo online", "main ludo", "ludo king", "ludo lawan komputer", "ludo bareng teman", "ludo 4 pemain", "ludu"],
-  "seoTitle": "Ludo – Main Ludo Online Gratis Lawan Komputer atau Teman",
-  "description": "Main Ludo online gratis: bawa empat bidakmu pulang dan tangkap bidak lawan. Lawan komputer, atau 2–4 teman lewat link dengan obrolan suara atau di satu perangkat.",
+  "seoTitle": "Ludo Online Bareng Teman – Main Gratis Tanpa Aplikasi",
+  "description": "Main Ludo online bareng teman: kirim link, 2–4 pemain ikut dari HP masing-masing, dengan obrolan suara gratis. Tanpa aplikasi. Bisa juga lawan komputer.",
   "tagline": "Dapatkan enam, keliling papan, bawa keempat bidak pulang.",
+  "online": {
+    "button": "Main online bareng teman",
+    "sub": "2–4 pemain · obrolan suara · tanpa aplikasi",
+    "cta": "Main Ludo bareng teman",
+    "inviteTitle": "Main Ludo bareng aku, yuk!",
+    "inviteText": "Buka link-nya dan langsung masuk ke permainan. Semua main di HP masing-masing, tanpa aplikasi dan tanpa daftar.",
+    "homeFaq": ["Bisakah aku main online bareng teman?", "Bisa. Buka Ludo, buat link undangan, lalu kirim ke satu, dua, atau tiga teman. Semua main di HP atau komputer masing-masing, dan kalian bisa ngobrol lewat obrolan suara."]
+  },
   "time": "10–20 menit",
   "lede": "Permainan papan keluarga yang menemani masa kecil kita, gratis di browsermu. Lempar dadu, keluarkan bidak dengan angka enam, kelilingi papan, dan bawa keempat bidakmu pulang sebelum yang lain. Daratkan bidak di atas bidak lawan untuk memulangkannya ke markas, atau berlindung di kotak bintang yang tak bisa disentuh siapa pun. Lawan komputer, satu atau tiga lawan, atau oper HP bergantian dengan dua, tiga, atau empat teman di satu perangkat. Kamu juga bisa main online bareng teman, masing-masing di HP sendiri, sambil ngobrol lewat obrolan suara.",
   "controls": [
@@ -18,6 +26,18 @@
       "p": [
         "Setiap pemain punya empat bidak yang menunggu di markas berwarna di salah satu pojok papan. Di giliranmu, kamu melempar dadu. Kamu butuh angka 6 untuk mengeluarkan bidak ke kotak start berwarnamu; setelah itu, setiap lemparan menjalankan bidak maju sebanyak angka dadu, searah jarum jam mengelilingi papan.",
         "Setelah satu putaran penuh, bidak berbelok masuk ke jalur berwarna yang menuju tengah papan. Pemain pertama yang berhasil memasukkan keempat bidaknya ke segitiga rumah di tengah papan, menang."
+      ]
+    },
+    {
+      "h": "Cara main Ludo online bareng teman",
+      "ol": [
+        "Ketuk “Main online bareng teman” lalu pilih 2, 3, atau 4 pemain.",
+        "Ketuk “Buat link undangan” lalu kirim link-nya lewat WhatsApp, Messenger, atau aplikasi lain.",
+        "Teman-temanmu membuka link itu di HP atau komputer masing-masing. Permainan dimulai begitu semua sudah masuk.",
+        "Ketuk “Obrolan suara” di bagian atas game untuk ngobrol sambil main."
+      ],
+      "after": [
+        "Tidak perlu memasang aplikasi atau membuat akun. Kalau ada yang memuat ulang halaman atau koneksinya putus, ia kembali ke permainan yang sama di titik yang sama."
       ]
     },
     { "h": "Kontrol", "controls": true },

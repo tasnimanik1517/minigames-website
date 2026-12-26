@@ -430,7 +430,7 @@
   }
   function showStart() {
     state = 'idle';
-    var play = h('button', { class: 'mg-btn', type: 'button', text: 'Start the game' });
+    var play = h('button', { class: 'mg-btn is-secondary', type: 'button', text: 'Start the game' });
     play.addEventListener('click', newGame);
     var seg = h('div', { class: 'mg-seg', role: 'group', 'aria-label': 'Players' });
     [['cpu1', 'vs computer'], ['cpu3', 'vs 3 computers'], ['p2', '2 players'], ['p4', '4 players']].forEach(function (m) {
@@ -438,11 +438,13 @@
       b.addEventListener('click', function () { mode = m[0]; MG.store.set('mode', mode); opts.refresh(); seg.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); }); MG.sfx.tap(); });
       seg.append(b);
     });
-    var web = MG.onlineButton(showOnline);
+    var web = h('button', { class: 'mg-btn ld-online', type: 'button' },
+      h('span', { class: 'ld-online-t', text: 'Play online with friends' }), h('small', { text: '2–4 players · voice chat · no app' }));
+    web.addEventListener('click', showOnline);
     card([h('div', { class: 'ld-crown', 'aria-hidden': 'true', text: '🎲' }), h('h2', { class: 'mg-title', text: 'Ludo' }),
       h('p', { class: 'mg-sub', text: 'Roll a 6 to bring a token out, race round the board and get all four home first. Land on an opponent to send it back to base.' }),
-      h('div', { class: 'mg-field' }, h('span', { class: 'mg-label', text: 'Players' }), seg), play, web]);
-    MG.focusSafe(play, 300);
+      web, h('div', { class: 'mg-field' }, h('span', { class: 'mg-label', text: 'Players' }), seg), play]);
+    MG.focusSafe(web, 300);
   }
 
   /* ---------- online play: 2 to 4 friends, each on their own device, with voice chat ---------- */
@@ -458,7 +460,7 @@
     var go = h('button', { class: 'mg-btn', type: 'button', text: 'Make the invite link' });
     go.addEventListener('click', function () { MG.store.set('netSeats', count); goOnline(count); });
     var back = h('button', { class: 'mg-linkbtn', type: 'button', text: 'Back' });
-    back.addEventListener('click', function () { if (state === 'idle') showStart(); else overlay.hidden = true; });
+    back.addEventListener('click', function () { if (state === 'idle' || state === 'over') showStart(); else if (state === 'paused') doResume(); else overlay.hidden = true; });
     card([h('div', { class: 'ld-crown', 'aria-hidden': 'true', text: '🔗' }), h('h2', { class: 'mg-title', text: 'Play online' }),
       h('p', { class: 'mg-sub', text: 'Each player plays on their own phone or computer, and you can talk to each other with voice chat while you play.' }),
       h('div', { class: 'mg-field' }, h('span', { class: 'mg-label', text: 'Players' }), seg), go, back]);
@@ -546,6 +548,7 @@
     else if (e.key === 'p' || e.key === 'P' || e.key === 'Escape') { e.preventDefault(); pauseGame(); }
   });
   MG.onPause(function () { pauseGame(); });
+  MG.onPlayOnline(showOnline);
 
   /* ---------- start ---------- */
   renderSound(); layout();
@@ -559,6 +562,7 @@
     showDice(6); players[0].tokens[0].el.classList.add('is-pickable'); players[0].tokens[1].el.classList.add('is-pickable');
     requestAnimationFrame(function () { document.documentElement.setAttribute('data-ready', '1'); });
   } else if (MG.online.code) goOnline(2); // opened from a friend's invite link
+  else if (MG.openedOnline()) showOnline(); // opened from the button on the home page
   else showStart();
   MG.ready();
 })();

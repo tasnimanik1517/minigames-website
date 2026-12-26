@@ -1,9 +1,17 @@
 {
   "title": "Ludo",
   "aka": ["ludo online", "ludo gratis", "gioco del ludo", "non t'arrabbiare", "non ti arrabbiare gioco", "ludo contro il computer", "ludo con gli amici", "ludo king", "gioco dei dadi e pedine"],
-  "seoTitle": "Ludo – Gioca gratis online contro il computer o con amici",
-  "description": "Gioca gratis a Ludo online: porta a casa le quattro pedine e mangia quelle avversarie. Contro il computer, in 2–4 via link con chat vocale o su un dispositivo.",
+  "seoTitle": "Ludo online con gli amici – Gioca gratis, senza app",
+  "description": "Gioca a Ludo online con gli amici: manda un link e in 2–4 entrate in partita, ognuno sul suo telefono, con chat vocale gratis. Senza app. O contro il computer.",
   "tagline": "Fai sei, corri intorno al tabellone, porta a casa tutte e quattro le pedine.",
+  "online": {
+    "button": "Gioca online con gli amici",
+    "sub": "2–4 giocatori · chat vocale · senza app",
+    "cta": "Gioca a Ludo con gli amici",
+    "inviteTitle": "Gioca a Ludo con me!",
+    "inviteText": "Apri il link e sei subito in partita. Ognuno gioca sul proprio telefono, senza app e senza registrazione.",
+    "homeFaq": ["Posso giocare online con i miei amici?", "Sì. Apri Ludo, crea un link di invito e mandalo a uno, due o tre amici. Ognuno gioca sul proprio telefono o computer, e potete parlarvi con la chat vocale."]
+  },
   "time": "10–20 min",
   "lede": "Il gioco da tavolo di famiglia con cui siamo cresciuti tutti, gratis nel browser. Lancia il dado, fai uscire le pedine con un sei, falle correre intorno al tabellone e portale tutte e quattro a casa prima degli altri. Finisci su un avversario e rispediscilo alla base, oppure nasconditi su una stella dove nessuno può toccarti. Gioca contro il computer, con uno o tre avversari, o passatevi il telefono in due, tre o quattro amici sullo stesso dispositivo. Puoi anche giocare online con gli amici, ognuno sul proprio telefono, e parlarvi con la chat vocale mentre giocate.",
   "controls": [
@@ -18,6 +26,18 @@
       "p": [
         "Ogni giocatore ha quattro pedine che aspettano nella propria base colorata, in un angolo del tabellone. Al tuo turno lanci il dado. Ti serve un 6 per far uscire una pedina sulla tua casella di partenza colorata; da lì in poi ogni lancio fa avanzare una pedina di altrettante caselle, in senso orario intorno al tabellone.",
         "Quando una pedina ha fatto tutto il giro, entra nel corridoio colorato che porta al centro del tabellone. Vince il primo giocatore che porta tutte e quattro le pedine nel triangolo di casa al centro."
+      ]
+    },
+    {
+      "h": "Come giocare a Ludo online con gli amici",
+      "ol": [
+        "Tocca «Gioca online con gli amici» e scegli 2, 3 o 4 giocatori.",
+        "Tocca «Crea il link di invito» e manda il link su WhatsApp, Messenger o qualsiasi altra app.",
+        "I tuoi amici aprono il link sul proprio telefono o computer. La partita inizia appena sono entrati tutti.",
+        "Tocca «Chat vocale» in alto nel gioco per parlarvi mentre giocate."
+      ],
+      "after": [
+        "Non c'è nessuna app da installare e nessun account da creare. Se qualcuno ricarica la pagina o perde la connessione, torna nella stessa partita, allo stesso punto."
       ]
     },
     {

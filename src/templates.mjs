@@ -22,6 +22,7 @@ const I = {
   shield: '<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 2 4 5v6.5c0 5 3.4 9 8 10.5 4.6-1.5 8-5.5 8-10.5V5l-8-3Zm-1.2 13.6-3.5-3.5 1.4-1.4 2.1 2.1 4.6-4.6 1.4 1.4-6 6Z"/></svg>',
   phone: '<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 2h8a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Zm0 3v13h8V5H8Zm4 14.2a1 1 0 1 0 0 2 1 1 0 0 0 0-2Z"/></svg>',
   user: '<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 12a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9Zm0 2c-4.4 0-8 2.2-8 5v2h16v-2c0-2.8-3.6-5-8-5Z"/></svg>',
+  friends: '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M8 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Zm8 0a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7ZM2 20c0-3.3 2.7-6 6-6 1.6 0 3 .6 4 1.6A5.9 5.9 0 0 1 16 14c3.3 0 6 2.7 6 6v1H2v-1Z"/></svg>',
   globe: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3Z"/></svg>',
 };
 
@@ -89,7 +90,9 @@ export function head(p) {
 <meta name="description" content="${esc(p.description)}">
 <meta name="robots" content="${robots}">${p.noCanonical ? '' : `
 <link rel="canonical" href="${canonical}">`}
-${p.noindex ? '' : alternates(p.alternates)}<meta name="p:domain_verify" content="23fe3549e74ba12234c8f6850047ac23">
+${p.noindex ? '' : alternates(p.alternates)}${p.invite ? `<meta name="mg:invite-title" content="${esc(p.invite.inviteTitle)}">
+<meta name="mg:invite-text" content="${esc(p.invite.inviteText)}">
+` : ''}<meta name="p:domain_verify" content="23fe3549e74ba12234c8f6850047ac23">
 <meta name="theme-color" content="#F3F4F8" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#10121C" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="${u('/favicon.ico')}" sizes="32x32">
@@ -237,9 +240,13 @@ export function pageHome(ctx) {
   const popular = [...games].sort((a, b) => (b.featured - a.featured) || b.popularity - a.popularity);
   const fresh = [...games].sort((a, b) => b.added.localeCompare(a.added));
   const sectioned = games.length >= site.sectionedHomeAt;
-  // The hero shows the newest game while it is new, otherwise the most played one
+  // The hero is the game to play online with friends (Ludo). A language without it shows the newest game
+  // while it is new, otherwise the most played one.
+  const online = games.find(g => g.online);
   const heroIsNew = (Date.now() - Date.parse(fresh[0].added)) / 864e5 < 14;
-  const hero = heroIsNew ? fresh[0] : popular[0];
+  const hero = online || (heroIsNew ? fresh[0] : popular[0]);
+  const heroUrl = lu('/' + hero.slug + '/') + (online ? '#online' : ''); // #online opens the invite screen
+  const heroCta = online ? online.online.cta : t('play_title', { title: hero.title });
   // Each game shows up once on the home page, so the shelves don't repeat each other
   const shown = new Set([hero]);
   const take = (list, n) => { const out = list.filter(g => !shown.has(g)).slice(0, n); out.forEach(g => shown.add(g)); return out; };
@@ -265,6 +272,7 @@ export function pageHome(ctx) {
     [t('home_faq_q1'), t('home_faq_a1', { a: T('snake'), b: T('tic-tac-toe') })],
     [t('home_faq_q2'), t('home_faq_a2')],
     [t('home_faq_q3'), t('home_faq_a3', { n: games.length })],
+    ...(online ? [online.online.homeFaq] : []),
   ];
   const path = lpath('/');
   return `${head({
@@ -291,13 +299,14 @@ ${header({ active: 'home' })}
         <h1 id="hero-h">${esc(t('home_h1_a'))} <span>${esc(t('home_h1_b'))}</span></h1>
         <p class="hero-sub">${esc(t('home_sub'))}</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="${lu('/' + hero.slug + '/')}">${I.play}<span>${esc(t('play_title', { title: hero.title }))}</span></a>
+          <a class="btn btn-primary" href="${heroUrl}">${online ? I.friends : I.play}<span>${esc(heroCta)}</span></a>
           <a class="btn btn-soft" href="${lu('/all-games/')}" data-surprise="${esc(games.map(g => g.slug).join(' '))}">${I.dice}<span>${esc(t('surprise'))}</span></a>
         </div>
+        ${online ? `<p class="hero-note">${esc(online.online.sub)}</p>` : ''}
       </div>
-      <a class="hero-card" href="${lu('/' + hero.slug + '/')}" style="--tc:${hero.color}" aria-label="${esc(t('play_title', { title: hero.title }))}">
+      <a class="hero-card" href="${heroUrl}" style="--tc:${hero.color}" aria-label="${esc(heroCta)}">
         <span class="hero-card-media">${picture(hero, { eager: true, priority: true, sizes: '(min-width: 1100px) 600px, (min-width: 760px) 50vw, 92vw' })}</span>
-        <span class="hero-card-label"><span class="hero-card-kicker">${esc(heroIsNew ? t('hero_new') : t('hero_popular'))}</span><span class="hero-card-title">${esc(hero.title)}</span><span class="hero-card-play" aria-hidden="true">${I.play}</span></span>
+        <span class="hero-card-label"><span class="hero-card-kicker">${esc(online ? hero.title : heroIsNew ? t('hero_new') : t('hero_popular'))}</span><span class="hero-card-title">${esc(online ? online.online.button : hero.title)}</span><span class="hero-card-play" aria-hidden="true">${I.play}</span></span>
       </a>
     </div>
   </section>
@@ -421,6 +430,7 @@ function renderSection(sec, g) {
   if (sec.table) out += `<div class="table-wrap"><table><thead><tr>${sec.table.head.map(h => `<th scope="col">${esc(h)}</th>`).join('')}</tr></thead><tbody>${sec.table.rows.map(r => `<tr>${r.map((c, i) => i === 0 ? `<th scope="row">${esc(c)}</th>` : `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
   if (sec.dl) out += `<dl class="defs">${sec.dl.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>`;
   if (after) out += paras;
+  if (sec.after) out += sec.after.map(t => `<p>${esc(t)}</p>`).join('');
   if (sec.controls) out += `<dl class="controls">${g.controls.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>`;
   if (sec.faq) out += `<div class="faq">${sec.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>`;
   return out;
@@ -437,7 +447,8 @@ export function pageGame(ctx, g) {
   const related = ctx.related[g.slug];
   const shown = new Set(related.slice(0, 8).map(o => o.slug).concat(g.slug));
   const side = [...ctx.games].sort((a, b) => b.popularity - a.popularity).filter(o => !shown.has(o.slug)).slice(0, 8);
-  const og = site.url + '/' + g.slug + '/og.jpg';
+  // A game with an online mode shares a card about playing with friends, in the page's language.
+  const og = site.url + '/' + g.slug + (g.online ? `/online-${env.lang.code}.jpg` : '/og.jpg');
   const plain = s => s.replace(/\[\[(?:cat:)?(?:[^\]|]+\|)?([^\]]+)\]\]/g, (m, x) => C.titles[x] || x);
   const faqItems = g.sections.flatMap(s => (s.faq || []).map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: plain(a) } })));
   const frameSrc = env.preview ? u(p0 + 'game.html') + (isEn() ? '' : '?hl=' + env.lang.code) : p0 + 'game' + (isEn() ? '' : '?hl=' + env.lang.code);
@@ -451,7 +462,8 @@ export function pageGame(ctx, g) {
   return `${head({
     css: ctx.css, path, alternates: alt,
     title: t('game_title_suffix', { seo: g.seoTitle, site: site.name }),
-    ogTitle: t('game_og_title', { title: g.title, site: site.name }),
+    ogTitle: g.online ? g.online.cta : t('game_og_title', { title: g.title, site: site.name }),
+    invite: g.online,
     description: g.description,
     ogImage: og, ogType: 'article', ogAlt: t('game_frame_title', { title: g.title }),
     published: g.added, modified: g.updated,
@@ -463,11 +475,18 @@ export function pageGame(ctx, g) {
         primaryImageOfPage: { '@type': 'ImageObject', url: og, width: 1200, height: 630 },
         datePublished: g.added, dateModified: g.updated,
         mainEntity: {
-          '@type': 'Game', name: g.title, description: g.description, url: site.url + path, image: og,
+          '@type': g.online ? 'VideoGame' : 'Game', name: g.title, description: g.description, url: site.url + path, image: og,
           ...(names.length ? { alternateName: names } : {}),
           genre: g.categories.map(c => catOf(c)?.name).filter(Boolean),
           numberOfPlayers: { '@type': 'QuantitativeValue', minValue: minP, maxValue: maxP },
           inLanguage: env.lang.hreflang,
+          ...(g.online ? {
+            playMode: ['https://schema.org/SinglePlayer', 'https://schema.org/MultiPlayer'],
+            gamePlatform: 'Web browser', applicationCategory: 'Game', operatingSystem: 'Any',
+            featureList: g.online.sub.split(' · '),
+            offers: { '@type': 'Offer', price: 0, priceCurrency: 'USD' },
+            potentialAction: { '@type': 'PlayAction', name: g.online.button, target: site.url + path + '#online' },
+          } : {}),
           isAccessibleForFree: true, publisher: { '@id': site.url + '/#org' },
         },
       },
@@ -493,7 +512,8 @@ ${header({ cats: false })}
         <button class="act" type="button" data-act="fullscreen" aria-label="${esc(t('fullscreen_aria'))}">${I.expand}<span>${esc(t('fullscreen'))}</span></button>
         <button class="act" type="button" data-act="share" aria-label="${esc(t('share_aria'))}">${I.share}<span>${esc(t('share'))}</span></button>
       </div>
-    </div>
+    </div>${g.online ? `
+    <div class="wrap"><a class="btn btn-primary play-online" href="#online">${I.friends}<span><b>${esc(g.online.button)}</b><small>${esc(g.online.sub)}</small></span></a></div>` : ''}
   </div>
   <section class="wrap more-row" aria-labelledby="more-h">
     <div class="section-head"><h2 id="more-h">${esc(t('more_games'))}</h2><a class="see-all" href="${lu('/all-games/')}">${esc(t('all_games'))} ${I.chevron}</a></div>

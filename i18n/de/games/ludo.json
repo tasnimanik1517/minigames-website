@@ -1,9 +1,17 @@
 {
   "title": "Ludo",
   "aka": ["ludo", "ludo online", "ludo spielen", "mensch ärgere dich nicht", "mensch ärgere dich nicht online", "eile mit weile", "ludo gegen computer", "ludo mit freunden", "ludo king", "ludu"],
-  "seoTitle": "Ludo – Gratis online gegen Computer oder Freunde",
-  "description": "Spiel Ludo gratis online: Bring deine vier Figuren ins Ziel und schlag Gegner. Gegen den Computer, mit 2–4 Freunden per Link mit Sprachchat oder an einem Gerät.",
+  "seoTitle": "Ludo online mit Freunden – kostenlos spielen, ohne App",
+  "description": "Spiel Ludo online mit Freunden: Link schicken, 2–4 Spieler sind auf dem eigenen Handy dabei, mit kostenlosem Sprachchat. Ohne App. Oder gegen den Computer.",
   "tagline": "Würfle eine 6, lauf ums Brett und bring alle vier Figuren ins Ziel.",
+  "online": {
+    "button": "Online mit Freunden spielen",
+    "sub": "2–4 Spieler · Sprachchat · ohne App",
+    "cta": "Ludo mit Freunden spielen",
+    "inviteTitle": "Spiel Ludo mit mir!",
+    "inviteText": "Öffne den Link und du bist im Spiel. Jeder spielt auf seinem eigenen Handy, ohne App und ohne Anmeldung.",
+    "homeFaq": ["Kann ich online mit meinen Freunden spielen?", "Ja. Öffne Ludo, erstelle einen Einladungslink und schick ihn an einen, zwei oder drei Freunde. Jeder spielt auf seinem eigenen Handy oder Computer, und ihr könnt per Sprachchat miteinander reden."]
+  },
   "time": "10–20 min",
   "lede": "Das Familien-Brettspiel, mit dem alle aufgewachsen sind, gratis in deinem Browser. Würfle, bring deine Figuren mit einer 6 ins Spiel, lauf mit ihnen ums Brett und bring alle vier vor allen anderen ins Ziel. Landest du auf einem Gegner, schickst du ihn zurück ins Haus, oder du versteckst dich auf einem Stern, wo dir niemand etwas kann. Spiel gegen einen oder drei Computergegner, oder reicht das Handy zwischen zwei, drei oder vier Freunden an einem Gerät weiter. Du kannst auch online mit Freunden spielen, jeder auf seinem eigenen Handy, und euch beim Spielen im Sprachchat unterhalten.",
   "controls": [
@@ -18,6 +26,18 @@
       "p": [
         "Jeder Spieler hat vier Figuren, die in seinem farbigen Haus in einer Ecke des Spielbretts warten. Bist du dran, würfelst du. Du brauchst eine 6, um eine Figur auf dein farbiges Startfeld zu bringen; danach zieht jeder Wurf eine Figur um so viele Felder vorwärts, im Uhrzeigersinn ums Brett.",
         "Hat eine Figur die ganze Runde geschafft, biegt sie in die farbige Bahn ab, die zur Mitte des Spielbretts führt. Wer zuerst alle vier Figuren in das Zieldreieck in der Mitte bringt, gewinnt."
+      ]
+    },
+    {
+      "h": "So spielst du Ludo online mit Freunden",
+      "ol": [
+        "Tippe auf „Online mit Freunden spielen“ und wähle 2, 3 oder 4 Spieler.",
+        "Tippe auf „Einladungslink erstellen“ und schick den Link per WhatsApp, Messenger oder mit einer anderen App.",
+        "Deine Freunde öffnen den Link auf ihrem eigenen Handy oder Computer. Das Spiel beginnt, sobald alle da sind.",
+        "Tippe oben im Spiel auf „Sprachchat“, um beim Spielen miteinander zu reden."
+      ],
+      "after": [
+        "Du musst keine App installieren und kein Konto anlegen. Wer die Seite neu lädt oder die Verbindung verliert, kommt an derselben Stelle ins selbe Spiel zurück."
       ]
     },
     { "h": "Steuerung", "controls": true },
