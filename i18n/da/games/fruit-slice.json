@@ -1,0 +1,165 @@
+{
+  "title": "Skær frugt",
+  "aka": [
+    "fruit ninja",
+    "skær frugt spil",
+    "frugtspil",
+    "fruit slice",
+    "hak frugt spil"
+  ],
+  "seoTitle": "Skær frugt – Spil frugtspillet gratis online",
+  "description": "Spil Skær frugt gratis: saftig frugt flyver op fra brættet, og du swiper for at skære. Tre liv, dobbelte point for komboer og bomber at undgå.",
+  "tagline": "Swipe. Skær. Rør ikke bomberne.",
+  "time": "1 min",
+  "lede": "Det saftigste arkadespil i din browser. Vandmeloner, appelsiner, æbler og kiwier flyver op fra skærebrættet, og din finger er kniven. Swipe gennem dem for at skære dem over; tre eller flere i ét strøg er en kombo, der giver dobbelt. Men pas på: misser du en frugt, mister du et liv, og rører du en bombe, koster det også et. Du har tre liv, så lad hvert swipe tælle.",
+  "controls": [
+    [
+      "Swipe, eller træk hen over frugten",
+      "Skær den over for point"
+    ],
+    [
+      "Pauseknappen øverst",
+      "Sæt runden på pause (det sker også af sig selv, hvis du skifter fane)"
+    ],
+    [
+      "Knappen Skær igen",
+      "Start en ny runde"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Sådan spiller du Skær frugt",
+      "p": [
+        "Tryk på Begynd at skære, så begynder frugten at flyve op fra bunden. Swipe, eller træk fingeren eller musen hen over en frugt for at skære den over og få 10 point. Frugten flyver i en bue og falder ned igen, så det, du lader være, falder af brættet. Hver misset frugt koster et af dine tre liv, undtagen i de første ti sekunder: det er en opvarmning, hvor misset frugt ikke koster noget, så du kan øve dig.",
+        "Der flyver også bomber op mellem frugterne. De er sorte, runde og gnistrer: swipe aldrig gennem en. At røre en bombe koster også et liv. Når alle tre liv er væk, ser du din score, hvor mange frugter du skar, og din bedste kombo."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Styring"
+    },
+    {
+      "h": "Point, komboer og liv",
+      "p": [
+        "Hver frugt giver 10 point for sig. Skærer du tre eller flere i ét swipe, giver hver frugt 20 i stedet, og det er sådan, høje scorer opstår: et langt swipe gennem en klynge er langt mere værd end tre forsigtige små snit.",
+        "Du starter med tre liv. En frugt, der falder uden at være skåret, koster et liv, og det gør en bombe, du skærer ved en fejl, også. Bomber, der falder af sig selv, koster ingenting, så lad bomben falde, hvis du er i tvivl."
+      ],
+      "table": {
+        "head": [
+          "Hændelse",
+          "Hvad der sker"
+        ],
+        "rows": [
+          [
+            "🍉 Skær en frugt",
+            "+10 point"
+          ],
+          [
+            "🔪 Skær 3 eller flere i ét swipe",
+            "+20 pr. frugt (kombo)"
+          ],
+          [
+            "⬇️ Frugt falder uden at være skåret",
+            "Mist et liv (ikke under opvarmningen på 10 sekunder)"
+          ],
+          [
+            "💣 Bombe falder uden at være skåret",
+            "Ingenting, lad den falde"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Skærerang",
+      "table": {
+        "head": [
+          "Rang",
+          "Point"
+        ],
+        "rows": [
+          [
+            "🌱 Første snit",
+            "Under 100"
+          ],
+          [
+            "🍊 Frugtfan",
+            "100 til 249"
+          ],
+          [
+            "🔪 Skarpskytte",
+            "250 til 499"
+          ],
+          [
+            "🍉 Skæreekspert",
+            "500 til 799"
+          ],
+          [
+            "⚡ Knivmester",
+            "800 til 1.199"
+          ],
+          [
+            "👑 Skæremesteren",
+            "1.200 eller mere"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Fra arkademaskine til touchskærm",
+      "p": [
+        "At skære frugt blev en feber i 2010, da Fruit Ninja kom på mobilen og gjorde en enkel idé, swipe for at skære, til et af de mest downloadede mobilspil nogensinde. Hemmeligheden var følelsen: frugt, der springer i to halvdele med et sprøjt saft, er tilfredsstillende på en måde, som et knaptryk aldrig bliver.",
+        "Idéen er blevet kopieret i utallige spil siden, fordi den ikke kræver nogen vejledning: alle, der har skåret et æble over, forstår den med det samme. Denne version beholder den ene bevægelse, tilføjer komboer for flere frugter i ét swipe og lader bomberne være det eneste, du aldrig må røre."
+      ]
+    },
+    {
+      "h": "Tips til at skære mere frugt",
+      "ol": [
+        "Vent på klynger. Frugten kommer i bølger, og et swipe gennem tre på én gang giver dobbelt pr. frugt. Tålmodighed betaler sig mere end hurtige små snit.",
+        "Swipe på tværs af buen, ikke efter en enkelt frugt. Et langt diagonalt strøg gennem midten af skærmen fanger frugt i forskellige højder i én bevægelse.",
+        "Lad bomberne falde. En bombe, der falder af brættet, koster ikke noget, så jag aldrig en frugt med en bombe lige ved siden af.",
+        "Skær nær toppen af buen. Der sænker frugten farten og hænger et øjeblik: det nemmeste tidspunkt at tage to eller tre på én gang.",
+        "Hold mobilen i den ene hånd, og swipe med en finger på den anden. Korte swipes er hurtigere og mere præcise end lange træk."
+      ]
+    },
+    {
+      "h": "Flere arkadespil",
+      "p": [
+        "Lyst til en hurtig klassiker mere? Slå til muldvarpene i [[whack-a-mole]]. Vil du hellere klatre end skære, så hop til vejrs i [[sky-jump]]. Alle de hurtige spil finder du under [[cat:arcade|arkadespil]]."
+      ]
+    },
+    {
+      "h": "Spørgsmål",
+      "faq": [
+        [
+          "Hvordan skærer jeg frugten?",
+          "Swipe, eller træk fingeren eller musen hen over en frugt. Det hvide spor viser, hvor du swipede, og alt, hvad det krydser, bliver skåret."
+        ],
+        [
+          "Hvor mange point giver en frugt?",
+          "10 point for sig. Skærer du tre eller flere i ét swipe, giver hver frugt 20 point i stedet."
+        ],
+        [
+          "Hvad sker der, hvis jeg misser en frugt?",
+          "Den falder af brættet, og du mister et af dine tre liv, undtagen i de første ti sekunder, en opvarmning, hvor misset frugt ikke koster noget. Bomber, der falder af brættet, koster aldrig et liv."
+        ],
+        [
+          "Hvad sker der, hvis jeg skærer en bombe?",
+          "Du mister et liv, skærmen blinker rødt, og runden fortsætter. Når alle tre liv er væk, er runden slut."
+        ],
+        [
+          "Hvor mange liv får jeg?",
+          "Tre. Du mister ét for hver frugt, der falder uden at være skåret, og for hver bombe, du rører."
+        ],
+        [
+          "Bliver min bedste score gemt?",
+          "Ja. Din bedste score gemmes i denne browser på denne enhed og vises øverst på skærmen og på startkortet."
+        ],
+        [
+          "Kan jeg sætte spillet på pause?",
+          "Ja. Brug pauseknappen øverst. Runden går også på pause af sig selv, hvis du skifter til en anden fane eller app."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Danish name chosen from general knowledge; not checked against Danish game portals."
+}

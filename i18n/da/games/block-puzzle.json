@@ -1,0 +1,169 @@
+{
+  "title": "Blokpuslespil",
+  "aka": [
+    "block puzzle",
+    "blokspil",
+    "puslespil med blokke",
+    "fyld linjer spil",
+    "blok puzzle gratis"
+  ],
+  "seoTitle": "Blokpuslespil – Gratis online uden tidsgrænse",
+  "description": "Spil Blokpuslespil gratis: træk geléblokke ind på brættet, fyld rækker og kolonner, så de forsvinder, og byg store komboer. Ingen timer, gemte spil.",
+  "tagline": "Fyld en linje, se den poppe, byg en kombo.",
+  "time": "5–15 min",
+  "lede": "Et roligt puslespil med et dejligt pop. Du får tre gelébrikker ad gangen og lægger dem, hvor de passer, og hver fuld række eller kolonne springer og giver plads. Der er intet ur og ingen tyngdekraft, så du kan tænke hvert træk igennem.",
+  "controls": [
+    [
+      "Træk en brik",
+      "Tag den fra bakken, og slip den på brættet"
+    ],
+    [
+      "Tryk på en brik, så på brættet",
+      "Læg den uden at trække"
+    ],
+    [
+      "1, 2, 3",
+      "Vælg en brik med tastaturet"
+    ],
+    [
+      "Piletasterne, derefter Enter",
+      "Flyt omridset, og læg brikken"
+    ],
+    [
+      "Esc",
+      "Læg den valgte brik tilbage"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Sådan spiller du Blokpuslespil",
+      "p": [
+        "Tre brikker venter i bakken under brættet. Træk hver af dem hen til et sted, hvor alle dens blokke passer ind. Brikkerne kan ikke drejes, så en hjørnebrik, der åbner mod venstre, gør det altid.",
+        "Når en række eller kolonne er helt fuld, forsvinder den, og felterne er ledige igen. Når alle tre brikker er lagt, får du tre nye. Spillet er slut, når ingen af dine brikker passer nogen steder på brættet."
+      ]
+    },
+    {
+      "h": "Styring",
+      "controls": true
+    },
+    {
+      "h": "Pointgivning",
+      "p": [
+        "Hver blok, du lægger, giver ét point. De rigtige point kommer af at rydde linjer, og flere på én gang er langt mere værd end én ad gangen."
+      ],
+      "table": {
+        "head": [
+          "Hvad du gør",
+          "Bræt 8×8",
+          "Bræt 10×10"
+        ],
+        "rows": [
+          [
+            "Læg en brik",
+            "1 pr. blok",
+            "1 pr. blok"
+          ],
+          [
+            "Ryd 1 linje",
+            "80",
+            "100"
+          ],
+          [
+            "Ryd 2 linjer på én gang",
+            "240",
+            "300"
+          ],
+          [
+            "Ryd 3 linjer på én gang",
+            "480",
+            "600"
+          ],
+          [
+            "Ryd 4 linjer på én gang",
+            "800",
+            "1,000"
+          ],
+          [
+            "Tøm hele brættet",
+            "+240 bonus",
+            "+300 bonus"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Komboer",
+      "p": [
+        "Ryd linjer flere gange i træk, så bygger du en kombo. Tælleren ved siden af din score viser den, og hvert trin lægger en halv gang til dine linjepoint: den anden i træk giver 1,5 gange, den tredje det dobbelte, den fjerde to en halv gang, og så videre.",
+        "Du behøver ikke rydde noget med hver brik. Komboen overlever to brikker uden rydning og slutter ved den tredje. Det giver dig tid til at forberede den næste store rydning uden at miste din stribe."
+      ]
+    },
+    {
+      "h": "Tips til lange spil",
+      "ol": [
+        "Hold et område på 3×3 frit et sted. Den store firkant er den brik, der slutter flest spil.",
+        "Hav også plads til de lange brikker: en fri række eller kolonne på fem redder 1×5-brikken.",
+        "Undgå enlige tomme felter omgivet af blokke. Kun brikken med én blok kan fylde dem.",
+        "Læg den mest besværlige brik først, mens brættet har flest muligheder.",
+        "Byg linjer nær kanterne og hjørnerne, og hold midten åben, så alle former stadig har en plads.",
+        "En grå brik i bakken passer ikke på brættet lige nu. Ryd en linje, før du kun har grå brikker tilbage.",
+        "Forbered to linjer, der bliver færdige med samme brik, og ryd dem sammen for dobbelt bonus."
+      ]
+    },
+    {
+      "h": "To brætstørrelser",
+      "dl": [
+        [
+          "8×8 Klassisk",
+          "Standardbrættet. Så trangt, at hver brik tæller, med 80 point for en enkelt linje."
+        ],
+        [
+          "10×10 Stort",
+          "Mere plads til at planlægge og komme sig over uheldige brikker. Linjerne er længere, så hver rydning er mere værd."
+        ]
+      ]
+    },
+    {
+      "h": "Fair brikker og gemte spil",
+      "p": [
+        "Når du får tre nye brikker, tjekker spillet, at mindst én af dem passer, så du aldrig taber på noget, der ikke kunne spilles. De 37 former, fra den enkelte blok til firkanten på 3×3, kommer ikke lige tit. Små og mellemstore brikker er de mest almindelige.",
+        "Brættet, brikkerne og scoren gemmes på denne enhed efter hvert træk, hver for sig for hver brætstørrelse, sammen med din rekord."
+      ]
+    },
+    {
+      "h": "Et puslespil af polyominoer",
+      "p": [
+        "Hver brik i spillet er en polyomino: en form af kvadrater, der er sat sammen kant mod kant. Matematikeren Solomon Golomb gav dem det navn i 1953 og skrev senere en hel bog om dem. Dominobrikker har to kvadrater, trominoer tre, tetrominoer fire og pentominoer fem.",
+        "Opgaver, hvor man fylder et gitter med polyominoer, har længe eksisteret på tryk. At lægge dem én ad gangen og rydde fulde linjer er en nyere idé, der blev populær på mobilen, fordi man kan holde pause efter ethvert træk og fortsætte senere."
+      ]
+    },
+    {
+      "h": "Flere spil at prøve",
+      "p": [
+        "Kan du lide at få ting til at passe sammen, så prøv [[2048]] bagefter, eller sorter farverige rør i [[ball-sort]]. Vil du have noget mere legesygt, så bland nye ting i [[endless-craft]]. Der er flere under [[cat:puzzle|puslespil]]."
+      ]
+    },
+    {
+      "h": "Spørgsmål",
+      "faq": [
+        [
+          "Kan jeg dreje brikkerne?",
+          "Nej. Som i de fleste spil af denne slags beholder brikkerne den form, du ser i bakken. At planlægge efter det er en del af opgaven."
+        ],
+        [
+          "Er der en tidsgrænse?",
+          "Nej. Tag den tid, du vil, til hvert træk."
+        ],
+        [
+          "Hvorfor er en af mine brikker grå?",
+          "Den passer ikke nogen steder på brættet lige nu. Den kan bruges igen, når en linje bliver ryddet og giver plads."
+        ],
+        [
+          "Hvordan spiller jeg på mobilen?",
+          "Træk brikken med fingeren. Den svæver lidt over fingerspidsen, så du kan se, hvor den lander, og felterne lyser op, før du slipper."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Danish name chosen from general knowledge; not checked against Danish game portals."
+}

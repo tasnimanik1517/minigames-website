@@ -1,0 +1,173 @@
+{
+  "title": "Himmelhop",
+  "aka": [
+    "doodle jump",
+    "doodle jump spil",
+    "hoppespil",
+    "hop op spil",
+    "springspil"
+  ],
+  "seoTitle": "Himmelhop – Gratis uendeligt hoppespil online",
+  "description": "Spil Himmelhop gratis: din hopper hopper af sig selv, du skal bare styre. Kom op gennem skyerne på platformene, grib fjedre, og se, hvor højt du når.",
+  "tagline": "Hop højere. Styr hopperen. Kig ikke ned.",
+  "time": "1 min",
+  "lede": "Lommeklassikeren i din browser. Din lille grønne hopper hopper af sig selv op gennem en lys himmel fuld af skyer, og det eneste, du skal gøre, er at styre. Grønne platforme er sikre, blå glider til siden, brune smuldrer under fødderne, og en fjeder sender dig dobbelt så højt op. Det starter roligt med brede platforme tæt på hinanden, og jo højere du kommer, desto længere er der imellem dem. Én misset landing, og tyngdekraften vinder.",
+  "controls": [
+    [
+      "Venstre/højre pil eller A / D",
+      "Styr hopperen i luften"
+    ],
+    [
+      "Træk med fingeren eller musen",
+      "Styr mod fingeren"
+    ],
+    [
+      "Pauseknappen øverst",
+      "Sæt turen på pause (det sker også af sig selv, hvis du skifter fane)"
+    ],
+    [
+      "Knappen Hop igen",
+      "Start en ny tur"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Sådan spiller du Himmelhop",
+      "p": [
+        "Tryk på Begynd at hoppe, så hopper hopperen på den nederste platform. Den hopper af sig selv, du skal aldrig trykke på noget for at hoppe. Styr til venstre og højre med piletasterne (eller A og D), eller træk fingeren eller musen hen over spillet, så styrer hopperen mod fingeren. Når den lander på en platform, hopper den lige op igen, så sørg for at være over den næste platform, når den kommer ned.",
+        "Kameraet følger dig opad, og højden tælles i point: ét point for hver ti pixels, du klatrer. Misser du en platform og falder ud under skærmens bund, er turen slut. Din rekord gemmes på denne enhed, så der er altid en højere score at slå."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Styring"
+    },
+    {
+      "h": "Platforme, fjedre og farver",
+      "p": [
+        "Der er tre slags platforme. Grønne er solide og sikre, dem kan du stole på. Blå glider fra side til side, så du skal time landingen og sigte derhen, hvor platformen vil være, ikke hvor den er. Brune er revnede: de smuldrer, i det øjeblik du rører dem, og du falder lige igennem, så brug dem kun, når der ikke er andet.",
+        "På nogle grønne platforme sidder der en fjeder. Lander du på den, ryger du omkring dobbelt så højt op som ved et normalt hop, og sådan kommer du over de store huller højere oppe. Fjedre dukker først op, når du er kommet et stykke op, og de er en omvej værd."
+      ],
+      "table": {
+        "head": [
+          "Platform",
+          "Hvad den gør"
+        ],
+        "rows": [
+          [
+            "🟢 Grøn",
+            "Solid og sikker: hop som normalt"
+          ],
+          [
+            "🔵 Blå",
+            "Glider til siden: tim din landing"
+          ],
+          [
+            "🟤 Brun",
+            "Smuldrer: du falder igennem"
+          ],
+          [
+            "🌀 Fjeder",
+            "Sender dig omkring dobbelt så højt op"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Klatrerrang",
+      "table": {
+        "head": [
+          "Rang",
+          "Point"
+        ],
+        "rows": [
+          [
+            "🌱 Første spring",
+            "Under 100"
+          ],
+          [
+            "🐸 Lille springer",
+            "100 til 299"
+          ],
+          [
+            "☁️ Skyklatrer",
+            "300 til 599"
+          ],
+          [
+            "🚀 Himmelraket",
+            "600 til 999"
+          ],
+          [
+            "💎 Højtflyver",
+            "1.000 til 1.499"
+          ],
+          [
+            "👑 Himmelmesteren",
+            "1.500 eller mere"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Fra en mobilskitse til et fænomen",
+      "p": [
+        "Doodle Jump blev udgivet i 2009 af det kroatiske studie Lima Sky, grundlagt af brødrene Igor og Marko Pušenjak. Det var et af de første spil, der føltes skabt til mobilen: figuren hopper af sig selv, og du styrer ved at vippe telefonen, så man kunne spille med én hånd i bussen helt uden knapper.",
+        "Det blev et af sin tids bedst sælgende mobilspil, og den enkle idé, klatr så højt du kan, ét hop ad gangen, er blevet kopieret i utallige hoppespil siden. Denne version holder fast i det samme: ingen hoppeknap, bare styring, fjedre og en himmel, der hele tiden er længere væk."
+      ]
+    },
+    {
+      "h": "Tips til at komme højere op",
+      "ol": [
+        "Styr tidligt. Hopperen er altid på vej op eller ned, så find ud af, hvor den næste platform er, mens du stiger, ikke på vej ned.",
+        "Brug kanterne. Hopperen dukker op i den anden side af skærmen, så en platform helt til venstre kan også nås ved at styre ud til højre.",
+        "Land midt på blå platforme. De bliver ved med at glide, så lander du nær kanten, kan du ryge lige ud over den.",
+        "Tag fjederen, selv om den ligger ved siden af din rute. Et fjederhop er omkring dobbelt så højt som et normalt og giver dig tid til at finde den næste platform.",
+        "Hold øje med de stiplede højdemærker. De kommer for hver 500 point og viser, hvor højt du er, og hvor langt platformene er kommet fra hinanden."
+      ]
+    },
+    {
+      "h": "Flere arkadespil",
+      "p": [
+        "Lyst til en klassiker mere? Bask gennem rørene i [[flying-bird]]. Vil du hellere knuse end klatre, så ryd muren i [[brick-breaker]]. Alle de hurtige spil finder du under [[cat:arcade|arkadespil]]."
+      ]
+    },
+    {
+      "h": "Spørgsmål",
+      "faq": [
+        [
+          "Hvordan styrer jeg hopperen?",
+          "Brug venstre og højre pil (eller A og D), eller træk fingeren eller musen hen over spillet. Hopperen styrer mod fingeren og kommer ind fra den anden side, når den ryger ud over kanten."
+        ],
+        [
+          "Skal jeg trykke på noget for at hoppe?",
+          "Nej. Hopperen hopper af sig selv, hver gang den lander på en platform. Du skal kun styre den hen til den næste."
+        ],
+        [
+          "Hvad betyder platformenes farver?",
+          "Grønne er sikre og solide. Blå glider fra side til side. Brune smuldrer, i det øjeblik du lander, og du falder lige igennem, så brug dem kun som sidste udvej."
+        ],
+        [
+          "Hvad gør en fjeder?",
+          "En fjeder oven på en platform sender dig meget højere op end et normalt hop, omkring dobbelt så højt. Land på en, når platformene ovenover ligger langt fra hinanden."
+        ],
+        [
+          "Hvad sker der, hvis jeg misser en platform?",
+          "Du falder. Falder du ud under skærmens bund, er turen slut, og du ser din højde, dine point og din klatrerrang."
+        ],
+        [
+          "Hvordan beregnes scoren?",
+          "Ét point for hver ti pixels, du klatrer, så 100 point er omkring tusind pixels op. Din rekord gemmes i denne browser på denne enhed."
+        ],
+        [
+          "Kan jeg sætte spillet på pause?",
+          "Ja. Brug pauseknappen øverst. Turen går også på pause af sig selv, hvis du skifter til en anden fane eller app, så du aldrig falder, mens du kigger væk."
+        ],
+        [
+          "Er det her det officielle Doodle Jump?",
+          "Nej. Himmelhop er vores eget spil, lavet til denne side og inspireret af en klassisk genre. Det har ingen forbindelse til Lima Sky og er ikke godkendt af dem. Doodle Jump er et varemærke, der tilhører sin ejer."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Danish name chosen from general knowledge; not checked against Danish game portals."
+}

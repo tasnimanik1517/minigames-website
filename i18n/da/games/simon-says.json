@@ -1,0 +1,137 @@
+{
+  "title": "Simon siger",
+  "aka": [
+    "simon spil",
+    "simon says",
+    "huskespil farver",
+    "gentag mønsteret spil",
+    "simon spil online"
+  ],
+  "seoTitle": "Simon siger – Spil det klassiske huskespil online",
+  "description": "Spil Simon siger gratis: se fire farvede felter lyse op, og gentag mønsteret. Hver runde lægger et trin til. Hvor længe kan du følge med?",
+  "tagline": "Se mønsteret. Gentag det. Tab ikke tråden.",
+  "time": "2 min",
+  "lede": "Bordklassikeren fra 1978 i din browser. Fire store farvede felter lyser op i et mønster, hvert med sin egen tone, og du skal spille det præcis tilbage. Runde ét er ét lys. Hver runde lægger et trin til, og mønsteret går lidt hurtigere, når det vokser. Ét forkert felt, og det er forbi. Hvor mange runder kan du gentage, før det smutter?",
+  "controls": [
+    [
+      "Tryk eller klik på et felt",
+      "Tænd det, og spil dets tone"
+    ],
+    [
+      "Tasterne 1 til 4 eller piletasterne",
+      "Grøn, rød, gul og blå i rækkefølge"
+    ],
+    [
+      "Pauseknappen øverst",
+      "Sæt spillet på pause (det sker også af sig selv, hvis du skifter fane)"
+    ],
+    [
+      "Knappen Spil igen",
+      "Start et nyt mønster fra runde ét"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Sådan spiller du Simon siger",
+      "p": [
+        "Tryk på Begynd at kigge, så går felterne i gang. Grøn, rød, gul og blå lyser op ét ad gangen, hvert med sin egen tone, i et mønster, du skal huske. Når mønsteret er færdigt, ser du, at det er din tur: tryk på felterne i præcis samme rækkefølge.",
+        "Rammer du rigtigt, kommer der et nyt trin til sidst, så runde to er to lys, runde tre er tre, og så videre. Trykker du på et forkert felt, slutter spillet, hvor du står, med antallet af runder, du gentog, og et mærke for din hukommelse. Din rekord gemmes på denne enhed."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Styring"
+    },
+    {
+      "h": "Sådan vokser mønsteret",
+      "p": [
+        "Det første mønster er ét lys, så alle starter med succes. Hver runde lægger præcis ét trin til i slutningen. Mønsteret er altså aldrig en overraskelse: alt undtagen det nyeste lys har du allerede gentaget.",
+        "Mønsteret går også lidt hurtigere, når det vokser. De første lys er tændt i lidt over et halvt sekund; i de senere runder er det tættere på en tredjedel sekund. Pausen mellem lysene er den samme, så rytmen er jævn, også når tonerne kommer hurtigere."
+      ]
+    },
+    {
+      "h": "Simonmærker",
+      "table": {
+        "head": [
+          "Mærke",
+          "Gentagne runder"
+        ],
+        "rows": [
+          [
+            "🌱 Første skridt",
+            "Under 3"
+          ],
+          [
+            "👀 Mønsterspejder",
+            "3 til 5"
+          ],
+          [
+            "🧠 Hukommelsesvogter",
+            "6 til 8"
+          ],
+          [
+            "🎵 Melodisporer",
+            "9 til 11"
+          ],
+          [
+            "⚡ Sekvensstjerne",
+            "12 til 15"
+          ],
+          [
+            "👑 Simonmesteren",
+            "16 eller flere"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Legetøjet, der startede det",
+      "p": [
+        "Simon blev udgivet i 1978 af Milton Bradley og designet af Ralph Baer, ingeniøren bag den første spillekonsol til hjemmet, og Howard J. Morrison. Legetøjet havde fire store farvede knapper, grøn, rød, gul og blå, med hver sin tone, og spillerne skulle gentage den sekvens, det spillede. Det var et hit med det samme: det første oplag blev udsolgt, og legetøjet er blevet produceret i en eller anden form lige siden.",
+        "De fire toner her er de samme som i originalen: grøn spiller den højeste og blå den laveste. Psykologer fandt senere ud af, at spillet er en god test af korttidshukommelsen. De fleste kan uden besvær holde styr på omkring syv trin, og det er præcis dér, mønsteret begynder at føles svært. Når du ti runder, husker du mere, end de fleste kan gentage efter at have hørt noget én gang."
+      ]
+    },
+    {
+      "h": "Tips til at huske længere mønstre",
+      "ol": [
+        "Sig farverne højt, når de lyser, eller inde i hovedet: grøn, rød, gul. Som ord får din hukommelse endnu en måde at holde fast i mønsteret på.",
+        "Kig på midten af brættet, ikke på det felt, der lyser. Derfra ser du alle fire på én gang og taber ikke tråden.",
+        "Del mønsteret op i grupper på tre eller fire, som når du husker et telefonnummer. Et mønster på tolv trin er bare tre korte grupper.",
+        "Skynd dig ikke, når det er din tur. Felterne venter på dig, så træk vejret, spil mønsteret i hovedet, og tryk så.",
+        "Hold mobilen i ro, og tryk med pegefingeren. Store felter tilgiver meget, men en tommelfinger, der skal nå hen over hele brættet, gør ikke."
+      ]
+    },
+    {
+      "h": "Flere huskespil",
+      "p": [
+        "Vil du have en anden hukommelsestest, så vend kortene i [[memory-match]], og find alle par. Vil du hellere teste dine reflekser, så se, hvor hurtigt du trykker i [[reaction-time-test]]. Alle de gamle favoritter finder du under [[cat:classic|klassiske spil]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Hvor langt er det første mønster?",
+          "Ét lys. Runde ét er ét felt, runde to lægger et lys til, og hver runde derefter lægger præcis ét trin til i slutningen af det mønster, du allerede kender."
+        ],
+        [
+          "Bliver mønsteret hurtigere?",
+          "Ja, lidt. Hvert lys er tændt i lidt over et halvt sekund i starten og tættere på en tredjedel sekund i de senere runder. Pausen mellem lysene er den samme, så rytmen er jævn."
+        ],
+        [
+          "Hvad sker der, hvis jeg trykker på det forkerte felt?",
+          "Spillet slutter med det samme. De runder, du allerede har gentaget, tæller, og resultatkortet viser dit mærke og din rekord indtil nu."
+        ],
+        [
+          "Kan jeg spille med tastaturet?",
+          "Ja. Tasterne 1 til 4 tænder grøn, rød, gul og blå i rækkefølge, og piletasterne gør det samme: op for grøn, højre for rød, ned for gul og venstre for blå."
+        ],
+        [
+          "Bliver min bedste score gemt?",
+          "Ja. Dit højeste antal runder gemmes i denne browser på denne enhed og vises øverst på skærmen og på startkortet."
+        ]
+      ],
+      "h": "Spørgsmål"
+    }
+  ],
+  "nameNote": "Danish name chosen from general knowledge; not checked against Danish game portals."
+}

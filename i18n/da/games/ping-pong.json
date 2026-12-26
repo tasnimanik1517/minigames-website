@@ -1,0 +1,129 @@
+{
+  "title": "Bordtennis",
+  "aka": [
+    "pong",
+    "pong spil",
+    "bordtennis spil",
+    "ping pong",
+    "pong mod computeren"
+  ],
+  "seoTitle": "Bordtennis – Gratis retrospil med bat mod computeren",
+  "description": "Spil Bordtennis gratis: retroduellen med bat mod computeren. Slå bolden forbi computerens bat. Først til 7 vinder kampen. Ingen download.",
+  "tagline": "Retroduellen med bat. Først til 7 vinder.",
+  "time": "2 min",
+  "lede": "Spillet, der startede det hele: én bold, to bat og et kapløb til 7. Du vogter bunden af bordet, computeren toppen, og hver duel bliver lidt hurtigere. Træk dit bat, eller styr med piletasterne, og send bolden derhen, hvor computeren ikke er.",
+  "controls": [
+    [
+      "Træk med musen eller fingeren",
+      "Flyt dit bat til venstre og højre"
+    ],
+    [
+      "Piletasterne eller A / D",
+      "Skub battet"
+    ],
+    [
+      "Pauseknappen øverst",
+      "Frys kampen et øjeblik"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Sådan spiller du Bordtennis",
+      "p": [
+        "Tryk på Start kampen, så bliver bolden servet fra midten. Skub battet hen til bolden, og slå den tilbage mod computerens side. Slipper bolden forbi computerens bat, scorer du; slipper den forbi dit, scorer computeren. Den første, der når 7 point, vinder kampen.",
+        "Bolden bliver hurtigere, hver gang et bat rammer den, så duellerne begynder roligt og slutter hektisk. Hvor bolden rammer dit bat, afgør, hvor den flyver hen: midt på går den lige, ved kanten ryger den af sted i en skarp vinkel. Brug det til at sigte efter de hjørner, computeren ikke kan nå."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Styring"
+    },
+    {
+      "h": "Sådan tælles pointene",
+      "p": [
+        "Hver duel slutter med et point til den ene side. Der er ingen liv og ingen ekstra chancer: kampen er et lige kapløb til 7, og pointtavlen midt på bordet tæller med hele vejen."
+      ],
+      "table": {
+        "head": [
+          "Hvad der sker",
+          "Point"
+        ],
+        "rows": [
+          [
+            "Bolden ryger forbi computerens bat",
+            "Du får 1 point"
+          ],
+          [
+            "Bolden ryger forbi dit bat",
+            "CPU får 1 point"
+          ],
+          [
+            "Først til 7 point",
+            "Vinder kampen"
+          ],
+          [
+            "Din længste duel",
+            "Vises på resultatkortet"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Det første videospil, alle spillede",
+      "p": [
+        "Pong blev udgivet af Atari i 1972 og var det første videospil, der blev en kommerciel succes. Nolan Bushnell og Allan Alcorn byggede det som en øvelse, et enkelt bordtennisspil med to bat og en firkantet bold. Den første prototype, i en bar i Sunnyvale i Californien, tjente så mange mønter, at møntboksen satte sig fast inden for få dage.",
+        "Det virkede, fordi alle kunne forstå det på fem sekunder: flyt battet, ram bolden, lad den ikke slippe forbi. Enkelheden gjorde Pong til skabelonen for hele arkadetiden, og det er stadig det reneste duelspil, der findes: ingen ekstrakræfter, ingen niveauer, kun dig, bolden og battet på den anden side."
+      ]
+    },
+    {
+      "h": "Tips til at slå computeren",
+      "ol": [
+        "Bliv nær midten, når bolden er på computerens side: derfra kan du nå begge hjørner i tide.",
+        "Sigt med kanten af dit bat. En bold, der rammes tæt på kanten, flyver af sted i en stejl vinkel, som computeren har svært ved at dække.",
+        "Jag ikke bolden, men bevæg dig tidligt. Hold øje med, hvor den er på vej hen, ikke hvor den er nu.",
+        "Lav små justeringer, når farten stiger. Store bevægelser går for langt og efterlader din side åben.",
+        "Computeren glider tilbage mod midten, mens bolden er på vej mod dig. Et skarpt slag lige efter fanger den i den forkerte position."
+      ]
+    },
+    {
+      "h": "Flere arkadespil",
+      "p": [
+        "Kan du lide at slå til en bold, så ryd muren i [[brick-breaker]], eller hold fuglen i luften i [[flying-bird]]. Vil du have en hurtigere reflekstest, så prøv [[dino-runner]]. Alle arkadespil finder du under [[cat:arcade|arkadespil]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Hvordan bevæger jeg battet?",
+          "Træk med musen eller fingeren et vilkårligt sted på bordet, eller brug venstre og højre pil (A og D virker også)."
+        ],
+        [
+          "Hvor mange point skal der til for at vinde kampen?",
+          "Først til 7. Der er ingen liv, hver duel giver et point til den ene side."
+        ],
+        [
+          "Bliver bolden hurtigere?",
+          "Ja. Bolden bliver lidt hurtigere, hver gang et bat rammer den, så lange dueller bliver en ægte reflekstest."
+        ],
+        [
+          "Kan jeg sigte med bolden?",
+          "Ja. Hvor bolden rammer dit bat, bestemmer vinklen: midten sender den lige, kanterne sender den skarpt til siden."
+        ],
+        [
+          "Bliver mine sejre gemt?",
+          "Ja. Dine kampsejre gemmes i denne browser på denne enhed og vises øverst på skærmen."
+        ],
+        [
+          "Kan jeg sætte kampen på pause?",
+          "Ja. Pauseknappen fryser bolden i luften, og spillet går også på pause af sig selv, hvis du skifter til en anden fane eller app."
+        ],
+        [
+          "Er det her det officielle Pong?",
+          "Nej. Bordtennis er vores eget spil, lavet til denne side og inspireret af en klassisk genre. Det har ingen forbindelse til Atari og er ikke godkendt af Atari. Pong er et varemærke, der tilhører sin ejer."
+        ]
+      ],
+      "h": "Spørgsmål"
+    }
+  ],
+  "nameNote": "Danish name chosen from general knowledge; not checked against Danish game portals."
+}

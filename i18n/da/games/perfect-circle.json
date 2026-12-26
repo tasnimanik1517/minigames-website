@@ -1,0 +1,145 @@
+{
+  "title": "Perfekt cirkel",
+  "aka": [
+    "tegn en perfekt cirkel",
+    "perfect circle",
+    "cirkelspil",
+    "hvor rund er din cirkel",
+    "tegn cirkel test"
+  ],
+  "seoTitle": "Perfekt cirkel – Kan du tegne en perfekt cirkel?",
+  "description": "Tegn en cirkel rundt om planeten i ét træk, og se, hvor rund den er, ned til en tiendedel procent. Få mærker fra Kartoffel til Giottos O.",
+  "tagline": "Tegn en bane. Hvor rund kan du få den?",
+  "time": "1 min",
+  "lede": "Kan du tegne en perfekt cirkel på fri hånd? Det er en af de ældste prøver på en rolig hånd, og her tegner du den som en bane: én glat sløjfe rundt om en lille blå planet i ét træk. Spillet måler, hvor rund den er, ned til en tiendedel procent, viser den perfekte cirkel, du gik efter, og sender en lille måne af sted langs din bane.",
+  "controls": [
+    [
+      "Tryk, og træk rundt om planeten",
+      "Tegn din cirkel med musen eller én finger"
+    ],
+    [
+      "Gå hele vejen rundt",
+      "Spillet giver point, når du er tilbage ved starten"
+    ],
+    [
+      "Løft fingeren, eller slip museknappen",
+      "Slut før tid (det koster et par point)"
+    ],
+    [
+      "Tegn igen",
+      "Start et nyt forsøg, når du vil"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Sådan spiller du Perfekt cirkel",
+      "p": [
+        "Tryk et vilkårligt sted på himlen, og tegn en sløjfe rundt om planeten uden at løfte fingeren eller slippe museknappen. Din streg lyser grønt, hvor den følger en jævn cirkel, og bliver gul, orange og til sidst rød, hvor den slingrer. Det store tal øverst viser, hvor rund din cirkel er indtil nu.",
+        "Så snart du er nået hele vejen rundt, giver spillet din cirkel point, tegner den perfekte cirkel som en stiplet linje og lader en måne flyve langs din bane. Der er kun tre regler: gå rundt om planeten, ikke igennem den; gør cirklen mere end dobbelt så bred som planeten; og nå mindst det meste af vejen rundt. Stopper du lidt for tidligt, koster hver manglende grad 0,15 point."
+      ]
+    },
+    {
+      "h": "Styring",
+      "controls": true
+    },
+    {
+      "h": "Sådan beregnes scoren",
+      "p": [
+        "Spillet måler afstanden fra planetens midte til punkter, der er jævnt fordelt langs din streg. Gennemsnittet er din cirkels radius, og scoren afhænger af, hvor meget stregen afviger fra den. Den jævne fordeling betyder, at langsomme, forsigtige stykker ikke tæller mere end hurtige.",
+        "En cirkel, der følger sin radius præcist, giver 100 %. Hver 1 % gennemsnitlig afvigelse trækker 4,5 point fra, så en cirkel, hvis radius i gennemsnit svinger 2 %, giver omkring 91 %. At stoppe for tidligt koster 0,15 point for hver grad, du mangler."
+      ]
+    },
+    {
+      "h": "Banemærker",
+      "table": {
+        "head": [
+          "Mærke",
+          "Score"
+        ],
+        "rows": [
+          [
+            "🥔 Kartoffel",
+            "Under 50 %"
+          ],
+          [
+            "🥚 Æg",
+            "50 % til 69,9 %"
+          ],
+          [
+            "🍪 Småkage",
+            "70 % til 79,9 %"
+          ],
+          [
+            "🍊 Appelsin",
+            "80 % til 87,9 %"
+          ],
+          [
+            "🌕 Fuldmåne",
+            "88 % til 93,9 %"
+          ],
+          [
+            "🔮 Krystalkugle",
+            "94 % til 96,9 %"
+          ],
+          [
+            "⭕ Giottos O",
+            "97 % eller mere"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Historien om Giottos O",
+      "p": [
+        "Det fineste mærke er opkaldt efter en historie, som Giorgio Vasari fortæller i sine kunstnerbiografier fra 1550. Pave Benedikt XI skal have sendt en hofmand ud for at samle prøvetegninger fra malere, så han kunne vælge, hvem der skulle udsmykke Peterskirken i Rom. Da hofmanden kom til Giotto i Firenze, tog maleren et ark papir og en pen med rødt blæk, pressede armen ind mod siden som en passer og tegnede én enkelt cirkel.",
+        "Hofmanden troede, han blev holdt for nar, men paven og hans rådgivere forstod det: en så rund cirkel, tegnet på fri hånd i ét strøg, viste større dygtighed end noget billede. Historien gav Toscana ordsproget “rundere end Giottos O”. Vasari forklarer, at det var en spøg, for ordet tondo betød både helt rund og tungnem."
+      ]
+    },
+    {
+      "h": "Tips til en rundere cirkel",
+      "ol": [
+        "Bevæg dig fra albuen eller skulderen, ikke fra håndleddet, ligesom Giotto låste armen ind mod siden.",
+        "Tegn i et jævnt, middel tempo. Går det meget langsomt, ryster stregen, og skynder du dig, bliver den trykket flad til en oval.",
+        "Kig på planeten i midten i stedet for på fingerspidsen, og tænk på at holde samme afstand hele vejen rundt.",
+        "Gør den større. I små cirkler bliver hver lille rystelse til en stor procent.",
+        "Hvil siden af hånden mod skærmkanten eller bordet, når du tegner på mobilen.",
+        "Tag en indånding, og tegn i én glat bevægelse. Tøven i starten ses som en bule."
+      ]
+    },
+    {
+      "h": "Hvorfor cirkler er så svære at tegne",
+      "p": [
+        "Din arm virker som et sæt hængsler. For at bevæge en fingerspids i en cirkel skal skulder, albue og håndled sætte farten op og ned på præcis de rigtige tidspunkter, og hver lille fejl gør cirklen til et æg eller en oval. De fleste tegner også lidt hurtigere i nogle retninger end i andre, og det trækker den ene side af cirklen ud.",
+        "Cirkler er også særlige i matematikken: af alle former, du kan tegne med en streg af en bestemt længde, omslutter cirklen det største areal. Sæbebobler viser det samme i tre dimensioner: en rund boble rummer mest luft med mindst sæbehinde, og derfor svæver bobler som kugler."
+      ]
+    },
+    {
+      "h": "Flere færdighedstests",
+      "p": [
+        "En rolig hånd er én færdighed, fart er en anden. Find ud af, hvor hurtigt du reagerer i [[reaction-time-test]], eller hvor mange ord i minuttet du kan klare i [[typing-speed-test]]. Vil du have noget roligere, så bland nye ting i [[endless-craft]]. Alle tests finder du under [[cat:skill|færdighedsspil]]."
+      ]
+    },
+    {
+      "h": "Spørgsmål",
+      "faq": [
+        [
+          "Hvor skal jeg begynde?",
+          "Hvor du vil, i hvilken som helst afstand fra planeten. Med uret og mod uret virker lige godt."
+        ],
+        [
+          "Hvorfor fik min cirkel ingen score?",
+          "Den skal gå rundt om planeten uden at røre den, være mere end dobbelt så bred som planeten og nå mindst det meste af vejen rundt. Beskeden øverst fortæller, hvilken regel du missede."
+        ],
+        [
+          "Er det nemmest med mus eller finger?",
+          "Begge dele virker. En mus er som regel mere stabil, en finger føles mere naturlig. Din rekord gemmes under alle omstændigheder."
+        ],
+        [
+          "Bliver min bedste score gemt?",
+          "Ja. Din bedste score og antallet af forsøg gemmes i denne browser på denne enhed."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Danish name chosen from general knowledge; not checked against Danish game portals."
+}

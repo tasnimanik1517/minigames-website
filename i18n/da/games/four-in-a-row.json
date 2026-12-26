@@ -1,0 +1,134 @@
+{
+  "title": "Fire på stribe",
+  "aka": [
+    "4 på stribe",
+    "fire på stribe spil",
+    "connect 4",
+    "4 på stribe online",
+    "connect four"
+  ],
+  "seoTitle": "Fire på stribe – Gratis mod computeren eller en ven",
+  "description": "Spil Fire på stribe gratis: slip røde og gule brikker i syv kolonner, og få fire på stribe. Mod computeren, mod en ven online eller på samme skærm.",
+  "tagline": "Slip en brik. Få fire på stribe. Slå computeren.",
+  "time": "2 min",
+  "lede": "Brætspilsklassikeren i din browser. Du slipper røde brikker, computeren gule, og den første, der får fire på stribe, vandret, lodret eller diagonalt, vinder. Det starter med et tomt bræt og én enkel idé, og det ender med, at du tæller trusler i tre retninger på én gang. Stillingen mod computeren gemmes, så der er altid en revanche at vinde.",
+  "controls": [
+    [
+      "Tryk på en kolonnepil eller et felt",
+      "Slip din brik i den kolonne"
+    ],
+    [
+      "Tasterne 1 til 7",
+      "Slip en brik i den kolonne"
+    ],
+    [
+      "Knappen Indstillinger nederst",
+      "Skift mellem mod computeren og 2 spillere, eller skift sværhedsgrad"
+    ],
+    [
+      "Knappen Spil igen",
+      "Start et nyt spil"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Sådan spiller du Fire på stribe",
+      "p": [
+        "Tryk på en kolonnepil, eller på et felt i kolonnen, så falder din røde brik ned på den laveste ledige plads. Computeren svarer med en gul, og I skiftes, til nogen har fire brikker på stribe: vandret, lodret eller diagonalt. Den første, der gør det, vinder. Er alle 42 pladser fyldt uden fire på stribe, er det uafgjort.",
+        "Du kan også spille mod en ven: tryk på Spil online, og send linket, eller åbn indstillingerne, og vælg 2 spillere for at dele én skærm. Rød begynder det første spil, og derefter skifter det. Computeren har tre sværhedsgrader: Let spiller løst og glemmer at blokere, Mellem blokerer de fleste trusler, og Svær tænker flere træk frem, så regn med fælder."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Styring"
+    },
+    {
+      "h": "De fire måder at vinde på",
+      "p": [
+        "Der er 69 forskellige linjer med fire på et bræt i Fire på stribe: 24 vandrette, 21 lodrette og 24 diagonale. De fleste sejre bliver bygget op: du lægger tre brikker med en åben ende og tvinger modstanderen til at vælge, hvilken trussel der skal blokeres. Lodret er enklest: fire brikker i samme kolonne, før modstanderen opdager det. Vandret kræver en åben række og en fyldt plads under hver brik. Diagonalerne overrasker flest, for den vindende brik lander ofte to kolonner fra det sted, hvor linjen begyndte."
+      ],
+      "table": {
+        "head": [
+          "Linje",
+          "Sådan opstår den"
+        ],
+        "rows": [
+          [
+            "↔ Vandret",
+            "Fire brikker side om side i én række"
+          ],
+          [
+            "↕ Lodret",
+            "Fire brikker oven på hinanden i én kolonne"
+          ],
+          [
+            "↗ Diagonalt op",
+            "Fire brikker, der stiger fra venstre mod højre"
+          ],
+          [
+            "↘ Diagonalt ned",
+            "Fire brikker, der falder fra venstre mod højre"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Et løst spil med fordel til den, der begynder",
+      "p": [
+        "Connect Four blev først solgt af Milton Bradley i 1974, men selve spillet er ældre: det stammer fra bordspillet The Captain’s Mistress, der blev spillet med et stativ af ringe og farvede kugler. Det velkendte plastikstativ med røde og gule brikker har knap ændret sig siden.",
+        "I 1988 løste den hollandske datalog Victor Allis Connect Four: med perfekt spil vinder den, der begynder, altid. Det vindende første træk er den midterste kolonne. Det gør ikke spillet kedeligt, det gør åbningen vigtig. Spil i midten, byg trusler i to retninger på én gang, og giv aldrig modstanderen tre på stribe med begge ender åbne."
+      ]
+    },
+    {
+      "h": "Tips til at vinde flere spil",
+      "ol": [
+        "Åbn i den midterste kolonne. Den indgår i flere vindende linjer end nogen anden, og med perfekt spil vinder den, der begynder dér.",
+        "Byg to trusler på én gang. Har du to forskellige måder at få fire på, kan modstanderen kun blokere den ene.",
+        "Hold øje med diagonalerne. De fleste spillere ser vandrette og lodrette trusler; den diagonal, der vinder, er som regel den, ingen kiggede på.",
+        "Slip aldrig en brik lige under modstanderens vindende plads, medmindre du selv vinder på det. Så forærer du den fjerde væk.",
+        "Tæl de åbne ender. Tre på stribe med begge ender åbne er næsten umulig at stoppe. Er den ene ende blokeret, truer den anden stadig, så blokér det felt, så snart en brik kan lande der.",
+        "Byt ikke træk i midten på Svær. Computeren ser fælder flere træk i forvejen, så spil efter to trusler i stedet for én."
+      ]
+    },
+    {
+      "h": "Flere brætspil",
+      "p": [
+        "Prøv en anden klassiker mod computeren eller en ven med [[tic-tac-toe]], eller det større bræt i [[tic-tac-toe-4x4-4-in-a-row]], hvor fire på stribe også vinder. Alle brætspil finder du under [[cat:board|brætspil]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Hvordan slipper jeg en brik?",
+          "Tryk på en kolonnepil øverst på brættet eller på et felt i den kolonne, du vil have. Brikken falder ned på den laveste ledige plads. Tasterne 1 til 7 vælger kolonne 1 til 7."
+        ],
+        [
+          "Hvem begynder?",
+          "Rød begynder det første spil. Mod computeren er det dig; med 2 spillere er den første spiller rød. Derefter skifter det for hvert nyt spil."
+        ],
+        [
+          "Kan jeg spille mod en ven?",
+          "Ja, på to måder. Online: tryk på Spil online under brættet, og send linket; spillet starter, så snart din ven åbner det. På samme skærm: åbn indstillingerne, vælg 2 spillere, og skiftes, først rød, så gul."
+        ],
+        [
+          "Hvor svær er computeren?",
+          "Der er tre sværhedsgrader. Let glemmer at blokere og spiller løst, Mellem blokerer de fleste trusler, og Svær tænker flere træk frem og stiller fælder. Start med Mellem."
+        ],
+        [
+          "Hvad sker der, hvis brættet bliver fyldt?",
+          "Er alle 42 pladser fulde, og ingen har fire på stribe, er det uafgjort, og de uafgjorte tælles for sig."
+        ],
+        [
+          "Bliver min score gemt?",
+          "Ja. Sejre, uafgjorte og nederlag mod computeren gemmes i denne browser på denne enhed, hver for sig for hver sværhedsgrad, og vises øverst på skærmen."
+        ],
+        [
+          "Er det her det officielle Connect Four?",
+          "Nej. Fire på stribe er vores eget spil, lavet til denne side og inspireret af en klassisk genre. Det har ingen forbindelse til Hasbro og er ikke godkendt af Hasbro. Connect Four er et varemærke, der tilhører sin ejer."
+        ]
+      ],
+      "h": "Spørgsmål"
+    }
+  ],
+  "nameNote": "Danish name chosen from general knowledge; not checked against Danish game portals."
+}

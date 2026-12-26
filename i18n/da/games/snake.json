@@ -1,0 +1,112 @@
+{
+  "title": "Snake",
+  "aka": [
+    "snake spil",
+    "slangespil",
+    "slange spil",
+    "nokia snake",
+    "snake online"
+  ],
+  "seoTitle": "Snake – Spil det klassiske slangespil gratis",
+  "description": "Spil Snake gratis online: en naturtro slange på skovbunden. Spis æg, bliv længere, og slå din rekord med swipe eller piletaster. Ingen download.",
+  "tagline": "Spis æggene, bliv længere, bid ikke i din egen hale.",
+  "time": "1–5 min",
+  "lede": "Det klassiske Snake med en naturtro slange i dens rette omgivelser: en græsklædt skovbund omgivet af sten. Swipe, eller brug piletasterne, spis æggene, og se hvert æg glide gennem slangens krop. Din bedste score gemmes på din enhed.",
+  "controls": [
+    [
+      "Piletasterne eller WASD",
+      "Styr slangen"
+    ],
+    [
+      "Tryk eller swipe",
+      "Styr på mobil eller tablet"
+    ],
+    [
+      "Space eller P",
+      "Pause og fortsæt"
+    ],
+    [
+      "Enter",
+      "Start et nyt spil"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Sådan spiller du Snake",
+      "p": [
+        "Styr slangen hen til ægget. Hvert æg giver ét point og gør slangen ét led længere, og du kan se det glide ned gennem kroppen, når det er slugt.",
+        "Slangen stopper aldrig, og den bliver lidt hurtigere for hvert æg. Spillet er slut, når den rammer stenene langs kanten eller sin egen krop."
+      ]
+    },
+    {
+      "h": "Styring",
+      "controls": true
+    },
+    {
+      "h": "Klassisk eller uden mure?",
+      "dl": [
+        [
+          "Klassisk",
+          "Brættet er omgivet af sten. Rører du dem, er spillet slut. Sådan blev det oprindeligt spillet."
+        ],
+        [
+          "Uden mure",
+          "Højt græs i stedet for sten. Forlader du brættet i den ene side, kommer du ind i den anden, så kun din egen hale kan stoppe dig. En god spiltype til at øve lange omgange."
+        ]
+      ],
+      "p": [
+        "Hver spiltype har sin egen rekord, så du kan prøve dem begge uden at miste noget."
+      ]
+    },
+    {
+      "h": "Guldægget",
+      "p": [
+        "Efter hvert syvende æg kommer der et guldæg med en ring omkring. Ringen tømmes på omkring fem sekunder. Når du det i tide, får du 5 bonuspoint. Guldægget gør ikke slangen længere, så det er en omvej værd, selv når brættet er fyldt."
+      ]
+    },
+    {
+      "h": "Tips til en høj score",
+      "ul": [
+        "Planlæg dine sving et par felter frem. I topfart reagerer du for sent, så gør hvert sving klar i god tid.",
+        "Når slangen er lang, så kør i pæne sløjfer langs kanterne. Så er midten fri til det næste æg.",
+        "Tjek, at der er en vej ud, før du drejer ind i et smalt hul.",
+        "Du kan trykke to retninger hurtigt, for eksempel op og så højre, for en skarp U-vending. Spillet husker dem begge.",
+        "Har du brug for en pause, så tryk på Space. Spillet går også på pause af sig selv, når du skifter fane."
+      ]
+    },
+    {
+      "h": "Hvor Snake kommer fra",
+      "p": [
+        "Idéen går tilbage til arkadespillet Blockade fra 1976. Snake blev et verdenshit i 1997, da Nokia lagde en version på sine mobiltelefoner, og det har været et elsket spil til en hurtig pause lige siden."
+      ]
+    },
+    {
+      "h": "Flere spil at prøve",
+      "p": [
+        "Kan du lide hurtige refleksspil? Find ud af, hvor hurtig du egentlig er i [[reaction-time-test]], eller prøv en roligere udfordring med [[block-puzzle]]. Der er flere hurtige spil under [[cat:arcade|arkadespil]] og [[cat:classic|klassiske spil]]."
+      ]
+    },
+    {
+      "h": "Spørgsmål",
+      "faq": [
+        [
+          "Kan jeg spille Snake på mobilen?",
+          "Ja. Tryk på brættet i den retning, du vil, eller swipe et vilkårligt sted for at dreje. Det virker i alle moderne mobilbrowsere."
+        ],
+        [
+          "Hvorfor æg i stedet for æbler?",
+          "Rigtige slanger spiser ikke frugt, men mange af dem spiser æg. Denne version foregår i slangens naturlige omgivelser, så den bruger den mad, en slange virkelig ville gå efter."
+        ],
+        [
+          "Bliver min rekord gemt?",
+          "Din rekord gemmes i browseren på denne enhed, hver for sig for hver spiltype. Sletter du dine browserdata, nulstilles den."
+        ],
+        [
+          "Skal jeg downloade noget?",
+          "Nej. Snake kører i browseren, uden installation og uden konto."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Danish name chosen from general knowledge; not checked against Danish game portals."
+}

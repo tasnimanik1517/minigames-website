@@ -1,0 +1,191 @@
+{
+  "title": "Faldende blokke",
+  "aka": [
+    "tetris",
+    "tetris spil",
+    "spil tetris gratis",
+    "blokspil faldende",
+    "klassisk tetris"
+  ],
+  "seoTitle": "Faldende blokke – Gratis blokspil online",
+  "description": "Spil Faldende blokke gratis: flyt og drej brikkerne, fyld hele linjer, og gå efter en Quad med fire linjer. Farten stiger for hver 10 linjer.",
+  "tagline": "Stabl de faldende blokke, og fyld linjer. Fire på én gang er en Quad.",
+  "time": "5 min",
+  "lede": "Klassikeren med faldende blokke i din browser. Syv former, I, O, T, S, Z, J og L, falder én ad gangen ned i en brønd på 10 felters bredde. Skub dem til siden, drej dem på plads, og fyld en hel række, så forsvinder den. Lader du huller stå, vokser stablen; rydder du fire linjer med én I-brik, får du en Quad. Niveau ét er langsomt med vilje, og så falder blokkene hurtigere for hver 10 linjer.",
+  "controls": [
+    [
+      "Venstre/højre pil",
+      "Flyt den faldende blok"
+    ],
+    [
+      "Pil op eller X",
+      "Drej blokken"
+    ],
+    [
+      "Pil ned",
+      "Blødt fald (hurtigere, +1 point pr. trin)"
+    ],
+    [
+      "Space",
+      "Hurtigt fald: slå blokken helt ned (+2 point pr. trin)"
+    ],
+    [
+      "Knapperne under brættet",
+      "Flyt, drej og slip på mobilen"
+    ],
+    [
+      "Pauseknappen øverst",
+      "Sæt spillet på pause (det sker også af sig selv, hvis du skifter fane)"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Sådan spiller du Faldende blokke",
+      "p": [
+        "Tryk på Begynd at stable, så falder den første blok. Brug piletasterne, eller de store knapper under brættet på mobilen, til at skubbe den til siden, dreje den og slippe den. En blok, der er landet, bliver liggende, så tænk én brik frem: feltet Næste til højre viser altid, hvad der kommer.",
+        "Når en række er helt fuld, forsvinder den og giver point, og alt ovenover falder ned. Én linje giver 100 point, to 300, tre 500, og alle fire på én gang med en lige I-brik giver 800. Det er en Quad, og den er otte gange så meget værd som en enkelt linje, så det betaler sig at holde en kolonne fri i den ene side til I-brikken.",
+        "Spillet er slut, når stablen når toppen, og en ny blok ikke har plads. Din rekord gemmes i browseren, og skyggen under den faldende blok viser præcis, hvor den lander."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Styring"
+    },
+    {
+      "h": "Point og niveauer",
+      "p": [
+        "Pointene kommer fra ryddede linjer, og en linjes værdi vokser med niveauet: tabellen viser grundværdien, som ganges med dit niveau. Det betaler sig også at slippe hurtigt: ét point pr. trin for blødt fald med pil ned, to pr. trin for hurtigt fald med Space.",
+        "På niveau ét falder blokken omkring ét trin i sekundet. For hver 10 linjer, du rydder, stiger niveauet, og blokkene falder hurtigere: på niveau 5 omkring dobbelt så hurtigt, på niveau 10 omkring tre gange så hurtigt. Der er intet sidste niveau, spørgsmålet er bare, hvor længe du kan følge med."
+      ],
+      "table": {
+        "head": [
+          "Hvad der skete",
+          "Point"
+        ],
+        "rows": [
+          [
+            "Én linje ryddet",
+            "100 × niveau"
+          ],
+          [
+            "To linjer på én gang",
+            "300 × niveau"
+          ],
+          [
+            "Tre linjer på én gang",
+            "500 × niveau"
+          ],
+          [
+            "Fire linjer: en Quad",
+            "800 × niveau"
+          ],
+          [
+            "Blødt fald, pr. trin",
+            "1"
+          ],
+          [
+            "Hurtigt fald, pr. trin",
+            "2"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Blokmærker",
+      "table": {
+        "head": [
+          "Mærke",
+          "Point"
+        ],
+        "rows": [
+          [
+            "🧱 Blokstabler",
+            "Under 500"
+          ],
+          [
+            "🎯 Linjerydder",
+            "500 til 1.499"
+          ],
+          [
+            "💥 Kombobryder",
+            "1.500 til 2.999"
+          ],
+          [
+            "🌈 Linjemester",
+            "3.000 til 4.999"
+          ],
+          [
+            "🏆 Blokmesteren",
+            "5.000 til 7.999"
+          ],
+          [
+            "👑 Stormester",
+            "8.000 eller mere"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Fra spillehallen til browseren",
+      "p": [
+        "Tetris blev skabt i 1985 af Aleksej Pasjitnov, forsker ved Sovjetunionens Videnskabsakademi i Moskva. Navnet forener “tetra”, græsk for fire, fordi hver brik består af fire kvadrater, med tennis, Pasjitnovs yndlingssport. Den første version kørte på en Elektronika 60, og brikkerne bestod af teksttegn.",
+        "Spillet kom ud i hele verden med Nintendos Game Boy i 1989, hvor det fulgte med konsollen, og blev et af de bedst sælgende nogensinde: over 35 millioner eksemplarer alene af den version. De faldende blokke og jagten på fire linjer er blevet kopieret i hundredvis af spil siden, men grundreglen er den samme: fyld en linje, ryd en linje, lad ikke stablen nå toppen."
+      ]
+    },
+    {
+      "h": "Tips til at stable bedre",
+      "ol": [
+        "Hold en brønd åben. Lad en kolonne stå tom i den ene side, så en lige I-brik altid kan falde ned til en Quad. Fire linjer på én gang er otte enkelte værd.",
+        "Hold øje med feltet Næste. Det viser den brik, der kommer, så planlæg for begge, før du slipper den første.",
+        "Byg fladt. En flad top uden dybe huller er meget nemmere at fylde end en takket. Et begravet hul bliver først frit, når linjen over det er væk.",
+        "Brug skyggen. Det svage omrids under blokken viser præcis, hvor den lander, så du kan tjekke et svært slip.",
+        "Slip hurtigt, beslut hurtigere. Blødt fald giver ét point pr. trin og hurtigt fald to, men den rigtige gevinst er tid: et sikkert slip giver mere betænkningstid til næste brik.",
+        "På mobilen holder du en knap nede for at blive ved. Hold ◀ eller ▶ for at glide hen over brættet, og tryk på ⟳ én gang pr. kvart omgang."
+      ]
+    },
+    {
+      "h": "Flere puslespil",
+      "p": [
+        "Vil du have et roligere puslespil, så skub og saml ædelsten i [[2048]], eller få brikkerne til at passe i [[block-puzzle]]. Vil du hellere teste hukommelsen, så vend kortene i [[memory-match]]. Alle hjernevridere finder du under [[cat:puzzle|puslespil]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Hvordan drejer jeg en blok?",
+          "Tryk på pil op eller X på tastaturet, eller på ⟳ under brættet på mobilen. Blokken drejer med uret, og er der trangt mod en væg eller en anden blok, rykker den ét felt til siden for at få plads."
+        ],
+        [
+          "Hvad er en Quad?",
+          "At rydde fire linjer med én brik. Kun den lige I-brik kan gøre det, fordi den er den eneste, der er fire felter lang. Den giver 800 point gange dit niveau, det største, du kan få på én gang i spillet."
+        ],
+        [
+          "Hvor hurtigt falder blokkene?",
+          "På niveau ét omkring ét trin i sekundet. For hver 10 linjer stiger niveauet og farten, så på niveau 5 falder blokkene omkring dobbelt så hurtigt som i starten."
+        ],
+        [
+          "Hvad er skyggen under blokken?",
+          "Det svage omrids under den faldende blok viser præcis, hvor den lander, hvis du slipper den nu. Det følger med, når du flytter og drejer, så du undgår overraskelser."
+        ],
+        [
+          "Kan jeg gemme en brik til senere?",
+          "Ikke i denne version, der er ikke noget gemmefelt. Feltet Næste viser den brik, der kommer, så kunsten er at planlægge to brikker frem."
+        ],
+        [
+          "Hvad sker der, når stablen når toppen?",
+          "Spillet slutter, så snart en ny blok ikke har plads. Score, linjer og niveau vises på resultatkortet, og din rekord gemmes i browseren."
+        ],
+        [
+          "Bliver min bedste score gemt?",
+          "Ja. Din bedste score gemmes i denne browser på denne enhed og vises øverst på skærmen og på startkortet."
+        ],
+        [
+          "Er det her det officielle Tetris?",
+          "Nej. Faldende blokke er vores eget spil, lavet til denne side og inspireret af en klassisk genre. Det har ingen forbindelse til The Tetris Company og er ikke godkendt af dem. Tetris er et varemærke, der tilhører sin ejer."
+        ]
+      ],
+      "h": "Spørgsmål"
+    }
+  ],
+  "nameNote": "Danish name chosen from general knowledge; not checked against Danish game portals."
+}

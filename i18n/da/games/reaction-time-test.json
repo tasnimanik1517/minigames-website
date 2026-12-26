@@ -1,0 +1,163 @@
+{
+  "title": "Reaktionstest",
+  "aka": [
+    "reaktionstid test",
+    "reflekstest",
+    "test din reaktionstid",
+    "reaktionsevne test",
+    "reaction time test"
+  ],
+  "seoTitle": "Reaktionstest – Hvor hurtige er dine reflekser?",
+  "description": "Gratis reaktionstest: vent på den grønne skærm, fem røde startlys eller et bip, og tryk så hurtigt, du kan. Fem forsøg, gennemsnit i millisekunder.",
+  "tagline": "Vent… vent lidt endnu… tryk!",
+  "time": "1 min",
+  "lede": "Denne gratis reaktionstest måler i millisekunder, hvor hurtigt du reagerer. Vent på signalet, og tryk i samme øjeblik, det kommer. Gør det fem gange, så får du dit gennemsnit og et mærke, fra Søvnigt dovendyr til Lynet. Test dig selv med et farveskift, en række røde startlys eller et bip, og find ud af, om dine øjne eller ører er hurtigst.",
+  "controls": [
+    [
+      "Tryk eller klik på det store felt",
+      "Start et forsøg, og reagér så på signalet"
+    ],
+    [
+      "Space eller Enter",
+      "Virker ligesom et tryk"
+    ],
+    [
+      "Signalknappen øverst",
+      "Skift mellem farve, startlys og lyd"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Sådan virker reaktionstesten",
+      "p": [
+        "Tryk på feltet for at starte et forsøg. Det bliver rødt, og du venter. Efter en tilfældig pause kommer signalet, og du trykker så hurtigt, du kan. Tiden mellem signalet og dit tryk er din reaktionstid for forsøget, målt i millisekunder, altså tusindedele af et sekund.",
+        "Trykker du for tidligt, tæller forsøget ikke: du ser “For tidligt!” og prøver bare igen. Et tryk mindre end en tiendedel sekund efter signalet tæller heller ikke, for så hurtigt reagerer ingen, så det må have været et gæt. Efter fem gode forsøg ser du dit gennemsnit, dit hurtigste forsøg og dit mærke. Ventetiden er forskellig hver gang, mellem omkring halvandet og næsten fem sekunder, så det hjælper ikke at gætte."
+      ]
+    },
+    {
+      "h": "Styring",
+      "controls": true
+    },
+    {
+      "h": "Tre måder at teste dig selv på",
+      "dl": [
+        [
+          "🟢 Farve",
+          "Den klassiske test. Det røde felt bliver knaldgrønt, og du trykker. Farven skifter i ét eneste skærmbillede uden overgang, så skiftet er så pludseligt som muligt."
+        ],
+        [
+          "🚦 Startlys",
+          "Fem par røde lys tændes ét efter ét, og så slukkes de alle på én gang efter en tilfældig pause. Reagér, når de slukkes, ligesom kørerne ved starten på et billøb."
+        ],
+        [
+          "👂 Lyd",
+          "Feltet forbliver det samme, og du lytter efter et bip. Slå lyden til først. Her ser du, hvordan din hørelse klarer sig mod dit syn."
+        ]
+      ]
+    },
+    {
+      "h": "Reaktionsmærker",
+      "p": [
+        "Dit mærke afhænger af gennemsnittet af dine fem forsøg. Hvert signal har sin egen rekord, så du kan prøve at få et bedre mærke i alle tre."
+      ],
+      "table": {
+        "head": [
+          "Mærke",
+          "Gennemsnitlig reaktionstid"
+        ],
+        "rows": [
+          [
+            "⚡ Lynet",
+            "Under 170 ms"
+          ],
+          [
+            "🐍 Huggende slange",
+            "170 til 199 ms"
+          ],
+          [
+            "🐸 Fluefangende frø",
+            "200 til 239 ms"
+          ],
+          [
+            "🐱 Kat i spring",
+            "240 til 279 ms"
+          ],
+          [
+            "🐶 Legesyg hvalp",
+            "280 til 329 ms"
+          ],
+          [
+            "🐨 Hyggelig koala",
+            "330 til 399 ms"
+          ],
+          [
+            "🦥 Søvnigt dovendyr",
+            "400 ms eller mere"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Hvad er en god reaktionstid?",
+      "p": [
+        "Laboratorieforsøg med enkel reaktionstid, hvor man svarer på ét ventet signal med én bevægelse, finder som regel gennemsnit på omkring 200 til 250 millisekunder for unge voksne, der reagerer på et lys. De fleste reagerer lidt hurtigere på en lyd end på et lys, og det kan du selv tjekke med lydtesten.",
+        "Reaktionstiden er som regel bedst sidst i teenageårene og i tyverne og bliver derefter langsomt længere med alderen. Træthed gør alle langsommere, og det gør det også at prøve to ting på én gang. Derfor kan din score skifte fra den ene dag, eller endda den ene time, til den næste."
+      ]
+    },
+    {
+      "h": "Derfor betyder din enhed noget",
+      "p": [
+        "Alle enheder lægger en lille forsinkelse ind mellem virkeligheden og spillet. En almindelig skærm viser et nyt billede 60 gange i sekundet, omkring hvert 17. millisekund, og touchskærme og mus skal bruge et øjeblik på at melde dit tryk. Trådløse hovedtelefoner og bluetooth kan forsinke lyden en tiendedel sekund eller mere, så brug højttalere eller hovedtelefoner med ledning til lydtesten.",
+        "Testen gør, hvad den kan: den skifter skærmen og starter uret i samme billede, og tiden regnes fra det øjeblik, din finger eller tasten gik ned, ikke fra da spillet nåede at behandle det. Brug samme enhed hver gang for en fair sammenligning."
+      ]
+    },
+    {
+      "h": "Tips til hurtigere reaktioner",
+      "ol": [
+        "Sæt dig godt til rette, før du starter: hold fingeren lige over skærmen, eller lad den hvile på museknappen eller mellemrumstasten.",
+        "Kig på midten af feltet, og slap af. Spændte muskler er langsommere til at komme i gang.",
+        "Prøv ikke at gætte, hvornår signalet kommer. Pausen er tilfældig, og en tyvstart koster mere tid, end den sparer.",
+        "Tag et par runder. De fleste bliver lidt hurtigere, når de er varmet op.",
+        "Sammenlign signalerne. Er din lydscore meget langsommere end din farvescore, så tjek, om dine hovedtelefoner er trådløse."
+      ]
+    },
+    {
+      "h": "Reaktionstid i sport",
+      "p": [
+        "I sprint måler startblokkene, hvor hurtigt hver løber sætter af efter skuddet. Efter World Athletics’ regler regnes en reaktion hurtigere end en tiendedel sekund som tyvstart, fordi det anses for at være for hurtigt til at være en reaktion på lyden og ikke et gæt. I motorsport starter bilerne, når en række røde lys slukkes efter en tilfældig pause, så kørerne ikke kan forudse øjeblikket. Det er idéen bag startlysene her."
+      ]
+    },
+    {
+      "h": "Flere færdighedstests",
+      "p": [
+        "Hurtige reaktioner hjælper i mange spil. Se, hvad de er værd på et tastatur i [[typing-speed-test]], eller byt fart ud med præcision, og tegn den rundeste cirkel, du kan, i [[perfect-circle]]. Der er flere korte udfordringer under [[cat:skill|færdighedsspil]]."
+      ]
+    },
+    {
+      "h": "Spørgsmål",
+      "faq": [
+        [
+          "Hvorfor er min reaktionstid langsommere på mobilen?",
+          "Touchskærme er lidt længere om at registrere et tryk end en museknap eller en tast, og mange mobiler lægger deres egen lille forsinkelse til. Sammenlign scorer fra samme enhed."
+        ],
+        [
+          "Tæller en tyvstart imod mig?",
+          "Nej. Trykker du før signalet, ser du bare “For tidligt!” og tager forsøget om."
+        ],
+        [
+          "Hvorfor er min lydscore så anderledes?",
+          "Nogle er hurtigere med lyd, som forsøg tyder på, men trådløse hovedtelefoner og nogle mobilhøjttalere forsinker bippet. Prøv med højttalere eller hovedtelefoner med ledning."
+        ],
+        [
+          "Hvad betyder ms?",
+          "Millisekunder, altså tusindedele af et sekund. 250 ms er et kvart sekund."
+        ],
+        [
+          "Bliver min bedste score gemt?",
+          "Ja. Dit bedste gennemsnit for hvert signal gemmes i denne browser på denne enhed."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Danish name chosen from general knowledge; not checked against Danish game portals."
+}

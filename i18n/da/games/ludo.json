@@ -1,0 +1,138 @@
+{
+  "title": "Ludo",
+  "aka": [
+    "ludo spil",
+    "ludo online",
+    "spil ludo gratis",
+    "ludo king",
+    "ludo med venner",
+    "ludo mod computeren"
+  ],
+  "seoTitle": "Ludo online med venner – Gratis og uden app",
+  "description": "Spil Ludo online med venner: send et link, så er 2–4 spillere med på deres egen mobil, med gratis stemmechat. Ingen app. Eller spil mod computeren.",
+  "tagline": "Slå en sekser, løb rundt på brættet, og få alle fire brikker hjem.",
+  "time": "10–20 min",
+  "lede": "Familiespillet, som alle er vokset op med, gratis i din browser. Slå med terningen, få dine brikker ud med en sekser, løb rundt på brættet, og få alle fire hjem før de andre. Land på en modstander, og send brikken hjem igen, eller gem dig på en stjerne, hvor ingen kan røre dig. Spil mod computeren, med én eller tre modstandere, eller giv mobilen videre mellem to, tre eller fire venner. I kan også spille online, hver på jeres egen mobil, og snakke sammen i stemmechatten imens.",
+  "controls": [
+    [
+      "Tryk på terningen, eller tryk på Space",
+      "Slå med terningen"
+    ],
+    [
+      "Tryk på en lysende brik",
+      "Flyt den brik"
+    ],
+    [
+      "Tasterne 1 til 4",
+      "Vælg en brik med tastaturet"
+    ],
+    [
+      "P eller Esc",
+      "Sæt spillet på pause"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Sådan spiller du Ludo",
+      "p": [
+        "Hver spiller har fire brikker, der venter i deres farvede hjem i et hjørne af brættet. Når det er din tur, slår du med terningen. Du skal bruge en 6’er for at få en brik ud på dit farvede startfelt; derefter flytter hvert slag en brik så mange felter frem, med uret rundt om brættet.",
+        "Når en brik er nået hele vejen rundt, drejer den ind på den farvede bane, der fører ind til midten. Den første, der får alle fire brikker ind i trekanten i midten, vinder."
+      ]
+    },
+    {
+      "h": "Styring",
+      "controls": true
+    },
+    {
+      "h": "Reglerne i dette spil",
+      "ul": [
+        "En 6’er får en brik ud, og en 6’er giver altid et ekstra slag.",
+        "Slår du tre 6’ere i træk, er din tur slut med det samme.",
+        "Lander du præcis på en modstanders brik, slår du den hjem, og du får et ekstra slag.",
+        "De farvede startfelter og de grå stjerner er sikre felter. Der kan ingen blive slået hjem.",
+        "Du skal slå det præcise tal for at komme i mål. Ville brikken komme forbi midten, kan den ikke flytte.",
+        "Det giver også et ekstra slag at få en brik i mål.",
+        "Kan du ikke flytte, går turen videre til næste spiller."
+      ]
+    },
+    {
+      "h": "Spiltyper",
+      "dl": [
+        [
+          "Dig mod computeren",
+          "Du spiller rød mod én computerspiller med gul, der sidder over for dig. Computeren spiller fornuftigt: den slår hjem, når den kan, og holder sine brikker i sikkerhed."
+        ],
+        [
+          "Dig mod 3 computere",
+          "Et helt spil med fire farver mod tre computerspillere. Flere brikker på brættet betyder flere, der bliver slået hjem, og mere kaos."
+        ],
+        [
+          "2, 3 eller 4 spillere",
+          "Alle spiller på samme mobil, tablet eller computer og skiftes til at slå. Farven på prikken ved siden af beskeden viser, hvis tur det er."
+        ],
+        [
+          "Online med venner",
+          "Lav et invitationslink til 2, 3 eller 4 spillere, og send det til dine venner. Alle spiller på deres egen mobil eller computer, og I kan snakke sammen med knappen Stemmechat øverst i spillet."
+        ]
+      ]
+    },
+    {
+      "h": "Tips til at vinde i Ludo",
+      "ol": [
+        "Få brikkerne tidligt ud. Med flere brikker på brættet har du mere at vælge imellem ved hvert slag.",
+        "Stop ikke lige foran en modstander. En brik, der står ét til seks felter foran, kan blive slået hjem i næste slag.",
+        "Brug de sikre felter. Stjernerne og startfelterne er perfekte steder at vente.",
+        "Spred risikoen. Løber du med én brik hele vejen rundt, står de andre stadig hjemme, når du slår en 6’er.",
+        "Slå hjem, når du kan, især en brik, der næsten er nået hele vejen rundt. Det koster modstanderen mest.",
+        "Tænk i præcise tal tæt på målet. Hold en brik et par felter fra midten, så små slag også kan bruges."
+      ]
+    },
+    {
+      "h": "Hvor Ludo kommer fra",
+      "p": [
+        "Ludo stammer fra Pachisi, et kapløbsspil, der er blevet spillet i Indien i mange hundrede år, berømt for kæmpebrætter i kongelige gårde med mennesker som brikker. En forenklet udgave med terning og kvadratisk bræt blev patenteret i England i 1896 under navnet Ludo, latin for “jeg spiller”.",
+        "I dag er det et af verdens mest spillede brætspil, især i Sydasien, hvor det er en favorit hos familier og venner, og mange kender det som Ludu."
+      ]
+    },
+    {
+      "h": "Flere spil at prøve",
+      "p": [
+        "Vil du have et andet brætspil til dig og en ven på samme skærm, så prøv [[four-in-a-row]] eller [[tic-tac-toe]]. Der er flere spil for to under [[cat:two-player|spil for 2 spillere]] og flere klassikere under [[cat:board|brætspil]]."
+      ]
+    },
+    {
+      "h": "Spørgsmål",
+      "faq": [
+        [
+          "Kan jeg spille Ludo med venner?",
+          "Ja. Vælg Spil online, lav et invitationslink, og send det, så spiller I hver på jeres egen mobil eller computer. Eller vælg 2, 3 eller 4 spillere, og skiftes på samme enhed."
+        ],
+        [
+          "Kan vi snakke sammen, mens vi spiller?",
+          "Ja. Tryk på Stemmechat øverst i et onlinespil, og tillad mikrofonen. Jeres stemmer går direkte mellem jeres enheder, gratis, uden app og uden konto, og du kan altid slå mikrofonen fra."
+        ],
+        [
+          "Kan jeg spille Ludo mod computeren?",
+          "Ja. Vælg at spille mod én eller tre computerspillere. Computeren slår dine brikker hjem, når den kan, så pas på."
+        ],
+        [
+          "Skal jeg slå en 6’er for at begynde?",
+          "Ja. En brik kan kun komme ud, når du slår en 6’er, og hver 6’er giver et ekstra slag."
+        ],
+        [
+          "Hvilke felter er sikre?",
+          "De farvede startfelter og felterne med en grå stjerne. En brik på et sikkert felt kan ikke blive slået hjem."
+        ],
+        [
+          "Er Ludo gratis her?",
+          "Ja. Ludo er gratis at spille i browseren på mobil, tablet og computer, uden download og uden konto."
+        ],
+        [
+          "Er det her det officielle Ludo King?",
+          "Nej. Det her er vores egen version af det traditionelle brætspil, lavet til denne side. Den har ingen forbindelse til nogen Ludo-app."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Danish name chosen from general knowledge; not checked against Danish game portals."
+}

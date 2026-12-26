@@ -1,0 +1,137 @@
+{
+  "title": "Slå muldvarpen",
+  "aka": [
+    "whack a mole",
+    "slå til muldvarpen",
+    "muldvarpespil",
+    "slå muldvarpe",
+    "tivolispil muldvarp"
+  ],
+  "seoTitle": "Slå muldvarpen – Spil tivoliklassikeren gratis online",
+  "description": "Spil Slå muldvarpen gratis: muldvarpe popper op af ni huller i 30 sekunder. Ram dem, før de dukker sig, og jag rekorden, mens de bliver hurtigere.",
+  "tagline": "Tredive sekunder. Ni huller. Hvor mange muldvarpe kan du ramme?",
+  "time": "1 min",
+  "lede": "Tivoliklassikeren i din browser. Muldvarpe popper op af ni huller, griner ad dig og dukker sig igen, og du har 30 sekunder til at ramme så mange, du kan. Det starter roligt og ender i ét stort virvar: de sidste sekunder er hver muldvarp oppe i under et halvt sekund, og to kan være oppe på én gang. Din bedste score gemmes, så der er altid én muldvarp mere at slå.",
+  "controls": [
+    [
+      "Tryk eller klik på en muldvarp",
+      "Slå til den for ét point"
+    ],
+    [
+      "Tryk eller klik på et tomt hul",
+      "Der sker ikke noget slemt, det tæller bare som en miss"
+    ],
+    [
+      "Pauseknappen øverst",
+      "Sæt runden på pause (det sker også af sig selv, hvis du skifter fane)"
+    ],
+    [
+      "Knappen Spil igen",
+      "Start en ny runde på 30 sekunder"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Sådan spiller du Slå muldvarpen",
+      "p": [
+        "Tryk på Begynd at slå, og hold øje med hullerne. En muldvarp popper op af et tilfældigt hul og er oppe et øjeblik, under et sekund i starten. Tryk eller klik på den, før den dukker sig, så får du ét point. Trykker du på et tomt hul, sker der ikke noget slemt: ingen straf og ingen spildt tid, det tæller bare som en miss, når din præcision regnes ud til sidst.",
+        "Runden varer 30 sekunder, og tiden vises øverst på skærmen. Når tiden er gået, ser du, hvor mange muldvarpe du ramte, din præcision, hvor mange der slap væk, og et mærke for din score. Slår du din rekord, gemmes den nye på denne enhed."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Styring"
+    },
+    {
+      "h": "Sådan bliver runden hurtigere",
+      "p": [
+        "I starten er en muldvarp oppe i omkring 950 millisekunder, næsten et helt sekund, og der er aldrig mere end én oppe ad gangen. Jo længere runden varer, desto kortere bliver det, indtil en muldvarp mod slutningen er oppe i under 500 millisekunder med kun en kort pause til den næste.",
+        "Efter omkring 12 sekunder holder muldvarpene op med at vente på hinanden: to kan være oppe på én gang i forskellige huller, og du skal vælge, hvilken du tager først. De sidste fem sekunder bliver uret rødt, og de sidste tre tikker højt, så hold fingeren klar og øjnene på de midterste huller, hvor du hurtigst kan nå hjørnerne."
+      ]
+    },
+    {
+      "h": "Muldvarpemærker",
+      "table": {
+        "head": [
+          "Mærke",
+          "Ramte muldvarpe"
+        ],
+        "rows": [
+          [
+            "🌱 Spire",
+            "Under 10"
+          ],
+          [
+            "🐾 Muldvarpespejder",
+            "10 til 14"
+          ],
+          [
+            "🔨 Rap slåer",
+            "15 til 19"
+          ],
+          [
+            "⚡ Hurtige hænder",
+            "20 til 24"
+          ],
+          [
+            "🏆 Muldvarpemester",
+            "25 til 29"
+          ],
+          [
+            "👑 Muldvarpeslagets mester",
+            "30 eller flere"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Fra tivoli til browseren",
+      "p": [
+        "Spillet begyndte som en maskine i tivolier og spillehaller. Japan havde allerede midt i 1970’erne en maskine, hvor man slog på muldvarpe, og i 1976 byggede Aaron Fechter fra Creative Engineering i Florida den amerikanske version. Hans maskine, med en blød kølle og muldvarpe, der poppede op af en række huller, bredte sig til tivolier og spillehaller i hele verden.",
+        "Spillet gav engelsk et udtryk: man siger, at et problem er som whack-a-mole, når det dukker op et nyt sted, så snart man har løst det et andet. Muldvarpene her er lavet af pixels i stedet for maskindele, og din finger er køllen, men følelsen er den samme, som spillere har jagtet siden 1976."
+      ]
+    },
+    {
+      "h": "Tips til at ramme flere muldvarpe",
+      "ol": [
+        "Hvil øjnene på det midterste hul, og hold øje med hele banen. Du ser bevægelse i kanten hurtigere ud af øjenkrogen end ved at stirre på ét hul.",
+        "Hold fingeren eller musen lige over banen, klar til at bevæge sig, i stedet for at hvile den på skærmen eller bordet.",
+        "Bevæg dig i lige linjer fra hul til hul, og tryk beslutsomt. Vilde swipes går forbi muldvarpen og spilder det øjeblik, den er oppe.",
+        "Er der to muldvarpe oppe, så slå til den, der kom først: det er den, der er ved at dukke sig.",
+        "Hold mobilen i den ene hånd, og tryk med en finger på den anden. Én tommelfinger skal række for langt."
+      ]
+    },
+    {
+      "h": "Flere arkadespil",
+      "p": [
+        "Vil du teste dine reaktioner på en anden måde, så se, hvor hurtigt du trykker, når signalet kommer i [[reaction-time-test]]. Vil du hellere styre end slå, så spis æg, og bliv længere i klassiske [[snake]]. Alle de hurtige spil finder du under [[cat:arcade|arkadespil]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Hvad sker der, hvis jeg trykker på et tomt hul?",
+          "Ikke noget slemt. Der er ingen straf, og uret går videre som normalt. Trykket tæller som en miss og påvirker kun præcisionen på resultatskærmen."
+        ],
+        [
+          "Hvor lang er en runde?",
+          "30 sekunder. Uret øverst tæller ned, bliver rødt de sidste fem sekunder, og ved nul slutter runden, som den står."
+        ],
+        [
+          "Bliver muldvarpene virkelig hurtigere?",
+          "Ja. En muldvarp er oppe i omkring 950 millisekunder i starten og under 500 mod slutningen, og efter omkring 12 sekunder kan to være oppe på én gang."
+        ],
+        [
+          "Bliver min bedste score gemt?",
+          "Ja. Din bedste score gemmes i denne browser på denne enhed og vises øverst på skærmen og på startkortet."
+        ],
+        [
+          "Kan jeg sætte runden på pause?",
+          "Ja. Brug pauseknappen øverst. Runden går også på pause af sig selv, hvis du skifter til en anden fane eller app, så uret aldrig går, mens du kigger væk."
+        ]
+      ],
+      "h": "Spørgsmål"
+    }
+  ],
+  "nameNote": "Danish name chosen from general knowledge; not checked against Danish game portals."
+}

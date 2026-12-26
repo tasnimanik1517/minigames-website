@@ -1,0 +1,188 @@
+{
+  "title": "Sorter kugler",
+  "aka": [
+    "ball sort",
+    "farvesortering spil",
+    "sorter farver",
+    "sorter bolde",
+    "kuglespil sortering"
+  ],
+  "seoTitle": "Sorter kugler – Gratis farvepuslespil online",
+  "description": "Spil Sorter kugler gratis: flyt kugler mellem glasrør, til hvert rør har én farve. Uendeligt mange løselige niveauer, tips, fortryd og farveblindsymboler.",
+  "tagline": "Én farve pr. rør. Roligt, snedigt, uendeligt.",
+  "time": "2–5 min pr. niveau",
+  "lede": "Et afslappende sorteringsspil med dybde. Løft en kugle fra et glasrør, slip den på en kugle i samme farve eller i et tomt rør, og bliv ved, til hvert rør kun har én farve. Niveauerne slutter aldrig, og hvert af dem bliver tjekket af en løser, før du ser det, så der er altid en vej igennem.",
+  "controls": [
+    [
+      "Tryk på et rør, så på et andet",
+      "Løft den øverste kugle, og slip den i det andet rør"
+    ],
+    [
+      "Tryk på samme rør igen",
+      "Læg kuglen tilbage"
+    ],
+    [
+      "1 til 9, 0, Q, W, E, R",
+      "Vælg rør 1 til 14 med tastaturet"
+    ],
+    [
+      "U eller Ctrl+Z",
+      "Fortryd et træk"
+    ],
+    [
+      "H",
+      "Vis et tip"
+    ],
+    [
+      "Shift+R",
+      "Start niveauet forfra"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Sådan spiller du Sorter kugler",
+      "p": [
+        "Tryk på et rør for at løfte den øverste kugle, og tryk så på det rør, du vil flytte den til. En kugle kan lande i et tomt rør eller oven på en kugle i samme farve, så længe røret ikke er fuldt. Hvert rør har plads til fire kugler.",
+        "Et rør er færdigt, når det har fire kugler i samme farve, og så bliver kanten guldfarvet. Niveauet er løst, når hver farve har sit eget rør. Kun den øverste kugle i et rør kan flyttes, så det meste handler om at grave de farver frem, der ligger nederst."
+      ]
+    },
+    {
+      "h": "Styring",
+      "controls": true
+    },
+    {
+      "h": "Sådan bliver niveauerne sværere",
+      "p": [
+        "Med tiden kommer der flere farver til, mens der stadig kun er to ledige rør, så du får mindre plads at arbejde på, når brættet vokser. Fra niveau 22 har alle niveauer alle tolv farver."
+      ],
+      "table": {
+        "head": [
+          "Niveauer",
+          "Farver",
+          "Rør"
+        ],
+        "rows": [
+          [
+            "1–2",
+            "3",
+            "5"
+          ],
+          [
+            "3–4",
+            "4",
+            "6"
+          ],
+          [
+            "5–7",
+            "5",
+            "7"
+          ],
+          [
+            "8–9",
+            "6",
+            "8"
+          ],
+          [
+            "10–12",
+            "7",
+            "9"
+          ],
+          [
+            "13–14",
+            "8",
+            "10"
+          ],
+          [
+            "15–16",
+            "9",
+            "11"
+          ],
+          [
+            "17–19",
+            "10",
+            "12"
+          ],
+          [
+            "20–21",
+            "11",
+            "13"
+          ],
+          [
+            "22 og op",
+            "12",
+            "14"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Alle niveauer kan løses",
+      "p": [
+        "Niveauerne er ikke tegnet i hånden. Hvert bliver bygget ud fra sit nummer: kuglerne blandes i rørene, og en løser spiller niveauet igennem, før du får det at se. Kan løseren ikke klare det, bliver blandingen smidt ud, og en ny bliver prøvet. Alle niveauer har altså mindst én løsning, og niveau 37 er det samme for alle, så du kan sammenligne med en ven.",
+        "Blandinger, der er for ordnede fra starten, med mange ens kugler oven på hinanden, bliver også smidt ud. De første niveauer er lette, fordi de er små, ikke fordi de er halvt løst."
+      ]
+    },
+    {
+      "h": "Tips, fortryd og det ekstra rør",
+      "dl": [
+        [
+          "Tip",
+          "Spørger løseren om et godt næste træk fra det sted, du er, og lyser de to rør op. Er der ingen vej ud, får du at vide, at du bør fortryde i stedet."
+        ],
+        [
+          "Fortryd",
+          "Tager ét træk tilbage ad gangen, så mange du vil. Hver fortrydelse tæller som et træk, så en ren løsning giver et lavere tal."
+        ],
+        [
+          "Ekstra rør",
+          "Tilføjer et tomt rør, én gang pr. niveau. Nyttigt, når du er kørt helt fast. På resultatskærmen kan man se, at du brugte det."
+        ]
+      ]
+    },
+    {
+      "h": "Strategi",
+      "ol": [
+        "Se de tomme rør som din arbejdsplads. Prøv ikke at fylde begge med forskellige farver på samme tid, for så løber du tør for plads.",
+        "Kig efter en kugle, der kan lægges på samme farve, før du flytter noget andet. De træk er gratis.",
+        "Grav én farve frem ad gangen i stedet for at flytte kugler på må og få.",
+        "Når et rør kun har én farve, så bliv ved med at fylde den farve på, til det er færdigt. Et færdigt rør kan du glemme resten af niveauet.",
+        "Tæl, hvor mange kugler af en farve der ligger dybt. En farve med alle fire tæt på toppen er en hurtig sejr.",
+        "Kører du i ring, så fortryd flere træk, og prøv et andet første træk. Du kan fortryde uden grænser."
+      ]
+    },
+    {
+      "h": "Symboler til farveblinde",
+      "p": [
+        "Tolv farver er mange at kende fra hinanden, især hvis du har nedsat farvesyn. Slå symboler til i indstillingerne under rørene, så får hver kugle også en lille hvid form: en cirkel, en trekant, en firkant, en rude, en stjerne, et hjerte og så videre. Så kan opgaven løses helt uden at skelne farver. Valget bliver husket på denne enhed."
+      ]
+    },
+    {
+      "h": "Flere spil at prøve",
+      "p": [
+        "Prøv et andet roligt og farverigt puslespil i [[block-puzzle]], eller saml ædelsten i [[2048]]. Kan du lide at opdage ting trin for trin, kan du blande elementer i det uendelige i [[endless-craft]]. Der er flere under [[cat:puzzle|puslespil]]."
+      ]
+    },
+    {
+      "h": "Spørgsmål",
+      "faq": [
+        [
+          "Kan jeg flytte mere end én kugle ad gangen?",
+          "Nej. Én kugle ad gangen, og det er det, der gør de dybere niveauer til rigtige opgaver."
+        ],
+        [
+          "Bliver det, jeg har klaret, gemt?",
+          "Ja. Dit niveau, hver kugles placering og dine træk gemmes på denne enhed, så du kan lukke siden midt i et niveau."
+        ],
+        [
+          "Hvad gør jeg, hvis jeg kører fast?",
+          "Brug Tip for at få et forslag, fortryd et par træk, tilføj det ekstra rør, eller start niveauet forfra. Du behøver aldrig springe et niveau over."
+        ],
+        [
+          "Kan jeg spille et tidligere niveau igen?",
+          "Du kan starte forfra fra niveau 1 i indstillingerne. Da niveauerne bygges ud fra deres nummer, er de præcis de samme som før."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Danish name chosen from general knowledge; not checked against Danish game portals."
+}
