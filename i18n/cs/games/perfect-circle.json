@@ -1,0 +1,145 @@
+{
+  "title": "Dokonalý kruh",
+  "aka": [
+    "nakresli kruh",
+    "dokonalý kruh od ruky",
+    "test kruhu",
+    "jak kulatý je kruh",
+    "kreslení kruhu"
+  ],
+  "seoTitle": "Dokonalý kruh – nakreslíš ho od ruky?",
+  "description": "Objeď planetu jedním tahem a zjisti s přesností na desetinu procenta, jak kulatý je tvůj kruh. Odznaky od Brambory až po Giottovo „O“.",
+  "tagline": "Nakresli oběžnou dráhu. Jak kulatá bude?",
+  "time": "1 min",
+  "lede": "Dokážeš od ruky nakreslit dokonalý kruh? Je to jedna z nejstarších zkoušek jisté ruky a tady ho kreslíš jako oběžnou dráhu: jednu plynulou smyčku kolem malé modré planety, na jeden tah. Hra změří její kulatost na desetinu procenta, ukáže ideální kruh, ke kterému míříš, a pošle po tvé dráze malý měsíc.",
+  "controls": [
+    [
+      "Stisknout a táhnout kolem planety",
+      "Kreslit kruh myší nebo jedním prstem"
+    ],
+    [
+      "Uzavřít kruh",
+      "Hra kruh ohodnotí, až se vrátíš na začátek"
+    ],
+    [
+      "Zvednout prst nebo pustit tlačítko myši",
+      "Skončit dřív (ubere pár bodů)"
+    ],
+    [
+      "Kreslit znovu",
+      "Kdykoli začít nový pokus"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Jak se hraje Dokonalý kruh",
+      "p": [
+        "Stiskni kdekoli na obloze a objeď planetu, aniž zvedneš prst nebo pustíš tlačítko myši. Čára svítí zeleně tam, kde drží pravidelný kruh, a tam, kde uhýbá, žloutne, oranžoví a nakonec zčervená. Velké číslo nahoře ukazuje, jak kulatý je kruh dosud.",
+        "Jakmile kruh uzavřeš, hra ho ohodnotí, tečkovaně dokreslí ideální kruh a pošle po tvé dráze měsíc. Pravidla jsou jen tři: jeď kolem planety, ne skrz ni; kruh musí být víc než dvakrát širší než planeta; a musíš urazit alespoň většinu cesty. Když kruh kousek nedotáhneš, každý chybějící stupeň stojí 0,15 bodu."
+      ]
+    },
+    {
+      "h": "Ovládání",
+      "controls": true
+    },
+    {
+      "h": "Jak se počítá hodnocení",
+      "p": [
+        "Hra měří vzdálenost od středu planety k bodům rozloženým rovnoměrně po tvé čáře. Průměrná vzdálenost je poloměr tvého kruhu a hodnocení závisí na tom, jak moc od něj čára uhýbá. Rovnoměrné body znamenají, že pomalé opatrné úseky neváží víc než rychlé.",
+        "Kruh, který poloměr přesně drží, dostane 100 %. Každé 1 % průměrné odchylky ubere 4,5 bodu, takže kruh, jehož poloměr v průměru kolísá o 2 %, dostane zhruba 91 %. Za každý nedokreslený stupeň se odečte 0,15 bodu."
+      ]
+    },
+    {
+      "h": "Odznaky za dráhu",
+      "table": {
+        "head": [
+          "Odznak",
+          "Skóre"
+        ],
+        "rows": [
+          [
+            "🥔 Brambora",
+            "Méně než 50 %"
+          ],
+          [
+            "🥚 Vejce",
+            "50 %–69,9 %"
+          ],
+          [
+            "🍪 Sušenka",
+            "70 %–79,9 %"
+          ],
+          [
+            "🍊 Pomeranč",
+            "80 %–87,9 %"
+          ],
+          [
+            "🌕 Úplněk",
+            "88 %–93,9 %"
+          ],
+          [
+            "🔮 Křišťálová koule",
+            "94 %–96,9 %"
+          ],
+          [
+            "⭕ Giottovo „O“",
+            "97 % nebo více"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Příběh Giottova „O“",
+      "p": [
+        "Nejvyšší odznak má jméno podle příběhu, který vypráví Giorgio Vasari v „Životech“ umělců vydaných v roce 1550. Papež Benedikt XI. podle něj poslal dvořana sbírat ukázky kreseb, aby vybral, kdo vyzdobí chrám svatého Petra v Římě. Když přišel ke Giottovi do Florencie, malíř vzal list a štětec namočený v červené, přitiskl paži k boku jako kružítko a nakreslil jediný kruh.",
+        "Dvořan si myslel, že si z něj dělá legraci, ale papež a jeho rádci pochopili: tak kulatý kruh, nakreslený od ruky jedním tahem, dokazuje víc mistrovství než jakýkoli obraz. V Toskánsku zůstalo rčení „kulatější než Giottovo O“ a Vasari vysvětluje, v čem byl vtip: slovo tondo znamenalo „dokonale kulatý“ i „pomalý v hlavě“."
+      ]
+    },
+    {
+      "h": "Tipy na kulatější kruh",
+      "ol": [
+        "Hýbej loktem nebo ramenem, ne zápěstím, jako Giotto, který si paži přitiskl k boku.",
+        "Kresli rovnoměrnou střední rychlostí. Moc pomalu a čára se třese, moc rychle a vyjde ovál.",
+        "Dívej se na planetu uprostřed, ne na špičku prstu, a drž od ní stejnou vzdálenost.",
+        "Kresli větší kruh. V malém se z každého zachvění stane velké procento.",
+        "Na mobilu si opři hranu dlaně o okraj displeje nebo stůl, ať je ruka stabilní.",
+        "Nadechni se a kresli jedním plynulým tahem. Zaváhání na začátku je vidět jako hrbolek."
+      ]
+    },
+    {
+      "h": "Proč je kruh tak těžké nakreslit",
+      "p": [
+        "Tvoje paže funguje jako řada pantů. Aby špička prstu jela v kruhu, musí rameno, loket a zápěstí zrychlovat a zpomalovat přesně ve správnou chvíli a každý nesoulad udělá z kruhu vejce nebo ovál. Většina lidí navíc kreslí v některých směrech o něco rychleji než v jiných a jedna strana se protáhne.",
+        "Kruh je zvláštní i v matematice: ze všech tvarů, které nakreslíš stejně dlouhou čarou, uzavře největší plochu. Ve třech rozměrech to samé ukazují mýdlové bubliny: kulatá pojme nejvíc vzduchu s nejmenší blankou, a proto bubliny létají jako koule."
+      ]
+    },
+    {
+      "h": "Další testy zručnosti",
+      "p": [
+        "Jistá ruka je jedna dovednost, rychlost druhá. Zjisti, jak rychle reaguješ, ve hře [[reaction-time-test]] nebo kolik slov za minutu napíšeš, ve hře [[typing-speed-test]]. Pro něco klidnějšího míchej nové věci ve hře [[endless-craft]]. Všechny testy najdeš v kategorii [[cat:skill|hry na zručnost]]."
+      ]
+    },
+    {
+      "h": "Otázky",
+      "faq": [
+        [
+          "Kde mám začít?",
+          "Kdekoli, v jakékoli vzdálenosti od planety. Funguje směr hodinových ručiček i opačný."
+        ],
+        [
+          "Proč se můj kruh neohodnotil?",
+          "Musí planetu obejít, aniž se jí dotkne, být víc než dvakrát širší než ona a pokrýt alespoň většinu cesty. Zpráva nahoře ti řekne, které pravidlo nevyšlo."
+        ],
+        [
+          "Je to snazší myší, nebo prstem?",
+          "Jde to obojím. Myš bývá stabilnější, prst přirozenější. Rekord se ukládá tak jako tak."
+        ],
+        [
+          "Uloží se můj nejlepší výsledek?",
+          "Ano. Nejlepší výsledek a počet pokusů se ukládají v tomto prohlížeči na tomto zařízení."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Czech name chosen from general knowledge; not checked against Czech game portals."
+}

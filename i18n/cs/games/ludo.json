@@ -1,0 +1,137 @@
+{
+  "title": "Ludo",
+  "aka": [
+    "člověče nezlob se",
+    "ludo online",
+    "ludo s přáteli",
+    "ludo proti počítači",
+    "hra s figurkami a kostkou"
+  ],
+  "seoTitle": "Ludo online s přáteli – zdarma a bez aplikace",
+  "description": "Hraj Ludo online s přáteli: pošli odkaz a 2–4 hráči se připojí ze svých mobilů, s hlasovým chatem. Bez aplikace. Nebo hraj proti počítači.",
+  "tagline": "Hoď šestku, oběhni plán, doveď všechny figurky domů.",
+  "time": "10–20 min",
+  "lede": "Rodinná desková hra, na které vyrostly celé generace, zdarma v tvém prohlížeči. Házej kostkou, šestkou nasaď figurku, oběhni plán a doveď všechny čtyři domů dřív než ostatní. Stoupni na soupeřovu figurku a pošleš ji do domečku, nebo se schovej na hvězdě, kde na tebe nikdo nemůže. Hraj proti počítači s jedním nebo třemi soupeři, nebo si předávejte mobil ve dvou, třech či čtyřech. Jde to i online, každý na svém mobilu a s povídáním přes hlasový chat.",
+  "controls": [
+    [
+      "Klepnout na kostku nebo stisknout Space",
+      "Hodit kostkou"
+    ],
+    [
+      "Klepnout na svítící figurku",
+      "Táhnout touto figurkou"
+    ],
+    [
+      "Klávesy 1–4",
+      "Vybrat figurku z klávesnice"
+    ],
+    [
+      "P nebo Esc",
+      "Pozastavit hru"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Jak se hraje Ludo",
+      "p": [
+        "Každý hráč má čtyři figurky, které čekají v barevném domečku v rohu plánu. Když jsi na tahu, hodíš kostkou. K nasazení figurky na barevné startovní pole potřebuješ 6; potom každý hod posune jednu figurku o tolik polí dopředu, po směru hodinových ručiček kolem plánu.",
+        "Po oběhnutí plánu figurka odbočí na barevnou cestu ke středu. Vyhrává hráč, který první dovede všechny čtyři figurky do cílového trojúhelníku uprostřed."
+      ]
+    },
+    {
+      "h": "Ovládání",
+      "controls": true
+    },
+    {
+      "h": "Pravidla této hry",
+      "ul": [
+        "6 nasadí figurku z domečku a 6 vždycky dá další hod.",
+        "Tři 6 za sebou a tvůj tah okamžitě končí.",
+        "Když dopadneš přesně na soupeřovu figurku, vyhodíš ji: vrátí se do domečku a ty házíš znovu.",
+        "Barevná startovní pole a šedé hvězdy jsou bezpečné. Tam nikoho vyhodit nejde.",
+        "Do cíle potřebuješ přesné číslo. Když by hod figurku dostal za střed, táhnout nemůže.",
+        "Další hod dostaneš i za figurku, která došla domů.",
+        "Když žádný tah není možný, je na tahu další hráč."
+      ]
+    },
+    {
+      "h": "Herní režimy",
+      "dl": [
+        [
+          "Ty proti počítači",
+          "Hraješ za červenou proti jednomu počítačovému hráči, žlutému, který sedí naproti. Počítač hraje rozvážně: vyhazuje, kdy může, a chrání své figurky."
+        ],
+        [
+          "Ty proti 3 počítačům",
+          "Celá hra ve čtyřech barvách se třemi počítačovými soupeři. Víc figurek na plánu znamená víc vyhazování a víc zmatku."
+        ],
+        [
+          "2, 3 nebo 4 hráči",
+          "Všichni hrají na jednom mobilu, tabletu nebo počítači a házejí postupně. Barva tečky u zprávy ukazuje, kdo je na tahu."
+        ],
+        [
+          "Online s přáteli",
+          "Vytvoř odkaz s pozvánkou pro 2, 3 nebo 4 hráče a pošli ho přátelům. Každý hraje na svém mobilu nebo počítači a přes tlačítko hlasového chatu nahoře si můžete povídat."
+        ]
+      ]
+    },
+    {
+      "h": "Tipy, jak v Ludu vyhrát",
+      "ol": [
+        "Nasazuj figurky co nejdřív. Čím víc jich na plánu je, tím větší máš u každého hodu výběr.",
+        "Nezastavuj těsně před soupeřem. Figurku jedno až šest polí před ním může vyhodit hned příštím hodem.",
+        "Využívej bezpečná pole. Hvězdy a startovní pole jsou ideální místo na vyčkávání.",
+        "Rozlož riziko. Když běháš jen s jednou figurkou, ostatní zůstanou v domečku, i když padne 6.",
+        "Vyhazuj při každé příležitosti, hlavně figurku, která už má skoro celé kolo za sebou. Pro soupeře je to nejdražší ztráta.",
+        "U domova mysli na přesná čísla. Nech figurku pár polí od středu, ať využiješ i malé hody."
+      ]
+    },
+    {
+      "h": "Odkud pochází Ludo",
+      "p": [
+        "Ludo vychází z hry pačísí, závodní hry, která se v Indii hraje celá staletí a na palácových nádvořích i na obřích plánech s lidmi místo figurek. Zjednodušenou verzi s kostkou a čtvercovým plánem si v Anglii patentovali v roce 1896 pod názvem Ludo, což latinsky znamená „hraji“.",
+        "Dnes je to jedna z nejoblíbenějších deskových her na světě, hlavně v jižní Asii, kde se hraje v rodině i s přáteli."
+      ]
+    },
+    {
+      "h": "Další hry na zkoušku",
+      "p": [
+        "Další desková hra s kamarádem na jedné obrazovce je [[four-in-a-row]] nebo [[tic-tac-toe]]. Další hry pro dva lidi najdeš v kategorii [[cat:two-player|hry pro 2]] a klasiku v kategorii [[cat:board|deskové hry]]."
+      ]
+    },
+    {
+      "h": "Otázky",
+      "faq": [
+        [
+          "Dá se Ludo hrát s přáteli?",
+          "Ano. Vyber „Hrát online“, vytvoř odkaz s pozvánkou a pošli ho přátelům, ať každý hraje na svém mobilu nebo počítači. Nebo vyber 2, 3 či 4 hráče a střídejte se na jednom zařízení."
+        ],
+        [
+          "Můžeme si při hře povídat?",
+          "Ano. V online hře klepni nahoře na „Hlasový chat“ a povol mikrofon. Hlas jde přímo mezi vašimi zařízeními, zdarma, bez aplikace a bez účtu, a mikrofon můžeš kdykoli ztlumit."
+        ],
+        [
+          "Dá se Ludo hrát proti počítači?",
+          "Ano. Vyber hru proti jednomu nebo třem počítačovým soupeřům. Počítač ti figurky vyhazuje, kdykoli může, tak si dávej pozor."
+        ],
+        [
+          "Potřebuju na začátek 6?",
+          "Ano. Figurka vychází z domečku, jen když padne 6, a každá 6 dá další hod."
+        ],
+        [
+          "Která pole jsou bezpečná?",
+          "Barevná startovní pole a pole s šedou hvězdou. Figurku na bezpečném poli vyhodit nejde."
+        ],
+        [
+          "Je tu Ludo zdarma?",
+          "Ano. Ludo hraješ zdarma v prohlížeči na jakémkoli mobilu, tabletu nebo počítači, bez stahování a bez účtu."
+        ],
+        [
+          "Je to oficiální hra Ludo King?",
+          "Ne. Je to naše vlastní verze tradiční deskové hry, vytvořená pro tento web. Nemá nic společného s žádnou aplikací na Ludo."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Czechs know the board game as \"Člověče, nezlob se\" (kept as the first aka, since it is also a product name); \"Ludo\" matches the online version. Not checked online."
+}

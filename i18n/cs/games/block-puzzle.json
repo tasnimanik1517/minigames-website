@@ -1,0 +1,169 @@
+{
+  "title": "Blokové puzzle",
+  "aka": [
+    "block puzzle",
+    "hra s bloky",
+    "zaplň řadu",
+    "skládání bloků",
+    "puzzle s dílky"
+  ],
+  "seoTitle": "Blokové puzzle – zdarma online a bez časového limitu",
+  "description": "Hraj Blokové puzzle zdarma: přetahuj želé dílky na plochu, zaplňuj řady a sloupce a sbírej komba. Bez časomíry, s ukládáním hry.",
+  "tagline": "Zaplň řadu, nech ji prasknout a udělej kombo.",
+  "time": "5–15 min",
+  "lede": "Klidný hlavolam s příjemným lupnutím. Vždy dostaneš tři želé dílky; polož je, kam se vejdou, a každá plná řada nebo sloupec praskne a uvolní místo. Žádné hodiny a nic nepadá, takže si každý tah můžeš promyslet.",
+  "controls": [
+    [
+      "Přetáhnout dílek",
+      "Vzít ho ze zásobníku a položit na plochu"
+    ],
+    [
+      "Klepnout na dílek a potom na plochu",
+      "Položit bez přetahování"
+    ],
+    [
+      "1, 2, 3",
+      "Vybrat dílek z klávesnice"
+    ],
+    [
+      "Šipky, potom Enter",
+      "Posouvat obrys a položit dílek"
+    ],
+    [
+      "Esc",
+      "Vrátit vybraný dílek"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Jak se hraje Blokové puzzle",
+      "p": [
+        "V zásobníku pod plochou čekají tři dílky. Přetáhni každý tam, kam se vejdou všechny jeho kostky. Dílky se neotáčejí, takže roh otevřený doleva zůstane otevřený doleva.",
+        "Když se řada nebo sloupec úplně zaplní, zmizí a políčka jsou zase volná. Jakmile položíš všechny tři dílky, dostaneš tři nové. Hra končí, když se žádný z tvých dílků na plochu nevejde."
+      ]
+    },
+    {
+      "h": "Ovládání",
+      "controls": true
+    },
+    {
+      "h": "Bodování",
+      "p": [
+        "Každá položená kostka dává jeden bod. Opravdové body přinášejí řady a několik řad najednou vynese mnohem víc než jedna po druhé."
+      ],
+      "table": {
+        "head": [
+          "Co uděláš",
+          "Plocha 8×8",
+          "Plocha 10×10"
+        ],
+        "rows": [
+          [
+            "Položit dílek",
+            "1 za kostku",
+            "1 za kostku"
+          ],
+          [
+            "Vyčistit 1 řadu",
+            "80",
+            "100"
+          ],
+          [
+            "Vyčistit 2 řady najednou",
+            "240",
+            "300"
+          ],
+          [
+            "Vyčistit 3 řady najednou",
+            "480",
+            "600"
+          ],
+          [
+            "Vyčistit 4 řady najednou",
+            "800",
+            "1,000"
+          ],
+          [
+            "Vyprázdnit celou plochu",
+            "Bonus +240",
+            "Bonus +300"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Kombo",
+      "p": [
+        "Čisti řady několik tahů po sobě a kombo poroste. Ukazuje ho počítadlo vedle skóre a každý stupeň přidá další polovinu bodů za řady: druhé vyčištění po sobě vynese 1,5krát víc, třetí dvakrát, čtvrté dvaapůlkrát a tak dál.",
+        "Nemusíš čistit každým dílkem. Kombo vydrží dva dílky bez vyčištění a skončí u třetího. Máš tak čas připravit si další velký zásah."
+      ]
+    },
+    {
+      "h": "Tipy na dlouhou hru",
+      "ol": [
+        "Vždycky si někde nech volné místo 3×3. Většinu her ukončí právě velký čtverec.",
+        "Nech místo i pro dlouhé dílky: volná řada nebo sloupec o pěti políčkách tě pojistí proti tyči 1×5.",
+        "Nenechávej mezi kostkami osamocená prázdná políčka. Zaplní je jen dílek o jedné kostce.",
+        "Nejdřív polož nejnepohodlnější dílek, dokud je na ploše z čeho vybírat.",
+        "Řady stav u okrajů a v rozích a střed drž otevřený, aby měl každý dílek kam jít.",
+        "Šedý dílek v zásobníku se teď nikam nevejde. Vyčisti řadu, než ti zbudou jen šedé.",
+        "Připrav dvě řady, které dokončí jeden dílek, a vyčisti je spolu kvůli dvojitému bonusu."
+      ]
+    },
+    {
+      "h": "Dvě velikosti plochy",
+      "dl": [
+        [
+          "8×8 Klasická",
+          "Běžná plocha. Dost těsná, aby záleželo na každém dílku, s 80 body za jednu řadu."
+        ],
+        [
+          "10×10 Velká",
+          "Víc prostoru na plánování i na nápravu nepovedených tahů. Řady jsou delší, takže každá vynese víc."
+        ]
+      ]
+    },
+    {
+      "h": "Férové dílky a uložená hra",
+      "p": [
+        "Když dostaneš tři nové dílky, hra ověří, že se aspoň jeden vejde, takže nikdy neprohraješ kvůli neřešitelnému rozdání. Tvarů je celkem 37, od jedné kostky po čtverec 3×3, a neobjevují se stejně často: nejčastěji chodí malé a střední.",
+        "Plocha, dílky i skóre se ukládají na tomto zařízení po každém tahu, pro každou velikost plochy zvlášť a spolu s rekordem."
+      ]
+    },
+    {
+      "h": "Hlavolamy s polyominy",
+      "p": [
+        "Každý dílek v této hře je polyomino, tedy tvar ze čtverců spojených stranami. Název jim dal v roce 1953 matematik Solomon Golomb, který o nich později napsal celou knihu. Domino má dva čtverce, triomino tři, tetromino čtyři a pentomino pět.",
+        "Papírové hlavolamy, kde se plocha vyplňuje polyominy, existují dávno. Pokládat dílky po jednom a čistit plné řady je novější nápad, který se rozšířil na mobilech, protože hru můžeš po kterémkoli tahu přerušit a vrátit se k ní později."
+      ]
+    },
+    {
+      "h": "Další hry na zkoušku",
+      "p": [
+        "Pokud tě baví skládat věci dohromady, zkus potom hru [[2048]] nebo roztřiď barevné zkumavky ve hře [[ball-sort]]. Něco hravějšího najdeš ve hře [[endless-craft]], kde mícháš nové věci. Další čeká v kategorii [[cat:puzzle|hlavolamy]]."
+      ]
+    },
+    {
+      "h": "Otázky",
+      "faq": [
+        [
+          "Dají se dílky otáčet?",
+          "Ne. Jako ve většině takových her zůstávají dílky tak, jak jsou v zásobníku. Počítat s tím patří k hlavolamu."
+        ],
+        [
+          "Je tu časový limit?",
+          "Ne. Přemýšlej nad každým tahem, jak dlouho chceš."
+        ],
+        [
+          "Proč je jeden z mých dílků šedý?",
+          "Teď se nikam nevejde. Znovu ho použiješ, až zmizí nějaká řada a uvolní se místo."
+        ],
+        [
+          "Jak se hraje na mobilu?",
+          "Přetáhni dílek prstem. Drží se kousek nad špičkou prstu, takže vidíš, kam padne, a políčka se rozsvítí ještě před puštěním."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Czech name chosen from general knowledge; not checked against Czech game portals."
+}

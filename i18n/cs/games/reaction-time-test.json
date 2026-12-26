@@ -1,0 +1,163 @@
+{
+  "title": "Test reakce",
+  "aka": [
+    "test postřehu",
+    "reakční doba",
+    "test reflexů",
+    "test startovních světel",
+    "rychlost kliknutí"
+  ],
+  "seoTitle": "Test reakce – jak rychlé máš reflexy?",
+  "description": "Test reakce zdarma: počkej na zelenou, pět červených světel nebo pípnutí a klepni co nejrychleji. Pět pokusů a průměr v milisekundách.",
+  "tagline": "Čekej… čekej… klepni!",
+  "time": "1 min",
+  "lede": "Tento test zdarma měří v milisekundách, jak rychle reaguješ. Počkej na signál a hned klepni. Z pěti pokusů získáš průměr a odznak, od Ospalého lenochoda po Blesk. Vyzkoušej změnu barvy, řadu červených startovních světel nebo zvuk a zjisti, co máš rychlejší: oči, nebo uši.",
+  "controls": [
+    [
+      "Klepnout nebo kliknout na velký panel",
+      "Začít pokus a potom reagovat na signál"
+    ],
+    [
+      "Space nebo Enter",
+      "Funguje stejně jako klepnutí"
+    ],
+    [
+      "Tlačítko signálu nahoře",
+      "Přepíná barvu, startovní světla a zvuk"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Jak test reakce funguje",
+      "p": [
+        "Klepnutím na panel začneš pokus. Panel zčervená a čekáš. Po náhodné pauze přijde signál a ty klepneš co nejrychleji. Čas mezi signálem a klepnutím je tvoje reakce v tomto pokusu, měřená v milisekundách, tedy tisícinách sekundy.",
+        "Když klepneš moc brzy, pokus se nepočítá: objeví se zpráva „Moc brzy!“ a zkusíš to znovu. Klepnutí do desetiny sekundy po signálu se také nepočítá, protože tak rychle nikdo nereaguje, takže to byl jen tip. Po pěti povedených pokusech uvidíš průměr, nejrychlejší pokus a odznak. Čekání je pokaždé jiné, zhruba od sekundy a půl do skoro pěti, takže hádat nemá smysl."
+      ]
+    },
+    {
+      "h": "Ovládání",
+      "controls": true
+    },
+    {
+      "h": "Tři způsoby, jak se otestovat",
+      "dl": [
+        [
+          "🟢 Barva",
+          "Klasický test. Červený panel jasně zezelená a ty klepneš. Barva se změní v jediném snímku, bez přechodu, takže co nejnáhleji."
+        ],
+        [
+          "🚦 Startovní světla",
+          "Jedna po druhé se rozsvítí pět dvojic červených světel a po náhodné pauze všechna najednou zhasnou. Reaguj na zhasnutí, jako jezdci na startu závodu."
+        ],
+        [
+          "👂 Zvuk",
+          "Panel se nemění a ty čekáš na pípnutí. Nejdřív zapni zvuk. Tenhle režim ukáže, jak si tvůj sluch stojí vedle zraku."
+        ]
+      ]
+    },
+    {
+      "h": "Odznaky za reakci",
+      "p": [
+        "Odznak závisí na průměru z pěti pokusů. Každý signál má vlastní rekord, takže můžeš lepší odznak získat ve všech třech."
+      ],
+      "table": {
+        "head": [
+          "Odznak",
+          "Průměrná reakční doba"
+        ],
+        "rows": [
+          [
+            "⚡ Blesk",
+            "Méně než 170 ms"
+          ],
+          [
+            "🐍 Útočící had",
+            "170–199 ms"
+          ],
+          [
+            "🐸 Žába na mouchy",
+            "200–239 ms"
+          ],
+          [
+            "🐱 Kočka na lovu",
+            "240–279 ms"
+          ],
+          [
+            "🐶 Hravé štěně",
+            "280–329 ms"
+          ],
+          [
+            "🐨 Pohodlná koala",
+            "330–399 ms"
+          ],
+          [
+            "🦥 Ospalý lenochod",
+            "400 ms nebo více"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Jaká reakce je dobrá?",
+      "p": [
+        "Laboratorní studie jednoduché reakce, kdy na jeden očekávaný signál odpovídáš jedním pohybem, u mladých dospělých většinou uvádějí průměr kolem 200–250 milisekund na světlo. Na zvuk většina lidí reaguje o něco rychleji, což si můžeš v režimu zvuku ověřit.",
+        "Reakce bývá nejrychlejší ke konci dospívání a krátce po dvacítce a potom se pomalu zpomaluje. Únava zpomalí každého, stejně jako snaha dělat dvě věci najednou. Výsledek se proto může lišit den ode dne i hodinu od hodiny."
+      ]
+    },
+    {
+      "h": "Proč záleží na zařízení",
+      "p": [
+        "Každé zařízení přidává malé zpoždění. Běžná obrazovka ukáže nový snímek 60krát za sekundu, zhruba každých 17 milisekund, a dotykový displej i myš potřebují chvilku, než klepnutí ohlásí. Bezdrátová a Bluetooth sluchátka můžou zvuk zpozdit o desetinu sekundy i víc, takže na zvukový test použij reproduktor nebo sluchátka s kabelem.",
+        "Test dělá, co může: změní obrazovku a spustí měření ve stejném snímku a klepnutí počítá od chvíle, kdy prst nebo klávesa šla dolů, ne kdy ho hra zpracovala. Pro férové srovnání s dřívějšími výsledky používej pořád stejné zařízení."
+      ]
+    },
+    {
+      "h": "Tipy na rychlejší reakci",
+      "ol": [
+        "Před začátkem se pohodlně usaď: prst drž těsně nad displejem, na tlačítku myši nebo na klávese Space.",
+        "Dívej se do středu panelu a uvolni se. Napjaté svaly se rozjíždějí pomaleji.",
+        "Nesnaž se okamžik uhodnout. Pauza je náhodná a předčasný start stojí víc času, než ušetří.",
+        "Zahraj si několik kol. Většina lidí se po zahřátí trochu zrychlí.",
+        "Porovnej signály. Když ti zvuk vychází mnohem pomaleji než barva, zkontroluj, jestli nemáš bezdrátová sluchátka."
+      ]
+    },
+    {
+      "h": "Reakce ve sportu",
+      "p": [
+        "Ve sprintu startovní bloky měří, jak rychle se běžec po výstřelu odrazí. Podle pravidel World Athletics je reakce rychlejší než desetina sekundy předčasný start, protože na odpověď na zvuk je moc rychlá. V automobilových závodech se vyráží, když po náhodné pauze zhasne řada červených světel, aby jezdci okamžik nemohli uhodnout. Odtud je režim startovních světel."
+      ]
+    },
+    {
+      "h": "Další testy zručnosti",
+      "p": [
+        "Rychlá reakce pomáhá v mnoha hrách. Prověř ji na klávesnici ve hře [[typing-speed-test]] nebo vyměň rychlost za přesnost a nakresli nejkulatější kruh ve hře [[perfect-circle]]. Další krátké zkoušky najdeš v kategorii [[cat:skill|hry na zručnost]]."
+      ]
+    },
+    {
+      "h": "Otázky",
+      "faq": [
+        [
+          "Proč mám na mobilu horší výsledek?",
+          "Dotykový displej zaznamená klepnutí o něco pomaleji než tlačítko myši nebo klávesa a spousta telefonů přidá další malé zpoždění. Porovnávej výsledky ze stejného zařízení."
+        ],
+        [
+          "Trestá se předčasný start?",
+          "Ne. Klepnutí před signálem jen ukáže zprávu „Moc brzy!“ a pokus zopakuješ."
+        ],
+        [
+          "Proč je můj výsledek se zvukem tak jiný?",
+          "Někdo je se zvukem opravdu rychlejší, jak ukazují studie, ale bezdrátová sluchátka a reproduktory některých telefonů signál zpožďují. Zkus reproduktor nebo sluchátka s kabelem."
+        ],
+        [
+          "Co znamená „ms“?",
+          "Milisekundy, tedy tisíciny sekundy. 250 ms je čtvrt sekundy."
+        ],
+        [
+          "Uloží se můj nejlepší výsledek?",
+          "Ano. Nejlepší průměr pro každý signál se ukládá v tomto prohlížeči na tomto zařízení."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Czech name chosen from general knowledge; not checked against Czech game portals."
+}

@@ -1,0 +1,157 @@
+{
+  "title": "Rozbíječ cihel",
+  "aka": [
+    "brick breaker",
+    "breakout",
+    "arkanoid",
+    "hra s pálkou a míčkem",
+    "rozbíjení cihel"
+  ],
+  "seoTitle": "Rozbíječ cihel – hra s pálkou a míčkem zdarma",
+  "description": "Hraj Rozbíječ cihel zdarma: hýbej pálkou, odrážej míček a rozbij všechny cihly. Tři životy a míček, který zrychluje. Kolik cihel rozbiješ?",
+  "tagline": "Hýbej pálkou. Rozbij všechny cihly. Neztrať míček.",
+  "time": "1 min",
+  "lede": "Arkádový originál v tvém prohlížeči. Zeď pestrých cihel, skákající míček a pálka dole. Hýbej pálkou, udrž míček ve hře, rozbij všechny cihly a sleduj, jak míček s každou další zdí zrychluje. Horní řada vynáší nejvíc, protože je nejhůř dosažitelná, a okraje pálky jsou tvůj volant: posílají míček v ostrém úhlu do vzdálených rohů.",
+  "controls": [
+    [
+      "Pohyb myší nebo prstem",
+      "Hýbat pálkou"
+    ],
+    [
+      "Šipka vlevo / vpravo nebo A / D",
+      "Také hýbe pálkou"
+    ],
+    [
+      "Klepni, klikni nebo stiskni Space",
+      "Vypustit míček"
+    ],
+    [
+      "Tlačítko pauzy nahoře",
+      "Pozastavit hru (při přepnutí karty se pozastaví i sama)"
+    ],
+    [
+      "Tlačítko „Rozbíjet znovu“",
+      "Začít od začátku"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Jak se hraje Rozbíječ cihel",
+      "p": [
+        "Klepni na „Začít rozbíjet“ a míček čeká na pálce. Vypustíš ho klepnutím kamkoli, kliknutím nebo klávesou Space. Letí ke zdi a každá cihla, které se dotkne, se rozbije a přinese body. Pohybem myši, prstu nebo šipkami ho pálkou chytej na zpáteční cestě.",
+        "Když míček projde kolem pálky, přijdeš o jeden ze tří životů. Rozbij všechny cihly a objeví se nová zeď další úrovně s rychlejším míčkem. Až tři životy dojdou, uvidíš skóre, počet rozbitých cihel a získanou hodnost."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Ovládání"
+    },
+    {
+      "h": "Body, úrovně a rychlost",
+      "p": [
+        "Každá řada cihel má svou cenu: horní 50, pak 40, 30, 20 a spodní 10. Celá zeď ze 40 cihel vynese 1 200 bodů, takže dokončená úroveň je hodně. Horní řady ale většinou padají až po spodních a míček to k nim má nejdál.",
+        "Míček začíná zhruba na 265 pixelech za sekundu a s každou úrovní přidá 30, až k asi 480 pixelům za sekundu. Pálka se nikdy nezmenšuje, výzvou je jen rychlost: v páté úrovni míček přeletí obrazovku za méně než dvě sekundy."
+      ]
+    },
+    {
+      "h": "Hodnosti rozbíječe",
+      "table": {
+        "head": [
+          "Hodnost",
+          "Body"
+        ],
+        "rows": [
+          [
+            "🥚 První odraz",
+            "Méně než 100"
+          ],
+          [
+            "🧱 Rozbíječ cihel",
+            "100–299"
+          ],
+          [
+            "🔥 Specialista na drcení",
+            "300–599"
+          ],
+          [
+            "🏆 Hvězda cihel",
+            "600–999"
+          ],
+          [
+            "💎 Mistr cihel",
+            "1 000–1 499"
+          ],
+          [
+            "👑 Šampion cihel",
+            "1 500 nebo více"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Od automatu Atari k tvému prohlížeči",
+      "p": [
+        "Breakout vydalo Atari v roce 1976 jako pokračování hry Pong. Nolan Bushnell a Steve Bristow přišli s nápadem dát místo druhého hráče zeď z cihel a prototyp postavil mladý Steve Wozniak se Stevem Jobsem za čtyři dny téměř nepřetržité práce.",
+        "Hra se stala jedním z velkých automatů konce 70. let 20. století a její nápad nikdy nezmizel: každé rozbíjení cihel od té doby, od prvních domácích počítačů po dnešní mobily, je verzí té samé zdi. Tady je stejný nápad, zdarma v prohlížeči, se zářící pálkou a míčkem, který za sebou nechává stopu jisker."
+      ]
+    },
+    {
+      "h": "Tipy, jak rozbít víc cihel",
+      "ol": [
+        "Chytej míček okrajem pálky, ne středem. Odraz pod úhlem se dostane k horním řadám a do rohů, kam přímý nikdy nedoletí.",
+        "Drž pálku v pohybu. Malé včasné pohyby tě pod míček dostanou rychleji než jeden velký skok na poslední chvíli.",
+        "Záměrně vyčisti nejdřív spodní řady. Jakmile vznikne mezera, míček jí proklouzne a rozbije cenné horní řady shora.",
+        "Na mobilu používej jeden prst a sleduj míček, ne pálku. Pálka jde za prstem, takže oči patří míčku.",
+        "Nech míček pracovat za tebe. Když skáče mezi stropem a horní řadou, rozbíjí cihly sám. Jen buď ve střehu, až poletí dolů."
+      ]
+    },
+    {
+      "h": "Další arkádové hry",
+      "p": [
+        "Další klasika, od které se neodtrhneš: proleť mezi trubkami ve hře [[flying-bird]]. Pokud radši stavíš, než boříš, postav duhovou věž ve hře [[stack]]. Všechny rychlé hry najdeš v kategorii [[cat:arcade|arkádové hry]]."
+      ]
+    },
+    {
+      "h": "Otázky",
+      "faq": [
+        [
+          "Jak se pohybuje pálka?",
+          "Hýbej myší, táhni prstem po hře nebo mačkej šipky vlevo a vpravo (případně A a D). Na mobilu táhni prstem podél spodní části obrazovky."
+        ],
+        [
+          "Jak vypustím míček?",
+          "Když míček leží na pálce, klepni kamkoli do hry, klikni nebo stiskni Space. Vyletí v náhodném úhlu, tak buď ve střehu."
+        ],
+        [
+          "Jak řídím směr míčku?",
+          "Úhel závisí na místě dotyku: střed pálky pošle míček rovně nahoru, okraj v ostrém úhlu. Okraji se dostaneš do vzdálených rohů zdi."
+        ],
+        [
+          "Kolik bodů dává každá cihla?",
+          "Horní řada 50 bodů, pak 40, 30, 20 a spodní 10. Vyšší cihly mají větší cenu, protože se k nim hůř dostává."
+        ],
+        [
+          "Co se stane, když rozbiju všechny cihly?",
+          "Postoupíš do další úrovně: objeví se nová zeď a míček letí o něco rychleji. Rychlost roste s každou úrovní."
+        ],
+        [
+          "Kolik mám životů?",
+          "Tři. O jeden přijdeš pokaždé, když míček projde kolem pálky. Po třetím hra končí."
+        ],
+        [
+          "Uloží se můj nejlepší výsledek?",
+          "Ano. Nejlepší výsledek se ukládá v tomto prohlížeči na tomto zařízení a vidíš ho nahoře na obrazovce i na úvodní kartě."
+        ],
+        [
+          "Dá se hra pozastavit?",
+          "Ano. Klepni nahoře na tlačítko pauzy. Hra se pozastaví i sama, když přepneš kartu nebo aplikaci, takže míček nespadne, když se nedíváš."
+        ],
+        [
+          "Je to oficiální hra Breakout?",
+          "Ne. Rozbíječ cihel je naše vlastní hra, vytvořená pro tento web v duchu klasického žánru. Nemá nic společného s Atari a to ji neschválilo. Breakout je ochranná známka svého vlastníka."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Czech name chosen from general knowledge; not checked against Czech game portals."
+}

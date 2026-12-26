@@ -1,0 +1,156 @@
+{
+  "title": "Najdi dvojice",
+  "aka": [
+    "pexeso",
+    "pexeso online",
+    "hra na paměť",
+    "dvojice karet",
+    "trénink paměti"
+  ],
+  "seoTitle": "Najdi dvojice – hra na paměť pro 1 nebo 2 hráče",
+  "description": "Hraj Najdi dvojice zdarma: otáčej po dvou kartách, hledej dvojice a získej tři hvězdy. Čtyři velikosti, čtyři sady obrázků, 1 nebo 2 hráči.",
+  "tagline": "Otáčej, pamatuj, spojuj. Získáš tři hvězdy?",
+  "time": "1–4 min",
+  "lede": "Klasické hledání dvojic s přátelskou tváří. Otáčej po dvou kartách a nech si každou nalezenou dvojici. Hraj proti času a počítadlu tahů, nebo se střídej s kamarádem na jedné obrazovce, se zvířaty, sladkostmi, mořskými tvory nebo vesmírem na kartách.",
+  "controls": [
+    [
+      "Kliknout nebo klepnout na kartu",
+      "Otočit ji"
+    ],
+    [
+      "Šipky",
+      "Přecházet mezi kartami"
+    ],
+    [
+      "Enter nebo Space",
+      "Otočit vybranou kartu"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Jak se hraje Najdi dvojice",
+      "p": [
+        "Na začátku leží všechny karty lícem dolů a každý obrázek je přesně na dvou. Otoč libovolné dvě. Když jsou obrázky stejné, dvojice zůstane odkrytá. Když ne, obě se otočí zpátky a tvým úkolem je pamatovat si, kde co bylo.",
+        "Při hře jednoho hráče jsou každé dvě otočené karty jeden tah a čas běží od té první. Najdi všechny dvojice co nejmenším počtem tahů."
+      ]
+    },
+    {
+      "h": "Ovládání",
+      "controls": true
+    },
+    {
+      "h": "Velikosti a hvězdy",
+      "p": [
+        "Počet karet vybereš v možnostech pod plochou. Hvězdy závisí na tom, kolik tahů potřebuješ vzhledem k počtu dvojic."
+      ],
+      "table": {
+        "head": [
+          "Velikost",
+          "Karty",
+          "Dvojice",
+          "3 hvězdy",
+          "2 hvězdy"
+        ],
+        "rows": [
+          [
+            "Lehká",
+            "12",
+            "6",
+            "9 tahů nebo méně",
+            "14 nebo méně"
+          ],
+          [
+            "Normální",
+            "16",
+            "8",
+            "12 nebo méně",
+            "18 nebo méně"
+          ],
+          [
+            "Těžká",
+            "20",
+            "10",
+            "15 nebo méně",
+            "22 nebo méně"
+          ],
+          [
+            "Expert",
+            "30",
+            "15",
+            "23 nebo méně",
+            "33 nebo méně"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Dva hráči na jedné obrazovce",
+      "p": [
+        "Přepni na 2 hráče a předávejte si zařízení. Nahoře svítí štítek toho, kdo je na tahu. Najdeš dvojici, máš bod a táhneš znovu; když se spleteš, tah přechází. Po poslední dvojici vyhrává, kdo jich má víc, a stejný počet znamená remízu.",
+        "Ve dvou nejde jen o tvou paměť: každá karta, kterou otočí soupeř, je pro tebe nápověda zdarma, takže jeho tahy sleduj stejně pozorně jako svoje."
+      ]
+    },
+    {
+      "h": "Sady obrázků",
+      "dl": [
+        [
+          "Zvířata",
+          "Pandy, lišky, sovy, žáby, jednorožci a další. Nejlehčí sada pro malé děti, protože všechny obrázky mají známá jména."
+        ],
+        [
+          "Sladkosti",
+          "Koblihy, muffiny, lízátka a dortíky. Některé obrázky mají podobné barvy, takže je tahle sada o něco záludnější."
+        ],
+        [
+          "Oceán",
+          "Ryby, chobotnice, krabi, želvy a velryby na světle modrých kartách."
+        ],
+        [
+          "Vesmír",
+          "Rakety, planety, komety a astronauti na tmavých kartách a některé obrázky jsou si schválně podobné."
+        ]
+      ]
+    },
+    {
+      "h": "Jak si zapamatovat víc karet",
+      "ol": [
+        "Při otočení si obrázek v duchu pojmenuj: „liška, vlevo nahoře“. Slova drží líp než samotné obrázky.",
+        "Otáčej karty ve stálém pořadí, třeba řadu po řadě, ať vždycky víš, které už znáš.",
+        "Když první karta ukáže známý obrázek, otoč jeho dvojici. Když je nový, odkryj kartu, kterou ještě neznáš: možná to vyjde, a když ne, víš o jedné víc.",
+        "Spojuj známé karty do malých skupin, třeba „dvojice v rohu“ nebo „dvě kočky v prostřední řadě“.",
+        "Neplýtvej tahy na karty, o kterých už víš, že jsou různé."
+      ]
+    },
+    {
+      "h": "Proč je to těžší, než to vypadá",
+      "p": [
+        "Pracovní paměť, která drží to, co se děje právě teď, má místo jen na pár věcí. Vědci se o jejich počtu dlouho přou: slavný článek George Millera z roku 1956 mluvil asi o sedmi, novější práce u většiny lidí ukazují spíš na čtyři skupiny. Plocha s 30 kartami je daleko za touto hranicí, a proto triky s názvy a skupinami tolik pomáhají.",
+        "Hra sama je stará a má mnoho jmen. Anglicky se jí často říká Concentration, stejně se jmenovala i americká televizní soutěž, která z ní vycházela, a v Británii je známá jako Pairs nebo Pelmanism."
+      ]
+    },
+    {
+      "h": "Další hry na zkoušku",
+      "p": [
+        "Jinou dovednost procvičí [[reaction-time-test]] a s kamarádem si můžeš zahrát hru [[tic-tac-toe]]. Pro klidné objevování zkus hru [[endless-craft]]. Další hry pro dva lidi najdeš v kategorii [[cat:two-player|hry pro 2]]."
+      ]
+    },
+    {
+      "h": "Otázky",
+      "faq": [
+        [
+          "Ukládají se moje nejlepší výsledky?",
+          "Ano. Nejlepší výsledek pro každou velikost, nejdřív podle tahů a potom podle času, se ukládá na tomto zařízení."
+        ],
+        [
+          "Hodí se hra pro děti?",
+          "Ano. Lehký režim se zvířaty je mírný začátek a žádná časomíra hru neukončí, takže čas nikomu nedojde."
+        ],
+        [
+          "Mění se plocha pokaždé?",
+          "Ano. Obrázky se pokaždé náhodně vyberou ze sady a zamíchají."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "\"Pexeso\" is the everyday Czech word, but it started as a brand, so it is only an aka."
+}

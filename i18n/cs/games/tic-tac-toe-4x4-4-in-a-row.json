@@ -1,0 +1,111 @@
+{
+  "title": "Piškvorky 4x4",
+  "aka": [
+    "piškvorky čtyři v řadě",
+    "velké piškvorky",
+    "piškvorky 4 na 4",
+    "tic tac toe 4x4",
+    "piškvorky na větší ploše"
+  ],
+  "seoTitle": "Piškvorky 4x4 – čtyři v řadě, zdarma online",
+  "description": "Hraj piškvorky 4x4 zdarma. Na větší ploše 4×4 vyhrávají čtyři v řadě. Proti počítači nebo s kamarádem, online či na jedné obrazovce.",
+  "tagline": "Větší plocha. Vyhrávají čtyři v řadě.",
+  "time": "1 min",
+  "lede": "Piškvorky na ploše 4×4, kde k výhře potřebuješ čtyři v řadě. Klasická hra ([[tic-tac-toe]]) mezi dobrými hráči nevyhnutelně končí remízou, kdežto na větší ploše je místo na opravdové útoky, pasti a obraty.",
+  "controls": [
+    [
+      "Kliknutí nebo klepnutí",
+      "Umístit svůj znak"
+    ],
+    [
+      "Šipky, potom Enter",
+      "Přecházet mezi políčky a umístit znak"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Pravidla",
+      "p": [
+        "Hráči střídavě kladou svůj znak, X nebo O, na plochu 4×4. Vyhrává, kdo má první čtyři v řadě vodorovně, svisle nebo úhlopříčně. Vítězných řad je jen deset: čtyři vodorovné, čtyři svislé a dvě dlouhé úhlopříčky. Když se všech šestnáct políček zaplní bez čtveřice, kolo končí remízou.",
+        "V této verzi jsi X proti počítači. První tah se každé kolo střídá, takže někdy začíná počítač."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Ovládání"
+    },
+    {
+      "h": "Jak se hraje na větší ploše",
+      "ol": [
+        "Výhra: když máš tři v řadě a čtvrté políčko je volné, obsaď ho.",
+        "Blok: když má soupeř tři v řadě, obsaď čtvrté políčko. V tu chvíli nic jiného nehraje roli.",
+        "Obsazuj políčka na třech řadách: čtyři prostřední a čtyři rohová patří každé do tří z deseti řad. Ta na stranách jen do dvou.",
+        "Stav dvojitou hrozbu: hledej tah, který dá tři v řadě na dvou řadách najednou. Zablokovat jde jen jedna.",
+        "Úhlopříčky počítej včas. Jsou jen dvě, a proto se tiše plnící úhlopříčka snadno přehlédne."
+      ],
+      "p": [
+        "Na ploše 3×3 končí dokonalá hra vždycky remízou. Na 4×4 není jedna chyba osudná, ale tři v řadě s volným čtvrtým políčkem jsou hrozba, na kterou musíš odpovědět hned. Tady vyhrává pár návyků:"
+      ]
+    },
+    {
+      "dl": [
+        [
+          "Lehká",
+          "Většinou náhodně. Občas si všimne vítězného tahu a málokdy zablokuje tvůj. Dobré na zvykání si na větší plochu."
+        ],
+        [
+          "Střední",
+          "Vyhraje, když vidí příležitost, a většinou zablokuje tvoje řady, ale dívá se jen pár tahů dopředu, takže se dá nachytat na dvojitou hrozbu."
+        ],
+        [
+          "Těžká",
+          "Před každým tahem projde v přísném časovém limitu tisíce pozic. Je velmi silný, ale na 4×4 není dokonalý jako ve verzi 3×3, takže porazit jde."
+        ]
+      ],
+      "h": "Úrovně obtížnosti"
+    },
+    {
+      "h": "Proč zrovna čtyři v řadě?",
+      "p": [
+        "Tři v řadě na malé ploše jsou vyřešená hra: dva pozorní hráči vždycky remizují. Čtyři v řadě na ploše 4×4 drží jednoduchá pravidla, ale dávají prostor, podobně jako to udělala hra Connect Four (1974) pro hry se žetony a Qubic, čtyři v řadě na 4×4×4 z 60. let 20. století.",
+        "Pokud máš radši originál, klasická hra 3×3 je [[tic-tac-toe]]."
+      ]
+    },
+    {
+      "h": "Další hry na zkoušku",
+      "p": [
+        "Začni originálem, hrou [[tic-tac-toe]], nebo hraj s kamarádem na jedné obrazovce hru [[rock-paper-scissors]] či [[memory-match]]. Další hry pro dva lidi najdeš v kategorii [[cat:two-player|hry pro 2]] a cvičení pro hlavu v kategorii [[cat:strategy|strategické hry]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Jak se v piškvorkách 4x4 vyhrává?",
+          "Dej čtyři své znaky do řady vodorovně, svisle nebo úhlopříčně. Plocha má deset vítězných řad: čtyři vodorovné, čtyři svislé a dvě dlouhé úhlopříčky. Když se všech šestnáct políček zaplní bez čtveřice, kolo končí remízou."
+        ],
+        [
+          "Co je plocha 4x4 na piškvorky?",
+          "Mřížka 4×4 se šestnácti políčky, o sedm víc než klasická 3×3. K výhře potřebuješ čtyři znaky v řadě, ne tři, takže je místo na opravdové útoky, pasti a obraty."
+        ],
+        [
+          "Čím se to liší od běžných piškvorek?",
+          "Plocha je 4×4 místo 3×3 a k výhře potřebuješ čtyři znaky v řadě, ne tři. Všechno ostatní (tahy, remízy, režimy) je stejné."
+        ],
+        [
+          "Jak hrát s kamarádem?",
+          "Dvěma způsoby. Pro hru online klepni pod plochou na „Hrát online“ a pošli kamarádovi odkaz: hra začne, jakmile ho otevře, a pak můžete hrát kolo za kolem. Pro hru na jednom zařízení otevři možnosti a vyber „2 hráči“. Začíná X, potom O."
+        ],
+        [
+          "Dá se na těžké úrovni vyhrát?",
+          "Ano. Na velké ploše počítač hledá tak hluboko, jak mu čas dovolí, místo aby hru celou vyřešil, takže ho dobře postavená dvojitá hrozba může porazit. Na ploše 3×3 těžká úroveň nikdy neprohraje."
+        ],
+        [
+          "Uloží se moje skóre?",
+          "Ano. Výhry, prohry a remízy se počítají na tvém zařízení, zvlášť pro každý režim a obtížnost."
+        ]
+      ],
+      "h": "Otázky"
+    }
+  ],
+  "nameNote": "Czech name chosen from general knowledge; not checked against Czech game portals."
+}

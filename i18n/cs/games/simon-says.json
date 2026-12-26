@@ -1,0 +1,137 @@
+{
+  "title": "Opakuj sekvenci",
+  "aka": [
+    "simon says",
+    "simon hra",
+    "hra na paměť s barvami",
+    "opakuj barvy",
+    "hudební paměť"
+  ],
+  "seoTitle": "Opakuj sekvenci – klasická hra na paměť zdarma",
+  "description": "Hraj Opakuj sekvenci zdarma: sleduj, jak se rozsvěcují čtyři barevná tlačítka, a zopakuj je. Každé kolo přidá jeden krok. Jak dlouho to vydržíš?",
+  "tagline": "Dívej se. Opakuj. Nespleť se.",
+  "time": "2 min",
+  "lede": "Stolní klasika z roku 1978 v tvém prohlížeči. Čtyři velká barevná tlačítka se rozsvěcují jedno po druhém, každé s vlastním tónem, a tvým úkolem je všechno přesně zopakovat. První kolo je jedno bliknutí. Každé další přidá krok a čím delší sekvence, tím rychleji hraje. Jedno špatné tlačítko a je konec. Kolik kol vydržíš?",
+  "controls": [
+    [
+      "Klepnout nebo kliknout na tlačítko",
+      "Rozsvítit ho a zahrát jeho tón"
+    ],
+    [
+      "Klávesy 1–4 nebo šipky",
+      "Zelené, červené, žluté a modré, popořadě"
+    ],
+    [
+      "Tlačítko pauzy nahoře",
+      "Pozastavit hru (při přepnutí karty se pozastaví i sama)"
+    ],
+    [
+      "Tlačítko „Hrát znovu“",
+      "Začít novou sekvenci od prvního kola"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Jak se hraje Opakuj sekvenci",
+      "p": [
+        "Klepni na „Začít se dívat“ a tlačítka ožijí. Zelené, červené, žluté a modré se rozsvěcují po jednom, každé s vlastním tónem, v sekvenci, kterou si máš zapamatovat. Až skončí, zpráva řekne, že jsi na tahu: klepni na tlačítka v přesně stejném pořadí.",
+        "Když je všechno správně, přidá se na konec nový krok: ve druhém kole jsou dvě bliknutí, ve třetím tři a tak dál. Špatné tlačítko hru ukončí a uvidíš, kolik kol máš za sebou, i odznak za paměť. Rekord se ukládá na tomto zařízení."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Ovládání"
+    },
+    {
+      "h": "Jak sekvence roste",
+      "p": [
+        "První sekvence je jediné bliknutí, takže každý začíná úspěchem. Každé kolo přidá na konec přesně jeden krok, takže překvapení nehrozí: kromě nejnovějšího bliknutí už máš všechno za sebou.",
+        "S délkou sekvence i trochu zrychluje. První bliknutí trvají o něco déle než půl sekundy, v pozdních kolech se blíží třetině. Mezera mezi nimi zůstává stejná, takže rytmus je pravidelný, i když tóny jdou rychleji."
+      ]
+    },
+    {
+      "h": "Odznaky za sekvence",
+      "table": {
+        "head": [
+          "Odznak",
+          "Zopakovaná kola"
+        ],
+        "rows": [
+          [
+            "🌱 První krok",
+            "Méně než 3"
+          ],
+          [
+            "👀 Pozorovatel sekvencí",
+            "3–5"
+          ],
+          [
+            "🧠 Strážce paměti",
+            "6–8"
+          ],
+          [
+            "🎵 Znalec melodií",
+            "9–11"
+          ],
+          [
+            "⚡ Hvězda sekvencí",
+            "12–15"
+          ],
+          [
+            "👑 Šampion sekvencí",
+            "16 nebo více"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Hračka, kterou to začalo",
+      "p": [
+        "Simon vydala v roce 1978 firma Milton Bradley a vymysleli ho Ralph Baer, inženýr první domácí herní konzole, a Howard J. Morrison. Stolní hračka měla čtyři velká barevná tlačítka, zelené, červené, žluté a modré, každé s vlastním tónem, a chtěla po tobě zopakovat zahranou sekvenci. Byl to okamžitý hit: první várka se celá vyprodala a v té či oné podobě se vyrábí dodnes.",
+        "Čtyři tóny jsou tu stejné jako v originálu: zelený nejvyšší, modrý nejnižší. Psychologové si později všimli, že je to dobrý test krátkodobé paměti: většina lidí v klidu udrží kolem sedmi kroků, právě tam začíná být sekvence těžká. Deset kol znamená, že udržíš v paměti víc, než většina lidí po jednom poslechu zopakuje."
+      ]
+    },
+    {
+      "h": "Tipy na delší sekvenci",
+      "ol": [
+        "Říkej barvy nahlas nebo v duchu, jak se rozsvěcují: zelená, červená, žlutá. Slova dají paměti druhou oporu.",
+        "Dívej se do středu, ne na tlačítko, které bliklo. Ze středu vidíš všechna čtyři a neztratíš nit honěním světla.",
+        "Rozděl si sekvenci do skupin po třech až čtyřech, jako telefonní číslo. Dvanáct kroků je jen pár krátkých skupin.",
+        "Když jsi na tahu, nespěchej. Tlačítka počkají, takže se nadechni, přehraj si sekvenci v hlavě a potom ji zopakuj.",
+        "Na mobilu drž zařízení rovně a klepej ukazovákem. Velká tlačítka malou nepřesnost odpustí, palec natažený přes celou plochu ne."
+      ]
+    },
+    {
+      "h": "Další hry na paměť",
+      "p": [
+        "Další test paměti: otáčej karty ve hře [[memory-match]] a najdi všechny dvojice. Pokud chceš prověřit reflexy, zjisti, jak rychle klepneš, ve hře [[reaction-time-test]]. Všechny staré známé hry najdeš v kategorii [[cat:classic|klasické hry]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Jak dlouhá je první sekvence?",
+          "Jedno bliknutí. První kolo je jedno tlačítko, druhé přidá další bliknutí a potom každé přidá přesně jeden krok na konec sekvence, kterou už znáš."
+        ],
+        [
+          "Zrychluje sekvence?",
+          "Ano, trochu. Na začátku trvá bliknutí o něco déle než půl sekundy, v pozdních kolech se blíží třetině. Mezera zůstává stejná, takže rytmus je pravidelný."
+        ],
+        [
+          "Co když klepnu na špatné tlačítko?",
+          "Hra okamžitě skončí. Zopakovaná kola zůstanou a karta s výsledkem ukáže odznak a rekord."
+        ],
+        [
+          "Dá se hrát z klávesnice?",
+          "Ano. Klávesy 1–4 rozsvítí popořadě zelené, červené, žluté a modré a šipky také: nahoru zelené, vpravo červené, dolů žluté, vlevo modré."
+        ],
+        [
+          "Uloží se můj nejlepší výsledek?",
+          "Ano. Nejvyšší počet kol se ukládá v tomto prohlížeči na tomto zařízení. Vidíš ho nahoře na obrazovce i na úvodní kartě."
+        ]
+      ],
+      "h": "Otázky"
+    }
+  ],
+  "nameNote": "Czech name chosen from general knowledge; not checked against Czech game portals."
+}

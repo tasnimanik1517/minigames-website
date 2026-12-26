@@ -1,0 +1,106 @@
+{
+  "title": "Piškvorky",
+  "aka": [
+    "piškvorky online",
+    "piškvorky 3x3",
+    "piškvorky pro dva",
+    "tic tac toe",
+    "kolečka a křížky"
+  ],
+  "seoTitle": "Piškvorky 3×3 – proti počítači nebo pro dva, zdarma",
+  "description": "Hraj piškvorky zdarma proti počítači (lehká, střední nebo neporazitelná těžká) či s kamarádem, online přes odkaz nebo na jednom zařízení.",
+  "tagline": "Tři v řadě vyhrávají. Zvládneš těžkou úroveň?",
+  "time": "1 min",
+  "lede": "Piškvorky proti počítači se třemi úrovněmi obtížnosti nebo s kamarádem na jedné obrazovce. Na těžké úrovni počítač nikdy neprohraje, takže remíza je výhra.",
+  "controls": [
+    [
+      "Kliknutí nebo klepnutí",
+      "Umístit svůj znak"
+    ],
+    [
+      "1–9",
+      "Umístit na políčko (1 je vlevo nahoře)"
+    ],
+    [
+      "Šipky, potom Enter",
+      "Přecházet mezi políčky a umístit znak"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Pravidla",
+      "p": [
+        "Hráči střídavě kladou svůj znak, X nebo O, na plochu 3×3. Vyhrává, kdo má první tři v řadě vodorovně, svisle nebo úhlopříčně. Když se všech devět políček zaplní bez řady, kolo končí remízou.",
+        "V této verzi jsi X proti počítači. První tah se každé kolo střídá, takže někdy začíná počítač."
+      ]
+    },
+    {
+      "h": "Ovládání",
+      "controls": true
+    },
+    {
+      "h": "Jak nikdy neprohrát",
+      "p": [
+        "Dokonalá hra končí vždycky remízou. Chceš-li hrát dokonale, projdi při každém tahu tento seznam a udělej první věc, která se hodí:"
+      ],
+      "ol": [
+        "Výhra: když máš dva v řadě a třetí políčko je volné, obsaď ho.",
+        "Blok: když má soupeř dva v řadě, obsaď třetí políčko.",
+        "Vidlička: udělej tah, který vytvoří najednou dvě řady po dvou. Zablokovat jde jen jedna.",
+        "Blok vidličky: když může soupeř příštím tahem udělat vidličku, zabraň mu v tom, nejlépe vlastními dvěma v řadě, na které musí reagovat.",
+        "Obsaď střed.",
+        "Když je soupeř v rohu, obsaď protější.",
+        "Obsaď kterýkoli volný roh.",
+        "Obsaď kterékoli volné políčko na straně."
+      ]
+    },
+    {
+      "h": "Úrovně obtížnosti",
+      "dl": [
+        [
+          "Lehká",
+          "Většinou náhodně. Občas si všimne vítězného tahu a málokdy zablokuje tvůj. Dobré na učení a pro malé hráče."
+        ],
+        [
+          "Střední",
+          "Vyhraje, když vidí příležitost, a většinou zablokuje tvoje řady, ale dá se nachytat na vidličku."
+        ],
+        [
+          "Těžká",
+          "Před tahem projde všechny možné hry, takže nikdy neprohraje. Tvým cílem je remíza."
+        ]
+      ]
+    },
+    {
+      "h": "Velmi stará hra",
+      "p": [
+        "Hry, ve kterých se skládají tři v řadě, se hrají odedávna. V Římské říši existovala verze zvaná terni lapilli a v Británii se hře dodnes říká noughts and crosses.",
+        "V roce 1952 naprogramovali verzi jménem OXO na počítači EDSAC na Cambridgeské univerzitě. Je to jedna z nejstarších videoher."
+      ]
+    },
+    {
+      "h": "Další hry na zkoušku",
+      "p": [
+        "Chceš větší plochu? [[tic-tac-toe-4x4-4-in-a-row]] je stejná hra na mřížce 4×4, kde vyhrávají čtyři v řadě. Další hra s kamarádem na jedné obrazovce je [[rock-paper-scissors]], nebo se střídejte ve hře [[memory-match]]. Další hry pro dva lidi najdeš v kategorii [[cat:two-player|hry pro 2]] a cvičení pro hlavu v kategorii [[cat:strategy|strategické hry]]."
+      ]
+    },
+    {
+      "h": "Otázky",
+      "faq": [
+        [
+          "Jak hrát s kamarádem?",
+          "Dvěma způsoby. Pro hru online klepni pod plochou na „Hrát online“ a pošli kamarádovi odkaz: hra začne, jakmile ho otevře, a pak můžete hrát kolo za kolem. Pro hru na jednom zařízení otevři možnosti a vyber „2 hráči“. Začíná X, potom O."
+        ],
+        [
+          "Jaký je nejlepší první tah?",
+          "Střed a potom roh. Oba dávají nejvíc možností, jak spojit tři."
+        ],
+        [
+          "Uloží se moje skóre?",
+          "Ano. Výhry, prohry a remízy se počítají na tvém zařízení, zvlášť pro každý režim a obtížnost."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "\"Piškvorky\" is the everyday Czech name (often played five in a row; the page explains the 3×3 rules). Not checked online."
+}

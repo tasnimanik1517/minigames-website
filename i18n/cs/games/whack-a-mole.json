@@ -1,0 +1,137 @@
+{
+  "title": "Plácni krtka",
+  "aka": [
+    "whack a mole",
+    "hra s krtky",
+    "krtek a kladivo",
+    "bouchni krtka",
+    "mlácení krtků"
+  ],
+  "seoTitle": "Plácni krtka – klasická hra zdarma online",
+  "description": "Hraj Plácni krtka zdarma: krtci 30 sekund vykukují z devíti děr. Plácni je, než se schovají, a překonej svůj rekord.",
+  "tagline": "Třicet sekund. Devět děr. Kolik krtků plácneš?",
+  "time": "1 min",
+  "lede": "Pouťová klasika v tvém prohlížeči. Krtci vykukují z devíti děr, šklebí se a mizí a ty máš 30 sekund na to trefit jich co nejvíc. Začíná to klidně a končí divoce: v posledních sekundách je krtek venku méně než půl sekundy a můžou být dva najednou. Rekord se ukládá, takže k němu vždycky chybí ještě jeden krtek.",
+  "controls": [
+    [
+      "Klepnout nebo kliknout na krtka",
+      "Plácnout ho za jeden bod"
+    ],
+    [
+      "Klepnout na prázdnou díru",
+      "Nic se neděje, jen se počítá jako minutí"
+    ],
+    [
+      "Tlačítko pauzy nahoře",
+      "Pozastavit kolo (při přepnutí karty se pozastaví i samo)"
+    ],
+    [
+      "Tlačítko „Hrát znovu“",
+      "Začít nové 30sekundové kolo"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Jak se hraje Plácni krtka",
+      "p": [
+        "Klepni na „Začít plácat“ a sleduj díry. Z náhodné vykoukne krtek a chvilku zůstane, na začátku méně než sekundu. Klepni na něj, než se schová, a máš bod. Prázdná díra nestojí trest ani čas, jen se na konci objeví jako minutí v přesnosti.",
+        "Kolo trvá 30 sekund a čas vidíš nahoře. Až vyprší, uvidíš počet plácnutých krtků, přesnost, kolik jich uteklo, a odznak. Když padne rekord, nový se uloží na tomto zařízení."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Ovládání"
+    },
+    {
+      "h": "Jak kolo zrychluje",
+      "p": [
+        "Na začátku zůstává krtek venku asi 950 milisekund, skoro sekundu, a vždycky jen jeden. Postupně se ten okamžik krátí a ke konci je pod 500 milisekundami, s velmi malou pauzou do dalšího.",
+        "Zhruba ve 12. sekundě krtci přestanou čekat na řadu: z různých děr můžou vykouknout dva najednou a musíš vybrat, kterého plácnout první. V posledních pěti sekundách hodiny zčervenají a poslední tři tikají nahlas, takže měj prst připravený a dívej se na prostřední díry, odkud to máš do rohů nejblíž."
+      ]
+    },
+    {
+      "h": "Odznaky za plácání",
+      "table": {
+        "head": [
+          "Odznak",
+          "Zásahy"
+        ],
+        "rows": [
+          [
+            "🌱 Sazenička",
+            "Méně než 10"
+          ],
+          [
+            "🐾 Stopař krtků",
+            "10–14"
+          ],
+          [
+            "🔨 Šikovný plácač",
+            "15–19"
+          ],
+          [
+            "⚡ Rychlé ruce",
+            "20–24"
+          ],
+          [
+            "🏆 Mistr krtků",
+            "25–29"
+          ],
+          [
+            "👑 Šampion v plácání krtků",
+            "30 nebo více"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Z pouti do prohlížeče",
+      "p": [
+        "Hra začala jako automat na poutích a v hernách. V Japonsku byl automat s krtky už v polovině 70. let 20. století a v roce 1976 postavil Aaron Fechter z Creative Engineering na Floridě americkou verzi. Jeho automat s měkkým kladivem a krtky vyskakujícími z řady děr se rozšířil na poutě a do heren po celém světě.",
+        "Hra dala angličtině rčení: o problému se říká, že je whack-a-mole, když ho na jednom místě vyřešíš a na jiném zase vyskočí. Tady jsou krtci z pixelů, ne z mechanismů, a kladivo je tvůj prst, ale pocit je ten, za kterým se hráči honí od roku 1976."
+      ]
+    },
+    {
+      "h": "Tipy, jak trefovat častěji",
+      "ol": [
+        "Dívej se na prostřední díru a vnímej celou plochu. Pohyb na kraji zachytíš koutkem oka rychleji, než když zíráš na jednu díru.",
+        "Drž prst nebo myš těsně nad plochou, připravené k pohybu, ne opřené o displej či stůl.",
+        "Jdi od díry k díře přímo a klepej rozhodně. Rozmáchlé pohyby krtka minou a promarní chvíli.",
+        "Když vykouknou dva, plácni nejdřív toho, který se objevil dřív: také se dřív schová.",
+        "Na mobilu drž zařízení jednou rukou a plácej prstem druhé. Samotný palec se přes celou plochu natahuje moc daleko."
+      ]
+    },
+    {
+      "h": "Další arkádové hry",
+      "p": [
+        "Další test postřehu: zjisti, jak rychle klepneš na signál, ve hře [[reaction-time-test]]. Pokud radši zatáčíš, než plácáš, jez vejce a rosť v klasické hře [[snake]]. Všechny rychlé hry najdeš v kategorii [[cat:arcade|arkádové hry]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Co když klepnu na prázdnou díru?",
+          "Nic zlého. Žádný trest a čas běží jako obvykle. Klepnutí se počítá jako minutí a mění jen přesnost na obrazovce s výsledkem."
+        ],
+        [
+          "Jak dlouho trvá kolo?",
+          "30 sekund. Hodiny nahoře odpočítávají, v posledních pěti sekundách zčervenají a na nule kolo okamžitě končí."
+        ],
+        [
+          "Jsou krtci opravdu čím dál rychlejší?",
+          "Ano. Na začátku zůstává krtek venku asi 950 milisekund, ke konci pod 500 a zhruba po 12 sekundách můžou vykouknout dva najednou."
+        ],
+        [
+          "Uloží se můj nejlepší výsledek?",
+          "Ano. Nejlepší výsledek se ukládá v tomto prohlížeči na tomto zařízení a vidíš ho nahoře na obrazovce i na úvodní kartě."
+        ],
+        [
+          "Dá se kolo pozastavit?",
+          "Ano. Klepni nahoře na tlačítko pauzy. Kolo se pozastaví i samo, když přepneš kartu nebo aplikaci, takže čas neběží, když se nedíváš."
+        ]
+      ],
+      "h": "Otázky"
+    }
+  ],
+  "nameNote": "Czech name chosen from general knowledge; not checked against Czech game portals."
+}

@@ -1,0 +1,173 @@
+{
+  "title": "Skok do nebe",
+  "aka": [
+    "doodle jump",
+    "skákání po plošinách",
+    "nekonečné skákání",
+    "skákačka nahoru",
+    "skákací hra"
+  ],
+  "seoTitle": "Skok do nebe – nekonečné skákání zdarma online",
+  "description": "Hraj Skok do nebe zdarma: malý skokan skáče sám, ty ho jen řídíš. Po plošinách mezi mraky a na pružinách ještě výš. Jak vysoko se dostaneš?",
+  "tagline": "Skákej výš. Řiď skokana. Nedívej se dolů.",
+  "time": "1 min",
+  "lede": "Kapesní klasika v tvém prohlížeči. Malý zelený skokan sám skáče vzhůru jasným nebem plným mraků a ty ho jen řídíš. Zelené plošiny jsou bezpečné, modré kloužou do strany, hnědé se drolí pod nohama a pružina tě vymrští dvakrát výš. Začíná to mírně, se širokými a blízkými plošinami, ale čím výš jsi, tím dál jsou od sebe. Jedno minutí a vyhrává gravitace.",
+  "controls": [
+    [
+      "Šipka vlevo / vpravo nebo A / D",
+      "Řídit skokana ve vzduchu"
+    ],
+    [
+      "Táhnout prstem nebo myší",
+      "Pohyb směrem k prstu"
+    ],
+    [
+      "Tlačítko pauzy nahoře",
+      "Pozastavit výstup (při přepnutí karty se pozastaví i sám)"
+    ],
+    [
+      "Tlačítko „Skákat znovu“",
+      "Začít nový výstup"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Jak se hraje Skok do nebe",
+      "p": [
+        "Klepni na „Začít skákat“ a skokan začne skákat na nejnižší plošině. Skáče sám, nic kvůli tomu nemačkáš. Řiď ho vlevo a vpravo šipkami (nebo A a D), případně táhni prstem či myší a on se pohne k prstu. Jakmile dopadne na plošinu, letí hned zase nahoru, takže tvým úkolem je být při pádu nad další.",
+        "Kamera jde nahoru s tebou a výška se počítá na body: jeden za každých deset pixelů. Když plošinu mineš a spadneš pod okraj obrazovky, výstup končí. Rekord se ukládá na tomto zařízení, takže je vždycky vyšší laťka."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Ovládání"
+    },
+    {
+      "h": "Plošiny, pružiny a barvy",
+      "p": [
+        "Plošiny jsou tří druhů. Zelené jsou pevné a bezpečné, na ty se můžeš spolehnout. Modré kloužou ze strany na stranu, takže musíš odhadnout chvíli a mířit tam, kde plošina bude, ne kde je teď. Hnědé jsou popraskané: při dotyku se rozpadnou a propadneš, takže je používej, jen když nic jiného není.",
+        "Na některých zelených plošinách je pružina. Dopadni na ni a vyletíš zhruba dvakrát výš než obvykle, přesně tak se překonávají velké mezery nahoře. Pružiny se neobjevují hned, ale stojí za zacházku, i když nejsou po cestě."
+      ],
+      "table": {
+        "head": [
+          "Plošina",
+          "Co dělá"
+        ],
+        "rows": [
+          [
+            "🟢 Zelená",
+            "Pevná a bezpečná, běžný skok"
+          ],
+          [
+            "🔵 Modrá",
+            "Klouže do strany, odhadni dopad"
+          ],
+          [
+            "🟤 Hnědá",
+            "Při dopadu se rozpadne a padáš"
+          ],
+          [
+            "🌀 Pružina",
+            "Vymrští tě zhruba dvakrát výš"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Hodnosti výškaře",
+      "table": {
+        "head": [
+          "Hodnost",
+          "Body"
+        ],
+        "rows": [
+          [
+            "🌱 První hop",
+            "Méně než 100"
+          ],
+          [
+            "🐸 Malý skokan",
+            "100–299"
+          ],
+          [
+            "☁️ Pokořitel mraků",
+            "300–599"
+          ],
+          [
+            "🚀 Nebeská raketa",
+            "600–999"
+          ],
+          [
+            "💎 Výškař",
+            "1 000–1 499"
+          ],
+          [
+            "👑 Šampion nebe",
+            "1 500 nebo více"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Od náčrtku v mobilu k fenoménu",
+      "p": [
+        "Doodle Jump vydalo v roce 2009 chorvatské studio Lima Sky, které založili bratři Igor a Marko Pusenjakovi. Byla to jedna z prvních her dělaných přímo pro telefon: postava skáče sama a ty ji řídíš nakláněním, takže se dala hrát jednou rukou v autobuse a bez jediného tlačítka.",
+        "Stala se jednou z nejprodávanějších mobilních her své doby a jednoduchý nápad stoupat co nejvýš, skok za skokem, od té doby převzalo nespočet her. Tady je stejný nápad: žádné tlačítko skoku, jen řízení, pružiny a nebe, které se pořád vzdaluje."
+      ]
+    },
+    {
+      "h": "Tipy, jak se dostat výš",
+      "ol": [
+        "Řiď včas. Skokan vždycky stoupá nebo padá, takže další plošinu vybírej, dokud ještě letíš nahoru.",
+        "Využívej okraje obrazovky. Skokan, který vyletí na jedné straně, se objeví na druhé, takže k plošině u levého okraje se dostaneš i přes pravý.",
+        "Miř na střed modrých plošin. Pořád se hýbou a u okraje se snadno mine.",
+        "Vezmi pružinu, i když není po cestě. Vymrští tě zhruba dvakrát výš než běžný skok a dá ti čas najít další plošinu.",
+        "Sleduj tečkované značky výšky. Objevují se každých 500 bodů a ukazují, jak vysoko už jsi."
+      ]
+    },
+    {
+      "h": "Další arkádové hry",
+      "p": [
+        "Další klasika, od které se neodtrhneš: proleť mezi trubkami ve hře [[flying-bird]]. Pokud radši boříš, než stoupáš, vyčisti zeď ve hře [[brick-breaker]]. Všechny rychlé hry najdeš v kategorii [[cat:arcade|arkádové hry]]."
+      ]
+    },
+    {
+      "h": "Otázky",
+      "faq": [
+        [
+          "Jak se skokan řídí?",
+          "Šipkami vlevo a vpravo (nebo A a D), případně prstem či myší po hře. Skokan jde za prstem, a když vyletí na jedné straně obrazovky, objeví se na druhé."
+        ],
+        [
+          "Musím kvůli skoku něco mačkat?",
+          "Ne. Skokan skočí sám pokaždé, když dopadne na plošinu. Tvým úkolem je dovést ho k další."
+        ],
+        [
+          "Co znamenají barvy plošin?",
+          "Zelené jsou bezpečné a pevné. Modré kloužou ze strany na stranu. Hnědé se rozpadnou hned při dopadu a propadneš, takže jsou poslední možnost."
+        ],
+        [
+          "Co dělá pružina?",
+          "Pružina na plošině tě vymrští mnohem výš než běžný skok, zhruba dvakrát. Chyť ji, když jsou plošiny nahoře daleko od sebe."
+        ],
+        [
+          "Co když plošinu minu?",
+          "Spadneš. Pod okrajem obrazovky výstup končí a uvidíš výšku, body a hodnost."
+        ],
+        [
+          "Jak se počítají body?",
+          "Jeden bod za každých deset nastoupaných pixelů, takže 100 bodů je asi tisíc pixelů. Rekord se ukládá v tomto prohlížeči na tomto zařízení."
+        ],
+        [
+          "Dá se hra pozastavit?",
+          "Ano. Klepni nahoře na tlačítko pauzy. Výstup se pozastaví i sám, když přepneš kartu nebo aplikaci, takže nespadneš, když se nedíváš."
+        ],
+        [
+          "Je to oficiální hra Doodle Jump?",
+          "Ne. Skok do nebe je naše vlastní hra, vytvořená pro tento web v duchu klasického žánru. Nemá nic společného se studiem Lima Sky a to ji neschválilo. Doodle Jump je ochranná známka svého vlastníka."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Czech name chosen from general knowledge; not checked against Czech game portals."
+}

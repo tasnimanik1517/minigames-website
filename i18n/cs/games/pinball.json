@@ -1,0 +1,142 @@
+{
+  "title": "Pinball",
+  "aka": [
+    "pinball online",
+    "hra pinball",
+    "flipper",
+    "klasický pinball",
+    "pinballový automat"
+  ],
+  "seoTitle": "Pinball – klasický stůl z herny zdarma online",
+  "description": "Hraj pinball zdarma: odpaluj pálkami, trefuj nárazníky a udrž kuličku ve hře. Tři kuličky a za všechny tři nárazníky jackpot 500 bodů.",
+  "tagline": "Tři kuličky. Dvě pálky. Nenech ji propadnout.",
+  "time": "2 min",
+  "lede": "Klasika z heren na jednom zářícím stole. Stříbrná kulička padá shora, odráží se od tří svítících nárazníků, rozdrnčí praky a míří do mezery mezi dvěma pálkami a tvým úkolem je udržet ji ve hře. Každý nárazník dává 100 bodů, každý prak 10, a když jednou kuličkou rozsvítíš všechny tři nárazníky, čeká tě jackpot 500 bodů. Máš tři kuličky a stůl pozdní údery neodpouští.",
+  "controls": [
+    [
+      "Šipka vlevo nebo klávesa Z",
+      "Úder levou pálkou"
+    ],
+    [
+      "Šipka vpravo nebo klávesa /",
+      "Úder pravou pálkou"
+    ],
+    [
+      "Klepnout na levou nebo pravou polovinu stolu",
+      "Úder pálkou na té straně (podržením zůstane zvednutá)"
+    ],
+    [
+      "Space nebo klepnutí",
+      "Vypustit míček"
+    ],
+    [
+      "Tlačítko pauzy nahoře",
+      "Pozastavit hru (při přepnutí karty se pozastaví i sama)"
+    ],
+    [
+      "Tlačítko „Hrát znovu“",
+      "Začít novou hru se třemi kuličkami"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Jak se hraje pinball",
+      "p": [
+        "Klepni na „Začít hru“ a potom klepnutím nebo klávesou Space vypusť kuličku. Proletí mezi nárazníky nahoře a vrátí se k pálkám. Udeř ve správnou chvíli a pošli ji zpátky: levá pálka je šipka vlevo nebo Z, pravá šipka vpravo nebo / a na mobilu klepáš na levou či pravou polovinu stolu. Podrženou pálkou kuličku chytíš a uklidníš před úderem.",
+        "O kuličku přijdeš, když propadne mezi pálkami podél šikmých vodítek. Na hru jsou tři. Po třetí hra končí a skóre je konečné. Když padne rekord, nový se uloží na tomto zařízení."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Ovládání"
+    },
+    {
+      "h": "Jak se počítají body",
+      "p": [
+        "Každý zásah nárazníku dává 100 bodů a nárazník svítí, dokud je tahle kulička ve hře. Rozsviť jednou kuličkou všechny tři a máš jackpot 500 bodů, potom světla zhasnou a můžeš ho získat znovu. Prak dává 10 bodů a dráha s hvězdou svou hvězdu rozsvítí za 50; obě hvězdy jednou kuličkou přinesou bonus za dráhy 250 bodů.",
+        "Není tu časomíra ani úrovně: kuličku zastaví jen propad. Dlouhá série vynese mnohem víc než jeden šťastný odraz, protože každý nárazník cestou nahoru je dalších 100 bodů."
+      ],
+      "table": {
+        "head": [
+          "Co se stane",
+          "Body"
+        ],
+        "rows": [
+          [
+            "Zásah nárazníku",
+            "100"
+          ],
+          [
+            "Všechny tři nárazníky jednou kuličkou",
+            "Jackpot 500"
+          ],
+          [
+            "Zásah praku",
+            "10"
+          ],
+          [
+            "Dráha s hvězdou",
+            "50"
+          ],
+          [
+            "Obě dráhy jednou kuličkou",
+            "Bonus 250"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Od prvního pinballu k hernám",
+      "p": [
+        "Pinball vyrostl z bagatelle, salonní hry, ve které se kuličky vypouštěly po šikmé desce plné kolíčků. První automat na mince, Baffle Ball, se objevil v roce 1931 a pálky, bez kterých si hru dnes nejde představit, přišly v roce 1947 v Humpty Dumpty od firmy Gottlieb. Do té doby se hráči mohli jen dívat, jak kulička padá.",
+        "V 70. a 80. letech 20. století stál pinball v každé herně, s elektronickým skóre, blikajícími světly a zvuky, a The Addams Family (1992) se stal nejprodávanějším pinballem historie. Tenhle stůl drží to podstatné: dvě pálky, tři nárazníky a kuličku, která chce pořád propadnout."
+      ]
+    },
+    {
+      "h": "Tipy na vyšší skóre",
+      "ol": [
+        "Udeř spíš o chvilku později než dřív. Kulička má být blízko pálky, když se zvedá, aby letěla vysoko a rovně, ne do strany.",
+        "Miř na nárazníky, ne na stěny. Kulička poslaná středem stolu padá zpátky přes nárazníky, kde každý zásah dává 100 bodů.",
+        "Chyť pomalou kuličku: drž pálku nahoře, nech kuličku zastavit a udeř, až budeš chtít mířit.",
+        "Sleduj světla nárazníků. Když svítí dva, dělí tě od jackpotu jeden dobrý úder. Miř na ten zhasnutý.",
+        "Na mobilu drž zařízení oběma rukama a hraj palci: levým za levou pálku, pravým za pravou."
+      ]
+    },
+    {
+      "h": "Další arkádové hry",
+      "p": [
+        "Pokud tě baví honit kuličku, hýbej pálkou a rozbij zeď ve hře [[brick-breaker]]. Rychlejší zkouška postřehu proti flotile vetřelců je [[alien-attack]]. Všechny rychlé hry najdeš v kategorii [[cat:arcade|arkádové hry]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Jak se ovládají pálky?",
+          "Šipka vlevo nebo Z je levá pálka, šipka vpravo nebo / pravá. Na mobilu klepej na levou nebo pravou polovinu stolu. Podržením zůstane pálka zvednutá."
+        ],
+        [
+          "Kolik mám kuliček?",
+          "Tři na hru. Kulička končí, když propadne mezi pálkami, a hra, když propadne třetí."
+        ],
+        [
+          "Jak získám jackpot?",
+          "Tref jednou kuličkou všechny tři nárazníky. Zasažený nárazník svítí a třetí přinese 500 bodů a světla zhasne."
+        ],
+        [
+          "Co jsou dráhy s hvězdou?",
+          "Dva kruhy s hvězdami vlevo a vpravo na stole. Průlet jedním ho rozsvítí za 50 bodů a oba jednou kuličkou dají bonus 250."
+        ],
+        [
+          "Uloží se můj nejlepší výsledek?",
+          "Ano. Nejlepší výsledek se ukládá v tomto prohlížeči na tomto zařízení a vidíš ho nahoře na obrazovce i na úvodní kartě."
+        ],
+        [
+          "Dá se hra pozastavit?",
+          "Ano. Klepni nahoře na tlačítko pauzy. Hra se pozastaví i sama, když přepneš kartu nebo aplikaci, takže kulička nepropadne, když se nedíváš."
+        ]
+      ],
+      "h": "Otázky"
+    }
+  ],
+  "nameNote": "Czech name chosen from general knowledge; not checked against Czech game portals."
+}

@@ -1,0 +1,134 @@
+{
+  "title": "Drahokamy",
+  "aka": [
+    "tři v řadě",
+    "spoj tři",
+    "hra s diamanty",
+    "candy crush",
+    "klenoty"
+  ],
+  "seoTitle": "Drahokamy – hra „spoj tři“ zdarma online",
+  "description": "Hraj Drahokamy zdarma: prohazuj sousední kameny a srovnej tři nebo více stejných. 60 sekund a řetězové reakce, které násobí body.",
+  "tagline": "Šedesát sekund. Šest drahokamů. Kolik jich spojíš?",
+  "time": "1 min",
+  "lede": "Šest barev, šest tvarů, šedesát sekund. Prohoď dva sousední kameny, ať jsou tři nebo více stejných v řadě, a ony prasknou, horní klesnou, shora spadnou nové, a když se srovnají samy, body se násobí. Nejjednodušší pravidlo mezi hlavolamy, od kterého se nejhůř odchází: ještě jedno prohození, ještě jeden řetěz, ještě jeden rekord.",
+  "controls": [
+    [
+      "Kliknout na kámen a potom na sousední",
+      "Prohodit je"
+    ],
+    [
+      "Přetáhnout kámen",
+      "Prohodit ho ve směru tahu"
+    ],
+    [
+      "Šipky",
+      "Pohyb kurzoru; Enter vybere kámen a šipka ho prohodí"
+    ],
+    [
+      "Tlačítko nápovědy",
+      "Rozsvítí prohození, které dá shodu"
+    ],
+    [
+      "Tlačítko pauzy nahoře",
+      "Pozastavit 60sekundovou časomíru (při přepnutí karty se pozastaví i sama)"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Jak se hrají Drahokamy",
+      "p": [
+        "Klepni na „Hrát“ a čas běží: 60 sekund. Klikni na kámen a potom na sousední a prohodí se, nebo kámen prostě přetáhni správným směrem. Když v řadě nebo sloupci vyjdou tři nebo více stejné barvy, zmizí a dají body. Když ne, kameny se hned vrátí, takže chyba stojí jen okamžik.",
+        "Spojené kameny zmizí a všechno nad nimi spadne a často samo vytvoří druhou shodu. Takové řetězové reakce násobí body, takže na dobré ploše jedno prohození strhne celou sérii. Když časomíra dojde na nulu, skóre je konečné."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Ovládání"
+    },
+    {
+      "h": "Jak se počítají body",
+      "p": [
+        "Každý odstraněný kámen dává 10 bodů násobených jeho pořadím v řetězu: první shoda po prohození je ×1, další reakce ×2, potom ×3 a tak dál. Delší shody odstraní víc kamenů, takže čtveřice dá víc než trojice a připravený řetěz vynese mnohem víc než první shoda, která ti padne do oka.",
+        "Prohození bez shody se netrestá a nápověd máš, kolik chceš: tlačítko vždycky ukáže funkční prohození. Dochází jen čas, takže spojuj a nezkoumej."
+      ],
+      "table": {
+        "head": [
+          "Co se stane",
+          "Body"
+        ],
+        "rows": [
+          [
+            "Každý kámen, první shoda",
+            "10"
+          ],
+          [
+            "Každý kámen, druhá v řetězu",
+            "20"
+          ],
+          [
+            "Každý kámen, třetí v řetězu",
+            "30"
+          ],
+          [
+            "Čtyři v řadě",
+            "40 nebo více, před bonusem za řetěz"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Od Bejeweled ke Candy Crush",
+      "p": [
+        "Nápad spojovat tři je starší než chytré telefony: ve hře Shariki pro DOS z roku 1994 se už kameny na ploše prohazovaly, ale jedním z nejoblíbenějších druhů hlavolamů udělala prohazování hra Bejeweled od PopCap Games v roce 2001. Pravidlo bylo stejné: prohoď dva sousední, spoj tři, sleduj, jak mizí.",
+        "Candy Crush Saga, kterou vydala firma King v roce 2012, přenesla nápad na mobily s časomírou, limity tahů a mapou se stovkami úrovní a stala se jednou z nejvýdělečnějších mobilních her. Tahle verze drží původního ducha: jedna plocha, jedna minuta a počítá se jen skóre."
+      ]
+    },
+    {
+      "h": "Tipy na vyšší skóre",
+      "ol": [
+        "Hledej řetěz, ne jen shodu. Prohození, po kterém kameny spadnou do druhé shody, má dvojnásobnou cenu a třetí trojnásobnou.",
+        "Spojuj nejdřív dole. Kameny padají shora, takže shoda dole rozhýbe víc plochy než shoda nahoře.",
+        "Čtveřice odstraní čtyři kameny a víc rozhýbe plochu, takže když vybíráš mezi třemi a čtyřmi, ber čtyři.",
+        "Když se zdá, že už není tah, klepni na nápovědu. Okamžitě najde funkční prohození a netrestá se.",
+        "Když zbývá méně než 15 sekund, neloví se řetězy, ale bere se každá shoda, kterou vidíš. Malá hotová je lepší než velká, na kterou už nedošlo."
+      ]
+    },
+    {
+      "h": "Další hlavolamy",
+      "p": [
+        "Pokud radši posouváš, než prohazuješ, jdi si pro drahokam 2048 ve hře [[2048]]. Klidnější spojování úplně bez časomíry je [[memory-match]]. Všechny hlavolamy najdeš v kategorii [[cat:puzzle|hlavolamy]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Co když prohození nedá shodu?",
+          "Nic zlého. Kameny se hned vrátí, skóre se nemění a čas běží dál. Chyby se netrestají."
+        ],
+        [
+          "Co je řetěz?",
+          "Když kameny, které spadnou na místo odstraněných, samy vytvoří další shodu. První shoda po prohození je ×1, další ×2, potom ×3 a tak dál."
+        ],
+        [
+          "Co když už není žádný tah?",
+          "Plocha se sama zamíchá a hra pokračuje, takže nikdy neuvízneš."
+        ],
+        [
+          "Jak dlouho trvá kolo?",
+          "60 sekund. Hodiny nahoře odpočítávají, v posledních deseti sekundách zčervenají a na nule kolo okamžitě končí."
+        ],
+        [
+          "Uloží se můj nejlepší výsledek?",
+          "Ano. Nejlepší výsledek se ukládá v tomto prohlížeči na tomto zařízení a vidíš ho nahoře na obrazovce i na úvodní kartě."
+        ],
+        [
+          "Dá se časomíra zastavit?",
+          "Ano. Klepni nahoře na tlačítko pauzy. Hra se pozastaví i sama, když přepneš kartu nebo aplikaci, takže čas neběží, když se nedíváš."
+        ]
+      ],
+      "h": "Otázky"
+    }
+  ],
+  "nameNote": "Czech name chosen from general knowledge; not checked against Czech game portals."
+}

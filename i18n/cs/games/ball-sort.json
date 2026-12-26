@@ -1,0 +1,188 @@
+{
+  "title": "Třídění kuliček",
+  "aka": [
+    "ball sort",
+    "třídění barev",
+    "kuličky ve zkumavkách",
+    "barevný hlavolam",
+    "seřaď kuličky"
+  ],
+  "seoTitle": "Třídění kuliček – barevný hlavolam zdarma online",
+  "description": "Hraj Třídění kuliček zdarma: přesouvej kuličky mezi zkumavkami, dokud v každé nebude jen jedna barva. Nekonečné úrovně, nápovědy a vracení tahů.",
+  "tagline": "Jedna barva v každé zkumavce. Klid, důvtip, bez konce.",
+  "time": "2–5 min na úroveň",
+  "lede": "Uklidňující hlavolam se skutečnou hloubkou. Vezmi kuličku z jedné skleněné zkumavky, polož ji na kuličku stejné barvy nebo do prázdné zkumavky a pokračuj, dokud v každé nebude jediná barva. Úrovně nikdy nekončí a každou nejdřív ověří řešicí program, takže cesta ven vždy existuje.",
+  "controls": [
+    [
+      "Klepni na zkumavku a potom na jinou",
+      "Zvednout horní kuličku a pustit ji do druhé zkumavky"
+    ],
+    [
+      "Klepni znovu na stejnou zkumavku",
+      "Položit kuličku zpět"
+    ],
+    [
+      "1–9, 0, Q, W, E, R",
+      "Vybrat zkumavky 1–14 z klávesnice"
+    ],
+    [
+      "U nebo Ctrl+Z",
+      "Vrátit tah"
+    ],
+    [
+      "H",
+      "Ukázat nápovědu"
+    ],
+    [
+      "Shift+R",
+      "Začít úroveň znovu"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Jak se hraje Třídění kuliček",
+      "p": [
+        "Klepnutím na zkumavku zvedneš horní kuličku a klepnutím na jinou ji tam položíš. Kulička může do prázdné zkumavky nebo na kuličku stejné barvy, pokud zkumavka není plná. Do každé se vejdou čtyři kuličky.",
+        "Zkumavka je hotová, když jsou v ní čtyři kuličky jedné barvy: její okraj zezlátne. Úroveň je vyřešená, když má každá barva svou zkumavku. Hýbat se dá jen s horní kuličkou, takže jde hlavně o to dostat se k barvám zahrabaným dole."
+      ]
+    },
+    {
+      "h": "Ovládání",
+      "controls": true
+    },
+    {
+      "h": "Jak úrovně přituhují",
+      "p": [
+        "S úrovněmi přibývají barvy, ale prázdné zkumavky zůstávají dvě, takže máš čím dál méně prostoru. Od úrovně 22 má každá všech dvanáct barev."
+      ],
+      "table": {
+        "head": [
+          "Úrovně",
+          "Barvy",
+          "Zkumavky"
+        ],
+        "rows": [
+          [
+            "1–2",
+            "3",
+            "5"
+          ],
+          [
+            "3–4",
+            "4",
+            "6"
+          ],
+          [
+            "5–7",
+            "5",
+            "7"
+          ],
+          [
+            "8–9",
+            "6",
+            "8"
+          ],
+          [
+            "10–12",
+            "7",
+            "9"
+          ],
+          [
+            "13–14",
+            "8",
+            "10"
+          ],
+          [
+            "15–16",
+            "9",
+            "11"
+          ],
+          [
+            "17–19",
+            "10",
+            "12"
+          ],
+          [
+            "20–21",
+            "11",
+            "13"
+          ],
+          [
+            "22 a dál",
+            "12",
+            "14"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Každá úroveň se dá vyřešit",
+      "p": [
+        "Úrovně nejsou kreslené ručně. Každá vzniká ze svého čísla: kuličky se zamíchají do zkumavek a řešicí program úroveň dohraje dřív, než ji uvidíš. Když se mu to nepodaří, rozmístění zahodí a zkusí jiné. Každá úroveň má tedy aspoň jedno řešení a úroveň 37 je pro všechny stejná, takže se můžeš porovnat s kamarádem.",
+        "Vyřazují se i příliš uklizená rozmístění, kde už spousta stejných kuliček leží pohromadě. První úrovně jsou proto lehké, protože jsou malé, ne proto, že by byly napůl hotové."
+      ]
+    },
+    {
+      "h": "Nápovědy, vracení a zkumavka navíc",
+      "dl": [
+        [
+          "Nápověda",
+          "Požádá řešicí program o dobrý tah z tvé pozice a rozsvítí obě zkumavky. Když už cesta ven není, poradí ti vrátit tah."
+        ],
+        [
+          "Vrácení",
+          "Bere tahy zpět jeden po druhém, kolikrát chceš. I vrácení se počítá jako tah, takže čisté řešení ukáže menší číslo."
+        ],
+        [
+          "Zkumavka navíc",
+          "Přidá ještě jednu prázdnou zkumavku, jednou za úroveň. Zachrání tě, když jsi úplně v koncích; obrazovka s výsledkem ukáže, že byla použita."
+        ]
+      ]
+    },
+    {
+      "h": "Strategie",
+      "ol": [
+        "Prázdné zkumavky ber jako pracovní stůl. Neobsaď obě najednou různými barvami, jinak ti dojde místo.",
+        "Před tahem se podívej, jestli některá kulička nemůže na stejnou barvu. Takové tahy nic nestojí.",
+        "Odkrývej jednu barvu po druhé a nepřesouvej kuličky náhodně.",
+        "Když je ve zkumavce jen jedna barva, přidávej ji tam až do konce. Na hotovou zkumavku můžeš po zbytek úrovně zapomenout.",
+        "Počítej, kolik kuliček každé barvy je ještě zahrabaných. Barva, která má všechny čtyři u vrcholu, je rychlá výhra.",
+        "Pokud se točíš v kruhu, vrať pár tahů a zkus jiný začátek. Vracení je neomezené."
+      ]
+    },
+    {
+      "h": "Symboly pro barvoslepé",
+      "p": [
+        "Dvanáct barev se rozlišuje těžko, zvlášť lidem s poruchou barvocitu. Zapni v možnostech pod zkumavkami symboly a každá kulička dostane i malý bílý tvar: kruh, trojúhelník, čtverec, kosočtverec, hvězdu, srdce a další. Hlavolam pak vyřešíš bez rozlišování barev. Volba se na tomto zařízení zapamatuje."
+      ]
+    },
+    {
+      "h": "Další hry na zkoušku",
+      "p": [
+        "Další klidný a barevný hlavolam je [[block-puzzle]] a ve hře [[2048]] spojuješ drahokamy. Pokud tě baví objevovat krok za krokem, ve hře [[endless-craft]] můžeš prvky míchat donekonečna. Další najdeš v kategorii [[cat:puzzle|hlavolamy]]."
+      ]
+    },
+    {
+      "h": "Otázky",
+      "faq": [
+        [
+          "Dá se přesunout víc kuliček najednou?",
+          "Ne. Pokaždé se hýbe jedna kulička a právě to dělá z pozdějších úrovní pořádný hlavolam."
+        ],
+        [
+          "Uloží se můj postup?",
+          "Ano. Úroveň, místo každé kuličky i tvoje tahy se ukládají na tomto zařízení, takže stránku můžeš zavřít i uprostřed úrovně."
+        ],
+        [
+          "Co když nevím, jak dál?",
+          "Použij nápovědu, vrať pár tahů, přidej zkumavku nebo začni úroveň znovu. Přeskakovat úroveň nikdy nemusíš."
+        ],
+        [
+          "Dá se zahrát dřívější úroveň?",
+          "V možnostech můžeš začít znovu od úrovně 1. Úrovně vznikají ze svých čísel, takže budou úplně stejné jako předtím."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Czech name chosen from general knowledge; not checked against Czech game portals."
+}

@@ -1,0 +1,134 @@
+{
+  "title": "Přejdi silnici",
+  "aka": [
+    "crossy road",
+    "slepice přes silnici",
+    "hra se slepicí",
+    "přeběhni silnici",
+    "žába přes silnici"
+  ],
+  "seoTitle": "Přejdi silnici – hra se slepicí zdarma online",
+  "description": "Hraj Přejdi silnici zdarma: veď slepici přes rušné silnice a řeky. Uhýbej autům, vez se na kládách a sbírej mince. Jak daleko dojdeš?",
+  "tagline": "Jedna slepice. Nekonečný provoz. Jak daleko doskáčeš?",
+  "time": "2 min",
+  "lede": "Jedna slepice a cesta, která nekončí. Skákej trávou, uhýbej autům, přepluj řeku na kládě a pak znovu a znovu, dokud provoz nakonec nevyhraje. Začíná to klidně, s pomalými auty a velkými mezerami, ale čím dál jsi, tím je to rychlejší a rušnější. Nejlepší vzdálenost se ukládá, takže je vždycky ještě jedna řada k překonání.",
+  "controls": [
+    [
+      "Šipky nebo WASD",
+      "Skok nahoru, dolů, vlevo nebo vpravo"
+    ],
+    [
+      "Přejetí prstem nebo klepnutí vedle slepice",
+      "Skok směrem k prstu"
+    ],
+    [
+      "Tlačítko pauzy nahoře",
+      "Pauza (při přepnutí karty se hra pozastaví i sama)"
+    ],
+    [
+      "Tlačítko „Hrát znovu“",
+      "Začít nový přechod"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Jak se hraje Přejdi silnici",
+      "p": [
+        "Klepni na „Hrát“ a veď slepici šipkami, klávesami WASD, přejetím prstu nebo klepnutím vedle ní. Každý skok je jedno políčko: po trávě, přes silnici nebo na kládu v řece. Tvoje skóre je nejvzdálenější dosažená řada plus 5 bodů za každou sebranou minci.",
+        "První tři řady jsou bezpečná tráva na rozcvičení, než se začne něco hýbat. Dál je svět z trávy, silnic a řek, které vznikají průběžně, takže dva stejné přechody neexistují."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Ovládání"
+    },
+    {
+      "h": "Silnice, řeky a nebezpečí",
+      "p": [
+        "Po silnici jezdí auta a náklaďáky jedním směrem. Špatně načasovaný krok znamená přejetí, takže sleduj mezery, skákej mezi auty a nestůj uprostřed silnice. Čím dál jsi, tím rychlejší je provoz a menší mezery.",
+        "U řeky je nebezpečná sama voda: skok vedle klády a žbluňk. Klády plují s proudem a vezou tě s sebou, takže přecházej rychle a nenech se odvézt z obrazovky. Strom v trávě blokuje cestu a musíš ho obejít.",
+        "Na některých travnatých řadách leží mince. Skok na minci dá 5 bonusových bodů, ale jen pokud tě zacházka nepošle pod náklaďák."
+      ]
+    },
+    {
+      "h": "Skóre a mince",
+      "table": {
+        "head": [
+          "Co uděláš",
+          "Body"
+        ],
+        "rows": [
+          [
+            "Každá překonaná řada",
+            "1"
+          ],
+          [
+            "Každá sebraná mince",
+            "5"
+          ],
+          [
+            "Tvoje nejlepší vzdálenost",
+            "Uložená na tomto zařízení"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Od Froggera ke slepici",
+      "p": [
+        "Skákat přes provoz je jeden z nejstarších arkádových nápadů: ve hře Frogger, kterou vydalo Konami v roce 1981, přesně takhle přecházela silnice a řeky žába a stala se jednou z nejkopírovanějších arkád.",
+        "Crossy Road od australského studia Hipster Whale vzala v roce 2014 stejný nápad, vyměnila žábu za slepici, udělala z přechodu nekonečnou hru a přidala mince. Na mobilech se stala hitem, překonala 100 milionů stažení a ze starého vtipu „proč šla slepice přes silnici?“ udělala skutečnou hru. Tahle verze drží stejné pravidlo: vždy jeden skok a provoz se nikdy nezastaví."
+      ]
+    },
+    {
+      "h": "Tipy, jak dojít dál",
+      "ol": [
+        "Udělej pár skoků a zastav na bezpečné trávě a prohlédni si silnici. Nejčastěji tě přejedou, když se do provozu vrhneš bez rozmyslu.",
+        "Načasuj skok tak, ať přistaneš hned za autem, které projelo, ne před ním.",
+        "U řeky skoč na střed klády a přejdi dvěma až třemi rychlými skoky, protože tě pořád veze do strany.",
+        "Mince stojí za zacházku na začátku, dokud je provoz pomalý. Později se riskantní skok stranou kvůli 5 bodům málokdy vyplatí.",
+        "Na mobilu je lepší přejíždět než klepat: slepice pak vždycky skočí správným směrem, i když prst trochu uhne."
+      ]
+    },
+    {
+      "h": "Další arkádové hry",
+      "p": [
+        "Pokud radši zatáčíš, než skáčeš, jez vejce a rosť v klasické hře [[snake]]. Další nekonečný běh, tentokrát se skoky, je [[dino-runner]]. Všechny rychlé hry najdeš v kategorii [[cat:arcade|arkádové hry]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Proč hra skončila u řeky?",
+          "Voda je smrtelná, pokud nestojíš na kládě. Skoč na ni, rychle pokračuj a nenech se odvézt k okraji obrazovky, protože tě nese s sebou."
+        ],
+        [
+          "Zrychlují auta?",
+          "Ano. Čím dál dojdeš, tím je provoz rychlejší a hustší a mezery menší, takže hra je čím dál těžší."
+        ],
+        [
+          "K čemu jsou mince?",
+          "Každá dává 5 bonusových bodů. Jsou jen na trávě a jejich sbírání provoz nemění."
+        ],
+        [
+          "Dá se skočit zpátky?",
+          "Ano. Skokem dolů se vrátíš na už překonanou řadu. Hodí se to, když je vepředu plno náklaďáků a potřebuješ bezpečně počkat."
+        ],
+        [
+          "Uloží se můj nejlepší výsledek?",
+          "Ano. Nejlepší výsledek se ukládá v tomto prohlížeči na tomto zařízení a vidíš ho nahoře na obrazovce i na úvodní kartě."
+        ],
+        [
+          "Dá se hra pozastavit?",
+          "Ano. Klepni nahoře na tlačítko pauzy. Hra se pozastaví i sama, když přepneš kartu nebo aplikaci."
+        ],
+        [
+          "Je to oficiální hra Crossy Road?",
+          "Ne. Přejdi silnici je naše vlastní hra, vytvořená pro tento web v duchu klasického žánru. Nemá nic společného se studiem Hipster Whale a to ji neschválilo. Crossy Road je ochranná známka svého vlastníka."
+        ]
+      ],
+      "h": "Otázky"
+    }
+  ],
+  "nameNote": "Czech name chosen from general knowledge; not checked against Czech game portals."
+}

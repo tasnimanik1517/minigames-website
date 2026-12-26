@@ -1,0 +1,191 @@
+{
+  "title": "Padající kostky",
+  "aka": [
+    "tetris",
+    "tetris online",
+    "hrát tetris zdarma",
+    "padající bloky",
+    "skládání kostek"
+  ],
+  "seoTitle": "Padající kostky – skládej řady zdarma online",
+  "description": "Hraj Padající kostky zdarma: posouvej a otáčej dílky, zaplňuj řady a zkus Quad ze čtyř. Každých 10 řad rychleji. Bez stahování.",
+  "tagline": "Skládej kostky a zaplňuj řady. Čtyři najednou jsou Quad.",
+  "time": "5 min",
+  "lede": "Klasika s padajícími kostkami v tvém prohlížeči. Sedm dílků, I, O, T, S, Z, J a L, padá jeden po druhém do šachty široké 10 políček. Posuň každý vlevo nebo vpravo, otoč ho a zaplň celou řadu, ať zmizí. Když necháš mezery, hromada roste; když jedním dílkem I odstraníš čtyři řady, máš Quad. První úroveň je schválně pomalá, ale každých 10 řad kostky padají rychleji.",
+  "controls": [
+    [
+      "Šipka vlevo / vpravo",
+      "Posunout padající dílek"
+    ],
+    [
+      "Šipka nahoru nebo X",
+      "Otočit dílek"
+    ],
+    [
+      "Šipka dolů",
+      "Pomalé puštění (rychleji, +1 bod za políčko)"
+    ],
+    [
+      "Space",
+      "Rychlé puštění (+2 body za políčko)"
+    ],
+    [
+      "Tlačítka pod plochou",
+      "Posouvat, otáčet a pouštět na mobilu"
+    ],
+    [
+      "Tlačítko pauzy nahoře",
+      "Pozastavit hru (při přepnutí karty se pozastaví i sama)"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Jak se hrají Padající kostky",
+      "p": [
+        "Klepni na „Začít stavět“ a spadne první dílek. Šipkami a na mobilu velkými tlačítky pod plochou ho posouvej, otáčej a pouštěj. Každý dílek zůstane, kde dopadl, takže mysli o jeden dopředu: okénko „Další“ vpravo ukazuje vždycky ten následující.",
+        "Úplně plná řada zmizí a boduje a všechno nad ní klesne. Jedna řada dá 100 bodů, dvě 300, tři 500 a všechny čtyři najednou rovným dílkem I 800. To je Quad a má cenu osmi jednotlivých řad, takže se vyplatí držet na kraji volný sloupec pro dílek I.",
+        "Hra končí, když hromada dosáhne nahoru a nový dílek už nemá místo. Rekord se ukládá v tomto prohlížeči a stín pod každým dílkem přesně ukazuje, kam dopadne."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Ovládání"
+    },
+    {
+      "h": "Body a úrovně",
+      "p": [
+        "Body dávají odstraněné řady a jejich cena roste s úrovní: v tabulce níže jsou základní hodnoty, které se násobí tvojí úrovní. Boduje i rychlé pouštění: jeden bod za políčko šipkou dolů a dva za políčko klávesou Space.",
+        "V první úrovni klesá dílek asi o políčko za sekundu. Každých 10 odstraněných řad se úroveň zvýší a kostky padají rychleji: v úrovni 5 zhruba dvakrát, v úrovni 10 zhruba třikrát. Poslední úroveň neexistuje, otázka je jen, jak dlouho budeš stačit."
+      ],
+      "table": {
+        "head": [
+          "Co se stalo",
+          "Body"
+        ],
+        "rows": [
+          [
+            "Jedna odstraněná řada",
+            "100 × úroveň"
+          ],
+          [
+            "Dvě řady najednou",
+            "300 × úroveň"
+          ],
+          [
+            "Tři řady najednou",
+            "500 × úroveň"
+          ],
+          [
+            "Čtyři řady: Quad",
+            "800 × úroveň"
+          ],
+          [
+            "Pomalé puštění, za políčko",
+            "1"
+          ],
+          [
+            "Rychlé puštění, za políčko",
+            "2"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Odznaky za kostky",
+      "table": {
+        "head": [
+          "Odznak",
+          "Body"
+        ],
+        "rows": [
+          [
+            "🧱 Skladač kostek",
+            "Méně než 500"
+          ],
+          [
+            "🎯 Čistič řad",
+            "500–1 499"
+          ],
+          [
+            "💥 Mistr komb",
+            "1 500–2 999"
+          ],
+          [
+            "🌈 Mistr řad",
+            "3 000–4 999"
+          ],
+          [
+            "🏆 Šampion bloků",
+            "5 000–7 999"
+          ],
+          [
+            "👑 Velmistr",
+            "8 000 nebo více"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Z herny do prohlížeče",
+      "p": [
+        "Tetris vytvořil v roce 1985 Alexej Pažitnov, výzkumník Akademie věd SSSR v Moskvě. Název spojuje řecké „tetra“, čtyři, protože každý dílek má čtyři čtverce, a tenis, Pažitnovův oblíbený sport. První verze běžela na počítači Elektronika 60 a dílky byly z textových znaků.",
+        "Svět si podmanil v roce 1989 na Nintendo Game Boy, se kterým se prodával, a stal se jednou z nejprodávanějších her historie: jen této verze se prodalo přes 35 milionů kusů. Padající kostky a honbu za čtyřmi řadami zopakovaly stovky her, ale pravidlo se nikdy nezměnilo: zaplň řadu, odstraň řadu, nenech hromadu dosáhnout nahoru."
+      ]
+    },
+    {
+      "h": "Tipy na lepší skládání",
+      "ol": [
+        "Drž volný sloupec. Nech okraj prázdný, aby mohl kdykoli spadnout dílek I na Quad. Čtyři řady najednou mají cenu osmi jednotlivých.",
+        "Sleduj okénko „Další“. Následující dílek vidíš vpravo, takže naplánuj místo pro oba, než položíš první.",
+        "Stav rovně. Rovný povrch bez hlubokých děr se zaplňuje mnohem snáz. Zahrabanou mezeru otevře jen zmizelá řada nad ní.",
+        "Používej stín. Bledý obrys pod dílkem ukazuje přesné místo dopadu, takže si těžké puštění můžeš předem ověřit.",
+        "Pouštěj rychle, rozhoduj ještě rychleji. Pomalé puštění dává bod za políčko, rychlé dva, ale skutečný zisk je čas na přemýšlení o dalším dílku.",
+        "Na mobilu tlačítko podrž, ať se dílek hýbe dál. Podržením ◀ nebo ▶ přejedeš plochu a jedním klepnutím na ⟳ otočíš o čtvrt otáčky."
+      ]
+    },
+    {
+      "h": "Další hlavolamy",
+      "p": [
+        "Pro klidnější hlavolam spojuj drahokamy ve hře [[2048]] nebo skládej dílky ve hře [[block-puzzle]]. Pokud chceš prověřit paměť, otáčej karty ve hře [[memory-match]]. Všechna cvičení pro hlavu najdeš v kategorii [[cat:puzzle|hlavolamy]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Jak otočím dílek?",
+          "Na klávesnici stiskni šipku nahoru nebo X, na mobilu tlačítko ⟳ pod plochou. Dílek se otáčí po směru hodinových ručiček a u stěny nebo jiné kostky uhne o políčko, aby se vešel."
+        ],
+        [
+          "Co je Quad?",
+          "Čtyři řady odstraněné jedním dílkem. Dokáže to jen rovný dílek I, protože jediný je dlouhý čtyři políčka. Quad dává 800 bodů násobených úrovní, nejvíc na jeden zásah."
+        ],
+        [
+          "Jak rychle kostky padají?",
+          "V první úrovni asi políčko za sekundu. Každých 10 odstraněných řad se zvýší úroveň i rychlost, takže v úrovni 5 padají kostky zhruba dvakrát rychleji než na začátku."
+        ],
+        [
+          "Co je stín pod dílkem?",
+          "Bledý obrys přesně ukazuje, kam dílek dopadne, když ho teď pustíš. Hýbe se a otáčí s ním, takže tě nic nepřekvapí."
+        ],
+        [
+          "Dá se dílek odložit na později?",
+          "V této verzi ne, takové okénko tu není. „Další“ ukazuje následující dílek, takže umění je plánovat o dva dopředu."
+        ],
+        [
+          "Co se stane, když hromada dosáhne nahoru?",
+          "Hra skončí, jakmile nový dílek nemá místo. Skóre, řady a úroveň se ukážou na kartě s výsledkem a rekord se uloží v tomto prohlížeči."
+        ],
+        [
+          "Uloží se můj nejlepší výsledek?",
+          "Ano. Nejlepší výsledek se ukládá v tomto prohlížeči na tomto zařízení a vidíš ho nahoře na obrazovce i na úvodní kartě."
+        ],
+        [
+          "Je to oficiální Tetris?",
+          "Ne. Padající kostky jsou naše vlastní hra, vytvořená pro tento web v duchu klasického žánru. Nemá nic společného s The Tetris Company a ta ji neschválila. Tetris je ochranná známka svého vlastníka."
+        ]
+      ],
+      "h": "Otázky"
+    }
+  ],
+  "nameNote": "\"Padající kostky\" is a descriptive title; the trademark is only an aka."
+}
