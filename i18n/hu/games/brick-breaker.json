@@ -1,0 +1,157 @@
+{
+  "title": "Téglatörő",
+  "aka": [
+    "breakout",
+    "arkanoid",
+    "téglatörő játék",
+    "ütős labdás játék",
+    "falbontó játék"
+  ],
+  "seoTitle": "Téglatörő – Ingyenes ütős-labdás játék online",
+  "description": "Játssz ingyen a Téglatörővel: irányítsd az ütőt, pattintsd a labdát, és törj össze minden téglát. Három élet, szintenként gyorsabb labda.",
+  "tagline": "Irányítsd az ütőt. Törj össze minden téglát. Ne ejtsd le a labdát.",
+  "time": "1 perc",
+  "lede": "A játéktermi eredeti a böngésződben. Egy fal élénk színű téglákból, egy pattogó labda és egy ütő alul. Az ütővel tartsd játékban a labdát, törd össze az összes téglát a szint végéhez, és figyeld, ahogy minden lebontott fallal gyorsabban repül. A felső sor éri a legtöbbet, mert azt a legnehezebb elérni. Az ütő széle a kormányod: éles szögben küldi a labdát a távoli sarkokba.",
+  "controls": [
+    [
+      "Mozgasd az egeret, vagy húzd az ujjad",
+      "Ütő irányítása"
+    ],
+    [
+      "Balra / jobbra nyíl vagy A / D",
+      "Így is irányítod az ütőt"
+    ],
+    [
+      "Koppintás, kattintás vagy Space",
+      "Labda indítása"
+    ],
+    [
+      "Szünet gomb felül",
+      "Játék szüneteltetése (lapváltáskor magától is megáll)"
+    ],
+    [
+      "„Törj tovább” gomb",
+      "Új játék indítása elölről"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Hogyan kell játszani a Téglatörővel",
+      "p": [
+        "Nyomd meg az „Indulhat a törés” gombot, és a labda az ütőn vár. Koppints bárhová, kattints, vagy nyomj Space-t az indításához. A fal felé repül, és minden tégla, amelyhez hozzáér, pontokért széttörik. Az ütőt az egérrel, az ujjaddal vagy a nyílbillentyűkkel irányítva kapd el a visszaérkező labdát.",
+        "Ha a labda elmegy az ütő mellett, elveszíted a három életed egyikét. Törd össze az összes téglát, és új fal jelenik meg a következő szinthez, gyorsabb labdával. Ha mind a három élet elfogyott, látod a pontszámodat, az összetört téglák számát és a rangot, amelyet elértél."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Irányítás"
+    },
+    {
+      "h": "Pontok, szintek és sebesség",
+      "p": [
+        "Minden téglasor más pontot ér: a felső 50, aztán 40, 30, 20, az alsó pedig 10. Egy teljes, 40 téglás fal 1 200 pontot ér, így egy hibátlan szint nagy pontszám. A felső sorok viszont csak akkor érhetők el, ha az alattuk lévők már eltűntek, és odáig kell a labdának a legmesszebb repülnie.",
+        "A labda másodpercenként körülbelül 265 pixellel indul, és minden teljesített szinttel 30 pixellel gyorsul másodpercenként, nagyjából 480-ig. Az ütő sosem lesz kisebb, tehát a kihívás tisztán a tempó: az ötödik szinten a labda kevesebb mint két másodperc alatt átszeli a képernyőt."
+      ]
+    },
+    {
+      "h": "Téglatörő rangok",
+      "table": {
+        "head": [
+          "Rang",
+          "Pont"
+        ],
+        "rows": [
+          [
+            "🥚 Első pattanás",
+            "100 alatt"
+          ],
+          [
+            "🧱 Téglatörő",
+            "100–299"
+          ],
+          [
+            "🔥 Zúzóspecialista",
+            "300–599"
+          ],
+          [
+            "🏆 Téglasztár",
+            "600–999"
+          ],
+          [
+            "💎 Téglamester",
+            "1 000–1 499"
+          ],
+          [
+            "👑 Téglabajnok",
+            "1 500 vagy több"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Az Atari gépétől a böngésződig",
+      "p": [
+        "A Breakout 1976-ban jelent meg az Ataritól, a Pong folytatásaként. Az ötlet, hogy a második játékos helyén téglafal legyen, Nolan Bushnelltől és Steve Bristow-tól származik, a prototípust pedig közismerten a fiatal Steve Wozniak építette meg, Steve Jobsszal az oldalán, négy nap szinte megállás nélküli munkával.",
+        "A játék az 1970-es évek végének egyik meghatározó játéktermi gépe lett, és az ötlete azóta sem tűnt el: minden utóda, a korai otthoni gépek játékaitól a mai telefonos ütős játékokig, ugyanannak a falnak egy változata. A miénk ugyanez az ötlet, ingyen a böngésződben, világító ütővel és szikrákat húzó labdával."
+      ]
+    },
+    {
+      "h": "Tippek több összetört téglához",
+      "ol": [
+        "Az ütő szélével kapd el a labdát, ne a közepével. A ferde pattanás eléri a felső sorokat és a távoli sarkokat, amelyeket egyenes ütéssel sosem érintesz.",
+        "Tartsd mozgásban az ütőt, ne parkolj vele. A kicsi, korai mozdulatokkal hamarabb a labda alá érsz, mint egy nagy, utolsó pillanatos korrekcióval.",
+        "Szándékosan az alsó sorokat bontsd először: ha nyílik egy rés, a labda átcsúszik rajta, és felülről töri össze az értékes felső sorokat.",
+        "Telefonon egy ujjal húzz, és a labdát nézd, ne az ütőt. Az ütő követi az ujjad, a szemed legyen a labdán.",
+        "A felső soroknál hagyd dolgozni a labdát. Ha a plafon és a felső sor között pattog, magától tisztít. Csak állj készen, amikor visszatér."
+      ]
+    },
+    {
+      "h": "További ügyességi játékok",
+      "p": [
+        "Ha egy másik klasszikust keresel, szállj át a csövek között itt: [[flying-bird]]. Ha inkább építenél, mint rombolnál, húzz fel egy szivárványtornyot itt: [[stack]]. Az összes gyors játékot az [[cat:arcade|ügyességi játékok]] között találod."
+      ]
+    },
+    {
+      "h": "Kérdések",
+      "faq": [
+        [
+          "Hogyan mozgatom az ütőt?",
+          "Mozgasd az egeret, húzd az ujjad a játékon, vagy használd a balra és jobbra nyilat (illetve az A és D billentyűt). Telefonon a képernyő alján húzd az ujjad."
+        ],
+        [
+          "Hogyan indítom el a labdát?",
+          "Koppints bárhová a játékban, kattints, vagy nyomj Space-t, amikor a labda az ütőn áll. Véletlen szögben indul, úgyhogy állj készen az elkapására."
+        ],
+        [
+          "Hogyan szabályozom, merre megy a labda?",
+          "A visszapattanás szöge attól függ, hol éri az ütőt: középen egyenesen felfelé megy, a széle közelében éles szögben. A széleivel érheted el a fal távoli sarkait."
+        ],
+        [
+          "Hány pontot ér egy tégla?",
+          "A felső sor 50 pontot ér, aztán 40, 30, 20, az alsó pedig 10. A magasabb téglák többet érnek, mert nehezebb elérni őket."
+        ],
+        [
+          "Mi történik, ha minden téglát összetörök?",
+          "A következő szintre jutsz: új fal jelenik meg, és a labda kicsit gyorsabban repül. A sebesség szintről szintre nő."
+        ],
+        [
+          "Hány életem van?",
+          "Három. Egyet mindig elveszítesz, amikor a labda elmegy az ütő mellett. Ha mind a három elfogy, a játéknak vége."
+        ],
+        [
+          "Elmenti a rekordomat?",
+          "Igen. A rekordodat ez a böngésző menti ezen az eszközön, és a képernyő tetején, valamint a kezdőkártyán látod."
+        ],
+        [
+          "Meg tudom állítani a játékot?",
+          "Igen. Használd a felső szünet gombot. A játék magától is megáll, ha másik lapra vagy alkalmazásra váltasz, így a labda sosem esik le, amíg nem figyelsz."
+        ],
+        [
+          "Ez a hivatalos Breakout?",
+          "Nem. A Téglatörő a saját játékunk, ehhez az oldalhoz készült, és egy klasszikus műfaj ihlette. Nem áll kapcsolatban az Atarival, és a cég nem hagyta jóvá. A Breakout a tulajdonosának védjegye."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Hungarian players name this game; not checked against Hungarian portals or search data yet."
+}

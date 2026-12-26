@@ -1,0 +1,112 @@
+{
+  "title": "Kígyó",
+  "aka": [
+    "kígyós játék",
+    "snake",
+    "nokia kígyó",
+    "snake online",
+    "klasszikus kígyós játék"
+  ],
+  "seoTitle": "Kígyó – Játssz a klasszikus kígyós játékkal online ingyen",
+  "description": "Játssz ingyen a Kígyóval online: élethű kígyó az erdő talaján. Edd meg a tojásokat, nőj nagyra, és döntsd meg a rekordodat ujjal vagy nyilakkal.",
+  "tagline": "Edd meg a tojásokat, nőj nagyra, ne harapj a farkadba.",
+  "time": "1–5 perc",
+  "lede": "A klasszikus kígyós játék élethű kígyóval a természetes élőhelyén: füves erdőtalajon, kövekkel körbevéve. Húzd az ujjad, vagy használd a nyílbillentyűket, edd meg a tojásokat, és nézd, ahogy mindegyik végigvándorol a kígyó testén. A rekordodat az eszközöd menti.",
+  "controls": [
+    [
+      "Nyílbillentyűk vagy WASD",
+      "A kígyó irányítása"
+    ],
+    [
+      "Koppintás vagy húzás",
+      "Irányítás telefonon vagy táblagépen"
+    ],
+    [
+      "Space vagy P",
+      "Szünet és folytatás"
+    ],
+    [
+      "Enter",
+      "Új játék indítása"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Hogyan kell játszani a Kígyóval",
+      "p": [
+        "Vezesd a kígyót a tojáshoz. Minden tojás egy pontot ér, és egy taggal hosszabb lesz tőle a kígyó. Lenyelés után látod is végigcsúszni a testén.",
+        "A kígyó sosem áll meg, és minden tojással kicsit gyorsabb lesz. A játék akkor ér véget, ha nekimegy a szélén lévő köveknek vagy a saját testének."
+      ]
+    },
+    {
+      "h": "Irányítás",
+      "controls": true
+    },
+    {
+      "h": "Klasszikus vagy falak nélkül?",
+      "dl": [
+        [
+          "Klasszikus",
+          "A táblát kövek veszik körül. Ha hozzájuk érsz, a játéknak vége. Ez az eredeti mód."
+        ],
+        [
+          "Falak nélkül",
+          "A kövek helyén magas fű van. Ha az egyik oldalon kimész, a másikon jössz vissza, így csak a saját farkad állíthat meg. Jó mód a hosszú menetek gyakorlására."
+        ]
+      ],
+      "p": [
+        "Minden módnak saját rekordja van, így mindkettőt kipróbálhatod anélkül, hogy bármelyiket elveszítenéd."
+      ]
+    },
+    {
+      "h": "Az arany tojás",
+      "p": [
+        "Minden hetedik tojás egy arany tojást hoz, gyűrűvel körülötte. A gyűrű körülbelül öt másodperc alatt kiürül. Ha addig odaérsz, 5 bónuszpontot kapsz. Az arany tojástól nem lesz hosszabb a kígyó, így akkor is megér egy kitérőt, ha zsúfolt a tábla."
+      ]
+    },
+    {
+      "h": "Tippek jobb eredményhez",
+      "ul": [
+        "Néhány mezővel előre tervezd meg a fordulásokat. Csúcssebességnél későn reagálsz, ezért minden fordulót korán készíts elő.",
+        "Ha hosszú a kígyó, rendezett kanyarokkal haladj a szélek mentén. Így középen marad hely a következő tojásnak.",
+        "Mielőtt befordulsz egy szűk résbe, győződj meg róla, hogy van kiút.",
+        "Gyorsan egymás után két irányt is megnyomhatsz, például felfelé, majd jobbra, egy szoros visszaforduláshoz. A játék mindkettőt megjegyzi.",
+        "Ha szünetet tartanál, nyomj Space-t. Lapváltáskor a játék magától is megáll."
+      ]
+    },
+    {
+      "h": "Honnan jött a kígyós játék",
+      "p": [
+        "Az ötlet az 1976-os Blockade című játéktermi játékig nyúlik vissza. A kígyós játék 1997-ben lett világsiker, amikor a Nokia rátette egy változatát a mobiltelefonjaira, és azóta is az egyik legkedveltebb gyors játék."
+      ]
+    },
+    {
+      "h": "További játékok, amelyeket érdemes kipróbálni",
+      "p": [
+        "Szereted a gyors reflexjátékokat? Nézd meg, valójában milyen gyors vagy: [[reaction-time-test]], vagy próbálj ki egy nyugodtabb kihívást: [[block-puzzle]]. Továbbiakat az [[cat:arcade|ügyességi játékok]] és a [[cat:classic|klasszikus játékok]] között találsz."
+      ]
+    },
+    {
+      "h": "Kérdések",
+      "faq": [
+        [
+          "Játszhatok a Kígyóval telefonon?",
+          "Igen. Koppints a táblán arra, amerre menni szeretnél, vagy húzd bárhol az ujjad a forduláshoz. Minden modern mobilböngészőben működik."
+        ],
+        [
+          "Miért tojás, és nem alma?",
+          "Az igazi kígyók nem esznek gyümölcsöt, tojást viszont sokuk eszik. Ez a változat egy kígyó természetes élőhelyén játszódik, ezért olyan étel van benne, amelyre tényleg vadászna."
+        ],
+        [
+          "Elmenti a legjobb pontszámomat?",
+          "A rekordodat a böngésződ menti ezen az eszközön, módonként külön. Ha törlöd a böngésző adatait, a rekord is törlődik."
+        ],
+        [
+          "Le kell töltenem valamit?",
+          "Nem. A Kígyó a böngésződben fut, nincs mit telepíteni, és fiók sem kell."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Hungarian players name this game; not checked against Hungarian portals or search data yet."
+}

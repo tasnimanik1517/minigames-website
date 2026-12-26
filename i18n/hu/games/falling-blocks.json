@@ -1,0 +1,191 @@
+{
+  "title": "Zuhanó kockák",
+  "aka": [
+    "tetris",
+    "tetrisz",
+    "leeső kockák",
+    "tetris online ingyen",
+    "kockás játék tetris"
+  ],
+  "seoTitle": "Zuhanó kockák – Ingyenes kockarakó játék online",
+  "description": "Játssz ingyen a Zuhanó kockákkal: mozgasd és forgasd az elemeket, tölts ki teljes sorokat, és célozd meg a négysoros Quadot. 10 soronként gyorsul.",
+  "tagline": "Rakd a zuhanó kockákat, töröld a sorokat: négy egyszerre egy Quad.",
+  "time": "5 perc",
+  "lede": "A zuhanó kockák klasszikusa a böngésződben. Hét forma, az I, O, T, S, Z, J és L esik egyenként egy 10 széles aknába. Told balra vagy jobbra, forgasd a helyére, és tölts ki egy teljes sort a törléshez. Ha réseket hagysz, nő az oszlop, ha viszont egyetlen I elemmel négy sort törölsz, az egy Quad. Az első szint szándékosan lassú, aztán 10 soronként gyorsabban esnek a kockák.",
+  "controls": [
+    [
+      "Balra / jobbra nyíl",
+      "Az eső elem mozgatása"
+    ],
+    [
+      "Felfelé nyíl vagy X",
+      "Az elem elforgatása"
+    ],
+    [
+      "Lefelé nyíl",
+      "Lassú ejtés (gyorsabb esés, lépésenként +1 pont)"
+    ],
+    [
+      "Space",
+      "Gyors ejtés: az elem azonnal lezuhan (lépésenként +2 pont)"
+    ],
+    [
+      "A tábla alatti gombok",
+      "Mozgatás, forgatás és ejtés telefonon"
+    ],
+    [
+      "Szünet gomb felül",
+      "Játék szüneteltetése (lapváltáskor magától is megáll)"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Hogyan kell játszani a Zuhanó kockákkal",
+      "p": [
+        "Nyomd meg az „Indulhat az építés” gombot, és leesik az első elem. A nyílbillentyűkkel vagy telefonon a tábla alatti nagy gombokkal told balra vagy jobbra, forgasd el, és ejtsd le. Minden elem ott marad, ahol földet ért, ezért gondolkodj egy elemmel előre: a jobb oldali „Következő” mező mindig mutatja, mi jön.",
+        "Ha egy sor teljesen megtelik, pontokért eltűnik, és lejjebb csúszik minden, ami fölötte volt. Egy sor 100 pont, kettő 300, három 500, négy egyszerre egyetlen egyenes I elemmel pedig 800. Ez a négysoros törlés a Quad, és nyolcszor annyit ér, mint egy sor, ezért megéri az egyik szélen egy oszlopnyi rést nyitva tartani az I elemnek.",
+        "A játék akkor ér véget, amikor az oszlop eléri a tetejét, és az új elemnek nincs helye. A rekordodat ez a böngésző menti, és a halvány körvonal minden eső elem alatt pontosan mutatja, hová érkezik."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Irányítás"
+    },
+    {
+      "h": "Pontok és szintek",
+      "p": [
+        "A pontok a törölt sorokból jönnek, és egy sor értéke a szinteddel nő: a táblázat az alapértéket mutatja, amelyet a szinted szoroz. A gyors ejtés is fizet: lépésenként egy pont a lassú ejtésért a lefelé nyíllal, lépésenként kettő a gyorsért a Space-szel.",
+        "Az első szinten az elem körülbelül másodpercenként lép egyet. Minden 10. törölt sor után nő a szint, és gyorsabban esnek a kockák: az 5. szinten nagyjából kétszer, a 10. szinten körülbelül háromszor olyan gyorsan. Utolsó szint nincs. A kérdés csak az, meddig bírod."
+      ],
+      "table": {
+        "head": [
+          "Mi történt",
+          "Pont"
+        ],
+        "rows": [
+          [
+            "Egy törölt sor",
+            "100 × szint"
+          ],
+          [
+            "Két sor egyszerre",
+            "300 × szint"
+          ],
+          [
+            "Három sor egyszerre",
+            "500 × szint"
+          ],
+          [
+            "Négy sor, vagyis egy Quad",
+            "800 × szint"
+          ],
+          [
+            "Lassú ejtés, lépésenként",
+            "1"
+          ],
+          [
+            "Gyors ejtés, lépésenként",
+            "2"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Kockajelvények",
+      "table": {
+        "head": [
+          "Jelvény",
+          "Pont"
+        ],
+        "rows": [
+          [
+            "🧱 Kockarakó",
+            "500 alatt"
+          ],
+          [
+            "🎯 Sortörlő",
+            "500–1 499"
+          ],
+          [
+            "💥 Kombómester",
+            "1 500–2 999"
+          ],
+          [
+            "🌈 Sormester",
+            "3 000–4 999"
+          ],
+          [
+            "🏆 Kockabajnok",
+            "5 000–7 999"
+          ],
+          [
+            "👑 Nagymester",
+            "8 000 vagy több"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "A játékteremből a böngészőbe",
+      "p": [
+        "A Tetrist 1985-ben Alekszej Pazsitnov, a moszkvai Szovjet Tudományos Akadémia kutatója alkotta meg. A név a görög „tetra”, vagyis négy szót (minden elem négy négyzetből áll) kapcsolja össze Pazsitnov kedvenc sportjával, a tenisszel. Az első változat egy Elektronyika 60 számítógépen futott, és az elemeket szöveges karakterek rajzolták ki.",
+        "A játék 1989-ben a Nintendo Game Boyjal járta be a világot, magához a konzolhoz csomagolva, és minden idők egyik legnagyobb példányszámú játéka lett: csak ebből a változatból több mint 35 millió fogyott. A zuhanó kockákat és a négysoros Tetris hajszolását azóta játékok százai másolták, de az eredeti szabály sosem változott: tölts ki egy sort, töröld a sort, ne hagyd, hogy az oszlop elérje a tetejét."
+      ]
+    },
+    {
+      "h": "Tippek a jobb építéshez",
+      "ol": [
+        "Tarts nyitva egy aknát. Hagyj üresen egy oszlopot az egyik szélen, hogy egy egyenes I elem mindig beeshessen egy Quadhoz. Négy sor egyszerre nyolc sort ér.",
+        "Figyeld a „Következő” mezőt. Jobb oldalt látod a soron következő elemet, úgyhogy tervezd meg mindkettő helyét, mielőtt az elsőt leteszed.",
+        "Építs laposan. Egy sima tetőt, amelyen nincsenek mély lyukak, sokkal könnyebb kitölteni, mint egy csipkézettet. A más elemek alá temetett lyukak csak a fölöttük lévő sor törlésével nyílnak ki.",
+        "Használd a körvonalat. Az eső elem alatti halvány rajz pontosan mutatja, hová érkezik, így egy trükkös ejtést előre ellenőrizhetsz.",
+        "Ejts gyorsan, dönts még gyorsabban. A lassú ejtés lépésenként egy pont, a gyors kettő, de az igazi nyereség az idő: egy gyors, magabiztos ejtés több gondolkodási időt hagy a következőre.",
+        "Telefonon tartsd nyomva a gombot a folyamatos mozgáshoz. A ◀ vagy ▶ nyomva tartásával végigcsúszol a táblán, a ⟳ pedig koppintásonként negyed fordulatot tesz."
+      ]
+    },
+    {
+      "h": "További logikai játékok",
+      "p": [
+        "Ha nyugodtabb kirakót keresel, egyesíts drágaköveket itt: [[2048]], vagy illeszd össze az elemeket itt: [[block-puzzle]]. Ha inkább a memóriádat tennéd próbára, fordítsd fel a kártyákat itt: [[memory-match]]. Az összes fejtörőt a [[cat:puzzle|logikai játékok]] között találod."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Hogyan forgatok el egy elemet?",
+          "Nyomd meg a felfelé nyilat vagy az X-et a billentyűzeten, telefonon pedig a tábla alatti ⟳ gombot. Az elem az óramutató járásával egyező irányba fordul, és ha szorosan a falnál vagy egy másik elemnél van, egy mezővel arrébb csúszik, hogy elférjen."
+        ],
+        [
+          "Mi az a Quad?",
+          "Négy sor törlése egyetlen elemmel. Erre csak az egyenes I elem képes, mert csak az négy négyzet hosszú. 800 pontot ér a szinteddel szorozva, ez a játék legnagyobb egyszeri pontszáma."
+        ],
+        [
+          "Milyen gyorsan esnek a kockák?",
+          "Az első szinten körülbelül másodpercenként lépnek egyet. Minden 10. törölt sor után nő a szint és a sebesség, így az 5. szinten nagyjából kétszer olyan gyorsan esnek, mint az elején."
+        ],
+        [
+          "Mi az a halvány körvonal?",
+          "Pontosan mutatja, hová érkezik az elem, ha most leejted. Mozgatás és forgatás közben is követi az elemet, így nincs meglepetés."
+        ],
+        [
+          "Félretehetek egy elemet későbbre?",
+          "Ebben a változatban nem, nincs tároló mező. A „Következő” mező mutatja, mi jön, így az a művészet, hogy két elemmel előre tervezz, ne pedig félretegyél egyet."
+        ],
+        [
+          "Mi történik, ha az oszlop eléri a tetejét?",
+          "A játék abban a pillanatban véget ér, amikor egy új elemnek nincs helye. A pontszámodat, a sorokat és a szintet az eredménykártyán látod, a rekordodat pedig ez a böngésző menti."
+        ],
+        [
+          "Elmenti a rekordomat?",
+          "Igen. A rekordodat ez a böngésző menti ezen az eszközön, és a képernyő tetején, valamint a kezdőkártyán látod."
+        ],
+        [
+          "Ez a hivatalos Tetris?",
+          "Nem. A Zuhanó kockák a saját játékunk, ehhez az oldalhoz készült, és egy klasszikus műfaj ihlette. Nem áll kapcsolatban a The Tetris Company céggel, és az nem hagyta jóvá. A Tetris a tulajdonosának védjegye."
+        ]
+      ],
+      "h": "Kérdések"
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Hungarian players name this game; not checked against Hungarian portals or search data yet."
+}

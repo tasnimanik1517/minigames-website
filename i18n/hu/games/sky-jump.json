@@ -1,0 +1,173 @@
+{
+  "title": "Égi ugrás",
+  "aka": [
+    "doodle jump",
+    "ugrálós játék",
+    "pattogós játék",
+    "platformugrálós játék",
+    "doodle jump online"
+  ],
+  "seoTitle": "Égi ugrás – Ingyenes végtelen ugrálós játék online",
+  "description": "Játssz ingyen az Égi ugrással: az ugráló magától pattog, te csak kormányzol. Juss fel a platformokon a felhők fölé, és kapd el a rugókat.",
+  "tagline": "Pattogj magasabbra. Kormányozd az ugrálót. Ne nézz le.",
+  "time": "1 perc",
+  "lede": "A zsebklasszikus a böngésződben. A kis zöld ugrálód magától pattog felfelé egy felhőkkel teli, ragyogó égen, neked csak kormányoznod kell. A zöld platformok biztosak, a kékek oldalra csúsznak, a barnák összetörnek a lábad alatt, egy rugó pedig kétszer olyan magasra repít. Szelíden indul, széles, egymáshoz közeli platformokkal, és minél magasabbra jutsz, annál távolabb kerülnek egymástól. Egyetlen elvétett érkezés, és a gravitáció nyer.",
+  "controls": [
+    [
+      "Balra / jobbra nyíl vagy A / D",
+      "Az ugráló kormányzása a levegőben"
+    ],
+    [
+      "Húzd az ujjad vagy az egeret",
+      "Az ujjad felé kormányoz"
+    ],
+    [
+      "Szünet gomb felül",
+      "Mászás szüneteltetése (lapváltáskor magától is megáll)"
+    ],
+    [
+      "„Ugorj újra” gomb",
+      "Új mászás indítása"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Hogyan kell játszani az Égi ugrással",
+      "p": [
+        "Nyomd meg az „Indulhat az ugrálás” gombot, és az ugráló elkezd pattogni a legalsó platformon. Magától ugrik, ehhez sosem kell nyomnod semmit. Kormányozd balra és jobbra a nyílbillentyűkkel (vagy az A és D billentyűvel), vagy húzd az ujjad vagy az egeret a játékon, és arra tart. Ha platformra érkezik, azonnal visszapattan, úgyhogy az a dolgod, hogy a következő fölött legyen, amikor lefelé jön.",
+        "A kamera követ felfelé, a magasságodat pedig pontban számolja: minden tíz pixel egy pont. Ha elvéted a platformot, és a képernyő alja alá esel, vége a mászásnak. A rekordodat ez az eszköz menti, így mindig van mit megdönteni."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Irányítás"
+    },
+    {
+      "h": "Platformok, rugók és színek",
+      "p": [
+        "Háromféle platform van. A zöldek szilárdak és biztosak, ezekben megbízhatsz. A kékek ide-oda csúsznak, ezért időzíteni kell az érkezést: oda célozz, ahol lenni fog, ne oda, ahol van. A barnák repedtek: abban a pillanatban összetörnek, amikor hozzájuk érsz, és átesel rajtuk, úgyhogy csak akkor használd őket, ha nincs más.",
+        "Néhány zöld platformon rugó van. Érkezz a rugóra, és körülbelül kétszer olyan magasra lősz fel, mint egy rendes pattanással. Így jutsz át a feljebb nyíló nagy réseken. Rugók csak kicsit feljebb jelennek meg, és akkor is megéri feléjük kormányozni, ha nem esnek útba."
+      ],
+      "table": {
+        "head": [
+          "Platform",
+          "Mit csinál"
+        ],
+        "rows": [
+          [
+            "🟢 Zöld",
+            "Szilárd és biztos, rendes pattanás"
+          ],
+          [
+            "🔵 Kék",
+            "Oldalra csúszik, időzíts"
+          ],
+          [
+            "🟤 Barna",
+            "Érkezéskor összetörik, átesel rajta"
+          ],
+          [
+            "🌀 Rugó",
+            "Körülbelül kétszer olyan magasra lő"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Mászó rangok",
+      "table": {
+        "head": [
+          "Rang",
+          "Pont"
+        ],
+        "rows": [
+          [
+            "🌱 Első szökkenés",
+            "100 alatt"
+          ],
+          [
+            "🐸 Kis ugráló",
+            "100–299"
+          ],
+          [
+            "☁️ Felhőmászó",
+            "300–599"
+          ],
+          [
+            "🚀 Égi rakéta",
+            "600–999"
+          ],
+          [
+            "💎 Magasrepülő",
+            "1 000–1 499"
+          ],
+          [
+            "👑 Égi bajnok",
+            "1 500 vagy több"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Egy telefonos firkától a jelenségig",
+      "p": [
+        "A Doodle Jumpot 2009-ben adta ki a horvát Lima Sky stúdió, amelyet az Igor és Marko Pušenjak testvérpár alapított. Az egyik első játék volt, amely tényleg telefonra termettnek érződött: a figura magától pattog, te pedig a készülék döntésével kormányzol, így a buszon fél kézzel, gombok nélkül is lehetett játszani.",
+        "A korszak egyik legtöbbet eladott mobiljátéka lett, és egyszerű ötletét, mássz olyan magasra, amilyenre tudsz, pattanásról pattanásra, azóta számtalan ugrálós játék másolta. A mi változatunk ugyanezt tartja meg: nincs ugrás gomb, csak kormányzás, rugók és egy egyre távolodó ég."
+      ]
+    },
+    {
+      "h": "Tippek, hogy magasabbra juss",
+      "ol": [
+        "Korán kormányozz. Az ugráló mindig felfelé vagy lefelé tart, ezért még emelkedés közben döntsd el, hol a következő platform, ne lefelé menet.",
+        "Használd az átjárást a széleken. Az ugráló a képernyő másik oldalán jelenik meg újra, így a bal szélen túli platformot a jobb szélen kimenve is eléred.",
+        "A kék platformok közepére célozz. A csúszó platform folyamatosan mozog, ezért ha a szélét veszed célba, könnyen elvéted.",
+        "Akkor is menj a rugóra, ha nem esik útba. Egy rugós pattanás nagyjából kétszer olyan magas, mint a rendes, és időt ad, hogy kinézd a következő platformot.",
+        "Figyeld a szaggatott magasságjelzőket. 500 pontonként jelennek meg, és megmutatják, milyen magasan jársz, és mennyivel kerültek távolabb egymástól a platformok."
+      ]
+    },
+    {
+      "h": "További ügyességi játékok",
+      "p": [
+        "Ha egy másik gyors klasszikust keresel, szállj át a csövek között itt: [[flying-bird]]. Ha inkább rombolnál, mint másznál, bontsd le a falat itt: [[brick-breaker]]. Az összes gyors játékot az [[cat:arcade|ügyességi játékok]] között találod."
+      ]
+    },
+    {
+      "h": "Kérdések",
+      "faq": [
+        [
+          "Hogyan mozgatom az ugrálót?",
+          "Használd a balra és jobbra nyilat (vagy az A és D billentyűt), vagy húzd az ujjad vagy az egeret a játékon. Az ugráló az ujjad felé tart, és a képernyő egyik szélén kimenve a másikon jön vissza."
+        ],
+        [
+          "Kell nyomnom valamit az ugráshoz?",
+          "Nem. Az ugráló minden platformról magától visszapattan. Neked csak a következő platformra kell kormányoznod."
+        ],
+        [
+          "Mit jelentenek a platformok színei?",
+          "A zöld platformok biztosak és szilárdak. A kékek ide-oda csúsznak. A barnák összetörnek, amint rájuk érkezel, és átesel rajtuk, ezért csak végső esetben használd őket."
+        ],
+        [
+          "Mit csinál a rugó?",
+          "A platform tetején lévő rugó sokkal magasabbra lő, mint egy rendes pattanás, körülbelül kétszer olyan magasra. Akkor keress egyet, ha a fölötted lévő platformok messze vannak."
+        ],
+        [
+          "Mi történik, ha elvétek egy platformot?",
+          "Lezuhansz. Ha a képernyő alja alá esel, vége a mászásnak, és látod a magasságodat, a pontjaidat és a mászó rangodat."
+        ],
+        [
+          "Hogyan számolódik a pontszám?",
+          "Minden tíz megmászott pixel egy pont, így 100 pont nagyjából ezer pixel. A rekordodat ez a böngésző menti ezen az eszközön."
+        ],
+        [
+          "Meg tudom állítani a játékot?",
+          "Igen. Használd a felső szünet gombot. A mászás magától is megáll, ha másik lapra vagy alkalmazásra váltasz, így sosem zuhansz le, amíg nem figyelsz."
+        ],
+        [
+          "Ez a hivatalos Doodle Jump?",
+          "Nem. Az Égi ugrás a saját játékunk, ehhez az oldalhoz készült, és egy klasszikus műfaj ihlette. Nem áll kapcsolatban a Lima Skyjal, és a cég nem hagyta jóvá. A Doodle Jump a tulajdonosának védjegye."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Hungarian players name this game; not checked against Hungarian portals or search data yet."
+}

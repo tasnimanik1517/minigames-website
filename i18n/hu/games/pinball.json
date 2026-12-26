@@ -1,0 +1,142 @@
+{
+  "title": "Flipper",
+  "aka": [
+    "flipper játék",
+    "pinball",
+    "flipperezés online",
+    "flipper online ingyen",
+    "flippergép"
+  ],
+  "seoTitle": "Flipper – Játssz a klasszikus flipperrel online ingyen",
+  "description": "Flipperezz online ingyen: pörgesd a karokat, pattintsd a labdát az ütközőkre, és ne hagyd leesni. Három labda, három ütközővel 500 pontos jackpot.",
+  "tagline": "Három labda. Két kar. Ne hagyd leesni.",
+  "time": "2 perc",
+  "lede": "A játéktermi klasszikus egyetlen világító asztalon. Egy ezüst labda esik be felülről, lepattan három fényes ütközőről, megzörgeti az oldalsó gumikat, és a két karod közötti rés felé zuhan. A te dolgod, hogy életben tartsd. Minden ütköző 100 pontot ér, minden oldalsó gumi 10-et, és ha ugyanazzal a labdával mind a három ütközőt kigyújtod, 500 pontos jackpotot nyersz. Három labdád van, és az asztal sosem bocsátja meg a kései ütést.",
+  "controls": [
+    [
+      "Balra nyíl vagy Z billentyű",
+      "Bal kar mozgatása"
+    ],
+    [
+      "Jobbra nyíl vagy / billentyű",
+      "Jobb kar mozgatása"
+    ],
+    [
+      "Koppints az asztal bal vagy jobb felére",
+      "Az adott oldal karja (tartsd nyomva, hogy fent maradjon)"
+    ],
+    [
+      "Space vagy koppintás",
+      "Labda indítása"
+    ],
+    [
+      "Szünet gomb felül",
+      "Játék szüneteltetése (lapváltáskor magától is megáll)"
+    ],
+    [
+      "„Új játék” gomb",
+      "Új játék indítása három labdával"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Hogyan kell flipperezni",
+      "p": [
+        "Nyomd meg az „Indulhat a játék” gombot, majd koppints, vagy nyomj Space-t a labda indításához. Felszalad az ütközők között, és visszatér a karjaid felé. Üss a megfelelő pillanatban, hogy visszaküldd: a bal kar a balra nyíl vagy a Z, a jobb a jobbra nyíl vagy a /, telefonon pedig az asztal bal vagy jobb felére koppintasz. Tartsd fent az egyik kart, hogy a labda megüljön rajta, és megnyugodjon, mielőtt lősz.",
+        "A labda akkor vész el, ha a két kar között leesik. Játékonként három labdád van. Amikor a harmadik is elveszett, a játéknak vége, és a pontszámod végleges. Ha megdöntötted a rekordodat, az újat ez az eszköz menti."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Irányítás"
+    },
+    {
+      "h": "Hogyan működik a pontozás",
+      "p": [
+        "Minden ütközőtalálat 100 pontot ér, és az eltalált ütköző a labda végéig égve marad. Gyújtsd ki mind a hármat ugyanazzal a labdával, és 500 pontos jackpotot nyersz. Utána a fények kialszanak, és újra megnyerheted. Az oldalsó gumik találatonként 10 pontot érnek, a csillagos sávon való áthaladás pedig 50 pontért kigyújt egy csillagot. Ha mindkét csillagot ugyanazzal a labdával gyújtod ki, 250 pontos bónusz jár.",
+        "Nincs óra és nincsenek szintek: a labda csak akkor ér véget, ha leesik. Egy hosszú labdamenet sokkal többet ér, mint egy szerencsés pattanás, mert felfelé menet minden ütköző újabb 100 pont."
+      ],
+      "table": {
+        "head": [
+          "Mi történik",
+          "Pont"
+        ],
+        "rows": [
+          [
+            "Ütközőtalálat",
+            "100"
+          ],
+          [
+            "Mind a három ütköző ég egy labdával",
+            "500 jackpot"
+          ],
+          [
+            "Oldalsó gumi",
+            "10"
+          ],
+          [
+            "Csillagos sáv",
+            "50"
+          ],
+          [
+            "Mindkét sáv ég egy labdával",
+            "250 bónusz"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Az első flippergéptől a játékteremig",
+      "p": [
+        "A flipper a bagatellből fejlődött ki, egy szalonjátékból, ahol a játékosok golyókat lőttek fel egy szögekkel teli, lejtős táblán. Az első pénzbedobós flippergép, a Baffle Ball 1931-ben jelent meg, a játékot ma meghatározó karok pedig 1947-ben kerültek rá, a Gottlieb Humpty Dumpty nevű gépén. Előtte a játékosok csak nézhették, ahogy esik a golyó.",
+        "Az 1970-es és 1980-as években a flipper minden játékteremben ott volt, elektronikus pontszámlálóval, villogó fényekkel és hanghatásokkal, a The Addams Family (1992) pedig minden idők legnagyobb példányszámban eladott flippergépe lett. Ez az asztal a lényeget őrzi: két kar, három ütköző és egy labda, amely mindig le akar esni."
+      ]
+    },
+    {
+      "h": "Tippek nagyobb pontszámhoz",
+      "ol": [
+        "Inkább egy hajszállal később üss, mint túl korán. A labda legyen közel a karhoz, amikor az felcsap, így magasra és egyenesen megy, nem oldalra.",
+        "Az ütközőkre célozz, ne a falakra. A középen felküldött labda az ütközők között esik vissza, ahol minden találat 100 pont.",
+        "Fogd meg a labdát, ha lassan gurul: tartsd fent az egyik kart, hagyd megnyugodni, és akkor üss, amikor már céloztál.",
+        "Figyeld az ütközők fényeit. Ha kettő ég, a jackpot egyetlen jó találatra van: a következőt küldd a sötétre.",
+        "Telefonon két kézzel fogd a készüléket, és a hüvelykujjaiddal koppints: a bal a bal karé, a jobb a jobbé."
+      ]
+    },
+    {
+      "h": "További ügyességi játékok",
+      "p": [
+        "Ha szeretsz labdát pattogtatni, irányítsd az ütőt, és törj téglákat itt: [[brick-breaker]]. Ha gyorsabb reflexpróbát keresel egy űrlényflotta ellen, itt a helyed: [[alien-attack]]. Az összes gyors játékot az [[cat:arcade|ügyességi játékok]] között találod."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Hogyan mozgatom a karokat?",
+          "A balra nyíl vagy a Z a bal kart, a jobbra nyíl vagy a / a jobbat mozgatja. Telefonon koppints az asztal bal vagy jobb felére. Tartsd nyomva, hogy a kar fent maradjon."
+        ],
+        [
+          "Hány labdám van?",
+          "Játékonként három. Egy labda akkor ér véget, ha leesik a karok között, a játék pedig a harmadikkal."
+        ],
+        [
+          "Hogyan nyerem meg a jackpotot?",
+          "Találd el mind a három ütközőt ugyanazzal a labdával. Az eltalált ütköző égve marad, a harmadik pedig 500 pontot fizet, és lenullázza a fényeket."
+        ],
+        [
+          "Mik azok a csillagos sávok?",
+          "A két csillagos kör az asztal bal és jobb oldalán. Vidd át az egyiken a labdát, és 50 pontért kigyullad. Ha mindkettőt ugyanazzal a labdával gyújtod ki, 250 pont bónusz jár."
+        ],
+        [
+          "Elmenti a rekordomat?",
+          "Igen. A rekordodat ez a böngésző menti ezen az eszközön, és a képernyő tetején, valamint a kezdőkártyán látod."
+        ],
+        [
+          "Meg tudom állítani a játékot?",
+          "Igen. Használd a felső szünet gombot. A játék magától is megáll, ha másik lapra vagy alkalmazásra váltasz, így a labda sosem vész el, amíg nem figyelsz."
+        ]
+      ],
+      "h": "Kérdések"
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Hungarian players name this game; not checked against Hungarian portals or search data yet."
+}

@@ -1,0 +1,137 @@
+{
+  "title": "Vakondcsapkodó",
+  "aka": [
+    "whack a mole",
+    "vakondos játék",
+    "vakondcsapkodós játék",
+    "üsd a vakondot",
+    "vidámparki vakondos játék"
+  ],
+  "seoTitle": "Vakondcsapkodó – Játssz a klasszikus vakondos játékkal",
+  "description": "Játssz ingyen a Vakondcsapkodóval: kilenc lyukból 30 másodpercig bújnak elő a vakondok. Csapj le rájuk, mielőtt eltűnnek, és döntsd meg a rekordod.",
+  "tagline": "Harminc másodperc. Kilenc lyuk. Hány vakondot találsz el?",
+  "time": "1 perc",
+  "lede": "A vidámparki klasszikus a böngésződben. Kilenc lyukból bújnak elő a vakondok, rád vigyorognak, és már el is tűnnek, neked pedig 30 másodperced van, hogy minél többre lecsapj. Szelíden indul, és kapkodással végződik: az utolsó másodpercekben egy vakond kevesebb mint fél másodpercig látszik, és egyszerre kettő is fent lehet. A rekordodat megőrzi, így mindig van még egy vakond, amit megdönthetsz.",
+  "controls": [
+    [
+      "Koppints vagy kattints egy vakondra",
+      "Lecsapsz rá egy pontért"
+    ],
+    [
+      "Koppints vagy kattints egy üres lyukra",
+      "Semmi baj, csak mellétrafálásnak számít"
+    ],
+    [
+      "Szünet gomb felül",
+      "Kör szüneteltetése (lapváltáskor magától is megáll)"
+    ],
+    [
+      "„Új játék” gomb",
+      "Új, 30 másodperces kör indítása"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Hogyan kell játszani a Vakondcsapkodóval",
+      "p": [
+        "Nyomd meg az „Indulhat a csapkodás” gombot, és figyeld a lyukakat. Egy vakond előbújik egy véletlen lyukból, és egy pillanatig fent marad, eleinte valamivel kevesebb mint egy másodpercig. Koppints vagy kattints rá, mielőtt visszabújik, és egy pontot kapsz. Ha üres lyukra koppintasz, semmi baj: nincs büntetés, nem vész el idő, csak a végén a pontosságodnál számít mellétrafálásnak.",
+        "A kör 30 másodpercig tart, ezt a képernyő tetején látod. Amikor lejár az idő, megtudod, hány vakondot találtál el, mennyi a pontosságod, hány szökött meg, és milyen jelvényt érsz. Ha megdöntötted a rekordodat, az újat ez az eszköz menti."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Irányítás"
+    },
+    {
+      "h": "Hogyan gyorsul a kör",
+      "p": [
+        "Az elején egy vakond körülbelül 950 ezredmásodpercig van fent, majdnem egy teljes másodpercig, és mindig csak egy van egyszerre. Minél tovább tart a kör, annál rövidebb ez a pillanat, és a vége felé egy vakond már 500 ezredmásodpercnél is kevesebbet marad fent, csak rövid szünettel a következő előtt.",
+        "Körülbelül 12 másodperc után a vakondok nem várnak a sorukra: egyszerre kettő is előbújhat különböző lyukakból, és el kell döntened, melyikre csapsz először. Az utolsó öt másodpercben az óra pirosra vált, az utolsó hármat pedig hallod is, úgyhogy tartsd készenlétben az ujjad, és a középső lyukakat figyeld, onnan éred el leggyorsabban a sarkokat."
+      ]
+    },
+    {
+      "h": "Csapkodójelvények",
+      "table": {
+        "head": [
+          "Jelvény",
+          "Eltalált vakondok"
+        ],
+        "rows": [
+          [
+            "🌱 Palánta",
+            "10 alatt"
+          ],
+          [
+            "🐾 Vakondfigyelő",
+            "10–14"
+          ],
+          [
+            "🔨 Ügyes kalapácsos",
+            "15–19"
+          ],
+          [
+            "⚡ Gyors kezű",
+            "20–24"
+          ],
+          [
+            "🏆 Vakondmester",
+            "25–29"
+          ],
+          [
+            "👑 Vakondcsapkodó bajnok",
+            "30 vagy több"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "A vidámparkból a böngészőbe",
+      "p": [
+        "A vakondcsapkodás vidámparki és játéktermi gépként kezdődött. Japánban már az 1970-es évek közepén volt ilyen gép, 1976-ban pedig Aaron Fechter, a floridai Creative Engineering munkatársa megépítette az amerikai változatot. A gépe, puha kalapáccsal és a lyukak sorából felbukkanó vakondokkal, vidámparkokban és játéktermekben terjedt el az egész világon.",
+        "A játék az angol köznyelvnek is adott egy kifejezést: whack-a-mole-nak mondják azt a problémát, amely, ha az egyik helyen megoldod, máshol bukkan fel. Az itteni vakondok gépezet helyett pixelekből vannak, a kalapács pedig az ujjad, de az érzés ugyanaz, amelyet a játékosok 1976 óta hajszolnak."
+      ]
+    },
+    {
+      "h": "Tippek több eltalált vakondhoz",
+      "ol": [
+        "Pihentesd a szemed a középső lyukon, és egyszerre figyeld az egész pályát. A szélén lévő mozgást a szemed sarkából gyorsabban észreveszed, mintha egy lyukat bámulnál.",
+        "Az ujjad vagy az egeret tartsd közvetlenül a pálya fölött, mozdulásra készen, ne a képernyőn vagy az asztalon pihentesd.",
+        "Egyenes vonalban mozogj lyuktól lyukig, és határozottan koppints. A kapkodó húzogatás elviszi az ujjad a vakond mellett, és elveszik az a pillanat, amíg fent van.",
+        "Ha két vakond van fent, arra csapj, amelyik előbb jelent meg: az fog előbb visszabújni.",
+        "Telefonon az egyik kezeddel tartsd a készüléket, a másik ujjával koppints. Egyetlen hüvelykujjnak túl messzire kellene nyúlnia."
+      ]
+    },
+    {
+      "h": "További ügyességi játékok",
+      "p": [
+        "Ha még jobban próbára tennéd a reakciódat, nézd meg, milyen gyorsan koppintasz a jelre: [[reaction-time-test]]. Ha inkább kormányoznál, mint csapkodnál, egyél tojást, és nőj nagyra a klasszikusban: [[snake]]. Az összes gyors játékot az [[cat:arcade|ügyességi játékok]] között találod."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Mi történik, ha üres lyukra koppintok?",
+          "Semmi baj. Nincs büntetés, és az óra a szokott módon megy tovább. Mellétrafálásnak számít, ami csak az eredményképernyőn látható pontosságot befolyásolja."
+        ],
+        [
+          "Meddig tart egy kör?",
+          "30 másodperc. A felső óra visszaszámol, az utolsó öt másodpercben piros lesz, és a kör ott ér véget, ahol épp tart, amikor nullára ér."
+        ],
+        [
+          "Tényleg gyorsulnak a vakondok?",
+          "Igen. Az elején egy vakond körülbelül 950 ezredmásodpercig van fent, a vége felé 500-nál is kevesebbet, és körülbelül 12 másodperc után egyszerre kettő is fent lehet."
+        ],
+        [
+          "Elmenti a rekordomat?",
+          "Igen. A rekordodat ez a böngésző menti ezen az eszközön, és a képernyő tetején, valamint a kezdőkártyán látod."
+        ],
+        [
+          "Megállíthatom a kört?",
+          "Igen. Használd a felső szünet gombot. A kör magától is megáll, ha másik lapra vagy alkalmazásra váltasz, így az óra sosem ketyeg, amíg nem figyelsz."
+        ]
+      ],
+      "h": "Kérdések"
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Hungarian players name this game; not checked against Hungarian portals or search data yet."
+}

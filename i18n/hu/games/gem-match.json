@@ -1,0 +1,134 @@
+{
+  "title": "Drágakő-párosító",
+  "aka": [
+    "match 3",
+    "drágaköves játék",
+    "candy crush",
+    "bejeweled",
+    "hármat egy sorba játék"
+  ],
+  "seoTitle": "Drágakő-párosító – Ingyenes match 3 játék online",
+  "description": "Játssz ingyen a Drágakő-párosítóval: cseréld meg a szomszédos köveket, és hozz össze három vagy több egyformát. 60 másodperc és láncreakciók.",
+  "tagline": "Hatvan másodperc. Hat drágakő. Hányat hozol össze?",
+  "time": "1 perc",
+  "lede": "Hat szín, hat forma, hatvan másodperc. Cserélj meg két szomszédos drágakövet, hogy három vagy több egyforma kerüljön egy sorba. Ezek kipukkadnak, a fölöttük lévők lejjebb esnek, újak hullanak be, és ha azok is összeállnak, a pontok megszorzódnak. Ez a logikai játékok legegyszerűbb szabálya, és ezt a legnehezebb letenni: még egy csere, még egy lánc, még egy rekord.",
+  "controls": [
+    [
+      "Kattints egy drágakőre, majd a szomszédjára",
+      "A két kő helyet cserél"
+    ],
+    [
+      "Húzz egy drágakövet",
+      "Abba az irányba cserél, amerre húzod"
+    ],
+    [
+      "Nyílbillentyűk",
+      "A kurzor mozgatása. Az Enter kijelöl egy követ, utána egy nyíllal cseréled meg"
+    ],
+    [
+      "„Segítség” gomb",
+      "Mutat egy cserét, amely összeáll"
+    ],
+    [
+      "Szünet gomb felül",
+      "A 60 másodperces óra megállítása (lapváltáskor magától is megáll)"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Hogyan kell játszani a Drágakő-párosítóval",
+      "p": [
+        "Nyomd meg a „Játék” gombot, és elindul az óra: 60 másodperc. Kattints egy drágakőre, majd egy szomszédjára, hogy helyet cseréljenek, vagy egyszerűen húzd abba az irányba, amerre vinni szeretnéd. Ha a cserével három vagy több egyszínű kő kerül egy sorba vagy oszlopba, eltűnnek, és pontot kapsz. Ha nem áll össze semmi, a kövek azonnal visszacserélődnek, így egy rossz tipp csak egy pillanatodba kerül.",
+        "Az összeállt kövek eltűnnek, és minden lejjebb esik fölöttük, ami gyakran magától is összehoz egy másodikat. Ezek a láncreakciók megszorozzák a pontjaidat, így egy szerencsés táblán egyetlen cseréből egész sorozat lehet. Amikor az óra nullára ér, a pontszámod végleges."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Irányítás"
+    },
+    {
+      "h": "Hogyan működik a pontozás",
+      "p": [
+        "Minden eltüntetett kő 10 pontot ér, szorozva azzal, hányadik a láncban: egy csere első találata ×1, a rá következő láncreakció ×2, az azutáni ×3, és így tovább. A hosszabb sorok több követ tüntetnek el egyszerre, ezért négy egy sorban többet ér háromnál, egy láncreakció előkészítése pedig sokkal többet, mint az első találat, amit meglátsz.",
+        "A sikertelen cseréért nincs büntetés, és a segítségnek sincs korlátja: a „Segítség” gomb mindig mutat egy működő cserét. Csak az idő fogy, úgyhogy párosítással töltsd, ne bámulással."
+      ],
+      "table": {
+        "head": [
+          "Mi történik",
+          "Pont"
+        ],
+        "rows": [
+          [
+            "Minden kő, első találat",
+            "10"
+          ],
+          [
+            "Minden kő, a lánc második lépése",
+            "20"
+          ],
+          [
+            "Minden kő, a lánc harmadik lépése",
+            "30"
+          ],
+          [
+            "Négy egy sorban",
+            "40 vagy több, a láncbónusz előtt"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "A Bejeweledtől a Candy Crushig",
+      "p": [
+        "A „hármat egy sorba” ötlet régebbi az okostelefonnál: már a Shariki című 1994-es DOS-játékban is színes elemeket cserélgettek a játékosok egy rácson. A köveket cserélgető játékot azonban a PopCap Games 2001-ben megjelent Bejeweledje tette a világ egyik legnépszerűbb kirakójává. Pontosan ez volt a szabálya: cseréld meg a szomszédokat, hozz össze hármat, nézd, ahogy kipukkadnak.",
+        "A Candy Crush Saga, amelyet a King adott ki 2012-ben, ugyanezt az ötletet vitte telefonra, idő- és lépéskorláttal és több száz szintes térképpel, és az egyik legtöbb bevételt hozó mobiljáték lett. Ez a változat az eredeti szellemet őrzi: egy tábla, egy perc, és csak a pontszám számít."
+      ]
+    },
+    {
+      "h": "Tippek nagyobb pontszámhoz",
+      "ol": [
+        "A láncot keresd, ne a találatot. Ha egy csere után a kövek másodszor is összeállnak, az dupla, a harmadik pedig tripla pont.",
+        "Először a tábla alján párosíts. A kövek felülről esnek, ezért egy alsó találat többet kever fel a táblából, mint egy felső.",
+        "Ha választhatsz három és négy között, a négyet vidd: több követ tüntet el, és gyakran láncot indít.",
+        "Ha a tábla halottnak tűnik, nyomd meg a „Segítség” gombot. Egy pillanat alatt talál működő cserét, és semmi büntetés nem jár érte.",
+        "Ha kevesebb mint 15 másodperc van hátra, ne vadássz láncokra, vidd el az összes találatot, amit látsz. Egy bezsebelt kicsi jobb, mint egy nagy, ami már nem jött össze."
+      ]
+    },
+    {
+      "h": "További logikai játékok",
+      "p": [
+        "Ha inkább csúsztatnál, mint cserélgetnél, hajszold a 2048-as követ itt: [[2048]]. Ha nyugodtabb, óra nélküli párosítót keresel, fordíts fel párokat itt: [[memory-match]]. Az összes fejtörőt a [[cat:puzzle|logikai játékok]] között találod."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Mi történik, ha a cserém nem áll össze?",
+          "Semmi baj. A két kő azonnal visszacserélődik, a pontszámod nem változik, és az óra megy tovább. A rossz tippért nincs büntetés."
+        ],
+        [
+          "Mi az a láncreakció?",
+          "Amikor az eltűnt kövek helyére hullók maguktól is összeállnak. Egy csere első találata ×1, a következő ×2, aztán ×3, és így tovább."
+        ],
+        [
+          "Mi van, ha elfogytak a lépések?",
+          "A tábla magától újrakeveredik, és a játék megy tovább. Sosem ragadsz egy halott táblán."
+        ],
+        [
+          "Meddig tart egy kör?",
+          "60 másodperc. A felső óra visszaszámol, az utolsó tíz másodpercben piros lesz, és a kör ott ér véget, ahol épp tart, amikor nullára ér."
+        ],
+        [
+          "Elmenti a rekordomat?",
+          "Igen. A rekordodat ez a böngésző menti ezen az eszközön, és a képernyő tetején, valamint a kezdőkártyán látod."
+        ],
+        [
+          "Megállíthatom az órát?",
+          "Igen. Használd a felső szünet gombot. A játék magától is megáll, ha másik lapra vagy alkalmazásra váltasz, így az óra sosem ketyeg, amíg nem figyelsz."
+        ]
+      ],
+      "h": "Kérdések"
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Hungarian players name this game; not checked against Hungarian portals or search data yet."
+}

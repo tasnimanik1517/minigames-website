@@ -1,0 +1,141 @@
+{
+  "title": "Toronyépítő",
+  "aka": [
+    "stack",
+    "toronyépítős játék",
+    "blokkrakó játék",
+    "építs tornyot",
+    "stack játék online"
+  ],
+  "seoTitle": "Toronyépítő – Játssz a blokkrakó játékkal online",
+  "description": "Játssz ingyen a Toronyépítővel: koppints a lengő blokk leejtéséhez, és építs minél magasabb tornyot. A tökéletes ejtés szélesen tartja a tornyot.",
+  "tagline": "Koppints az ejtéshez. Építs magasra. Ne véts.",
+  "time": "1 perc",
+  "lede": "Az egykoppintásos toronyépítés a böngésződben. Egy blokk leng ide-oda a tornyod fölött, és egy koppintásra leesik. Ha pontosan érkezik, nő a torony, ha ferdén, a kilógó rész levágódik, és egy keskenyebb tornyon építesz tovább. Ahogy nő a torony, minden blokk más színű, a lengés gyorsul, és egyetlen teljes mellétrafálás véget vet a játéknak. Öt másodperc megtanulni, és egy tökéletes ejtés, hogy rákapj.",
+  "controls": [
+    [
+      "Koppintás, kattintás vagy Space",
+      "A lengő blokk leejtése a toronyra"
+    ],
+    [
+      "Lefelé nyíl vagy Enter",
+      "Ez is ejti a blokkot"
+    ],
+    [
+      "Szünet gomb felül",
+      "Játék szüneteltetése (lapváltáskor magától is megáll)"
+    ],
+    [
+      "„Építs újra” gomb",
+      "Új torony indítása"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Hogyan kell játszani a Toronyépítővel",
+      "p": [
+        "Nyomd meg az „Indulhat az építés” gombot, és egy blokk lengeni kezd balra-jobbra a torony fölött. Koppints bárhová, kattints, vagy nyomj Space-t az ejtéshez. Ha a blokk bármelyik része a toronyra érkezik, ott marad: ami túllóg a szélen, levágódik és leesik, és a toronynak csak a rajta maradt rész jut.",
+        "Minden lerakott blokk egy pont, nagy számokkal a képernyő tetején. Ha teljesen elvéted a tornyot, vége: látod, hány blokkot raktál, milyen építői rangot ér, és megdöntötted-e a legjobb tornyodat, amelyet ez az eszköz ment."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Irányítás"
+    },
+    {
+      "h": "Tökéletes ejtések és a keskenyedő torony",
+      "p": [
+        "Ejts egy blokkot szinte pontosan az alatta lévőre, néhány pixelen belül, és tökéletes ejtésként a helyére pattan. A tökéletes ejtés teljes szélességben tartja a tornyot, az egymást követőkből pedig kombó épül, amelyet az arany TÖKÉLETES felirat jelez. Minél többet fűzöl össze, annál magasabb lehet a tornyod.",
+        "Minden nem tökéletes ejtés megnyesi a tornyot: a túllógó rész levágódik, és fölötte minden blokk keskenyebb lesz. Egy 240 pixel szélesen induló torony a végére csíkká soványodhat, vagyis nem gyorsan kell ejteni, hanem egyenesen. A blokk másodpercenként körülbelül 150 pixellel kezd lengeni, és minden lerakott blokkal kicsit gyorsul, nagyjából 380-ig."
+      ]
+    },
+    {
+      "h": "Építői rangok",
+      "table": {
+        "head": [
+          "Rang",
+          "Lerakott blokkok"
+        ],
+        "rows": [
+          [
+            "🧱 Első tégla",
+            "5 alatt"
+          ],
+          [
+            "🏗️ Kőművesinas",
+            "5–9"
+          ],
+          [
+            "🏢 Tornyos építész",
+            "10–19"
+          ],
+          [
+            "🌆 Városképépítő",
+            "20–29"
+          ],
+          [
+            "🏙️ Toronymester",
+            "30–39"
+          ],
+          [
+            "👑 Toronybajnok",
+            "40 vagy több"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "A kis játék, amely a toplisták élére épült",
+      "p": [
+        "A blokkrakás régi játéktermi ötlet: az olyan nyereményautomatákban, mint a Stacker, a játékos egy csúszó fénysort állít meg úgy, hogy az alatta lévő sor tetején álljon meg. A legtöbbek által ismert egykoppintásos változat a Ketchapp 2016-ban kiadott Stack című mobiljátékából jön. Pontosan egy dolgot kért, koppints a megfelelő pillanatban, és az év egyik legtöbbet letöltött játéka lett, tucatnyi másolattal.",
+        "Az ötlet azért működik, mert azonnal látod az eredményt: rosszul időzített ejtésnél rögtön levágódik a kilógó rész, a tökéletes ejtés pedig arany villanással pattan a helyére. A mi változatunk ugyanez az ötlet, ingyen a böngésződben, egy szivárványtoronnyal, amely játék közben az égig kapaszkodik."
+      ]
+    },
+    {
+      "h": "Tippek magasabb toronyhoz",
+      "ol": [
+        "A blokkot nézd, ne a tornyot. Akkor ejts, amikor a lengő blokk egy vonalba kerül az alatta lévővel, ne akkor, amikor a széléhez ér.",
+        "Koppints egy hajszállal azelőtt, hogy a blokk egy vonalba kerül: a lengés közepén gyors, és mire az ujjad reagál, már továbbment egy kicsit.",
+        "Megnyesett ejtés után lassíts. A keskeny torony semmit sem bocsát meg, úgyhogy várd meg, míg a blokk visszaér középre.",
+        "A tökéletes ejtést hajszold, ne a sebességet. A tökéletes ejtés szélesen tartja a tornyot, és egy széles torony sokkal többet ér, mint két kapkodva lerakott blokk.",
+        "Telefonon két kézzel fogd a készüléket, és a hüvelykujjaddal koppints. A koppintás maga a játék, úgyhogy tartsd az ujjad a képernyő fölött."
+      ]
+    },
+    {
+      "h": "További ügyességi játékok",
+      "p": [
+        "Ha egy másik egykoppintásos klasszikust keresel, vezess át egy kismadarat a csövek között itt: [[flying-bird]]. Ha inkább táblát ürítenél, mint tornyot építenél, hajszold a 2048-at itt: [[2048]]. Az összes gyors játékot az [[cat:arcade|ügyességi játékok]] között találod."
+      ]
+    },
+    {
+      "h": "Kérdések",
+      "faq": [
+        [
+          "Hogyan ejtek le egy blokkot?",
+          "Koppints bárhová a játékban, kattints, vagy nyomj Space-t, lefelé nyilat vagy Entert. Minden koppintás egyszer ejti le a lengő blokkot."
+        ],
+        [
+          "Mi történik, ha a blokk túllóg a szélen?",
+          "A túllógó rész levágódik és leesik. A torony csak azt tartja meg, ami rajta maradt, így minden ferde ejtéssel keskenyebb lesz."
+        ],
+        [
+          "Mi az a tökéletes ejtés?",
+          "Olyan ejtés, amely néhány pixelen belül, szinte pontosan az alatta lévő blokkra érkezik. A helyére pattan, teljes szélességben tartja a tornyot, és növeli a kombódat."
+        ],
+        [
+          "Gyorsul a blokk játék közben?",
+          "Igen. Másodpercenként körülbelül 150 pixellel indul, és minden lerakott blokkal kicsit gyorsul, nagyjából 380-ig."
+        ],
+        [
+          "Elmenti a legjobb tornyomat?",
+          "Igen. A legjobb tornyodat ez a böngésző menti ezen az eszközön, és a képernyő tetején, valamint a kezdőkártyán látod."
+        ],
+        [
+          "Meg tudom állítani a játékot?",
+          "Igen. Használd a felső szünet gombot. A játék magától is megáll, ha másik lapra vagy alkalmazásra váltasz, így a blokk sosem esik le, amíg nem figyelsz."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Hungarian players name this game; not checked against Hungarian portals or search data yet."
+}

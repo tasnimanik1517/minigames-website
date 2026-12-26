@@ -1,0 +1,169 @@
+{
+  "title": "Űrlénytámadás",
+  "aka": [
+    "space invaders",
+    "űrlényes játék",
+    "űrinváziós játék",
+    "space invaders online",
+    "űrhajós lövöldözős játék"
+  ],
+  "seoTitle": "Űrlénytámadás – Ingyenes retró űrlövöldözős játék online",
+  "description": "Játssz ingyen az Űrlénytámadással: mozgasd az ágyút, lődd le az ereszkedő űrlényeket, és ne hagyd őket leszállni. Három élet, végtelen hullámok.",
+  "tagline": "Retró játéktermi lövöldözés: lődd le az űrlényeket, mielőtt leszállnak.",
+  "time": "2 perc",
+  "lede": "Az 1978-as játéktermi klasszikus a böngésződben. Pixeles támadók sorai masíroznak lefelé a képernyő tetejéről, oldalra lépkednek, és egyre lejjebb kerülnek. Köztük és a Föld között csak a te kis zöld ágyúd áll. Lődd le mindet a hullám végéhez, de a következő gyorsabban jön, és néha egy piros UFO is átsuhan felül, amely 100 pontot ér. Három életed van, úgyhogy minden lövés számítson.",
+  "controls": [
+    [
+      "← → vagy A / D, vagy húzás a táblán",
+      "Ágyú mozgatása"
+    ],
+    [
+      "Space vagy a TŰZ gomb",
+      "Lövés"
+    ],
+    [
+      "Szünet gomb felül",
+      "Játék szüneteltetése (lapváltáskor magától is megáll)"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Hogyan kell játszani az Űrlénytámadással",
+      "p": [
+        "Nyomd meg az „Indulhat a védelem” gombot, és a támadók elindulnak. Mozgasd az ágyút a nyílbillentyűkkel vagy a táblán húzva, és lőj a Space-szel vagy a TŰZ gombbal. A lövedékeid felfelé repülnek, és mindegyik egy támadót szed le. A támadók együtt lépnek oldalra, minden szélnél egy sorral lejjebb kerülnek, és visszalőnek rád.",
+        "Három életed van. Ha egy idegen lövedék eltalálja az ágyút, elveszítesz egyet, ha pedig bármelyik támadó eléri a zöld talajvonalat, a játéknak azonnal vége. Lődd le az összeset a hullám befejezéséhez: 100 pont bónuszt kapsz, és egy gyorsabb hullám jön a helyére."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Irányítás"
+    },
+    {
+      "h": "Pont",
+      "p": [
+        "Nem minden támadó ér ugyanannyit. A felső kis tintahalak érik a legtöbbet, a középső rákok 20-at, az alsó nagy polipok 10-et. A képernyő tetején időnként átrepülő piros UFO 100 pontot ér. Lődd le, amikor csak meglátod."
+      ],
+      "table": {
+        "head": [
+          "Célpont",
+          "Pont"
+        ],
+        "rows": [
+          [
+            "👾 Tintahal (felső sor)",
+            "30"
+          ],
+          [
+            "🦀 Rák (középső sorok)",
+            "20"
+          ],
+          [
+            "🐙 Polip (alsó sorok)",
+            "10"
+          ],
+          [
+            "🛸 Piros UFO",
+            "100"
+          ],
+          [
+            "🏆 Bónusz a hullámért",
+            "100"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Védelmi rangok",
+      "table": {
+        "head": [
+          "Rang",
+          "Pont"
+        ],
+        "rows": [
+          [
+            "🚀 Első lövés",
+            "100 alatt"
+          ],
+          [
+            "👾 Támadóvadász",
+            "100–299"
+          ],
+          [
+            "🛡️ Földvédő",
+            "300–599"
+          ],
+          [
+            "🏆 Űrász",
+            "600–999"
+          ],
+          [
+            "💎 Galaxisőr",
+            "1 000–1 499"
+          ],
+          [
+            "👑 Támadóűző bajnok",
+            "1 500 vagy több"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "A játék, amely lázba hozta a világot",
+      "p": [
+        "A Space Invaders 1978-ban jelent meg Japánban a Taitótól, Tomohiro Nishikado tervezésében. Az egyik első lövöldözős játék volt, ahol egy álló képernyőt egy csapatként mozgó ellenség töltött meg, és jelenséggé vált: megteltek vele a játéktermek, és a történet szerint Japánban hiány lett a 100 jenes érmékből, annyit dobtak a gépekbe.",
+        "Nishikado olyan gépre írta a játékot, amely alig bírt ennyi figurát mozgatni, és a híres gyorsulás véletlenül született: ahogy fogynak a támadók, a processzornak kevesebbet kell rajzolnia, így a többiek gyorsabban mozognak. Itt is így van. Egy hullám utolsó néhány támadója a leggyorsabb és a legveszélyesebb."
+      ]
+    },
+    {
+      "h": "Tippek a Föld védelméhez",
+      "ol": [
+        "Először az alsó sorokat lődd. Ők vannak a legközelebb a leszálláshoz, és egy üres oszlop utat nyit a felső sorokhoz.",
+        "Rés alatt állj, ne oszlop alatt. A lövedékek minden oszlop legalsó támadójától jönnek, ezért a legbiztosabb hely egy már kiürített oszlop alatt van.",
+        "Figyelj a szélekre. A támadók akkor lépnek egy sort lejjebb, amikor elérnek egy szélt. Minél keskenyebb az alakzat, annál később érnek oda, ezért érdemes korán kilőni a szélső oszlopokat.",
+        "Lesd az UFO-t. Gyorsan átrepül felül, és 100 pontot ér, többet három tintahalnál, de sose üldözd annyira, hogy belesétálj egy lövedékbe.",
+        "Célozz, ne szórj. Egyszerre csak három lövedéked lehet a képernyőn, a vaktában leadott lövések elvesznek. Várd meg, míg egy támadó a vonaladba ér, és akkor lőj.",
+        "Telefonon az egyik hüvelykujjaddal húzva mozogj, a másikkal nyomd a TŰZ gombot. Az ágyú követi az ujjadat, így lövés közben is mozoghatsz."
+      ]
+    },
+    {
+      "h": "További ügyességi játékok",
+      "p": [
+        "Ha egy másik gyors klasszikust keresel, próbáld ki ezeket: [[brick-breaker]] vagy [[whack-a-mole]]. Ha inkább repülnél, mint lőnél, szállj át a csövek között itt: [[flying-bird]]. Az összes gyors játékot az [[cat:arcade|ügyességi játékok]] között találod."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Hogyan mozgok és lövök?",
+          "A balra és jobbra nyíllal vagy az A és D billentyűvel mozogsz, vagy az ujjadat húzod a táblán. Lőni a Space-szel vagy a sárga TŰZ gombbal tudsz."
+        ],
+        [
+          "Hány életem van?",
+          "Három. Ha egy idegen lövedék eltalálja az ágyút, elveszítesz egyet, és az ágyú rövid védelemmel tér vissza, hogy ne találhassanak el kétszer egymás után."
+        ],
+        [
+          "Mi történik, ha a támadók leérnek?",
+          "A játéknak azonnal vége, akkor is, ha van még életed. Az alsó zöld vonal az utolsó védelmi vonal."
+        ],
+        [
+          "Miért gyorsulnak a támadók?",
+          "Mindig is így volt. Ahogy fogynak, a megmaradók gyorsabban lépkednek, és minden új hullám gyorsabban indul az előzőnél."
+        ],
+        [
+          "Mennyit ér a piros UFO?",
+          "100 pontot. Időnként gyorsan átrepül a képernyő tetején. Lődd le, amint tiszta a vonal."
+        ],
+        [
+          "Elmenti a rekordomat?",
+          "Igen. A rekordodat ez a böngésző menti ezen az eszközön, és a képernyő tetején, valamint a kezdőkártyán látod."
+        ],
+        [
+          "Ez a hivatalos Space Invaders?",
+          "Nem. Az Űrlénytámadás a saját játékunk, ehhez az oldalhoz készült, és egy klasszikus műfaj ihlette. Nem áll kapcsolatban a Taitóval, és a cég nem hagyta jóvá. A Space Invaders a tulajdonosának védjegye."
+        ]
+      ],
+      "h": "Kérdések"
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Hungarian players name this game; not checked against Hungarian portals or search data yet."
+}

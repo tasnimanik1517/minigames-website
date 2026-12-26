@@ -1,0 +1,77 @@
+{
+  "title": "Kő, papír, olló",
+  "aka": [
+    "kő papír olló",
+    "kő papír olló online",
+    "rock paper scissors",
+    "kő papír olló számítógép ellen"
+  ],
+  "seoTitle": "Kő, papír, olló – Játssz online a számítógép ellen",
+  "description": "Játssz kő, papír, ollót online egy számítógép ellen, amely kitanulja a szokásaidat, vagy egy baráttal online vagy egy eszközön. Letöltés nélkül.",
+  "tagline": "Túljársz egy tanuló számítógép eszén?",
+  "time": "1–3 perc",
+  "lede": "Kő, papír, olló egy olyan számítógép ellen, amely ki tudja tanulni a szokásaidat. Játssz végtelen köröket vagy meccset adott számú győzelemig, vagy add oda az eszközt egy barátodnak.",
+  "controls": [
+    [
+      "R, P vagy S",
+      "Kő, papír vagy olló"
+    ],
+    [
+      "Kattintás vagy koppintás",
+      "Lépés kiválasztása"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Szabályok",
+      "p": [
+        "Te és az ellenfeled is választotok: kő, papír vagy olló, aztán mindkét kéz látszik. A kő kicsorbítja az ollót, az olló elvágja a papírt, a papír becsomagolja a követ. Két egyforma lépés döntetlen.",
+        "Játssz végtelen köröket, vagy válaszd a beállításokban a „3-ból 2 győzelem” vagy az „5-ből 3 győzelem” módot. A számítógép ellen számolja a győzelmi sorozatodat és a leghosszabbat is."
+      ]
+    },
+    {
+      "h": "Irányítás",
+      "controls": true
+    },
+    {
+      "h": "Hogyan választ a számítógép",
+      "dl": [
+        [
+          "Könnyű",
+          "Teljesen véletlenszerűen választ, így minden lépésnek egyforma az esélye."
+        ],
+        [
+          "Normál",
+          "Néhány kör után észreveszi, melyik lépést használod a legtöbbet, és gyakran azt játssza, ami azt legyőzi."
+        ],
+        [
+          "Nehéz",
+          "Megjegyzi, mit szoktál játszani az utolsó egy-két lépésed után, és az ellenszerét játssza. Egy kis véletlent is kever bele, hogy őt se lehessen kiszámítani."
+        ]
+      ],
+      "p": [
+        "A „Nehéz” legyőzéséhez kerüld a mintákat. A leggyorsabban azt a szokást tanulja meg, ha győzelem után ismételsz, vagy ha mindig arra váltasz, ami az előző lépésedet verte volna."
+      ]
+    },
+    {
+      "h": "Játék egy baráttal",
+      "p": [
+        "Online játékhoz koppints a „Játék online” gombra, és küldd el a linket a barátodnak. Mindketten választotok, és egyikőtök sem látja a másikét, amíg mindketten nem választottatok. Aztán egyszerre fordulnak fel a kezek, és a pontszámot mindkettőtöknek számolja.",
+        "Egy eszközön válaszd a beállításokban a „2 játékos” módot. Az 1. játékos rákoppint egy lépésre, amely rejtve marad. Aztán a 2. játékos választ, és egyszerre látszik mindkét kéz."
+      ]
+    },
+    {
+      "h": "Honnan származik",
+      "p": [
+        "Kelet-Ázsiában évszázadok óta játszanak hasonló kézjátékokat. A világ nagy része által ismert változat Japánból terjedt el a 20. században, ahol jankennek hívják. Ma mindenhol gyors döntésekhez használják."
+      ]
+    },
+    {
+      "h": "További játékok, amelyeket érdemes kipróbálni",
+      "p": [
+        "Ha szeretsz túljárni a számítógép eszén, ez a természetes következő lépés: [[tic-tac-toe]]. Ha tiszta gyorsaságot akarsz, nézd meg, milyen gyorsan reagálsz: [[reaction-time-test]]. Továbbiakat a [[cat:two-player|2 személyes játékok]] között találsz."
+      ]
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Hungarian players name this game; not checked against Hungarian portals or search data yet."
+}

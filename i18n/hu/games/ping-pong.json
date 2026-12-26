@@ -1,0 +1,129 @@
+{
+  "title": "Pingpong",
+  "aka": [
+    "pong",
+    "pingpong online",
+    "asztalitenisz játék",
+    "ping pong játék",
+    "pingpong számítógép ellen"
+  ],
+  "seoTitle": "Pingpong – Ingyenes retró ütős játék számítógép ellen",
+  "description": "Játssz ingyen a Pingponggal: retró ütős párbaj a számítógép ellen. Juttasd el a labdát a CPU ütője mellett, és 7 ponttal megnyered a meccset.",
+  "tagline": "A retró ütős párbaj. Aki előbb eléri a 7 pontot, nyer.",
+  "time": "2 perc",
+  "lede": "A játék, amellyel minden elkezdődött: egy labda, két ütő és verseny 7 pontig. Te az asztal alját véded, a számítógép a tetejét, és minden labdamenet kicsit gyorsabb lesz. Húzd az ütődet, vagy irányítsd a nyilakkal, és küldd oda a labdát, ahol a számítógép nincs.",
+  "controls": [
+    [
+      "Húzd az egérrel vagy az ujjaddal",
+      "Az ütő mozgatása balra és jobbra"
+    ],
+    [
+      "Nyílbillentyűk vagy A / D",
+      "Az ütő csúsztatása"
+    ],
+    [
+      "Szünet gomb felül",
+      "A meccs megállítása egy pillanatra"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Hogyan kell pingpongozni",
+      "p": [
+        "Nyomd meg a „Meccs indítása” gombot, és a labda középről indul. Csúsztasd elé az ütődet, és pattintsd vissza a számítógép térfelére. Ha elmegy a számítógép ütője mellett, tiéd a pont, ha a tiéd mellett, az övé. Az nyeri a meccset, aki előbb eléri a 7 pontot.",
+        "A labda minden ütéssel gyorsul, így a labdamenetek szelíden indulnak, és kapkodással végződnek. Hogy merre megy tovább, az dönti el, hol éri az ütődet: középen egyenesen repül, a szélénél éles szögben lő ki. Ezzel célozhatod meg a sarkokat, ahová a számítógép nem ér oda."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Irányítás"
+    },
+    {
+      "h": "Hogyan számolódnak a pontok",
+      "p": [
+        "Minden labdamenet ponttal ér véget az egyik oldalnak. Nincsenek életek, és nincs második esély. A meccs egyenes verseny 7-ig, és az asztal közepén lévő tábla végig számol."
+      ],
+      "table": {
+        "head": [
+          "Mi történik",
+          "Pont"
+        ],
+        "rows": [
+          [
+            "A labda elmegy a számítógép ütője mellett",
+            "1 pont neked"
+          ],
+          [
+            "A labda elmegy a te ütőd mellett",
+            "1 pont a CPU-nak"
+          ],
+          [
+            "Aki előbb eléri a 7 pontot",
+            "Megnyeri a meccset"
+          ],
+          [
+            "Leghosszabb labdameneted",
+            "Az eredménykártyán látod"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Az első videojáték, amelyet mindenki ismert",
+      "p": [
+        "A Pongot az Atari adta ki 1972-ben, és ez volt az első videojáték, amely üzleti siker lett. Nolan Bushnell és Allan Alcorn gyakorlófeladatnak szánta, egy egyszerű asztalitenisz-játék két ütővel és egy négyzet alakú labdával. Az első prototípus, amelyet egy bárban állítottak fel a kaliforniai Sunnyvale-ben, annyi érmét gyűjtött, hogy napokon belül eldugult az érmetartója.",
+        "Azért működött, mert öt másodperc alatt bárki megértette: mozgasd az ütőt, üsd a labdát, ne engedd el magad mellett. Ettől az egyszerűségtől lett a Pong az egész játéktermi korszak mintája, és máig a legtisztább labdamenetes játék: nincsenek erősítések, nincsenek szintek, csak te, a labda és a túloldali ütő."
+      ]
+    },
+    {
+      "h": "Tippek a számítógép legyőzéséhez",
+      "ol": [
+        "Maradj középen, amíg a labda a számítógép térfelén van: onnan bármelyik sarkot időben eléred.",
+        "Az ütőd szélével célozz. A szélénél megütött labda meredek szögben száll, és ezzel a számítógép nehezen boldogul.",
+        "Ne kergesd a labdát, mozdulj korán. Azt nézd, merre tart, ne azt, hol van most.",
+        "Amikor gyorsul a labdamenet, kicsiket igazíts. A nagy mozdulatokkal túllősz a célon, és nyitva hagyod a térfeledet.",
+        "A számítógép visszahúzódik középre, amíg a labda feléd tart. A visszaütés után egy éles szögű labda rossz helyen kapja el."
+      ]
+    },
+    {
+      "h": "További ügyességi játékok",
+      "p": [
+        "Ha szeretsz labdát pattogtatni, bontsd le a falat itt: [[brick-breaker]], vagy tartsd a levegőben a madarat itt: [[flying-bird]]. Ha gyorsabb reflexpróbát keresel, itt a helyed: [[dino-runner]]. Az összeset az [[cat:arcade|ügyességi játékok]] között találod."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Hogyan mozgatom az ütőt?",
+          "Húzd az egérrel vagy az ujjaddal bárhol az asztalon, vagy használd a balra és jobbra nyilat (az A és a D is működik)."
+        ],
+        [
+          "Hány ponttal lehet megnyerni a meccset?",
+          "Az nyer, aki előbb eléri a 7-et. Életek nincsenek, minden labdamenet ponttal ér véget."
+        ],
+        [
+          "Gyorsul a labda?",
+          "Igen. Minden ütéstől kicsit gyorsabb lesz, így a hosszú labdamenetek igazi reflexpróbává válnak."
+        ],
+        [
+          "Célozhatok a labdával?",
+          "Igen. Az számít, hol éri az ütődet: középről egyenesen megy, a széléről éles szögben."
+        ],
+        [
+          "Elmenti a győzelmeimet?",
+          "Igen. A megnyert meccseidet ez a böngésző menti ezen az eszközön, és a képernyő tetején látod őket."
+        ],
+        [
+          "Megállíthatom a meccset?",
+          "Igen. A szünet gomb a levegőben állítja meg a labdát, és a játék magától is megáll, ha másik lapra vagy alkalmazásra váltasz."
+        ],
+        [
+          "Ez a hivatalos Pong?",
+          "Nem. A Pingpong a saját játékunk, ehhez az oldalhoz készült, és egy klasszikus műfaj ihlette. Nem áll kapcsolatban az Atarival, és a cég nem hagyta jóvá. A Pong a tulajdonosának védjegye."
+        ]
+      ],
+      "h": "Kérdések"
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Hungarian players name this game; not checked against Hungarian portals or search data yet."
+}

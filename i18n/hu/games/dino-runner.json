@@ -1,0 +1,174 @@
+{
+  "title": "Dínófutás",
+  "aka": [
+    "dínós játék",
+    "chrome dínó",
+    "dinoszauruszos játék",
+    "t-rex játék",
+    "dínó internet nélkül"
+  ],
+  "seoTitle": "Dínófutás – Játssz a klasszikus dínós játékkal online",
+  "description": "Játssz ingyen a Dínófutással: rohanj a sivatagban, ugord át a kaktuszokat, és guggolj le a pterodaktiluszok alatt. Meddig jut a dínód?",
+  "tagline": "Kaktusznál ugorj, madárnál guggolj: meddig fut a dínód?",
+  "time": "2 perc",
+  "lede": "A végtelen futás klasszikusa a böngésződben. Egy kis zöld dínó rohan egy napos sivatagban, amelynek sosincs vége, és te csak ugrasz és guggolsz. Az utat kaktuszok állják el: ugord át őket. A pterodaktiluszok fejmagasságban csapnak le: az alacsonyak alatt guggolj le, a magasak alatt fuss tovább. Könnyű kocogással indul, és 100 pontonként gyorsul, így a futás vége mindig botlás. A kérdés csak az, meddig jutsz előtte.",
+  "controls": [
+    [
+      "Space, felfelé nyíl vagy koppintás a játékra",
+      "Átugrod a kaktuszokat"
+    ],
+    [
+      "Lefelé nyíl vagy S, vagy tartsd a GUGGOLJ gombot",
+      "Leguggolsz az alacsony pterodaktiluszok alatt"
+    ],
+    [
+      "UGORJ gomb (jobb alul)",
+      "Ugrás telefonon"
+    ],
+    [
+      "GUGGOLJ gomb (bal alul)",
+      "Guggolás telefonon"
+    ],
+    [
+      "Szünet gomb felül",
+      "Játék szüneteltetése (lapváltáskor magától is megáll)"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Hogyan kell játszani a Dínófutással",
+      "p": [
+        "Nyomd meg az „Indulhat a futás” gombot, és a dínó magától nekiiramodik. Nem kormányozod, csak ugrasz és guggolsz. Koppints a játékra, nyomj Space-t, vagy használd a nagy UGORJ gombot. Egy ugrás átvisz egy kaktuszon vagy kaktuszcsoporton, de minél magasabb, annál tovább vagy a levegőben. Egyetlen kaktusznál ezért későn és röviden, széles csoportnál korán koppints.",
+        "A pterodaktiluszok két magasságban repülnek. Az alacsony fejmagasságban jön: tartsd lenyomva a lefelé nyilat vagy a GUGGOLJ gombot, és a dínó lelapul, míg a madár elhúz. A magas a dínó feje fölött száll, úgyhogy csak fuss tovább alatta. A pontszámod a megtett távolság, méterenként egy pont, 100 pontonként fanfárral."
+      ]
+    },
+    {
+      "h": "Irányítás",
+      "controls": true
+    },
+    {
+      "h": "Pontok és sebesség",
+      "p": [
+        "Minden megtett méter egy pont, így a 250 pont 250 métert jelent. Nincsenek érmék és erősítések, az egyetlen jutalom a távolság, az egyetlen ellenség a sebesség. A dínó könnyű kocogással indul, és a pontszámoddal gyorsul: 100 pontnál körülbelül 20%-kal gyorsabb, mint az elején, 700 pontnál pedig teljes sprintben fut, majdnem két és félszeres kezdősebességgel.",
+        "A játék abban a pillanatban véget ér, amikor kaktuszhoz vagy madárhoz érsz. Nincs második esély és nincs pajzs. A legjobb távolságodat viszont ez a böngésző megőrzi, így minden futás egy esély, hogy megdöntsd."
+      ],
+      "table": {
+        "head": [
+          "Pontszám",
+          "Sebesség"
+        ],
+        "rows": [
+          [
+            "0 pont",
+            "1,0× (könnyű kocogás)"
+          ],
+          [
+            "100 pont",
+            "Körülbelül 1,2×"
+          ],
+          [
+            "300 pont",
+            "Körülbelül 1,6×"
+          ],
+          [
+            "500 pont",
+            "Körülbelül 2,1×"
+          ],
+          [
+            "700 pont és afölött",
+            "2,5× (teljes sprint)"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Dínójelvények",
+      "table": {
+        "head": [
+          "Jelvény",
+          "Pont"
+        ],
+        "rows": [
+          [
+            "🦕 Frissen kikelt dínó",
+            "100 alatt"
+          ],
+          [
+            "🌵 Kaktuszkerülő",
+            "100–299"
+          ],
+          [
+            "🏃 Gyors futó",
+            "300–599"
+          ],
+          [
+            "💨 Sivatagi szélvész",
+            "600–999"
+          ],
+          [
+            "🏆 Dínóbajnok",
+            "1 000–1 499"
+          ],
+          [
+            "👑 T-Rex-legenda",
+            "1 500 vagy több"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "A böngészőből a sivatagba",
+      "p": [
+        "A futó dinoszaurusz a Chrome offline játékaként kezdte: ha a Google böngészőjének megszakadt a kapcsolata, a hibaoldalon megjelent egy kis pixeles T-Rex, és a Space megnyomására elindult egy fekete-fehér sivatagban. 2014-ben került be, és 2018-ban a Google azt mondta, havonta 270 milliószor játszanak vele, többnyire olyanok, akiknek épp elment az internetük.",
+        "Az ötlet azért ragadt meg, mert a szabály egyetlen mondat: kaktusznál ugorj, madárnál guggolj. Nincs oktatás, nincsenek megtanulandó gombok, nem kell életeket számolni, csak időzíteni. Ez a változat megtartja a szabályt, és színt ad hozzá: napos sivatagot, zöld kaktuszokat, lila pterodaktiluszokat és egy dínót, amely kicsit több egyéniséggel guggol, ugrik és botlik, mint a pixeles eredeti."
+      ]
+    },
+    {
+      "h": "Tippek, hogy messzebb fuss",
+      "ol": [
+        "Későn ugorj, ne korán. Ha túl messziről ugrasz, a kaktusz tetején landolsz. Várd meg, míg közel ér, és akkor koppints.",
+        "Az alacsony madaraknál guggolj, ne ugorj. Az alacsony pterodaktilusz fejmagasságban repül, és a futások többsége úgy ér véget, hogy beleugranak.",
+        "A magas madarak alatt fuss át. Ha egy madár jóval a dínó feje fölött száll, menj tovább. Ha ugrasz, csak azt kockáztatod, hogy a következő kaktuszra érkezel.",
+        "Figyeld a rést egy csoport után. Az akadályok csoportosan jönnek, és a második kaktusz gyakran közelebb van, mint az első. Érkezz meg, és azonnal ugorj újra.",
+        "Telefonon két hüvelykujjal játssz. A bal tartja a GUGGOLJ, a jobb nyomja az UGORJ gombot, így egy kaktusz utáni alacsony madár sem lep meg.",
+        "Maradj nyugodt, ahogy gyorsul. A játék gyorsabb lesz, de az ugrások magassága nem változik. Az 1,0× sebességnél megtanult időzítés 2,0× sebességnél is működik, csak hamarabb jön."
+      ]
+    },
+    {
+      "h": "További ügyességi játékok",
+      "p": [
+        "Ha egy másik gyors klasszikust keresel, próbáld ki ezeket: [[flying-bird]] vagy [[sky-jump]]. Ha inkább a célzásodat tennéd próbára, mint az időzítésedet, lőj buborékokat itt: [[bubble-pop]]. Az összes gyors játékot az [[cat:arcade|ügyességi játékok]] között találod."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Hogyan ugrom?",
+          "Nyomj Space-t, felfelé nyilat vagy W-t a billentyűzeten, koppints a játékra, vagy nyomd meg telefonon a nagy zöld UGORJ gombot. A dínó csak a földről ugrik, a levegőben nincs dupla ugrás."
+        ],
+        [
+          "Hogyan guggolok le egy madár alatt?",
+          "Tartsd lenyomva a lefelé nyilat vagy az S-t a billentyűzeten, illetve a GUGGOLJ gombot telefonon. A dínó addig lapul, míg el nem engeded. Guggolni csak az alacsony pterodaktiluszoknál kell, a magasak úgyis a dínó feje fölött szállnak."
+        ],
+        [
+          "Át kell ugrani a magas madarakat?",
+          "Nem. A magas pterodaktilusz a dínó feje fölött száll, csak fuss tovább alatta. Guggolni csak az alacsony madaraknál, ugrani csak a kaktuszoknál kell."
+        ],
+        [
+          "Milyen gyors lesz?",
+          "A dínó könnyű kocogással indul, és a pontszámoddal gyorsul: 100 pontnál körülbelül 20%-kal gyorsabb, 700 pont fölött akár két és félszeres kezdősebességű. Az ugrások végig ugyanolyan magasak."
+        ],
+        [
+          "Mi történik, ha kaktusznak megyek?",
+          "A futás azonnal véget ér, és az eredménykártyán látod a távolságodat. A rekordodat ez a böngésző menti, így a következő futásnál megdöntheted."
+        ],
+        [
+          "Elmenti a rekordomat?",
+          "Igen. A rekordodat ez a böngésző menti ezen az eszközön, és a képernyő tetején, valamint a kezdőkártyán látod."
+        ]
+      ],
+      "h": "Kérdések"
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Hungarian players name this game; not checked against Hungarian portals or search data yet."
+}

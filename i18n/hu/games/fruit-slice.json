@@ -1,0 +1,165 @@
+{
+  "title": "Gyümölcsszeletelő",
+  "aka": [
+    "fruit ninja",
+    "gyümölcsvágós játék",
+    "gyümölcsszeletelő játék",
+    "gyümölcsnindzsa",
+    "fruit slice"
+  ],
+  "seoTitle": "Gyümölcsszeletelő – Ingyenes gyümölcsvágós játék online",
+  "description": "Játssz ingyen a Gyümölcsszeletelővel: lédús gyümölcsök repülnek fel, húzd végig rajtuk az ujjad. Három élet, dupla pontos kombók és bombák.",
+  "tagline": "Húzd. Szeleteld. Ne érj a bombákhoz.",
+  "time": "1 perc",
+  "lede": "A leglédúsabb ügyességi játék a böngésződben. Görögdinnyék, narancsok, almák és kivik repülnek fel a vágódeszkáról, a penge pedig az ujjad. Húzd végig rajtuk, hogy félbevágd őket. Három vagy több egyetlen húzással dupla pontos kombó. De vigyázz: ha elszalasztasz egy gyümölcsöt, elveszítesz egy életet, és egy bomba érintése is egybe kerül. Három életed van, úgyhogy minden húzás számítson.",
+  "controls": [
+    [
+      "Húzd az ujjad vagy az egeret a gyümölcsön",
+      "Félbevágod pontokért"
+    ],
+    [
+      "Szünet gomb felül",
+      "Kör szüneteltetése (lapváltáskor magától is megáll)"
+    ],
+    [
+      "„Szeletelj újra” gomb",
+      "Új kör indítása"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Hogyan kell játszani a Gyümölcsszeletelővel",
+      "p": [
+        "Nyomd meg az „Indulhat a szeletelés” gombot, és a gyümölcsök elkezdenek felrepülni a tábla aljáról. Húzd végig az ujjad vagy az egeret egy gyümölcsön, hogy 10 pontért félbevágd. A gyümölcsök ívben emelkednek, és visszahullanak, így amelyiket kihagyod, leesik a tábláról, és elviszi a három életed egyikét. Kivétel az első tíz másodperc: a bemelegítésben az elszalasztott gyümölcs semmibe sem kerül, hogy előbb megtanuld a mozdulatot.",
+        "A gyümölcsök közé bombák is keverednek. Feketék, kerekek és szikráznak. Soha ne húzz át rajtuk, mert egy bomba érintése is egy életbe kerül. Ha mind a három elfogyott, látod a pontszámodat, a felszeletelt gyümölcsök számát és a legjobb kombódat."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Irányítás"
+    },
+    {
+      "h": "Pontok, kombók és életek",
+      "p": [
+        "Minden gyümölcs magában 10 pontot ér. Szelj fel hármat vagy többet egyetlen húzással, és mindegyik 20-at ér. Így születnek a nagy pontszámok. Egy hosszú húzás egy gyümölcscsoporton át sokkal többet ér, mint három óvatos kis vágás.",
+        "Három élettel indulsz. Egy vágatlanul leeső gyümölcs egy életbe kerül, ahogy egy véletlenül elvágott bomba is. A maguktól leeső bombák semmibe sem kerülnek, úgyhogy ha kétségeid vannak, hagyd leesni a bombát."
+      ],
+      "table": {
+        "head": [
+          "Esemény",
+          "Mi történik"
+        ],
+        "rows": [
+          [
+            "🍉 Egy gyümölcs felszeletelése",
+            "+10 pont"
+          ],
+          [
+            "🔪 3+ gyümölcs egy húzással",
+            "gyümölcsönként +20 (kombó)"
+          ],
+          [
+            "⬇️ Vágatlanul leeső gyümölcs",
+            "Egy élet elvész (a 10 másodperces bemelegítésben nem)"
+          ],
+          [
+            "💣 Vágatlanul leeső bomba",
+            "Semmi, hagyd leesni"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Szeletelő rangok",
+      "table": {
+        "head": [
+          "Rang",
+          "Pont"
+        ],
+        "rows": [
+          [
+            "🌱 Első szelet",
+            "100 alatt"
+          ],
+          [
+            "🍊 Gyümölcsrajongó",
+            "100–249"
+          ],
+          [
+            "🔪 Mesterlövész",
+            "250–499"
+          ],
+          [
+            "🍉 Szeletelőmester",
+            "500–799"
+          ],
+          [
+            "⚡ Pengemester",
+            "800–1 199"
+          ],
+          [
+            "👑 Szeletelőbajnok",
+            "1 200 vagy több"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "A játéktermi gépektől az érintőképernyőig",
+      "p": [
+        "A gyümölcsszeletelés 2010-ben lett őrület, amikor a Fruit Ninja megjelent telefonra, és egy egyszerű ötletből, húzd végig és vágd el, minden idők egyik legtöbbet letöltött mobiljátékát csinálta. A titka az érzés volt: egy léfröccsenéssel kettéváló gyümölcs olyan jóleső, amilyen egy gombnyomás sosem lehet.",
+        "Az ötletet azóta számtalan szeletelős játék másolta, mert semmi magyarázat nem kell hozzá: aki vágott már fel almát, azonnal érti. A mi változatunk megtartja az egymozdulatos szabályt, kombót ad a több egyszerre felvágott gyümölcsért, a bombát pedig meghagyja annak az egyetlen dolognak, amihez sosem szabad hozzáérni."
+      ]
+    },
+    {
+      "h": "Tippek több felszeletelt gyümölcshöz",
+      "ol": [
+        "Várd ki a csoportokat. A gyümölcsök hullámokban jönnek, és egy húzás három gyümölcsön át mindegyikért dupla pont. A türelem többet ér, mint a gyors kis vágások.",
+        "Az ív mentén húzz, ne a gyümölcsre. Egy hosszú átlós mozdulat a képernyő közepén egyszerre több magasságban kap el gyümölcsöket.",
+        "Hagyd leesni a bombákat. A tábláról leeső bomba semmibe sem kerül, úgyhogy sose hajszolj olyan gyümölcsöt, amely mellett bomba van.",
+        "Az ív teteje közelében vágj. A gyümölcs ott lelassul, és egy pillanatig szinte lóg: akkor a legkönnyebb egyszerre kettőt-hármat elkapni.",
+        "Telefonon az egyik kezeddel tartsd a készüléket, a másik ujjával húzz. A rövid pöccintések gyorsabbak és pontosabbak, mint a hosszú húzások."
+      ]
+    },
+    {
+      "h": "További ügyességi játékok",
+      "p": [
+        "Ha egy másik gyors klasszikust keresel, csapj a vakondokra itt: [[whack-a-mole]]. Ha inkább másznál, mint szeletelnél, pattogj fel az égig itt: [[sky-jump]]. Az összes gyors játékot az [[cat:arcade|ügyességi játékok]] között találod."
+      ]
+    },
+    {
+      "h": "Kérdések",
+      "faq": [
+        [
+          "Hogyan szeletelem fel a gyümölcsöt?",
+          "Húzd végig rajta az ujjad vagy az egeret. A fehér pengecsík mutatja, merre jártál, és amit keresztez, azt elvágja."
+        ],
+        [
+          "Hány pontot ér egy gyümölcs?",
+          "Magában 10 pontot. Ha egy húzással hármat vagy többet szelsz fel, mindegyik 20 pontot ér."
+        ],
+        [
+          "Mi történik, ha elszalasztok egy gyümölcsöt?",
+          "Leesik a tábláról, és elveszíted a három életed egyikét, kivéve az első tíz másodpercben, a bemelegítésnél, amikor semmibe sem kerül. A leeső bombák sosem visznek el életet."
+        ],
+        [
+          "Mi történik, ha elvágok egy bombát?",
+          "Elveszítesz egy életet, a képernyő pirosan felvillan, és a kör folytatódik. Ha mind a három életed elfogy, a körnek vége."
+        ],
+        [
+          "Hány életem van?",
+          "Három. Egyet elveszítesz minden vágatlanul leeső gyümölcsnél és minden bombánál, amelyhez hozzáérsz."
+        ],
+        [
+          "Elmenti a rekordomat?",
+          "Igen. A rekordodat ez a böngésző menti ezen az eszközön, és a képernyő tetején, valamint a kezdőkártyán látod."
+        ],
+        [
+          "Meg tudom állítani a játékot?",
+          "Igen. Használd a felső szünet gombot. A kör magától is megáll, ha másik lapra vagy alkalmazásra váltasz."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Hungarian players name this game; not checked against Hungarian portals or search data yet."
+}

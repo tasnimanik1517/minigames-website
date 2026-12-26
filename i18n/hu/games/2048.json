@@ -1,0 +1,190 @@
+{
+  "title": "2048",
+  "aka": [
+    "2048 játék",
+    "számos kirakó",
+    "számegyesítő játék",
+    "2048 online",
+    "2048 magyarul"
+  ],
+  "seoTitle": "2048 – Játssz online ingyen a számos kirakóval",
+  "description": "Játssz a 2048-cal online ingyen: csúsztasd a drágaköveket, egyesítsd az egyforma számokat. 3×3, 4×4 és 5×5 tábla, visszavonás, letöltés nélkül.",
+  "tagline": "Csúsztasd, egyesítsd, és kovácsold ki a 2048-as drágakövet.",
+  "time": "5–20 perc",
+  "lede": "A csúsztatós számjáték drágakövekkel újragondolva. Minden egyesítés két egyforma kőből egy ritkábbat csinál, míg ki nem kovácsolod a szivárványszínű 2048-as gyémántot. Válassz 3×3-as, 4×4-es vagy 5×5-ös táblát, tartogass három visszavonást, és térj vissza a játékodhoz, amikor csak akarsz.",
+  "controls": [
+    [
+      "Nyílbillentyűk vagy WASD",
+      "Minden drágakő abba az irányba csúszik"
+    ],
+    [
+      "Húzás ujjal",
+      "Csúsztatás telefonon vagy táblagépen"
+    ],
+    [
+      "Húzás egérrel",
+      "Csúsztatás számítógépen billentyűk nélkül"
+    ],
+    [
+      "U vagy Ctrl+Z",
+      "Utolsó lépés visszavonása (játékonként három)"
+    ],
+    [
+      "N",
+      "Új játék indítása"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Hogyan kell játszani a 2048-cal",
+      "p": [
+        "Minden lépés a tábla összes drágakövét olyan messzire csúsztatja egy irányba, amennyire csak lehet. Ha két azonos számú kő összeütközik, egyetlen kővé olvadnak, amely az összegüket éri: két 8-asból 16-os lesz, két 16-osból pedig 32-es.",
+        "Minden lépés után új drágakő jelenik meg egy szabad mezőn. Általában 2-es, tízből egyszer 4-es. A tábla lassan megtelik, ezért az a lényeg, hogy gyorsabban csinálj helyet, mint ahogy elfogy. Ha már sem csúsztatni, sem egyesíteni nem lehet, a játéknak vége."
+      ]
+    },
+    {
+      "h": "Irányítás",
+      "controls": true
+    },
+    {
+      "h": "A drágakövek létrája",
+      "p": [
+        "Ebben a változatban minden számnak saját köve van, így a táblát a színekről is leolvasod, még a számjegyek előtt. Minél nagyobb a szám, annál fényesebb a ragyogás."
+      ],
+      "table": {
+        "head": [
+          "Szám",
+          "Drágakő"
+        ],
+        "rows": [
+          [
+            "2",
+            "Halvány akvamarin"
+          ],
+          [
+            "4",
+            "Menta"
+          ],
+          [
+            "8",
+            "Topáz"
+          ],
+          [
+            "16",
+            "Borostyán"
+          ],
+          [
+            "32",
+            "Rubin"
+          ],
+          [
+            "64",
+            "Rózsaszín spinell"
+          ],
+          [
+            "128",
+            "Arany"
+          ],
+          [
+            "256",
+            "Smaragd"
+          ],
+          [
+            "512",
+            "Zafír"
+          ],
+          [
+            "1024",
+            "Ametiszt"
+          ],
+          [
+            "2048",
+            "Szivárványgyémánt"
+          ],
+          [
+            "4096 és afölött",
+            "Ónix arany számokkal"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Három táblaméret",
+      "dl": [
+        [
+          "3×3 Kicsi",
+          "Csak kilenc mező, így minden lépés számít. Itt az 512-es zafír a cél, az 1024 pedig igazi teljesítmény."
+        ],
+        [
+          "4×4 Klasszikus",
+          "Az eredeti kihívás. Kovácsold ki a 2048-as gyémántot, aztán menj tovább a 4096-ért."
+        ],
+        [
+          "5×5 Nagy",
+          "Huszonöt mezőn van helyed kijavítani a hibákat. Kényelmes út a 2048-hoz, és jó tábla a sarokmódszer megtanulásához."
+        ]
+      ]
+    },
+    {
+      "h": "Stratégia, ami tényleg működik",
+      "p": [
+        "A legtöbb nyertes játék ugyanazt a tervet követi: tedd a legnagyobb követ az egyik sarokba, és soha ne engedd onnan elmozdulni."
+      ],
+      "ol": [
+        "Válassz egy sarkot, például a bal alsót, és főleg lefelé meg balra csúsztass, hogy a legnagyobb köved ott maradjon.",
+        "Építs csökkenő láncot az alsó sorban: a legnagyobb a sarokban, mellette a következő, és így tovább. Az egyesítések így dominóként futnak végig a láncon.",
+        "Tartsd tele az alsó sort. Ha rés van benne, egy jobbra csúsztatás kihúzhatja a sarokkövet a helyéről.",
+        "A harmadik irányt (ebben a példában a jobbot) akkor használd, ha muszáj, a negyediket (a felfelét) pedig kerüld, hacsak nincs más lépés.",
+        "A kis köveket egyesítsd korán. A szétszórt 2-esekkel és 4-esekkel teli tábla gyorsan megtelik.",
+        "Gondolkodj egy lépéssel előre: csúsztatás után egy új kő esik egy véletlen üres mezőre, és pont oda is kerülhet, ahol a legkevésbé akarod.",
+        "A három visszavonást tartogasd az igazi vészhelyzetekre, például ha egy kő a sarkodba kerül."
+      ]
+    },
+    {
+      "h": "Hány lépés és hány pont egy 2048",
+      "p": [
+        "Az új kövek 2-esek és 4-esek, átlagosan 2,2 értékkel, és minden lépés pontosan egyet ad. Ahhoz, hogy 2048-nyi érték egyetlen kőbe gyűljön, legalább körülbelül 930 lépés kell, a valóságban pedig több, mert mindig más kövek is vannak a táblán.",
+        "Minden egyesítés az új kő számát adja a pontszámodhoz. Ha egy 2048-as kő csupa 2-esből épül fel, az összes egyesítés pontosan 20 480 pontot ad. Ezért a 20 000 körüli pontszám általában azt jelenti, hogy közel a gyémánt."
+      ]
+    },
+    {
+      "h": "Honnan jött a 2048",
+      "p": [
+        "Az eredeti 2048-at az olasz fejlesztő, Gabriele Cirulli készítette, és 2014 márciusában tette közzé ingyen. Egy hétvége alatt írta meg, a csúsztatás és egyesítés ötlete pedig a Threes! című mobiljátékból származik, egy korábbi változaton, az 1024-en keresztül.",
+        "Heteken belül milliók játszottak vele, és a nyílt forráskódjából számtalan változat született. Ez itt megtartja a klasszikus szabályokat, és saját drágaköveket, három táblaméretet, visszavonást és mentett játékokat ad hozzá."
+      ]
+    },
+    {
+      "h": "További játékok, amelyeket érdemes kipróbálni",
+      "p": [
+        "Szereted az egyesítést? Ejts gyümölcsöket egy üvegbe, és növessz görögdinnyét itt: [[fruit-merge]], vagy tölts ki sorokat és oszlopokat itt: [[block-puzzle]]. Ha időnyomás nélküli feladványt keresel, válogasd szét a színes golyókat itt: [[ball-sort]]. További fejtörők a [[cat:puzzle|logikai játékok]] között."
+      ]
+    },
+    {
+      "h": "Kérdések",
+      "faq": [
+        [
+          "Véget ér a játék 2048-nál?",
+          "Nem. Ha kikovácsoltad a 2048-as gyémántot, ugyanazon a táblán folytathatod, és célba veheted a 4096-ot és még többet."
+        ],
+        [
+          "Elmenti a játékomat?",
+          "Igen. A folyamatban lévő játékodat és a rekordodat ez az eszköz táblaméretenként menti, így bezárhatod az oldalt, és később folytathatod."
+        ],
+        [
+          "Hogyan működik a visszavonás?",
+          "Játékonként három visszavonásod van. Mindegyik az utolsó lépésedet veszi vissza a pontjaival együtt. Kétszer egymás után nem vonhatsz vissza."
+        ],
+        [
+          "Miért 4-es jelent meg 2-es helyett?",
+          "Tízből egy új kő 4-es. Véletlenszerű, úgyhogy számolj vele."
+        ],
+        [
+          "Játszhatok billentyűzet nélkül?",
+          "Igen. Húzd az ujjad telefonon vagy táblagépen, vagy húzd az egeret a táblán."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Hungarian players name this game; not checked against Hungarian portals or search data yet."
+}

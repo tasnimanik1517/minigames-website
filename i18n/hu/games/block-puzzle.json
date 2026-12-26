@@ -1,0 +1,169 @@
+{
+  "title": "Blokkos kirakó",
+  "aka": [
+    "block puzzle",
+    "kockakirakó",
+    "blokk puzzle",
+    "kockás logikai játék",
+    "sortörlő játék"
+  ],
+  "seoTitle": "Blokkos kirakó – Ingyenes online játék időkorlát nélkül",
+  "description": "Játssz ingyen a Blokkos kirakóval: húzd a zselés blokkokat a táblára, tölts ki sorokat és oszlopokat, és építs kombókat. Időmérő és letöltés nélkül.",
+  "tagline": "Tölts ki egy sort, nézd, ahogy kipukkad, építs kombót.",
+  "time": "5–15 perc",
+  "lede": "Nyugodt kirakó kellemes pukkanásokkal. Egyszerre három zselés elemet kapsz. Tedd le őket, ahol elférnek, és minden teli sor vagy oszlop kipukkad, és helyet csinál. Nincs óra, nincs gravitáció, minden lépést nyugodtan végiggondolhatsz.",
+  "controls": [
+    [
+      "Húzz egy elemet",
+      "Felveszed a tálcáról, és leteszed a táblára"
+    ],
+    [
+      "Koppints egy elemre, majd a táblára",
+      "Lerakás húzás nélkül"
+    ],
+    [
+      "1, 2, 3",
+      "Elem kiválasztása billentyűzettel"
+    ],
+    [
+      "Nyílbillentyűk, majd Enter",
+      "A körvonal mozgatása és az elem lerakása"
+    ],
+    [
+      "Esc",
+      "Kiválasztott elem visszatétele"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Hogyan kell játszani a Blokkos kirakóval",
+      "p": [
+        "Három elem vár a tábla alatti tálcán. Húzd mindegyiket olyan helyre, ahol minden blokkja elfér. Az elemek nem forgathatók, tehát egy balra nyíló sarokelem mindig balra nyílik.",
+        "Ha egy sor vagy oszlop teljesen megtelik, eltűnik, és a mezői újra szabadok. Ha mind a három elemet leraktad, három újat kapsz. A játék akkor ér véget, ha a nálad lévő elemek egyike sem fér el sehol a táblán."
+      ]
+    },
+    {
+      "h": "Irányítás",
+      "controls": true
+    },
+    {
+      "h": "Pontozás",
+      "p": [
+        "Minden lerakott blokk egy pontot ér. Az igazi pontok a sorok törléséből jönnek, és több sor egyszerre sokkal többet ér, mint egyenként."
+      ],
+      "table": {
+        "head": [
+          "Mit csinálsz",
+          "8×8-as tábla",
+          "10×10-es tábla"
+        ],
+        "rows": [
+          [
+            "Egy elem lerakása",
+            "1 blokkonként",
+            "1 blokkonként"
+          ],
+          [
+            "1 sor törlése",
+            "80",
+            "100"
+          ],
+          [
+            "2 sor törlése egyszerre",
+            "240",
+            "300"
+          ],
+          [
+            "3 sor törlése egyszerre",
+            "480",
+            "600"
+          ],
+          [
+            "4 sor törlése egyszerre",
+            "800",
+            "1,000"
+          ],
+          [
+            "Az egész tábla kiürítése",
+            "+240 bónusz",
+            "+300 bónusz"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Kombók",
+      "p": [
+        "Törölj sorokat több egymást követő körben, és kombót építesz. A pontszámod melletti számláló mutatja, és minden lépcső a sorpontok felét adja még hozzá: a második egymás utáni törlés 1,5-szeres, a harmadik kétszeres, a negyedik két és félszeres, és így tovább.",
+        "Nem kell minden lerakásnál törölnöd. A kombó két törlés nélküli lerakást kibír, a harmadiknál ér véget. Így van időd előkészíteni a következő nagy törlést anélkül, hogy megszakadna a sorozatod."
+      ]
+    },
+    {
+      "h": "Tippek hosszú játékokhoz",
+      "ol": [
+        "Tarts nyitva valahol egy 3×3-as helyet. A nagy négyzet a legtöbb játék végzete.",
+        "A hosszú elemeknek is hagyj helyet: egy ötös szabad sor vagy oszlop biztonságba helyezi az 1×5-ös rudat.",
+        "Ne hagyj blokkokkal körbevett, magányos üres mezőket. Azokat csak az egyblokkos elem tölti ki.",
+        "A legkényelmetlenebb elemet rakd le először, amíg a táblán a legtöbb a lehetőség.",
+        "A sorokat a szélek és a sarkok közelében építsd, a közepet hagyd nyitva, hogy minden formának legyen helye.",
+        "A tálcán lévő szürke elem most sehol sem fér el. Törölj egy sort, mielőtt már csak szürke elemeid maradnak.",
+        "Készíts elő két sort, amely ugyanazzal az elemmel fejeződik be, és töröld őket együtt a dupla bónuszért."
+      ]
+    },
+    {
+      "h": "Két táblaméret",
+      "dl": [
+        [
+          "8×8 Klasszikus",
+          "Az alaptábla. Elég szűk ahhoz, hogy minden lerakás számítson, egy sor 80 pontot ér."
+        ],
+        [
+          "10×10 Nagy",
+          "Több hely a tervezésre és egy rossz osztás kiheverésére. A sorok hosszabbak, így minden törlés többet ér."
+        ]
+      ]
+    },
+    {
+      "h": "Igazságos osztások és mentett játékok",
+      "p": [
+        "Új hármas osztásakor a játék ellenőrzi, hogy legalább az egyik elem elférjen, így sosem veszítesz lejátszhatatlan osztás miatt. A 37 forma, az egyetlen blokktól a 3×3-as négyzetig, különböző gyakorisággal érkezik. A kis és közepes elemek a leggyakoribbak.",
+        "A tábládat, az elemeidet és a pontszámodat minden lépés után ez az eszköz menti, táblaméretenként külön, a rekordoddal együtt."
+      ]
+    },
+    {
+      "h": "Kirakó poliominókból",
+      "p": [
+        "A játék minden eleme poliominó: élükkel összeillesztett négyzetekből álló alakzat. A nevet Solomon Golomb matematikus adta 1953-ban, és később egy egész könyvet írt róluk. A dominó két négyzetből áll, a triominó háromból, a tetrominó négyből, a pentominó ötből.",
+        "Az olyan nyomtatott feladványok, ahol poliominókkal kell kitölteni egy rácsot, régóta léteznek. Az, hogy egyenként rakod le őket, és törlöd a teli sorokat, újabb ötlet, amely telefonon lett népszerű, mert bármelyik lépés után megállhatsz, és később folytathatod."
+      ]
+    },
+    {
+      "h": "További játékok, amelyeket érdemes kipróbálni",
+      "p": [
+        "Ha szereted összeilleszteni a dolgokat, próbáld ki utána ezt: [[2048]], vagy rendezd a színes csöveket itt: [[ball-sort]]. Ha játékosabb kedved van, keverj össze új dolgokat itt: [[endless-craft]]. A többit a [[cat:puzzle|logikai játékok]] között találod."
+      ]
+    },
+    {
+      "h": "Kérdések",
+      "faq": [
+        [
+          "Elforgathatom az elemeket?",
+          "Nem. A legtöbb ilyen játékhoz hasonlóan az elemek mindig olyanok maradnak, amilyennek a tálcán látod őket. Ezzel számolni is a feladvány része."
+        ],
+        [
+          "Van időkorlát?",
+          "Nincs. Annyit gondolkodsz egy lépésen, amennyit csak szeretnél."
+        ],
+        [
+          "Miért szürke az egyik elemem?",
+          "Jelenleg sehol sem fér el a táblán. Újra használható lesz, amint egy sor eltűnik, és hely nyílik."
+        ],
+        [
+          "Hogyan játszom telefonon?",
+          "Húzd az elemet az ujjaddal. Kicsit az ujjbegyed fölött lebeg, hogy lásd, hová kerül, és a mezők kivilágítanak, mielőtt elengeded."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Hungarian players name this game; not checked against Hungarian portals or search data yet."
+}
