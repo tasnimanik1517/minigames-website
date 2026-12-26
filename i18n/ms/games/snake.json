@@ -1,0 +1,112 @@
+{
+  "title": "Ular",
+  "aka": [
+    "permainan ular",
+    "ular nokia",
+    "snake",
+    "game ular klasik",
+    "cacing"
+  ],
+  "seoTitle": "Permainan Ular – Main Ular Klasik Percuma Dalam Talian",
+  "description": "Main permainan Ular percuma: ular yang nampak hidup di lantai hutan. Makan telur, jadi lebih panjang dan pecahkan rekod dengan leretan atau anak panah.",
+  "tagline": "Makan telur, jadi panjang, jangan gigit ekor sendiri.",
+  "time": "1–5 minit",
+  "lede": "Permainan Ular klasik dengan ular realistik di habitat asalnya: lantai hutan berumput yang dikelilingi batu. Leret atau guna kekunci anak panah, makan telur, dan lihat setiap satu bergerak di dalam badan ular. Skor terbaik disimpan pada peranti anda.",
+  "controls": [
+    [
+      "Kekunci anak panah atau WASD",
+      "Kemudikan ular"
+    ],
+    [
+      "Ketik atau leret",
+      "Kemudi di telefon atau tablet"
+    ],
+    [
+      "Space atau P",
+      "Jeda dan sambung"
+    ],
+    [
+      "Enter",
+      "Mulakan permainan baharu"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cara bermain Ular",
+      "p": [
+        "Bawa ular ke telur. Setiap telur bernilai satu mata dan memanjangkan ular satu ruas, dan anda boleh melihatnya bergerak di dalam badan selepas ditelan.",
+        "Ular tidak pernah berhenti bergerak, dan ia sedikit lebih laju dengan setiap telur. Permainan tamat apabila ia melanggar batu di tepi atau badannya sendiri."
+      ]
+    },
+    {
+      "h": "Kawalan",
+      "controls": true
+    },
+    {
+      "h": "Klasik atau Tanpa dinding?",
+      "dl": [
+        [
+          "Klasik",
+          "Papan dikelilingi batu. Sentuh dan permainan tamat. Ini cara bermain yang asal."
+        ],
+        [
+          "Tanpa dinding",
+          "Rumput tinggi menggantikan batu. Keluar di satu sisi dan anda muncul di sisi lain, jadi hanya ekor sendiri yang boleh menghentikan anda. Mod yang baik untuk berlatih larian panjang."
+        ]
+      ],
+      "p": [
+        "Setiap mod menyimpan skor terbaiknya sendiri, jadi anda boleh mencuba kedua-duanya tanpa kehilangan rekod."
+      ]
+    },
+    {
+      "h": "Telur emas",
+      "p": [
+        "Setiap telur ketujuh membawa telur emas dengan gelang di sekelilingnya. Gelang itu habis dalam kira-kira lima saat. Sampai tepat pada masanya untuk 5 mata bonus. Telur emas tidak memanjangkan ular, jadi berbaloi untuk melencong walaupun papan sesak."
+      ]
+    },
+    {
+      "h": "Petua untuk skor lebih tinggi",
+      "ul": [
+        "Rancang selekoh beberapa petak ke hadapan. Pada kelajuan tertinggi anda lambat bertindak balas, jadi sediakan setiap selekoh awal.",
+        "Apabila ular memanjang, bergerak dalam gelungan kemas di sepanjang tepi. Itu mengosongkan bahagian tengah untuk telur seterusnya.",
+        "Sebelum masuk ke celah sempit, pastikan ada jalan keluar.",
+        "Anda boleh menekan dua arah dengan cepat, seperti atas kemudian kanan, untuk pusingan rapat. Permainan mengingati kedua-duanya.",
+        "Jika perlu rehat, tekan Space. Permainan juga terjeda sendiri apabila anda menukar tab."
+      ]
+    },
+    {
+      "h": "Dari mana datangnya permainan Ular",
+      "p": [
+        "Ideanya bermula dengan permainan arked Blockade tahun 1976. Permainan ular menjadi popular di seluruh dunia pada tahun 1997 apabila Nokia memasukkannya ke dalam telefon bimbitnya, dan ia kekal menjadi permainan pantas kegemaran sejak itu."
+      ]
+    },
+    {
+      "h": "Lagi permainan untuk dicuba",
+      "p": [
+        "Suka permainan refleks pantas? Ketahui sepantas mana anda sebenarnya dalam [[reaction-time-test]], atau cuba cabaran lebih tenang dengan [[block-puzzle]]. Lagi permainan pantas ada dalam [[cat:arcade|permainan arked]] dan [[cat:classic|permainan klasik]]."
+      ]
+    },
+    {
+      "h": "Soalan",
+      "faq": [
+        [
+          "Bolehkah saya bermain Ular di telefon?",
+          "Ya. Ketik papan ke arah yang dikehendaki, atau leret di mana-mana untuk membelok. Ia berfungsi dalam mana-mana pelayar mudah alih moden."
+        ],
+        [
+          "Mengapa telur dan bukan epal?",
+          "Ular sebenar tidak makan buah, tetapi banyak yang makan telur. Versi ini berlatarkan habitat asal ular, jadi ia menggunakan makanan yang memang dicari ular."
+        ],
+        [
+          "Adakah skor tertinggi saya disimpan?",
+          "Skor terbaik disimpan dalam pelayar pada peranti ini, berasingan untuk setiap mod. Memadam data pelayar akan menghapuskannya."
+        ],
+        [
+          "Perlukah saya memuat turun apa-apa?",
+          "Tidak. Permainan berjalan dalam pelayar anda, tanpa apa-apa untuk dipasang dan tanpa akaun untuk dibuat."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Malay name chosen from general knowledge; not checked against Malay game portals."
+}

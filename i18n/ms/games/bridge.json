@@ -1,0 +1,131 @@
+{
+  "title": "Bridge & Itali",
+  "aka": [
+    "bridge",
+    "bridge kontrak",
+    "permainan kad bridge",
+    "bridge dalam talian",
+    "daun terup bridge",
+    "main bridge dengan kawan"
+  ],
+  "seoTitle": "Bridge & Itali – Permainan Kad Percuma, Sembang Suara",
+  "description": "Main bridge atau Itali percuma: bida, tentukan truf dan menang trik dengan rakan. Lawan komputer atau hingga 4 kawan dengan sembang suara, tanpa muat turun.",
+  "tagline": "Dua permainan kad berpasukan di satu meja: bida, truf, ambil trik.",
+  "time": "5–10 minit setiap pusingan kad",
+  "lede": "Dua permainan kad berpasukan klasik di satu meja hijau yang tenang. Dalam Bridge, anda dan rakan membida kontrak, kemudian cuba mengambil trik yang dijanjikan. Dalam Itali, anda melihat lima kad, membida berapa daripada 13 trik yang akan diambil pasukan anda, menentukan truf dan memainkan semua kad. Lawan komputer, atau hantar pautan dan main dalam talian dengan hingga tiga kawan, masing-masing di telefon atau komputer sendiri, sambil berbual melalui sembang suara.",
+  "controls": [
+    [
+      "Klik satu kad",
+      "Mainkannya (kad yang boleh dimainkan lebih terang)"
+    ],
+    [
+      "Ketik satu kad, kemudian ketik lagi",
+      "Mainkannya di telefon atau tablet"
+    ],
+    [
+      "Kotak bidaan",
+      "Pilih tahap, kemudian sut, atau Pas"
+    ],
+    [
+      "Tab, kemudian Enter",
+      "Pilih dan main kad dengan papan kekunci"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cara bermain Bridge",
+      "p": [
+        "Empat pemain duduk dalam dua pasukan: anda dan pemain di hadapan anda menentang dua pemain di kiri dan kanan. Semua kad dibahagikan, jadi setiap pemain memegang 13.",
+        "Mula-mula pembidaan. Setiap bida menyatakan berapa trik melebihi enam yang akan diambil pasukan anda dan sut yang menjadi truf, atau NT untuk tanpa truf. Setiap bida mesti lebih tinggi daripada yang sebelumnya, dan anda juga boleh pas, gandakan atau gandakan semula. Apabila tiga pemain pas berturut-turut, bida terakhir menjadi kontrak.",
+        "Kemudian permainannya: pemain di kiri pengisytihar mula dahulu, rakan pengisytihar membuka kadnya sebagai dummy, dan pengisytihar memainkan kedua-dua tangan. Semua orang mesti mengikut sut yang dimulakan jika boleh. Kad tertinggi sut itu memenangi trik, kecuali ada yang memainkan truf."
+      ]
+    },
+    {
+      "h": "Cara bermain Itali",
+      "p": [
+        "Itali ialah permainan mengambil trik secara berpasukan yang dimainkan di seluruh Asia Selatan. Giliran bergerak ke kanan. Semua orang mendapat lima kad dahulu, dan pembidaan bermula daripada lima kad itu.",
+        "Pemain selepas pembahagi mesti membuka dengan sekurang-kurangnya 7, iaitu bilangan trik daripada 13 yang dijanjikan pasukannya. Setiap pemain bergilir menaikkan bida atau pas, dan pemain yang pas keluar daripada pembidaan. Pembida tertinggi menentukan truf, semua orang mendapat lapan kad lagi, dan pembida memulakan trik pertama. Kesemua 13 trik dimainkan."
+      ]
+    },
+    {
+      "h": "Kawalan",
+      "controls": true
+    },
+    {
+      "h": "Pemarkahan",
+      "dl": [
+        [
+          "Bridge",
+          "Setiap pusingan dikira seperti bridge duplikat: mata trik untuk kontrak, bonus untuk part score, game, slam kecil dan slam besar, serta penalti apabila kontrak gagal. Siapa yang rentan berubah dari satu pusingan ke pusingan lain, mengikut urutan Chicago."
+        ],
+        [
+          "Itali",
+          "Jika pasukan pembida mengambil sekurang-kurangnya trik sebanyak bidanya, ia mendapat mata sebanyak itu; jika tidak, ia hilang sebanyak itu. Pasukan lain mesti mengambil sekurang-kurangnya 5 trik, atau hilang 5 mata. Pasukan pertama yang mencapai sasaran, 50 atau 100 mata, menang."
+        ]
+      ]
+    },
+    {
+      "h": "Mod permainan",
+      "dl": [
+        [
+          "Dengan komputer",
+          "Anda bermain dengan rakan komputer menentang dua pemain komputer. Komputer membida dengan gaya mudah dan semula jadi serta bermain dengan munasabah."
+        ],
+        [
+          "Dalam talian dengan kawan-kawan",
+          "Pilih 2, 3 atau 4 orang dan hantar pautan jemputan. Setiap orang bermain di peranti sendiri dan hanya melihat kad sendiri. Dua orang pertama menjadi rakan pasukan, dan komputer mengisi tempat kosong."
+        ],
+        [
+          "Sembang suara",
+          "Dalam permainan dalam talian, semua orang di meja boleh berbual melalui sembang suara. Pelayar meminta kebenaran mikrofon sekali, dan anda boleh senyapkan diri bila-bila masa."
+        ]
+      ]
+    },
+    {
+      "h": "Petua",
+      "ol": [
+        "Kira mata kad tinggi anda sebelum membida dalam Bridge: as 4, raja 3, permaisuri 2, jack 1. Kira-kira 12 mata cukup untuk membuka.",
+        "Mula dari sut terpanjang anda menentang kontrak tanpa truf, dan dari atas satu rentetan kad tinggi, seperti K-Q-J.",
+        "Dalam Itali, lihat berapa kad daripada satu sut yang ada dalam lima kad pertama. Tiga atau lebih daripada satu sut menjadi truf yang baik.",
+        "Jangan bida melebihi rakan anda dalam Itali tanpa kad yang kuat. Bida yang gagal merugikan pasukan anda sepenuhnya.",
+        "Perhatikan kad yang sudah keluar. Apabila kad tinggi satu sut sudah habis, kad kecil anda dalam sut itu menjadi pemenang."
+      ]
+    },
+    {
+      "h": "Lagi permainan untuk dicuba",
+      "p": [
+        "Untuk satu lagi permainan dalam talian dengan kawan dan sembang suara, cuba [[ludo]]. Lagi klasik ada dalam [[cat:board|permainan papan]]."
+      ]
+    },
+    {
+      "h": "Soalan",
+      "faq": [
+        [
+          "Bolehkah saya bermain Bridge dalam talian dengan kawan-kawan?",
+          "Ya. Pilih Main dalam talian, tentukan berapa orang yang akan menyertai, dan hantar pautan. Semua orang bermain di telefon atau komputer sendiri, dan komputer mengisi tempat kosong."
+        ],
+        [
+          "Bolehkah kami berbual sambil bermain?",
+          "Ya. Permainan dalam talian ada sembang suara untuk hingga empat orang. Ia berfungsi paling baik dengan Wi-Fi atau sambungan mudah alih yang stabil."
+        ],
+        [
+          "Bolehkah saya bermain menentang komputer?",
+          "Ya. Pilih Main dengan komputer. Anda mendapat seorang rakan komputer dan dua lawan komputer, dan boleh terus bermula."
+        ],
+        [
+          "Apakah Itali?",
+          "Permainan kad berpasukan yang dimainkan di Asia Selatan. Anda membida 7 hingga 13 trik selepas melihat lima kad, pembida tertinggi menentukan truf, dan pasukan pertama mencapai 50 atau 100 mata menang."
+        ],
+        [
+          "Adakah skor saya disimpan?",
+          "Menentang komputer, skor semasa permainan anda disimpan dalam pelayar, jadi anda boleh kembali kepadanya kemudian."
+        ],
+        [
+          "Adakah ia percuma?",
+          "Ya. Kedua-dua permainan percuma dalam pelayar di mana-mana telefon, tablet atau komputer, tanpa muat turun dan tanpa membuat akaun."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Same name in Malay; \"Itali\" is the plain translation of Italian."
+}

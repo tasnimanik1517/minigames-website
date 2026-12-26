@@ -1,0 +1,137 @@
+{
+  "title": "Ketuk Tikus Mondok",
+  "aka": [
+    "whack a mole",
+    "game ketuk tikus",
+    "pukul tikus tanah",
+    "permainan tikus mondok",
+    "ketuk tikus"
+  ],
+  "seoTitle": "Ketuk Tikus Mondok – Permainan Klasik Percuma",
+  "description": "Main Ketuk Tikus Mondok percuma: tikus muncul dari sembilan lubang selama 30 saat. Ketuk sebelum ia masuk semula dan kejar rekod semasa ia makin laju.",
+  "tagline": "Tiga puluh saat. Sembilan lubang. Berapa tikus anda boleh ketuk?",
+  "time": "1 minit",
+  "lede": "Klasik pesta ria dalam pelayar anda. Tikus mondok muncul dari sembilan lubang, tersengih kepada anda dan masuk semula, dan anda ada 30 saat untuk mengetuk sebanyak yang boleh. Mulanya lembut, akhirnya kelam-kabut: pada saat terakhir setiap tikus muncul kurang daripada setengah saat, dan dua boleh muncul serentak. Skor terbaik disimpan, jadi sentiasa ada seekor lagi untuk dikejar.",
+  "controls": [
+    [
+      "Ketik atau klik seekor tikus",
+      "Ketuk untuk satu mata"
+    ],
+    [
+      "Ketik atau klik lubang kosong",
+      "Tiada apa-apa berlaku, cuma dikira tersasar"
+    ],
+    [
+      "Butang jeda di bahagian atas",
+      "Jeda pusingan (juga terjeda sendiri jika anda menukar tab)"
+    ],
+    [
+      "Butang Main lagi",
+      "Mulakan pusingan baharu 30 saat"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cara bermain Ketuk Tikus Mondok",
+      "p": [
+        "Tekan Mula mengetuk dan perhatikan lubang. Seekor tikus muncul dari lubang rawak dan kekal sekejap, kurang daripada sesaat pada mulanya. Ketik atau klik sebelum ia masuk semula untuk satu mata. Ketik lubang kosong dan tiada apa-apa yang buruk berlaku: tiada penalti dan tiada masa yang hilang, cuma dikira tersasar apabila ketepatan anda dihitung pada akhirnya.",
+        "Pusingan berlangsung 30 saat, ditunjukkan di atas skrin. Apabila masa tamat anda melihat berapa tikus yang diketuk, ketepatan, berapa yang terlepas dan lencana untuk skor anda. Jika anda memecahkan rekod, skor baharu disimpan pada peranti ini."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kawalan"
+    },
+    {
+      "h": "Bagaimana pusingan makin laju",
+      "p": [
+        "Pada mulanya seekor tikus muncul kira-kira 950 milisaat, hampir sesaat penuh, dan hanya seekor pada satu masa. Makin lama pusingan berjalan, makin singkat masanya, sehingga dekat penghujung ia muncul bawah 500 milisaat dengan jeda pendek sebelum yang seterusnya.",
+        "Kira-kira 12 saat selepas mula, tikus berhenti bergilir: dua boleh muncul serentak di lubang berbeza, dan anda perlu memilih yang mana dahulu. Lima saat terakhir ditandai dengan jam yang bertukar merah, dan tiga yang terakhir berdetik kuat, jadi sediakan jari dan pandang lubang tengah, dari situ anda paling cepat sampai ke sudut."
+      ]
+    },
+    {
+      "h": "Lencana ketukan",
+      "table": {
+        "head": [
+          "Lencana",
+          "Tikus diketuk"
+        ],
+        "rows": [
+          [
+            "🌱 Anak Benih",
+            "Bawah 10"
+          ],
+          [
+            "🐾 Pengesan Tikus",
+            "10 hingga 14"
+          ],
+          [
+            "🔨 Pengetuk Cekap",
+            "15 hingga 19"
+          ],
+          [
+            "⚡ Tangan Pantas",
+            "20 hingga 24"
+          ],
+          [
+            "🏆 Pakar Tikus Mondok",
+            "25 hingga 29"
+          ],
+          [
+            "👑 Juara Ketuk Tikus",
+            "30 atau lebih"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Dari pesta ria ke pelayar",
+      "p": [
+        "Permainan ini bermula sebagai mesin di pesta ria dan pusat arked. Jepun sudah ada mesin memukul tikus pada pertengahan 1970-an, dan pada tahun 1976 Aaron Fechter dari Creative Engineering di Florida membina versi Amerika. Mesinnya, dengan tukul lembut dan tikus yang muncul dari sebaris lubang, tersebar ke karnival dan pusat arked di seluruh dunia.",
+        "Permainan ini memberi bahasa Inggeris satu ungkapan: orang mengatakan sesuatu masalah seperti whack-a-mole apabila membaikinya di satu tempat membuatnya muncul di tempat lain. Tikus di sini dibuat daripada piksel dan bukan mesin, dan jari anda ialah tukulnya, tetapi rasanya sama seperti yang dikejar pemain sejak 1976."
+      ]
+    },
+    {
+      "h": "Petua mengetuk lebih banyak tikus",
+      "ol": [
+        "Pandang lubang tengah dan lihat seluruh padang serentak. Anda lebih cepat mengesan pergerakan di tepi dengan penglihatan sisi daripada merenung satu lubang.",
+        "Pastikan jari atau tetikus sentiasa di atas padang dan sedia bergerak, bukan berehat di skrin atau meja.",
+        "Bergerak lurus dari lubang ke lubang dan ketik dengan yakin. Leretan melulu tersasar dan membazirkan saat tikus muncul.",
+        "Apabila dua tikus muncul, ketuk yang muncul dahulu: itulah yang akan masuk semula dahulu.",
+        "Di telefon, pegang peranti dengan sebelah tangan dan ketik dengan jari tangan yang satu lagi. Satu ibu jari sahaja terpaksa meregang terlalu jauh."
+      ]
+    },
+    {
+      "h": "Lagi permainan arked",
+      "p": [
+        "Untuk satu lagi ujian refleks, lihat secepat mana anda mengetik apabila isyarat tiba dalam [[reaction-time-test]]. Jika anda lebih suka mengemudi daripada mengetuk, makan telur dan jadi lebih panjang dalam klasik [[snake]]. Semua permainan pantas ada dalam [[cat:arcade|permainan arked]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Apa yang berlaku jika saya mengetik lubang kosong?",
+          "Tiada apa-apa yang buruk. Tiada penalti dan jam terus berjalan seperti biasa. Ketikan itu dikira tersasar, yang hanya menjejaskan angka ketepatan pada skrin keputusan."
+        ],
+        [
+          "Berapa lama satu pusingan?",
+          "30 saat. Jam di atas mengira detik, bertukar merah untuk lima saat terakhir, dan pusingan tamat di situ juga apabila mencapai sifar."
+        ],
+        [
+          "Adakah tikus benar-benar makin laju?",
+          "Ya. Seekor tikus muncul kira-kira 950 milisaat pada mulanya dan bawah 500 milisaat dekat penghujung, dan selepas kira-kira 12 saat dua tikus boleh muncul serentak."
+        ],
+        [
+          "Adakah skor terbaik saya disimpan?",
+          "Ya. Skor terbaik anda disimpan dalam pelayar ini pada peranti ini, dan dipaparkan di bahagian atas skrin serta pada kad mula."
+        ],
+        [
+          "Bolehkah saya menjeda pusingan?",
+          "Ya. Gunakan butang jeda di atas, dan pusingan juga terjeda sendiri jika anda beralih ke tab atau aplikasi lain, jadi jam tidak berjalan semasa anda tidak melihat."
+        ]
+      ],
+      "h": "Soalan"
+    }
+  ],
+  "nameNote": "Malay name chosen from general knowledge; not checked against Malay game portals."
+}

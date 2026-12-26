@@ -1,0 +1,138 @@
+{
+  "title": "Ludo",
+  "aka": [
+    "permainan ludo",
+    "ludo dalam talian",
+    "main ludo dengan kawan",
+    "ludo online",
+    "ludo lawan komputer",
+    "game ludo"
+  ],
+  "seoTitle": "Ludo Online dengan Kawan – Percuma, Tanpa Aplikasi",
+  "description": "Main Ludo dalam talian dengan kawan: hantar pautan, 2–4 pemain sertai di telefon sendiri dengan sembang suara. Tanpa aplikasi, tanpa daftar, atau lawan komputer.",
+  "tagline": "Baling enam, lumba keliling papan, bawa semua buah pulang.",
+  "time": "10–20 minit",
+  "lede": "Permainan papan keluarga yang semua orang membesar dengannya, percuma dalam pelayar anda. Baling dadu, keluarkan buah dengan angka enam, lumba mengelilingi papan dan bawa keempat-empatnya pulang sebelum orang lain. Mendarat di atas lawan untuk menghantarnya balik ke pangkalan, atau berlindung di atas bintang di mana tiada siapa boleh menyentuh anda. Lawan komputer, seorang atau tiga lawan, atau hulurkan telefon antara dua, tiga atau empat kawan pada satu peranti. Anda juga boleh bermain dalam talian dengan kawan, masing-masing di telefon sendiri, sambil berbual melalui sembang suara.",
+  "controls": [
+    [
+      "Ketik dadu, atau tekan Space",
+      "Baling dadu"
+    ],
+    [
+      "Ketik buah yang bercahaya",
+      "Gerakkan buah itu"
+    ],
+    [
+      "Kekunci 1 hingga 4",
+      "Pilih buah dengan papan kekunci"
+    ],
+    [
+      "P atau Esc",
+      "Jeda permainan"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cara bermain Ludo",
+      "p": [
+        "Setiap pemain ada empat buah yang menunggu di pangkalan berwarna di sudut papan. Pada giliran anda, baling dadu. Anda perlukan 6 untuk mengeluarkan buah ke petak mula berwarna; selepas itu setiap balingan menggerakkan satu buah ke hadapan sebanyak itu, ikut arah jam mengelilingi papan.",
+        "Apabila satu buah sudah mengelilingi papan, ia masuk ke lorong berwarna yang menuju ke tengah. Pemain pertama yang membawa keempat-empat buah ke segi tiga rumah di tengah menang."
+      ]
+    },
+    {
+      "h": "Kawalan",
+      "controls": true
+    },
+    {
+      "h": "Peraturan dalam permainan ini",
+      "ul": [
+        "Angka 6 mengeluarkan buah dari pangkalan, dan 6 sentiasa memberi satu balingan lagi.",
+        "Tiga kali 6 berturut-turut dan giliran anda tamat serta-merta.",
+        "Mendarat tepat di atas buah lawan untuk memakannya: ia balik ke pangkalan, dan anda mendapat satu balingan tambahan.",
+        "Petak mula berwarna dan bintang kelabu ialah petak selamat. Tiada siapa boleh dimakan di situ.",
+        "Anda perlukan angka yang tepat untuk sampai ke rumah. Jika balingan membawa buah melepasi tengah, buah itu tidak boleh bergerak.",
+        "Membawa buah pulang juga memberi satu balingan tambahan.",
+        "Jika tiada langkah yang sah, giliran beralih kepada pemain seterusnya."
+      ]
+    },
+    {
+      "h": "Mod permainan",
+      "dl": [
+        [
+          "Anda lawan komputer",
+          "Anda bermain merah menentang seorang pemain komputer kuning yang duduk bertentangan. Komputer bermain dengan munasabah: ia memakan apabila boleh dan menjaga keselamatan buahnya."
+        ],
+        [
+          "Anda lawan 3 komputer",
+          "Permainan penuh empat warna menentang tiga pemain komputer. Lebih banyak buah di papan bermakna lebih banyak makan-memakan dan lebih kecoh."
+        ],
+        [
+          "2, 3 atau 4 pemain",
+          "Semua orang bermain pada telefon, tablet atau komputer yang sama dan bergilir membaling. Warna titik di sebelah mesej menunjukkan giliran siapa."
+        ],
+        [
+          "Dalam talian dengan kawan-kawan",
+          "Buat pautan jemputan untuk 2, 3 atau 4 pemain dan hantar kepada kawan-kawan. Semua orang bermain di telefon atau komputer sendiri, dan anda boleh berbual dengan butang Sembang suara di atas permainan."
+        ]
+      ]
+    },
+    {
+      "h": "Petua menang Ludo",
+      "ol": [
+        "Keluarkan buah awal-awal. Dengan lebih banyak buah di papan, anda ada lebih banyak pilihan setiap balingan.",
+        "Jangan berhenti betul-betul di hadapan lawan. Buah yang satu hingga enam petak di hadapan lawan boleh dimakan pada balingan seterusnya.",
+        "Gunakan petak selamat. Bintang dan petak mula ialah tempat terbaik untuk menunggu.",
+        "Bahagikan risiko. Jika hanya satu buah dibawa mengelilingi papan, yang lain kekal terperangkap di pangkalan.",
+        "Makan bila-bila boleh, terutamanya buah yang hampir siap mengelilingi papan. Itu paling merugikan lawan.",
+        "Dekat rumah, fikirkan angka yang tepat. Simpan satu buah beberapa petak dari tengah supaya angka kecil masih berguna."
+      ]
+    },
+    {
+      "h": "Dari mana datangnya Ludo",
+      "p": [
+        "Ludo berasal daripada Pachisi, permainan lumba yang dimainkan di India sejak berabad-abad, dan terkenal dimainkan di papan gergasi di halaman istana dengan orang sebagai buahnya. Versi ringkas dengan dadu dan papan segi empat dipatenkan di England pada tahun 1896 dengan nama Ludo, daripada bahasa Latin yang bermaksud \"saya bermain\".",
+        "Hari ini ia antara permainan papan paling banyak dimainkan di dunia, terutamanya di Asia Selatan, dan turut menjadi kegemaran keluarga di Malaysia."
+      ]
+    },
+    {
+      "h": "Lagi permainan untuk dicuba",
+      "p": [
+        "Untuk satu lagi permainan papan dengan kawan pada satu skrin, cuba [[four-in-a-row]] atau [[tic-tac-toe]]. Lagi permainan untuk dua orang ada dalam [[cat:two-player|permainan 2 pemain]] dan lagi klasik dalam [[cat:board|permainan papan]]."
+      ]
+    },
+    {
+      "h": "Soalan",
+      "faq": [
+        [
+          "Bolehkah saya bermain Ludo dengan kawan-kawan?",
+          "Ya. Pilih Main dalam talian, buat pautan jemputan dan hantar kepada kawan-kawan, supaya setiap orang bermain di telefon atau komputer sendiri. Atau pilih 2, 3 atau 4 pemain dan bergilir pada peranti yang sama."
+        ],
+        [
+          "Bolehkah kami berbual sambil bermain?",
+          "Ya. Dalam permainan dalam talian, ketik Sembang suara di atas dan benarkan mikrofon. Suara anda terus dihantar antara peranti, percuma, tanpa aplikasi dan tanpa akaun, dan anda boleh senyapkan mikrofon bila-bila masa."
+        ],
+        [
+          "Bolehkah saya bermain Ludo menentang komputer?",
+          "Ya. Pilih untuk melawan seorang atau tiga pemain komputer. Komputer memakan buah anda apabila boleh, jadi berhati-hati."
+        ],
+        [
+          "Perlukah saya mendapat 6 untuk mula?",
+          "Ya. Buah hanya boleh keluar dari pangkalan dengan angka 6, dan setiap 6 memberi satu balingan lagi."
+        ],
+        [
+          "Petak mana yang selamat?",
+          "Petak mula berwarna dan petak yang ditandai bintang kelabu. Buah di petak selamat tidak boleh dimakan."
+        ],
+        [
+          "Adakah Ludo percuma di sini?",
+          "Ya. Ludo percuma dalam pelayar di mana-mana telefon, tablet atau komputer, tanpa muat turun dan tanpa membuat akaun."
+        ],
+        [
+          "Adakah ini permainan Ludo King yang rasmi?",
+          "Tidak. Ini versi kami sendiri bagi permainan papan tradisional itu, dibuat untuk laman ini. Ia tidak berkaitan dengan mana-mana aplikasi Ludo."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Same name in Malay."
+}

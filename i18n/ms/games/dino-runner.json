@@ -1,0 +1,174 @@
+{
+  "title": "Larian Dino",
+  "aka": [
+    "game dino",
+    "permainan dinosaur",
+    "dino chrome",
+    "dinosaur tanpa internet",
+    "t-rex lari"
+  ],
+  "seoTitle": "Larian Dino – Permainan Dinosaur Klasik Percuma",
+  "description": "Main Larian Dino percuma: berlari merentasi gurun, lompat kaktus dan tunduk di bawah pterodaktil. Makin lama makin laju. Sejauh mana dino anda?",
+  "tagline": "Lompat kaktus, tunduk bawah burung. Sejauh mana dino anda lari?",
+  "time": "2 minit",
+  "lede": "Klasik larian tanpa henti dalam pelayar anda. Dino hijau kecil memecut di gurun cerah yang tidak berpenghujung, dan kawalannya hanya lompat dan tunduk. Kaktus menghalang jalan, jadi lompat. Pterodaktil menyambar separas kepala, jadi tunduk di bawah yang rendah dan lari di bawah yang tinggi. Ia bermula dengan larian perlahan dan makin laju setiap 100 mata, jadi larian sentiasa berakhir dengan tersadung. Soalnya hanya sejauh mana anda sampai dahulu.",
+  "controls": [
+    [
+      "Space, anak panah atas, atau ketik permainan",
+      "Lompat melepasi kaktus"
+    ],
+    [
+      "Anak panah bawah atau S, atau tahan butang TUNDUK",
+      "Tunduk di bawah pterodaktil rendah"
+    ],
+    [
+      "Butang LOMPAT (kanan bawah)",
+      "Lompat di telefon"
+    ],
+    [
+      "Butang TUNDUK (kiri bawah)",
+      "Tunduk di telefon"
+    ],
+    [
+      "Butang jeda di bahagian atas",
+      "Jeda permainan (juga terjeda sendiri jika anda menukar tab)"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cara bermain Larian Dino",
+      "p": [
+        "Tekan Mula berlari dan dino terus berlari sendiri. Anda tidak mengemudinya, hanya lompat dan tunduk. Ketik permainan, tekan Space atau tekan butang besar LOMPAT untuk melompat. Satu lompatan melepasi satu kaktus atau serumpun, tetapi makin tinggi lompatan makin lama anda di udara. Jadi ketik lewat untuk satu kaktus dan awal untuk rumpun yang lebar.",
+        "Pterodaktil terbang pada dua ketinggian. Yang rendah menyambar separas kepala: tahan anak panah bawah atau butang TUNDUK dan dino merebahkan badan sehingga burung lalu. Yang tinggi terbang di atas kepala dino, jadi terus sahaja berlari. Skor anda ialah jarak larian, satu mata setiap meter, dengan bunyi kemenangan setiap 100 mata."
+      ]
+    },
+    {
+      "h": "Kawalan",
+      "controls": true
+    },
+    {
+      "h": "Mata dan kelajuan",
+      "p": [
+        "Setiap meter larian bernilai satu mata, jadi skor 250 bermakna 250 meter. Tiada syiling atau kuasa tambahan: ganjarannya hanya jarak, dan musuhnya hanya kelajuan. Dino bermula perlahan dan makin laju mengikut skor: pada 100 mata ia berlari kira-kira 20% lebih laju daripada permulaan, dan pada 700 mata ia memecut penuh, hampir dua kali setengah kelajuan asal.",
+        "Permainan tamat sebaik sahaja anda menyentuh kaktus atau burung. Tiada peluang kedua dan tiada perisai, tetapi jarak terbaik anda disimpan dalam pelayar ini, jadi setiap larian ialah peluang untuk memecahkannya."
+      ],
+      "table": {
+        "head": [
+          "Skor",
+          "Kelajuan"
+        ],
+        "rows": [
+          [
+            "0 mata",
+            "1.0×, larian perlahan"
+          ],
+          [
+            "100 mata",
+            "Kira-kira 1.2×"
+          ],
+          [
+            "300 mata",
+            "Kira-kira 1.6×"
+          ],
+          [
+            "500 mata",
+            "Kira-kira 2.1×"
+          ],
+          [
+            "700 mata dan lebih",
+            "2.5×, pecutan penuh"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Lencana dino",
+      "table": {
+        "head": [
+          "Lencana",
+          "Mata"
+        ],
+        "rows": [
+          [
+            "🦕 Anak Dino",
+            "Bawah 100"
+          ],
+          [
+            "🌵 Pengelak Kaktus",
+            "100 hingga 299"
+          ],
+          [
+            "🏃 Pelari Laju",
+            "300 hingga 599"
+          ],
+          [
+            "💨 Pelari Gurun",
+            "600 hingga 999"
+          ],
+          [
+            "🏆 Juara Dino",
+            "1,000 hingga 1,499"
+          ],
+          [
+            "👑 Lagenda T-Rex",
+            "1,500 atau lebih"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Dari pelayar ke gurun",
+      "p": [
+        "Dinosaur yang berlari ini bermula sebagai permainan luar talian Chrome: apabila pelayar Google terputus sambungan, seekor T-Rex piksel kecil muncul di halaman ralat, dan menekan Space membuatnya berlari di gurun hitam putih. Ia ditambah pada tahun 2014, dan pada tahun 2018 Google berkata ia dimainkan 270 juta kali sebulan, kebanyakannya oleh orang yang internetnya baru terputus.",
+        "Idea ini kekal kerana peraturannya muat dalam satu ayat: lompat kaktus, tunduk bawah burung. Tiada tutorial, tiada butang untuk dihafal, tiada nyawa untuk dikira, hanya ketepatan masa. Versi ini mengekalkan peraturan itu dan menambah warna: gurun cerah, kaktus hijau, pterodaktil ungu dan dino yang tunduk, melompat dan tersadung dengan lebih banyak karakter."
+      ]
+    },
+    {
+      "h": "Petua untuk berlari lebih jauh",
+      "ol": [
+        "Lompat lewat, bukan awal. Lompatan dari terlalu jauh membuat anda mendarat di atas kaktus. Tunggu sehingga ia dekat, kemudian ketik.",
+        "Tunduk di bawah burung rendah, jangan lompat. Pterodaktil rendah terbang separas kepala, dan melompat ke arahnya ialah cara paling biasa untuk kalah.",
+        "Lari di bawah burung tinggi. Jika burung terbang jauh di atas kepala dino, teruskan berlari. Melompat hanya mendedahkan anda kepada kaktus seterusnya.",
+        "Perhatikan ruang selepas serumpun kaktus. Halangan datang berkumpulan, dan kaktus kedua sering lebih dekat daripada yang pertama. Mendarat, kemudian terus lompat lagi.",
+        "Di telefon, guna dua ibu jari. Ibu jari kiri menahan TUNDUK, yang kanan mengetik LOMPAT, jadi burung rendah sejurus selepas kaktus bukan masalah.",
+        "Kekal tenang apabila makin laju. Permainan makin pantas, tetapi tinggi lompatan tetap sama. Rentak yang anda pelajari pada 1.0× masih berkesan pada 2.0×, cuma datang lebih awal."
+      ]
+    },
+    {
+      "h": "Lagi permainan arked",
+      "p": [
+        "Untuk satu lagi klasik, lalui celah paip dalam [[flying-bird]] atau lantun naik platform dalam [[sky-jump]]. Jika anda lebih suka menguji bidikan, tembak buih dalam [[bubble-pop]]. Semua permainan pantas ada dalam [[cat:arcade|permainan arked]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Bagaimana saya melompat?",
+          "Tekan Space, anak panah atas atau W pada papan kekunci, ketik permainan, atau tekan butang hijau besar LOMPAT di telefon. Dino hanya melompat dari tanah; anda tidak boleh melompat dua kali di udara."
+        ],
+        [
+          "Bagaimana saya tunduk di bawah burung?",
+          "Tahan anak panah bawah atau S pada papan kekunci, atau tahan butang TUNDUK di telefon. Dino merebahkan badan sehingga anda melepaskannya. Tunduk hanya perlu untuk pterodaktil rendah; yang tinggi memang terbang di atas kepala dino."
+        ],
+        [
+          "Perlukah saya melompati burung tinggi?",
+          "Tidak. Pterodaktil tinggi terbang di atas kepala dino, jadi terus berlari di bawahnya. Hanya burung rendah perlu tunduk, dan hanya kaktus perlu lompat."
+        ],
+        [
+          "Selaju mana ia akan jadi?",
+          "Dino bermula perlahan dan makin laju mengikut skor: kira-kira 20% lebih laju pada 100 mata, dan hingga dua kali setengah kelajuan asal selepas 700 mata. Tinggi lompatan sentiasa sama."
+        ],
+        [
+          "Apa yang berlaku apabila saya terlanggar kaktus?",
+          "Larian tamat serta-merta dan jarak anda ditunjukkan pada kad keputusan. Skor terbaik disimpan dalam pelayar ini, jadi anda boleh cuba memecahkannya pada larian seterusnya."
+        ],
+        [
+          "Adakah skor terbaik saya disimpan?",
+          "Ya. Skor terbaik anda disimpan dalam pelayar ini pada peranti ini, dan dipaparkan di bahagian atas skrin serta pada kad mula."
+        ]
+      ],
+      "h": "Soalan"
+    }
+  ],
+  "nameNote": "Malay name chosen from general knowledge; not checked against Malay game portals."
+}

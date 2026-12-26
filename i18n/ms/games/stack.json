@@ -1,0 +1,141 @@
+{
+  "title": "Susun Menara",
+  "aka": [
+    "stack",
+    "bina menara blok",
+    "game susun blok tinggi",
+    "permainan menara",
+    "tumpuk blok"
+  ],
+  "seoTitle": "Susun Menara – Permainan Susun Blok Tinggi Percuma",
+  "description": "Main Susun Menara percuma: ketik untuk menjatuhkan blok yang berayun dan bina menara setinggi mungkin. Jatuhan sempurna mengekalkan lebarnya.",
+  "tagline": "Ketik untuk jatuhkan. Susun tinggi. Jangan terlepas.",
+  "time": "1 minit",
+  "lede": "Pembina menara satu ketikan dalam pelayar anda. Satu blok berayun ke kiri dan kanan di atas menara, dan satu ketikan menjatuhkannya. Mendarat tepat, menara makin tinggi; tersasar, bahagian yang terkeluar dipotong dan menara menjadi lebih sempit. Warna blok berubah apabila menara naik, ayunan makin laju, dan sekali terlepas sepenuhnya menamatkan permainan. Belajarnya lima saat, ketagihnya satu jatuhan sempurna.",
+  "controls": [
+    [
+      "Ketik, klik atau tekan Space",
+      "Jatuhkan blok yang berayun ke atas menara"
+    ],
+    [
+      "Anak panah bawah atau Enter",
+      "Ini juga menjatuhkan blok"
+    ],
+    [
+      "Butang jeda di bahagian atas",
+      "Jeda permainan (juga terjeda sendiri jika anda menukar tab)"
+    ],
+    [
+      "Butang Susun lagi",
+      "Mulakan menara baharu"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cara bermain Susun Menara",
+      "p": [
+        "Tekan Mula menyusun dan satu blok mula berayun ke kiri dan kanan di atas menara. Ketik di mana-mana, klik atau tekan Space untuk menjatuhkannya. Jika sebahagian blok mendarat di menara, ia kekal: bahagian yang terkeluar dipotong dan jatuh, dan menara menyimpan hanya bahagian yang mendarat.",
+        "Setiap blok yang disusun ialah satu mata, ditunjukkan dengan nombor besar di atas skrin. Terlepas menara sepenuhnya dan permainan tamat: anda melihat berapa blok yang disusun, pangkat pembina yang diperoleh, dan sama ada anda memecahkan rekod menara yang disimpan pada peranti ini."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kawalan"
+    },
+    {
+      "h": "Jatuhan sempurna dan menara yang mengecil",
+      "p": [
+        "Jatuhkan blok hampir tepat di atas yang di bawahnya, dalam beberapa piksel, dan ia terus melekat sebagai jatuhan sempurna. Jatuhan sempurna mengekalkan lebar penuh menara, dan beberapa kali berturut-turut membina kombo yang ditunjukkan dengan lencana emas SEMPURNA. Makin banyak yang dirangkaikan, makin tinggi menara boleh naik.",
+        "Jatuhan yang tidak sempurna memangkas menara: bahagian yang terkeluar dipotong dan setiap blok di atasnya lebih sempit. Menara yang bermula selebar 240 piksel boleh menjadi sejalur nipis, jadi permainan sebenar bukan menjatuhkan dengan cepat, tetapi dengan lurus. Blok bermula berayun pada kira-kira 150 piksel sesaat dan sedikit lebih laju dengan setiap blok, hingga kira-kira 380 piksel sesaat."
+      ]
+    },
+    {
+      "h": "Pangkat pembina",
+      "table": {
+        "head": [
+          "Pangkat",
+          "Blok disusun"
+        ],
+        "rows": [
+          [
+            "🧱 Bata Pertama",
+            "Bawah 5"
+          ],
+          [
+            "🏗️ Pembina Pelatih",
+            "5 hingga 9"
+          ],
+          [
+            "🏢 Pembina Menara",
+            "10 hingga 19"
+          ],
+          [
+            "🌆 Pembina Latar Langit",
+            "20 hingga 29"
+          ],
+          [
+            "🏙️ Pakar Menara",
+            "30 hingga 39"
+          ],
+          [
+            "👑 Juara Menara",
+            "40 atau lebih"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Permainan kecil yang menakluk carta",
+      "p": [
+        "Menyusun blok ialah idea arked lama: dalam mesin hadiah seperti Stacker, pemain mengatur masa barisan lampu yang bergerak supaya berhenti di atas barisan di bawahnya. Versi satu ketikan yang dikenali ramai datang daripada permainan mudah alih Stack, dikeluarkan oleh Ketchapp pada tahun 2016. Ia hanya meminta satu perkara, ketik pada saat yang tepat, dan menjadi antara permainan paling banyak dimuat turun tahun itu serta ditiru berpuluh kali.",
+        "Idea ini berkesan kerana maklum balasnya serta-merta: anda nampak bahagian terkeluar dipotong sebaik tersilap masa, dan jatuhan sempurna melekat dengan kilauan emas. Versi di sini idea yang sama, percuma dalam pelayar anda, dengan menara pelangi yang mendaki langit semasa anda bermain."
+      ]
+    },
+    {
+      "h": "Petua menyusun lebih tinggi",
+      "ol": [
+        "Lihat blok, bukan menara. Jatuhkan apabila blok yang berayun sejajar dengan yang di bawah, bukan apabila ia sampai ke tepi.",
+        "Ketik sedikit sebelum blok benar-benar sejajar: ia sentiasa bergerak, dan ketikan yang lewat akan terlajak.",
+        "Selepas jatuhan yang terpangkas, bertenang. Menara sempit tidak memaafkan, jadi tunggu blok kembali ke tengah sebelum menjatuhkan.",
+        "Kejar jatuhan sempurna, bukan kelajuan. Ia mengekalkan lebar menara, dan menara lebar jauh lebih bernilai daripada dua blok yang tergesa-gesa.",
+        "Di telefon, pegang peranti dengan dua tangan dan ketik dengan ibu jari. Ketikan itulah seluruh permainannya, jadi pastikan ibu jari sentiasa bersedia di atas skrin."
+      ]
+    },
+    {
+      "h": "Lagi permainan arked",
+      "p": [
+        "Untuk satu lagi klasik satu ketikan, bawa burung kecil melalui paip dalam [[flying-bird]]. Jika anda lebih suka membersihkan papan daripada membina menara, gelongsorkan permata dan kejar 2048 dalam [[2048]]. Semua permainan pantas ada dalam [[cat:arcade|permainan arked]]."
+      ]
+    },
+    {
+      "h": "Soalan",
+      "faq": [
+        [
+          "Bagaimana saya menjatuhkan blok?",
+          "Ketik di mana-mana di permainan, klik, atau tekan Space, anak panah bawah atau Enter. Setiap ketikan menjatuhkan blok yang berayun sekali."
+        ],
+        [
+          "Apa yang berlaku jika blok terkeluar dari tepi?",
+          "Bahagian yang terkeluar dipotong dan jatuh. Menara menyimpan hanya bahagian yang mendarat, jadi ia makin sempit dengan setiap jatuhan yang tersasar."
+        ],
+        [
+          "Apakah jatuhan sempurna?",
+          "Jatuhan yang mendarat hampir tepat di atas blok di bawahnya, dalam beberapa piksel. Ia terus melekat, mengekalkan lebar penuh menara dan membina kombo sempurna anda."
+        ],
+        [
+          "Adakah blok berayun makin laju?",
+          "Ya. Ia bermula pada kira-kira 150 piksel sesaat dan sedikit lebih laju dengan setiap blok yang disusun, hingga kira-kira 380 piksel sesaat."
+        ],
+        [
+          "Adakah menara terbaik saya disimpan?",
+          "Ya. Menara terbaik anda disimpan dalam pelayar ini pada peranti ini, dan dipaparkan di bahagian atas skrin serta pada kad mula."
+        ],
+        [
+          "Bolehkah saya menjeda permainan?",
+          "Ya. Gunakan butang jeda di atas, dan permainan juga terjeda sendiri jika anda beralih ke tab atau aplikasi lain, jadi blok tidak jatuh semasa anda tidak melihat."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Malay name chosen from general knowledge; not checked against Malay game portals."
+}

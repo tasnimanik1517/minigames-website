@@ -1,0 +1,134 @@
+{
+  "title": "Padan Permata",
+  "aka": [
+    "match 3",
+    "candy crush",
+    "tukar permata",
+    "padan tiga",
+    "permainan permata"
+  ],
+  "seoTitle": "Padan Permata – Teka-teki Padan Tiga Percuma Dalam Talian",
+  "description": "Main Padan Permata percuma: tukar permata bersebelahan untuk membariskan tiga atau lebih. 60 saat, dan tindak balas berantai menggandakan mata anda.",
+  "tagline": "Enam puluh saat. Enam permata. Berapa banyak anda boleh padankan?",
+  "time": "1 minit",
+  "lede": "Enam warna, enam bentuk, enam puluh saat. Tukar dua permata bersebelahan untuk membariskan tiga atau lebih yang sama dan ia meletup; permata di atas turun, yang baharu jatuh, dan jika ia membentuk padanan sendiri, mata anda berganda. Peraturan paling mudah antara semua teka-teki dan paling susah untuk berhenti: satu tukaran lagi, satu rantaian lagi, satu rekod lagi.",
+  "controls": [
+    [
+      "Klik satu permata, kemudian jirannya",
+      "Tukar kedua-dua permata"
+    ],
+    [
+      "Seret satu permata",
+      "Tukar ke arah seretan anda"
+    ],
+    [
+      "Kekunci anak panah",
+      "Gerakkan kursor; Enter memilih permata, kemudian satu anak panah menukarnya"
+    ],
+    [
+      "Butang petunjuk",
+      "Menyerlahkan tukaran yang menghasilkan padanan"
+    ],
+    [
+      "Butang jeda di bahagian atas",
+      "Jeda pemasa 60 saat (juga terjeda sendiri jika anda menukar tab)"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cara bermain Padan Permata",
+      "p": [
+        "Tekan Main dan jam mula berjalan: 60 saat. Klik satu permata, kemudian jirannya untuk menukar, atau seret sahaja permata ke arah yang dikehendaki. Jika tukaran itu membariskan tiga atau lebih permata sewarna dalam satu baris atau lajur, ia hilang dan anda mendapat mata. Jika tidak, permata terus kembali ke tempat asal, jadi tekaan salah hanya membazirkan sesaat.",
+        "Permata yang dipadankan hilang dan semua di atasnya jatuh, dan sering kali membentuk padanan kedua dengan sendirinya. Tindak balas berantai itu menggandakan mata, jadi papan yang bertuah boleh menukar satu tukaran menjadi beberapa penghapusan. Apabila pemasa mencapai sifar, skor anda muktamad."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kawalan"
+    },
+    {
+      "h": "Cara pemarkahan berfungsi",
+      "p": [
+        "Setiap permata yang dihapuskan bernilai 10 mata, didarab dengan rantaiannya: padanan pertama satu tukaran ×1, tindak balas berikutnya ×2, seterusnya ×3 dan begitulah. Padanan lebih panjang menghapuskan lebih banyak permata, jadi empat sebaris memberi lebih daripada tiga, dan menyediakan rantaian jauh lebih bernilai daripada mengambil padanan pertama yang dilihat.",
+        "Tiada penalti untuk tukaran yang tidak sepadan, dan petunjuk tiada had: butang petunjuk sentiasa menunjukkan tukaran yang berhasil. Satu-satunya yang habis ialah masa, jadi gunakannya untuk memadan, bukan merenung."
+      ],
+      "table": {
+        "head": [
+          "Apa yang terjadi",
+          "Mata"
+        ],
+        "rows": [
+          [
+            "Setiap permata, padanan pertama",
+            "10"
+          ],
+          [
+            "Setiap permata, rantaian kedua",
+            "20"
+          ],
+          [
+            "Setiap permata, rantaian ketiga",
+            "30"
+          ],
+          [
+            "Empat sebaris",
+            "40 atau lebih, sebelum bonus rantaian"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Daripada Bejeweled kepada Candy Crush",
+      "p": [
+        "Idea padan tiga lebih tua daripada telefon pintar: Shariki, permainan DOS tahun 1994, sudah meminta pemain menukar kepingan pada grid, tetapi Bejeweled, dikeluarkan oleh PopCap Games pada tahun 2001, yang menjadikan tukar permata antara teka-teki paling banyak dimainkan di dunia. Peraturannya sama: tukar yang bersebelahan, padankan tiga, lihat ia meletup.",
+        "Candy Crush Saga, dilancarkan oleh King pada tahun 2012, membawa idea yang sama ke telefon dengan pemasa, had langkah dan peta ratusan tahap, dan menjadi antara permainan mudah alih paling menguntungkan pernah dibuat. Versi ini mengekalkan semangat asalnya: satu papan, satu minit, dan hanya skor yang penting."
+      ]
+    },
+    {
+      "h": "Petua untuk skor lebih tinggi",
+      "ol": [
+        "Cari rantaian, bukan sekadar padanan. Tukaran yang menjatuhkan permata ke dalam padanan kedua bernilai dua kali ganda, dan yang ketiga tiga kali ganda.",
+        "Padankan di bahagian bawah papan dahulu. Permata jatuh dari atas, jadi padanan di bawah menggoncang lebih banyak bahagian papan.",
+        "Empat sebaris menghapuskan empat permata dan lebih menggoncang papan, jadi jika perlu memilih antara tiga dan empat, ambil yang empat.",
+        "Gunakan butang petunjuk apabila papan nampak buntu. Ia mencari tukaran yang berhasil dalam sekelip mata, tanpa penalti.",
+        "Apabila tinggal kurang daripada 15 saat, berhenti memburu rantaian dan ambil setiap padanan yang anda nampak. Padanan kecil yang pasti lebih baik daripada yang besar yang tidak sempat dibuat."
+      ]
+    },
+    {
+      "h": "Lagi permainan teka-teki",
+      "p": [
+        "Jika anda lebih suka menggelongsor daripada menukar, kejar permata 2048 dalam [[2048]]. Untuk permainan memadan yang lebih tenang tanpa pemasa, buka pasangan dalam [[memory-match]]. Semua teka-teki ada dalam [[cat:puzzle|permainan teka-teki]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Apa yang berlaku jika tukaran saya tidak sepadan?",
+          "Tiada apa-apa yang buruk. Kedua-dua permata terus kembali, skor tidak berubah, dan jam terus berjalan. Tiada penalti untuk tekaan salah."
+        ],
+        [
+          "Apakah rantaian?",
+          "Apabila permata yang dihapuskan menjatuhkan yang baharu dan yang baharu itu membentuk padanan sendiri. Padanan pertama satu tukaran bernilai ×1, rantaian berikutnya ×2, kemudian ×3 dan seterusnya."
+        ],
+        [
+          "Bagaimana jika tiada langkah lagi?",
+          "Papan mengocok dirinya sendiri dan permainan diteruskan, jadi anda tidak akan tersekat pada papan yang buntu."
+        ],
+        [
+          "Berapa lama satu pusingan?",
+          "60 saat. Jam di atas mengira detik, bertukar merah untuk sepuluh saat terakhir, dan pusingan tamat di situ juga apabila mencapai sifar."
+        ],
+        [
+          "Adakah skor terbaik saya disimpan?",
+          "Ya. Skor terbaik anda disimpan dalam pelayar ini pada peranti ini, dan dipaparkan di bahagian atas skrin serta pada kad mula."
+        ],
+        [
+          "Bolehkah saya menjeda pemasa?",
+          "Ya. Gunakan butang jeda di atas, dan permainan juga terjeda sendiri jika anda beralih ke tab atau aplikasi lain, jadi jam tidak berjalan semasa anda tidak melihat."
+        ]
+      ],
+      "h": "Soalan"
+    }
+  ],
+  "nameNote": "Malay name chosen from general knowledge; not checked against Malay game portals."
+}

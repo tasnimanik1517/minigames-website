@@ -1,0 +1,129 @@
+{
+  "title": "Ping Pong",
+  "aka": [
+    "pong",
+    "game pong",
+    "pingpong dalam talian",
+    "tenis meja arked",
+    "pong lawan komputer"
+  ],
+  "seoTitle": "Ping Pong – Permainan Pemukul Retro Lawan Komputer",
+  "description": "Main Ping Pong percuma: duel pemukul retro menentang komputer. Lantunkan bola melepasi pemukul CPU, yang pertama dapat 7 menang. Tanpa muat turun.",
+  "tagline": "Duel pemukul retro. Yang pertama dapat 7 menang.",
+  "time": "2 minit",
+  "lede": "Permainan yang memulakan segalanya: satu bola, dua pemukul dan perlumbaan ke angka 7. Anda menjaga bahagian bawah meja, komputer bahagian atas, dan setiap rali makin laju. Seret pemukul anda, atau kemudi dengan kekunci anak panah, dan hantar bola ke tempat komputer tiada.",
+  "controls": [
+    [
+      "Seret dengan tetikus atau jari",
+      "Gerakkan pemukul ke kiri dan kanan"
+    ],
+    [
+      "Kekunci anak panah atau A / D",
+      "Gelongsorkan pemukul"
+    ],
+    [
+      "Butang jeda di bahagian atas",
+      "Hentikan perlawanan sekejap"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cara bermain Ping Pong",
+      "p": [
+        "Tekan Mulakan perlawanan dan bola dihantar dari tengah. Gelongsorkan pemukul untuk menyambutnya dan lantunkan semula ke pihak komputer. Jika bola melepasi pemukul komputer, anda mendapat mata; jika melepasi pemukul anda, komputer mendapat mata. Pihak pertama yang mencapai 7 mata memenangi perlawanan.",
+        "Bola makin laju dengan setiap pukulan, jadi rali bermula lembut dan berakhir kelam-kabut. Tempat bola mengenai pemukul menentukan arahnya: kena di tengah, ia terbang lurus; kena di tepi, ia melencong pada sudut tajam. Gunakannya untuk menyasar penjuru yang tidak dapat dicapai komputer."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kawalan"
+    },
+    {
+      "h": "Bagaimana mata dikira",
+      "p": [
+        "Setiap rali berakhir dengan satu mata untuk satu pihak. Tiada nyawa dan tiada peluang kedua: perlawanan ialah perlumbaan terus ke 7, dan papan skor di tengah meja mengira sepanjang masa."
+      ],
+      "table": {
+        "head": [
+          "Apa yang terjadi",
+          "Mata"
+        ],
+        "rows": [
+          [
+            "Bola melepasi pemukul komputer",
+            "Anda mendapat 1 mata"
+          ],
+          [
+            "Bola melepasi pemukul anda",
+            "CPU mendapat 1 mata"
+          ],
+          [
+            "Pihak pertama mencapai 7 mata",
+            "Memenangi perlawanan"
+          ],
+          [
+            "Rali terpanjang anda",
+            "Ditunjukkan pada kad keputusan"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Permainan video pertama yang semua orang main",
+      "p": [
+        "Pong dikeluarkan oleh Atari pada tahun 1972 dan menjadi permainan video pertama yang berjaya secara komersial. Nolan Bushnell dan Allan Alcorn membinanya sebagai latihan, permainan tenis meja ringkas dengan dua pemukul dan bola segi empat, dan prototaip pertamanya yang dipasang di sebuah bar di Sunnyvale, California, menerima begitu banyak syiling sehingga kotaknya tersumbat dalam beberapa hari.",
+        "Ia berjaya kerana sesiapa boleh memahaminya dalam lima saat: gerakkan pemukul, pukul bola, jangan biar ia lepas. Kesederhanaan itu menjadikan Pong acuan seluruh era arked, dan ia masih permainan rali paling tulen: tiada kuasa tambahan, tiada tahap, hanya anda, bola dan pemukul di seberang sana."
+      ]
+    },
+    {
+      "h": "Petua mengalahkan komputer",
+      "ol": [
+        "Kekal dekat tengah apabila bola di pihak komputer: dari tengah anda sempat sampai ke mana-mana penjuru.",
+        "Sasar dengan tepi pemukul. Bola yang kena dekat tepi terbang pada sudut curam yang sukar dicapai komputer.",
+        "Jangan kejar bola, bergerak awal. Lihat ke mana bola pergi, bukan di mana ia sekarang.",
+        "Apabila rali makin laju, buat pelarasan kecil. Gerakan besar terlajak dan membuka pihak anda.",
+        "Komputer kembali ke tengah semasa bola menuju ke arah anda. Pukulan bersudut tajam pada saat itu menangkapnya di luar kedudukan."
+      ]
+    },
+    {
+      "h": "Lagi permainan arked",
+      "p": [
+        "Jika anda suka melantunkan bola, bersihkan dinding dalam [[brick-breaker]] atau kekalkan burung di udara dalam [[flying-bird]]. Untuk ujian refleks yang lebih pantas, cuba [[dino-runner]]. Semua permainan arked ada dalam [[cat:arcade|permainan arked]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Bagaimana saya menggerakkan pemukul?",
+          "Seret dengan tetikus atau jari di mana-mana di meja, atau guna anak panah kiri dan kanan (A dan D juga boleh)."
+        ],
+        [
+          "Berapa mata untuk memenangi perlawanan?",
+          "Yang pertama mendapat 7. Tiada nyawa, setiap rali berakhir dengan satu mata untuk satu pihak."
+        ],
+        [
+          "Adakah bola makin laju?",
+          "Ya. Bola sedikit lebih laju dengan setiap pukulan, jadi rali panjang menjadi ujian refleks yang sebenar."
+        ],
+        [
+          "Bolehkah saya menyasar bola?",
+          "Ya. Tempat bola mengenai pemukul menentukan sudutnya: tengah menghantarnya lurus, tepi pada sudut tajam."
+        ],
+        [
+          "Adakah jumlah kemenangan saya disimpan?",
+          "Ya. Kemenangan anda disimpan dalam pelayar ini pada peranti ini dan dipaparkan di atas skrin."
+        ],
+        [
+          "Bolehkah saya menjeda perlawanan?",
+          "Ya. Butang jeda menghentikan bola di udara, dan permainan juga terjeda sendiri jika anda beralih ke tab atau aplikasi lain."
+        ],
+        [
+          "Adakah ini Pong yang rasmi?",
+          "Tidak. Ping Pong ialah permainan kami sendiri, dibuat untuk laman ini dan diilhamkan oleh genre klasik. Ia tidak berkaitan dengan atau disokong oleh Atari. Pong ialah tanda dagangan pemiliknya."
+        ]
+      ],
+      "h": "Soalan"
+    }
+  ],
+  "nameNote": "Same name in Malay."
+}

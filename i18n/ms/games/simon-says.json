@@ -1,0 +1,137 @@
+{
+  "title": "Ikut Corak",
+  "aka": [
+    "simon says",
+    "permainan simon",
+    "ulang corak warna",
+    "permainan ingatan warna",
+    "urutan warna"
+  ],
+  "seoTitle": "Ikut Corak – Permainan Ingatan Klasik Percuma",
+  "description": "Main Ikut Corak percuma: lihat empat pad berwarna menyala, kemudian ulang coraknya. Setiap pusingan menambah satu langkah. Berapa lama anda boleh ikut?",
+  "tagline": "Lihat coraknya. Ulang semula. Jangan silap.",
+  "time": "2 minit",
+  "lede": "Klasik meja tahun 1978 dalam pelayar anda. Empat pad besar berwarna menyala mengikut corak, masing-masing dengan nadanya, dan tugas anda ialah memainkannya semula dengan tepat. Pusingan pertama hanya satu cahaya. Setiap pusingan menambah satu langkah, dan corak dimainkan sedikit lebih laju apabila memanjang. Satu pad yang salah dan corak terputus. Berapa pusingan anda boleh ulang?",
+  "controls": [
+    [
+      "Ketik atau klik satu pad",
+      "Nyalakannya dan mainkan nadanya"
+    ],
+    [
+      "Kekunci 1 hingga 4, atau kekunci anak panah",
+      "Hijau, merah, kuning dan biru mengikut urutan"
+    ],
+    [
+      "Butang jeda di bahagian atas",
+      "Jeda permainan (juga terjeda sendiri jika anda menukar tab)"
+    ],
+    [
+      "Butang Main lagi",
+      "Mulakan corak baharu dari pusingan pertama"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cara bermain Ikut Corak",
+      "p": [
+        "Tekan Mula memerhati dan pad pun bermula. Hijau, merah, kuning dan biru menyala satu demi satu, masing-masing dengan nadanya, dalam corak yang perlu anda ingat. Apabila corak selesai, mesej bertukar kepada giliran anda: ketik pad mengikut urutan yang betul-betul sama.",
+        "Jika betul, satu langkah ditambah di hujung corak, jadi pusingan dua ada dua cahaya, pusingan tiga ada tiga dan seterusnya. Ketik pad yang salah dan permainan tamat di situ, dengan bilangan pusingan yang diulang dan lencana untuk ingatan anda. Rekod terbaik anda disimpan pada peranti ini."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kawalan"
+    },
+    {
+      "h": "Bagaimana corak memanjang",
+      "p": [
+        "Corak pertama hanya satu cahaya, jadi semua orang bermula dengan kejayaan. Setiap pusingan menambah tepat satu langkah di hujung, jadi corak tidak pernah mengejutkan: anda sudah mengulang semuanya kecuali cahaya terbaharu.",
+        "Corak juga dimainkan sedikit lebih laju apabila memanjang. Cahaya pertama menyala lebih sedikit daripada setengah saat; pada pusingan akhir setiap cahaya lebih dekat kepada sepertiga saat. Ruang antara cahaya tetap sama, jadi rentaknya kekal walaupun nadanya lebih cepat."
+      ]
+    },
+    {
+      "h": "Lencana corak",
+      "table": {
+        "head": [
+          "Lencana",
+          "Pusingan diulang"
+        ],
+        "rows": [
+          [
+            "🌱 Langkah Pertama",
+            "Bawah 3"
+          ],
+          [
+            "👀 Pemerhati Corak",
+            "3 hingga 5"
+          ],
+          [
+            "🧠 Penjaga Ingatan",
+            "6 hingga 8"
+          ],
+          [
+            "🎵 Penjejak Melodi",
+            "9 hingga 11"
+          ],
+          [
+            "⚡ Bintang Urutan",
+            "12 hingga 15"
+          ],
+          [
+            "👑 Juara Corak",
+            "16 atau lebih"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Mainan yang memulakannya",
+      "p": [
+        "Simon dikeluarkan pada tahun 1978 oleh Milton Bradley dan direka oleh Ralph Baer, jurutera di sebalik konsol permainan video rumah pertama, serta Howard J. Morrison. Mainan meja itu ada empat butang besar berwarna hijau, merah, kuning dan biru, masing-masing dengan nada berbeza, dan meminta pemain mengulang urutan yang dimainkannya. Ia terus popular: keluaran pertama habis dijual, dan mainan itu kekal dihasilkan dalam pelbagai bentuk sejak itu.",
+        "Empat nada di sini sama dengan yang asal: hijau memainkan nada tertinggi dan biru yang terendah. Ahli psikologi kemudian mendapati permainan ini ujian yang baik untuk ingatan jangka pendek. Kebanyakan orang boleh mengingati kira-kira tujuh langkah dengan selesa, tepat di mana corak mula terasa sukar. Mencapai sepuluh pusingan bermakna anda mengingati lebih daripada yang boleh diulang kebanyakan orang selepas sekali dengar."
+      ]
+    },
+    {
+      "h": "Petua mengingati corak lebih panjang",
+      "ol": [
+        "Sebut warna dengan kuat semasa ia menyala, atau dalam hati: hijau, merah, kuning. Mendengar corak sebagai perkataan memberi ingatan anda cara kedua untuk menyimpannya.",
+        "Lihat tengah papan, bukan pad yang menyala. Dari tengah anda nampak keempat-empat pad serentak dan tidak hilang jejak mengejar cahaya.",
+        "Bahagikan corak kepada kelompok tiga atau empat, seperti mengingati nombor telefon. Corak dua belas langkah hanyalah tiga atau empat kelompok pendek.",
+        "Jangan tergesa-gesa pada giliran anda. Pad menunggu anda, jadi tarik nafas, ulang corak dalam fikiran, kemudian ketik.",
+        "Di telefon, pegang peranti dengan stabil dan ketik dengan jari telunjuk. Pad besar memudahkan, tetapi ibu jari yang meregang merentasi papan tidak."
+      ]
+    },
+    {
+      "h": "Lagi permainan ingatan",
+      "p": [
+        "Untuk satu lagi ujian ingatan, buka kad dalam [[memory-match]] dan cari setiap pasangan. Jika anda lebih suka menguji refleks, lihat secepat mana anda mengetik dalam [[reaction-time-test]]. Semua kegemaran lama ada dalam [[cat:classic|permainan klasik]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Sepanjang mana corak pertama?",
+          "Satu cahaya. Pusingan pertama ialah satu pad, pusingan kedua menambah cahaya kedua, dan setiap pusingan selepas itu menambah tepat satu langkah di hujung corak yang anda sudah tahu."
+        ],
+        [
+          "Adakah corak makin laju?",
+          "Ya, sedikit. Setiap cahaya menyala lebih sedikit daripada setengah saat pada mulanya dan lebih dekat kepada sepertiga saat pada pusingan akhir. Ruang antara cahaya tetap sama, jadi rentaknya kekal."
+        ],
+        [
+          "Apa yang berlaku jika saya mengetik pad yang salah?",
+          "Permainan tamat serta-merta. Pusingan yang sudah diulang kekal, dan kad keputusan menunjukkan lencana serta skor terbaik anda setakat ini."
+        ],
+        [
+          "Bolehkah saya bermain dengan papan kekunci?",
+          "Ya. Kekunci 1 hingga 4 menyalakan hijau, merah, kuning dan biru mengikut urutan, dan kekunci anak panah sama juga: atas untuk hijau, kanan untuk merah, bawah untuk kuning dan kiri untuk biru."
+        ],
+        [
+          "Adakah skor terbaik saya disimpan?",
+          "Ya. Bilangan pusingan terbaik anda disimpan dalam pelayar ini pada peranti ini, dan dipaparkan di bahagian atas skrin serta pada kad mula."
+        ]
+      ],
+      "h": "Soalan"
+    }
+  ],
+  "nameNote": "Malay name chosen from general knowledge; not checked against Malay game portals."
+}

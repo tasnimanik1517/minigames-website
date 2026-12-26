@@ -1,0 +1,169 @@
+{
+  "title": "Serangan Makhluk Asing",
+  "aka": [
+    "space invaders",
+    "permainan tembak alien",
+    "game kapal angkasa",
+    "tembak makhluk asing",
+    "penembak arked klasik"
+  ],
+  "seoTitle": "Serangan Makhluk Asing – Penembak Angkasa Retro Percuma",
+  "description": "Main Serangan Makhluk Asing percuma: gerakkan meriam, tembak alien yang turun dan jangan biar mereka mendarat. Tiga nyawa dan gelombang tanpa penghujung.",
+  "tagline": "Penembak arked retro: letupkan alien sebelum mereka mendarat.",
+  "time": "2 minit",
+  "lede": "Klasik arked 1978 dalam pelayar anda. Barisan penceroboh piksel berarak turun dari atas skrin, melangkah ke sisi dan makin rendah, dan hanya meriam hijau kecil anda yang berdiri di antara mereka dengan Bumi. Tembak semuanya untuk membersihkan gelombang, tetapi gelombang seterusnya datang lebih laju, dan sesekali UFO merah melintas di atas dengan nilai 100 mata. Anda ada tiga nyawa, jadi setiap tembakan penting.",
+  "controls": [
+    [
+      "← → atau A / D, atau seret di papan",
+      "Gerakkan meriam"
+    ],
+    [
+      "Space, atau butang TEMBAK",
+      "Tembak"
+    ],
+    [
+      "Butang jeda di bahagian atas",
+      "Jeda permainan (juga terjeda sendiri jika anda menukar tab)"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cara bermain Serangan Makhluk Asing",
+      "p": [
+        "Tekan Mula bertahan dan penceroboh mula berarak. Gerakkan meriam dengan kekunci anak panah atau seret di papan, dan tekan Space atau ketik butang TEMBAK untuk menembak. Setiap peluru memusnahkan satu penceroboh. Mereka melangkah ke sisi bersama-sama, turun satu baris setiap kali sampai ke tepi, dan menembak balas ke arah anda.",
+        "Anda ada tiga nyawa. Peluru alien yang mengenai meriam mengambil satu nyawa, dan jika mana-mana penceroboh sampai ke garis tanah hijau, permainan tamat serta-merta. Musnahkan semua penceroboh untuk menamatkan gelombang: anda mendapat bonus 100 mata dan gelombang yang lebih laju mengambil tempatnya."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kawalan"
+    },
+    {
+      "h": "Mata",
+      "p": [
+        "Nilai setiap penceroboh tidak sama. Sotong kecil di atas paling bernilai, ketam di tengah bernilai 20, dan kurita besar di bawah bernilai 10. UFO merah yang kadang-kadang melintas di atas skrin bernilai 100 mata, jadi tembak setiap kali anda nampak."
+      ],
+      "table": {
+        "head": [
+          "Sasaran",
+          "Mata"
+        ],
+        "rows": [
+          [
+            "👾 Sotong (baris atas)",
+            "30"
+          ],
+          [
+            "🦀 Ketam (baris tengah)",
+            "20"
+          ],
+          [
+            "🐙 Kurita (baris bawah)",
+            "10"
+          ],
+          [
+            "🛸 UFO merah",
+            "100"
+          ],
+          [
+            "🏆 Bonus gelombang selesai",
+            "100"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Pangkat pembela",
+      "table": {
+        "head": [
+          "Pangkat",
+          "Mata"
+        ],
+        "rows": [
+          [
+            "🚀 Tembakan Pertama",
+            "Bawah 100"
+          ],
+          [
+            "👾 Pemburu Penceroboh",
+            "100 hingga 299"
+          ],
+          [
+            "🛡️ Pembela Bumi",
+            "300 hingga 599"
+          ],
+          [
+            "🏆 Jaguh Angkasa",
+            "600 hingga 999"
+          ],
+          [
+            "💎 Penjaga Galaksi",
+            "1,000 hingga 1,499"
+          ],
+          [
+            "👑 Juara Penumpas Penceroboh",
+            "1,500 atau lebih"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Permainan yang memulakan kegilaan",
+      "p": [
+        "Space Invaders dikeluarkan di Jepun oleh Taito pada tahun 1978 dan direka oleh Tomohiro Nishikado. Ia antara permainan menembak pertama dengan skrin penuh musuh yang bergerak sebagai satu kumpulan, dan menjadi fenomena: pusat arked dipenuhi mesinnya, dan ada cerita yang mengatakan ia menyebabkan kekurangan syiling 100 yen di Jepun.",
+        "Nishikado membina permainan ini pada perkakasan yang hampir tidak mampu menggerakkan sebegitu banyak watak, dan kelajuan yang makin bertambah itu sebenarnya tidak disengajakan: apabila anda menembak penceroboh, pemproses ada kurang watak untuk dilukis, jadi yang tinggal bergerak lebih laju. Perkara itu dikekalkan di sini, jadi beberapa penceroboh terakhir dalam setiap gelombang ialah yang paling laju dan paling bahaya."
+      ]
+    },
+    {
+      "h": "Petua mempertahankan Bumi",
+      "ol": [
+        "Tembak baris bawah dahulu. Penceroboh di bawah paling hampir untuk mendarat, dan membersihkan satu lajur membuka laluan ke baris di atasnya.",
+        "Berdiri di bawah ruang kosong, bukan di bawah lajur. Peluru alien datang dari penceroboh paling bawah dalam setiap lajur, jadi tempat paling selamat ialah di bawah lajur yang sudah dibersihkan.",
+        "Perhatikan bahagian tepi. Penceroboh turun satu baris setiap kali sampai ke tepi, tetapi makin sempit barisannya, makin mudah untuk ditembak.",
+        "Awasi UFO. Ia melintas dengan pantas dan bernilai 100 mata, lebih daripada tiga ekor sotong, tetapi jangan kejar sampai anda masuk ke laluan peluru.",
+        "Hala dahulu, jangan tembak membuta tuli. Hanya tiga peluru anda boleh berada di skrin serentak, jadi tembakan melulu membazir. Tunggu penceroboh berada di hadapan anda, kemudian tembak.",
+        "Di telefon, seret dengan satu ibu jari dan ketik TEMBAK dengan yang satu lagi. Meriam mengikut jari anda, jadi anda boleh bergerak sambil menembak."
+      ]
+    },
+    {
+      "h": "Lagi permainan arked",
+      "p": [
+        "Untuk satu lagi klasik yang pantas, pecahkan bata dalam [[brick-breaker]] atau ketuk tikus dalam [[whack-a-mole]]. Jika anda lebih suka terbang daripada menembak, lalui celah paip dalam [[flying-bird]]. Semua permainan pantas ada dalam [[cat:arcade|permainan arked]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Bagaimana saya bergerak dan menembak?",
+          "Bergerak dengan anak panah kiri dan kanan atau A dan D, atau seret jari di papan. Tekan Space atau ketik butang TEMBAK yang kuning untuk menembak."
+        ],
+        [
+          "Berapa nyawa yang saya dapat?",
+          "Tiga. Peluru alien yang mengenai meriam mengambil satu nyawa, dan meriam kembali dengan perlindungan sekejap supaya anda tidak terkena dua kali sekali gus."
+        ],
+        [
+          "Apa yang berlaku jika penceroboh sampai ke bawah?",
+          "Permainan tamat serta-merta, walaupun anda masih ada nyawa. Garis hijau di bawah ialah barisan pertahanan terakhir."
+        ],
+        [
+          "Mengapa penceroboh makin laju?",
+          "Memang begitu sejak dahulu. Makin sedikit penceroboh yang tinggal, makin laju mereka melangkah, dan setiap gelombang baharu bermula lebih laju daripada yang sebelumnya."
+        ],
+        [
+          "Berapakah nilai UFO merah?",
+          "100 mata. Ia melintas di atas skrin sesekali dengan laju. Tembak sebaik sahaja laluan anda terbuka."
+        ],
+        [
+          "Adakah skor terbaik saya disimpan?",
+          "Ya. Skor terbaik anda disimpan dalam pelayar ini pada peranti ini, dan dipaparkan di bahagian atas skrin serta pada kad mula."
+        ],
+        [
+          "Adakah ini Space Invaders yang rasmi?",
+          "Tidak. Serangan Makhluk Asing ialah permainan kami sendiri, dibuat untuk laman ini dan diilhamkan oleh genre klasik. Ia tidak berkaitan dengan atau disokong oleh Taito. Space Invaders ialah tanda dagangan pemiliknya."
+        ]
+      ],
+      "h": "Soalan"
+    }
+  ],
+  "nameNote": "Malay name chosen from general knowledge; not checked against Malay game portals."
+}

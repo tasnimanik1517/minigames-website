@@ -1,0 +1,188 @@
+{
+  "title": "Susun Bola Warna",
+  "aka": [
+    "ball sort puzzle",
+    "susun warna",
+    "teka-teki tiub warna",
+    "asingkan bola",
+    "game susun bola"
+  ],
+  "seoTitle": "Susun Bola Warna – Teka-teki Warna Percuma Dalam Talian",
+  "description": "Main Susun Bola Warna percuma: alihkan guli antara tiub sehingga setiap satu hanya ada satu warna. Tahap tanpa penghujung, petunjuk dan simbol buta warna.",
+  "tagline": "Satu warna setiap tiub. Tenang, bijak, tanpa penghujung.",
+  "time": "2–5 minit setiap tahap",
+  "lede": "Teka-teki menyusun yang menenangkan tetapi mendalam. Angkat sebiji guli dari satu tiub kaca, letakkan di atas guli yang sama warna atau ke dalam tiub kosong, dan teruskan sehingga setiap tiub hanya ada satu warna. Tahapnya tidak pernah habis, dan setiap satu diperiksa oleh program penyelesai sebelum anda melihatnya, jadi sentiasa ada jalan.",
+  "controls": [
+    [
+      "Ketik satu tiub, kemudian tiub lain",
+      "Angkat guli teratas dan jatuhkan ke tiub kedua"
+    ],
+    [
+      "Ketik tiub yang sama sekali lagi",
+      "Letakkan guli semula"
+    ],
+    [
+      "1 hingga 9, 0, Q, W, E, R",
+      "Pilih tiub 1 hingga 14 dengan papan kekunci"
+    ],
+    [
+      "U atau Ctrl+Z",
+      "Buat asal satu langkah"
+    ],
+    [
+      "H",
+      "Tunjukkan petunjuk"
+    ],
+    [
+      "Shift+R",
+      "Mula semula tahap"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cara bermain Susun Bola Warna",
+      "p": [
+        "Ketik satu tiub untuk mengangkat guli teratasnya, kemudian ketik tiub yang dituju. Guli boleh mendarat di tiub kosong, atau di atas guli yang sama warna, selagi tiub itu belum penuh. Setiap tiub memuatkan empat guli.",
+        "Tiub siap apabila ia memuatkan empat guli yang sama warna; bibirnya bertukar emas. Tahap selesai apabila setiap warna ada tiubnya sendiri. Hanya guli teratas boleh bergerak, jadi sebahagian besar teka-teki ini ialah menggali warna yang tertimbus di bawah."
+      ]
+    },
+    {
+      "h": "Kawalan",
+      "controls": true
+    },
+    {
+      "h": "Bagaimana tahap menjadi lebih sukar",
+      "p": [
+        "Warna bertambah mengikut tahap sedangkan tiub kosong kekal dua, jadi ruang untuk bergerak makin sempit apabila papan membesar. Mulai tahap 22, setiap tahap ada kesemua dua belas warna."
+      ],
+      "table": {
+        "head": [
+          "Tahap",
+          "Warna",
+          "Tiub"
+        ],
+        "rows": [
+          [
+            "1–2",
+            "3",
+            "5"
+          ],
+          [
+            "3–4",
+            "4",
+            "6"
+          ],
+          [
+            "5–7",
+            "5",
+            "7"
+          ],
+          [
+            "8–9",
+            "6",
+            "8"
+          ],
+          [
+            "10–12",
+            "7",
+            "9"
+          ],
+          [
+            "13–14",
+            "8",
+            "10"
+          ],
+          [
+            "15–16",
+            "9",
+            "11"
+          ],
+          [
+            "17–19",
+            "10",
+            "12"
+          ],
+          [
+            "20–21",
+            "11",
+            "13"
+          ],
+          [
+            "22 dan ke atas",
+            "12",
+            "14"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Setiap tahap boleh diselesaikan",
+      "p": [
+        "Tahap tidak dilukis dengan tangan. Setiap satu dibina daripada nombor tahapnya: guli dikocok ke dalam tiub, kemudian program penyelesai memainkannya sampai habis sebelum anda melihatnya. Jika tidak berjaya, susunan itu dibuang dan yang lain dicuba. Maknanya setiap tahap ada sekurang-kurangnya satu penyelesaian, dan tahap 37 ialah teka-teki yang sama untuk semua orang, jadi anda boleh berbanding dengan kawan.",
+        "Susunan yang terlalu kemas pada awalnya, dengan banyak guli sama warna sudah bertindih, turut dibuang. Jadi tahap awal mudah kerana ia kecil, bukan kerana ia separuh siap."
+      ]
+    },
+    {
+      "h": "Petunjuk, buat asal dan tiub tambahan",
+      "dl": [
+        [
+          "Petunjuk",
+          "Meminta penyelesai mencadangkan langkah yang baik dari kedudukan sekarang dan menyalakan dua tiub itu. Jika kedudukan anda tiada jalan keluar, ia menyuruh anda membuat asal."
+        ],
+        [
+          "Buat asal",
+          "Menarik balik langkah satu demi satu, sebanyak yang anda mahu. Setiap buat asal dikira sebagai satu langkah, jadi penyelesaian yang bersih menunjukkan jumlah lebih kecil."
+        ],
+        [
+          "Tiub tambahan",
+          "Menambah satu lagi tiub kosong, sekali setiap tahap. Berguna apabila anda benar-benar tersekat; skrin keputusan mencatat bahawa anda menggunakannya."
+        ]
+      ]
+    },
+    {
+      "h": "Strategi",
+      "ol": [
+        "Anggap tiub kosong sebagai ruang kerja anda. Cuba jangan isi kedua-duanya dengan warna berbeza serentak, nanti anda kehabisan ruang.",
+        "Sebelum bergerak, cari guli yang boleh diletakkan di atas warna yang sama. Langkah begitu tidak merugikan apa-apa.",
+        "Fokus membuka satu warna yang tertimbus pada satu masa, bukan mengalihkan guli secara rawak.",
+        "Apabila satu tiub hanya ada satu warna, terus tambah warna itu sehingga siap. Tiub yang siap boleh diabaikan sepanjang tahap.",
+        "Kira berapa guli setiap warna masih tertimbus. Warna yang keempat-empatnya dekat dengan bahagian atas boleh disiapkan cepat.",
+        "Jika anda berpusing-pusing sahaja, buat asal beberapa langkah dan cuba permulaan lain. Buat asal tiada had."
+      ]
+    },
+    {
+      "h": "Simbol buta warna",
+      "p": [
+        "Dua belas warna memang banyak untuk dibezakan, terutamanya bagi pemain yang buta warna. Hidupkan simbol dalam pilihan di bawah tiub dan setiap guli mendapat bentuk putih kecil: bulatan, segi tiga, segi empat, berlian, bintang, hati dan sebagainya. Teka-teki kemudian boleh diselesaikan tanpa membezakan warna langsung. Pilihan ini diingati pada peranti ini."
+      ]
+    },
+    {
+      "h": "Lagi permainan untuk dicuba",
+      "p": [
+        "Untuk satu lagi teka-teki yang tenang dan berwarna-warni, cuba [[block-puzzle]] atau cantumkan permata dalam [[2048]]. Jika anda suka menemui perkara baharu langkah demi langkah, [[endless-craft]] membolehkan anda mencampur unsur tanpa henti. Lagi banyak ada dalam [[cat:puzzle|permainan teka-teki]]."
+      ]
+    },
+    {
+      "h": "Soalan",
+      "faq": [
+        [
+          "Bolehkah saya mengalihkan lebih daripada satu guli sekali gus?",
+          "Tidak. Hanya satu guli bergerak pada satu masa, dan itulah yang menjadikan tahap lebih tinggi satu teka-teki sebenar."
+        ],
+        [
+          "Adakah kemajuan saya disimpan?",
+          "Ya. Tahap, kedudukan setiap guli dan bilangan langkah anda disimpan pada peranti ini, jadi anda boleh menutup halaman di tengah-tengah tahap."
+        ],
+        [
+          "Bagaimana jika saya tersekat?",
+          "Gunakan Petunjuk, buat asal beberapa langkah, tambah tiub atau mula semula tahap. Anda tidak pernah perlu melangkau tahap."
+        ],
+        [
+          "Bolehkah saya main semula tahap yang lepas?",
+          "Anda boleh mula semula dari tahap 1 dalam pilihan. Oleh sebab tahap dibina daripada nombornya, semuanya akan sama seperti dahulu."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Malay name chosen from general knowledge; not checked against Malay game portals."
+}

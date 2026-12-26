@@ -1,0 +1,179 @@
+{
+  "title": "Cantum Buah",
+  "aka": [
+    "permainan cantum buah",
+    "game tembikai",
+    "suika game",
+    "jatuhkan buah",
+    "gabung buah"
+  ],
+  "seoTitle": "Cantum Buah – Jatuhkan dan Gabungkan Buah, Percuma",
+  "description": "Main Cantum Buah percuma: jatuhkan buah ke dalam balang, padankan dua yang sama untuk buah lebih besar dan cantum berantai sehingga jadi tembikai.",
+  "tagline": "Jatuhkan, cantumkan, besarkan sampai jadi tembikai.",
+  "time": "5–15 minit",
+  "lede": "Teka-teki yang melantun dan berjus dengan fizik sebenar. Jatuhkan buah kecil ke dalam balang; apabila dua yang sama jenis bersentuhan, ia bercantum menjadi buah yang lebih besar, dan satu cantuman boleh mencetuskan yang seterusnya. Naiki tangga daripada beri biru kecil hingga tembikai gergasi sebelum balang melimpah.",
+  "controls": [
+    [
+      "Gerakkan tetikus atau jari",
+      "Halakan buah di atas balang"
+    ],
+    [
+      "Klik, atau angkat jari",
+      "Jatuhkan buah"
+    ],
+    [
+      "Kekunci anak panah atau A dan D",
+      "Hala dengan papan kekunci"
+    ],
+    [
+      "Space, Enter atau anak panah bawah",
+      "Jatuhkan"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cara bermain Cantum Buah",
+      "p": [
+        "Halakan buah di atas balang dan jatuhkannya. Buah bergolek, berlanggar dan bertindih seperti benda sebenar. Apabila dua buah yang sama jenis bersentuhan, ia bercantum menjadi satu buah saiz seterusnya di tempat pertemuannya, dan balang mendapat ruang.",
+        "Hanya lima buah terkecil dijatuhkan; yang lebih besar mesti dihasilkan dengan cantuman. Permainan tamat apabila buah bertimbun melepasi garis putus-putus di atas dan kekal di situ kira-kira dua saat. Garis itu berkelip merah dahulu sebagai amaran."
+      ]
+    },
+    {
+      "h": "Kawalan",
+      "controls": true
+    },
+    {
+      "h": "Tangga buah dan mata",
+      "p": [
+        "Setiap cantuman memberi mata untuk buah yang dihasilkannya. Jalur di bawah balang menunjukkan seluruh tangga dan menyala untuk setiap buah yang sudah anda buat dalam permainan ini."
+      ],
+      "table": {
+        "head": [
+          "Langkah",
+          "Buah",
+          "Mata untuk membuatnya"
+        ],
+        "rows": [
+          [
+            "1",
+            "Beri biru",
+            "Dijatuhkan"
+          ],
+          [
+            "2",
+            "Ceri",
+            "3"
+          ],
+          [
+            "3",
+            "Strawberi",
+            "6"
+          ],
+          [
+            "4",
+            "Limau nipis",
+            "10"
+          ],
+          [
+            "5",
+            "Plum",
+            "15"
+          ],
+          [
+            "6",
+            "Oren",
+            "21"
+          ],
+          [
+            "7",
+            "Epal",
+            "28"
+          ],
+          [
+            "8",
+            "Pic",
+            "36"
+          ],
+          [
+            "9",
+            "Mangga",
+            "45"
+          ],
+          [
+            "10",
+            "Kelapa",
+            "55"
+          ],
+          [
+            "11",
+            "Tembikai susu",
+            "66"
+          ],
+          [
+            "12",
+            "Tembikai",
+            "78"
+          ],
+          [
+            "Dua tembikai",
+            "Kedua-duanya hilang",
+            "200"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Rantaian dan kombo",
+      "p": [
+        "Buah baharu muncul di tempat kedua-dua buah bertemu dan lebih besar daripada mereka, jadi ia sering terkena buah lain yang sama saiz dan bercantum lagi. Tiga cantuman atau lebih dalam kira-kira satu saat dikira sebagai kombo, dan setiap cantuman dalam kombo memberi mata berganda.",
+        "Buah seterusnya ditunjukkan di atas, jadi anda sentiasa tahu apa yang akan datang. Beri biru dan ceri paling kerap tiba; plum, buah terbesar yang boleh dijatuhkan, muncul kira-kira sekali dalam dua puluh kali."
+      ]
+    },
+    {
+      "h": "Petua untuk skor besar",
+      "ol": [
+        "Bina di satu sudut. Letakkan buah terbesar di bawah satu sisi dan biarkan saiznya mengecil makin jauh daripadanya, seperti tangga.",
+        "Jangan timbus buah kecil di bawah yang besar. Beri biru yang terperangkap di dasar tidak akan bertemu pasangannya.",
+        "Jatuhkan setiap buah di sebelah pasangannya, bukan di atas timbunan. Buah menggelongsor dari permukaan bulat dengan cara yang sukar diramal.",
+        "Pastikan bahagian tengah balang lebih rendah daripada sisi, supaya buah baharu bergolek ke arah pasangan yang anda bina.",
+        "Gunakan paparan buah seterusnya untuk merancang dua jatuhan ke hadapan.",
+        "Apabila garis mula berkelip, jatuhkan buah kecil di tempat ia boleh terus bercantum. Cantuman pantas menurunkan timbunan."
+      ]
+    },
+    {
+      "h": "Dibina dengan fiziknya sendiri",
+      "p": [
+        "Setiap buah ialah bulatan dalam simulasi fizik kecil yang berjalan lapan kali setiap kali skrin disegarkan: graviti menarik, buah yang bertindih saling menolak mengikut saiz, dan dinding serta dasar balang menahan semuanya. Buah besar lebih banyak menolak yang kecil daripada sebaliknya, sebab itulah tembikai susu yang baru muncul boleh mengangkat separuh balang.",
+        "Gambar buah juga dilukis dengan kod, masing-masing dengan muka sendiri, dan dilukis sekali untuk setiap saiz skrin supaya permainan lancar di telefon."
+      ]
+    },
+    {
+      "h": "Lagi permainan untuk dicuba",
+      "p": [
+        "Jika mencantum ialah bahagian kegemaran anda, cuba [[2048]], di mana permata yang sama bergabung menjadi lebih besar. Untuk teka-teki tanpa fizik, penuhkan baris dalam [[block-puzzle]]. Lagi permainan yang tenang ada dalam [[cat:casual|permainan santai]]."
+      ]
+    },
+    {
+      "h": "Soalan",
+      "faq": [
+        [
+          "Bolehkah tembikai benar-benar dihasilkan?",
+          "Ya, tetapi perlu sabar. Ia memerlukan cantuman bernilai 2,048 beri biru, jadi perancangan yang baik lebih penting daripada nasib."
+        ],
+        [
+          "Adakah permainan saya disimpan?",
+          "Ya. Kedudukan setiap buah dan skor anda disimpan pada peranti ini setiap beberapa saat, jadi anda boleh menutup halaman dan menyambungnya kemudian."
+        ],
+        [
+          "Mengapa saya kalah sedangkan buah hanya sekejap di atas garis?",
+          "Ia mesti berada di atas garis kira-kira dua saat, dan buah yang baru dijatuhkan tidak dikira semasa ia jatuh. Timbunan yang berhenti di atas garis menamatkan permainan."
+        ],
+        [
+          "Bolehkah saya bermain dengan papan kekunci?",
+          "Ya. Hala dengan kekunci anak panah atau A dan D, dan jatuhkan dengan Space, Enter atau anak panah bawah."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Malay name chosen from general knowledge; not checked against Malay game portals."
+}

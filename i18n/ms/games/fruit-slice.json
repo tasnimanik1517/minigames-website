@@ -1,0 +1,165 @@
+{
+  "title": "Potong Buah",
+  "aka": [
+    "fruit ninja",
+    "game potong buah",
+    "permainan hiris buah",
+    "leret potong buah",
+    "ninja buah"
+  ],
+  "seoTitle": "Potong Buah – Permainan Hiris Buah Percuma Dalam Talian",
+  "description": "Main Potong Buah percuma: buah berjus terbang ke atas, leret untuk memotongnya. Tiga nyawa, mata berganda untuk kombo, dan bom yang mesti dielakkan.",
+  "tagline": "Leret. Potong. Jangan sentuh bom.",
+  "time": "1 minit",
+  "lede": "Permainan arked paling berjus dalam pelayar anda. Tembikai, oren, epal dan kiwi terbang dari papan pemotong, dan jari anda ialah bilahnya. Leret untuk membelahnya; tiga atau lebih dalam satu gerakan ialah kombo dengan mata berganda. Tetapi berhati-hati: terlepas buah dan anda hilang satu nyawa, dan satu sentuhan pada bom juga mengambil satu nyawa. Anda ada tiga nyawa, jadi setiap leretan penting.",
+  "controls": [
+    [
+      "Leret atau seret merentasi buah",
+      "Belah dua untuk mendapat mata"
+    ],
+    [
+      "Butang jeda di bahagian atas",
+      "Jeda pusingan (juga terjeda sendiri jika anda menukar tab)"
+    ],
+    [
+      "Butang Potong lagi",
+      "Mulakan pusingan baharu"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cara bermain Potong Buah",
+      "p": [
+        "Tekan Mula memotong dan buah mula terbang dari bawah papan. Leret atau seret jari atau tetikus merentasi buah untuk membelahnya dan dapatkan 10 mata. Buah melambung dan jatuh semula mengikut graviti, jadi buah yang tidak dipotong akan jatuh dari papan, dan setiap buah yang terlepas mengambil satu daripada tiga nyawa anda. Sepuluh saat pertama ialah masa memanaskan badan dan buah yang terlepas tidak dikira, supaya anda boleh belajar meleret dahulu.",
+        "Bom terbang bersama buah. Ia hitam, bulat dan berpercik, jadi jangan sesekali leret melaluinya. Menyentuh bom juga mengambil satu nyawa. Apabila ketiga-tiga nyawa habis, anda melihat skor, bilangan buah yang dipotong dan kombo terbaik."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kawalan"
+    },
+    {
+      "h": "Mata, kombo dan nyawa",
+      "p": [
+        "Setiap buah bernilai 10 mata. Potong tiga atau lebih dalam satu leretan dan setiap satu bernilai 20; begitulah skor besar terhasil. Satu leretan panjang merentasi sekumpulan buah jauh lebih bernilai daripada tiga potongan kecil yang berhati-hati.",
+        "Anda bermula dengan tiga nyawa. Buah yang jatuh tanpa dipotong mengambil satu nyawa, begitu juga bom yang terpotong. Bom yang jatuh sendiri tidak merugikan apa-apa, jadi jika ragu-ragu, biarkan bom itu jatuh."
+      ],
+      "table": {
+        "head": [
+          "Kejadian",
+          "Apa yang terjadi"
+        ],
+        "rows": [
+          [
+            "🍉 Potong satu buah",
+            "+10 mata"
+          ],
+          [
+            "🔪 Potong 3+ dalam satu leretan",
+            "+20 setiap buah (kombo)"
+          ],
+          [
+            "⬇️ Buah jatuh tanpa dipotong",
+            "Hilang satu nyawa (bukan semasa 10 saat memanaskan badan)"
+          ],
+          [
+            "💣 Bom jatuh tanpa dipotong",
+            "Tiada apa-apa, biarkan jatuh"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Pangkat pemotong",
+      "table": {
+        "head": [
+          "Pangkat",
+          "Mata"
+        ],
+        "rows": [
+          [
+            "🌱 Potongan Pertama",
+            "Bawah 100"
+          ],
+          [
+            "🍊 Peminat Buah",
+            "100 hingga 249"
+          ],
+          [
+            "🔪 Penembak Tepat",
+            "250 hingga 499"
+          ],
+          [
+            "🍉 Pakar Potong",
+            "500 hingga 799"
+          ],
+          [
+            "⚡ Pakar Bilah",
+            "800 hingga 1,199"
+          ],
+          [
+            "👑 Juara Potong",
+            "1,200 atau lebih"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Dari mesin arked ke skrin sentuh",
+      "p": [
+        "Memotong buah dengan bilah menjadi kegilaan pada tahun 2010, apabila Fruit Ninja dilancarkan di telefon dan menukar idea mudah, leret untuk memotong, menjadi antara permainan mudah alih paling banyak dimuat turun. Rahsianya ialah rasanya: buah yang terbelah dengan percikan jus memberi kepuasan yang tidak ada pada menekan butang.",
+        "Idea ini ditiru dalam permainan yang tidak terkira sejak itu kerana ia tidak memerlukan tutorial: sesiapa yang pernah memotong epal terus faham. Versi di sini mengekalkan peraturan satu gerakan itu, menambah kombo untuk beberapa buah dalam satu leretan, dan mengekalkan bom sebagai satu-satunya benda yang tidak boleh disentuh."
+      ]
+    },
+    {
+      "h": "Petua memotong lebih banyak buah",
+      "ol": [
+        "Tunggu buah berkumpul. Buah muncul bergelombang, dan satu leretan melalui tiga buah bernilai dua kali ganda setiap buah. Kesabaran lebih menguntungkan daripada potongan kecil yang laju.",
+        "Leret merentasi laluan buah, bukan ke arah sebiji buah. Leretan serong yang panjang di tengah skrin menangkap buah pada ketinggian berbeza sekali gus.",
+        "Biarkan bom jatuh. Bom yang jatuh dari papan tidak merugikan apa-apa, jadi jangan kejar buah yang ada bom di sebelahnya.",
+        "Potong dekat puncak lambungan. Buah menjadi perlahan di puncak dan tergantung sekejap, saat paling mudah untuk menangkap dua atau tiga sekali gus.",
+        "Di telefon, pegang peranti dengan sebelah tangan dan leret dengan jari tangan yang satu lagi. Leretan pendek lebih pantas dan tepat daripada seretan panjang."
+      ]
+    },
+    {
+      "h": "Lagi permainan arked",
+      "p": [
+        "Untuk satu lagi klasik yang pantas, ketuk tikus dalam [[whack-a-mole]]. Jika anda lebih suka mendaki daripada memotong, lantun ke langit dalam [[sky-jump]]. Semua permainan pantas ada dalam [[cat:arcade|permainan arked]]."
+      ]
+    },
+    {
+      "h": "Soalan",
+      "faq": [
+        [
+          "Bagaimana saya memotong buah?",
+          "Leret atau seret jari atau tetikus merentasi buah. Jejak bilah putih menunjukkan laluan leretan anda, dan apa sahaja yang dilaluinya akan terpotong."
+        ],
+        [
+          "Berapa mata nilai sebiji buah?",
+          "10 mata. Potong tiga atau lebih dalam satu leretan dan setiap satu bernilai 20 mata."
+        ],
+        [
+          "Apa yang berlaku jika saya terlepas buah?",
+          "Ia jatuh dari papan dan anda hilang satu daripada tiga nyawa, kecuali semasa sepuluh saat pertama untuk memanaskan badan. Bom yang jatuh sendiri tidak pernah mengambil nyawa."
+        ],
+        [
+          "Apa yang berlaku jika saya memotong bom?",
+          "Anda hilang satu nyawa, skrin berkelip merah, dan pusingan diteruskan. Habis ketiga-tiga nyawa, pusingan tamat."
+        ],
+        [
+          "Berapa nyawa yang saya dapat?",
+          "Tiga. Anda hilang satu untuk setiap buah yang jatuh tanpa dipotong dan setiap bom yang disentuh."
+        ],
+        [
+          "Adakah skor terbaik saya disimpan?",
+          "Ya. Skor terbaik anda disimpan dalam pelayar ini pada peranti ini, dan dipaparkan di bahagian atas skrin serta pada kad mula."
+        ],
+        [
+          "Bolehkah saya menjeda permainan?",
+          "Ya. Gunakan butang jeda di atas, dan pusingan juga terjeda sendiri jika anda beralih ke tab atau aplikasi lain."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Malay name chosen from general knowledge; not checked against Malay game portals."
+}

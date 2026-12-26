@@ -1,0 +1,178 @@
+{
+  "title": "Letup Buih",
+  "aka": [
+    "bubble shooter",
+    "tembak buih",
+    "game letup bola",
+    "permainan buih",
+    "letup gelembung"
+  ],
+  "seoTitle": "Letup Buih – Permainan Tembak Buih Percuma Dalam Talian",
+  "description": "Main Letup Buih percuma: halakan meriam, padankan tiga atau lebih buih sewarna untuk meletupkannya dan bersihkan papan sebelum ia melepasi garis merah.",
+  "tagline": "Hala. Tembak. Letupkan tiga atau lebih sebelum papan turun.",
+  "time": "2 minit",
+  "lede": "Klasik santai dalam pelayar anda. Papan penuh buih berwarna yang berkilat tergantung dari atas skrin, dan meriam anda di bawah sudah terisi dan sedia. Hala, tembak dan padankan tiga atau lebih warna yang sama untuk meletupkannya, dan lihat buih yang tergantung jatuh untuk mata tambahan. Bersihkan seluruh papan untuk ke tahap seterusnya, tetapi berhati-hati: selepas beberapa tembakan yang tidak meletupkan apa-apa, siling turun satu baris lebih dekat ke garis merah.",
+  "controls": [
+    [
+      "Seret di papan, atau gerakkan tetikus",
+      "Halakan meriam"
+    ],
+    [
+      "Angkat jari, klik atau tekan Space",
+      "Tembak satu buih"
+    ],
+    [
+      "Anak panah kiri / kanan",
+      "Ini juga menghalakan meriam"
+    ],
+    [
+      "Butang TEMBAK di bawah",
+      "Tembak di telefon"
+    ],
+    [
+      "Butang jeda di bahagian atas",
+      "Jeda permainan (juga terjeda sendiri jika anda menukar tab)"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cara bermain Letup Buih",
+      "p": [
+        "Tekan Mula meletup dan papan buih berwarna muncul, lima baris dalamnya. Seret jari atau tetikus di papan untuk menghalakan meriam; garis bertitik menunjukkan laluan buih anda, termasuk satu lantunan dari dinding sisi. Lepaskan untuk menembak. Buih melekat di tempat ia mendarat.",
+        "Padankan tiga atau lebih buih yang sama warna dan ia meletup untuk 10 mata setiap satu. Buih yang tergantung tanpa apa-apa di atasnya juga jatuh, 10 mata setiap satu. Bersihkan semua buih untuk menamatkan tahap: anda mendapat bonus dan papan baharu muncul, sedikit lebih dalam dan, mulai tahap tiga, dengan warna kelima. Tetapi setiap enam tembakan yang tidak meletupkan apa-apa menurunkan seluruh siling satu baris, dan jika mana-mana buih melepasi garis merah, permainan tamat."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kawalan"
+    },
+    {
+      "h": "Mata dan tahap",
+      "p": [
+        "Setiap buih yang diletupkan bernilai 10 mata, dan kumpulan lima atau lebih mendapat bonus 50 mata. Buih yang jatuh kerana hilang sokongan juga bernilai 10 mata setiap satu, jadi tembakan tepat yang melepaskan satu gugusan boleh bernilai jauh lebih daripada tiga buih yang diletupkannya.",
+        "Menamatkan tahap memberi 150 mata campur 50 setiap tahap, jadi bonus tahap satu ialah 200. Tahap satu bermula dengan lima baris dan empat warna; tahap tiga menambah baris keenam dan warna kelima, ungu. Siling turun setiap enam tembakan yang tidak meletupkan apa-apa, jadi letupan yang konsisten mengekalkan papan di atas."
+      ],
+      "table": {
+        "head": [
+          "Apa yang berlaku",
+          "Mata"
+        ],
+        "rows": [
+          [
+            "Satu buih diletupkan",
+            "10"
+          ],
+          [
+            "Kumpulan lima atau lebih",
+            "Bonus 50"
+          ],
+          [
+            "Satu buih jatuh",
+            "10"
+          ],
+          [
+            "Bonus tahap selesai",
+            "150 + 50 setiap tahap"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Lencana buih",
+      "table": {
+        "head": [
+          "Lencana",
+          "Mata"
+        ],
+        "rows": [
+          [
+            "🫧 Letupan Pertama",
+            "Bawah 100"
+          ],
+          [
+            "🎯 Penembak Tepat",
+            "100 hingga 249"
+          ],
+          [
+            "💥 Pakar Letup",
+            "250 hingga 499"
+          ],
+          [
+            "🌈 Pakar Buih",
+            "500 hingga 899"
+          ],
+          [
+            "🏆 Pembersih Papan",
+            "900 hingga 1,499"
+          ],
+          [
+            "👑 Juara Buih",
+            "1,500 atau lebih"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Dari pusat arked ke pelayar",
+      "p": [
+        "Permainan tembak buih bermula dengan Puzzle Bobble, dikeluarkan oleh Taito pada tahun 1994 dan dikenali sebagai Bust-A-Move di luar Jepun. Dua ekor naga kecil menembak buih berwarna ke papan, dan memadankan tiga akan meletupkannya, peraturan yang sama seperti di sini. Naga itu, Bubblun dan Bobblun, sudah terkenal daripada Bubble Bobble, permainan arked Taito tahun 1986 yang memerangkap musuh dalam buih lalu meletupkannya.",
+        "Sedekad kemudian idea itu berpindah ke web, dan permainan tembak buih ringkas yang dihalakan dengan tetikus menjadi antara permainan santai paling banyak dimainkan pada tahun 2000-an. Tiada nyawa, tiada pemasa, hanya hala dan letup. Formulanya hampir tidak berubah kerana memang tidak perlu. Versi di sini mengekalkan peraturan klasik: empat warna pada mulanya, yang kelima mulai tahap tiga, dan siling yang turun apabila anda berhenti meletupkan."
+      ]
+    },
+    {
+      "h": "Petua meletupkan lebih banyak buih",
+      "ol": [
+        "Hala ke buih yang memegang satu gugusan. Apabila ia meletup, semua yang hilang tempat bergantung akan jatuh, dan buih yang jatuh bernilai sama dengan yang diletupkan.",
+        "Gunakan dinding. Buih melantun sekali dari dinding sisi, jadi tembakan bersudut boleh mencapai warna yang tersembunyi di sebalik satu lajur.",
+        "Ikut garis bertitik. Ia menunjukkan lantunan dan berhenti di tempat buih akan mendarat, jadi anda boleh menyemak tembakan sukar sebelum melepaskannya.",
+        "Rancang warna anda. Meriam sentiasa mengisi warna yang masih ada di papan, dan buih seterusnya ditunjukkan di sebelahnya. Fikir dua tembakan ke hadapan, bukan satu.",
+        "Habiskan satu warna sepenuhnya jika boleh. Dengan kurang warna di papan, meriam lebih kerap mengisi warna yang anda perlukan.",
+        "Di telefon, seret dengan satu ibu jari untuk menghala dan ketik TEMBAK dengan yang satu lagi. Meriam mengikut jari anda, jadi anda boleh membetulkannya sehingga saat menembak."
+      ]
+    },
+    {
+      "h": "Lagi permainan arked",
+      "p": [
+        "Untuk satu lagi klasik yang buat anda mahu sekali lagi, pecahkan bata dalam [[brick-breaker]] atau potong buah dalam [[fruit-slice]]. Jika anda lebih suka menguji ingatan daripada bidikan, ulang corak dalam [[simon-says]]. Semua permainan pantas ada dalam [[cat:arcade|permainan arked]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Berapa buih yang perlu saya padankan?",
+          "Tiga atau lebih yang sama warna dan bersentuhan. Sepasang tidak akan meletup, buih itu hanya melekat di papan."
+        ],
+        [
+          "Apa yang berlaku kepada buih yang tergantung?",
+          "Ia jatuh. Mana-mana buih yang tidak lagi bersambung dengan siling gugur dari papan sebaik sahaja tembakan selesai, 10 mata setiap satu."
+        ],
+        [
+          "Bilakah siling turun?",
+          "Selepas setiap enam tembakan yang tidak meletupkan apa-apa. Tembakan yang meletupkan buih memulakan semula kiraan, jadi letupan yang konsisten mengekalkan papan di atas. Kiraan detik ditunjukkan di atas sebagai Turun dalam."
+        ],
+        [
+          "Bolehkah saya melantunkan tembakan pada dinding?",
+          "Ya. Buih melantun sekali dari dinding kiri atau kanan, dan garis bertitik menunjukkan lantunannya, jadi anda boleh mencapai warna yang tersembunyi di sebalik buih lain."
+        ],
+        [
+          "Apa yang berlaku jika buih melepasi garis merah?",
+          "Permainan tamat serta-merta. Garis putus-putus merah di bahagian bawah ialah barisan pertahanan terakhir; mana-mana buih yang menyentuhnya menamatkan permainan, walaupun anda hampir menamatkan tahap."
+        ],
+        [
+          "Berapa warna semuanya?",
+          "Empat pada mulanya: merah, biru, hijau dan kuning. Mulai tahap tiga, warna kelima iaitu ungu menyertai papan, dan papan bermula satu baris lebih dalam."
+        ],
+        [
+          "Adakah skor terbaik saya disimpan?",
+          "Ya. Skor terbaik anda disimpan dalam pelayar ini pada peranti ini, dan dipaparkan di bahagian atas skrin serta pada kad mula."
+        ],
+        [
+          "Adakah ini Bubble Shooter yang rasmi?",
+          "Tidak. Letup Buih ialah permainan kami sendiri, dibuat untuk laman ini dan diilhamkan oleh genre klasik. Ia tidak berkaitan dengan atau disokong oleh pemiliknya. Bubble Shooter ialah tanda dagangan pemiliknya."
+        ]
+      ],
+      "h": "Soalan"
+    }
+  ],
+  "nameNote": "Malay name chosen from general knowledge; not checked against Malay game portals."
+}

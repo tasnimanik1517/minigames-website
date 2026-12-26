@@ -1,0 +1,163 @@
+{
+  "title": "Ujian Masa Tindak Balas",
+  "aka": [
+    "ujian refleks",
+    "reaction time test",
+    "uji kelajuan reaksi",
+    "ujian lampu mula",
+    "kelajuan klik"
+  ],
+  "seoTitle": "Ujian Masa Tindak Balas – Sepantas Mana Refleks Anda?",
+  "description": "Ujian masa tindak balas percuma: tunggu skrin hijau, lima lampu merah atau bunyi bip, kemudian ketik sepantas mungkin. Lima percubaan, purata dalam milisaat.",
+  "tagline": "Tunggu… tunggu… ketik!",
+  "time": "1 minit",
+  "lede": "Ujian percuma ini mengukur sepantas mana anda bertindak balas, dalam milisaat. Tunggu isyarat, kemudian ketik sebaik sahaja ia tiba. Buat lima kali untuk mendapat purata, berserta lencana daripada Sloth Mengantuk hingga Kilat. Uji diri dengan perubahan warna, sebaris lampu merah atau bunyi bip, dan ketahui sama ada mata atau telinga anda lebih pantas.",
+  "controls": [
+    [
+      "Ketik atau klik panel besar",
+      "Mulakan percubaan, kemudian bertindak balas kepada isyarat"
+    ],
+    [
+      "Space atau Enter",
+      "Berfungsi sama seperti ketikan"
+    ],
+    [
+      "Butang isyarat di atas",
+      "Tukar antara warna, lampu mula dan bunyi"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cara ujian masa tindak balas berfungsi",
+      "p": [
+        "Ketik panel untuk memulakan percubaan. Ia bertukar merah dan anda menunggu. Selepas jeda rawak isyarat tiba, dan anda ketik sepantas mungkin. Masa antara isyarat dan ketikan ialah masa tindak balas anda, diukur dalam milisaat atau seperseribu saat.",
+        "Ketik terlalu awal dan percubaan tidak dikira: anda melihat mesej Terlalu awal dan cuba lagi. Ketikan kurang sepersepuluh saat selepas isyarat juga tidak dikira, kerana tiada siapa sepantas itu, jadi ia pasti tekaan. Selepas lima percubaan yang baik anda melihat purata, percubaan terpantas dan lencana. Masa menunggu berubah setiap kali, antara kira-kira satu setengah hingga hampir lima saat, jadi meneka tidak membantu."
+      ]
+    },
+    {
+      "h": "Kawalan",
+      "controls": true
+    },
+    {
+      "h": "Tiga cara menguji diri",
+      "dl": [
+        [
+          "🟢 Warna",
+          "Ujian klasik. Panel merah bertukar hijau terang, dan anda ketik. Warna berubah dalam satu bingkai skrin tanpa pudar, jadi perubahannya semendadak mungkin."
+        ],
+        [
+          "🚦 Lampu mula",
+          "Lima pasang lampu merah menyala satu demi satu, kemudian semuanya padam serentak selepas jeda rawak. Bertindak balas apabila lampu padam, sama seperti pemandu pada permulaan perlumbaan kereta."
+        ],
+        [
+          "👂 Bunyi",
+          "Panel tidak berubah dan anda menunggu bunyi bip. Hidupkan bunyi dahulu. Mod ini menunjukkan pendengaran anda berbanding penglihatan."
+        ]
+      ]
+    },
+    {
+      "h": "Lencana tindak balas",
+      "p": [
+        "Lencana bergantung pada purata lima percubaan. Setiap isyarat menyimpan skor terbaiknya sendiri, jadi anda boleh mengejar lencana lebih baik dalam ketiga-tiganya."
+      ],
+      "table": {
+        "head": [
+          "Lencana",
+          "Purata masa tindak balas"
+        ],
+        "rows": [
+          [
+            "⚡ Kilat",
+            "Bawah 170 ms"
+          ],
+          [
+            "🐍 Ular Menyambar",
+            "170 hingga 199 ms"
+          ],
+          [
+            "🐸 Katak Penangkap Lalat",
+            "200 hingga 239 ms"
+          ],
+          [
+            "🐱 Kucing Penerkam",
+            "240 hingga 279 ms"
+          ],
+          [
+            "🐶 Anak Anjing Nakal",
+            "280 hingga 329 ms"
+          ],
+          [
+            "🐨 Koala Selesa",
+            "330 hingga 399 ms"
+          ],
+          [
+            "🦥 Sloth Mengantuk",
+            "400 ms atau lebih"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Apakah masa tindak balas yang baik?",
+      "p": [
+        "Kajian makmal tentang tindak balas mudah, iaitu membalas satu isyarat yang dijangka dengan satu gerakan, biasanya mendapati purata sekitar 200 hingga 250 milisaat bagi orang dewasa muda yang bertindak balas kepada cahaya. Kebanyakan orang sedikit lebih pantas kepada bunyi, dan anda boleh mengujinya sendiri dengan mod bunyi.",
+        "Masa tindak balas biasanya paling pantas pada akhir belasan tahun dan usia dua puluhan, kemudian menjadi perlahan sedikit demi sedikit. Keletihan memperlahankan semua orang, begitu juga melakukan dua perkara serentak. Sebab itu skor anda boleh berubah dari hari ke hari, malah dari jam ke jam."
+      ]
+    },
+    {
+      "h": "Mengapa peranti anda penting",
+      "p": [
+        "Setiap peranti menambah kelewatan kecil. Skrin biasa memaparkan gambar baharu 60 kali sesaat, kira-kira setiap 17 milisaat, dan skrin sentuh serta tetikus perlukan sedikit masa untuk melaporkan ketikan. Fon kepala tanpa wayar dan Bluetooth boleh melewatkan bunyi sepersepuluh saat atau lebih, jadi guna pembesar suara atau fon kepala berwayar untuk ujian bunyi.",
+        "Ujian ini membuat bahagiannya: ia mengubah skrin dan memulakan jam dalam bingkai yang sama, dan mengira ketikan dari saat jari atau kekunci ditekan, bukan dari saat permainan memprosesnya. Untuk perbandingan adil dengan skor terdahulu, guna peranti yang sama setiap kali."
+      ]
+    },
+    {
+      "h": "Petua bertindak balas lebih pantas",
+      "ol": [
+        "Selesakan diri sebelum mula: letakkan jari sedikit di atas skrin, atau pada butang tetikus atau kekunci Space.",
+        "Lihat tengah panel dan bertenang. Otot yang tegang lebih lambat bergerak.",
+        "Jangan cuba meneka bila isyarat akan tiba. Jedanya rawak, dan mula terlalu awal lebih merugikan masa daripada menjimatkannya.",
+        "Buat beberapa pusingan. Kebanyakan orang sedikit lebih pantas selepas panas badan.",
+        "Bandingkan isyarat. Jika skor bunyi jauh lebih perlahan daripada warna, periksa sama ada fon kepala anda tanpa wayar."
+      ]
+    },
+    {
+      "h": "Masa tindak balas dalam sukan",
+      "p": [
+        "Dalam larian pecut, blok permulaan mengukur secepat mana setiap pelari menolak selepas tembakan. Mengikut peraturan World Athletics, tindak balas lebih pantas daripada sepersepuluh saat dikira mula salah, kerana ia dianggap terlalu cepat untuk tindak balas kepada bunyi dan bukannya tekaan. Dalam lumba kereta, kereta bermula apabila sebaris lampu merah padam selepas jeda rawak supaya pemandu tidak dapat meramal saat tepatnya, idea di sebalik mod lampu mula di sini."
+      ]
+    },
+    {
+      "h": "Lagi ujian kemahiran",
+      "p": [
+        "Refleks pantas membantu dalam banyak permainan. Lihat kesannya pada papan kekunci dalam [[typing-speed-test]], atau tukar kelajuan dengan ketepatan dan lukis bulatan paling bulat dalam [[perfect-circle]]. Lagi cabaran pendek ada dalam [[cat:skill|permainan kemahiran]]."
+      ]
+    },
+    {
+      "h": "Soalan",
+      "faq": [
+        [
+          "Mengapa masa saya lebih perlahan di telefon?",
+          "Skrin sentuh mengambil masa sedikit lebih lama untuk mengesan ketikan berbanding butang tetikus atau kekunci, dan banyak telefon menambah kelewatan kecil sendiri. Bandingkan skor daripada peranti yang sama."
+        ],
+        [
+          "Adakah mula terlalu awal merugikan saya?",
+          "Tidak. Ketikan sebelum isyarat hanya menunjukkan mesej Terlalu awal, dan anda mengulang giliran itu."
+        ],
+        [
+          "Mengapa skor bunyi saya begitu berbeza?",
+          "Sesetengah orang lebih pantas dengan bunyi, seperti ditunjukkan kajian, tetapi fon kepala tanpa wayar dan sesetengah pembesar suara telefon melewatkan bunyi bip. Cuba dengan pembesar suara atau fon kepala berwayar."
+        ],
+        [
+          "Apakah maksud ms?",
+          "Milisaat, atau seperseribu saat. 250 ms ialah suku saat."
+        ],
+        [
+          "Adakah skor terbaik saya disimpan?",
+          "Ya. Purata terbaik anda untuk setiap isyarat disimpan dalam pelayar ini pada peranti ini."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Malay name chosen from general knowledge; not checked against Malay game portals."
+}

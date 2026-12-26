@@ -1,0 +1,191 @@
+{
+  "title": "Blok Jatuh",
+  "aka": [
+    "tetris",
+    "game tetris",
+    "main tetris percuma",
+    "susun blok tetris",
+    "blok turun"
+  ],
+  "seoTitle": "Blok Jatuh – Permainan Susun Blok Percuma Dalam Talian",
+  "description": "Main Blok Jatuh percuma: gerakkan dan putar kepingan, penuhkan baris dan kejar Kuad empat baris. Makin laju setiap 10 baris. Tanpa muat turun.",
+  "tagline": "Susun blok yang jatuh dan penuhkan baris. Empat sekali gus ialah Kuad.",
+  "time": "5 minit",
+  "lede": "Klasik blok jatuh dalam pelayar anda. Tujuh bentuk, I, O, T, S, Z, J dan L, jatuh satu demi satu ke dalam ruang selebar 10 petak. Gelongsorkan setiap satu ke kiri atau kanan, putarkan dan penuhkan satu baris untuk menghapuskannya. Tinggalkan lubang dan timbunan makin tinggi; hapuskan empat baris dengan satu kepingan I dan anda mendapat Kuad. Tahap satu sengaja perlahan, kemudian blok jatuh lebih laju setiap 10 baris.",
+  "controls": [
+    [
+      "Anak panah kiri / kanan",
+      "Gerakkan blok yang jatuh"
+    ],
+    [
+      "Anak panah atas atau X",
+      "Putarkan blok"
+    ],
+    [
+      "Anak panah bawah",
+      "Jatuhan perlahan (lebih laju, +1 mata setiap petak)"
+    ],
+    [
+      "Space",
+      "Jatuhan terus (+2 mata setiap petak)"
+    ],
+    [
+      "Butang di bawah papan",
+      "Gerak, putar dan jatuhkan di telefon"
+    ],
+    [
+      "Butang jeda di bahagian atas",
+      "Jeda permainan (juga terjeda sendiri jika anda menukar tab)"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cara bermain Blok Jatuh",
+      "p": [
+        "Tekan Mula menyusun dan blok pertama jatuh. Guna kekunci anak panah, atau butang besar di bawah papan di telefon, untuk menggelongsor, memutar dan menjatuhkannya. Setiap blok yang mendarat kekal di situ, jadi fikir satu kepingan ke hadapan: kotak Seterusnya di kanan sentiasa menunjukkan apa yang akan datang.",
+        "Apabila satu baris penuh, ia hilang dan memberi mata, dan semua di atasnya turun. Satu baris bernilai 100 mata, dua 300, tiga 500, dan empat sekali gus dengan kepingan lurus I bernilai 800. Itulah Kuad, lapan kali nilai satu baris, jadi berbaloi untuk membiarkan satu lajur di tepi kosong bagi kepingan I.",
+        "Permainan tamat apabila timbunan sampai ke atas dan blok baharu tiada tempat. Skor terbaik anda disimpan dalam pelayar ini, dan bayangan di bawah setiap blok menunjukkan dengan tepat tempat ia akan mendarat."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kawalan"
+    },
+    {
+      "h": "Mata dan tahap",
+      "p": [
+        "Mata datang daripada menghapuskan baris, dan nilai setiap baris meningkat mengikut tahap: jadual di bawah ialah nilai asas yang didarab dengan tahap semasa. Menjatuhkan blok dengan laju juga memberi mata: satu mata setiap petak dengan anak panah bawah dan dua mata setiap petak dengan Space.",
+        "Pada tahap satu blok turun kira-kira satu petak sesaat. Setiap 10 baris yang dihapuskan, tahap naik dan blok jatuh lebih laju: pada tahap 5 kira-kira dua kali ganda dan pada tahap 10 kira-kira tiga kali ganda. Tiada tahap terakhir; soalnya hanya berapa lama anda boleh bertahan."
+      ],
+      "table": {
+        "head": [
+          "Apa yang berlaku",
+          "Mata"
+        ],
+        "rows": [
+          [
+            "Satu baris dihapuskan",
+            "100 × tahap"
+          ],
+          [
+            "Dua baris serentak",
+            "300 × tahap"
+          ],
+          [
+            "Tiga baris serentak",
+            "500 × tahap"
+          ],
+          [
+            "Empat baris: Kuad",
+            "800 × tahap"
+          ],
+          [
+            "Jatuhan perlahan, setiap petak",
+            "1"
+          ],
+          [
+            "Jatuhan terus, setiap petak",
+            "2"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Lencana blok",
+      "table": {
+        "head": [
+          "Lencana",
+          "Mata"
+        ],
+        "rows": [
+          [
+            "🧱 Penyusun Blok",
+            "Bawah 500"
+          ],
+          [
+            "🎯 Pembersih Baris",
+            "500 hingga 1,499"
+          ],
+          [
+            "💥 Pemecah Kombo",
+            "1,500 hingga 2,999"
+          ],
+          [
+            "🌈 Pakar Baris",
+            "3,000 hingga 4,999"
+          ],
+          [
+            "🏆 Juara Blok",
+            "5,000 hingga 7,999"
+          ],
+          [
+            "👑 Mahaguru",
+            "8,000 atau lebih"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Dari pusat arked ke pelayar",
+      "p": [
+        "Tetris dicipta pada tahun 1985 oleh Alexey Pajitnov, penyelidik di Akademi Sains Soviet di Moscow. Namanya menggabungkan \"tetra\", empat dalam bahasa Yunani kerana setiap kepingan terdiri daripada empat segi empat, dengan tenis, sukan kegemaran Pajitnov. Versi pertama berjalan pada komputer Electronika 60, dan kepingannya dibuat daripada aksara teks.",
+        "Permainan ini mengembara ke seluruh dunia melalui Nintendo Game Boy pada tahun 1989, disertakan bersama konsolnya, dan menjadi antara permainan paling laris sepanjang zaman, dengan lebih 35 juta salinan untuk versi itu sahaja. Blok jatuh dan pemburuan empat baris telah ditiru dalam ratusan permainan, tetapi peraturan asalnya tidak pernah berubah: penuhkan baris, hapuskan baris, jangan biar timbunan sampai ke atas."
+      ]
+    },
+    {
+      "h": "Petua untuk menyusun lebih baik",
+      "ol": [
+        "Sediakan satu lajur kosong. Biarkan tepi terbuka supaya kepingan I sentiasa boleh masuk untuk Kuad. Empat baris serentak bernilai sama dengan lapan baris tunggal.",
+        "Lihat kotak Seterusnya. Kepingan berikutnya ditunjukkan di kanan; tentukan tempat kedua-duanya sebelum meletakkan yang pertama.",
+        "Susun rata. Permukaan rata tanpa lubang dalam jauh lebih mudah diisi. Lubang yang tertimbus hanya terbuka semula apabila baris di atasnya dihapuskan.",
+        "Gunakan bayangan. Garis pudar di bawah blok menunjukkan tepat tempat ia mendarat, jadi anda boleh menyemak jatuhan sukar sebelum melepaskannya.",
+        "Jatuhkan cepat, putuskan lebih cepat. Jatuhan perlahan memberi satu mata setiap petak dan jatuhan terus dua, tetapi untung sebenarnya ialah masa: lebih banyak masa untuk memikirkan kepingan seterusnya.",
+        "Di telefon, tahan butang untuk terus bergerak. Tekan dan tahan ◀ atau ▶ untuk menggelongsor merentasi papan, dan ketik ⟳ sekali untuk setiap suku pusingan."
+      ]
+    },
+    {
+      "h": "Lagi permainan teka-teki",
+      "p": [
+        "Untuk teka-teki yang lebih tenang, cantumkan permata dalam [[2048]] atau muatkan kepingan dalam [[block-puzzle]]. Jika anda lebih suka menguji ingatan, buka kad dalam [[memory-match]]. Semua asah minda ada dalam [[cat:puzzle|permainan teka-teki]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Bagaimana saya memutar blok?",
+          "Tekan anak panah atas atau X pada papan kekunci, atau ketik butang ⟳ di bawah papan di telefon. Blok berputar ikut arah jam, dan jika ia rapat dengan dinding atau blok lain ia beralih satu petak ke sisi supaya muat."
+        ],
+        [
+          "Apakah Kuad?",
+          "Menghapuskan empat baris dengan satu kepingan. Hanya kepingan lurus I boleh melakukannya kerana hanya ia sepanjang empat petak. Nilainya 800 mata didarab tahap, skor tunggal terbesar dalam permainan."
+        ],
+        [
+          "Selaju mana blok jatuh?",
+          "Pada tahap satu kira-kira satu petak sesaat. Setiap 10 baris yang dihapuskan, tahap dan kelajuan naik, jadi pada tahap 5 blok jatuh kira-kira dua kali lebih laju daripada permulaan."
+        ],
+        [
+          "Apakah bayangan di bawah blok?",
+          "Garis pudar di bawah blok menunjukkan dengan tepat tempat ia akan mendarat jika dijatuhkan sekarang. Ia mengikut gerakan dan putaran blok, jadi tiada kejutan."
+        ],
+        [
+          "Bolehkah saya menyimpan kepingan untuk kemudian?",
+          "Tidak dalam versi ini, tiada kotak simpanan. Kotak Seterusnya menunjukkan kepingan yang akan datang, jadi kemahirannya ialah merancang dua kepingan ke hadapan."
+        ],
+        [
+          "Apa yang berlaku apabila timbunan sampai ke atas?",
+          "Permainan tamat sebaik sahaja blok baharu tiada tempat. Skor, baris dan tahap anda ditunjukkan pada kad keputusan, dan skor terbaik disimpan dalam pelayar ini."
+        ],
+        [
+          "Adakah skor terbaik saya disimpan?",
+          "Ya. Skor terbaik anda disimpan dalam pelayar ini pada peranti ini, dan dipaparkan di bahagian atas skrin serta pada kad mula."
+        ],
+        [
+          "Adakah ini Tetris yang rasmi?",
+          "Tidak. Blok Jatuh ialah permainan kami sendiri, dibuat untuk laman ini dan diilhamkan oleh genre klasik. Ia tidak berkaitan dengan atau disokong oleh The Tetris Company. Tetris ialah tanda dagangan pemiliknya."
+        ]
+      ],
+      "h": "Soalan"
+    }
+  ],
+  "nameNote": "Malay name chosen from general knowledge; not checked against Malay game portals."
+}

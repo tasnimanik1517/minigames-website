@@ -1,0 +1,134 @@
+{
+  "title": "Lintas Jalan",
+  "aka": [
+    "crossy road",
+    "ayam lintas jalan",
+    "game ayam menyeberang",
+    "permainan lintas jalan",
+    "katak lintas jalan"
+  ],
+  "seoTitle": "Lintas Jalan – Permainan Ayam Melintas Percuma",
+  "description": "Main Lintas Jalan percuma: lompatkan ayam melintasi jalan dan sungai yang sibuk. Elak kereta, naik balak, kutip syiling dan lihat sejauh mana anda sampai.",
+  "tagline": "Seekor ayam. Trafik tanpa henti. Sejauh mana anda boleh lompat?",
+  "time": "2 minit",
+  "lede": "Seekor ayam, satu jalan tanpa penghujung. Lompat ke hadapan di atas rumput, elak kereta yang meluncur laju, kemudian naik balak merentasi sungai, dan ulang lagi dan lagi sehingga trafik akhirnya menang. Mulanya perlahan, dengan kereta lambat dan ruang luas, dan makin jauh anda pergi makin laju dan sibuk. Jarak terbaik anda disimpan, jadi sentiasa ada satu baris lagi untuk dikejar.",
+  "controls": [
+    [
+      "Kekunci anak panah atau WASD",
+      "Lompat ke atas, bawah, kiri atau kanan"
+    ],
+    [
+      "Leret atau ketik di sekeliling ayam",
+      "Lompat ke arah jari anda"
+    ],
+    [
+      "Butang jeda di bahagian atas",
+      "Jeda perjalanan (juga terjeda sendiri jika anda menukar tab)"
+    ],
+    [
+      "Butang Main lagi",
+      "Mulakan perjalanan baharu"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cara bermain Lintas Jalan",
+      "p": [
+        "Tekan Main dan lompatkan ayam ke hadapan dengan kekunci anak panah, WASD, leretan atau ketikan di sekeliling ayam. Setiap lompatan bergerak satu petak: di atas rumput, di jalan atau ke atas balak di sungai. Skor anda ialah baris terjauh yang dicapai, campur 5 mata untuk setiap syiling yang dikutip.",
+        "Tiga baris pertama ialah rumput yang selamat, supaya anda boleh belajar melompat sebelum apa-apa bergerak. Selepas itu dunia bercampur rumput, jalan dan sungai yang dijana baharu setiap kali, jadi tiada dua perjalanan yang sama."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kawalan"
+    },
+    {
+      "h": "Jalan, sungai dan apa yang menamatkan permainan",
+      "p": [
+        "Di jalan, kereta dan lori meluncur ke satu arah. Masuk ke lorong pada masa yang salah dan anda lenyek, jadi perhatikan ruangnya, lompat antara kenderaan dan jangan berlengah di tengah jalan. Makin jauh anda pergi, trafik makin laju dan ruang makin sempit.",
+        "Di sungai, air itu sendiri yang bahaya: lompat tanpa balak dan anda terus kecebur. Balak hanyut mengikut sungai dan membawa anda bersamanya, jadi seberang dengan cepat dan jangan naik balak sampai ke luar skrin. Pokok di baris rumput menghalang lompatan, jadi pusing mengelilinginya.",
+        "Ada syiling di sesetengah baris rumput. Lompat ke atasnya untuk 5 mata bonus, tetapi hanya jika lencongan itu tidak membawa anda ke hadapan lori."
+      ]
+    },
+    {
+      "h": "Skor dan syiling",
+      "table": {
+        "head": [
+          "Apa yang anda buat",
+          "Mata"
+        ],
+        "rows": [
+          [
+            "Setiap baris yang dilintasi",
+            "1"
+          ],
+          [
+            "Setiap syiling yang dikutip",
+            "5"
+          ],
+          [
+            "Jarak terbaik anda",
+            "Disimpan pada peranti ini"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Daripada Frogger kepada ayam",
+      "p": [
+        "Melompat merentasi trafik ialah antara idea tertua dalam permainan arked: Frogger, dikeluarkan oleh Konami pada tahun 1981, menampilkan katak yang melintasi jalan dan sungai dengan cara yang sama, dan menjadi antara permainan arked paling banyak ditiru.",
+        "Crossy Road, dikeluarkan pada tahun 2014 oleh studio Australia Hipster Whale, mengambil idea yang sama, menggantikan katak dengan ayam, menjadikan perjalanannya tanpa penghujung dan menambah syiling. Ia menjadi popular di telefon, melepasi 100 juta muat turun, dan menukar jenaka lama 'kenapa ayam lintas jalan?' menjadi permainan yang boleh dimainkan. Versi ini mengekalkan peraturan yang sama: satu lompatan pada satu masa, dan trafik tidak pernah berhenti."
+      ]
+    },
+    {
+      "h": "Petua untuk pergi lebih jauh",
+      "ol": [
+        "Lompat beberapa kali dan berhenti di rumput yang selamat untuk melihat jalan di hadapan. Meluru ke dalam trafik ialah cara paling biasa untuk lenyek.",
+        "Atur masa supaya anda mendarat betul-betul di belakang kereta yang baru lalu, bukan mengejar ruang di hadapannya.",
+        "Di sungai, lompat ke tengah balak dan seberang dalam dua tiga lompatan pantas, kerana balak menghanyutkan anda ke sisi sepanjang masa.",
+        "Syiling berbaloi pada awal permainan semasa trafik perlahan. Kemudian, 5 mata jarang berbaloi dengan lompatan ke sisi yang berisiko.",
+        "Di telefon, leret dan jangan ketik: leretan sentiasa melompat ke arah yang anda maksudkan, walaupun jari anda tidak tepat di tengah."
+      ]
+    },
+    {
+      "h": "Lagi permainan arked",
+      "p": [
+        "Jika anda lebih suka mengemudi daripada melompat, makan telur dan jadi lebih panjang dalam klasik [[snake]]. Untuk satu lagi larian tanpa henti, cuba [[dino-runner]]. Semua permainan pantas ada dalam [[cat:arcade|permainan arked]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Mengapa saya kalah di sungai?",
+          "Air itu membawa maut kecuali anda berdiri di atas balak. Lompat ke atas balak, seberang dengan pantas dan jangan naik sampai ke luar skrin, kerana ia membawa anda bersamanya."
+        ],
+        [
+          "Adakah kereta makin laju?",
+          "Ya. Kelajuan dan kepadatan trafik meningkat makin jauh anda pergi, dan ruang antara kenderaan mengecil, jadi permainan terus menjadi lebih sukar."
+        ],
+        [
+          "Apa gunanya syiling?",
+          "Setiap syiling bernilai 5 mata bonus. Syiling hanya muncul di baris rumput, dan mengutipnya tidak mengubah trafik."
+        ],
+        [
+          "Bolehkah saya melompat ke belakang?",
+          "Ya. Lompat ke bawah untuk kembali ke baris yang sudah dilintasi. Berguna apabila jalan di hadapan penuh dengan lori dan anda perlukan tempat selamat untuk menunggu."
+        ],
+        [
+          "Adakah skor terbaik saya disimpan?",
+          "Ya. Skor terbaik anda disimpan dalam pelayar ini pada peranti ini, dan dipaparkan di bahagian atas skrin serta pada kad mula."
+        ],
+        [
+          "Bolehkah saya menjeda permainan?",
+          "Ya. Gunakan butang jeda di atas, dan permainan juga terjeda sendiri jika anda beralih ke tab atau aplikasi lain."
+        ],
+        [
+          "Adakah ini Crossy Road yang rasmi?",
+          "Tidak. Lintas Jalan ialah permainan kami sendiri, dibuat untuk laman ini dan diilhamkan oleh genre klasik. Ia tidak berkaitan dengan atau disokong oleh Hipster Whale. Crossy Road ialah tanda dagangan pemiliknya."
+        ]
+      ],
+      "h": "Soalan"
+    }
+  ],
+  "nameNote": "Malay name chosen from general knowledge; not checked against Malay game portals."
+}
