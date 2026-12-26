@@ -1,0 +1,131 @@
+{
+  "title": "Bridge ja italialainen",
+  "aka": [
+    "bridge",
+    "bridge netissä",
+    "sopimusbridge",
+    "korttipeli kavereiden kanssa",
+    "bridge tietokonetta vastaan",
+    "korttipelit netissä"
+  ],
+  "seoTitle": "Bridge ja italialainen – Ilmaiset korttipelit netissä",
+  "description": "Pelaa bridgeä tai italialaista ilmaiseksi netissä: tarjoa, nimeä valtti ja ota tikkejä parisi kanssa. Tietokone tai enintään 4 kaveria ja äänipuhelu.",
+  "tagline": "Kaksi parikorttipeliä samassa pöydässä: tarjoa, nimeä valtti, ota tikit.",
+  "time": "5–10 min per jako",
+  "lede": "Kaksi klassista parikorttipeliä rauhallisessa vihreässä pöydässä. Bridgessä tarjoat parisi kanssa sopimuksen ja sitten yritätte ottaa lupaamanne tikit. Italialaisessa näet viisi korttia, tarjoat, montako 13 tikistä puolesi ottaa, nimeät valtin ja pelaat koko käden. Pelaa tietokonetta vastaan tai lähetä linkki ja pelaa netissä enintään kolmen kaverin kanssa, jokainen omalla puhelimellaan tai tietokoneellaan, ja jutelkaa äänipuhelussa pelatessanne.",
+  "controls": [
+    [
+      "Klikkaa korttia",
+      "Pelaat sen (pelattavat kortit ovat kirkkaita)"
+    ],
+    [
+      "Napauta korttia ja sitten samaa uudelleen",
+      "Pelaaminen puhelimella tai tabletilla"
+    ],
+    [
+      "Tarjousvalikko",
+      "Valitse taso, sitten maa tai Passi"
+    ],
+    [
+      "Tab ja sitten Enter",
+      "Kortin valinta ja pelaaminen näppäimistöllä"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Miten bridgeä pelataan",
+      "p": [
+        "Neljä pelaajaa istuu kahtena parina: sinä ja vastapäätä istuva pelaatte vasemmalla ja oikealla istuvia vastaan. Kaikki kortit jaetaan, joten jokaisella on 13.",
+        "Ensin tulevat tarjoukset. Jokainen tarjous kertoo, montako tikkiä yli kuuden puolesi ottaa ja mikä maa on valttia, tai NT, jos valttia ei ole. Jokaisen tarjouksen on oltava edellistä korkeampi, ja voit myös passata, kahdentaa tai vastakahdentaa. Kun kolme pelaajaa passaa peräkkäin, viimeisestä tarjouksesta tulee sopimus.",
+        "Sitten pelataan: pelinviejän vasemmalla puolella istuva lähtee, pelinviejän pari avaa korttinsa pöytään lepääjänä, ja pelinviejä pelaa molemmat kädet. Kaikkien on tunnustettava lähtömaata, jos voivat. Maan korkein kortti voittaa tikin, ellei joku pelaa valttia."
+      ]
+    },
+    {
+      "h": "Miten italialaista pelataan",
+      "p": [
+        "Italialainen on tikkipeli pareille, ja sitä pelataan eri puolilla Etelä-Aasiaa. Vuoro kiertää oikealle. Jokainen saa ensin viisi korttia, ja tarjoukset alkavat niiden perusteella.",
+        "Jakajan jälkeisen pelaajan on avattava vähintään 7:llä eli sillä määrällä 13 tikistä, jonka hänen puolensa lupaa ottaa. Sen jälkeen jokainen voi vuorollaan korottaa tai passata, ja passannut on ulkona tarjouksista. Korkeimman tarjouksen tehnyt nimeää valtin, kaikki saavat loput kahdeksan korttia, ja hän lähtee ensimmäiseen tikkiin. Kaikki 13 tikkiä pelataan."
+      ]
+    },
+    {
+      "h": "Ohjaimet",
+      "controls": true
+    },
+    {
+      "h": "Pisteytys",
+      "dl": [
+        [
+          "Bridge",
+          "Jokainen jako pisteytetään kuten kilpabridgessä: tikkipisteet sopimuksesta, bonukset osapelistä, täyspelistä, pikkuslammista ja isoslammista sekä sakot, kun sopimus menee pietiin. Se, kuka on vaarassa, vaihtuu jaosta toiseen Chicago-järjestyksessä."
+        ],
+        [
+          "Italialainen",
+          "Jos tarjouksen voittanut puoli ottaa vähintään tarjoamansa määrän tikkejä, se saa saman verran pisteitä, muuten se menettää ne. Toisen puolen on otettava vähintään 5 tikkiä, tai se menettää 5 pistettä. Puoli, joka saavuttaa ensin tavoitteen, 50 tai 100 pistettä, voittaa pelin."
+        ]
+      ]
+    },
+    {
+      "h": "Pelitavat",
+      "dl": [
+        [
+          "Tietokoneen kanssa",
+          "Pelaat tietokoneparin kanssa kahta tietokonetta vastaan. Tietokone tarjoaa yksinkertaisella, luonnollisella tyylillä ja pelaa järkevästi."
+        ],
+        [
+          "Netissä kavereiden kanssa",
+          "Valitse 2, 3 tai 4 henkilöä ja lähetä kutsulinkki. Jokainen pelaa omalla laitteellaan ja näkee vain omat korttinsa. Kaksi ensimmäistä pelaavat parina, ja tietokone ottaa tyhjät paikat."
+        ],
+        [
+          "Äänipuhelu",
+          "Nettipelissä kaikki pöydän pelaajat voivat jutella äänipuhelussa. Selaimesi kysyy mikrofonia kerran, ja voit mykistää itsesi milloin tahansa."
+        ]
+      ]
+    },
+    {
+      "h": "Vinkkejä",
+      "ol": [
+        "Laske arvopisteesi ennen bridgen tarjousta: ässä 4, kuningas 3, rouva 2, jätkä 1. Noin 12 pistettä riittää avaukseen.",
+        "Lähde pisimmästä maastasi valtitonta sopimusta vastaan ja kuvakorttisarjan päältä, kuten K-Q-J.",
+        "Katso italialaisessa, montako saman maan korttia sinulla on viidessä ensimmäisessä. Kolme tai useampi on hyvä valtti.",
+        "Älä tarjoa italialaisessa parisi yli ilman vahvaa kättä. Epäonnistunut tarjous maksaa puolellesi koko summan.",
+        "Seuraa, mitkä kortit ovat menneet. Kun maan korkeat kortit on pelattu, pienemmistä korteistasi tulee voittajia."
+      ]
+    },
+    {
+      "h": "Lisää pelejä kokeiltavaksi",
+      "p": [
+        "Jos haluat toisen pelin, jota voi pelata netissä kavereiden kanssa äänipuhelun kera, kokeile tätä: [[ludo]]. Lisää klassikoita löydät kohdasta [[cat:board|lautapelit]]."
+      ]
+    },
+    {
+      "h": "Kysymyksiä",
+      "faq": [
+        [
+          "Voinko pelata bridgeä netissä kavereiden kanssa?",
+          "Kyllä. Valitse ”Pelaa netissä”, kerro, montako teitä on, ja lähetä linkki. Jokainen pelaa omalla puhelimellaan tai tietokoneellaan, ja tietokone ottaa tyhjät paikat."
+        ],
+        [
+          "Voimmeko jutella pelatessamme?",
+          "Kyllä. Nettipeleissä on äänipuhelu enintään neljälle. Se toimii parhaiten vakaalla Wi-Fi- tai mobiiliyhteydellä."
+        ],
+        [
+          "Voinko pelata tietokonetta vastaan?",
+          "Kyllä. Valitse ”Pelaa tietokoneen kanssa”. Saat tietokoneparin ja kaksi tietokonevastustajaa ja voit aloittaa heti."
+        ],
+        [
+          "Mikä italialainen on?",
+          "Etelä-Aasiassa pelattava parikorttipeli. Tarjoat 7–13 tikkiä nähtyäsi viisi korttia, korkein tarjous nimeää valtin, ja puoli, joka saavuttaa ensin 50 tai 100 pistettä, voittaa."
+        ],
+        [
+          "Tallentuvatko pisteeni?",
+          "Tietokonetta vastaan pelaamasi pelin tilanne säilyy selaimessasi, joten voit palata siihen myöhemmin."
+        ],
+        [
+          "Onko se ilmainen?",
+          "Kyllä. Molemmat pelit ovat ilmaisia selaimessasi millä tahansa puhelimella, tabletilla tai tietokoneella, ilman latausta ja ilman tiliä."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Finnish players name this game; not checked against Finnish portals or search data yet."
+}

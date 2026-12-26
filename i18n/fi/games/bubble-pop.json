@@ -1,0 +1,178 @@
+{
+  "title": "Kuplapeli",
+  "aka": [
+    "bubble shooter",
+    "kuplien ammunta",
+    "kuplapeli netissä",
+    "bubble shooter suomeksi",
+    "poksauta kuplia"
+  ],
+  "seoTitle": "Kuplapeli – Ilmainen kuplien ammuntapeli netissä",
+  "description": "Pelaa Kuplapeliä ilmaiseksi: tähtää tykillä, poksauta kolme tai useampi samanvärinen kupla ja tyhjennä lauta ennen kuin se ylittää punaisen viivan.",
+  "tagline": "Tähtää. Ammu. Poksauta kolme tai useampi, ennen kuin lauta laskee.",
+  "time": "2 min",
+  "lede": "Rento klassikko selaimessasi. Ruudun yläreunassa roikkuu lauta täynnä kiiltäviä värikuplia, ja alhaalla odottaa ladattu tykkisi. Tähtää, ammu ja yhdistä kolme tai useampi samanvärinen, niin ne poksahtavat, ja roikkumaan jääneet putoavat bonuspisteiden kera. Tyhjennä koko lauta päästäksesi seuraavalle tasolle, mutta varo: muutaman tuloksettoman laukauksen jälkeen katto laskeutuu rivin lähemmäs punaista viivaa.",
+  "controls": [
+    [
+      "Vedä laudalla tai liikuta hiirtä",
+      "Tykillä tähtääminen"
+    ],
+    [
+      "Nosta sormi, klikkaa tai paina Space",
+      "Kuplan ampuminen"
+    ],
+    [
+      "Vasen / oikea nuoli",
+      "Tähtää myös"
+    ],
+    [
+      "AMMU-painike alhaalla",
+      "Ampuminen puhelimella"
+    ],
+    [
+      "Taukopainike ylhäällä",
+      "Pelin tauko (peli pysähtyy myös itsestään, jos vaihdat välilehteä)"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Miten Kuplapeliä pelataan",
+      "p": [
+        "Paina ”Ala poksautella”, niin näkyviin tulee viisi riviä syvä lauta värikuplia. Tähtää vetämällä sormea tai hiirtä laudan yli. Pisteviiva näyttää, minne kupla lentää, myös yhden kimmahduksen sivuseinästä. Ammu päästämällä irti. Kupla tarttuu siihen kohtaan, johon se osuu.",
+        "Yhdistä kolme tai useampi samanvärinen kupla, niin ne poksahtavat 10 pisteellä kappale. Ilman tukea roikkumaan jääneet kuplat putoavat myös, nekin 10 pisteellä kappale. Tyhjennä laudan kaikki kuplat, niin taso on läpi: saat bonuksen ja uuden laudan, joka on hieman syvempi ja tasosta kolme alkaen saa viidennen värin. Mutta joka kuudes tulokseton laukaus laskee kattoa rivin, ja jos yksikin kupla ylittää punaisen viivan, peli on ohi."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Ohjaimet"
+    },
+    {
+      "h": "Pisteet ja tasot",
+      "p": [
+        "Jokaisesta poksautetusta kuplasta saa 10 pistettä, ja viiden tai useamman ryhmästä saa lisäksi 50 pisteen bonuksen. Tukensa menettäneistä, putoavista kuplista saa niin ikään 10 pistettä kappale, joten hyvin suunnattu laukaus, joka irrottaa kokonaisen rykelmän, voi tuoda paljon enemmän kuin poksautetut kolme kuplaa.",
+        "Tason tyhjennyksestä saa 150 pistettä ja lisäksi 50 per taso, joten ensimmäisen tason bonus on 200. Taso yksi alkaa viidellä rivillä ja neljällä värillä, ja tasolla kolme mukaan tulevat kuudes rivi ja viides väri, violetti. Katto laskeutuu joka kuudennesta tuloksettomasta laukauksesta, joten tasainen poksauttelu pitää laudan ylhäällä."
+      ],
+      "table": {
+        "head": [
+          "Mitä tapahtui",
+          "Pisteet"
+        ],
+        "rows": [
+          [
+            "Yksi poksautettu kupla",
+            "10"
+          ],
+          [
+            "Viiden tai useamman ryhmä",
+            "50 bonus"
+          ],
+          [
+            "Yksi pudonnut kupla",
+            "10"
+          ],
+          [
+            "Bonus tasosta",
+            "150 + 50 per taso"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Kuplamerkit",
+      "table": {
+        "head": [
+          "Merkki",
+          "Pisteet"
+        ],
+        "rows": [
+          [
+            "🫧 Ensipoksaus",
+            "Alle 100"
+          ],
+          [
+            "🎯 Tarkka-ampuja",
+            "100–249"
+          ],
+          [
+            "💥 Poksautusekspertti",
+            "250–499"
+          ],
+          [
+            "🌈 Kuplavirtuoosi",
+            "500–899"
+          ],
+          [
+            "🏆 Laudan tyhjentäjä",
+            "900–1 499"
+          ],
+          [
+            "👑 Kuplamestari",
+            "1 500 tai enemmän"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Pelihallista selaimeen",
+      "p": [
+        "Kuplapelit alkoivat Puzzle Bobblesta, jonka Taito julkaisi vuonna 1994 ja joka oli Japanin ulkopuolella nimeltään Bust-A-Move. Kaksi pientä lohikäärmettä ampui värikuplia laudalle, ja kolme samaa poksahti: sama sääntö kuin tässä pelissä. Lohikäärmeet Bubblun ja Bobblun olivat jo kuuluisia Taiton Bubble Bobblesta, vuoden 1986 pelihallipelistä, jossa ne vangitsivat vihollisia kupliin ja poksauttivat ne.",
+        "Kymmenen vuotta myöhemmin idea siirtyi nettiin, jossa yksinkertaisesta hiirellä tähdättävästä Bubble Shooterista tuli yksi 2000-luvun pelatuimmista rennoista peleistä. Ei elämiä, ei kelloa, vain tähtäämistä ja poksahduksia. Kaava ei ole juuri muuttunut, koska sen ei ole tarvinnut. Tämä versio pitää klassiset säännöt: aluksi neljä väriä, viides tasosta kolme alkaen ja katto, joka laskeutuu, kun et poksauta mitään."
+      ]
+    },
+    {
+      "h": "Vinkkejä useampiin poksahduksiin",
+      "ol": [
+        "Tähtää kupliin, jotka kannattelevat kokonaista rykelmää. Kun ne poksahtavat, kaikki niiden alla roikkuva putoaa, ja pudonneista saa yhtä paljon pisteitä kuin poksahtaneista.",
+        "Käytä seiniä. Kupla kimpoaa sivuseinästä kerran, joten vino laukaus voi osua väriin, joka piilee sarakkeen takana.",
+        "Seuraa pisteviivaa. Se näyttää kimmahduksen ja päättyy siihen, mihin kupla tarttuu, joten voit tarkistaa hankalan laukauksen etukäteen.",
+        "Säästä värejäsi. Tykkiin tulee aina väri, jota laudalla on vielä jäljellä, ja seuraava kupla näkyy tykin vieressä. Suunnittele kaksi laukausta eteenpäin, älä yhtä.",
+        "Hävitä yksi väri kokonaan, kun se onnistuu. Kun laudalla on vähemmän värejä, saat useammin sitä, mitä tarvitset.",
+        "Puhelimella tähtää vetämällä toisella peukalolla ja napauta AMMU toisella. Tykki seuraa sormeasi, joten voit säätää aivan viime hetkeen asti."
+      ]
+    },
+    {
+      "h": "Lisää arcade-pelejä",
+      "p": [
+        "Jos haluat toisen nopean klassikon, kokeile näitä: [[brick-breaker]] tai [[fruit-slice]]. Jos testaat mieluummin muistiasi kuin tähtäystäsi, tässä on oikea peli: [[simon-says]]. Kaikki nopeat pelit löydät kohdasta [[cat:arcade|arcade-pelit]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Montako kuplaa pitää yhdistää?",
+          "Kolme tai useampi samanvärinen, toisiaan koskettava kupla. Pari ei poksahda, vaan kupla vain tarttuu laudalle."
+        ],
+        [
+          "Mitä roikkumaan jääneille kuplille tapahtuu?",
+          "Ne putoavat. Jokainen kupla, joka ei enää ole yhteydessä kattoon, putoaa laudalta heti laukauksesi jälkeen, 10 pistettä kappale."
+        ],
+        [
+          "Milloin katto laskeutuu?",
+          "Joka kuudennen sellaisen laukauksen jälkeen, joka ei poksauta mitään. Osumat nollaavat laskurin, joten tasainen poksauttelu pitää laudan ylhäällä. Lähtölaskenta näkyy ylhäällä kohdassa ”Laskeutuu”."
+        ],
+        [
+          "Voinko kimmottaa laukauksia seinistä?",
+          "Kyllä. Kupla kimpoaa vasemmasta tai oikeasta seinästä kerran, ja pisteviiva näyttää sen, joten yllät väreihin muiden kuplien takana."
+        ],
+        [
+          "Mitä tapahtuu, jos kuplat ylittävät punaisen viivan?",
+          "Peli päättyy heti. Alareunan punainen katkoviiva on viimeinen puolustuslinja: jos yksikin kupla koskettaa sitä, peli päättyy, vaikka taso olisi ollut melkein valmis."
+        ],
+        [
+          "Montako väriä pelissä on?",
+          "Aluksi neljä: punainen, sininen, vihreä ja keltainen. Tasosta kolme alkaen mukaan tulee viides, violetti, ja lauta alkaa rivin syvempänä."
+        ],
+        [
+          "Tallentuuko ennätykseni?",
+          "Kyllä. Ennätyksesi tallentuu tähän selaimeen tällä laitteella, ja näet sen näytön yläreunassa ja aloituskortissa."
+        ],
+        [
+          "Onko tämä virallinen Bubble Shooter?",
+          "Ei. Kuplapeli on oma pelimme, joka on tehty tälle sivustolle ja jonka innoittajana on klassinen pelityyppi. Bubble Shooterin omistajat eivät ole siinä mukana eivätkä ole hyväksyneet sitä. Bubble Shooter on omistajansa tavaramerkki."
+        ]
+      ],
+      "h": "Kysymyksiä"
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Finnish players name this game; not checked against Finnish portals or search data yet."
+}
