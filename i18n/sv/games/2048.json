@@ -1,0 +1,190 @@
+{
+  "title": "2048",
+  "aka": [
+    "2048 spel",
+    "2048 pussel",
+    "sifferspel 2048",
+    "slå ihop siffror",
+    "sifferpussel"
+  ],
+  "seoTitle": "2048 – Spela sifferpusslet gratis online",
+  "description": "Spela 2048 gratis online: skjut ädelstenar, slå ihop lika siffror och skapa 2048-diamanten. Bräden på 3×3, 4×4 och 5×5, ångra och sparade spel.",
+  "tagline": "Skjut, slå ihop och skapa 2048-stenen.",
+  "time": "5–20 min",
+  "lede": "Det klassiska sifferpusslet, ombyggt med juveler. Varje gång två lika stenar slås ihop får du en mer sällsynt, tills du har skapat den regnbågsfärgade 2048-diamanten. Välj ett bräde på 3×3, 4×4 eller 5×5, spara dina tre ångringar till rätt läge och kom tillbaka till spelet när du vill.",
+  "controls": [
+    [
+      "Piltangenterna eller WASD",
+      "Skjuta alla stenar åt det hållet"
+    ],
+    [
+      "Svep",
+      "Skjuta på mobil eller surfplatta"
+    ],
+    [
+      "Dra med musen",
+      "Skjuta på en dator utan tangenter"
+    ],
+    [
+      "U eller Ctrl+Z",
+      "Ångra senaste draget (tre per spel)"
+    ],
+    [
+      "N",
+      "Starta ett nytt spel"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Så spelar du 2048",
+      "p": [
+        "Varje drag skjuter alla stenar på brädet så långt det går åt ett håll. När två stenar med samma siffra möts slås de ihop till en sten med summan, så två 8:or blir en 16 och två 16 blir en 32.",
+        "Efter varje drag dyker en ny sten upp på en ledig ruta. Oftast är det en 2:a, och en gång av tio en 4:a. Brädet fylls sakta, så spelet går ut på att skapa plats snabbare än den tar slut. När det varken går att skjuta eller slå ihop är spelet över."
+      ]
+    },
+    {
+      "h": "Kontroller",
+      "controls": true
+    },
+    {
+      "h": "Ädelstenarnas stege",
+      "p": [
+        "I den här versionen har varje tal sin egen sten, så du kan läsa brädet på färgen innan du läser siffrorna. Ju högre tal, desto starkare glöd."
+      ],
+      "table": {
+        "head": [
+          "Tal",
+          "Ädelsten"
+        ],
+        "rows": [
+          [
+            "2",
+            "Ljus akvamarin"
+          ],
+          [
+            "4",
+            "Mint"
+          ],
+          [
+            "8",
+            "Topas"
+          ],
+          [
+            "16",
+            "Bärnsten"
+          ],
+          [
+            "32",
+            "Rubin"
+          ],
+          [
+            "64",
+            "Rosa spinell"
+          ],
+          [
+            "128",
+            "Guld"
+          ],
+          [
+            "256",
+            "Smaragd"
+          ],
+          [
+            "512",
+            "Safir"
+          ],
+          [
+            "1024",
+            "Ametist"
+          ],
+          [
+            "2048",
+            "Regnbågsdiamant"
+          ],
+          [
+            "4096 och uppåt",
+            "Onyx med guldsiffror"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Tre brädstorlekar",
+      "dl": [
+        [
+          "3×3 Litet",
+          "Bara nio rutor, så varje drag räknas. Målet här är 512-safiren; 1024 är en riktig bedrift."
+        ],
+        [
+          "4×4 Klassiskt",
+          "Originalutmaningen. Skapa 2048-diamanten och fortsätt sedan mot 4096."
+        ],
+        [
+          "5×5 Stort",
+          "Tjugofem rutor ger dig plats att rätta till misstag. Ett avspänt sätt att nå 2048 och ett bra bräde för att lära sig hörnmetoden."
+        ]
+      ]
+    },
+    {
+      "h": "En strategi som faktiskt fungerar",
+      "p": [
+        "De flesta vinnande spel följer samma plan: parkera din största sten i ett hörn och låt den aldrig lämna det."
+      ],
+      "ol": [
+        "Välj ett hörn, till exempel nere till vänster, och skjut mest nedåt och åt vänster så att din största sten stannar där.",
+        "Bygg en fallande kedja längs den nedersta raden: störst i hörnet, sedan den näst största bredvid, och så vidare. Då rullar sammanslagningarna längs kedjan som dominobrickor.",
+        "Håll den nedersta raden full. Finns det en lucka kan ett drag åt höger dra bort stenen från hörnet.",
+        "Använd den tredje riktningen (höger i exemplet) när du måste, och undvik den fjärde (upp) om det finns något annat drag.",
+        "Slå ihop små stenar tidigt. Ett bräde fullt av utspridda 2:or och 4:or tar snabbt slut.",
+        "Tänk ett drag framåt: efter varje drag landar en ny sten på en slumpvis ledig ruta, och det kan vara precis där du minst vill ha den.",
+        "Spara dina tre ångringar till riktiga nödlägen, som när en sten landar i ditt hörn."
+      ]
+    },
+    {
+      "h": "Hur många drag och poäng krävs för 2048?",
+      "p": [
+        "Nya stenar är 2:or och 4:or, i snitt värda 2,2, och varje drag lägger till exakt en. För att samla värdet 2048 i en enda sten krävs därför minst omkring 930 drag, och i ett riktigt spel fler eftersom det alltid finns andra stenar på brädet.",
+        "Varje sammanslagning lägger den nya stenens tal till din poäng. Byggs en 2048-sten helt av 2:or ger alla sammanslagningar på vägen exakt 20 480 poäng. Därför betyder en poäng runt 20 000 oftast att diamanten är nära."
+      ]
+    },
+    {
+      "h": "Var 2048 kommer ifrån",
+      "p": [
+        "Det ursprungliga 2048 gjordes av den italienska utvecklaren Gabriele Cirulli och släpptes gratis i mars 2014. Han byggde det på en helg, och idén att skjuta och slå ihop kom från mobilspelet Threes!, via en tidigare variant som hette 1024.",
+        "Inom några veckor spelades det av miljontals människor, och den öppna källkoden gav upphov till otaliga versioner. Den här behåller de klassiska reglerna och lägger till egna ädelstenar, tre brädstorlekar, ångra och sparade spel."
+      ]
+    },
+    {
+      "h": "Fler spel att prova",
+      "p": [
+        "Gillar du att slå ihop saker? Släpp frukt i en burk och odla en vattenmelon i [[fruit-merge]], eller fyll rader och kolumner i [[block-puzzle]]. För ett pussel helt utan tidspress, sortera färgade kulor i [[ball-sort]]. Mer hjärngympa finns bland [[cat:puzzle|pusselspelen]]."
+      ]
+    },
+    {
+      "h": "Frågor",
+      "faq": [
+        [
+          "Tar spelet slut vid 2048?",
+          "Nej. När du har skapat 2048-diamanten kan du fortsätta på samma bräde och sikta på 4096 och ännu högre."
+        ],
+        [
+          "Sparas mitt spel?",
+          "Ja. Ditt pågående spel och ditt rekord sparas på den här enheten för varje brädstorlek, så du kan stänga sidan och fortsätta senare."
+        ],
+        [
+          "Hur fungerar Ångra?",
+          "Du har tre ångringar per spel. Var och en tar tillbaka ditt senaste drag, även poängen. Du kan inte ångra två gånger i rad."
+        ],
+        [
+          "Varför kom det en 4:a i stället för en 2:a?",
+          "En av tio nya stenar är en 4:a. Det är slumpen, så räkna med det."
+        ],
+        [
+          "Kan jag spela utan tangentbord?",
+          "Ja. Svep på mobil eller surfplatta, eller dra över brädet med musen."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Same name in Swedish."
+}

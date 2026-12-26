@@ -1,0 +1,163 @@
+{
+  "title": "Reaktionstest",
+  "aka": [
+    "reaktionstid test",
+    "reflextest",
+    "testa din reaktionstid",
+    "reaktionsförmåga test",
+    "reaction time test"
+  ],
+  "seoTitle": "Reaktionstest – Hur snabba är dina reflexer?",
+  "description": "Gratis reaktionstest: vänta på grön skärm, fem röda startljus eller ett pip och tryck så fort du kan. Fem försök, snitt i millisekunder.",
+  "tagline": "Vänta… vänta lite till… tryck!",
+  "time": "1 min",
+  "lede": "Det här gratis reaktionstestet mäter i millisekunder hur snabbt du reagerar. Vänta på signalen och tryck i samma stund som den kommer. Gör det fem gånger så får du ditt snitt och ett märke, från Sömnig sengångare till Blixten. Testa dig med ett färgbyte, en rad röda startljus eller ett pip och ta reda på om dina ögon eller öron är snabbast.",
+  "controls": [
+    [
+      "Tryck eller klicka på den stora panelen",
+      "Starta ett försök och reagera sedan på signalen"
+    ],
+    [
+      "Space eller Enter",
+      "Fungerar precis som ett tryck"
+    ],
+    [
+      "Signalknappen högst upp",
+      "Växla mellan färg, startljus och ljud"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Så fungerar reaktionstestet",
+      "p": [
+        "Tryck på panelen för att starta ett försök. Den blir röd och du väntar. Efter en slumpvis paus kommer signalen och du trycker så fort du kan. Tiden mellan signalen och ditt tryck är din reaktionstid för försöket, mätt i millisekunder, alltså tusendels sekunder.",
+        "Trycker du för tidigt räknas inte försöket: du ser ”För tidigt!” och försöker helt enkelt igen. Ett tryck mindre än en tiondels sekund efter signalen räknas inte heller, för så snabbt reagerar ingen, så det måste ha varit en gissning. Efter fem godkända försök ser du ditt snitt, ditt snabbaste försök och ditt märke. Väntetiden varierar mellan ungefär en och en halv och nästan fem sekunder, så det hjälper inte att gissa."
+      ]
+    },
+    {
+      "h": "Kontroller",
+      "controls": true
+    },
+    {
+      "h": "Tre sätt att testa dig",
+      "dl": [
+        [
+          "🟢 Färg",
+          "Det klassiska testet. Den röda panelen blir klargrön och du trycker. Färgen byts i en enda skärmbild, utan övergång, så plötsligt som det går."
+        ],
+        [
+          "🚦 Startljus",
+          "Fem par röda lampor tänds en efter en och slocknar sedan samtidigt efter en slumpvis paus. Reagera när de slocknar, precis som förarna vid starten av ett billopp."
+        ],
+        [
+          "👂 Ljud",
+          "Panelen är likadan hela tiden och du lyssnar efter ett pip. Slå på ljudet först. Här ser du hur din hörsel står sig mot synen."
+        ]
+      ]
+    },
+    {
+      "h": "Reaktionsmärken",
+      "p": [
+        "Märket beror på snittet av dina fem försök. Varje signal har sitt eget rekord, så du kan försöka få ett bättre märke i alla tre."
+      ],
+      "table": {
+        "head": [
+          "Märke",
+          "Genomsnittlig reaktionstid"
+        ],
+        "rows": [
+          [
+            "⚡ Blixten",
+            "Under 170 ms"
+          ],
+          [
+            "🐍 Huggande orm",
+            "170 till 199 ms"
+          ],
+          [
+            "🐸 Flugfångande groda",
+            "200 till 239 ms"
+          ],
+          [
+            "🐱 Katt på språng",
+            "240 till 279 ms"
+          ],
+          [
+            "🐶 Lekfull valp",
+            "280 till 329 ms"
+          ],
+          [
+            "🐨 Mysig koala",
+            "330 till 399 ms"
+          ],
+          [
+            "🦥 Sömnig sengångare",
+            "400 ms eller mer"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Vad är en bra reaktionstid?",
+      "p": [
+        "Laboratoriestudier av enkel reaktionstid, där man svarar på en väntad signal med en rörelse, hittar oftast snitt på omkring 200 till 250 millisekunder för unga vuxna som reagerar på ljus. De flesta reagerar lite snabbare på ljud än på ljus, och det kan du själv kontrollera med ljudläget.",
+        "Reaktionstiden är oftast kortast i de sena tonåren och tjugoårsåldern och blir sedan sakta längre med åren. Trötthet gör alla långsammare, och det gör också att försöka göra två saker samtidigt. Därför kan ditt resultat skilja sig från en dag, eller till och med en timme, till nästa."
+      ]
+    },
+    {
+      "h": "Därför spelar din enhet roll",
+      "p": [
+        "Alla enheter lägger till en liten fördröjning mellan verkligheten och spelet. En vanlig skärm visar en ny bild 60 gånger i sekunden, ungefär var 17:e millisekund, och pekskärmar och möss behöver ett ögonblick för att rapportera trycket. Trådlösa hörlurar och bluetooth kan fördröja ljudet en tiondels sekund eller mer, så använd högtalare eller hörlurar med sladd till ljudtestet.",
+        "Testet gör vad det kan: det byter skärm och startar klockan i samma bild, och tiden räknas från det att fingret eller tangenten gick ner, inte från när spelet hann ta hand om det. Använd samma enhet varje gång för en rättvis jämförelse."
+      ]
+    },
+    {
+      "h": "Tips för snabbare reaktioner",
+      "ol": [
+        "Sätt dig bekvämt innan du börjar: ha fingret strax ovanför skärmen, eller på musknappen eller mellanslagstangenten.",
+        "Titta på mitten av panelen och slappna av. Spända muskler kommer långsammare i gång.",
+        "Försök inte gissa när signalen kommer. Pausen är slumpvis, och en tjuvstart kostar mer tid än den sparar.",
+        "Kör några rundor. De flesta blir lite snabbare när de har värmt upp.",
+        "Jämför signalerna. Är ljudet mycket långsammare än färgen, kontrollera om hörlurarna är trådlösa."
+      ]
+    },
+    {
+      "h": "Reaktionstid i idrott",
+      "p": [
+        "I sprinterlopp mäter startblocken hur snabbt varje löpare trycker ifrån efter skottet. Enligt World Athletics regler räknas en reaktion snabbare än en tiondels sekund som tjuvstart, eftersom det anses för snabbt för att vara en reaktion på ljudet och inte en gissning. I motorsport startar bilarna när en rad röda lampor slocknar efter en slumpvis paus, så att förarna inte kan förutse ögonblicket. Det är idén bakom startljusen här."
+      ]
+    },
+    {
+      "h": "Fler skicklighetstester",
+      "p": [
+        "Snabba reaktioner hjälper i många spel. Se vad de är värda på tangentbordet i [[typing-speed-test]], eller byt fart mot precision och rita den rundaste cirkel du kan i [[perfect-circle]]. Fler korta utmaningar finns bland [[cat:skill|skicklighetsspelen]]."
+      ]
+    },
+    {
+      "h": "Frågor",
+      "faq": [
+        [
+          "Varför är min reaktionstid långsammare på mobilen?",
+          "Pekskärmar tar lite längre tid på sig att registrera ett tryck än en musknapp eller tangent, och många mobiler lägger till en egen liten fördröjning. Jämför resultat från samma enhet."
+        ],
+        [
+          "Räknas en tjuvstart emot mig?",
+          "Nej. Trycker du före signalen visas bara ”För tidigt!” och du gör om försöket."
+        ],
+        [
+          "Varför är mitt ljudresultat så annorlunda?",
+          "Vissa är snabbare på ljud, som studier antyder, men trådlösa hörlurar och en del mobilhögtalare fördröjer pipet. Prova med högtalare eller hörlurar med sladd."
+        ],
+        [
+          "Vad betyder ms?",
+          "Millisekunder, alltså tusendels sekunder. 250 ms är en kvarts sekund."
+        ],
+        [
+          "Sparas mitt bästa resultat?",
+          "Ja. Ditt bästa snitt för varje signal sparas i den här webbläsaren på den här enheten."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Swedish name chosen from general knowledge; not checked against Swedish game portals."
+}

@@ -1,0 +1,178 @@
+{
+  "title": "Skjut bubblor",
+  "aka": [
+    "bubble shooter",
+    "bubbelspel",
+    "bubble shooter gratis",
+    "skjuta bubblor spel",
+    "bubblor spel"
+  ],
+  "seoTitle": "Skjut bubblor – Gratis bubbelspel online",
+  "description": "Spela Skjut bubblor gratis: sikta med kanonen, para ihop tre eller fler bubblor i samma färg och töm brädet innan det passerar den röda linjen.",
+  "tagline": "Sikta. Skjut. Spräck tre eller fler och töm brädet innan det sjunker.",
+  "time": "2 min",
+  "lede": "Den lättsamma klassikern, i din webbläsare. Ett bräde fullt av blanka färgade bubblor hänger från skärmens överkant, och din kanon står längst ner, laddad och klar. Sikta, skjut och para ihop tre eller fler i samma färg så spricker de, och bubblor som tappar fästet faller för extra poäng. Töm brädet för att nå nästa nivå, men se upp: efter några skott utan träff sänks taket en rad närmare den röda linjen.",
+  "controls": [
+    [
+      "Dra på brädet eller flytta musen",
+      "Sikta med kanonen"
+    ],
+    [
+      "Släpp fingret, klicka eller tryck på Space",
+      "Skjuta en bubbla"
+    ],
+    [
+      "Vänster-/högerpil",
+      "Sikta också med kanonen"
+    ],
+    [
+      "SKJUT-knappen längst ner",
+      "Skjuta på mobilen"
+    ],
+    [
+      "Pausknappen högst upp",
+      "Pausa spelet (det pausas också av sig självt om du byter flik)"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Så spelar du Skjut bubblor",
+      "p": [
+        "Tryck på Börja skjuta så visas ett bräde med färgade bubblor, fem rader djupt. Dra fingret eller musen över brädet för att sikta. En prickad linje visar vart bubblan flyger, även med en studs mot sidoväggen. Släpp för att skjuta. Bubblan fastnar där den landar.",
+        "Tre eller fler bubblor i samma färg spricker och ger 10 poäng var. Bubblor som inte längre har något ovanför sig faller också, för 10 poäng var. Töm brädet för att klara nivån: du får en bonus och ett nytt bräde, lite djupare och från nivå tre med en femte färg. Men var sjätte skott som inte spräcker något sänker hela taket en rad, och passerar en bubbla den röda linjen är spelet slut."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kontroller"
+    },
+    {
+      "h": "Poäng och nivåer",
+      "p": [
+        "Varje bubbla du spräcker ger 10 poäng, och en grupp på fem eller fler ger 50 bonuspoäng till. Bubblor som faller för att de tappat fästet ger också 10 poäng var, så ett välplacerat skott som lossar en hel klunga kan vara värt mycket mer än de tre bubblor det spräckte.",
+        "En klarad nivå ger 150 poäng plus 50 per nivå, så bonusen på nivå ett är 200. Nivå ett börjar med fem rader och fyra färger; nivå tre lägger till en sjätte rad och en femte färg, lila. Taket sänks efter var sjätte skott utan träff, så jämna träffar håller brädet högt."
+      ],
+      "table": {
+        "head": [
+          "Vad som hände",
+          "Poäng"
+        ],
+        "rows": [
+          [
+            "En bubbla spräckt",
+            "10"
+          ],
+          [
+            "Grupp på fem eller fler",
+            "50 bonus"
+          ],
+          [
+            "En bubbla faller",
+            "10"
+          ],
+          [
+            "Bonus för klarad nivå",
+            "150 + 50 per nivå"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Bubbelmärken",
+      "table": {
+        "head": [
+          "Märke",
+          "Poäng"
+        ],
+        "rows": [
+          [
+            "🫧 Första smällen",
+            "Under 100"
+          ],
+          [
+            "🎯 Prickskytt",
+            "100 till 249"
+          ],
+          [
+            "💥 Smällexpert",
+            "250 till 499"
+          ],
+          [
+            "🌈 Bubbelexpert",
+            "500 till 899"
+          ],
+          [
+            "🏆 Brädrensare",
+            "900 till 1 499"
+          ],
+          [
+            "👑 Bubbelmästaren",
+            "1 500 eller mer"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Från arkaden till webbläsaren",
+      "p": [
+        "Bubbelspelen började med Puzzle Bobble, som Taito släppte 1994 och som utanför Japan hette Bust-A-Move. Två små bubbeldrakar sköt färgade bubblor mot ett bräde, och tre lika sprack: samma regel som här. Drakarna, Bubblun och Bobblun, var redan kända från Taitos Bubble Bobble, arkadspelet från 1986 där de fångade fiender i bubblor och spräckte dem.",
+        "Ett årtionde senare flyttade idén ut på webben, där enkla Bubble Shooter, som man siktade i med musen, blev ett av 2000-talets mest spelade spel. Inga liv, ingen timer, bara sikta och spräck. Receptet har knappt ändrats sedan dess, för det har aldrig behövts. Den här versionen har de klassiska reglerna: fyra färger från början, en femte från nivå tre, och ett tak som sänks när du slutar träffa."
+      ]
+    },
+    {
+      "h": "Tips för att spräcka fler bubblor",
+      "ol": [
+        "Sikta på bubblorna som håller upp en klunga. När de spricker faller allt som tappar fästet, och fallande bubblor ger lika mycket som spräckta.",
+        "Använd väggarna. En bubbla studsar en gång mot sidoväggen, så ett snett skott når färger som gömmer sig bakom en kolumn.",
+        "Följ den prickade linjen. Den visar studsen och slutar där bubblan landar, så du kan kontrollera ett svårt skott innan du släpper.",
+        "Hushålla med färgerna. Kanonen laddar alltid en färg som finns kvar på brädet, och nästa bubbla visas bredvid. Planera två skott framåt, inte ett.",
+        "Töm en färg helt när du kan. Med färre färger på brädet får du de färger du behöver oftare.",
+        "På mobilen drar du med ena tummen för att sikta och trycker på SKJUT med den andra. Kanonen följer fingret, så du kan justera ända till skottet."
+      ]
+    },
+    {
+      "h": "Fler arkadspel",
+      "p": [
+        "Sugen på en klassiker till? Krossa tegelstenar i [[brick-breaker]] eller skär frukt i [[fruit-slice]]. Vill du hellre testa minnet än siktet, upprepa mönstret i [[simon-says]]. Alla snabba spel finns bland [[cat:arcade|arkadspelen]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Hur många bubblor behöver jag para ihop?",
+          "Tre eller fler i samma färg som rör vid varandra. Ett par spricker inte, bubblan fastnar bara på brädet."
+        ],
+        [
+          "Vad händer med bubblor som blir hängande?",
+          "De faller. En bubbla som inte längre sitter ihop med taket faller från brädet och ger 10 poäng, direkt efter skottet."
+        ],
+        [
+          "När sänks taket?",
+          "Efter var sjätte skott utan träff. Skott som spräcker bubblor nollställer räknaren, så jämna träffar håller brädet högt. Nedräkningen syns högst upp som ”Sänks om”."
+        ],
+        [
+          "Kan jag studsa skott mot väggarna?",
+          "Ja. En bubbla studsar en gång mot vänster eller höger vägg, och den prickade siktlinjen visar studsen, så du når färger som gömmer sig bakom andra bubblor."
+        ],
+        [
+          "Vad händer om bubblorna passerar den röda linjen?",
+          "Då är spelet slut direkt. Den streckade röda linjen längst ner är sista försvarslinjen, och en bubbla som når den avslutar spelet även om du nästan var klar med nivån."
+        ],
+        [
+          "Hur många färger finns det?",
+          "Fyra från början: röd, blå, grön och gul. Från nivå tre tillkommer en femte färg, lila, och brädet börjar en rad djupare."
+        ],
+        [
+          "Sparas mitt bästa resultat?",
+          "Ja. Ditt bästa resultat sparas i den här webbläsaren på den här enheten och visas högst upp på skärmen och på startkortet."
+        ],
+        [
+          "Är det här det officiella Bubble Shooter?",
+          "Nej. Skjut bubblor är vårt eget spel, gjort för den här sajten och inspirerat av en klassisk genre. Det har ingen koppling till rättighetshavarna och är inte godkänt av dem. Bubble Shooter är ett varumärke som tillhör sin ägare."
+        ]
+      ],
+      "h": "Frågor"
+    }
+  ],
+  "nameNote": "Swedish name chosen from general knowledge; not checked against Swedish game portals."
+}

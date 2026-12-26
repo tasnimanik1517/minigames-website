@@ -1,0 +1,106 @@
+{
+  "title": "Luffarschack",
+  "aka": [
+    "tre i rad",
+    "tic tac toe",
+    "x och o",
+    "luffarschack 3x3",
+    "tre i rad spel"
+  ],
+  "seoTitle": "Luffarschack – Spela online mot datorn eller en kompis",
+  "description": "Spela Luffarschack gratis mot datorn (Lätt, Medel eller oslagbara Svår), med en kompis online via en länk eller på samma enhet. Ingen nedladdning.",
+  "tagline": "Tre i rad vinner. Kan du slå Svår?",
+  "time": "1 min",
+  "lede": "Luffarschack mot en dator med tre svårighetsgrader, eller mot en kompis på samma skärm. Svår förlorar aldrig, så oavgjort är en vinst.",
+  "controls": [
+    [
+      "Klicka eller tryck",
+      "Placera ditt tecken"
+    ],
+    [
+      "1 till 9",
+      "Placera i en ruta (1 är uppe till vänster)"
+    ],
+    [
+      "Piltangenterna, sedan Enter",
+      "Flytta mellan rutorna och placera"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Regler",
+      "p": [
+        "Spelarna turas om att placera sitt tecken, X eller O, i ett rutnät på 3×3. Den som först får tre i rad, vågrätt, lodrätt eller diagonalt, vinner. Fylls alla nio rutor utan tre i rad blir rundan oavgjord.",
+        "I den här versionen är du X mot datorn. Första draget växlar varje runda, så ibland börjar datorn."
+      ]
+    },
+    {
+      "h": "Kontroller",
+      "controls": true
+    },
+    {
+      "h": "Så förlorar du aldrig",
+      "p": [
+        "Perfekt spelat slutar Luffarschack alltid oavgjort. För att spela perfekt går du igenom listan vid varje drag och tar det första som stämmer:"
+      ],
+      "ol": [
+        "Vinn: har du två i rad och den tredje rutan är ledig, ta den.",
+        "Blockera: har motståndaren två i rad, ta den tredje rutan.",
+        "Gaffel: gör ett drag som skapar två rader med två samtidigt. Bara en kan blockeras.",
+        "Stoppa en gaffel: kan motståndaren göra en i nästa drag, hindra den, helst genom att själv få två i rad så att hen måste svara.",
+        "Ta mitten.",
+        "Står motståndaren i ett hörn, ta det motsatta hörnet.",
+        "Ta ett ledigt hörn.",
+        "Ta en ledig ruta på sidan."
+      ]
+    },
+    {
+      "h": "Svårighetsgrader",
+      "dl": [
+        [
+          "Lätt",
+          "Mest slumpvis. Ser ibland ett vinnande drag och blockerar sällan ditt. Bra för att lära sig eller för yngre spelare."
+        ],
+        [
+          "Medel",
+          "Tar en vinst när den ser en och blockerar oftast dina rader, men kan luras med en gaffel."
+        ],
+        [
+          "Svår",
+          "Går igenom alla möjliga spel innan den drar, så den förlorar aldrig. Ditt mål är oavgjort."
+        ]
+      ]
+    },
+    {
+      "h": "Ett mycket gammalt spel",
+      "p": [
+        "Spel med tre i rad har funnits länge. I Romarriket spelade man en version som hette terni lapilli, och i Storbritannien kallas spelet noughts and crosses.",
+        "År 1952 programmerades en version som hette OXO på datorn EDSAC vid universitetet i Cambridge. Det är ett av de allra första datorspelen."
+      ]
+    },
+    {
+      "h": "Fler spel att prova",
+      "p": [
+        "Redo för ett större bräde? I [[tic-tac-toe-4x4-4-in-a-row]] spelar du samma spel i ett rutnät på 4×4 där fyra i rad vinner. För ett annat spel med en kompis på samma skärm, prova [[rock-paper-scissors]] eller turas om i [[memory-match]]. Fler spel för två finns bland [[cat:two-player|spel för 2 spelare]], och fler tankespel bland [[cat:strategy|strategispelen]]."
+      ]
+    },
+    {
+      "h": "Frågor",
+      "faq": [
+        [
+          "Hur spelar jag med en kompis?",
+          "På två sätt. För att spela online trycker du på Spela online under brädet och skickar länken till din kompis: spelet startar så fort länken öppnas, och ni kan fortsätta spela runda efter runda. För att dela en enhet öppnar du alternativen och väljer 2 spelare. X börjar, sedan O."
+        ],
+        [
+          "Vilket är det bästa första draget?",
+          "Mitten, och därefter ett hörn. De ger dig flest sätt att få tre i rad."
+        ],
+        [
+          "Sparas min poäng?",
+          "Ja. Vinster, förluster och oavgjorda räknas på din enhet, separat för varje läge och svårighetsgrad."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "\"Luffarschack\" is the everyday Swedish name; \"Tre i rad\" is in aka. From general knowledge, not checked online."
+}

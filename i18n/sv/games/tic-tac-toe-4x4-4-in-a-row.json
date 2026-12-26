@@ -1,0 +1,111 @@
+{
+  "title": "Luffarschack 4x4",
+  "aka": [
+    "tic tac toe 4x4",
+    "fyra i rad luffarschack",
+    "luffarschack fyra i rad",
+    "stort luffarschack",
+    "luffarschack online 4x4"
+  ],
+  "seoTitle": "Luffarschack 4x4 – Få fyra i rad, gratis online",
+  "description": "Spela Luffarschack 4x4 gratis: fyra i rad vinner på det större brädet på 4×4. Mot datorn, mot en kompis online eller på samma skärm. Ingen nedladdning.",
+  "tagline": "Det större brädet. Fyra i rad vinner.",
+  "time": "1 min",
+  "lede": "Luffarschack på ett bräde på 4×4, där du behöver fyra i rad för att vinna. Det klassiska spelet (se [[tic-tac-toe]]) slutar alltid oavgjort mellan bra spelare; det större brädet ger plats för riktiga anfall, fällor och vändningar.",
+  "controls": [
+    [
+      "Klicka eller tryck",
+      "Placera ditt tecken"
+    ],
+    [
+      "Piltangenterna, sedan Enter",
+      "Flytta mellan rutorna och placera"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Regler",
+      "p": [
+        "Spelarna turas om att placera sitt tecken, X eller O, i ett rutnät på 4×4. Den som först får fyra i rad, vågrätt, lodrätt eller diagonalt, vinner. Det finns bara tio vinnande rader: fyra vågräta, fyra lodräta och de två långa diagonalerna. Fylls alla sexton rutor utan fyra i rad blir rundan oavgjord.",
+        "I den här versionen är du X mot datorn. Första draget växlar varje runda, så ibland börjar datorn."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kontroller"
+    },
+    {
+      "h": "Så spelas det större brädet",
+      "ol": [
+        "Vinn: har du tre i rad och den fjärde rutan är ledig, ta den.",
+        "Blockera: har motståndaren tre i rad, ta den fjärde rutan. Inget annat spelar roll i det draget.",
+        "Ta rutor som ligger på tre rader: de fyra rutorna i mitten och de fyra hörnen hör till tre av de tio raderna var. Rutorna på sidan hör bara till två.",
+        "Bygg ett dubbelhot: sök ett drag som ger tre i rad på två rader samtidigt. Bara en kan blockeras.",
+        "Räkna diagonalerna tidigt. Det finns bara två, så en diagonal som sakta fylls är lätt att missa."
+      ],
+      "p": [
+        "På ett bräde på 3×3 blir perfekt spel alltid oavgjort. På 4×4 är ett enda misstag inte avgörande, men tre i rad med den fjärde rutan ledig är ett laddat hot som måste besvaras direkt. Några vanor som vinner spel här:"
+      ]
+    },
+    {
+      "dl": [
+        [
+          "Lätt",
+          "Mest slumpvis. Ser ibland ett vinnande drag och blockerar sällan ditt. Bra för att lära sig det större brädet."
+        ],
+        [
+          "Medel",
+          "Tar en vinst när den ser en och blockerar oftast dina rader, men tänker bara ett par drag framåt, så ett dubbelhot kan överraska den."
+        ],
+        [
+          "Svår",
+          "Går igenom tusentals ställningar framåt före varje drag, inom en strikt tidsgräns. Mycket stark, men på brädet på 4×4 inte perfekt som på 3×3, så den går att slå."
+        ]
+      ],
+      "h": "Svårighetsgrader"
+    },
+    {
+      "h": "Varför fyra i rad?",
+      "p": [
+        "Tre i rad på ett litet bräde är löst: två noggranna spelare får alltid oavgjort. Fyra i rad på ett bräde på 4×4 behåller de enkla reglerna men öppnar upp spelet, lite som Connect Four (1974) gjorde för spel där man staplar brickor, och som Qubic, 4×4×4-spelet med fyra i rad från 1960-talet.",
+        "Föredrar du originalet finns det klassiska 3×3-spelet i [[tic-tac-toe]]."
+      ]
+    },
+    {
+      "h": "Fler spel att prova",
+      "p": [
+        "Börja med originalet, [[tic-tac-toe]], eller spela [[rock-paper-scissors]] och [[memory-match]] med en kompis på samma skärm. Fler spel för två finns bland [[cat:two-player|spel för 2 spelare]], och fler tankespel bland [[cat:strategy|strategispelen]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Hur vinner man Luffarschack 4x4?",
+          "Få fyra av dina tecken i rad, vågrätt, lodrätt eller diagonalt. Brädet har tio vinnande rader: fyra vågräta, fyra lodräta och de två långa diagonalerna. Fylls alla sexton rutor utan fyra i rad blir rundan oavgjord."
+        ],
+        [
+          "Vad är ett bräde på 4x4?",
+          "Ett rutnät på 4×4 med sexton rutor, sju fler än det klassiska på 3×3. Du behöver fyra tecken i rad i stället för tre, och det ger plats för riktiga anfall, fällor och vändningar."
+        ],
+        [
+          "Vad är skillnaden mot vanligt Luffarschack?",
+          "Brädet är 4×4 i stället för 3×3 och du behöver fyra i rad i stället för tre. Allt annat (turordning, oavgjort, lägen) fungerar likadant."
+        ],
+        [
+          "Hur spelar jag med en kompis?",
+          "På två sätt. För att spela online trycker du på Spela online under brädet och skickar länken till din kompis: spelet startar så fort länken öppnas, och ni kan fortsätta spela runda efter runda. För att dela en enhet öppnar du alternativen och väljer 2 spelare. X börjar, sedan O."
+        ],
+        [
+          "Går det att slå Svår?",
+          "Ja. På det stora brädet söker datorn så djupt som tiden tillåter i stället för att lösa hela spelet, så ett välbyggt dubbelhot kan slå den. På brädet på 3×3 förlorar Svår aldrig."
+        ],
+        [
+          "Sparas min poäng?",
+          "Ja. Vinster, förluster och oavgjorda räknas på din enhet, separat för varje läge och svårighetsgrad."
+        ]
+      ],
+      "h": "Frågor"
+    }
+  ],
+  "nameNote": "Swedish name chosen from general knowledge; not checked against Swedish game portals."
+}

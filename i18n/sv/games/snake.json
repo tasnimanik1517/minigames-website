@@ -1,0 +1,112 @@
+{
+  "title": "Snake",
+  "aka": [
+    "snake spel",
+    "ormspel",
+    "masken spel",
+    "nokia snake",
+    "snake online"
+  ],
+  "seoTitle": "Snake – Spela klassiska ormspelet gratis online",
+  "description": "Spela Snake gratis online: en verklighetstrogen orm på skogsmark. Ät ägg, väx och slå ditt rekord med svep eller piltangenter. Ingen nedladdning.",
+  "tagline": "Ät äggen, bli längre, bit inte din egen svans.",
+  "time": "1–5 min",
+  "lede": "Det klassiska Snake med en verklighetstrogen orm i sin rätta miljö: gräsbevuxen skogsmark med stenar runt om. Svep eller använd piltangenterna, ät äggen och se varje ägg glida genom ormens kropp. Ditt bästa resultat sparas på din enhet.",
+  "controls": [
+    [
+      "Piltangenterna eller WASD",
+      "Styra ormen"
+    ],
+    [
+      "Tryck eller svep",
+      "Styra på mobil eller surfplatta"
+    ],
+    [
+      "Space eller P",
+      "Pausa och fortsätta"
+    ],
+    [
+      "Enter",
+      "Starta ett nytt spel"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Så spelar du Snake",
+      "p": [
+        "Styr ormen till ägget. Varje ägg är värt ett poäng och gör ormen en bit längre, och du ser det glida ner genom kroppen när det har svalts.",
+        "Ormen stannar aldrig och blir lite snabbare för varje ägg. Spelet är slut när den krockar med stenarna runt kanten eller med sin egen kropp."
+      ]
+    },
+    {
+      "h": "Kontroller",
+      "controls": true
+    },
+    {
+      "h": "Klassiskt eller utan väggar?",
+      "dl": [
+        [
+          "Klassiskt",
+          "Runt brädet ligger stenar. Rör du dem är spelet slut. Så spelades det från början."
+        ],
+        [
+          "Utan väggar",
+          "Högt gräs i stället för stenar. Åker du ut på ena sidan kommer du in på den andra, så bara din egen svans kan stoppa dig. Ett bra läge för att öva på långa omgångar."
+        ]
+      ],
+      "p": [
+        "Varje läge har sitt eget rekord, så du kan prova båda utan att förlora något."
+      ]
+    },
+    {
+      "h": "Guldägget",
+      "p": [
+        "Efter vart sjunde ägg kommer ett guldägg med en ring runt. Ringen töms på ungefär fem sekunder. Hinner du dit i tid får du 5 bonuspoäng. Guldägget gör inte ormen längre, så det är värt en omväg även när brädet är trångt."
+      ]
+    },
+    {
+      "h": "Tips för en hög poäng",
+      "ul": [
+        "Planera svängarna några rutor i förväg. I toppfart hinner du inte reagera, så förbered varje sväng tidigt.",
+        "När ormen är lång, åk i prydliga slingor längs kanterna. Då är mitten fri för nästa ägg.",
+        "Kontrollera att det finns en väg ut innan du svänger in i en smal lucka.",
+        "Du kan trycka två riktningar snabbt, till exempel upp och sedan höger, för en snäv U-sväng. Spelet minns båda.",
+        "Behöver du en paus, tryck på Space. Spelet pausas också av sig självt när du byter flik."
+      ]
+    },
+    {
+      "h": "Var Snake kommer ifrån",
+      "p": [
+        "Idén går tillbaka till arkadspelet Blockade från 1976. Snake blev en världssuccé 1997, när Nokia lade in en version i sina mobiler, och har varit ett älskat snabbspel sedan dess."
+      ]
+    },
+    {
+      "h": "Fler spel att prova",
+      "p": [
+        "Gillar du snabba reflexspel? Ta reda på hur snabb du är på riktigt i [[reaction-time-test]], eller prova en lugnare utmaning med [[block-puzzle]]. Fler snabba spel finns bland [[cat:arcade|arkadspelen]] och de [[cat:classic|klassiska spelen]]."
+      ]
+    },
+    {
+      "h": "Frågor",
+      "faq": [
+        [
+          "Kan jag spela Snake på mobilen?",
+          "Ja. Tryck på brädet åt det håll du vill, eller svep var som helst för att svänga. Det fungerar i alla moderna mobilwebbläsare."
+        ],
+        [
+          "Varför ägg i stället för äpplen?",
+          "Riktiga ormar äter inte frukt, men många av dem äter ägg. Den här versionen utspelar sig i ormens naturliga miljö, så maten är något en orm verkligen skulle ta."
+        ],
+        [
+          "Sparas mitt rekord?",
+          "Ditt rekord sparas i webbläsaren på den här enheten, separat för varje läge. Rensar du webbläsardata nollställs det."
+        ],
+        [
+          "Måste jag ladda ner något?",
+          "Nej. Snake körs i webbläsaren, utan installation och utan konto."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Swedish name chosen from general knowledge; not checked against Swedish game portals."
+}

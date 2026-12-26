@@ -1,0 +1,134 @@
+{
+  "title": "Ädelstenar i rad",
+  "aka": [
+    "match 3",
+    "tre i rad spel",
+    "juvelspel",
+    "bejeweled",
+    "spel som candy crush"
+  ],
+  "seoTitle": "Ädelstenar i rad – Gratis match 3-pussel online",
+  "description": "Spela Ädelstenar i rad gratis: byt plats på stenar och få tre eller fler i rad. 60 sekunder på klockan, och kedjereaktioner multiplicerar poängen.",
+  "tagline": "Sextio sekunder. Sex ädelstenar. Hur många kan du matcha?",
+  "time": "1 min",
+  "lede": "Sex färger, sex former, sextio sekunder. Byt plats på två stenar bredvid varandra för att få tre eller fler lika i rad så försvinner de, stenarna ovanför faller och nya kommer in. Bildar de en egen rad multipliceras poängen. Det är pusselspelens enklaste regel och den svåraste att lägga ifrån sig: ett byte till, en kedja till, ett rekord till.",
+  "controls": [
+    [
+      "Klicka på en sten, sedan på grannen",
+      "Byta plats på de två stenarna"
+    ],
+    [
+      "Dra en sten",
+      "Byta den åt hållet du drar"
+    ],
+    [
+      "Piltangenterna",
+      "Flytta markören; Enter väljer en sten, sedan byter en piltangent plats på den"
+    ],
+    [
+      "Tipsknappen",
+      "Lyser upp ett byte som ger en matchning"
+    ],
+    [
+      "Pausknappen högst upp",
+      "Pausa timern på 60 sekunder (den pausas också av sig själv om du byter flik)"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Så spelar du Ädelstenar i rad",
+      "p": [
+        "Tryck på Spela så startar klockan: 60 sekunder. Klicka på en sten och sedan på en granne för att byta plats, eller dra bara stenen åt det håll du vill. Hamnar tre eller fler stenar i samma färg i en rad eller kolumn försvinner de och du får poäng. Blir det ingen matchning byter stenarna tillbaka direkt, så en felgissning kostar bara ett ögonblick.",
+        "Matchade stenar försvinner och allt ovanför faller, och då bildas ofta en andra matchning av sig själv. Sådana kedjereaktioner, kaskader, multiplicerar poängen, så ett lyckat bräde kan göra ett byte till en hel serie. När timern når noll är poängen slutgiltig."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kontroller"
+    },
+    {
+      "h": "Så fungerar poängen",
+      "p": [
+        "Varje sten som försvinner är värd 10 poäng, multiplicerat med kaskaden den hör till: den första matchningen efter ett byte ger ×1, kedjereaktionen efter den ×2, nästa ×3, och så vidare. Längre matchningar tar bort fler stenar, så fyra i rad ger mer än tre. Och att förbereda en kaskad är värt mycket mer än att ta första bästa matchning.",
+        "Ett byte som inte ger något kostar ingenting, och det finns ingen gräns för tips: tipsknappen visar alltid ett byte som fungerar. Det enda som tar slut är tiden, så använd den till att matcha, inte till att stirra."
+      ],
+      "table": {
+        "head": [
+          "Vad som händer",
+          "Poäng"
+        ],
+        "rows": [
+          [
+            "Varje sten, första matchningen",
+            "10"
+          ],
+          [
+            "Varje sten, andra kaskaden",
+            "20"
+          ],
+          [
+            "Varje sten, tredje kaskaden",
+            "30"
+          ],
+          [
+            "Fyra i rad",
+            "40 eller mer, före kaskadbonusen"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Från Bejeweled till Candy Crush",
+      "p": [
+        "Idén med tre i rad är äldre än mobilspelen. I Shariki, ett DOS-spel från 1994, bytte man redan plats på stenar i ett rutnät, men det var Bejeweled, som PopCap Games släppte 2001, som gjorde det till en av världens mest spelade pusselformer. Regeln var precis den här: byt grannar, matcha tre, se dem försvinna.",
+        "Candy Crush Saga från King kom 2012 och tog samma idé till mobilen med timer, begränsat antal drag och en karta med hundratals nivåer. Det blev ett av de mest inkomstbringande mobilspelen någonsin. Den här versionen håller fast vid ursprunget: ett bräde, en minut, och bara poängen räknas."
+      ]
+    },
+    {
+      "h": "Tips för högre poäng",
+      "ol": [
+        "Leta efter kaskaden, inte matchningen. Ett byte som får stenarna att falla in i en andra matchning är värt dubbelt, en tredje tredubbelt.",
+        "Matcha längst ner först. Stenarna faller uppifrån, så en låg matchning rör om mer på brädet än en hög.",
+        "Fyra i rad tar bort fyra stenar och startar ofta en kaskad. Det är nästan alltid värt mer än två separata tretal.",
+        "Använd tipsknappen när brädet ser dött ut. Den hittar ett fungerande byte på ett ögonblick och kostar inga poäng.",
+        "När det är mindre än 15 sekunder kvar, sluta jaga kaskader och ta varje matchning du ser. En liten i handen är bättre än en stor som aldrig blir av."
+      ]
+    },
+    {
+      "h": "Fler pusselspel",
+      "p": [
+        "Vill du hellre skjuta än byta plats, jaga 2048 i [[2048]]. För ett lugnare spel helt utan timer, vänd par i [[memory-match]]. Alla pussel finns bland [[cat:puzzle|pusselspelen]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Vad händer om mitt byte inte ger någon matchning?",
+          "Inget farligt. Stenarna byter tillbaka direkt, poängen ändras inte och klockan går vidare. En felgissning kostar inga poäng."
+        ],
+        [
+          "Vad är en kaskad?",
+          "När borttagna stenar ger plats åt nya som bildar en matchning av sig själva. Den första matchningen efter ett byte ger ×1, kaskaden efter den ×2, sedan ×3, och så vidare."
+        ],
+        [
+          "Vad händer om det inte finns några drag kvar?",
+          "Då blandas brädet om automatiskt och spelet fortsätter. Du fastnar aldrig med ett dött bräde."
+        ],
+        [
+          "Hur lång är en runda?",
+          "60 sekunder. Klockan högst upp räknar ner, blir röd de sista tio sekunderna, och vid noll är rundan slut som den står."
+        ],
+        [
+          "Sparas mitt bästa resultat?",
+          "Ja. Ditt bästa resultat sparas i den här webbläsaren på den här enheten och visas högst upp på skärmen och på startkortet."
+        ],
+        [
+          "Kan jag pausa timern?",
+          "Ja. Använd pausknappen högst upp. Spelet pausas också av sig självt om du byter till en annan flik eller app, så klockan går aldrig medan du tittar bort."
+        ]
+      ],
+      "h": "Frågor"
+    }
+  ],
+  "nameNote": "Swedish name chosen from general knowledge; not checked against Swedish game portals."
+}

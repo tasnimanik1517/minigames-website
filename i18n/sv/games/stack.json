@@ -1,0 +1,141 @@
+{
+  "title": "Stapla",
+  "aka": [
+    "stapelspel",
+    "stapla block",
+    "bygga torn spel",
+    "stack spel",
+    "torn av block"
+  ],
+  "seoTitle": "Stapla – Bygg det högsta blocktornet online",
+  "description": "Spela Stapla gratis: tryck för att släppa det svängande blocket på tornet och bygg så högt du kan. Perfekta träffar håller tornet brett. En miss och det är slut.",
+  "tagline": "Tryck för att släppa. Stapla högt. Missa inte.",
+  "time": "1 min",
+  "lede": "Tornbyggaren med ett tryck, i din webbläsare. Ett block svänger fram och tillbaka ovanför tornet, och ett tryck släpper det. Landar det rakt växer tornet; landar det snett skärs det som sticker ut bort och du bygger vidare på ett smalare torn. Blocken byter färg när tornet växer, svängningen blir snabbare, och en ren miss avslutar omgången. Det tar fem sekunder att lära sig, och efter en perfekt träff är du fast.",
+  "controls": [
+    [
+      "Tryck, klicka eller tryck på Space",
+      "Släppa det svängande blocket på tornet"
+    ],
+    [
+      "Nedåtpilen eller Enter",
+      "Släpper också blocket"
+    ],
+    [
+      "Pausknappen högst upp",
+      "Pausa spelet (det pausas också av sig självt om du byter flik)"
+    ],
+    [
+      "Knappen Stapla igen",
+      "Starta ett nytt torn"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Så spelar du Stapla",
+      "p": [
+        "Tryck på Börja stapla så svänger ett block fram och tillbaka ovanför tornet. Tryck var som helst, klicka eller tryck på Space för att släppa det. Landar någon del på tornet stannar den: det som hänger utanför kanten skärs av och faller bort, och tornet behåller bara det som landade.",
+        "Varje staplat block är ett poäng, som visas med stora siffror högst upp på skärmen. Missar du tornet helt är omgången slut: du ser hur många block du staplade, vilken byggarrang det ger och om du slog ditt högsta torn, som sparas på den här enheten."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kontroller"
+    },
+    {
+      "h": "Perfekta träffar och det krympande tornet",
+      "p": [
+        "Släpper du ett block nästan exakt ovanpå det förra, inom några pixlar, klickar det på plats som en perfekt träff. Då behåller tornet full bredd, och perfekta träffar i rad bygger en kombo med ett gyllene märke, PERFEKT. Ju längre svit, desto högre kan tornet bli.",
+        "Alla andra träffar trimmar tornet: det som sticker ut skärs bort och alla block ovanför blir smalare. Ett torn som börjar 240 pixlar brett kan sluta som en strimla, så det gäller inte att släppa snabbt utan rakt. Blocket svänger först med ungefär 150 pixlar per sekund och blir lite snabbare för varje staplat block, upp till ungefär 380 pixlar per sekund."
+      ]
+    },
+    {
+      "h": "Stapelrang",
+      "table": {
+        "head": [
+          "Rang",
+          "Staplade block"
+        ],
+        "rows": [
+          [
+            "🧱 Första tegelstenen",
+            "Under 5"
+          ],
+          [
+            "🏗️ Byggarlärling",
+            "5 till 9"
+          ],
+          [
+            "🏢 Tornbyggare",
+            "10 till 19"
+          ],
+          [
+            "🌆 Skylinebyggare",
+            "20 till 29"
+          ],
+          [
+            "🏙️ Mästarstaplare",
+            "30 till 39"
+          ],
+          [
+            "👑 Stapelmästaren",
+            "40 eller mer"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Det lilla spelet som klättrade på listorna",
+      "p": [
+        "Att stapla block är en gammal arkadidé: i vinstmaskiner som Stacker stoppar man en glidande rad lampor precis ovanpå raden under. Versionen med ett tryck som de flesta känner till kommer från mobilspelet Stack, som Ketchapp släppte 2016. Det krävde en enda sak, tryck i rätt ögonblick, och blev ett av årets mest nedladdade spel, kopierat i dussintals versioner.",
+        "Idén fungerar för att du ser resultatet direkt: vid ett dåligt släpp skärs kanten av, och vid ett perfekt klickar blocket fast med en gyllene blixt. Den här versionen är samma idé, gratis i webbläsaren, med ett regnbågstorn som klättrar mot himlen medan du spelar."
+      ]
+    },
+    {
+      "h": "Tips för att stapla högre",
+      "ol": [
+        "Titta på blocket, inte på tornet. Släpp när det svängande blocket är i linje med det under, inte när det når kanten.",
+        "Släpp hellre en aning tidigt än sent: blocket rör sig snabbast mitt i svängen, och ett sent tryck går längre över än ett tidigt.",
+        "Ta det lugnt efter ett trimmat block. Ett smalt torn förlåter inget, så vänta tills blocket är på väg tillbaka mot mitten.",
+        "Jaga perfekta träffar, inte fart. En perfekt träff håller tornet brett, och ett brett torn är värt mycket mer än två stressade block.",
+        "Håll mobilen med båda händerna och tryck med tummen. Trycket är hela spelet, så ha tummen strax ovanför skärmen."
+      ]
+    },
+    {
+      "h": "Fler arkadspel",
+      "p": [
+        "För en annan klassiker med ett tryck, flaxa med en liten fågel genom rören i [[flying-bird]]. Vill du hellre tömma ett bräde än bygga ett torn, skjut brickor och jaga 2048 i [[2048]]. Alla snabba spel finns bland [[cat:arcade|arkadspelen]]."
+      ]
+    },
+    {
+      "h": "Frågor",
+      "faq": [
+        [
+          "Hur släpper jag ett block?",
+          "Tryck var som helst på spelet, klicka eller tryck på Space, nedåtpilen eller Enter. Varje tryck släpper det svängande blocket en gång."
+        ],
+        [
+          "Vad händer om blocket hänger över kanten?",
+          "Det som sticker ut skärs av och faller bort. Tornet behåller bara delen som landade, så det blir smalare för varje sned träff."
+        ],
+        [
+          "Vad är en perfekt träff?",
+          "Ett släpp som landar nästan exakt ovanpå blocket under, inom några pixlar. Blocket klickar på plats, tornet behåller full bredd och din perfekta kombo växer."
+        ],
+        [
+          "Svänger blocket snabbare när jag spelar?",
+          "Ja. Det börjar på ungefär 150 pixlar per sekund och blir lite snabbare för varje staplat block, upp till ungefär 380 pixlar per sekund."
+        ],
+        [
+          "Sparas mitt högsta torn?",
+          "Ja. Din högsta stapel sparas i den här webbläsaren på den här enheten och visas högst upp på skärmen och på startkortet."
+        ],
+        [
+          "Kan jag pausa spelet?",
+          "Ja. Använd pausknappen högst upp. Spelet pausas också av sig självt om du byter till en annan flik eller app, så blocket faller aldrig medan du tittar bort."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Swedish name chosen from general knowledge; not checked against Swedish game portals."
+}

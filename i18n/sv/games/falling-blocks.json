@@ -1,0 +1,191 @@
+{
+  "title": "Fallande block",
+  "aka": [
+    "tetris",
+    "tetris spel",
+    "spela tetris gratis",
+    "blockspel fallande",
+    "klassisk tetris"
+  ],
+  "seoTitle": "Fallande block – Gratis blockspel online",
+  "description": "Spela Fallande block gratis: flytta och rotera bitarna, fyll hela rader och sikta på en Quad med fyra rader. Farten ökar var 10:e rad. Utan nedladdning.",
+  "tagline": "Stapla de fallande blocken och fyll rader. Fyra på en gång är en Quad.",
+  "time": "5 min",
+  "lede": "Klassikern med fallande block, i din webbläsare. Sju former, I, O, T, S, Z, J och L, faller en i taget ner i en brunn som är 10 rutor bred. Flytta dem i sidled, vrid dem på plats och fyll en hel rad så försvinner den. Lämnar du luckor växer stapeln; tar du bort fyra rader med en enda I-bit får du en Quad. Nivå ett är långsam med flit, sedan faller blocken snabbare var 10:e rad.",
+  "controls": [
+    [
+      "Vänster-/högerpil",
+      "Flytta det fallande blocket"
+    ],
+    [
+      "Uppåtpilen eller X",
+      "Rotera blocket"
+    ],
+    [
+      "Nedåtpilen",
+      "Mjukt fall (snabbare, +1 poäng per steg)"
+    ],
+    [
+      "Space",
+      "Snabbfall: slå ner blocket direkt (+2 poäng per steg)"
+    ],
+    [
+      "Knapparna under brädet",
+      "Flytta, rotera och släppa på mobilen"
+    ],
+    [
+      "Pausknappen högst upp",
+      "Pausa spelet (det pausas också av sig självt om du byter flik)"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Så spelar du Fallande block",
+      "p": [
+        "Tryck på Börja stapla så faller det första blocket. Använd piltangenterna, eller de stora knapparna under brädet på mobilen, för att flytta det i sidled, rotera det och släppa det. Ett block som landat ligger kvar, så tänk en bit framåt: rutan Nästa till höger visar alltid vad som kommer.",
+        "När en rad är helt full försvinner den och ger poäng, och allt ovanför sjunker. En rad ger 100 poäng, två 300, tre 500, och alla fyra på en gång med en rak I-bit ger 800. Det är en Quad, och den är värd åtta gånger så mycket som en enkel rad, så det lönar sig att hålla en kolumn fri på ena sidan för I-biten.",
+        "Spelet är slut när stapeln når toppen och ett nytt block inte får plats. Ditt rekord sparas i webbläsaren, och skuggan under det fallande blocket visar exakt var det landar."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kontroller"
+    },
+    {
+      "h": "Poäng och nivåer",
+      "p": [
+        "Poängen kommer från borttagna rader, och en rads värde växer med nivån: tabellen visar grundvärdet, som multipliceras med din nivå. Det lönar sig också att släppa snabbt: ett poäng per steg för mjukt fall med nedåtpilen, två per steg för snabbfall med Space.",
+        "På nivå ett faller blocket ungefär ett steg i sekunden. Efter var 10:e borttagen rad stiger nivån och blocken faller snabbare: på nivå 5 ungefär dubbelt så snabbt, på nivå 10 ungefär tre gånger så snabbt. Det finns ingen sista nivå, frågan är bara hur länge du hänger med."
+      ],
+      "table": {
+        "head": [
+          "Vad som hände",
+          "Poäng"
+        ],
+        "rows": [
+          [
+            "En rad borttagen",
+            "100 × nivån"
+          ],
+          [
+            "Två rader på en gång",
+            "300 × nivån"
+          ],
+          [
+            "Tre rader på en gång",
+            "500 × nivån"
+          ],
+          [
+            "Fyra rader: en Quad",
+            "800 × nivån"
+          ],
+          [
+            "Mjukt fall, per steg",
+            "1"
+          ],
+          [
+            "Snabbfall, per steg",
+            "2"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Blockmärken",
+      "table": {
+        "head": [
+          "Märke",
+          "Poäng"
+        ],
+        "rows": [
+          [
+            "🧱 Blockstaplare",
+            "Under 500"
+          ],
+          [
+            "🎯 Radröjare",
+            "500 till 1 499"
+          ],
+          [
+            "💥 Kombobrytare",
+            "1 500 till 2 999"
+          ],
+          [
+            "🌈 Radmästare",
+            "3 000 till 4 999"
+          ],
+          [
+            "🏆 Blockmästaren",
+            "5 000 till 7 999"
+          ],
+          [
+            "👑 Stormästare",
+            "8 000 eller mer"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Från arkaden till webbläsaren",
+      "p": [
+        "Tetris skapades 1985 av Aleksej Pazjitnov, forskare vid Sovjetunionens vetenskapsakademi i Moskva. Namnet förenar ”tetra”, grekiska för fyra eftersom varje bit består av fyra kvadrater, med tennis, Pazjitnovs favoritsport. Den första versionen kördes på en Elektronika 60, och bitarna bestod av texttecken.",
+        "Spelet spreds över världen med Nintendos Game Boy 1989, där det följde med konsolen, och blev ett av de bäst säljande någonsin: över 35 miljoner exemplar bara av den versionen. De fallande blocken och jakten på fyra rader har kopierats i hundratals spel sedan dess, men grundregeln är densamma: fyll en rad, ta bort en rad, låt inte stapeln nå toppen."
+      ]
+    },
+    {
+      "h": "Tips för att stapla bättre",
+      "ol": [
+        "Håll en brunn öppen. Lämna en kolumn tom på ena sidan så att en rak I-bit alltid får plats för en Quad. Fyra rader på en gång är värda åtta enkla.",
+        "Titta på rutan Nästa. Den visar biten som kommer, så planera för båda innan du släpper den första.",
+        "Bygg platt. En jämn yta utan djupa hål är mycket lättare att fylla än en taggig. Ett begravt hål blir fritt först när raden ovanför är borta.",
+        "Använd skuggan. Den svaga konturen under blocket visar exakt var det landar, så du kan kontrollera ett svårt släpp.",
+        "Släpp snabbt, bestäm snabbare. Mjukt fall ger ett poäng per steg och snabbfall två, men den verkliga vinsten är tid: ett säkert släpp ger mer betänketid för nästa bit.",
+        "På mobilen håller du en knapp intryckt för att fortsätta. Håll ◀ eller ▶ för att glida över brädet och tryck på ⟳ en gång per kvarts varv."
+      ]
+    },
+    {
+      "h": "Fler pusselspel",
+      "p": [
+        "För ett lugnare pussel, skjut och slå ihop ädelstenar i [[2048]] eller passa in bitarna i [[block-puzzle]]. Vill du hellre testa minnet, vänd kort i [[memory-match]]. All hjärngympa finns bland [[cat:puzzle|pusselspelen]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Hur roterar jag ett block?",
+          "Tryck på uppåtpilen eller X på tangentbordet, eller på ⟳ under brädet på mobilen. Blocket roterar medurs, och är det trångt mot en vägg eller ett annat block flyttas det en ruta i sidled för att få plats."
+        ],
+        [
+          "Vad är en Quad?",
+          "Att ta bort fyra rader med en enda bit. Bara den raka I-biten klarar det, eftersom den är den enda som är fyra rutor lång. Den ger 800 poäng gånger din nivå, det största du kan få på en gång i spelet."
+        ],
+        [
+          "Hur snabbt faller blocken?",
+          "På nivå ett ungefär ett steg i sekunden. Efter var 10:e borttagen rad stiger nivån och farten ökar, så på nivå 5 faller blocken ungefär dubbelt så snabbt som i början."
+        ],
+        [
+          "Vad är skuggan under blocket?",
+          "Den svaga konturen under det fallande blocket visar exakt var det landar om du släpper det nu. Den följer med när du flyttar och roterar, så du slipper överraskningar."
+        ],
+        [
+          "Kan jag spara en bit till senare?",
+          "Inte i den här versionen, det finns ingen sparruta. Rutan Nästa visar biten som kommer, så konsten är att planera två bitar framåt."
+        ],
+        [
+          "Vad händer när stapeln når toppen?",
+          "Spelet är slut så fort ett nytt block inte får plats. Poäng, rader och nivå visas på resultatkortet, och ditt rekord sparas i webbläsaren."
+        ],
+        [
+          "Sparas mitt bästa resultat?",
+          "Ja. Ditt bästa resultat sparas i den här webbläsaren på den här enheten och visas högst upp på skärmen och på startkortet."
+        ],
+        [
+          "Är det här det officiella Tetris?",
+          "Nej. Fallande block är vårt eget spel, gjort för den här sajten och inspirerat av en klassisk genre. Det har ingen koppling till The Tetris Company och är inte godkänt av dem. Tetris är ett varumärke som tillhör sin ägare."
+        ]
+      ],
+      "h": "Frågor"
+    }
+  ],
+  "nameNote": "Swedish name chosen from general knowledge; not checked against Swedish game portals."
+}

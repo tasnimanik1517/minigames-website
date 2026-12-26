@@ -1,0 +1,137 @@
+{
+  "title": "Simon säger",
+  "aka": [
+    "simon spelet",
+    "simon says",
+    "minnesspel färger",
+    "upprepa mönstret spel",
+    "simon spel online"
+  ],
+  "seoTitle": "Simon säger – Spela det klassiska minnesspelet online",
+  "description": "Spela Simon säger gratis: se fyra färgade plattor lysa upp och upprepa mönstret. Varje runda lägger till ett steg. Hur länge hänger du med?",
+  "tagline": "Titta på mönstret. Upprepa det. Tappa det inte.",
+  "time": "2 min",
+  "lede": "Bordsklassikern från 1978, i din webbläsare. Fyra stora färgade plattor lyser upp i ett mönster, var och en med sin ton, och du ska spela upp det exakt likadant. Runda ett är ett enda ljus. Varje runda lägger till ett steg, och mönstret går lite snabbare ju längre det blir. En fel platta och det är över. Hur många rundor kan du upprepa innan det slinker undan?",
+  "controls": [
+    [
+      "Tryck eller klicka på en platta",
+      "Tända den och spela tonen"
+    ],
+    [
+      "Tangenterna 1 till 4 eller piltangenterna",
+      "Grön, röd, gul och blå i ordning"
+    ],
+    [
+      "Pausknappen högst upp",
+      "Pausa spelet (det pausas också av sig självt om du byter flik)"
+    ],
+    [
+      "Knappen Spela igen",
+      "Starta ett nytt mönster från runda ett"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Så spelar du Simon säger",
+      "p": [
+        "Tryck på Börja titta så sätter plattorna i gång. Grön, röd, gul och blå lyser upp en i taget, var och en med sin ton, i ett mönster som du ska minnas. När mönstret är klart ser du att det är din tur: tryck på plattorna i exakt samma ordning.",
+        "Gör du rätt läggs ett nytt steg till i slutet, så runda två är två ljus, runda tre är tre, och så vidare. Trycker du på fel platta är spelet slut där du står, med antalet rundor du upprepade och ett märke för ditt minne. Ditt rekord sparas på den här enheten."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kontroller"
+    },
+    {
+      "h": "Så växer mönstret",
+      "p": [
+        "Det första mönstret är ett enda ljus, så alla börjar med att lyckas. Varje runda lägger till exakt ett steg i slutet. Mönstret är alltså aldrig en överraskning: allt utom det senaste ljuset har du redan upprepat.",
+        "Mönstret går också lite snabbare när det växer. De första ljusen lyser i drygt en halv sekund; i de senare rundorna är det närmare en tredjedels sekund. Pausen mellan ljusen är densamma, så rytmen är jämn även när tonerna kommer tätare."
+      ]
+    },
+    {
+      "h": "Simonmärken",
+      "table": {
+        "head": [
+          "Märke",
+          "Upprepade rundor"
+        ],
+        "rows": [
+          [
+            "🌱 Första steget",
+            "Under 3"
+          ],
+          [
+            "👀 Mönsterspanare",
+            "3 till 5"
+          ],
+          [
+            "🧠 Minnesväktare",
+            "6 till 8"
+          ],
+          [
+            "🎵 Melodispårare",
+            "9 till 11"
+          ],
+          [
+            "⚡ Sekvensstjärna",
+            "12 till 15"
+          ],
+          [
+            "👑 Simonmästaren",
+            "16 eller fler"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Leksaken som började det",
+      "p": [
+        "Simon släpptes 1978 av Milton Bradley och konstruerades av Ralph Baer, ingenjören bakom den första tv-spelskonsolen för hemmet, och Howard J. Morrison. Leksaken hade fyra stora färgade knappar, grön, röd, gul och blå, med var sin ton, och spelarna skulle upprepa serien den spelade. Det blev succé direkt: första upplagan såldes slut, och leksaken har sedan dess tillverkats i olika former.",
+        "De fyra tonerna här är desamma som i originalet: grön spelar den högsta och blå den lägsta. Psykologer upptäckte senare att spelet är ett bra test av korttidsminnet. De flesta klarar ungefär sju steg utan problem, och det är precis där mönstret börjar kännas svårt. Når du tio rundor minns du mer än de flesta kan upprepa efter att ha hört något en gång."
+      ]
+    },
+    {
+      "h": "Tips för att minnas längre mönster",
+      "ol": [
+        "Säg färgerna högt när de lyser, eller i huvudet: grön, röd, gul. Som ord får minnet ett andra sätt att hålla fast mönstret.",
+        "Titta på mitten av brädet, inte på plattan som lyser. Därifrån ser du alla fyra samtidigt och tappar inte tråden.",
+        "Dela in mönstret i grupper om tre eller fyra, som när du minns ett telefonnummer. Ett mönster på tolv steg är bara tre korta grupper.",
+        "Stressa inte när det är din tur. Plattorna väntar, så ta ett andetag, spela upp mönstret i huvudet och tryck sedan.",
+        "Håll mobilen stilla och tryck med pekfingret. Stora plattor är förlåtande, men en tumme som ska nå över hela brädet är det inte."
+      ]
+    },
+    {
+      "h": "Fler minnesspel",
+      "p": [
+        "För ett annat minnestest, vänd korten i [[memory-match]] och hitta alla par. Vill du hellre testa reflexerna, se hur fort du trycker i [[reaction-time-test]]. Alla gamla favoriter finns bland de [[cat:classic|klassiska spelen]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Hur långt är det första mönstret?",
+          "Ett ljus. Runda ett är en enda platta, runda två lägger till ett andra ljus, och varje runda därefter lägger exakt ett steg till i slutet av mönstret du redan kan."
+        ],
+        [
+          "Blir mönstret snabbare?",
+          "Ja, lite. Varje ljus lyser i drygt en halv sekund i början och närmare en tredjedels sekund i de senare rundorna. Pausen mellan ljusen är densamma, så rytmen är jämn."
+        ],
+        [
+          "Vad händer om jag trycker på fel platta?",
+          "Spelet slutar direkt. Rundorna du redan upprepat räknas, och resultatkortet visar ditt märke och ditt rekord hittills."
+        ],
+        [
+          "Kan jag spela med tangentbordet?",
+          "Ja. Tangenterna 1 till 4 tänder grön, röd, gul och blå i ordning, och piltangenterna gör samma sak: upp för grön, höger för röd, ner för gul och vänster för blå."
+        ],
+        [
+          "Sparas mitt bästa resultat?",
+          "Ja. Ditt högsta antal rundor sparas i den här webbläsaren på den här enheten och visas högst upp på skärmen och på startkortet."
+        ]
+      ],
+      "h": "Frågor"
+    }
+  ],
+  "nameNote": "Swedish name chosen from general knowledge; not checked against Swedish game portals."
+}

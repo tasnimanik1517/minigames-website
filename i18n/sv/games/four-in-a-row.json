@@ -1,0 +1,134 @@
+{
+  "title": "Fyra i rad",
+  "aka": [
+    "4 i rad",
+    "fyra i rad spel",
+    "connect 4",
+    "fyra i rad online",
+    "connect four"
+  ],
+  "seoTitle": "Fyra i rad – Gratis mot datorn eller en kompis",
+  "description": "Spela Fyra i rad gratis: släpp röda och gula brickor i sju kolumner och få fyra i rad. Mot datorn, mot en kompis online eller på samma skärm.",
+  "tagline": "Släpp en bricka. Få fyra i rad. Slå datorn.",
+  "time": "2 min",
+  "lede": "Brädspelsklassikern, i din webbläsare. Du släpper röda brickor, datorn gula, och den som först får fyra i rad, vågrätt, lodrätt eller diagonalt, vinner. Det börjar med ett tomt bräde och en enkel idé, och slutar med att du räknar hot åt tre håll samtidigt. Ställningen mot datorn sparas, så det finns alltid en revansch att ta.",
+  "controls": [
+    [
+      "Tryck på en kolumnpil eller en ruta",
+      "Släppa brickan i den kolumnen"
+    ],
+    [
+      "Tangenterna 1 till 7",
+      "Släppa en bricka i den kolumnen"
+    ],
+    [
+      "Knappen Alternativ längst ner",
+      "Växla mellan mot datorn och 2 spelare, eller ändra svårighetsgrad"
+    ],
+    [
+      "Knappen Spela igen",
+      "Starta ett nytt spel"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Så spelar du Fyra i rad",
+      "p": [
+        "Tryck på en kolumnpil, eller på någon ruta i kolumnen, så faller din röda bricka till den lägsta lediga platsen. Datorn svarar med en gul, och ni turas om tills någon har fyra brickor i rad: vågrätt, lodrätt eller diagonalt. Den som gör det först vinner. Fylls alla 42 platser utan fyra i rad blir det oavgjort.",
+        "Du kan också möta en kompis: tryck på Spela online och skicka länken, eller öppna alternativen och välj 2 spelare för att dela skärm. Röd börjar första spelet, och sedan växlar det. Datorn har tre svårighetsgrader: Lätt spelar slarvigt och missar att blockera, Medel blockerar de flesta hot, och Svår tänker flera drag framåt, så räkna med fällor."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kontroller"
+    },
+    {
+      "h": "De fyra sätten att vinna",
+      "p": [
+        "Det finns 69 olika rader med fyra på ett bräde i Fyra i rad: 24 vågräta, 21 lodräta och 24 diagonala. De flesta vinster byggs upp: du lägger tre brickor med en öppen ände och tvingar motståndaren att välja vilket hot som ska blockeras. Lodrätt är enklast: fyra brickor i samma kolumn innan motståndaren märker det. Vågrätt kräver en öppen rad och en fylld plats under varje bricka. Diagonalerna överraskar flest, för den vinnande brickan landar ofta två kolumner från där raden började."
+      ],
+      "table": {
+        "head": [
+          "Rad",
+          "Hur den uppstår"
+        ],
+        "rows": [
+          [
+            "↔ Vågrätt",
+            "Fyra brickor bredvid varandra på samma rad"
+          ],
+          [
+            "↕ Lodrätt",
+            "Fyra brickor ovanpå varandra i en kolumn"
+          ],
+          [
+            "↗ Diagonalt uppåt",
+            "Fyra brickor som stiger från vänster till höger"
+          ],
+          [
+            "↘ Diagonalt nedåt",
+            "Fyra brickor som sjunker från vänster till höger"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Ett löst spel med fördel för den som börjar",
+      "p": [
+        "Connect Four började säljas av Milton Bradley 1974, men själva spelet är äldre: det härstammar från bordsspelet The Captain’s Mistress, som spelades med en ställning av ringar och färgade kulor. Det välbekanta plaststället med röda och gula brickor har knappt ändrats sedan dess.",
+        "År 1988 löste den nederländske datavetaren Victor Allis Connect Four: med perfekt spel vinner alltid den som börjar. Det vinnande första draget är mittkolumnen. Det gör inte spelet tråkigt, det gör öppningen viktig. Spela i mitten, bygg hot åt två håll samtidigt och ge aldrig motståndaren tre i rad med båda ändarna öppna."
+      ]
+    },
+    {
+      "h": "Tips för att vinna oftare",
+      "ol": [
+        "Öppna i mittkolumnen. Den ingår i fler vinnande rader än någon annan, och med perfekt spel vinner den som börjar där.",
+        "Bygg två hot samtidigt. Har du två olika sätt att få fyra kan motståndaren bara blockera ett.",
+        "Håll ögonen på diagonalerna. De flesta ser vågräta och lodräta hot; den diagonal som vinner är oftast den som ingen tittade på.",
+        "Släpp aldrig en bricka precis under motståndarens vinnande plats om du inte själv vinner på det. Då bjuder du på den fjärde.",
+        "Räkna de öppna ändarna. Tre i rad med båda ändarna öppna går knappt att stoppa. Är ena änden blockerad hotar den andra fortfarande, så blockera den rutan så fort en bricka kan landa där.",
+        "Byt inte drag i mitten på Svår. Datorn ser fällor flera drag i förväg, så spela för två hot i stället för ett."
+      ]
+    },
+    {
+      "h": "Fler brädspel",
+      "p": [
+        "För en annan klassiker mot datorn eller en kompis, prova [[tic-tac-toe]] eller det större brädet i [[tic-tac-toe-4x4-4-in-a-row]], där också fyra i rad vinner. Alla brädspel finns bland [[cat:board|brädspelen]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Hur släpper jag en bricka?",
+          "Tryck på en kolumnpil ovanför brädet eller på en ruta i kolumnen du vill ha. Brickan faller till den lägsta lediga platsen. Tangenterna 1 till 7 väljer kolumn 1 till 7."
+        ],
+        [
+          "Vem börjar?",
+          "Röd börjar första spelet. Mot datorn är det du; med 2 spelare är den första spelaren röd. Därefter växlar det för varje nytt spel."
+        ],
+        [
+          "Kan jag spela mot en kompis?",
+          "Ja, på två sätt. Online: tryck på Spela online under brädet och skicka länken; spelet startar så fort din kompis öppnar den. På samma skärm: öppna alternativen, välj 2 spelare och turas om, först röd, sedan gul."
+        ],
+        [
+          "Hur svår är datorn?",
+          "Det finns tre svårighetsgrader. Lätt missar att blockera och spelar slarvigt, Medel blockerar de flesta hot, och Svår tänker flera drag framåt och gillrar fällor. Börja med Medel."
+        ],
+        [
+          "Vad händer om brädet blir fullt?",
+          "Är alla 42 platser fyllda och ingen har fyra i rad blir det oavgjort, och oavgjorda räknas för sig."
+        ],
+        [
+          "Sparas min poäng?",
+          "Ja. Vinster, oavgjorda och förluster mot datorn sparas i den här webbläsaren på den här enheten, separat för varje svårighetsgrad, och visas högst upp på skärmen."
+        ],
+        [
+          "Är det här det officiella Connect Four?",
+          "Nej. Fyra i rad är vårt eget spel, gjort för den här sajten och inspirerat av en klassisk genre. Det har ingen koppling till Hasbro och är inte godkänt av Hasbro. Connect Four är ett varumärke som tillhör sin ägare."
+        ]
+      ],
+      "h": "Frågor"
+    }
+  ],
+  "nameNote": "Swedish name chosen from general knowledge; not checked against Swedish game portals."
+}

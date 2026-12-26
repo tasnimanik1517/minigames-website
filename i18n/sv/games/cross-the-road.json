@@ -1,0 +1,134 @@
+{
+  "title": "Över vägen",
+  "aka": [
+    "crossy road",
+    "gå över vägen spel",
+    "kycklingen över vägen",
+    "frogger",
+    "korsa vägen spel"
+  ],
+  "seoTitle": "Över vägen – Gratis spel med kycklingen online",
+  "description": "Spela Över vägen gratis: skutta med en kyckling över trafikerade vägar och floder. Undvik bilarna, åk med stockarna, plocka mynt och se hur långt du kommer.",
+  "tagline": "En kyckling. Oändlig trafik. Hur långt kan du skutta?",
+  "time": "2 min",
+  "lede": "En kyckling, en oändlig väg. Skutta framåt över gräset, undvik bilarna som susar förbi och åk sedan med en stock över floden. Och så en gång till, och en gång till, tills trafiken vinner. Det börjar lugnt, med långsamma bilar och stora luckor, och ju längre du kommer desto snabbare och tätare blir det. Ditt längsta avstånd sparas, så det finns alltid en rad till att slå.",
+  "controls": [
+    [
+      "Piltangenterna eller WASD",
+      "Skutta upp, ner, åt vänster eller höger"
+    ],
+    [
+      "Svep eller tryck runt kycklingen",
+      "Skutta mot fingret"
+    ],
+    [
+      "Pausknappen högst upp",
+      "Pausa turen (den pausas också av sig själv om du byter flik)"
+    ],
+    [
+      "Knappen Spela igen",
+      "Starta en ny tur"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Så spelar du Över vägen",
+      "p": [
+        "Tryck på Spela och skutta framåt med piltangenterna, WASD, ett svep eller ett tryck runt kycklingen. Varje skutt är en ruta: över gräs, över vägen eller upp på en stock i floden. Din poäng är den längsta raden du når, plus 5 poäng för varje mynt du plockar på vägen.",
+        "De tre första raderna är säkert gräs, så du hinner lära dig innan något rör sig. Därefter blandas gräs, väg och flod, nytt för varje runda, så två turer blir aldrig likadana."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kontroller"
+    },
+    {
+      "h": "Vägar, floder och det som tar kål på dig",
+      "p": [
+        "På vägen susar bilar och lastbilar förbi åt ett håll. Kliver du ut i fel ögonblick blir du platt, så titta efter luckor, skutta mellan fordonen och stanna aldrig mitt i vägen. Trafiken blir snabbare och luckorna mindre ju längre du kommer.",
+        "I floden är vattnet själva faran: skuttar du i utan stock säger det plask. Stockarna driver längs floden och tar dig med, så ta dig över snabbt och åk aldrig med en stock ut ur skärmen. Ett träd på en gräsrad stoppar dig, så gå runt det.",
+        "På en del gräsrader ligger mynt. Skutta på ett för 5 bonuspoäng, men bara om omvägen inte ställer dig framför en lastbil."
+      ]
+    },
+    {
+      "h": "Poäng och mynt",
+      "table": {
+        "head": [
+          "Vad du gör",
+          "Poäng"
+        ],
+        "rows": [
+          [
+            "Varje rad du korsar",
+            "1"
+          ],
+          [
+            "Varje mynt du plockar",
+            "5"
+          ],
+          [
+            "Ditt längsta avstånd",
+            "Sparas på den här enheten"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Från Frogger till kycklingen",
+      "p": [
+        "Att skutta genom trafik är en av arkadens äldsta idéer: i Frogger, som Konami släppte 1981, korsade en groda vägar och floder på precis det här sättet, och det blev ett av de mest kopierade arkadspelen någonsin.",
+        "Crossy Road, som den australiska studion Hipster Whale släppte 2014, tog samma idé, bytte grodan mot en kyckling, gjorde vägen oändlig och lade till mynt att samla. Det blev en succé på mobilen, passerade 100 miljoner nedladdningar och gjorde den gamla frågan om varför kycklingen gick över vägen till ett riktigt spel. Den här versionen följer samma regel: ett skutt i taget, och trafiken stannar aldrig."
+      ]
+    },
+    {
+      "h": "Tips för att komma längre",
+      "ol": [
+        "Skutta i korta serier och stanna på säkert gräs för att läsa vägen framåt. Att rusa ut i trafiken är det vanligaste sättet att bli platt.",
+        "Tajma skuttet så att du landar precis bakom en bil, i luckan den lämnar, i stället för att jaga luckan framför.",
+        "I floden hoppar du upp mitt på en stock och tar dig över med två eller tre snabba skutt. Stocken bär dig i sidled hela tiden du står på den.",
+        "Mynt är värda omvägen i början när trafiken är långsam. Senare är 5 poäng sällan värda ett riskabelt skutt i sidled.",
+        "Svep på mobilen i stället för att trycka: ett svep går alltid åt det håll du menade, även om fingret landar snett."
+      ]
+    },
+    {
+      "h": "Fler arkadspel",
+      "p": [
+        "Gillar du att styra mer än att skutta, ät ägg och bli längre i klassiska [[snake]]. För en annan oändlig tur med hopp, prova [[dino-runner]]. Alla snabba spel finns bland [[cat:arcade|arkadspelen]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Varför dog jag i floden?",
+          "Vattnet är livsfarligt om du inte står på en stock. Hoppa upp på en, ta dig över med snabba skutt och åk aldrig med den ut ur skärmen, för den tar dig med."
+        ],
+        [
+          "Blir bilarna snabbare?",
+          "Ja. Farten och tätheten ökar ju längre du kommer, och luckorna krymper, så det blir svårare ju längre du överlever."
+        ],
+        [
+          "Vad är mynten till för?",
+          "Varje mynt ger 5 bonuspoäng. Mynt finns bara på gräsrader, och trafiken påverkas inte av att du plockar dem."
+        ],
+        [
+          "Kan jag skutta bakåt?",
+          "Ja. Skutta nedåt för att gå tillbaka till en rad du redan korsat. Bra när vägen är full av lastbilar och du behöver en säker plats att vänta på."
+        ],
+        [
+          "Sparas mitt bästa resultat?",
+          "Ja. Ditt bästa resultat sparas i den här webbläsaren på den här enheten och visas högst upp på skärmen och på startkortet."
+        ],
+        [
+          "Kan jag pausa spelet?",
+          "Ja. Använd pausknappen högst upp. Spelet pausas också av sig självt om du byter till en annan flik eller app."
+        ],
+        [
+          "Är det här det officiella Crossy Road?",
+          "Nej. Över vägen är vårt eget spel, gjort för den här sajten och inspirerat av en klassisk genre. Det har ingen koppling till Hipster Whale och är inte godkänt av dem. Crossy Road är ett varumärke som tillhör sin ägare."
+        ]
+      ],
+      "h": "Frågor"
+    }
+  ],
+  "nameNote": "Swedish name chosen from general knowledge; not checked against Swedish game portals."
+}

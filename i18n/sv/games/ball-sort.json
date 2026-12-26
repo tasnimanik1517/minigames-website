@@ -1,0 +1,188 @@
+{
+  "title": "Sortera kulor",
+  "aka": [
+    "ball sort",
+    "färgsortering",
+    "sortera färger spel",
+    "sortera bollar",
+    "kulspel sortera"
+  ],
+  "seoTitle": "Sortera kulor – Gratis färgpussel online",
+  "description": "Spela Sortera kulor gratis: flytta kulor mellan glasrör tills varje rör har en färg. Oändligt många lösbara nivåer, tips, ångra och färgblindsymboler.",
+  "tagline": "En färg per rör. Lugnt, klurigt, oändligt.",
+  "time": "2–5 min per nivå",
+  "lede": "Ett rogivande sorteringspussel med djup. Lyft en kula från ett glasrör, släpp den på en kula i samma färg eller i ett tomt rör och fortsätt tills varje rör bara har en färg. Nivåerna tar aldrig slut, och varje nivå kontrolleras av en lösare innan du ser den, så det finns alltid en väg.",
+  "controls": [
+    [
+      "Tryck på ett rör, sedan på ett annat",
+      "Lyfta den översta kulan och släppa den i det andra röret"
+    ],
+    [
+      "Tryck på samma rör igen",
+      "Lägga tillbaka kulan"
+    ],
+    [
+      "1 till 9, 0, Q, W, E, R",
+      "Välja rör 1 till 14 med tangentbordet"
+    ],
+    [
+      "U eller Ctrl+Z",
+      "Ångra ett drag"
+    ],
+    [
+      "H",
+      "Visa ett tips"
+    ],
+    [
+      "Shift+R",
+      "Börja om nivån"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Så spelar du Sortera kulor",
+      "p": [
+        "Tryck på ett rör för att lyfta den översta kulan och sedan på röret du vill flytta den till. En kula kan landa i ett tomt rör eller på en kula i samma färg, så länge röret inte är fullt. Varje rör rymmer fyra kulor.",
+        "Ett rör är klart när det har fyra kulor i samma färg, och då blir kanten guldfärgad. Nivån är löst när varje färg har sitt eget rör. Bara den översta kulan i ett rör kan flyttas, så det mesta handlar om att gräva fram färgerna som ligger underst."
+      ]
+    },
+    {
+      "h": "Kontroller",
+      "controls": true
+    },
+    {
+      "h": "Så blir nivåerna svårare",
+      "p": [
+        "Med tiden tillkommer fler färger medan antalet tomma rör fortsätter att vara två, så du får mindre utrymme när brädet växer. Från nivå 22 har alla nivåer alla tolv färgerna."
+      ],
+      "table": {
+        "head": [
+          "Nivåer",
+          "Färger",
+          "Rör"
+        ],
+        "rows": [
+          [
+            "1–2",
+            "3",
+            "5"
+          ],
+          [
+            "3–4",
+            "4",
+            "6"
+          ],
+          [
+            "5–7",
+            "5",
+            "7"
+          ],
+          [
+            "8–9",
+            "6",
+            "8"
+          ],
+          [
+            "10–12",
+            "7",
+            "9"
+          ],
+          [
+            "13–14",
+            "8",
+            "10"
+          ],
+          [
+            "15–16",
+            "9",
+            "11"
+          ],
+          [
+            "17–19",
+            "10",
+            "12"
+          ],
+          [
+            "20–21",
+            "11",
+            "13"
+          ],
+          [
+            "22 och uppåt",
+            "12",
+            "14"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Alla nivåer går att lösa",
+      "p": [
+        "Nivåerna är inte ritade för hand. Var och en byggs från sitt nivånummer: kulorna blandas i rören, och en lösare spelar igenom nivån innan du får se den. Klarar lösaren det inte kastas blandningen och en ny provas. Alla nivåer har alltså minst en lösning, och nivå 37 är samma pussel för alla, så du kan jämföra med en kompis.",
+        "Blandningar som är för ordnade från början, med många lika kulor redan på varandra, kastas också. De första nivåerna är lätta för att de är små, inte för att de är halvlösta."
+      ]
+    },
+    {
+      "h": "Tips, ångra och extraröret",
+      "dl": [
+        [
+          "Tips",
+          "Frågar lösaren efter ett bra nästa drag från där du är och lyser upp de två rören. Finns det ingen väg ut får du veta att du bör ångra i stället."
+        ],
+        [
+          "Ångra",
+          "Tar tillbaka ett drag i taget, så många du vill. Varje ångring räknas som ett drag, så en ren lösning ger ett lägre tal."
+        ],
+        [
+          "Extra rör",
+          "Lägger till ett tomt rör, en gång per nivå. Bra när du har kört fast helt. På resultatskärmen syns det att du använde det."
+        ]
+      ]
+    },
+    {
+      "h": "Strategi",
+      "ol": [
+        "Se de tomma rören som din arbetsyta. Försök att inte fylla båda med olika färger samtidigt, för då tar platsen slut.",
+        "Leta efter en kula som kan läggas på samma färg innan du flyttar något annat. De dragen är gratis.",
+        "Gräv fram en färg i taget i stället för att flytta kulor på måfå.",
+        "När ett rör bara har en färg, fortsätt fylla på med den tills det är klart. Ett klart rör kan du strunta i resten av nivån.",
+        "Räkna hur många kulor av en färg som ligger djupt. En färg med alla fyra nära toppen är en snabb vinst.",
+        "Går du runt i cirklar, ångra flera drag och prova ett annat första drag. Du kan ångra hur många gånger som helst."
+      ]
+    },
+    {
+      "h": "Symboler för färgblinda",
+      "p": [
+        "Tolv färger är många att skilja åt, särskilt med nedsatt färgseende. Slå på symbolerna i alternativen under rören så får varje kula också en liten vit form: en cirkel, en triangel, en kvadrat, en romb, en stjärna, ett hjärta och så vidare. Då går pusslet att lösa helt utan att skilja på färgerna. Valet sparas på den här enheten."
+      ]
+    },
+    {
+      "h": "Fler spel att prova",
+      "p": [
+        "För ett annat lugnt och färgglatt pussel, prova [[block-puzzle]] eller slå ihop ädelstenar i [[2048]]. Gillar du att upptäcka saker steg för steg kan du blanda element i det oändliga i [[endless-craft]]. Fler finns bland [[cat:puzzle|pusselspelen]]."
+      ]
+    },
+    {
+      "h": "Frågor",
+      "faq": [
+        [
+          "Kan jag flytta mer än en kula åt gången?",
+          "Nej. En kula i taget, och det är det som gör de djupare nivåerna till riktiga pussel."
+        ],
+        [
+          "Sparas det jag har klarat?",
+          "Ja. Din nivå, var varje kula ligger och dina drag sparas på den här enheten, så du kan stänga sidan mitt i en nivå."
+        ],
+        [
+          "Vad händer om jag kör fast?",
+          "Använd Tips för ett förslag, ångra några drag, lägg till extraröret eller börja om nivån. Du behöver aldrig hoppa över en nivå."
+        ],
+        [
+          "Kan jag spela en tidigare nivå igen?",
+          "Du kan börja om från nivå 1 i alternativen. Eftersom nivåerna byggs från sitt nummer blir de exakt likadana som förut."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Swedish name chosen from general knowledge; not checked against Swedish game portals."
+}

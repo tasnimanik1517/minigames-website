@@ -1,0 +1,157 @@
+{
+  "title": "Krossa tegel",
+  "aka": [
+    "breakout",
+    "breakout spel",
+    "brick breaker",
+    "tegelspel",
+    "racket och boll spel"
+  ],
+  "seoTitle": "Krossa tegel – Gratis spel med racket och boll",
+  "description": "Spela Krossa tegel gratis: styr racketen, studsa bollen och krossa varje tegelsten. Tre liv och snabbare boll på varje nivå. Hur många klarar du?",
+  "tagline": "Styr racketen. Krossa varje tegelsten. Tappa inte bollen.",
+  "time": "1 min",
+  "lede": "Arkadklassikern, i din webbläsare. En mur av färgglada tegelstenar, en studsande boll och en racket längst ner. Styr racketen för att hålla bollen i spel, krossa alla tegelstenar för att klara nivån och se bollen bli snabbare för varje mur. Den översta raden är värd mest eftersom den är svårast att nå, och racketens kanter är din ratt: de skickar bollen i skarpa vinklar mot hörnen.",
+  "controls": [
+    [
+      "Flytta musen eller dra med fingret",
+      "Styra racketen"
+    ],
+    [
+      "Vänster-/högerpil eller A / D",
+      "Styr också racketen"
+    ],
+    [
+      "Tryck, klicka eller tryck på Space",
+      "Skjuta iväg bollen"
+    ],
+    [
+      "Pausknappen högst upp",
+      "Pausa spelet (det pausas också av sig självt om du byter flik)"
+    ],
+    [
+      "Knappen Krossa igen",
+      "Starta ett nytt spel"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Så spelar du Krossa tegel",
+      "p": [
+        "Tryck på Börja krossa så ligger bollen och väntar på racketen. Tryck var som helst, klicka eller tryck på Space för att skjuta iväg den. Den flyger upp mot muren, och varje tegelsten den träffar går i bitar och ger poäng. Styr racketen med musen, fingret eller piltangenterna och fånga bollen på vägen ner.",
+        "Slinker bollen förbi racketen förlorar du ett av dina tre liv. Krossar du alla tegelstenar kommer en ny mur på nästa nivå, med snabbare boll. När alla tre liven är slut ser du din poäng, hur många tegelstenar du krossade och vilken krossarrang det ger."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kontroller"
+    },
+    {
+      "h": "Poäng, nivåer och fart",
+      "p": [
+        "Varje rad är värd olika mycket: den översta 50, sedan 40, 30, 20, och den nedersta 10. En hel mur på 40 tegelstenar ger 1 200 poäng, så en perfekt nivå är mycket värd. Men de översta raderna faller oftast först när de nedre är borta, och bollen har längst väg dit.",
+        "Bollen börjar på ungefär 265 pixlar per sekund och ökar med 30 pixlar per sekund för varje klarad nivå, upp till ungefär 480 pixlar per sekund. Racketen blir aldrig mindre, så utmaningen är bara farten: på nivå fem korsar bollen skärmen på under två sekunder."
+      ]
+    },
+    {
+      "h": "Krossarrang",
+      "table": {
+        "head": [
+          "Rang",
+          "Poäng"
+        ],
+        "rows": [
+          [
+            "🥚 Första studsen",
+            "Under 100"
+          ],
+          [
+            "🧱 Krossa tegel",
+            "100 till 299"
+          ],
+          [
+            "🔥 Krosspecialist",
+            "300 till 599"
+          ],
+          [
+            "🏆 Tegelstjärna",
+            "600 till 999"
+          ],
+          [
+            "💎 Tegelexpert",
+            "1 000 till 1 499"
+          ],
+          [
+            "👑 Tegelmästaren",
+            "1 500 eller mer"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Från en Atarimaskin till din webbläsare",
+      "p": [
+        "Breakout släpptes av Atari 1976 som en uppföljare till Pong. Nolan Bushnell och Steve Bristow kom på idén, en mur av tegel i stället för en motspelare, och prototypen byggdes som bekant av den unge Steve Wozniak, med Steve Jobs vid sin sida, under fyra dygns nästan oavbrutet arbete.",
+        "Spelet blev en av de stora arkadmaskinerna i slutet av 1970-talet, och idén har aldrig försvunnit: alla tegelkrossare sedan dess, från spelen som följde med tidiga hemdatorer till dagens mobilspel, är versioner av samma mur. Den här är samma idé, gratis i webbläsaren, med en glödande racket och en boll som lämnar ett spår av gnistor."
+      ]
+    },
+    {
+      "h": "Tips för att krossa mer tegel",
+      "ol": [
+        "Fånga bollen med racketens kant, inte med mitten. En sned studs når de översta raderna och hörnen dit en rak studs aldrig kommer.",
+        "Håll racketen i rörelse. Små, tidiga rörelser får dig under bollen snabbare än en stor korrigering i sista sekunden.",
+        "Ta de nedersta raderna först med flit: när en lucka öppnas slinker bollen igenom och krossar de värdefulla översta raderna uppifrån.",
+        "På mobilen drar du med ett finger och tittar på bollen, inte på racketen. Racketen följer ändå fingret.",
+        "Låt bollen göra jobbet däruppe. En boll som studsar mellan taket och översta raden krossar tegel på egen hand. Var bara beredd när den kommer ner."
+      ]
+    },
+    {
+      "h": "Fler arkadspel",
+      "p": [
+        "Sugen på en klassiker till? Flaxa genom rören i [[flying-bird]]. Vill du hellre bygga än krossa, stapla ett regnbågstorn i [[stack]]. Alla snabba spel finns bland [[cat:arcade|arkadspelen]]."
+      ]
+    },
+    {
+      "h": "Frågor",
+      "faq": [
+        [
+          "Hur flyttar jag racketen?",
+          "Flytta musen, dra fingret över spelet eller använd vänster- och högerpilen (eller A och D). På mobilen drar du fingret längs skärmens nederkant."
+        ],
+        [
+          "Hur skjuter jag iväg bollen?",
+          "Tryck var som helst på spelet, klicka eller tryck på Space när bollen ligger på racketen. Den flyger iväg i en slumpvis vinkel, så var beredd att fånga den."
+        ],
+        [
+          "Hur styr jag vart bollen går?",
+          "Vinkeln beror på var bollen träffar racketen: i mitten går den rakt upp, nära en kant far den iväg snett. Använd kanterna för att nå murens hörn."
+        ],
+        [
+          "Hur många poäng ger varje tegelsten?",
+          "Den översta raden ger 50 poäng, sedan 40, 30, 20, och den nedersta 10. De högre är värda mer eftersom de är svårare att nå."
+        ],
+        [
+          "Vad händer när jag krossar alla tegelstenar?",
+          "Du når nästa nivå: en ny mur dyker upp och bollen flyger lite snabbare. Farten ökar för varje nivå."
+        ],
+        [
+          "Hur många liv får jag?",
+          "Tre. Du förlorar ett varje gång bollen slinker förbi racketen. När alla tre är slut är spelet över."
+        ],
+        [
+          "Sparas mitt bästa resultat?",
+          "Ja. Ditt bästa resultat sparas i den här webbläsaren på den här enheten och visas högst upp på skärmen och på startkortet."
+        ],
+        [
+          "Kan jag pausa spelet?",
+          "Ja. Använd pausknappen högst upp. Spelet pausas också av sig självt om du byter till en annan flik eller app, så bollen faller aldrig medan du tittar bort."
+        ],
+        [
+          "Är det här det officiella Breakout?",
+          "Nej. Krossa tegel är vårt eget spel, gjort för den här sajten och inspirerat av en klassisk genre. Det har ingen koppling till Atari och är inte godkänt av Atari. Breakout är ett varumärke som tillhör sin ägare."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Swedish name chosen from general knowledge; not checked against Swedish game portals."
+}
