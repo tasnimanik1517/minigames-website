@@ -1,0 +1,129 @@
+{
+  "title": "Ping-pong",
+  "aka": [
+    "pong",
+    "joc pong",
+    "tenis de masă online",
+    "ping pong cu calculatorul",
+    "duel cu palete"
+  ],
+  "seoTitle": "Ping-pong – joc retro cu palete, cu calculatorul",
+  "description": "Joacă ping-pong gratis: un duel retro cu palete împotriva calculatorului. Trimite mingea pe lângă paleta CPU; primul la 7 câștigă. Fără descărcare.",
+  "tagline": "Duel retro cu palete. Primul la 7 câștigă.",
+  "time": "2 min",
+  "lede": "Jocul de la care a pornit totul: o minge, două palete și o cursă până la 7. Tu aperi partea de jos a mesei, calculatorul pe cea de sus, iar fiecare schimb devine puțin mai rapid. Trage paleta sau condu-o cu săgețile și trimite mingea acolo unde calculatorul nu e.",
+  "controls": [
+    [
+      "Tragere cu mouse-ul sau cu degetul",
+      "Mișcă paleta la stânga și la dreapta"
+    ],
+    [
+      "Săgeți sau A / D",
+      "Împinge paleta"
+    ],
+    [
+      "Butonul de pauză de sus",
+      "Oprește meciul o clipă"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cum se joacă ping-pong",
+      "p": [
+        "Apasă „Începe meciul” și mingea pornește din centru. Adu paleta sub ea și trimite-o în partea calculatorului. Dacă trece de paleta lui, punctul e al tău; dacă trece de a ta, e al lui. Meciul îl câștigă primul care ajunge la 7 puncte.",
+        "La fiecare lovitură mingea devine mai rapidă, deci schimburile încep calm și se termină nebunește. Direcția depinde de locul loviturii: mijlocul paletei trimite mingea drept, iar marginea în unghi ascuțit. Așa poți ținti colțurile la care calculatorul nu ajunge."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Comenzi"
+    },
+    {
+      "h": "Cum se numără punctele",
+      "p": [
+        "Fiecare schimb aduce un punct unei părți. Nu există vieți și nici a doua șansă: meciul e o cursă directă până la 7, iar tabela din mijlocul mesei numără tot timpul."
+      ],
+      "table": {
+        "head": [
+          "Ce se întâmplă",
+          "Puncte"
+        ],
+        "rows": [
+          [
+            "Mingea trece de paleta calculatorului",
+            "Primești 1 punct"
+          ],
+          [
+            "Mingea trece de paleta ta",
+            "CPU primește 1 punct"
+          ],
+          [
+            "Primul la 7 puncte",
+            "Câștigă meciul"
+          ],
+          [
+            "Cel mai lung schimb al tău",
+            "Apare pe cardul cu rezultatul"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Primul joc video jucat de toată lumea",
+      "p": [
+        "Pong a fost lansat de Atari în 1972 și a fost primul joc video cu succes comercial. Nolan Bushnell și Allan Alcorn l-au făcut ca exercițiu, un tenis de masă simplu cu două palete și o minge pătrată, iar primul aparat, pus într-un bar din Sunnyvale, California, a adunat atâtea monede încât după câteva zile s-a blocat.",
+        "A mers fiindcă îl înțelegi în cinci secunde: mișcă paleta, lovește mingea, n-o scăpa. Simplitatea asta a făcut din Pong modelul unei întregi epoci arcade și e și azi cel mai pur joc de schimburi: fără puteri speciale, fără niveluri, doar tu, mingea și paleta din față."
+      ]
+    },
+    {
+      "h": "Sfaturi ca să bați calculatorul",
+      "ol": [
+        "Stai aproape de centru cât mingea e la calculator: din mijloc ajungi în orice colț.",
+        "Țintește cu marginea paletei. Mingea lovită aproape de margine pleacă în unghi abrupt, greu de acoperit pentru calculator.",
+        "Nu alerga după minge, mișcă-te din timp. Uită-te unde se duce, nu unde e acum.",
+        "Când schimbul accelerează, fă mișcări mici. Cele mari trec pe lângă și îți lasă masa descoperită.",
+        "Cât mingea vine spre tine, calculatorul se întoarce la centru. O lovitură în unghi ascuțit chiar atunci îl prinde nepregătit."
+      ]
+    },
+    {
+      "h": "Mai multe jocuri arcade",
+      "p": [
+        "Dacă îți place să lovești mingea, golește zidul în [[brick-breaker]] sau ține pasărea în aer în [[flying-bird]]. Un test de reflexe mai rapid e [[dino-runner]]. Găsești toate jocurile rapide la [[cat:arcade|jocuri arcade]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Cum mișc paleta?",
+          "Trage cu mouse-ul sau cu degetul oriunde pe masă ori apasă săgețile stânga și dreapta (merg și A și D)."
+        ],
+        [
+          "Câte puncte îmi trebuie ca să câștig meciul?",
+          "Câștigă primul care ajunge la 7. Nu există vieți, fiecare schimb aduce un punct unei părți."
+        ],
+        [
+          "Mingea accelerează?",
+          "Da. La fiecare lovitură zboară puțin mai repede, deci schimburile lungi devin un adevărat test de reflexe."
+        ],
+        [
+          "Pot ținti mingea?",
+          "Da. Unghiul depinde de locul loviturii: mijlocul o trimite drept, iar marginile în unghi ascuțit."
+        ],
+        [
+          "Se salvează numărul de victorii?",
+          "Da. Meciurile câștigate se salvează în acest browser, pe acest dispozitiv, și apar în partea de sus a ecranului."
+        ],
+        [
+          "Pot pune un meci pe pauză?",
+          "Da. Butonul de pauză oprește mingea în zbor. Jocul se oprește și singur dacă schimbi fila sau aplicația."
+        ],
+        [
+          "Este acesta jocul oficial Pong?",
+          "Nu. Ping-pong este jocul nostru, făcut pentru acest site în spiritul genului clasic. Nu are legătură cu Atari și nu este aprobat de această companie. Pong este marca proprietarului său."
+        ]
+      ],
+      "h": "Întrebări"
+    }
+  ],
+  "nameNote": "Romanian name chosen from general knowledge; not checked against Romanian game portals."
+}

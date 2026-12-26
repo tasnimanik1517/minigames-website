@@ -1,0 +1,77 @@
+{
+  "title": "Piatră, hârtie, foarfecă",
+  "aka": [
+    "piatră foarfecă hârtie",
+    "piatră hârtie foarfecă online",
+    "rock paper scissors",
+    "piatră hârtie foarfecă în doi"
+  ],
+  "seoTitle": "Piatră, hârtie, foarfecă – online sau cu calculatorul",
+  "description": "Joacă Piatră, hârtie, foarfecă împotriva unui calculator care îți învață obiceiurile sau cu un prieten, online ori pe un singur dispozitiv. Gratis.",
+  "tagline": "Poți păcăli un calculator care învață?",
+  "time": "1–3 min",
+  "lede": "Piatră, hârtie, foarfecă împotriva unui calculator care îți poate învăța obiceiurile. Joacă runde fără sfârșit sau un meci cu mai multe victorii ori dă dispozitivul unui prieten.",
+  "controls": [
+    [
+      "R, P sau S",
+      "Piatră, hârtie sau foarfecă"
+    ],
+    [
+      "Clic sau atingere",
+      "Alege o mutare"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Reguli",
+      "p": [
+        "Tu și adversarul alegeți piatră, hârtie sau foarfecă, apoi arătați amândoi. Piatra strică foarfeca, foarfeca taie hârtia, iar hârtia acoperă piatra. Aceeași alegere înseamnă remiză.",
+        "Joacă runde fără sfârșit sau alege în opțiuni un meci cu 2 victorii din 3 ori 3 din 5. Împotriva calculatorului se numără seria curentă și cea mai lungă serie de victorii."
+      ]
+    },
+    {
+      "h": "Comenzi",
+      "controls": true
+    },
+    {
+      "h": "Cum alege calculatorul",
+      "dl": [
+        [
+          "Ușor",
+          "Alege complet la întâmplare, deci fiecare mutare e la fel de probabilă."
+        ],
+        [
+          "Normal",
+          "După câteva runde observă ce arăți cel mai des și răspunde adesea cu mutarea care o bate."
+        ],
+        [
+          "Greu",
+          "Ține minte ce arăți de obicei după ultimele una sau două mutări și joacă împotriva. Puțină întâmplare îl face și pe el greu de ghicit."
+        ]
+      ],
+      "p": [
+        "Ca să-l bați la nivelul greu, evită tiparele. Să repeți mutarea după o victorie sau să treci mereu la cea care ar fi bătut-o pe precedenta sunt obiceiurile pe care le învață cel mai repede."
+      ]
+    },
+    {
+      "h": "Cu un prieten",
+      "p": [
+        "Ca să jucați online, apasă „Joacă online” și trimite-i linkul. Fiecare alege și nu vede alegerea celuilalt până nu ați ales amândoi. Apoi mâinile se arată împreună, iar scorul se ține pentru amândoi.",
+        "Ca să jucați pe un singur dispozitiv, alege „2 jucători” în opțiuni. Jucătorul 1 atinge o mutare, care rămâne ascunsă. Apoi alege jucătorul 2, iar mâinile se arată împreună."
+      ]
+    },
+    {
+      "h": "De unde vine",
+      "p": [
+        "Jocuri asemănătoare cu mâinile se joacă în Asia de Est de câteva secole. Versiunea cunoscută în cea mai mare parte a lumii s-a răspândit în secolul 20 din Japonia, unde se numește janken. Azi rezolvă peste tot, rapid, micile neînțelegeri."
+      ]
+    },
+    {
+      "h": "Alte jocuri de încercat",
+      "p": [
+        "Dacă îți place să păcălești calculatorul, pasul firesc următor e [[tic-tac-toe]]. Pentru viteză pură, vezi cum reacționezi în [[reaction-time-test]]. Mai multe jocuri pentru două persoane găsești la [[cat:two-player|jocuri în 2]]."
+      ]
+    }
+  ],
+  "nameNote": "\"Piatră, hârtie, foarfecă\" is the everyday Romanian name. From general knowledge, not checked online."
+}

@@ -1,0 +1,106 @@
+{
+  "title": "X și 0",
+  "aka": [
+    "x și zero",
+    "x și o",
+    "x și 0 online",
+    "x și 0 în doi",
+    "tic tac toe"
+  ],
+  "seoTitle": "X și 0 – cu calculatorul sau în doi, gratis online",
+  "description": "Joacă X și 0 gratis împotriva calculatorului (ușor, mediu sau greu de nebătut) ori cu un prieten, online printr-un link sau pe un singur dispozitiv.",
+  "tagline": "Trei în linie câștigă. Treci de nivelul greu?",
+  "time": "1 min",
+  "lede": "X și 0 împotriva calculatorului, cu trei niveluri de dificultate, sau cu un prieten pe același ecran. La nivelul greu calculatorul nu pierde niciodată, deci o remiză e deja o victorie.",
+  "controls": [
+    [
+      "Clic sau atingere",
+      "Pune semnul"
+    ],
+    [
+      "1–9",
+      "Pune semnul în pătrat (1 e stânga sus)"
+    ],
+    [
+      "Săgeți, apoi Enter",
+      "Treci de la un pătrat la altul și pune semnul"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Reguli",
+      "p": [
+        "Jucătorii își pun pe rând semnul, X sau O, pe o tablă 3×3. Câștigă primul care face trei în linie pe orizontală, pe verticală sau pe diagonală. Dacă toate cele nouă pătrate se umplu fără linie, runda e remiză.",
+        "În această versiune ești X împotriva calculatorului. Prima mutare se schimbă la fiecare rundă, așa că uneori începe calculatorul."
+      ]
+    },
+    {
+      "h": "Comenzi",
+      "controls": true
+    },
+    {
+      "h": "Cum să nu pierzi niciodată",
+      "p": [
+        "Jocul perfect se termină mereu la egalitate. Ca să joci perfect, parcurge la fiecare mutare lista asta și fă primul lucru care se potrivește:"
+      ],
+      "ol": [
+        "Victorie: dacă ai două în linie și al treilea pătrat e liber, ocupă-l.",
+        "Blocaj: dacă adversarul are două în linie, ocupă al treilea pătrat.",
+        "Furcă: fă o mutare care creează deodată două linii de câte două. Se poate bloca doar una.",
+        "Blochează furca: dacă adversarul poate face o furcă la mutarea următoare, oprește-l, cel mai bine cu două în linie ale tale, ca să fie obligat să răspundă.",
+        "Ocupă centrul.",
+        "Dacă adversarul e într-un colț, ocupă colțul opus.",
+        "Ocupă orice colț liber.",
+        "Ocupă orice pătrat liber de pe margine."
+      ]
+    },
+    {
+      "h": "Niveluri de dificultate",
+      "dl": [
+        [
+          "Ușor",
+          "Mai mult la întâmplare. Uneori vede o mutare câștigătoare și rareori îți blochează linia. Bun pentru învățat și pentru cei mici."
+        ],
+        [
+          "Mediu",
+          "Câștigă când vede ocazia și de obicei îți blochează liniile, dar poate fi prins cu o furcă."
+        ],
+        [
+          "Greu",
+          "Înainte să mute trece prin toate jocurile posibile, deci nu pierde niciodată. Ținta ta e remiza."
+        ]
+      ]
+    },
+    {
+      "h": "Un joc foarte vechi",
+      "p": [
+        "Jocuri în care aliniezi trei se joacă de mult. În Imperiul Roman exista o versiune numită terni lapilli, iar în Marea Britanie jocul se numește și azi noughts and crosses.",
+        "În 1952, o versiune numită OXO a fost programată pe calculatorul EDSAC de la Universitatea Cambridge. E unul dintre cele mai vechi jocuri video."
+      ]
+    },
+    {
+      "h": "Alte jocuri de încercat",
+      "p": [
+        "Pregătit pentru o tablă mai mare? [[tic-tac-toe-4x4-4-in-a-row]] e același joc pe o grilă 4×4, unde câștigă patru în linie. Alt joc cu un prieten pe același ecran e [[rock-paper-scissors]] sau jucați pe rând [[memory-match]]. Mai multe jocuri pentru două persoane găsești la [[cat:two-player|jocuri în 2]], iar provocări pentru minte la [[cat:strategy|jocuri de strategie]]."
+      ]
+    },
+    {
+      "h": "Întrebări",
+      "faq": [
+        [
+          "Cum joc cu un prieten?",
+          "În două feluri. Ca să jucați online, apasă „Joacă online” sub tablă și trimite-i prietenului linkul: jocul pornește imediat ce îl deschide, iar apoi puteți juca rundă după rundă. Ca să jucați pe un singur dispozitiv, deschide opțiunile și alege „2 jucători”. X începe, apoi O."
+        ],
+        [
+          "Care e cea mai bună primă mutare?",
+          "Centrul, apoi un colț. Amândouă îți dau cele mai multe feluri de a alinia trei."
+        ],
+        [
+          "Se salvează scorul?",
+          "Da. Victoriile, înfrângerile și remizele se numără pe dispozitivul tău, separat pentru fiecare mod și dificultate."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "\"X și 0\" is the everyday Romanian name. From general knowledge, not checked online."
+}

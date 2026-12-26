@@ -1,0 +1,145 @@
+{
+  "title": "Cercul perfect",
+  "aka": [
+    "desenează un cerc",
+    "cerc perfect",
+    "test de cerc",
+    "cât de rotund e cercul",
+    "cerc cu mâna liberă"
+  ],
+  "seoTitle": "Cercul perfect – îl poți desena cu mâna liberă?",
+  "description": "Înconjoară planeta dintr-o singură mișcare și află cât de rotund e cercul tău, la zecime de procent. Insigne de la „Cartof” la „O”-ul lui Giotto.",
+  "tagline": "Desenează o orbită. Cât de rotundă iese?",
+  "time": "1 min",
+  "lede": "Poți desena un cerc perfect cu mâna liberă? E una dintre cele mai vechi probe pentru o mână sigură, iar aici îl desenezi ca pe o orbită: o buclă lină în jurul unei mici planete albastre, dintr-o singură mișcare. Jocul îi măsoară rotunjimea la zecime de procent, îți arată cercul ideal spre care ținteai și trimite o mică lună pe orbita ta.",
+  "controls": [
+    [
+      "Apasă și trage în jurul planetei",
+      "Desenează cercul cu mouse-ul sau cu un deget"
+    ],
+    [
+      "Închide cercul",
+      "Jocul dă nota când te întorci unde ai început"
+    ],
+    [
+      "Ridicarea degetului sau eliberarea butonului",
+      "Termină mai devreme (pierzi câteva puncte)"
+    ],
+    [
+      "Desenează din nou",
+      "Începe oricând o încercare nouă"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cum se joacă Cercul perfect",
+      "p": [
+        "Apasă oriunde pe cer și înconjoară planeta fără să ridici degetul sau butonul mouse-ului. Linia strălucește verde unde urmează un cerc regulat și devine galbenă, portocalie și în cele din urmă roșie unde se abate. Numărul mare de sus îți arată cât de rotund e cercul până acum.",
+        "Imediat ce închizi cercul, jocul îți dă nota, desenează punctat cercul ideal și trimite o lună pe orbita ta. Sunt doar trei reguli: mergi în jurul planetei, nu prin ea; cercul trebuie să fie de peste două ori mai lat decât planeta; și trebuie să parcurgi cel puțin cea mai mare parte a drumului. Dacă nu l-ai închis de tot, fiecare grad lipsă costă 0,15 puncte."
+      ]
+    },
+    {
+      "h": "Comenzi",
+      "controls": true
+    },
+    {
+      "h": "Cum se calculează nota",
+      "p": [
+        "Jocul măsoară distanța de la centrul planetei la puncte așezate uniform de-a lungul liniei tale. Distanța medie e raza cercului tău, iar nota depinde de cât se abate linia de la ea. Punctele uniforme înseamnă că porțiunile lente și prudente nu cântăresc mai mult decât cele rapide.",
+        "Un cerc care își ține raza exact primește 100%. Fiecare 1% de abatere medie scade 4,5 puncte, deci un cerc a cărui rază oscilează în medie cu 2% primește cam 91%. Pentru fiecare grad nedesenat se scad 0,15 puncte."
+      ]
+    },
+    {
+      "h": "Insignele orbitei",
+      "table": {
+        "head": [
+          "Insignă",
+          "Scor"
+        ],
+        "rows": [
+          [
+            "🥔 Cartof",
+            "Sub 50%"
+          ],
+          [
+            "🥚 Ou",
+            "50%–69,9%"
+          ],
+          [
+            "🍪 Biscuit",
+            "70%–79,9%"
+          ],
+          [
+            "🍊 Portocală",
+            "80%–87,9%"
+          ],
+          [
+            "🌕 Lună plină",
+            "88%–93,9%"
+          ],
+          [
+            "🔮 Glob de cristal",
+            "94%–96,9%"
+          ],
+          [
+            "⭕ „O”-ul lui Giotto",
+            "97% sau mai mult"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Povestea „O”-ului lui Giotto",
+      "p": [
+        "Cea mai înaltă insignă poartă numele unei povești spuse de Giorgio Vasari în „Viețile” artiștilor, publicate în 1550. Potrivit ei, papa Benedict al XI-lea a trimis un curtean să adune mostre de desen, ca să aleagă cine va împodobi biserica Sfântul Petru din Roma. Când a ajuns la Giotto, la Florența, pictorul a luat o foaie și un condei înmuiat în roșu, și-a lipit brațul de coastă ca un compas și a tras un singur cerc.",
+        "Curteanul a crezut că își bate joc de el, dar papa și sfetnicii lui au înțeles: un cerc atât de rotund, tras cu mâna liberă dintr-o mișcare, arăta mai multă măiestrie decât orice tablou. În Toscana a rămas vorba „mai rotund decât «O»-ul lui Giotto”, iar Vasari explică gluma: tondo însemna și „perfect rotund”, și „greu de cap”."
+      ]
+    },
+    {
+      "h": "Sfaturi pentru un cerc mai rotund",
+      "ol": [
+        "Mișcă din cot sau din umăr, nu din încheietură, ca Giotto, care și-a lipit brațul de coastă.",
+        "Desenează cu o viteză medie, constantă. Prea încet, linia tremură; prea repede, iese oval.",
+        "Uită-te la planeta din mijloc, nu la vârful degetului, și ține aceeași distanță față de ea.",
+        "Desenează un cerc mai mare. Într-unul mic, orice tremurat devine un procent mare.",
+        "Pe telefon, sprijină marginea palmei de marginea ecranului sau de masă, pentru stabilitate.",
+        "Trage aer în piept și desenează dintr-o mișcare lină. O ezitare la început se vede ca o umflătură."
+      ]
+    },
+    {
+      "h": "De ce e atât de greu să desenezi un cerc",
+      "p": [
+        "Brațul tău funcționează ca un șir de balamale. Ca vârful degetului să meargă în cerc, umărul, cotul și încheietura trebuie să accelereze și să încetinească exact la timp, iar orice nepotrivire face din cerc un ou sau un oval. În plus, cei mai mulți oameni desenează puțin mai repede în unele direcții decât în altele, iar o parte se întinde.",
+        "Cercul e special și în matematică: dintre toate formele pe care le poți trasa cu o linie de aceeași lungime, el cuprinde cea mai mare suprafață. În trei dimensiuni, baloanele de săpun arată același lucru: unul rotund ține cel mai mult aer cu cea mai mică peliculă, de aceea baloanele plutesc ca niște bile."
+      ]
+    },
+    {
+      "h": "Mai multe teste de îndemânare",
+      "p": [
+        "O mână sigură e o abilitate, viteza e alta. Vezi cât de repede reacționezi în [[reaction-time-test]] sau câte cuvinte pe minut scrii în [[typing-speed-test]]. Pentru ceva mai liniștit, combină lucruri noi în [[endless-craft]]. Găsești toate testele la [[cat:skill|jocuri de îndemânare]]."
+      ]
+    },
+    {
+      "h": "Întrebări",
+      "faq": [
+        [
+          "De unde încep?",
+          "De oriunde, la orice distanță de planetă. Merge și în sensul acelor de ceasornic, și invers."
+        ],
+        [
+          "De ce nu mi-a dat notă cercului?",
+          "Trebuie să înconjoare planeta fără s-o atingă, să fie de peste două ori mai lat decât ea și să acopere cel puțin cea mai mare parte a drumului. Mesajul de sus îți spune ce regulă nu s-a respectat."
+        ],
+        [
+          "E mai ușor cu mouse-ul sau cu degetul?",
+          "Merg amândouă. Mouse-ul e de obicei mai stabil, degetul mai natural. Recordul se salvează oricum."
+        ],
+        [
+          "Se salvează cel mai bun scor?",
+          "Da. Cel mai bun rezultat și numărul de încercări se salvează în acest browser, pe acest dispozitiv."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Romanian name chosen from general knowledge; not checked against Romanian game portals."
+}

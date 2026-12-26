@@ -1,0 +1,179 @@
+{
+  "title": "Unește fructele",
+  "aka": [
+    "joc cu fructe",
+    "combină fructe",
+    "joc cu pepene",
+    "suika game",
+    "fructe în borcan"
+  ],
+  "seoTitle": "Unește fructele – până la pepene, gratis online",
+  "description": "Joacă Unește fructele gratis: lasă fructe în borcan, unește două la fel într-unul mai mare și ajungi, din aproape în aproape, la pepene.",
+  "tagline": "Lasă, unește, crește un pepene.",
+  "time": "5–15 min",
+  "lede": "Un puzzle săltăreț și zemos, cu fizică adevărată. Lasă fructe mici în borcan: când se ating două la fel, se unesc într-unul mai mare, iar o unire o poate declanșa pe următoarea. Urcă de la o afină minusculă la un pepene uriaș înainte să dea borcanul pe dinafară.",
+  "controls": [
+    [
+      "Mișcare cu mouse-ul sau cu degetul",
+      "Țintește fructul deasupra borcanului"
+    ],
+    [
+      "Clic sau ridicarea degetului",
+      "Lasă fructul să cadă"
+    ],
+    [
+      "Săgeți sau A și D",
+      "Țintește de la tastatură"
+    ],
+    [
+      "Space, Enter sau săgeată jos",
+      "Lasă fructul"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cum se joacă Unește fructele",
+      "p": [
+        "Țintește fructul deasupra borcanului și lasă-l să cadă. Fructele se rostogolesc, se lovesc și se așază ca niște obiecte adevărate. Când se ating două la fel, se unesc într-unul cu o mărime mai mare exact unde s-au întâlnit, iar în borcan se face loc.",
+        "Poți lăsa să cadă doar cele mai mici cinci fructe, toate cele mai mari trebuie crescute prin uniri. Jocul se termină când grămada trece de linia punctată de sus și rămâne acolo vreo două secunde. Înainte, linia te avertizează clipind roșu."
+      ]
+    },
+    {
+      "h": "Comenzi",
+      "controls": true
+    },
+    {
+      "h": "Scara fructelor și puncte",
+      "p": [
+        "Fiecare unire aduce punctele fructului care a apărut. Banda de sub borcan arată toată scara și luminează fiecare fruct pe care l-ai făcut deja în acest joc."
+      ],
+      "table": {
+        "head": [
+          "Treaptă",
+          "Fruct",
+          "Puncte când îl faci"
+        ],
+        "rows": [
+          [
+            "1",
+            "Afină",
+            "Se lasă"
+          ],
+          [
+            "2",
+            "Cireașă",
+            "3"
+          ],
+          [
+            "3",
+            "Căpșună",
+            "6"
+          ],
+          [
+            "4",
+            "Limetă",
+            "10"
+          ],
+          [
+            "5",
+            "Prună",
+            "15"
+          ],
+          [
+            "6",
+            "Portocală",
+            "21"
+          ],
+          [
+            "7",
+            "Măr",
+            "28"
+          ],
+          [
+            "8",
+            "Piersică",
+            "36"
+          ],
+          [
+            "9",
+            "Mango",
+            "45"
+          ],
+          [
+            "10",
+            "Cocos",
+            "55"
+          ],
+          [
+            "11",
+            "Pepene galben",
+            "66"
+          ],
+          [
+            "12",
+            "Pepene",
+            "78"
+          ],
+          [
+            "Doi pepeni",
+            "Dispar amândoi",
+            "200"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Lanțuri și combouri",
+      "p": [
+        "Fructul nou apare unde s-au întâlnit cele două vechi și e mai mare decât ele, deci atinge des altul de aceeași mărime și se unește din nou. Trei sau mai multe uniri în cam o secundă fac un combo, iar fiecare unire din el aduce puncte duble.",
+        "Fructul următor se vede sus, deci știi mereu ce vine. Cel mai des apar afina și cireașa, iar pruna, cea mai mare dintre cele care cad, vine cam o dată la douăzeci."
+      ]
+    },
+    {
+      "h": "Sfaturi pentru un scor mare",
+      "ol": [
+        "Construiește într-un colț. Ține cel mai mare fruct jos, într-o parte, iar restul din ce în ce mai mici, ca o scară.",
+        "Nu îngropa fructe mici sub cele mari. O afină blocată la fund nu-și mai întâlnește perechea niciodată.",
+        "Lasă fructul lângă perechea lui, nu în vârful grămezii. De pe vârfuri rotunde fructele se rostogolesc imprevizibil.",
+        "Ține mijlocul borcanului mai jos decât marginile, ca fructele noi să se rostogolească spre perechile pe care le construiești.",
+        "Uită-te la fructul următor și plănuiește două lansări în avans.",
+        "Când linia începe să clipească, lasă fructe mici unde se unesc imediat. O unire rapidă coboară grămada."
+      ]
+    },
+    {
+      "h": "Cu fizică proprie",
+      "p": [
+        "Fiecare fruct e un cerc într-o mică simulare fizică, rulată de opt ori la fiecare actualizare a ecranului: gravitația trage, fructele se împing după mărime, iar pereții și fundul borcanului țin totul înăuntru. Cele mari le împing pe cele mici mai tare decât invers, de aceea un pepene galben proaspăt apărut poate ridica jumătate de borcan.",
+        "Și desenele fructelor sunt făcute din cod, fiecare cu fața lui, și se desenează o singură dată pentru fiecare mărime de ecran, ca jocul să meargă lin pe telefon."
+      ]
+    },
+    {
+      "h": "Alte jocuri de încercat",
+      "p": [
+        "Dacă îți place cel mai mult unirea, încearcă [[2048]], unde nestematele la fel se unesc în unele mai mari. Un puzzle fără fizică e [[block-puzzle]], unde umpli linii. Mai multe jocuri liniștite te așteaptă la [[cat:casual|jocuri relaxante]]."
+      ]
+    },
+    {
+      "h": "Întrebări",
+      "faq": [
+        [
+          "Chiar se poate ajunge la pepene?",
+          "Da, dar cere răbdare. Înseamnă uniri în valoare de 2.048 de afine, deci un plan bun contează mai mult decât norocul."
+        ],
+        [
+          "Jocul meu se salvează?",
+          "Da. Locul fiecărui fruct și scorul se salvează pe acest dispozitiv la fiecare câteva secunde, deci poți închide pagina și continua mai târziu."
+        ],
+        [
+          "De ce am pierdut dacă fructul a trecut linia doar o clipă?",
+          "Trebuie să stea peste linie vreo două secunde, iar cel abia lansat nu se pune cât timp cade. Jocul îl termină grămada așezată mai sus de linie."
+        ],
+        [
+          "Pot juca de la tastatură?",
+          "Da. Țintește cu săgețile sau cu A și D și lasă fructul cu Space, Enter ori săgeată jos."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Romanian name chosen from general knowledge; not checked against Romanian game portals."
+}

@@ -1,0 +1,134 @@
+{
+  "title": "Patru în linie",
+  "aka": [
+    "connect 4",
+    "4 în linie",
+    "patru la rând",
+    "joc cu discuri",
+    "patru în linie online"
+  ],
+  "seoTitle": "Patru în linie – online cu calculatorul sau un prieten",
+  "description": "Joacă Patru în linie gratis: lasă discuri în șapte coloane și aliniază patru. Cu calculatorul sau cu un prieten, online ori pe același ecran.",
+  "tagline": "Lasă un disc. Aliniază patru. Bate calculatorul.",
+  "time": "2 min",
+  "lede": "Clasicul jocurilor de societate, în browserul tău. Tu lași discuri roșii, calculatorul galbene, iar primul care aliniază patru câștigă: pe orizontală, pe verticală sau pe diagonală. Începe cu o tablă goală și o idee simplă și se termină cu numărat de amenințări în trei direcții deodată. Scorul tău împotriva calculatorului se salvează, deci e mereu loc de o revanșă.",
+  "controls": [
+    [
+      "Atinge săgeata de deasupra coloanei sau un loc din ea",
+      "Lasă un disc în acea coloană"
+    ],
+    [
+      "Tastele 1–7",
+      "Lasă un disc în acea coloană"
+    ],
+    [
+      "Butonul de opțiuni de jos",
+      "Schimbă între calculator și 2 jucători sau alege dificultatea"
+    ],
+    [
+      "Butonul „Joacă din nou”",
+      "Începe un joc de la zero"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cum se joacă Patru în linie",
+      "p": [
+        "Atinge săgeata de deasupra unei coloane sau orice loc din ea, iar discul roșu cade pe cel mai de jos loc liber. Calculatorul răspunde cu galben și mutați pe rând până când cineva aliniază patru discuri: pe orizontală, pe verticală sau pe diagonală. Primul câștigă. Dacă toate cele 42 de locuri se umplu fără patru în linie, e remiză.",
+        "Poți juca și cu un prieten: apasă „Joacă online” și trimite linkul sau deschide opțiunile și alege „2 jucători” pentru același ecran. Prima partidă o începe roșul, apoi prima mutare alternează. Calculatorul are trei niveluri: cel ușor joacă neatent și ratează blocaje, cel mediu oprește cele mai multe amenințări, iar cel greu vede câteva mutări înainte, deci așteaptă-te la capcane."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Comenzi"
+    },
+    {
+      "h": "Patru feluri de a câștiga",
+      "p": [
+        "Tabla are 69 de linii diferite de patru: 24 orizontale, 21 verticale și 24 diagonale. Cele mai multe victorii se construiesc, nu se găsesc: pui trei discuri cu un capăt deschis și îți obligi adversarul să aleagă ce amenințare blochează. Verticala e cea mai simplă: lasă patru discuri într-o coloană cât adversarul nu bagă de seamă. Orizontala are nevoie de un rând liber și de un loc ocupat sub fiecare disc. Diagonalele surprind, fiindcă discul câștigător cade adesea la două coloane de unde a început linia."
+      ],
+      "table": {
+        "head": [
+          "Linie",
+          "Cum iese"
+        ],
+        "rows": [
+          [
+            "↔ Orizontală",
+            "Patru discuri unul lângă altul, pe un rând"
+          ],
+          [
+            "↕ Verticală",
+            "Patru discuri unul peste altul, într-o coloană"
+          ],
+          [
+            "↗ Diagonală în sus",
+            "Patru discuri care urcă de la stânga la dreapta"
+          ],
+          [
+            "↘ Diagonală în jos",
+            "Patru discuri care coboară de la stânga la dreapta"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Un joc rezolvat, cu avantaj pentru cine începe",
+      "p": [
+        "Connect Four a fost vândut prima dată de Milton Bradley în 1974, dar jocul e mai vechi: vine din jocul de masă The Captain's Mistress, care avea un cadru cu inele și bile colorate. Grila de plastic cu discuri roșii și galbene abia dacă s-a schimbat de atunci.",
+        "În 1988, informaticianul olandez Victor Allis a rezolvat Connect Four: la joc perfect câștigă mereu cine începe. Prima mutare câștigătoare e coloana din mijloc. Asta nu face jocul mai plictisitor, ci deschiderea mai importantă. Joacă în centru, construiește amenințări în două direcții și nu-i dărui niciodată adversarului trei în linie cu ambele capete deschise."
+      ]
+    },
+    {
+      "h": "Sfaturi ca să câștigi mai des",
+      "ol": [
+        "Începe cu coloana din mijloc. Face parte din mai multe linii câștigătoare decât oricare alta, iar la joc perfect primul jucător câștigă de acolo.",
+        "Fă două amenințări deodată. Dacă ai două drumuri diferite spre patru, adversarul poate închide doar unul.",
+        "Urmărește diagonalele. Aproape toți văd amenințările orizontale și verticale, dar de obicei câștigă diagonala la care nu se uita nimeni.",
+        "Nu pune niciodată un disc exact sub locul care îi completează adversarului patru, decât dacă mutarea ta câștigă. Altfel îi dăruiești al patrulea disc.",
+        "Numără capetele deschise. Trei în linie cu două capete deschise sunt aproape de neoprit, iar trei cu un capăt închis amenință încă din partea cealaltă, deci ocupă locul acela imediat ce poate cădea un disc acolo.",
+        "La nivelul greu, nu irosi mutări în centru fără un plan. Calculatorul vede capcanele cu câteva mutări înainte, deci mizează pe două amenințări, nu pe una."
+      ]
+    },
+    {
+      "h": "Mai multe jocuri de societate",
+      "p": [
+        "Alt clasic cu calculatorul sau cu un prieten e [[tic-tac-toe]], iar pe tabla mai mare din [[tic-tac-toe-4x4-4-in-a-row]] câștigă tot patru. Găsești toate jocurile de masă la [[cat:board|jocuri de societate]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Cum las un disc?",
+          "Atinge săgeata de sus sau orice loc din coloana dorită. Discul cade pe cel mai de jos loc liber. Tastele 1–7 lasă discul în coloanele 1–7."
+        ],
+        [
+          "Cine începe?",
+          "Prima partidă o începe roșul. Împotriva calculatorului acela ești tu, iar în modul cu 2 jucători, primul jucător. Apoi începutul alternează la fiecare partidă."
+        ],
+        [
+          "Pot juca cu un prieten?",
+          "Da, în două feluri. Ca să jucați online, apasă „Joacă online” sub tablă și trimite linkul: jocul pornește imediat ce prietenul îl deschide. Ca să jucați pe același ecran, deschide opțiunile, alege „2 jucători” și mutați pe rând: întâi roșu, apoi galben."
+        ],
+        [
+          "Cât de bun e calculatorul?",
+          "Are trei niveluri. Cel ușor ratează blocaje și joacă neatent, cel mediu oprește cele mai multe amenințări, iar cel greu vede câteva mutări înainte și întinde capcane. Începe cu cel mediu."
+        ],
+        [
+          "Ce se întâmplă dacă se umple tabla?",
+          "Dacă toate cele 42 de locuri sunt ocupate și nimeni nu are patru în linie, e remiză și se adaugă la numărul de remize."
+        ],
+        [
+          "Se salvează scorul?",
+          "Da. Victoriile, remizele și înfrângerile împotriva calculatorului se salvează în acest browser, pe acest dispozitiv, separat pentru fiecare nivel, și apar în partea de sus a ecranului."
+        ],
+        [
+          "Este acesta jocul oficial Connect Four?",
+          "Nu. Patru în linie este jocul nostru, făcut pentru acest site în spiritul genului clasic. Nu are legătură cu Hasbro și nu este aprobat de această companie. Connect Four este marca proprietarului său."
+        ]
+      ],
+      "h": "Întrebări"
+    }
+  ],
+  "nameNote": "Romanian name chosen from general knowledge; not checked against Romanian game portals."
+}

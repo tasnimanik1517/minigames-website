@@ -1,0 +1,188 @@
+{
+  "title": "Sortează bilele",
+  "aka": [
+    "ball sort",
+    "sortare bile colorate",
+    "bile în tuburi",
+    "puzzle cu culori",
+    "joc cu eprubete"
+  ],
+  "seoTitle": "Sortează bilele – puzzle cu culori, gratis online",
+  "description": "Joacă Sortează bilele gratis: mută bilele dintr-un tub în altul până când fiecare tub are o singură culoare. Niveluri fără sfârșit, indicii și anulare.",
+  "tagline": "O culoare pe tub. Calm, isteț, fără sfârșit.",
+  "time": "2–5 min pe nivel",
+  "lede": "Un puzzle liniștitor, dar cu adevărat profund. Ia o bilă dintr-un tub de sticlă, pune-o peste una de aceeași culoare sau într-un tub gol și continuă până când fiecare tub are o singură culoare. Nivelurile nu se termină niciodată, iar fiecare e verificat mai întâi de un program care îl rezolvă, deci există mereu o ieșire.",
+  "controls": [
+    [
+      "Atinge un tub, apoi altul",
+      "Ridică bila de sus și lasă-o în al doilea tub"
+    ],
+    [
+      "Atinge din nou același tub",
+      "Pune bila la loc"
+    ],
+    [
+      "1–9, 0, Q, W, E, R",
+      "Alege tuburile 1–14 de la tastatură"
+    ],
+    [
+      "U sau Ctrl+Z",
+      "Anulează o mutare"
+    ],
+    [
+      "H",
+      "Arată un indiciu"
+    ],
+    [
+      "Shift+R",
+      "Reia nivelul"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cum se joacă Sortează bilele",
+      "p": [
+        "Atinge un tub ca să ridici bila de sus, apoi atinge tubul în care vrei s-o pui. O bilă poate intra într-un tub gol sau peste o bilă de aceeași culoare, dacă tubul nu e plin. Într-un tub încap patru bile.",
+        "Un tub e gata când are patru bile de aceeași culoare: marginea lui devine aurie. Nivelul e rezolvat când fiecare culoare are tubul ei. Se mută doar bila de sus, deci totul e să ajungi la culorile îngropate dedesubt."
+      ]
+    },
+    {
+      "h": "Comenzi",
+      "controls": true
+    },
+    {
+      "h": "Cum devin nivelurile mai grele",
+      "p": [
+        "Pe măsură ce avansezi apar mai multe culori, dar tuburi goale rămân tot două, așa că ai tot mai puțin loc de manevră. De la nivelul 22, fiecare nivel are toate cele douăsprezece culori."
+      ],
+      "table": {
+        "head": [
+          "Niveluri",
+          "Culori",
+          "Tuburi"
+        ],
+        "rows": [
+          [
+            "1–2",
+            "3",
+            "5"
+          ],
+          [
+            "3–4",
+            "4",
+            "6"
+          ],
+          [
+            "5–7",
+            "5",
+            "7"
+          ],
+          [
+            "8–9",
+            "6",
+            "8"
+          ],
+          [
+            "10–12",
+            "7",
+            "9"
+          ],
+          [
+            "13–14",
+            "8",
+            "10"
+          ],
+          [
+            "15–16",
+            "9",
+            "11"
+          ],
+          [
+            "17–19",
+            "10",
+            "12"
+          ],
+          [
+            "20–21",
+            "11",
+            "13"
+          ],
+          [
+            "22 și peste",
+            "12",
+            "14"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Fiecare nivel se poate rezolva",
+      "p": [
+        "Nivelurile nu sunt desenate de mână. Fiecare e construit din numărul lui: bilele se amestecă în tuburi, iar un program rezolvă nivelul înainte să-l vezi tu. Dacă nu reușește, aranjamentul e aruncat și se încearcă altul. Deci fiecare nivel are cel puțin o soluție, iar nivelul 37 e același pentru toți, așa că vă puteți compara între prieteni.",
+        "Sunt respinse și aranjamentele prea ordonate, cu multe bile la fel deja împreună. De aceea primele niveluri sunt ușoare pentru că sunt mici, nu pentru că sunt pe jumătate rezolvate."
+      ]
+    },
+    {
+      "h": "Indicii, anulare și tubul în plus",
+      "dl": [
+        [
+          "Indiciu",
+          "Cere programului să găsească o mutare bună din poziția ta și luminează cele două tuburi. Dacă nu mai e nicio ieșire, îți spune să anulezi."
+        ],
+        [
+          "Anulare",
+          "Ia mutările înapoi una câte una, de câte ori vrei. Anularea se numără tot ca mutare, deci o rezolvare curată arată un număr mai mic."
+        ],
+        [
+          "Tub în plus",
+          "Adaugă încă un tub gol, o dată pe nivel. Te scapă când te-ai blocat de tot; ecranul cu rezultatul arată că l-ai folosit."
+        ]
+      ]
+    },
+    {
+      "h": "Strategie",
+      "ol": [
+        "Tratează tuburile goale ca pe masa ta de lucru. Nu le umple pe amândouă deodată cu culori diferite, că rămâi fără loc.",
+        "Înainte să muți, caută o bilă care poate merge peste una de aceeași culoare. Astfel de mutări nu te costă nimic.",
+        "Dezgroapă câte o culoare pe rând, în loc să muți bile la întâmplare.",
+        "Când un tub are o singură culoare, continuă să pui acolo acea culoare până e gata. De un tub terminat nu mai trebuie să-ți pese tot nivelul.",
+        "Numără câte bile din fiecare culoare sunt încă îngropate. O culoare cu toate patru aproape de vârf e o victorie rapidă.",
+        "Dacă te învârți în cerc, anulează câteva mutări și încearcă alt început. Anulările sunt nelimitate."
+      ]
+    },
+    {
+      "h": "Simboluri pentru daltoniști",
+      "p": [
+        "Douăsprezece culori sunt greu de deosebit, mai ales pentru cine vede culorile altfel. Pornește simbolurile din opțiunile de sub tuburi și fiecare bilă primește și o formă mică albă: cerc, triunghi, pătrat, romb, stea, inimă și altele. Așa poți rezolva puzzle-ul fără să deosebești culorile. Alegerea se ține minte pe acest dispozitiv."
+      ]
+    },
+    {
+      "h": "Alte jocuri de încercat",
+      "p": [
+        "Alt puzzle calm și colorat e [[block-puzzle]], iar în [[2048]] unești nestemate. Dacă îți place să descoperi lucruri pas cu pas, în [[endless-craft]] combini elemente fără sfârșit. Mai multe te așteaptă la [[cat:puzzle|jocuri puzzle]]."
+      ]
+    },
+    {
+      "h": "Întrebări",
+      "faq": [
+        [
+          "Pot muta mai multe bile deodată?",
+          "Nu. Se mută câte o bilă, iar asta face din nivelurile mai târzii un puzzle adevărat."
+        ],
+        [
+          "Mi se salvează progresul?",
+          "Da. Nivelul, locul fiecărei bile și mutările tale se salvează pe acest dispozitiv, așa că poți închide pagina la mijlocul nivelului."
+        ],
+        [
+          "Ce fac dacă m-am blocat?",
+          "Folosește un indiciu, anulează câteva mutări, adaugă un tub sau reia nivelul. Nu ești niciodată obligat să sari un nivel."
+        ],
+        [
+          "Pot juca din nou un nivel de dinainte?",
+          "În opțiuni poți reîncepe de la nivelul 1. Nivelurile se construiesc din numărul lor, deci vor fi exact la fel ca înainte."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Romanian name chosen from general knowledge; not checked against Romanian game portals."
+}

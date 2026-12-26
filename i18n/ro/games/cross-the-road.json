@@ -1,0 +1,134 @@
+{
+  "title": "Treci strada",
+  "aka": [
+    "crossy road",
+    "găina trece strada",
+    "joc cu găina",
+    "traversează drumul",
+    "broasca pe șosea"
+  ],
+  "seoTitle": "Treci strada – jocul cu găina, gratis online",
+  "description": "Joacă Treci strada gratis: condu găina peste șosele și râuri. Ferește-te de mașini, plutește pe bușteni și adună monede. Cât de departe ajungi?",
+  "tagline": "O găină. Trafic fără sfârșit. Cât de departe sari?",
+  "time": "2 min",
+  "lede": "O găină și un drum care nu se termină. Sari prin iarbă, ferește-te de mașini, trece râul pe un buștean și ia-o de la capăt, până când traficul câștigă în cele din urmă. La început e liniște, cu mașini lente și spații mari, dar pe măsură ce înaintezi totul e mai rapid și mai aglomerat. Cea mai bună distanță se salvează, deci mai e mereu un rând de depășit.",
+  "controls": [
+    [
+      "Săgeți sau WASD",
+      "Un salt în sus, în jos, la stânga sau la dreapta"
+    ],
+    [
+      "Glisare sau atingere lângă găină",
+      "Un salt spre degetul tău"
+    ],
+    [
+      "Butonul de pauză de sus",
+      "Pauză (jocul se oprește și singur dacă schimbi fila)"
+    ],
+    [
+      "Butonul „Joacă din nou”",
+      "Începe o traversare nouă"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cum se joacă Treci strada",
+      "p": [
+        "Apasă „Joacă” și condu găina cu săgețile, cu tastele WASD, cu o glisare sau cu o atingere lângă ea. Fiecare salt înseamnă un pătrat: pe iarbă, pe șosea sau pe un buștean din râu. Scorul tău e cel mai îndepărtat rând la care ai ajuns, plus 5 puncte pentru fiecare monedă adunată.",
+        "Primele trei rânduri sunt iarbă sigură, ca să te obișnuiești cu săriturile înainte să se miște ceva. De acolo lumea e făcută din iarbă, șosele și râuri construite din mers, deci nu există două traversări la fel."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Comenzi"
+    },
+    {
+      "h": "Șosele, râuri și pericole",
+      "p": [
+        "Pe șosea trec mașini și camioane într-o singură direcție. Dacă pășești prost, ești strivit, așa că privește spațiile, sari între mașini și nu te opri pe drum. Cu cât înaintezi, cu atât traficul e mai rapid și spațiile mai mici.",
+        "La râu pericolul e apa: dacă sari pe lângă buștean, pleosc. Buștenii plutesc cu apa și te duc cu ei, deci treci repede și nu lăsa bușteanul să te scoată din ecran. Un copac în iarbă îți taie calea, trebuie ocolit.",
+        "Pe unele rânduri de iarbă sunt monede. Sari pe una pentru 5 puncte bonus, dar numai dacă ocolul nu te bagă sub un camion."
+      ]
+    },
+    {
+      "h": "Scor și monede",
+      "table": {
+        "head": [
+          "Ce faci",
+          "Puncte"
+        ],
+        "rows": [
+          [
+            "Fiecare rând trecut",
+            "1"
+          ],
+          [
+            "Fiecare monedă adunată",
+            "5"
+          ],
+          [
+            "Cea mai bună distanță",
+            "Se salvează pe acest dispozitiv"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "De la Frogger la găină",
+      "p": [
+        "Să sari prin trafic e una dintre cele mai vechi idei arcade: în Frogger, lansat de Konami în 1981, o broască trecea exact așa peste șosele și râuri, și a devenit unul dintre cele mai copiate jocuri arcade.",
+        "Crossy Road, al studioului australian Hipster Whale, a luat în 2014 aceeași idee, a înlocuit broasca cu o găină, a făcut traversarea fără sfârșit și a adăugat monede. A devenit un hit pe telefoane, a trecut de 100 de milioane de descărcări și a transformat vechea glumă „de ce a trecut găina strada?” într-un joc adevărat. Versiunea de față păstrează aceeași regulă: câte un salt, iar traficul nu se oprește niciodată."
+      ]
+    },
+    {
+      "h": "Sfaturi ca să ajungi mai departe",
+      "ol": [
+        "Fă câteva salturi și oprește-te pe iarba sigură ca să citești drumul. Cel mai des ești strivit când te arunci în trafic.",
+        "Calculează saltul ca să ajungi imediat în spatele unei mașini care a trecut, nu în fața ei.",
+        "La râu, sari pe mijlocul bușteanului și treci în două-trei salturi rapide, fiindcă te duce mereu într-o parte.",
+        "Monedele merită ocolul la început, când traficul e lent. Mai târziu, 5 puncte rareori merită un salt riscant în lateral.",
+        "Pe telefon e mai bine să glisezi decât să atingi: așa găina sare mereu în direcția dorită, chiar dacă degetul a deviat puțin."
+      ]
+    },
+    {
+      "h": "Mai multe jocuri arcade",
+      "p": [
+        "Dacă preferi să conduci în loc să sari, mănâncă ouă și crește în clasicul [[snake]]. Altă cursă fără sfârșit, de data asta cu sărituri, e [[dino-runner]]. Găsești toate jocurile rapide la [[cat:arcade|jocuri arcade]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "De ce am pierdut la râu?",
+          "Apa e mortală dacă nu stai pe un buștean. Sari pe el, treci repede mai departe și nu te lăsa dus până la marginea ecranului, fiindcă te poartă cu el."
+        ],
+        [
+          "Mașinile devin mai rapide?",
+          "Da. Cu cât ajungi mai departe, cu atât traficul e mai rapid și mai des, iar spațiile mai mici, deci jocul e tot mai greu."
+        ],
+        [
+          "La ce sunt bune monedele?",
+          "Fiecare aduce 5 puncte bonus. Le găsești doar pe iarbă, iar adunarea lor nu schimbă traficul."
+        ],
+        [
+          "Pot sări înapoi?",
+          "Da. Sari în jos ca să te întorci pe un rând deja trecut. E util când în față e plin de camioane și ai nevoie de un loc sigur de așteptat."
+        ],
+        [
+          "Se salvează cel mai bun scor?",
+          "Da. Cel mai bun scor se salvează în acest browser, pe acest dispozitiv, și apare în partea de sus a ecranului și pe cardul de start."
+        ],
+        [
+          "Pot pune jocul pe pauză?",
+          "Da. Apasă butonul de pauză de sus. Jocul se oprește și singur dacă schimbi fila sau aplicația."
+        ],
+        [
+          "Este acesta jocul oficial Crossy Road?",
+          "Nu. Treci strada este jocul nostru, făcut pentru acest site în spiritul genului clasic. Nu are legătură cu Hipster Whale și nu este aprobat de acest studio. Crossy Road este marca proprietarului său."
+        ]
+      ],
+      "h": "Întrebări"
+    }
+  ],
+  "nameNote": "Romanian name chosen from general knowledge; not checked against Romanian game portals."
+}

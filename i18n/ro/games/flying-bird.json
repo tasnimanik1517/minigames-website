@@ -1,0 +1,137 @@
+{
+  "title": "Pasărea zburătoare",
+  "aka": [
+    "flappy bird",
+    "pasărea printre țevi",
+    "joc cu pasărea",
+    "joc cu o atingere",
+    "flappy online"
+  ],
+  "seoTitle": "Pasărea zburătoare – joc cu o atingere, gratis online",
+  "description": "Joacă Pasărea zburătoare gratis: atinge ca să conduci păsărica galbenă printre țevile verzi. O țeavă, un punct. Cât de departe zbori?",
+  "tagline": "Atinge ca să dai din aripi. Treci printre țevi. Cât de departe?",
+  "time": "1 min",
+  "lede": "Clasicul cu o singură atingere, în browserul tău. O păsărică galbenă, un șir de țevi verzi și un singur buton: atinge ca să dai din aripi. Fiecare țeavă trecută e un punct, fiecare atingere în plus o izbitură, iar țevile vin din ce în ce mai repede. Îl înveți în zece secunde, îl stăpânești mult mai târziu, iar cel mai bun zbor se salvează, deci mai e mereu o țeavă până la record.",
+  "controls": [
+    [
+      "Atinge, dă clic sau apasă Space",
+      "Dă din aripi"
+    ],
+    [
+      "Săgeată sus sau W",
+      "Dă și ea din aripi"
+    ],
+    [
+      "Butonul de pauză de sus",
+      "Pune zborul pe pauză (se oprește și singur dacă schimbi fila)"
+    ],
+    [
+      "Butonul „Zboară din nou”",
+      "Începe un zbor nou"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cum se joacă Pasărea zburătoare",
+      "p": [
+        "Apasă „Începe zborul” și pasărea e în aer. Atinge oriunde, dă clic sau apasă Space ca să dea din aripi și să urce puțin; între bătăi o trage în jos gravitația. Condu-o prin spațiul din fiecare țeavă verde. O țeavă trecută înseamnă un punct, iar cifrele mari de sus îți arată scorul.",
+        "Dacă atingi o țeavă sau pământul, zborul s-a terminat. Vezi câte țevi ai trecut, ce medalie ai câștigat și dacă ai depășit recordul salvat pe acest dispozitiv."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Comenzi"
+    },
+    {
+      "h": "Cum accelerează țevile",
+      "p": [
+        "Țevile vin spre pasăre cu vreo 132 de pixeli pe secundă, spațiul are 205 pixeli, iar o țeavă nouă apare la fiecare 265. Fiecare țeavă trecută le grăbește puțin pe următoarele, până pe la 200 de pixeli pe secundă, așa că un zbor liniștit la a cincea țeavă devine o ceață la a treizecea.",
+        "Spațiul dintre țevi nu se micșorează niciodată: provocarea e viteza, nu înghesuiala. Pasărea cade cu până la 700 de pixeli pe secundă, deci spre final o singură atingere ratată o duce mai jos decât te aștepți."
+      ]
+    },
+    {
+      "h": "Medalii de zbor",
+      "table": {
+        "head": [
+          "Medalie",
+          "Țevi trecute"
+        ],
+        "rows": [
+          [
+            "🥚 Ou",
+            "Sub 10"
+          ],
+          [
+            "🥉 Zburător de bronz",
+            "10–19"
+          ],
+          [
+            "🥈 Zburător de argint",
+            "20–29"
+          ],
+          [
+            "🥇 Zburător de aur",
+            "30–39"
+          ],
+          [
+            "💎 Zburător de platină",
+            "40 sau mai mult"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Pasărea care a dat internetul peste cap",
+      "p": [
+        "Flappy Bird a fost creat de Dong Nguyen, un dezvoltator din Vietnam care lucra sub numele .GEARS. L-a lansat în mai 2013 și luni la rând aproape nimeni nu l-a observat. Apoi, la începutul lui 2014, a țâșnit în fruntea topurilor gratuite: se vorbea de peste 50 de milioane de descărcări și de vreo $50.000 pe zi din reclame, la apogeu.",
+        "În februarie 2014, în culmea gloriei, Nguyen a retras jocul, spunând că succesul devenise prea mare. Asta i-a sporit doar faima: telefoanele cu jocul instalat erau scoase la vânzare, iar magazinele s-au umplut de clone. Aici e aceeași idee, gratis în browser: o atingere, o pasăre și țevi care nu iartă."
+      ]
+    },
+    {
+      "h": "Sfaturi ca să zbori mai departe",
+      "ol": [
+        "Dă din aripi ritmic, nu haotic. Atingerile scurte și egale țin pasărea aproape de mijlocul spațiului.",
+        "Țintește mijlocul spațiului, nu partea de sus. Dacă zbori lipit de țeava de sus, următoarea bătaie din aripi te izbește de ea.",
+        "Uită-te la țeava următoare, nu la pasăre. Degetul știe deja ritmul, iar ochii trebuie să fie pe țeava din față.",
+        "Nu da de două ori din aripi la rând decât dacă pasărea cade. Bătaia dublă o aruncă mai des în țeava de sus decât o salvează.",
+        "Pe telefon, ține dispozitivul cu ambele mâini și atinge cu degetul mare. Într-o singură mână, ecranul se clatină în cel mai prost moment."
+      ]
+    },
+    {
+      "h": "Mai multe jocuri arcade",
+      "p": [
+        "Alt test de reflexe: vezi cât de repede atingi la semnal în [[reaction-time-test]]. Dacă preferi să conduci în loc să dai din aripi, mănâncă ouă și crește în clasicul [[snake]]. Găsești toate jocurile rapide la [[cat:arcade|jocuri arcade]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Cum fac pasărea să zboare?",
+          "Atinge jocul oriunde, dă clic sau apasă Space, săgeată sus ori W. Fiecare atingere e o bătaie din aripi care ridică puțin pasărea, iar între atingeri ea coboară."
+        ],
+        [
+          "Cât de rapide devin țevile?",
+          "Pornesc cu vreo 132 de pixeli pe secundă și câștigă 2 la fiecare țeavă trecută, până pe la 200. Spațiul rămâne la fel."
+        ],
+        [
+          "Ce scor aduce o medalie?",
+          "10 țevi înseamnă bronz, 20 argint, 30 aur, iar 40 sau mai mult platină. Sub 10 țevi primești medalia „Ou”."
+        ],
+        [
+          "Se salvează cel mai bun scor?",
+          "Da. Cel mai bun zbor se salvează în acest browser, pe acest dispozitiv. Îl vezi în partea de sus a ecranului și pe cardul de start."
+        ],
+        [
+          "Pot pune jocul pe pauză?",
+          "Da. Apasă butonul de pauză de sus. Jocul se oprește și singur dacă schimbi fila sau aplicația, deci pasărea nu se izbește cât nu te uiți."
+        ],
+        [
+          "Este acesta jocul oficial Flappy Bird?",
+          "Nu. Pasărea zburătoare este jocul nostru, făcut pentru acest site în spiritul genului clasic. Nu are legătură cu proprietarii originalului și nu este aprobat de ei. Flappy Bird este marca proprietarului său."
+        ]
+      ],
+      "h": "Întrebări"
+    }
+  ],
+  "nameNote": "Romanian name chosen from general knowledge; not checked against Romanian game portals."
+}

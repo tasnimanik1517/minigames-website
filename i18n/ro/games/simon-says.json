@@ -1,0 +1,137 @@
+{
+  "title": "Repetă secvența",
+  "aka": [
+    "simon says",
+    "simon spune",
+    "joc de memorie cu culori",
+    "repetă culorile",
+    "memorie muzicală"
+  ],
+  "seoTitle": "Repetă secvența – joc clasic de memorie, gratis",
+  "description": "Joacă Repetă secvența gratis: privește cum se aprind patru butoane colorate și repetă ordinea. La fiecare rundă se mai adaugă un pas. Cât reziști?",
+  "tagline": "Privește. Repetă. Nu te încurca.",
+  "time": "2 min",
+  "lede": "Clasicul de masă din 1978, în browserul tău. Patru butoane mari și colorate se aprind pe rând, fiecare cu nota lui, iar tu trebuie să repeți exact. Prima rundă e o singură lumină. Fiecare următoare adaugă un pas, iar cu cât secvența e mai lungă, cu atât merge mai repede. Un singur buton greșit și totul se termină. Câte runde reziști?",
+  "controls": [
+    [
+      "Atinge un buton sau dă clic pe el",
+      "Aprinde-l și cântă-i nota"
+    ],
+    [
+      "Tastele 1–4 sau săgeți",
+      "Verde, roșu, galben și albastru, în ordine"
+    ],
+    [
+      "Butonul de pauză de sus",
+      "Pune jocul pe pauză (se oprește și singur dacă schimbi fila)"
+    ],
+    [
+      "Butonul „Joacă din nou”",
+      "Începe o secvență nouă de la prima rundă"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cum se joacă Repetă secvența",
+      "p": [
+        "Apasă „Începe să privești” și butoanele prind viață. Verde, roșu, galben și albastru se aprind câte unul, fiecare cu nota lui, într-o secvență pe care trebuie s-o ții minte. Când se termină, mesajul îți spune că e rândul tău: atinge butoanele exact în aceeași ordine.",
+        "Dacă ai făcut totul bine, la capăt se adaugă un pas: în runda a doua sunt două lumini, în a treia trei și tot așa. Un buton greșit încheie jocul și vezi câte runde ai repetat și insigna de memorie. Recordul se salvează pe acest dispozitiv."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Comenzi"
+    },
+    {
+      "h": "Cum crește secvența",
+      "p": [
+        "Prima secvență e o singură lumină, deci toată lumea începe cu o reușită. Fiecare rundă adaugă exact un pas la capăt, așa că nu ai surprize: în afară de cea mai nouă lumină, ai repetat deja totul.",
+        "Pe măsură ce crește, secvența merge și puțin mai repede. Primele lumini țin ceva mai mult de o jumătate de secundă, iar în rundele târzii aproape o treime. Pauza dintre ele rămâne aceeași, deci ritmul e egal chiar și când notele vin mai repede."
+      ]
+    },
+    {
+      "h": "Insignele secvențelor",
+      "table": {
+        "head": [
+          "Insignă",
+          "Runde repetate"
+        ],
+        "rows": [
+          [
+            "🌱 Primul pas",
+            "Sub 3"
+          ],
+          [
+            "👀 Observator de secvențe",
+            "3–5"
+          ],
+          [
+            "🧠 Păstrătorul amintirilor",
+            "6–8"
+          ],
+          [
+            "🎵 Urechea muzicală",
+            "9–11"
+          ],
+          [
+            "⚡ Steaua secvențelor",
+            "12–15"
+          ],
+          [
+            "👑 Campionul secvențelor",
+            "16 sau mai mult"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Jucăria de la care a pornit totul",
+      "p": [
+        "Simon a fost lansat în 1978 de Milton Bradley și inventat de Ralph Baer, inginerul primei console de jocuri pentru acasă, și de Howard J. Morrison. Jucăria avea patru butoane mari colorate, verde, roșu, galben și albastru, fiecare cu nota lui, și îți cerea să repeți secvența. A fost un succes imediat: primul lot s-a vândut complet, iar jucăria se face într-o formă sau alta și azi.",
+        "Cele patru note de aici sunt cele din original: verdele e cea mai înaltă, albastrul cea mai joasă. Mai târziu, psihologii au observat că e un test bun pentru memoria de scurtă durată: cei mai mulți oameni țin ușor cam șapte pași, exact unde secvența devine grea. Zece runde înseamnă că ai reținut mai mult decât pot repeta cei mai mulți după o singură ascultare."
+      ]
+    },
+    {
+      "h": "Sfaturi pentru o secvență mai lungă",
+      "ol": [
+        "Spune culorile cu voce tare sau în gând când se aprind: verde, roșu, galben. Cuvintele îi dau memoriei un al doilea sprijin.",
+        "Privește centrul tablei, nu butonul care se aprinde. Din mijloc le vezi pe toate patru și nu pierzi firul alergând după lumină.",
+        "Împarte secvența în grupuri de trei-patru, ca un număr de telefon. Doisprezece pași sunt doar câteva grupuri scurte.",
+        "Nu te grăbi când e rândul tău. Butoanele așteaptă, deci respiră, derulează secvența în minte și abia apoi repetă.",
+        "Pe telefon, ține dispozitivul drept și atinge cu degetul arătător. Butoanele mari iartă o mică abatere, dar un deget mare întins peste toată tabla nu."
+      ]
+    },
+    {
+      "h": "Mai multe jocuri de memorie",
+      "p": [
+        "Alt test de memorie: întoarce cărți în [[memory-match]] și găsește toate perechile. Dacă vrei să-ți testezi reflexele, vezi cât de repede atingi în [[reaction-time-test]]. Găsești toate jocurile de altădată la [[cat:classic|jocuri clasice]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Cât de lungă e prima secvență?",
+          "O singură lumină. Prima rundă e un buton, a doua adaugă încă o lumină, iar apoi fiecare mai pune exact un pas la capătul secvenței deja știute."
+        ],
+        [
+          "Secvența accelerează?",
+          "Da, puțin. La început o lumină ține ceva mai mult de o jumătate de secundă, iar în rundele târzii aproape o treime. Pauza rămâne aceeași, deci ritmul e egal."
+        ],
+        [
+          "Ce se întâmplă dacă ating un buton greșit?",
+          "Jocul se termină pe loc. Rundele repetate rămân, iar cardul cu rezultatul îți arată insigna și recordul."
+        ],
+        [
+          "Pot juca de la tastatură?",
+          "Da. Tastele 1–4 aprind în ordine verde, roșu, galben și albastru, la fel și săgețile: sus verde, dreapta roșu, jos galben, stânga albastru."
+        ],
+        [
+          "Se salvează cel mai bun scor?",
+          "Da. Cel mai mare număr de runde se salvează în acest browser, pe acest dispozitiv. Îl vezi în partea de sus a ecranului și pe cardul de start."
+        ]
+      ],
+      "h": "Întrebări"
+    }
+  ],
+  "nameNote": "Romanian name chosen from general knowledge; not checked against Romanian game portals."
+}

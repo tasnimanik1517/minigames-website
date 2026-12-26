@@ -1,0 +1,142 @@
+{
+  "title": "Pinball",
+  "aka": [
+    "pinball online",
+    "joc pinball",
+    "flipper",
+    "pinball clasic",
+    "aparat de pinball"
+  ],
+  "seoTitle": "Pinball – masa clasică de arcade, gratis online",
+  "description": "Joacă pinball gratis: mișcă flipperele, lovește bumperele și ține bila în joc. Trei bile, iar pentru toate cele trei bumpere, un jackpot de 500 de puncte.",
+  "tagline": "Trei bile. Două flippere. N-o lăsa să cadă.",
+  "time": "2 min",
+  "lede": "Clasicul sălilor de jocuri pe o singură masă strălucitoare. O bilă argintie cade de sus, sare din trei bumpere luminoase, zguduie praștiile și țintește spațiul dintre cele două flippere, iar treaba ta e s-o ții în joc. Fiecare bumper aduce 100 de puncte, fiecare praștie 10, iar dacă aprinzi toate cele trei bumpere cu o singură bilă te așteaptă un jackpot de 500 de puncte. Ai trei bile, iar masa nu iartă loviturile întârziate.",
+  "controls": [
+    [
+      "Săgeată stânga sau tasta Z",
+      "Lovește cu flipperul stâng"
+    ],
+    [
+      "Săgeată dreapta sau tasta /",
+      "Lovește cu flipperul drept"
+    ],
+    [
+      "Atinge jumătatea stângă sau dreaptă a mesei",
+      "Lovește cu flipperul din acea parte (ține apăsat ca să rămână ridicat)"
+    ],
+    [
+      "Space sau atingere",
+      "Lansează bila"
+    ],
+    [
+      "Butonul de pauză de sus",
+      "Pune jocul pe pauză (se oprește și singur dacă schimbi fila)"
+    ],
+    [
+      "Butonul „Joacă din nou”",
+      "Începe un joc nou cu trei bile"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cum se joacă pinball",
+      "p": [
+        "Apasă „Începe partida”, apoi atinge sau apasă Space ca să lansezi bila. Zboară printre bumperele de sus și se întoarce la flippere. Lovește la momentul potrivit ca s-o trimiți înapoi: flipperul stâng e săgeata stânga sau Z, cel drept săgeata dreapta sau /, iar pe telefon atingi jumătatea stângă ori dreaptă a mesei. Ține flipperul ridicat ca să prinzi bila și s-o liniștești înainte de lovitură.",
+        "Bila e pierdută când cade printre flippere, pe lângă ghidajele înclinate. Ai trei bile pe joc. După a treia jocul s-a terminat, iar scorul e definitiv. Dacă ți-ai depășit recordul, cel nou se salvează pe acest dispozitiv."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Comenzi"
+    },
+    {
+      "h": "Cum se calculează scorul",
+      "p": [
+        "Fiecare lovitură într-un bumper aduce 100 de puncte, iar bumperul rămâne aprins cât timp bila e în joc. Aprinde toate cele trei bumpere cu o singură bilă și iei jackpotul de 500 de puncte, apoi luminile se sting și îl poți câștiga din nou. O praștie aduce 10 puncte, iar un culoar cu stea își aprinde steaua pentru 50; ambele stele cu o singură bilă aduc bonusul de culoare de 250 de puncte.",
+        "Nu există cronometru sau niveluri: pe bilă o oprește doar căderea. O serie lungă valorează mult mai mult decât o săritură norocoasă, fiindcă fiecare bumper din drumul în sus înseamnă încă 100 de puncte."
+      ],
+      "table": {
+        "head": [
+          "Ce se întâmplă",
+          "Puncte"
+        ],
+        "rows": [
+          [
+            "Lovitură într-un bumper",
+            "100"
+          ],
+          [
+            "Toate cele trei bumpere cu o bilă",
+            "Jackpot 500"
+          ],
+          [
+            "Lovitură într-o praștie",
+            "10"
+          ],
+          [
+            "Culoar cu stea",
+            "50"
+          ],
+          [
+            "Ambele culoare cu o bilă",
+            "Bonus 250"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "De la primul pinball la sala de jocuri",
+      "p": [
+        "Pinballul a crescut din bagatelle, un joc de salon în care bilele erau lansate pe o tablă înclinată, plină de cuie. Primul aparat cu fise, Baffle Ball, a apărut în 1931, iar flipperele, fără de care jocul nu mai poate fi imaginat, au venit în 1947 cu Humpty Dumpty, de la Gottlieb. Până atunci jucătorii puteau doar să privească bila căzând.",
+        "În anii 1970 și 1980 pinballul era în orice sală de jocuri, cu scor electronic, lumini și sunete, iar The Addams Family (1992) a devenit cel mai vândut aparat de pinball din istorie. Masa de aici păstrează esențialul: două flippere, trei bumpere și o bilă care vrea mereu să cadă."
+      ]
+    },
+    {
+      "h": "Sfaturi pentru un scor mai mare",
+      "ol": [
+        "Lovește puțin mai târziu, nu mai devreme. Bila trebuie să fie aproape de flipper când acesta se ridică, ca să zboare sus și drept, nu în lateral.",
+        "Țintește bumperele, nu pereții. O bilă trimisă prin mijlocul mesei cade înapoi printre bumpere, unde fiecare lovitură aduce 100 de puncte.",
+        "Prinde bila lentă: ține flipperul ridicat, las-o să se oprească, apoi lovește când ești gata să țintești.",
+        "Urmărește luminile bumperelor. Dacă sunt aprinse două, mai ai o lovitură bună până la jackpot. Țintește-l pe cel stins.",
+        "Pe telefon, ține dispozitivul cu ambele mâini și joacă cu degetele mari: stângul pentru flipperul stâng, dreptul pentru cel drept."
+      ]
+    },
+    {
+      "h": "Mai multe jocuri arcade",
+      "p": [
+        "Dacă îți place să alergi după bilă, mișcă paleta și sparge zidul în [[brick-breaker]]. Un test de reflexe mai rapid, împotriva unei flote de extratereștri, e [[alien-attack]]. Găsești toate jocurile rapide la [[cat:arcade|jocuri arcade]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Cum lovesc cu flipperele?",
+          "Săgeată stânga sau Z pentru flipperul stâng, săgeată dreapta sau / pentru cel drept. Pe telefon, atinge jumătatea stângă ori dreaptă a mesei. Ține apăsat ca flipperul să rămână ridicat."
+        ],
+        [
+          "Câte bile am?",
+          "Trei pe joc. O bilă se termină când cade printre flippere, iar jocul când cade a treia."
+        ],
+        [
+          "Cum câștig jackpotul?",
+          "Lovește toate cele trei bumpere cu o singură bilă. Un bumper lovit rămâne aprins, iar al treilea aduce 500 de puncte și stinge luminile."
+        ],
+        [
+          "Ce sunt culoarele cu stele?",
+          "Două cercuri cu stele, în stânga și în dreapta mesei. Trece bila printr-unul ca să-l aprinzi pentru 50 de puncte, iar ambele cu o singură bilă aduc bonusul de 250."
+        ],
+        [
+          "Se salvează cel mai bun scor?",
+          "Da. Cel mai bun scor se salvează în acest browser, pe acest dispozitiv, și apare în partea de sus a ecranului și pe cardul de start."
+        ],
+        [
+          "Pot pune jocul pe pauză?",
+          "Da. Apasă butonul de pauză de sus. Jocul se oprește și singur dacă schimbi fila sau aplicația, deci bila nu cade cât nu te uiți."
+        ]
+      ],
+      "h": "Întrebări"
+    }
+  ],
+  "nameNote": "Romanian name chosen from general knowledge; not checked against Romanian game portals."
+}

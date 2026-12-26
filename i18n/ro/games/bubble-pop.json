@@ -1,0 +1,178 @@
+{
+  "title": "Sparge bule",
+  "aka": [
+    "bubble shooter",
+    "joc cu bule",
+    "trage cu bule",
+    "baloane colorate",
+    "bubble pop"
+  ],
+  "seoTitle": "Sparge bule – țintește și sparge, gratis online",
+  "description": "Joacă Sparge bule gratis: țintește, potrivește trei sau mai multe bule de aceeași culoare și golește tabla înainte să treacă de linia roșie.",
+  "tagline": "Țintește. Trage. Sparge trei sau mai multe înainte să cadă tavanul.",
+  "time": "2 min",
+  "lede": "Clasicul jocurilor relaxante, în browserul tău. Sus atârnă o tablă de bule colorate și lucioase, iar jos te așteaptă un tun încărcat. Țintește, trage și potrivește trei sau mai multe de aceeași culoare ca să le spargi, iar cele rămase fără sprijin cad și aduc puncte în plus. Golește toată tabla ca să treci la nivelul următor, dar ai grijă: după câteva focuri fără nicio spargere, tavanul coboară un rând mai aproape de linia roșie.",
+  "controls": [
+    [
+      "Trage cu degetul pe tablă sau mișcă mouse-ul",
+      "Țintește cu tunul"
+    ],
+    [
+      "Ridică degetul, dă clic sau apasă Space",
+      "Trage bula"
+    ],
+    [
+      "Săgeată stânga / dreapta",
+      "Țintește și ea cu tunul"
+    ],
+    [
+      "Butonul TRAGE de jos",
+      "Tragi pe telefon"
+    ],
+    [
+      "Butonul de pauză de sus",
+      "Pune jocul pe pauză (se oprește și singur dacă schimbi fila)"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cum se joacă Sparge bule",
+      "p": [
+        "Apasă „Începe spargerea” și apare o tablă de bule colorate cu cinci rânduri. Mișcă degetul sau mouse-ul ca să țintești: linia punctată arată drumul bulei, inclusiv o săritură din peretele lateral. Dă drumul ca să tragi. Bula se lipește acolo unde atinge tabla.",
+        "Potrivește trei sau mai multe bule de aceeași culoare și se sparg, cu 10 puncte fiecare. Bulele rămase fără nimic deasupra cad și ele, tot cu 10 puncte fiecare. Golește toată tabla ca să termini nivelul: primești un bonus și o tablă nouă, puțin mai adâncă, iar de la nivelul trei și o a cincea culoare. Dar la fiecare șase focuri fără spargere tavanul coboară un rând, iar dacă o singură bulă trece de linia roșie, jocul s-a terminat."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Comenzi"
+    },
+    {
+      "h": "Puncte și niveluri",
+      "p": [
+        "Fiecare bulă spartă aduce 10 puncte, iar un grup de cinci sau mai multe aduce un bonus de încă 50 de puncte. Bulele care cad fără sprijin aduc tot 10 fiecare, deci un foc precis care desprinde un ciorchine întreg poate valora mult mai mult decât trei bule sparte.",
+        "Un nivel terminat aduce 150 de puncte plus 50 pentru fiecare nivel, deci bonusul primului nivel e 200. Primul nivel începe cu cinci rânduri și patru culori, al treilea adaugă un al șaselea rând și a cincea culoare, mov. Tavanul coboară după fiecare șase focuri fără spargere, deci dacă spargi constant, tabla rămâne sus."
+      ],
+      "table": {
+        "head": [
+          "Ce s-a întâmplat",
+          "Puncte"
+        ],
+        "rows": [
+          [
+            "O bulă spartă",
+            "10"
+          ],
+          [
+            "Grup de cinci sau mai multe",
+            "Bonus 50"
+          ],
+          [
+            "O bulă căzută",
+            "10"
+          ],
+          [
+            "Bonus de nivel",
+            "150 + 50 pe nivel"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Insignele bulelor",
+      "table": {
+        "head": [
+          "Insignă",
+          "Puncte"
+        ],
+        "rows": [
+          [
+            "🫧 Prima bulă",
+            "Sub 100"
+          ],
+          [
+            "🎯 Țintaș iscusit",
+            "100–249"
+          ],
+          [
+            "💥 Expert în bule",
+            "250–499"
+          ],
+          [
+            "🌈 Maestrul bulelor",
+            "500–899"
+          ],
+          [
+            "🏆 Curățător de tablă",
+            "900–1.499"
+          ],
+          [
+            "👑 Campionul bulelor",
+            "1.500 sau mai mult"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "De la sala de jocuri la browser",
+      "p": [
+        "Jocurile de tras cu bule au început cu Puzzle Bobble, lansat de Taito în 1994 și cunoscut în afara Japoniei ca Bust-A-Move. Doi mici dragoni trăgeau bule colorate într-o tablă, iar trei la fel se spărgeau, aceeași regulă ca aici. Dragonii Bub și Bob erau deja celebri din Bubble Bobble, jocul arcade Taito din 1986 în care prindeau dușmani în bule și îi spărgeau.",
+        "Zece ani mai târziu ideea a ajuns pe internet, iar jocul simplu de tras cu mouse-ul a devenit unul dintre cele mai jucate jocuri relaxante ale anilor 2000. Fără vieți, fără cronometru, doar țintești și spargi. De atunci formula abia dacă s-a schimbat, fiindcă nu a avut nevoie. Versiunea de față păstrează regulile clasice: patru culori la început, a cincea de la nivelul trei și un tavan care coboară când te oprești din spart."
+      ]
+    },
+    {
+      "h": "Sfaturi ca să spargi mai multe",
+      "ol": [
+        "Țintește bulele de care atârnă un ciorchine întreg. Când se sparg, tot ce rămâne fără sprijin cade, iar bulele căzute aduc la fel de multe puncte ca cele sparte.",
+        "Folosește pereții. Bula sare o dată din peretele lateral, deci un foc în unghi ajunge la o culoare ascunsă după o coloană.",
+        "Uită-te la linia punctată. Arată săritura și se termină acolo unde se oprește bula, deci poți verifica un foc greu înainte să tragi.",
+        "Plănuiește culorile. Tunul încarcă mereu o culoare aflată încă pe tablă, iar bula următoare se vede alături. Gândește cu două focuri înainte, nu cu unul.",
+        "Dacă poți, elimină complet o culoare. Cu cât sunt mai puține pe tablă, cu atât tunul îți dă mai des culoarea de care ai nevoie.",
+        "Pe telefon, țintește cu un deget mare și apasă TRAGE cu celălalt. Tunul îți urmează degetul, deci poți corecta ținta până în clipa focului."
+      ]
+    },
+    {
+      "h": "Mai multe jocuri arcade",
+      "p": [
+        "Alt clasic de care nu te mai desprinzi: sparge zidul în [[brick-breaker]] sau taie fructe în [[fruit-slice]]. Dacă vrei să-ți testezi memoria în locul ochiului, încearcă [[simon-says]]. Găsești toate jocurile rapide la [[cat:arcade|jocuri arcade]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Câte bule trebuie să potrivesc?",
+          "Trei sau mai multe de aceeași culoare care se ating. Două nu se sparg, bula doar se lipește de tablă."
+        ],
+        [
+          "Ce se întâmplă cu bulele rămase fără sprijin?",
+          "Cad. Orice bulă care nu mai e legată de tavan cade de pe tablă imediat după foc și aduce 10 puncte."
+        ],
+        [
+          "Când coboară tavanul?",
+          "După fiecare șase focuri care nu sparg nimic. Un foc reușit resetează numărătoarea, deci dacă spargi constant, tabla rămâne sus. Numărătoarea se vede sus, la „Coboară în”."
+        ],
+        [
+          "Pot trage cu săritură din pereți?",
+          "Da. Bula sare o dată din peretele stâng sau drept, iar linia punctată arată asta, deci poți ajunge la culorile din spatele altor bule."
+        ],
+        [
+          "Ce se întâmplă dacă bulele trec de linia roșie?",
+          "Jocul se termină imediat. Linia roșie punctată de jos e ultima limită: ajunge o singură atingere, chiar dacă erai gata să termini nivelul."
+        ],
+        [
+          "Câte culori sunt?",
+          "La început patru: roșu, albastru, verde și galben. De la nivelul trei apare a cincea, mov, iar tabla începe cu un rând mai mult."
+        ],
+        [
+          "Se salvează cel mai bun scor?",
+          "Da. Cel mai bun scor se salvează în acest browser, pe acest dispozitiv, și apare în partea de sus a ecranului și pe cardul de start."
+        ],
+        [
+          "Este acesta jocul oficial Bubble Shooter?",
+          "Nu. Sparge bule este jocul nostru, făcut pentru acest site în spiritul genului clasic. Nu are legătură cu proprietarii originalului și nu este aprobat de ei. Bubble Shooter este marca proprietarului său."
+        ]
+      ],
+      "h": "Întrebări"
+    }
+  ],
+  "nameNote": "Romanian name chosen from general knowledge; not checked against Romanian game portals."
+}

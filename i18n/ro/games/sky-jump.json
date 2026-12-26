@@ -1,0 +1,173 @@
+{
+  "title": "Salt spre cer",
+  "aka": [
+    "doodle jump",
+    "joc cu sărituri",
+    "sări pe platforme",
+    "sărituri fără sfârșit",
+    "joc în sus"
+  ],
+  "seoTitle": "Salt spre cer – sărituri fără sfârșit, gratis online",
+  "description": "Joacă Salt spre cer gratis: micul săritor sare singur, tu doar îl conduci. Pe platforme printre nori, cu arcuri tot mai sus. Cât de sus ajungi?",
+  "tagline": "Sari mai sus. Condu săritorul. Nu te uita în jos.",
+  "time": "1 min",
+  "lede": "Clasicul de buzunar, în browserul tău. Un mic săritor verde sare singur spre un cer senin, plin de nori, iar tu trebuie doar să-l conduci. Platformele verzi sunt sigure, cele albastre alunecă în lateral, cele maro se sfărâmă sub picioare, iar un arc te aruncă de două ori mai sus. La început e blând, cu platforme late și apropiate, dar cu cât urci, cu atât sunt mai departe una de alta. O singură ratare și câștigă gravitația.",
+  "controls": [
+    [
+      "Săgeată stânga / dreapta sau A / D",
+      "Condu săritorul în aer"
+    ],
+    [
+      "Trage cu degetul sau cu mouse-ul",
+      "Se mișcă spre degetul tău"
+    ],
+    [
+      "Butonul de pauză de sus",
+      "Pune urcarea pe pauză (se oprește și singură dacă schimbi fila)"
+    ],
+    [
+      "Butonul „Sari din nou”",
+      "Începe o urcare nouă"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cum se joacă Salt spre cer",
+      "p": [
+        "Apasă „Începe săriturile” și săritorul începe să sară pe cea mai joasă platformă. Sare singur, nu ai nimic de apăsat pentru asta. Condu-l la stânga și la dreapta cu săgețile (sau cu A și D) ori trage cu degetul sau cu mouse-ul, iar el se mișcă spre degetul tău. De cum aterizează pe o platformă zboară din nou în sus, deci treaba ta e să fii deasupra următoarei când cade.",
+        "Camera te urmează în sus, iar înălțimea devine puncte: unul la fiecare zece pixeli. Dacă ratezi și cazi sub marginea ecranului, urcarea s-a terminat. Recordul se salvează pe acest dispozitiv, deci mai e mereu unul de depășit."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Comenzi"
+    },
+    {
+      "h": "Platforme, arcuri și culori",
+      "p": [
+        "Sunt trei feluri de platforme. Cele verzi sunt solide și sigure, te poți baza pe ele. Cele albastre alunecă dintr-o parte în alta, deci trebuie să prinzi momentul și să țintești unde va fi platforma, nu unde e acum. Cele maro sunt crăpate: se sfărâmă la atingere și cazi prin ele, deci folosește-le doar când nu ai altceva.",
+        "Pe unele platforme verzi e un arc. Aterizează pe el și zbori cam de două ori mai sus decât de obicei, exact cum treci peste golurile mari de sus. Arcurile nu apar de la început, dar merită un ocol chiar dacă nu îți sunt în drum."
+      ],
+      "table": {
+        "head": [
+          "Platformă",
+          "Ce face"
+        ],
+        "rows": [
+          [
+            "🟢 Verde",
+            "Solidă și sigură, săritură normală"
+          ],
+          [
+            "🔵 Albastră",
+            "Alunecă în lateral, calculează aterizarea"
+          ],
+          [
+            "🟤 Maro",
+            "Se sfărâmă când aterizezi și cazi"
+          ],
+          [
+            "🌀 Arc",
+            "Te aruncă cam de două ori mai sus"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Rangurile cățărătorului",
+      "table": {
+        "head": [
+          "Rang",
+          "Puncte"
+        ],
+        "rows": [
+          [
+            "🌱 Primul hop",
+            "Sub 100"
+          ],
+          [
+            "🐸 Micul săritor",
+            "100–299"
+          ],
+          [
+            "☁️ Cățărător printre nori",
+            "300–599"
+          ],
+          [
+            "🚀 Rachetă spre cer",
+            "600–999"
+          ],
+          [
+            "💎 Zburător la înălțime",
+            "1.000–1.499"
+          ],
+          [
+            "👑 Campionul cerului",
+            "1.500 sau mai mult"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "De la o schiță pe telefon la fenomen",
+      "p": [
+        "Doodle Jump a fost lansat în 2009 de studioul croat Lima Sky, fondat de frații Igor și Marko Pusenjak. A fost unul dintre primele jocuri gândite special pentru telefon: personajul sare singur, iar tu îl conduci înclinând telefonul, deci se putea juca cu o mână, în autobuz, fără niciun buton.",
+        "A devenit unul dintre cele mai vândute jocuri mobile ale vremii lui, iar ideea simplă de a urca cât mai sus, săritură cu săritură, a fost reluată de nenumărate jocuri. Aici e aceeași idee: fără buton de săritură, doar condus, arcuri și un cer care se tot îndepărtează."
+      ]
+    },
+    {
+      "h": "Sfaturi ca să urci mai sus",
+      "ol": [
+        "Condu din timp. Săritorul e mereu în urcare sau în cădere, deci alege platforma următoare cât încă urci.",
+        "Folosește marginile ecranului. Săritorul care iese printr-o parte apare din cealaltă, deci la o platformă din stânga poți ajunge și prin dreapta.",
+        "Țintește mijlocul platformelor albastre. Se mișcă tot timpul, iar aproape de margine e ușor să ratezi.",
+        "Ia arcul chiar dacă nu îți e în drum. Te aruncă cam de două ori mai sus decât o săritură obișnuită și îți dă timp să găsești platforma următoare.",
+        "Urmărește liniile punctate de înălțime. Apar la fiecare 500 de puncte și îți arată cât de sus ai ajuns deja."
+      ]
+    },
+    {
+      "h": "Mai multe jocuri arcade",
+      "p": [
+        "Alt clasic de care nu te mai desprinzi: strecoară-te printre țevi în [[flying-bird]]. Dacă preferi să spargi în loc să urci, golește zidul în [[brick-breaker]]. Găsești toate jocurile rapide la [[cat:arcade|jocuri arcade]]."
+      ]
+    },
+    {
+      "h": "Întrebări",
+      "faq": [
+        [
+          "Cum mișc săritorul?",
+          "Cu săgețile stânga și dreapta (sau A și D) ori cu degetul sau mouse-ul pe joc. Se mișcă spre degetul tău, iar când iese printr-o parte a ecranului apare din cealaltă."
+        ],
+        [
+          "Trebuie să apăs ceva ca să sară?",
+          "Nu. Săritorul sare singur de fiecare dată când aterizează pe o platformă. Treaba ta e să-l conduci spre următoarea."
+        ],
+        [
+          "Ce înseamnă culorile platformelor?",
+          "Cele verzi sunt sigure și solide. Cele albastre alunecă dintr-o parte în alta. Cele maro se sfărâmă cum aterizezi și cazi prin ele, deci sunt ultima soluție."
+        ],
+        [
+          "Ce face arcul?",
+          "Arcul de pe o platformă te aruncă mult mai sus decât o săritură obișnuită, cam dublu. Prinde-l când platformele de sus sunt departe una de alta."
+        ],
+        [
+          "Ce se întâmplă dacă ratez o platformă?",
+          "Cazi. Dacă treci sub marginea ecranului, urcarea s-a terminat și vezi înălțimea, punctele și rangul."
+        ],
+        [
+          "Cum se numără punctele?",
+          "Un punct la fiecare zece pixeli urcați, deci 100 de puncte înseamnă cam o mie de pixeli. Recordul se salvează în acest browser, pe acest dispozitiv."
+        ],
+        [
+          "Pot pune jocul pe pauză?",
+          "Da. Apasă butonul de pauză de sus. Urcarea se oprește și singură dacă schimbi fila sau aplicația, deci nu cazi cât nu te uiți."
+        ],
+        [
+          "Este acesta jocul oficial Doodle Jump?",
+          "Nu. Salt spre cer este jocul nostru, făcut pentru acest site în spiritul genului clasic. Nu are legătură cu Lima Sky și nu este aprobat de acest studio. Doodle Jump este marca proprietarului său."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Romanian name chosen from general knowledge; not checked against Romanian game portals."
+}

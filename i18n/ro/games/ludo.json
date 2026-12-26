@@ -1,0 +1,137 @@
+{
+  "title": "Ludo",
+  "aka": [
+    "nu te supăra frate",
+    "ludo online",
+    "ludo cu prietenii",
+    "ludo cu calculatorul",
+    "joc cu pioni și zar"
+  ],
+  "seoTitle": "Ludo online cu prietenii – gratis, fără aplicație",
+  "description": "Joacă Ludo online cu prietenii: trimite un link și 2–4 jucători intră de pe telefonul lor, cu chat vocal. Fără aplicație. Sau joacă cu calculatorul.",
+  "tagline": "Dă un șase, ocolește tabla, adu toți pionii acasă.",
+  "time": "10–20 min",
+  "lede": "Jocul de societate cu care au crescut generații întregi, gratis în browserul tău. Aruncă zarul, scoate pionii cu un șase, aleargă în jurul tablei și adu-i pe toți patru acasă înaintea celorlalți. Cazi peste pionul unui adversar și îl trimiți în bază sau te adăpostești pe o stea, unde nimeni nu te atinge. Joacă împotriva calculatorului, cu unul sau trei adversari, sau dați telefonul din mână în mână între doi, trei ori patru prieteni. Se poate și online, fiecare pe telefonul lui, vorbind prin chat vocal.",
+  "controls": [
+    [
+      "Atinge zarul sau apasă Space",
+      "Aruncă zarul"
+    ],
+    [
+      "Atinge un pion care strălucește",
+      "Mută acel pion"
+    ],
+    [
+      "Tastele 1–4",
+      "Alege un pion de la tastatură"
+    ],
+    [
+      "P sau Esc",
+      "Pune jocul pe pauză"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cum se joacă Ludo",
+      "p": [
+        "Fiecare jucător are patru pioni care așteaptă în baza colorată din colțul tablei. Când îți vine rândul, arunci zarul. Ca să scoți un pion pe pătratul tău colorat de start ai nevoie de un 6; apoi fiecare aruncare mută un pion înainte cu atâtea pătrate, în sensul acelor de ceasornic, în jurul tablei.",
+        "După ce a ocolit tabla, pionul intră pe culoarul colorat spre centru. Câștigă primul jucător care își duce toți cei patru pioni în triunghiul de acasă, din mijloc."
+      ]
+    },
+    {
+      "h": "Comenzi",
+      "controls": true
+    },
+    {
+      "h": "Regulile acestui joc",
+      "ul": [
+        "Un 6 scoate un pion din bază și aduce mereu încă o aruncare.",
+        "Trei de 6 la rând și rândul tău se termină pe loc.",
+        "Dacă ajungi exact peste pionul unui adversar, îl capturezi: se întoarce în bază, iar tu mai arunci o dată.",
+        "Pătratele colorate de start și stelele gri sunt sigure. Acolo nimeni nu poate fi capturat.",
+        "Ca să ajungi acasă ai nevoie de numărul exact. Dacă aruncarea ar duce pionul dincolo de centru, nu poate muta.",
+        "Și un pion ajuns acasă aduce o aruncare în plus.",
+        "Dacă nu există nicio mutare, rândul trece la următorul jucător."
+      ]
+    },
+    {
+      "h": "Moduri de joc",
+      "dl": [
+        [
+          "Tu împotriva calculatorului",
+          "Joci cu roșu împotriva unui singur jucător controlat de calculator, galben, care stă în fața ta. Calculatorul joacă prudent: capturează când poate și își protejează pionii."
+        ],
+        [
+          "Tu împotriva a 3 calculatoare",
+          "Un joc întreg în patru culori, cu trei adversari controlați de calculator. Mai mulți pioni pe tablă înseamnă mai multe capturi și mai multă agitație."
+        ],
+        [
+          "2, 3 sau 4 jucători",
+          "Toți joacă pe același telefon, tabletă sau calculator și aruncă pe rând. Culoarea punctului de lângă mesaj arată cui îi vine rândul."
+        ],
+        [
+          "Online cu prietenii",
+          "Creează un link de invitație pentru 2, 3 sau 4 jucători și trimite-l prietenilor. Fiecare joacă pe telefonul sau calculatorul lui, iar din butonul de chat vocal de sus puteți vorbi."
+        ]
+      ]
+    },
+    {
+      "h": "Sfaturi ca să câștigi la Ludo",
+      "ol": [
+        "Scoate pionii cât mai devreme. Cu cât sunt mai mulți pe tablă, cu atât ai mai mult de ales la fiecare aruncare.",
+        "Nu te opri chiar în fața unui adversar. Un pion aflat la una-șase pătrate în fața lui poate fi capturat la aruncarea următoare.",
+        "Folosește pătratele sigure. Stelele și pătratele de start sunt locul ideal de așteptat.",
+        "Împarte riscul. Dacă alergi cu un singur pion, ceilalți rămân în bază chiar și atunci când dai un 6.",
+        "Capturează de câte ori poți, mai ales un pion care aproape a terminat turul. E cea mai scumpă pierdere pentru adversar.",
+        "Aproape de casă, gândește-te la numere exacte. Ține un pion la câteva pătrate de centru, ca să-ți folosească și aruncările mici."
+      ]
+    },
+    {
+      "h": "De unde vine Ludo",
+      "p": [
+        "Ludo vine din pachisi, un joc de întrecere jucat în India de multe secole, iar în curțile palatelor chiar pe table uriașe, cu oameni în loc de pioni. O versiune simplificată, cu zar și tablă pătrată, a fost brevetată în Anglia în 1896 sub numele Ludo, care în latină înseamnă „eu joc”.",
+        "Astăzi e unul dintre cele mai populare jocuri de societate din lume, mai ales în Asia de Sud, unde se joacă mult în familie și cu prietenii."
+      ]
+    },
+    {
+      "h": "Alte jocuri de încercat",
+      "p": [
+        "Alte jocuri de societate cu un prieten pe același ecran sunt [[four-in-a-row]] și [[tic-tac-toe]]. Mai multe jocuri pentru două persoane găsești la [[cat:two-player|jocuri în 2]], iar clasicele la [[cat:board|jocuri de societate]]."
+      ]
+    },
+    {
+      "h": "Întrebări",
+      "faq": [
+        [
+          "Pot juca Ludo cu prietenii?",
+          "Da. Alege „Joacă online”, creează un link de invitație și trimite-l prietenilor, ca fiecare să joace pe telefonul sau calculatorul lui. Sau alege 2, 3 ori 4 jucători și jucați pe rând pe un singur dispozitiv."
+        ],
+        [
+          "Putem vorbi în timpul jocului?",
+          "Da. Într-un joc online, apasă „Chat vocal” sus și permite microfonul. Vocea merge direct între dispozitivele voastre, gratuit, fără aplicație și fără cont, iar microfonul îl poți opri oricând."
+        ],
+        [
+          "Pot juca Ludo împotriva calculatorului?",
+          "Da. Alege un joc cu unul sau trei adversari controlați de calculator. Calculatorul îți capturează pionii când poate, deci fii atent."
+        ],
+        [
+          "Trebuie un 6 ca să încep?",
+          "Da. Un pion iese din bază doar când dai un 6, iar fiecare 6 aduce încă o aruncare."
+        ],
+        [
+          "Care pătrate sunt sigure?",
+          "Pătratele colorate de start și cele cu o stea gri. Un pion aflat pe un pătrat sigur nu poate fi capturat."
+        ],
+        [
+          "E gratuit Ludo aici?",
+          "Da. Joci Ludo gratis în browser pe orice telefon, tabletă sau calculator, fără descărcare și fără cont."
+        ],
+        [
+          "Este acesta jocul oficial Ludo King?",
+          "Nu. Este versiunea noastră a jocului tradițional de societate, făcută pentru acest site. Nu are legătură cu nicio aplicație de Ludo."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Romanians mostly know the game as \"Nu te supăra, frate\" (kept as the first aka); \"Ludo\" matches the online version. Not checked online."
+}
