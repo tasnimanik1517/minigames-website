@@ -1,0 +1,133 @@
+{
+  "title": "Bridge en Italian",
+  "aka": [
+    "bridge",
+    "bridge online",
+    "bridgen",
+    "contractbridge",
+    "gratis bridge spelen",
+    "bridge tegen de computer",
+    "bridgen met vrienden",
+    "kaartspel met vier"
+  ],
+  "seoTitle": "Bridge en Italian – Gratis kaartspellen met voicechat",
+  "description": "Speel gratis contractbridge of Italian: bied, kies troef en haal slagen met een partner. Tegen de computer of met maximaal 4 vrienden met voicechat.",
+  "tagline": "Twee kaartspellen met partners aan één tafel: bied, kies troef, haal slagen.",
+  "time": "5–10 min per spel",
+  "lede": "Twee klassieke kaartspellen met partners aan één rustige groene tafel. Bij Bridge bied je samen met je partner op een contract en probeer je de beloofde slagen te halen. Bij Italian zie je vijf kaarten, bied je hoeveel van de 13 slagen jullie halen, kies je troef en speel je de hele hand. Speel tegen de computer, of stuur een link en speel online met maximaal drie vrienden, ieder op zijn eigen telefoon of computer, terwijl jullie praten via de voicechat.",
+  "controls": [
+    [
+      "Klik op een kaart",
+      "Die kaart spelen (kaarten die je mag spelen zijn helder)"
+    ],
+    [
+      "Tik op een kaart en tik er nog eens op",
+      "Spelen op een telefoon of tablet"
+    ],
+    [
+      "Biedvenster",
+      "Kies een niveau en dan een kleur, of Pas"
+    ],
+    [
+      "Tab, daarna Enter",
+      "Een kaart kiezen en spelen met het toetsenbord"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Zo speel je Bridge",
+      "p": [
+        "Vier spelers vormen twee paren: jij en de speler tegenover je tegen de twee spelers links en rechts van je. Alle kaarten worden gedeeld, dus iedereen heeft er 13.",
+        "Eerst wordt er geboden. Elk bod zegt hoeveel slagen boven de zes jullie halen en welke kleur troef wordt, of NT voor zonder troef. Elk bod moet hoger zijn dan het vorige, en je kunt ook passen, doubleren of redoubleren. Passen er drie spelers achter elkaar, dan wordt het laatste bod het contract.",
+        "Dan volgt het spelen: de speler links van de leider komt uit, de partner van de leider legt zijn kaarten open als dummy en de leider speelt beide handen. Iedereen moet kleur bekennen als dat kan. De hoogste kaart van die kleur wint de slag, tenzij iemand troef speelt."
+      ]
+    },
+    {
+      "h": "Zo speel je Italian",
+      "p": [
+        "Italian is een slagenspel met partners dat in heel Zuid-Azië wordt gespeeld. Er wordt naar rechts rondgespeeld. Iedereen krijgt eerst vijf kaarten, en op basis daarvan begint het bieden.",
+        "De speler na de gever moet openen met minstens 7, het aantal van de 13 slagen dat zijn team belooft te halen. Om de beurt kan iedereen het bod verhogen of passen, en wie past doet niet meer mee met bieden. De hoogste bieder kiest troef, iedereen krijgt de andere acht kaarten en de bieder komt uit voor de eerste slag. Alle 13 slagen worden gespeeld."
+      ]
+    },
+    {
+      "h": "Besturing",
+      "controls": true
+    },
+    {
+      "h": "Puntentelling",
+      "dl": [
+        [
+          "Bridge",
+          "Elk spel wordt geteld als bij duplicate bridge: slagpunten voor het contract, premies voor een deelscore, manche, klein slem en groot slem, en strafpunten als een contract down gaat. Wie er kwetsbaar is, wisselt per spel in de volgorde van Chicago."
+        ],
+        [
+          "Italian",
+          "Haalt het biedende team minstens zoveel slagen als het bood, dan krijgt het dat aantal punten; zo niet, dan verliest het er evenveel. Het andere team moet minstens 5 slagen halen, anders verliest het 5 punten. Wie het eerst het doel haalt, 50 of 100 punten, wint het spel."
+        ]
+      ]
+    },
+    {
+      "h": "Spelvormen",
+      "dl": [
+        [
+          "Met de computer",
+          "Je speelt met een computerpartner tegen twee computerspelers. De computer biedt in een eenvoudige, natuurlijke stijl en speelt een verstandig spel."
+        ],
+        [
+          "Online met vrienden",
+          "Kies 2, 3 of 4 personen en stuur de uitnodigingslink. Iedereen speelt op zijn eigen apparaat en ziet alleen zijn eigen kaarten. De eerste twee mensen zijn partners en de computer neemt elke lege plaats in."
+        ],
+        [
+          "Voicechat",
+          "In een onlinespel kan iedereen aan tafel praten via de voicechat. Je browser vraagt één keer om de microfoon, en je kunt jezelf altijd dempen."
+        ]
+      ]
+    },
+    {
+      "h": "Tips",
+      "ol": [
+        "Tel bij Bridge eerst je honneurpunten: aas 4, heer 3, vrouw 2, boer 1. Met ongeveer 12 punten kun je openen.",
+        "Kom tegen een contract zonder troef uit met je langste kleur, en met de hoogste van een serie honneurs zoals H-V-B.",
+        "Kijk bij Italian hoeveel kaarten van één kleur je bij je eerste vijf hebt. Drie of meer van een kleur is goede troef.",
+        "Bied bij Italian niet over je partner heen zonder sterke hand. Een gemist bod kost jullie het volle bedrag.",
+        "Let op welke kaarten al weg zijn. Zijn de hoge kaarten van een kleur gespeeld, dan worden je kleinere kaarten in die kleur winnaars."
+      ]
+    },
+    {
+      "h": "Meer spellen om te proberen",
+      "p": [
+        "Voor nog een spel dat je online met vrienden en voicechat kunt spelen, probeer je [[ludo]]. Meer klassiekers vind je bij de [[cat:board|bordspellen]]."
+      ]
+    },
+    {
+      "h": "Vragen",
+      "faq": [
+        [
+          "Kan ik Bridge online met vrienden spelen?",
+          "Ja. Kies Online spelen, geef aan hoeveel mensen meedoen en stuur ze de link. Iedereen speelt op zijn eigen telefoon of computer en de computer vult lege plaatsen op."
+        ],
+        [
+          "Kunnen we praten terwijl we spelen?",
+          "Ja. Onlinespellen hebben voicechat voor maximaal vier personen. Het werkt het best met een stabiele wifi- of mobiele verbinding."
+        ],
+        [
+          "Kan ik tegen de computer spelen?",
+          "Ja. Kies Speel met de computer. Je krijgt een computerpartner en twee computertegenstanders en kunt meteen beginnen."
+        ],
+        [
+          "Wat is Italian?",
+          "Een kaartspel met partners uit Zuid-Azië. Je biedt 7 tot 13 slagen nadat je vijf kaarten hebt gezien, de hoogste bieder kiest troef, en het team dat als eerste 50 of 100 punten heeft, wint."
+        ],
+        [
+          "Wordt mijn score bewaard?",
+          "Tegen de computer wordt de tussenstand van het lopende spel in je browser bewaard, zodat je later verder kunt."
+        ],
+        [
+          "Is het gratis?",
+          "Ja. Beide spellen zijn gratis in je browser op elke telefoon, tablet of computer, zonder iets te downloaden of een account te maken."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Dutch name chosen from general knowledge; not checked against Dutch game portals."
+}

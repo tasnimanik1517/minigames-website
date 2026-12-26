@@ -1,0 +1,135 @@
+{
+  "title": "Edelstenen op een rij",
+  "aka": [
+    "gem match",
+    "drie op een rij spel",
+    "match 3",
+    "juwelen spel",
+    "bejeweled",
+    "spel zoals candy crush"
+  ],
+  "seoTitle": "Edelstenen op een rij – match 3-puzzelspel, gratis",
+  "description": "Speel gratis Edelstenen op een rij: wissel buurstenen en maak er drie of meer op een rij. 60 seconden op de klok en kettingreacties vermenigvuldigen je punten.",
+  "tagline": "Zestig seconden. Zes edelstenen. Hoeveel combinaties maak jij?",
+  "time": "1 min",
+  "lede": "Zes kleuren, zes vormen, zestig seconden. Wissel twee buurstenen om er drie of meer dezelfde op een rij te krijgen en ze verdwijnen, de stenen erboven zakken en er vallen nieuwe in. Maken die ook weer een combinatie, dan worden je punten vermenigvuldigd. Het is de simpelste regel van alle puzzelspellen en het moeilijkst om mee te stoppen: nog één wissel, nog één ketting, nog één record.",
+  "controls": [
+    [
+      "Klik op een edelsteen en dan op zijn buur",
+      "De twee stenen wisselen"
+    ],
+    [
+      "Sleep een edelsteen",
+      "Wisselen in de richting waarin je sleept"
+    ],
+    [
+      "Pijltjestoetsen",
+      "De cursor verplaatsen; Enter kiest een steen, daarna wisselt een pijltjestoets hem"
+    ],
+    [
+      "Knop Hint",
+      "Laat een wissel oplichten die een combinatie maakt"
+    ],
+    [
+      "Pauzeknop bovenaan",
+      "De timer van 60 seconden pauzeren (die pauzeert ook vanzelf als je van tabblad wisselt)"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Zo speel je Edelstenen op een rij",
+      "p": [
+        "Druk op Spelen en de klok loopt: 60 seconden. Klik op een edelsteen en dan op een buur om ze te wisselen, of sleep een steen gewoon de kant op die je wilt. Liggen er daarna drie of meer stenen van dezelfde kleur op een rij of in een kolom, dan verdwijnen ze en scoor je. Levert het niets op, dan wisselen de stenen meteen terug, dus een foute gok kost je alleen een moment.",
+        "Gevonden stenen verdwijnen en alles erboven zakt, waardoor er vaak vanzelf een tweede combinatie ontstaat. Zulke kettingreacties, ofwel cascades, vermenigvuldigen je punten: met een gelukkig bord kan één wissel een hele reeks opleveren. Staat de timer op nul, dan is je score definitief."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Besturing"
+    },
+    {
+      "h": "Zo werkt de puntentelling",
+      "p": [
+        "Elke steen die je wegspeelt is 10 punten waard, vermenigvuldigd met de cascade waar hij bij hoort: de eerste combinatie van een wissel telt ×1, de kettingreactie erna ×2, de volgende ×3, enzovoort. Langere combinaties spelen meer stenen tegelijk weg, dus vier op een rij levert meer op dan drie. En een cascade voorbereiden is veel meer waard dan de eerste combinatie pakken die je ziet.",
+        "Een wissel die niets oplevert kost geen punten, en er zit geen limiet op hints: de knop Hint laat altijd een wissel zien die werkt. Alleen de tijd raakt op, dus gebruik hem om te combineren, niet om te staren."
+      ],
+      "table": {
+        "head": [
+          "Wat er gebeurt",
+          "Punten"
+        ],
+        "rows": [
+          [
+            "Elke steen, eerste combinatie",
+            "10"
+          ],
+          [
+            "Elke steen, tweede cascade",
+            "20"
+          ],
+          [
+            "Elke steen, derde cascade",
+            "30"
+          ],
+          [
+            "Vier op een rij",
+            "40 of meer, voor de cascadebonus"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Van Bejeweled naar Candy Crush",
+      "p": [
+        "Het idee van drie op een rij is ouder dan de smartphone. In Shariki, een DOS-spel uit 1994, wisselden spelers al stenen op een rooster, maar het was Bejeweled, in 2001 uitgebracht door PopCap Games, dat er een van de meest gespeelde puzzelvormen ter wereld van maakte. De regel was precies deze: wissel buren, maak er drie, zie ze knappen.",
+        "Candy Crush Saga, in 2012 uitgebracht door King, bracht hetzelfde idee naar telefoons met een timer, een maximum aantal zetten en een kaart met honderden levels, en werd een van de best verdienende mobiele spellen ooit. Deze versie houdt het bij de oorspronkelijke geest: één bord, één minuut, en alleen de score telt."
+      ]
+    },
+    {
+      "h": "Tips voor een hogere score",
+      "ol": [
+        "Zoek de cascade, niet de combinatie. Een wissel die stenen in een tweede combinatie laat vallen telt dubbel, een derde telt driedubbel.",
+        "Combineer eerst onderaan het bord. Edelstenen vallen van boven, dus een lage combinatie schudt meer van het bord door elkaar dan een hoge.",
+        "Vier op een rij speelt vier stenen weg en start vaak een cascade: bijna altijd meer waard dan twee losse drietallen.",
+        "Gebruik de knop Hint als het bord dood lijkt. Die vindt in een oogwenk een wissel die werkt en kost geen punten.",
+        "Zijn er minder dan 15 seconden over, jaag dan niet meer op cascades en pak elke combinatie die je ziet. Een kleine die je maakt is beter dan een grote die je niet haalt."
+      ]
+    },
+    {
+      "h": "Meer puzzelspellen",
+      "p": [
+        "Schuif je liever dan dat je wisselt, jaag dan op de tegel 2048 in [[2048]]. Voor een rustiger zoekspel zonder timer draai je paren om in [[memory-match]]. Alle puzzels vind je bij [[cat:puzzle|puzzelspellen]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Wat gebeurt er als mijn wissel niets oplevert?",
+          "Niets ergs. De twee stenen wisselen meteen terug, je score verandert niet en de klok loopt door. Een foute gok kost geen punten."
+        ],
+        [
+          "Wat is een cascade?",
+          "Als weggespeelde stenen plaatsmaken voor nieuwe en die vanzelf een combinatie vormen. De eerste combinatie van een wissel telt ×1, de cascade erna ×2, dan ×3, enzovoort."
+        ],
+        [
+          "Wat als er geen zetten meer zijn?",
+          "Dan schudt het bord zichzelf en speel je verder. Je zit nooit vast met een dood bord."
+        ],
+        [
+          "Hoelang duurt een ronde?",
+          "60 seconden. De klok bovenaan telt af en wordt rood in de laatste tien seconden. Bij nul eindigt de ronde zoals het bord er dan bij staat."
+        ],
+        [
+          "Wordt mijn beste score bewaard?",
+          "Ja. Je beste score wordt in deze browser op dit apparaat bewaard en staat bovenaan het scherm en op de startkaart."
+        ],
+        [
+          "Kan ik de timer pauzeren?",
+          "Ja. Gebruik de pauzeknop bovenaan. Het spel pauzeert ook vanzelf als je naar een ander tabblad of een andere app gaat, dus de klok loopt nooit terwijl je niet kijkt."
+        ]
+      ],
+      "h": "Vragen"
+    }
+  ],
+  "nameNote": "Dutch name chosen from general knowledge; not checked against Dutch game portals."
+}

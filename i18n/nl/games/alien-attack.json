@@ -1,0 +1,171 @@
+{
+  "title": "Alienaanval",
+  "aka": [
+    "space invaders",
+    "space invaders spel",
+    "aliens schieten spel",
+    "ruimteschietspel",
+    "ufo spel",
+    "retro schietspel",
+    "klassiek arcadespel"
+  ],
+  "seoTitle": "Alienaanval – Gratis retro ruimteschietspel online",
+  "description": "Speel gratis Alienaanval: beweeg je kanon, schiet de dalende aliens neer en laat ze niet landen. Drie levens, eindeloze golven en een bonus-ufo.",
+  "tagline": "Een retro schietspel: knal de aliens neer voordat ze landen.",
+  "time": "2 min",
+  "lede": "De arcadeklassieker uit 1978, in je browser. Rijen pixelinvaders marcheren van boven naar beneden, stappen opzij en zakken steeds verder, en alleen jouw kleine groene kanon staat tussen hen en de aarde. Schiet ze allemaal neer om de golf op te ruimen, maar de volgende komt sneller terug, en soms schiet er bovenin een rode ufo voorbij die 100 punten waard is. Je hebt drie levens, dus zorg dat elk schot telt.",
+  "controls": [
+    [
+      "← → of A / D, of slepen op het bord",
+      "Je kanon bewegen"
+    ],
+    [
+      "Space, of de knop VUUR",
+      "Schieten"
+    ],
+    [
+      "Pauzeknop bovenaan",
+      "Het spel pauzeren (het pauzeert ook vanzelf als je van tabblad wisselt)"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Zo speel je Alienaanval",
+      "p": [
+        "Druk op Begin met verdedigen en de invaders komen in beweging. Verplaats je kanon met de pijltjestoetsen of door over het bord te slepen, en druk op Space of tik op VUUR om te schieten. Elke kogel vliegt omhoog en vernietigt één invader. De invaders stappen samen opzij, zakken een rij zodra ze de rand raken en schieten terug.",
+        "Je hebt drie levens. Een alienkogel die je kanon raakt kost een leven, en bereikt een invader de groene grondlijn, dan is het spel meteen voorbij. Schiet alle invaders neer om de golf af te maken: je krijgt een bonus van 100 punten en er komt een snellere golf voor in de plaats."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Besturing"
+    },
+    {
+      "h": "Punten",
+      "p": [
+        "Niet elke invader is evenveel waard. De kleine inktvis bovenaan levert het meest op, de krabben in het midden 20 en de grote octopussen onderaan 10. De rode ufo die soms bovenin langsvliegt is 100 punten waard: schiet erop zodra je hem ziet."
+      ],
+      "table": {
+        "head": [
+          "Doelwit",
+          "Punten"
+        ],
+        "rows": [
+          [
+            "👾 Inktvis (bovenste rij)",
+            "30"
+          ],
+          [
+            "🦀 Krab (middelste rijen)",
+            "20"
+          ],
+          [
+            "🐙 Octopus (onderste rijen)",
+            "10"
+          ],
+          [
+            "🛸 Rode ufo",
+            "100"
+          ],
+          [
+            "🏆 Bonus voor een lege golf",
+            "100"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Rangen",
+      "table": {
+        "head": [
+          "Rang",
+          "Punten"
+        ],
+        "rows": [
+          [
+            "🚀 Eerste schot",
+            "Minder dan 100"
+          ],
+          [
+            "👾 Invaderjager",
+            "100 tot 299"
+          ],
+          [
+            "🛡️ Verdediger van de aarde",
+            "300 tot 599"
+          ],
+          [
+            "🏆 Ruimteheld",
+            "600 tot 999"
+          ],
+          [
+            "💎 Bewaker van de melkweg",
+            "1.000 tot 1.499"
+          ],
+          [
+            "👑 Alienkampioen",
+            "1.500 of meer"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Het spel dat een rage begon",
+      "p": [
+        "Space Invaders werd in 1978 in Japan uitgebracht door Taito en ontworpen door Tomohiro Nishikado. Het was een van de eerste schietspellen met een vast scherm vol vijanden die als groep bewogen, en het werd een fenomeen: speelhallen stonden vol met de kasten, en het verhaal gaat dat er in Japan een tekort aan munten van 100 yen ontstond omdat spelers ze allemaal in de machines stopten.",
+        "Nishikado bouwde het spel op hardware die zoveel figuren nauwelijks kon bewegen, en de beroemde versnelling was een toevalstreffer: hoe meer invaders je neerschiet, hoe minder de processor hoeft te tekenen, dus de overlevenden gaan sneller. Dat gedrag zit hier ook in: de laatste paar invaders van een golf zijn de snelste en de gevaarlijkste."
+      ]
+    },
+    {
+      "h": "Tips om de aarde te verdedigen",
+      "ol": [
+        "Schiet eerst de onderste rijen neer. Die invaders zijn het dichtst bij een landing, en een lege kolom geeft vrij schot op de rijen erboven.",
+        "Blijf onder een gat staan, niet onder een kolom. Alienkogels komen van de laagste invader in elke kolom, dus onder een leeggeschoten kolom sta je het veiligst.",
+        "Maak gebruik van de randen. De invaders zakken een rij als ze een rand raken, dus laat ze maar marcheren: elke bocht brengt ze lager, en je schoten worden makkelijker naarmate de formatie smaller wordt.",
+        "Let op de ufo. Hij schiet snel voorbij en is 100 punten waard, meer dan drie inktvissen, maar ga hem nooit zo ver achterna dat je in een kogel loopt.",
+        "Richt, ga niet in het wilde weg schieten. Er kunnen maar drie van je kogels tegelijk in beeld zijn. Wacht tot er een invader voor je kanon komt en vuur dan.",
+        "Op een telefoon stuur je met de ene duim en tik je met de andere op VUUR. Het kanon volgt je vinger, dus je kunt blijven bewegen terwijl je schiet."
+      ]
+    },
+    {
+      "h": "Meer arcadespellen",
+      "p": [
+        "Voor nog zo’n snelle klassieker waar je steeds opnieuw aan begint, sla je stenen kapot in [[brick-breaker]] of mep je mollen in [[whack-a-mole]]. Vlieg je liever dan je schiet, fladder dan door de pijpen in [[flying-bird]]. Alle snelle spellen staan bij de [[cat:arcade|arcadespellen]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Hoe beweeg en schiet ik?",
+          "Beweeg met pijltje links en rechts of met A en D, of sleep je vinger over het bord. Druk op Space, of tik op de gele knop VUUR, om te schieten."
+        ],
+        [
+          "Hoeveel levens krijg ik?",
+          "Drie. Een alienkogel die je kanon raakt kost een leven, en het kanon komt terug met een kort moment van bescherming, zodat je niet twee keer meteen geraakt wordt."
+        ],
+        [
+          "Wat gebeurt er als de invaders de onderkant bereiken?",
+          "Dan is het spel meteen voorbij, ook als je nog levens hebt. De groene lijn onderaan is de laatste verdedigingslinie."
+        ],
+        [
+          "Waarom gaan de invaders sneller?",
+          "Dat hebben ze altijd gedaan. Hoe meer invaders je vernietigt, hoe minder er hoeven te bewegen, dus de overlevenden stappen sneller, en elke nieuwe golf begint sneller dan de vorige."
+        ],
+        [
+          "Hoeveel is de rode ufo waard?",
+          "100 punten. Hij vliegt af en toe snel bovenlangs. Schiet zodra je vrij schot hebt."
+        ],
+        [
+          "Wordt mijn beste score bewaard?",
+          "Ja. Je beste score wordt in deze browser op dit apparaat bewaard en staat bovenaan het scherm en op de startkaart."
+        ],
+        [
+          "Is dit de officiële Space Invaders?",
+          "Nee. Alienaanval is ons eigen spel, gemaakt voor deze site en geïnspireerd op een klassiek genre. Het is niet verbonden aan of goedgekeurd door Taito. Space Invaders is een handelsmerk van de eigenaar."
+        ]
+      ],
+      "h": "Vragen"
+    }
+  ],
+  "nameNote": "Dutch name chosen from general knowledge; not checked against Dutch game portals."
+}

@@ -1,0 +1,137 @@
+{
+  "title": "Mollen meppen",
+  "aka": [
+    "whack a mole",
+    "mollen slaan spel",
+    "mol meppen",
+    "sla de mol",
+    "kermisspel mollen"
+  ],
+  "seoTitle": "Mollen meppen – speel de kermisklassieker gratis online",
+  "description": "Speel gratis Mollen meppen: 30 seconden lang duiken mollen op uit negen gaten. Tik ze aan voordat ze wegduiken en verbeter je record terwijl ze versnellen.",
+  "tagline": "Dertig seconden. Negen gaten. Hoeveel mollen mep jij?",
+  "time": "1 min",
+  "lede": "De kermisklassieker, in je browser. Mollen duiken op uit negen gaten, grijnzen naar je en duiken weer weg, en jij hebt 30 seconden om er zoveel mogelijk te meppen. Het begint rustig en eindigt in een waas: in de laatste seconden blijft een mol nog geen halve seconde boven, en er kunnen er twee tegelijk zijn. Je beste score wordt bewaard, dus er is altijd nog een mol te verslaan.",
+  "controls": [
+    [
+      "Tik of klik op een mol",
+      "Hem meppen voor één punt"
+    ],
+    [
+      "Tik of klik op een leeg gat",
+      "Niets ergs, het telt alleen als misser"
+    ],
+    [
+      "Pauzeknop bovenaan",
+      "De ronde pauzeren (die pauzeert ook vanzelf als je van tabblad wisselt)"
+    ],
+    [
+      "Knop Opnieuw spelen",
+      "Een nieuwe ronde van 30 seconden beginnen"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Zo speel je Mollen meppen",
+      "p": [
+        "Druk op Begin met meppen en let op de gaten. Een mol duikt op uit een willekeurig gat en blijft even boven, in het begin nog geen seconde. Tik of klik erop voordat hij wegduikt en je krijgt één punt. Tik je op een leeg gat, dan is er niets aan de hand: geen straf en geen tijdverlies, het telt alleen als misser als aan het eind je precisie wordt berekend.",
+        "De ronde duurt 30 seconden, te zien bovenaan het scherm. Is de tijd om, dan zie je hoeveel mollen je hebt geraakt, je precisie, hoeveel er ontsnapten en een badge voor je score. Verbeter je je record, dan wordt het nieuwe op dit apparaat bewaard."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Besturing"
+    },
+    {
+      "h": "Zo wordt de ronde sneller",
+      "p": [
+        "In het begin blijft een mol ongeveer 950 milliseconden boven, bijna een hele seconde, en is er nooit meer dan één tegelijk. Hoe langer de ronde duurt, hoe korter dat wordt, tot een mol tegen het eind minder dan 500 milliseconden boven blijft, met maar een korte pauze voor de volgende.",
+        "Na ongeveer 12 seconden wachten de mollen niet meer op elkaar: er kunnen er twee tegelijk boven zijn, in verschillende gaten, en jij kiest welke je eerst pakt. In de laatste vijf seconden wordt de klok rood en de laatste drie tikken hoorbaar, dus houd je vinger klaar en je ogen op de middelste gaten, vanwaar je de hoeken het snelst bereikt."
+      ]
+    },
+    {
+      "h": "Mepbadges",
+      "table": {
+        "head": [
+          "Badge",
+          "Geraakte mollen"
+        ],
+        "rows": [
+          [
+            "🌱 Zaailing",
+            "Minder dan 10"
+          ],
+          [
+            "🐾 Mollenspotter",
+            "10 tot 14"
+          ],
+          [
+            "🔨 Handige mepper",
+            "15 tot 19"
+          ],
+          [
+            "⚡ Vlugge handen",
+            "20 tot 24"
+          ],
+          [
+            "🏆 Mollenmeester",
+            "25 tot 29"
+          ],
+          [
+            "👑 Mollenmepkampioen",
+            "30 of meer"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Van de kermis naar de browser",
+      "p": [
+        "Mollen meppen begon als apparaat op de kermis en in de speelhal. In Japan stond er halverwege de jaren 1970 al een kast waarop je mollen sloeg, en in 1976 bouwde Aaron Fechter van Creative Engineering in Florida de Amerikaanse versie. Zijn machine, met een zachte hamer en mollen die uit een rij gaten opdoken, verspreidde zich over kermissen en speelhallen in de hele wereld.",
+        "Het spel gaf het Engels een uitdrukking: een probleem is als whack-a-mole wanneer het op een andere plek weer opduikt zodra je het ergens oplost. De mollen hier zijn van pixels in plaats van mechaniek en je vinger is de hamer, maar het gevoel is hetzelfde als waar spelers al sinds 1976 achteraan zitten."
+      ]
+    },
+    {
+      "h": "Tips om meer mollen te meppen",
+      "ol": [
+        "Richt je ogen op het middelste gat en houd het hele veld in de gaten. Beweging aan de randen zie je sneller vanuit je ooghoeken dan door naar één gat te staren.",
+        "Houd je vinger of muis vlak boven het veld, klaar om te bewegen, in plaats van op het scherm of bureau.",
+        "Beweeg in rechte lijnen van gat naar gat en tik vastberaden. Wild zwaaien schiet voorbij de mol en verspilt het moment dat hij boven is.",
+        "Zijn er twee mollen boven, mep dan de eerste: die duikt als eerste weer weg.",
+        "Houd je telefoon in één hand en tik met een vinger van de andere. Eén duim moet te ver reiken."
+      ]
+    },
+    {
+      "h": "Meer arcadespellen",
+      "p": [
+        "Wil je je reflexen nog eens testen? Kijk hoe snel je tikt als het signaal komt in de [[reaction-time-test]]. Stuur je liever dan dat je mept, eet dan eieren en word langer in het klassieke [[snake]]. Alle snelle spellen vind je bij [[cat:arcade|arcadespellen]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Wat gebeurt er als ik op een leeg gat tik?",
+          "Niets ergs. Er is geen straf en de klok loopt gewoon door. De tik telt als misser en beïnvloedt alleen je precisie op het uitslagscherm."
+        ],
+        [
+          "Hoelang duurt een ronde?",
+          "30 seconden. De klok bovenaan telt af, wordt rood in de laatste vijf seconden, en bij nul eindigt de ronde zoals hij er dan bij staat."
+        ],
+        [
+          "Worden de mollen echt sneller?",
+          "Ja. Een mol blijft in het begin ongeveer 950 milliseconden boven en tegen het eind minder dan 500, en na ongeveer 12 seconden kunnen er twee mollen tegelijk boven zijn."
+        ],
+        [
+          "Wordt mijn beste score bewaard?",
+          "Ja. Je beste score wordt in deze browser op dit apparaat bewaard en staat bovenaan het scherm en op de startkaart."
+        ],
+        [
+          "Kan ik de ronde pauzeren?",
+          "Ja. Gebruik de pauzeknop bovenaan. De ronde pauzeert ook vanzelf als je naar een ander tabblad of een andere app gaat, dus de klok loopt nooit terwijl je niet kijkt."
+        ]
+      ],
+      "h": "Vragen"
+    }
+  ],
+  "nameNote": "Dutch name chosen from general knowledge; not checked against Dutch game portals."
+}

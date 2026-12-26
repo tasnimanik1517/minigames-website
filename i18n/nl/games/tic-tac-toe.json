@@ -1,0 +1,106 @@
+{
+  "title": "Boter, kaas en eieren",
+  "aka": [
+    "boter kaas en eieren",
+    "tic tac toe",
+    "oxo",
+    "kruisje rondje",
+    "boter kaas eieren online"
+  ],
+  "seoTitle": "Boter, kaas en eieren – online tegen computer of vriend",
+  "description": "Speel gratis Boter, kaas en eieren tegen de computer (Makkelijk, Gemiddeld of onverslaanbaar Moeilijk), online met een link of samen op één apparaat.",
+  "tagline": "Drie op een rij wint. Kun jij Moeilijk verslaan?",
+  "time": "1 min",
+  "lede": "Boter, kaas en eieren tegen een computer met drie moeilijkheidsgraden, of tegen een vriend op hetzelfde scherm. Moeilijk verliest nooit, dus gelijkspel is al winst.",
+  "controls": [
+    [
+      "Klik of tik",
+      "Je teken plaatsen"
+    ],
+    [
+      "1 tot 9",
+      "In een vak plaatsen (1 is linksboven)"
+    ],
+    [
+      "Pijltjestoetsen, daarna Enter",
+      "Van vak naar vak gaan en plaatsen"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Regels",
+      "p": [
+        "Spelers zetten om de beurt hun teken, X of O, in een rooster van 3×3. Wie als eerste drie op een rij heeft, horizontaal, verticaal of diagonaal, wint. Zijn alle negen vakken vol zonder rij, dan is de ronde gelijkspel.",
+        "In deze versie ben jij X tegen de computer. De eerste zet wisselt elke ronde, dus soms begint de computer."
+      ]
+    },
+    {
+      "h": "Besturing",
+      "controls": true
+    },
+    {
+      "h": "Zo verlies je nooit",
+      "p": [
+        "Perfect gespeeld eindigt Boter, kaas en eieren altijd in gelijkspel. Loop bij elke zet deze lijst af en neem de eerste die van toepassing is:"
+      ],
+      "ol": [
+        "Win: heb je er twee op een rij en is het derde vak vrij, neem het.",
+        "Blokkeer: heeft je tegenstander er twee op een rij, neem dan het derde vak.",
+        "Vork: doe een zet die twee rijen van twee tegelijk maakt. Er kan er maar één worden geblokkeerd.",
+        "Voorkom een vork: kan je tegenstander er volgende beurt een maken, houd dat tegen, het liefst door zelf twee op een rij te maken zodat hij moet reageren.",
+        "Neem het midden.",
+        "Zit je tegenstander in een hoek, neem dan de hoek ertegenover.",
+        "Neem een vrije hoek.",
+        "Neem een vrij vak aan de zijkant."
+      ]
+    },
+    {
+      "h": "Moeilijkheidsgraden",
+      "dl": [
+        [
+          "Makkelijk",
+          "Vooral willekeurig. Ziet soms een winnende zet en blokkeert zelden die van jou. Goed om te leren en voor jonge spelers."
+        ],
+        [
+          "Gemiddeld",
+          "Pakt de winst als hij die ziet en blokkeert meestal je rijen, maar is te vangen met een vork."
+        ],
+        [
+          "Moeilijk",
+          "Bekijkt elk mogelijk spelverloop voordat hij zet en verliest dus nooit. Jouw doel is gelijkspel."
+        ]
+      ]
+    },
+    {
+      "h": "Een heel oud spel",
+      "p": [
+        "Spellen met drie op een rij bestaan al lang. In het Romeinse Rijk speelde men een versie met de naam terni lapilli, en in Groot-Brittannië heet het spel noughts and crosses.",
+        "In 1952 werd aan de universiteit van Cambridge een versie met de naam OXO geprogrammeerd op de EDSAC-computer. Het is een van de allereerste videospellen."
+      ]
+    },
+    {
+      "h": "Meer spellen om te proberen",
+      "p": [
+        "Klaar voor een groter bord? Bij [[tic-tac-toe-4x4-4-in-a-row]] speel je hetzelfde spel op een rooster van 4×4 en win je met vier op een rij. Speel met een vriend op één scherm ook [[rock-paper-scissors]], of om de beurt [[memory-match]]. Meer spellen voor twee staan bij [[cat:two-player|spellen voor 2 spelers]] en meer denkspellen bij [[cat:strategy|strategiespellen]]."
+      ]
+    },
+    {
+      "h": "Vragen",
+      "faq": [
+        [
+          "Hoe speel ik met een vriend?",
+          "Op twee manieren. Om online te spelen tik je onder het bord op Online spelen en stuur je de link naar je vriend: het spel begint zodra die de link opent, en jullie kunnen samen ronde na ronde spelen. Om één apparaat te delen open je de opties en kies je 2 spelers. X begint, daarna O."
+        ],
+        [
+          "Wat is de beste eerste zet?",
+          "Het midden, en daarna een hoek. Die geven je de meeste manieren om drie op een rij te maken."
+        ],
+        [
+          "Wordt mijn score bewaard?",
+          "Ja. Winst, verlies en gelijkspel worden op je apparaat bijgehouden, apart voor elke spelvorm en moeilijkheidsgraad."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "The usual name in the Netherlands (Boter, kaas en eieren); Belgians also say OXO or tic tac toe. From general knowledge, not checked online."
+}

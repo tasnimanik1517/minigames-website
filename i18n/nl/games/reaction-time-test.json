@@ -1,0 +1,163 @@
+{
+  "title": "Reactietest",
+  "aka": [
+    "reactiesnelheid test",
+    "reactietijd test",
+    "reflextest",
+    "reactietijd meten",
+    "reaction time test"
+  ],
+  "seoTitle": "Reactietest – hoe snel zijn jouw reflexen?",
+  "description": "Gratis reactietest: wacht op het groene scherm, vijf rode startlichten of een piep en tik zo snel je kunt. Vijf pogingen, gemiddelde in milliseconden.",
+  "tagline": "Wacht… wacht nog even… tik!",
+  "time": "1 min",
+  "lede": "Deze gratis reactietest meet in milliseconden hoe snel je reageert. Wacht op het signaal en tik zodra het komt. Doe dat vijf keer en je krijgt je gemiddelde, plus een badge van Slaperige luiaard tot Bliksem. Test jezelf met een kleurwissel, een rij rode startlichten of een piep, en ontdek of je ogen of je oren sneller zijn.",
+  "controls": [
+    [
+      "Tik of klik op het grote vlak",
+      "Een poging beginnen en dan op het signaal reageren"
+    ],
+    [
+      "Space of Enter",
+      "Werkt net als een tik"
+    ],
+    [
+      "Signaalknop bovenaan",
+      "Wisselen tussen kleur, startlichten en geluid"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Zo werkt de reactietest",
+      "p": [
+        "Tik op het vlak om een poging te beginnen. Het wordt rood en je wacht. Na een willekeurige pauze komt het signaal en tik je zo snel je kunt. De tijd tussen het signaal en je tik is je reactietijd voor die poging, gemeten in milliseconden, oftewel duizendsten van een seconde.",
+        "Tik je te vroeg, dan telt de poging niet: je ziet ‘Te vroeg!’ en probeert het gewoon opnieuw. Een tik minder dan een tiende seconde na het signaal telt ook niet, want zo snel reageert niemand, dus dat moet een gok zijn. Na vijf goede pogingen zie je je gemiddelde, je snelste poging en je badge. De wachttijd is elke keer anders, tussen ongeveer anderhalve en bijna vijf seconden, dus gokken helpt niet."
+      ]
+    },
+    {
+      "h": "Besturing",
+      "controls": true
+    },
+    {
+      "h": "Drie manieren om jezelf te testen",
+      "dl": [
+        [
+          "🟢 Kleur",
+          "De klassieke test. Het rode vlak wordt felgroen en jij tikt. De kleur verandert in één schermbeeld, zonder overgang, dus zo plotseling als het kan."
+        ],
+        [
+          "🚦 Startlichten",
+          "Vijf paar rode lampen gaan één voor één aan en gaan na een willekeurige pauze allemaal tegelijk uit. Reageer op het uitgaan, net als coureurs bij de start van een autorace."
+        ],
+        [
+          "👂 Geluid",
+          "Het vlak blijft gelijk en je luistert naar een piep. Zet eerst je geluid aan. Zo zie je hoe je gehoor het doet vergeleken met je ogen."
+        ]
+      ]
+    },
+    {
+      "h": "Reactiebadges",
+      "p": [
+        "Je badge hangt af van het gemiddelde van je vijf pogingen. Elk signaal heeft een eigen beste score, dus je kunt in alle drie een betere badge proberen te halen."
+      ],
+      "table": {
+        "head": [
+          "Badge",
+          "Gemiddelde reactietijd"
+        ],
+        "rows": [
+          [
+            "⚡ Bliksem",
+            "Minder dan 170 ms"
+          ],
+          [
+            "🐍 Bijtende slang",
+            "170 tot 199 ms"
+          ],
+          [
+            "🐸 Vliegenvangende kikker",
+            "200 tot 239 ms"
+          ],
+          [
+            "🐱 Springende kat",
+            "240 tot 279 ms"
+          ],
+          [
+            "🐶 Speelse puppy",
+            "280 tot 329 ms"
+          ],
+          [
+            "🐨 Knusse koala",
+            "330 tot 399 ms"
+          ],
+          [
+            "🦥 Slaperige luiaard",
+            "400 ms of meer"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Wat is een goede reactietijd?",
+      "p": [
+        "Laboratoriumonderzoek naar eenvoudige reactietijd, waarbij je met één beweging op één verwacht signaal reageert, vindt bij jongvolwassenen meestal gemiddelden van zo’n 200 tot 250 milliseconden op licht. De meeste mensen reageren iets sneller op een geluid dan op licht, en dat kun je zelf nagaan met de geluidstest.",
+        "Reactietijden zijn meestal het snelst aan het eind van je tienerjaren en in je twintiger jaren, en worden daarna langzaam trager. Vermoeidheid vertraagt iedereen, en twee dingen tegelijk doen ook. Daarom kan je score van dag tot dag, of zelfs van uur tot uur, verschillen."
+      ]
+    },
+    {
+      "h": "Waarom je apparaat uitmaakt",
+      "p": [
+        "Elk apparaat voegt een kleine vertraging toe tussen de echte wereld en het spel. Een gewoon scherm toont 60 keer per seconde een nieuw beeld, dus ongeveer elke 17 milliseconden, en touchscreens en muizen hebben een moment nodig om je tik door te geven. Draadloze koptelefoons en bluetooth kunnen geluid een tiende seconde of meer vertragen, dus gebruik voor de geluidstest luidsprekers of een koptelefoon met draad.",
+        "Deze test doet aan zijn kant wat hij kan: hij verandert het scherm en start de klok in hetzelfde beeld, en rekent vanaf het moment dat je vinger of toets naar beneden ging, niet vanaf het moment dat het spel eraan toekwam. Gebruik steeds hetzelfde apparaat om eerlijk te vergelijken."
+      ]
+    },
+    {
+      "h": "Tips om sneller te reageren",
+      "ol": [
+        "Ga goed zitten voordat je begint: houd je vinger vlak boven het scherm, of op de muisknop of spatiebalk.",
+        "Kijk naar het midden van het vlak en ontspan. Gespannen spieren komen trager in beweging.",
+        "Probeer niet te raden wanneer het signaal komt. De pauze is willekeurig, en een valse start kost meer tijd dan hij oplevert.",
+        "Doe een paar rondes. De meeste mensen worden iets sneller als ze opgewarmd zijn.",
+        "Vergelijk de signalen. Is je geluidsscore veel trager dan je kleurscore, kijk dan of je koptelefoon draadloos is."
+      ]
+    },
+    {
+      "h": "Reactietijd in de sport",
+      "p": [
+        "Bij de sprint meten startblokken hoe snel elke loper na het schot afzet. Volgens de regels van World Athletics is een reactie sneller dan een tiende seconde een valse start, omdat dat te snel zou zijn voor een reactie op het geluid en dus een gok moet zijn. In de autosport starten de wagens als een rij rode lampen na een willekeurige pauze uitgaat, zodat coureurs het moment niet kunnen voorspellen. Dat is het idee achter de startlichten hier."
+      ]
+    },
+    {
+      "h": "Meer behendigheidstests",
+      "p": [
+        "Snelle reacties helpen in veel spellen. Kijk wat ze op een toetsenbord waard zijn in de [[typing-speed-test]], of ruil snelheid in voor precisie en teken de rondste cirkel die je kunt in [[perfect-circle]]. Meer korte uitdagingen staan bij [[cat:skill|behendigheidsspellen]]."
+      ]
+    },
+    {
+      "h": "Vragen",
+      "faq": [
+        [
+          "Waarom is mijn reactietijd trager op mijn telefoon?",
+          "Een touchscreen doet er iets langer over om een tik te registreren dan een muisknop of toets, en veel telefoons voegen zelf nog een kleine vertraging toe. Vergelijk scores van hetzelfde apparaat."
+        ],
+        [
+          "Telt een valse start tegen me?",
+          "Nee. Bij een tik voor het signaal zie je alleen ‘Te vroeg!’ en doe je die beurt opnieuw."
+        ],
+        [
+          "Waarom is mijn geluidsscore zo anders?",
+          "Sommige mensen zijn sneller met geluid, zoals onderzoek laat zien, maar draadloze koptelefoons en sommige telefoonluidsprekers vertragen de piep. Probeer het met luidsprekers of een koptelefoon met draad."
+        ],
+        [
+          "Wat betekent ms?",
+          "Milliseconden, oftewel duizendsten van een seconde. 250 ms is een kwart seconde."
+        ],
+        [
+          "Wordt mijn beste score bewaard?",
+          "Ja. Je beste gemiddelde per signaal wordt in deze browser op dit apparaat bewaard."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Dutch name chosen from general knowledge; not checked against Dutch game portals."
+}

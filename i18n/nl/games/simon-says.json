@@ -1,0 +1,137 @@
+{
+  "title": "Simon Says",
+  "aka": [
+    "simon spel",
+    "simon says spel",
+    "kleuren onthouden spel",
+    "geheugenspel kleuren",
+    "patroon nadoen"
+  ],
+  "seoTitle": "Simon Says – speel het klassieke geheugenspel online",
+  "description": "Speel gratis Simon Says: kijk hoe vier gekleurde vlakken oplichten en herhaal het patroon. Elke ronde komt er een stap bij. Hoelang houd jij het vol?",
+  "tagline": "Kijk naar het patroon. Herhaal het. Vergis je niet.",
+  "time": "2 min",
+  "lede": "De tafelklassieker uit 1978, in je browser. Vier grote gekleurde vlakken lichten op in een patroon, elk met een eigen toon, en jij speelt het precies na. Ronde één is één lichtje. Elke ronde komt er een stap bij, en het patroon gaat iets sneller naarmate het groeit. Eén verkeerd vlak en het is voorbij: hoeveel rondes kun jij herhalen voordat het je ontglipt?",
+  "controls": [
+    [
+      "Tik of klik op een vlak",
+      "Het laten oplichten en de toon spelen"
+    ],
+    [
+      "Toetsen 1 tot 4 of de pijltjestoetsen",
+      "Groen, rood, geel en blauw, in die volgorde"
+    ],
+    [
+      "Pauzeknop bovenaan",
+      "Het spel pauzeren (het pauzeert ook vanzelf als je van tabblad wisselt)"
+    ],
+    [
+      "Knop Opnieuw spelen",
+      "Een nieuw patroon beginnen vanaf ronde één"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Zo speel je Simon Says",
+      "p": [
+        "Druk op Begin met kijken en de vlakken beginnen. Groen, rood, geel en blauw lichten één voor één op, elk met een eigen toon, in een patroon dat je moet onthouden. Is het patroon klaar, dan zie je dat het jouw beurt is: tik de vlakken in precies dezelfde volgorde na.",
+        "Heb je het goed, dan komt er achteraan een stap bij: ronde twee is twee lichtjes, ronde drie is er drie, enzovoort. Tik je op een verkeerd vlak, dan stopt het spel meteen, met het aantal herhaalde rondes en een badge voor je geheugen. Je record wordt op dit apparaat bewaard."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Besturing"
+    },
+    {
+      "h": "Zo groeit het patroon",
+      "p": [
+        "Het eerste patroon is één lichtje, dus iedereen begint met succes. Elke ronde komt er achteraan precies één stap bij. Het patroon is daardoor nooit een verrassing: alles behalve het nieuwste lichtje heb je al herhaald.",
+        "Het patroon gaat ook iets sneller naarmate het groeit. De eerste lichtjes branden iets langer dan een halve seconde; in latere rondes is het dichter bij een derde seconde. De pauze ertussen blijft gelijk, dus het ritme is vast, ook als de tonen sneller komen."
+      ]
+    },
+    {
+      "h": "Simon-badges",
+      "table": {
+        "head": [
+          "Badge",
+          "Herhaalde rondes"
+        ],
+        "rows": [
+          [
+            "🌱 Eerste stap",
+            "Minder dan 3"
+          ],
+          [
+            "👀 Patroonkijker",
+            "3 tot 5"
+          ],
+          [
+            "🧠 Geheugenwachter",
+            "6 tot 8"
+          ],
+          [
+            "🎵 Melodievolger",
+            "9 tot 11"
+          ],
+          [
+            "⚡ Reeksster",
+            "12 tot 15"
+          ],
+          [
+            "👑 Simonkampioen",
+            "16 of meer"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Het speelgoed waarmee het begon",
+      "p": [
+        "Simon werd in 1978 uitgebracht door Milton Bradley en ontworpen door Ralph Baer, de ingenieur achter de eerste spelcomputer voor thuis, en Howard J. Morrison. Het tafelspeelgoed had vier grote gekleurde knoppen, groen, rood, geel en blauw, elk met een andere toon, en liet spelers de reeks herhalen. Het was meteen een hit: de eerste oplage raakte uitverkocht en het speelgoed is sindsdien in allerlei vormen in productie gebleven.",
+        "De vier tonen hier zijn dezelfde als in het origineel: groen speelt de hoogste en blauw de laagste. Psychologen ontdekten later dat het spel een mooie test is voor het kortetermijngeheugen. De meeste mensen onthouden zonder moeite ongeveer zeven stappen, en precies daar begint het patroon lastig te worden. Haal je tien rondes, dan onthoud je meer dan de meeste mensen na één keer horen kunnen nazeggen."
+      ]
+    },
+    {
+      "h": "Tips om langere patronen te onthouden",
+      "ol": [
+        "Zeg de kleuren hardop als ze oplichten, of in gedachten: groen, rood, geel. Als woorden krijgt je geheugen een tweede manier om het patroon vast te houden.",
+        "Kijk naar het midden van het bord, niet naar het vlak dat oplicht. Vanuit het midden zie je alle vier tegelijk en raak je de draad niet kwijt.",
+        "Verdeel het patroon in groepjes van drie of vier, zoals je een telefoonnummer onthoudt. Een patroon van twaalf stappen is dan maar drie korte groepjes.",
+        "Haast je niet als je aan de beurt bent. De vlakken wachten, dus haal adem, speel het patroon in gedachten af en tik het dan na.",
+        "Houd je telefoon stil en tik met je wijsvinger. Grote vlakken vergeven veel, maar een duim die over het hele bord moet reiken niet."
+      ]
+    },
+    {
+      "h": "Meer geheugenspellen",
+      "p": [
+        "Draai voor nog een geheugentest de kaarten om in [[memory-match]] en vind elk paar. Test je liever je reflexen, kijk dan hoe snel je tikt in de [[reaction-time-test]]. Alle oude favorieten vind je bij [[cat:classic|klassieke spellen]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Hoelang is het eerste patroon?",
+          "Eén lichtje. Ronde één is één vlak, ronde twee voegt een tweede lichtje toe, en daarna komt er elke ronde precies één stap bij aan het eind van het patroon dat je al kent."
+        ],
+        [
+          "Wordt het patroon sneller?",
+          "Ja, een beetje. Elk lichtje brandt eerst iets langer dan een halve seconde en in latere rondes ongeveer een derde seconde. De pauze ertussen blijft gelijk, dus het ritme is vast."
+        ],
+        [
+          "Wat gebeurt er als ik op het verkeerde vlak tik?",
+          "Het spel stopt meteen. De rondes die je al hebt herhaald tellen, en de uitslagkaart toont je badge en je record tot nu toe."
+        ],
+        [
+          "Kan ik met het toetsenbord spelen?",
+          "Ja. De toetsen 1 tot 4 laten groen, rood, geel en blauw oplichten, en de pijltjestoetsen doen hetzelfde: omhoog voor groen, rechts voor rood, omlaag voor geel en links voor blauw."
+        ],
+        [
+          "Wordt mijn beste score bewaard?",
+          "Ja. Je hoogste aantal rondes wordt in deze browser op dit apparaat bewaard en staat bovenaan het scherm en op de startkaart."
+        ]
+      ],
+      "h": "Vragen"
+    }
+  ],
+  "nameNote": "The English name is kept, as Dutch players search for Simon Says."
+}

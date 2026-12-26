@@ -1,0 +1,78 @@
+{
+  "title": "Steen papier schaar",
+  "aka": [
+    "steen papier schaar online",
+    "blad steen schaar",
+    "schaar steen papier",
+    "rps",
+    "rock paper scissors"
+  ],
+  "seoTitle": "Steen papier schaar – online tegen de computer",
+  "description": "Speel Steen papier schaar tegen een computer die je patronen leert, of met een vriend online of op één apparaat. Gratis en zonder download.",
+  "tagline": "Kun jij een computer die leert te slim af zijn?",
+  "time": "1–3 min",
+  "lede": "Steen papier schaar tegen een computer die jouw gewoontes kan leren. Speel eindeloos door of een best-of-wedstrijd, of geef het apparaat door aan een vriend.",
+  "controls": [
+    [
+      "R, P of S",
+      "Steen, Papier of Schaar spelen"
+    ],
+    [
+      "Klik of tik",
+      "Een zet kiezen"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Regels",
+      "p": [
+        "Jij en je tegenstander kiezen allebei Steen, Papier of Schaar, en dan gaan beide handen open. Steen maakt Schaar kapot, Schaar knipt Papier en Papier bedekt Steen. Twee keer dezelfde keuze is gelijkspel.",
+        "Speel eindeloos door, of kies Best of 3 of Best of 5 in de opties. Tegen de computer worden je huidige en langste winstreeks bijgehouden."
+      ]
+    },
+    {
+      "h": "Besturing",
+      "controls": true
+    },
+    {
+      "h": "Zo kiest de computer",
+      "dl": [
+        [
+          "Makkelijk",
+          "Kiest volledig willekeurig, dus elke zet heeft evenveel kans."
+        ],
+        [
+          "Normaal",
+          "Merkt na een paar rondes welke zet je het vaakst gebruikt en speelt vaak de zet die daarvan wint."
+        ],
+        [
+          "Moeilijk",
+          "Onthoudt wat je meestal doet na je laatste een of twee zetten en speelt het antwoord daarop. Er zit wat willekeur in, zodat hij zelf ook niet voorspelbaar is."
+        ]
+      ],
+      "p": [
+        "Wil je Moeilijk verslaan, vermijd dan patronen. Herhalen na winst, of altijd wisselen naar de zet die je vorige had verslagen, zijn de gewoontes die hij het snelst leert."
+      ]
+    },
+    {
+      "h": "Spelen met een vriend",
+      "p": [
+        "Om online te spelen tik je op Online spelen en stuur je de link naar je vriend. Jullie kiezen allebei een zet, en geen van beiden ziet de keuze van de ander voordat allebei hebben gekozen. Dan gaan de handen tegelijk open, en de stand wordt voor jullie beiden bijgehouden.",
+        "Om één apparaat te delen kies je 2 spelers in de opties. Speler 1 tikt op een zet, die verborgen blijft. Daarna kiest speler 2, en beide handen gaan tegelijk open."
+      ]
+    },
+    {
+      "h": "Waar het vandaan komt",
+      "p": [
+        "Dit soort handspellen wordt in Oost-Azië al eeuwen gespeeld. De versie die bijna de hele wereld kent, verspreidde zich in de 20e eeuw vanuit Japan, waar het janken heet. Tegenwoordig beslist het overal snelle keuzes."
+      ]
+    },
+    {
+      "h": "Meer spellen om te proberen",
+      "p": [
+        "Vind je het leuk om de computer te slim af te zijn, dan is een potje [[tic-tac-toe]] de logische volgende stap. Voor een zuivere snelheidstest kijk je hoe snel je reageert in de [[reaction-time-test]]. Meer spellen voor twee staan bij [[cat:two-player|spellen voor 2 spelers]]."
+      ]
+    }
+  ],
+  "nameNote": "Netherlands: Steen papier schaar; Belgium: Blad steen schaar (kept in aka). From general knowledge, not checked online."
+}

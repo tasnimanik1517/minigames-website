@@ -1,0 +1,173 @@
+{
+  "title": "Sky Jump",
+  "aka": [
+    "doodle jump",
+    "doodle jump spel",
+    "springspel",
+    "omhoog springen spel",
+    "sprongspel"
+  ],
+  "seoTitle": "Sky Jump – gratis eindeloos springspel online",
+  "description": "Speel gratis Sky Jump: je springer stuitert vanzelf, jij stuurt alleen. Klim via de platforms door de wolken, pak de veren en kijk hoe hoog je komt.",
+  "tagline": "Stuiter hoger. Stuur de springer. Kijk niet omlaag.",
+  "time": "1 min",
+  "lede": "De broekzakklassieker, in je browser. Je groene springertje stuitert vanzelf omhoog door een blauwe lucht vol wolken, en jij hoeft alleen te sturen. Groene platforms zijn veilig, blauwe schuiven opzij, bruine verkruimelen onder je voeten en een veer lanceert je twee keer zo hoog. Het begint rustig, met brede platforms dicht bij elkaar, en hoe hoger je klimt, hoe verder ze uit elkaar liggen. Eén gemiste landing en de zwaartekracht wint.",
+  "controls": [
+    [
+      "Pijltje links / rechts of A / D",
+      "De springer in de lucht sturen"
+    ],
+    [
+      "Sleep met je vinger of muis",
+      "Naar je vinger toe sturen"
+    ],
+    [
+      "Pauzeknop bovenaan",
+      "De klim pauzeren (die pauzeert ook vanzelf als je van tabblad wisselt)"
+    ],
+    [
+      "Knop Opnieuw springen",
+      "Een nieuwe klim beginnen"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Zo speel je Sky Jump",
+      "p": [
+        "Druk op Begin met springen en de springer stuitert op het laagste platform. Dat gaat vanzelf: je hoeft nergens op te drukken om te springen. Stuur naar links en rechts met de pijltjestoetsen (of A en D), of sleep met je vinger of muis over het spel, dan stuurt de springer naar je vinger toe. Landt hij op een platform, dan stuitert hij meteen weer omhoog. Zorg dus dat je boven het volgende platform hangt als hij omlaagkomt.",
+        "De camera volgt je omhoog en je hoogte telt in punten: één punt per tien pixels die je klimt. Mis je een platform en val je onder de rand van het scherm, dan is de klim voorbij. Je beste score wordt op dit apparaat bewaard, dus er is altijd een hogere om te verslaan."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Besturing"
+    },
+    {
+      "h": "Platforms, veren en kleuren",
+      "p": [
+        "Er zijn drie soorten platforms. Groene zijn stevig en veilig: daar kun je op vertrouwen. Blauwe schuiven heen en weer, dus je moet je landing timen en mikken op waar het platform straks is, niet waar het nu is. Bruine zijn gebarsten: ze verkruimelen zodra je ze raakt en je valt er dwars doorheen, dus gebruik ze alleen als er niets anders is.",
+        "Op sommige groene platforms zit een veer. Land je daarop, dan schiet je ongeveer twee keer zo hoog als bij een gewone sprong. Zo overbrug je de grote gaten hoger in de lucht. Veren verschijnen pas als je een stukje hebt geklommen, en ze zijn een omweg waard."
+      ],
+      "table": {
+        "head": [
+          "Platform",
+          "Wat het doet"
+        ],
+        "rows": [
+          [
+            "🟢 Groen",
+            "Stevig en veilig: gewone sprong"
+          ],
+          [
+            "🔵 Blauw",
+            "Schuift opzij: time je landing"
+          ],
+          [
+            "🟤 Bruin",
+            "Verkruimelt bij het landen: je valt erdoorheen"
+          ],
+          [
+            "🌀 Veer",
+            "Lanceert je ongeveer twee keer zo hoog"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Klimmersrangen",
+      "table": {
+        "head": [
+          "Rang",
+          "Punten"
+        ],
+        "rows": [
+          [
+            "🌱 Eerste hupje",
+            "Minder dan 100"
+          ],
+          [
+            "🐸 Kleine springer",
+            "100 tot 299"
+          ],
+          [
+            "☁️ Wolkenklimmer",
+            "300 tot 599"
+          ],
+          [
+            "🚀 Hemelraket",
+            "600 tot 999"
+          ],
+          [
+            "💎 Hoogvlieger",
+            "1.000 tot 1.499"
+          ],
+          [
+            "👑 Hemelkampioen",
+            "1.500 of meer"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Van telefoonidee tot fenomeen",
+      "p": [
+        "Doodle Jump werd in 2009 uitgebracht door de Kroatische studio Lima Sky, opgericht door de broers Igor en Marko Pušenjak. Het was een van de eerste spellen die echt voor de telefoon gemaakt voelden: het figuurtje stuitert vanzelf en je stuurt door het toestel te kantelen, dus je kon het met één hand in de bus spelen, zonder knoppen.",
+        "Het werd een van de best verkochte mobiele spellen van zijn tijd, en het simpele idee, klim zo hoog als je kunt, sprong voor sprong, is sindsdien in talloze springspellen overgenomen. Deze versie houdt het bij hetzelfde: geen springknop, alleen sturen, veren en een hemel die steeds verder weg ligt."
+      ]
+    },
+    {
+      "h": "Tips om hoger te klimmen",
+      "ol": [
+        "Stuur vroeg. De springer gaat altijd omhoog of omlaag, dus bepaal waar het volgende platform is terwijl je nog stijgt, niet pas op de weg omlaag.",
+        "Gebruik de zijkanten. De springer komt aan de andere kant van het scherm weer tevoorschijn, dus een platform helemaal links bereik je ook door rechts het scherm uit te gaan.",
+        "Land midden op blauwe platforms. Een schuivend platform beweegt door na je landing, dus wie op de rand landt kan er zo af glijden.",
+        "Pak de veer, ook als hij niet op je route ligt. Een veersprong is ongeveer twee keer zo hoog als een gewone en geeft je tijd om het volgende platform te zoeken.",
+        "Let op de gestippelde hoogtelijnen. Ze verschijnen om de 500 punten en laten zien hoe hoog je bent, en hoeveel verder de platforms uit elkaar liggen."
+      ]
+    },
+    {
+      "h": "Meer arcadespellen",
+      "p": [
+        "Nog een klassieker voor tussendoor? Fladder door de pijpen in [[flying-bird]]. Sla je liever dingen kapot dan dat je klimt, ruim dan de muur op in [[brick-breaker]]. Alle snelle spellen staan bij [[cat:arcade|arcadespellen]]."
+      ]
+    },
+    {
+      "h": "Vragen",
+      "faq": [
+        [
+          "Hoe beweeg ik de springer?",
+          "Gebruik Pijltje links en rechts (of A en D), of sleep met je vinger of muis over het spel. De springer stuurt naar je vinger toe en komt aan de ene kant terug als hij er aan de andere kant uit gaat."
+        ],
+        [
+          "Moet ik ergens op drukken om te springen?",
+          "Nee. De springer stuitert vanzelf bij elke landing op een platform. Jij hoeft hem alleen naar het volgende te sturen."
+        ],
+        [
+          "Wat betekenen de kleuren van de platforms?",
+          "Groene platforms zijn stevig en veilig. Blauwe schuiven heen en weer. Bruine verkruimelen zodra je erop landt en je valt erdoorheen, dus gebruik ze alleen als laatste redmiddel."
+        ],
+        [
+          "Wat doet een veer?",
+          "Een veer op een platform lanceert je veel hoger dan een gewone sprong, ongeveer twee keer zo hoog. Land erop als de platforms boven je ver uit elkaar liggen."
+        ],
+        [
+          "Wat gebeurt er als ik een platform mis?",
+          "Je valt. Val je onder de rand van het scherm, dan is de klim voorbij en zie je je hoogte, je punten en je klimmersrang."
+        ],
+        [
+          "Hoe wordt de score berekend?",
+          "Eén punt per tien pixels die je klimt, dus 100 punten is ongeveer duizend pixels omhoog. Je beste score wordt in deze browser op dit apparaat bewaard."
+        ],
+        [
+          "Kan ik het spel pauzeren?",
+          "Ja. Gebruik de pauzeknop bovenaan. De klim pauzeert ook vanzelf als je naar een ander tabblad of een andere app gaat, dus je valt nooit terwijl je niet kijkt."
+        ],
+        [
+          "Is dit het officiële Doodle Jump?",
+          "Nee. Sky Jump is ons eigen spel, gemaakt voor deze site en geïnspireerd op een klassiek genre. Het heeft geen band met Lima Sky en is niet door Lima Sky goedgekeurd. Doodle Jump is een merk van de eigenaar."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Dutch name chosen from general knowledge; not checked against Dutch game portals."
+}

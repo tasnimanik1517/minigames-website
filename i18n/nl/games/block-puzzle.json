@@ -1,0 +1,171 @@
+{
+  "title": "Blokpuzzel",
+  "aka": [
+    "blokkenpuzzel",
+    "block puzzle",
+    "blokjes puzzel",
+    "blokken spel",
+    "rijen vullen spel",
+    "blokjes leggen",
+    "tetrispuzzel"
+  ],
+  "seoTitle": "Blokpuzzel – Gratis online, zonder tijdslimiet",
+  "description": "Speel gratis Blokpuzzel online: sleep jellyblokken op het bord, vul rijen en kolommen en maak grote combo’s. Geen klok en je spel wordt bewaard.",
+  "tagline": "Vul een lijn, zie hem knappen, maak een combo.",
+  "time": "5–15 min",
+  "lede": "Een rustige puzzel met een heerlijke knal. Je krijgt steeds drie jellystukken; leg ze waar ze passen, en elke volle rij of kolom spat uiteen en maakt ruimte. Er is geen klok en geen zwaartekracht, dus je kunt over elke zet rustig nadenken.",
+  "controls": [
+    [
+      "Een stuk slepen",
+      "Het van het plankje pakken en op het bord leggen"
+    ],
+    [
+      "Tik op een stuk en dan op het bord",
+      "Het neerleggen zonder te slepen"
+    ],
+    [
+      "1, 2, 3",
+      "Een stuk kiezen met het toetsenbord"
+    ],
+    [
+      "Pijltjestoetsen, daarna Enter",
+      "De omtrek verplaatsen en het stuk neerleggen"
+    ],
+    [
+      "Esc",
+      "Het gekozen stuk terugleggen"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Zo speel je Blokpuzzel",
+      "p": [
+        "Op het plankje onder het bord liggen drie stukken klaar. Sleep elk stuk naar een plek waar alle blokjes passen. Je kunt stukken niet draaien, dus een hoekstuk dat naar links open is, blijft naar links open.",
+        "Is een rij of kolom helemaal gevuld, dan verdwijnt hij en zijn die vakken weer vrij. Liggen alle drie de stukken, dan krijg je drie nieuwe. Het spel eindigt als geen van je stukken nog ergens past."
+      ]
+    },
+    {
+      "h": "Besturing",
+      "controls": true
+    },
+    {
+      "h": "Puntentelling",
+      "p": [
+        "Elk blokje dat je legt is één punt waard. De echte punten komen van volle lijnen, en meerdere tegelijk leveren veel meer op dan één voor één."
+      ],
+      "table": {
+        "head": [
+          "Wat je doet",
+          "8×8-bord",
+          "10×10-bord"
+        ],
+        "rows": [
+          [
+            "Een stuk leggen",
+            "1 per blokje",
+            "1 per blokje"
+          ],
+          [
+            "1 lijn weghalen",
+            "80",
+            "100"
+          ],
+          [
+            "2 lijnen tegelijk",
+            "240",
+            "300"
+          ],
+          [
+            "3 lijnen tegelijk",
+            "480",
+            "600"
+          ],
+          [
+            "4 lijnen tegelijk",
+            "800",
+            "1,000"
+          ],
+          [
+            "Het hele bord leegmaken",
+            "+240 bonus",
+            "+300 bonus"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Combo’s",
+      "p": [
+        "Haal je in opeenvolgende beurten lijnen weg, dan bouw je een combo op. De teller naast je score laat hem zien, en elke stap telt er de helft van je lijnpunten bij op: de tweede keer op rij betaalt 1,5 keer, de derde dubbel, de vierde tweeënhalf keer, enzovoort.",
+        "Je hoeft niet bij elk stuk een lijn te maken. De combo overleeft twee stukken zonder lijn en stopt bij het derde. Zo heb je ruimte om de volgende grote klapper voor te bereiden zonder je reeks te verliezen."
+      ]
+    },
+    {
+      "h": "Tips voor lange spellen",
+      "ol": [
+        "Houd ergens een ruimte van 3×3 vrij. Het grote vierkant is het stuk waar de meeste spellen op stranden.",
+        "Laat ook plaats voor de lange stukken: een vrije rij of kolom van vijf houdt de balk van 1×5 onschadelijk.",
+        "Laat geen losse lege vakjes achter tussen de blokken. Alleen het stuk van één blokje past daarin.",
+        "Leg het lastigste stuk eerst, zolang het bord nog de meeste keuze biedt.",
+        "Bouw lijnen langs de randen en in de hoeken en houd het midden open, zodat elke vorm nog een plek heeft.",
+        "Een grijs stuk op het plankje past nu nergens op het bord. Haal een lijn weg voordat je alleen nog grijze stukken hebt.",
+        "Bereid twee lijnen voor die je met hetzelfde stuk afmaakt, en haal ze samen weg voor de dubbele bonus."
+      ]
+    },
+    {
+      "h": "Twee bordgroottes",
+      "dl": [
+        [
+          "8×8 Klassiek",
+          "Het gewone bord. Krap genoeg om elke zet te laten tellen, met 80 punten voor één lijn."
+        ],
+        [
+          "10×10 Groot",
+          "Meer ruimte om te plannen en een slechte trekking op te vangen. De lijnen zijn langer, dus elke lijn is meer waard."
+        ]
+      ]
+    },
+    {
+      "h": "Eerlijke stukken en bewaarde spellen",
+      "p": [
+        "Als je drie nieuwe stukken krijgt, controleert het spel of er minstens één past, dus je verliest nooit door een trekking die je niet kon spelen. De 37 vormen, van het losse blokje tot het vierkant van 3×3, komen niet even vaak voor; kleine en middelgrote stukken zie je het meest.",
+        "Je bord, je stukken en je score worden na elke zet op dit apparaat bewaard, apart voor elke bordgrootte, samen met je beste score."
+      ]
+    },
+    {
+      "h": "Een puzzel van polyomino’s",
+      "p": [
+        "Elk stuk in dit spel is een polyomino: een vorm van vierkantjes die met hun zijden aan elkaar zitten. De wiskundige Solomon Golomb gaf ze die naam in 1953 en schreef er later een heel boek over. Dominostenen hebben twee vierkantjes, tromino’s drie, tetromino’s vier en pentomino’s vijf.",
+        "Puzzels waarin je een raster met polyomino’s vult, staan al lang in boeken en tijdschriften. Ze één voor één leggen en volle lijnen weghalen is een nieuwer idee, dat op telefoons populair werd omdat je na elke zet kunt pauzeren en later weer verder kunt."
+      ]
+    },
+    {
+      "h": "Meer spellen om te proberen",
+      "p": [
+        "Pas je graag dingen in elkaar, probeer dan [[2048]] of sorteer kleurige buizen in [[ball-sort]]. Heb je zin in iets speelsers, meng dan nieuwe dingen in [[endless-craft]]. Meer vind je bij de [[cat:puzzle|puzzelspellen]]."
+      ]
+    },
+    {
+      "h": "Vragen",
+      "faq": [
+        [
+          "Kan ik de stukken draaien?",
+          "Nee. Zoals bij de meeste spellen van dit soort houden de stukken de vorm die je op het plankje ziet. Daaromheen plannen hoort bij de puzzel."
+        ],
+        [
+          "Is er een tijdslimiet?",
+          "Nee. Neem voor elke zet zoveel tijd als je wilt."
+        ],
+        [
+          "Waarom is een van mijn stukken grijs?",
+          "Het past op dit moment nergens op het bord. Zodra er een lijn verdwijnt en er ruimte komt, kun je het weer gebruiken."
+        ],
+        [
+          "Hoe speel ik op een telefoon?",
+          "Sleep het stuk met je vinger. Het zweeft iets boven je vingertop, zodat je ziet waar het terechtkomt, en de vakken lichten op voordat je loslaat."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Dutch name chosen from general knowledge; not checked against Dutch game portals."
+}

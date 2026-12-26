@@ -1,0 +1,193 @@
+{
+  "title": "Vallende blokken",
+  "aka": [
+    "tetris",
+    "tetris online",
+    "gratis tetris spelen",
+    "tetris spel",
+    "blokken spel",
+    "klassieke tetris",
+    "blokken stapelen"
+  ],
+  "seoTitle": "Vallende blokken – Gratis blokkenpuzzel online",
+  "description": "Speel gratis Vallende blokken: schuif en draai vallende stukken, vul hele lijnen en ga voor de Quad van vier lijnen. Elke 10 lijnen gaat het sneller.",
+  "tagline": "Stapel de vallende blokken en vul hele lijnen: vier tegelijk is een Quad.",
+  "time": "5 min",
+  "lede": "De klassieker met vallende blokken, in je browser. Zeven vormen, I, O, T, S, Z, J en L, vallen één voor één in een schacht van 10 breed. Schuif elk stuk naar links of rechts, draai het in positie en vul een hele rij om hem weg te spelen. Laat je gaten, dan groeit de stapel; haal je met één I-stuk vier lijnen tegelijk weg, dan heb je een Quad. Level één begint expres langzaam, daarna vallen de blokken elke 10 lijnen sneller.",
+  "controls": [
+    [
+      "Pijltje links / rechts",
+      "Het vallende blok verplaatsen"
+    ],
+    [
+      "Pijltje omhoog of X",
+      "Het blok draaien"
+    ],
+    [
+      "Pijltje omlaag",
+      "Zachte val (sneller, +1 punt per stap)"
+    ],
+    [
+      "Space",
+      "Harde val: het blok meteen neerzetten (+2 punten per stap)"
+    ],
+    [
+      "De knoppen onder het bord",
+      "Schuiven, draaien en laten vallen op een telefoon"
+    ],
+    [
+      "Pauzeknop bovenaan",
+      "Het spel pauzeren (het pauzeert ook vanzelf als je van tabblad wisselt)"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Zo speel je Vallende blokken",
+      "p": [
+        "Druk op Begin met stapelen en het eerste blok valt. Gebruik de pijltjestoetsen, of op een telefoon de grote knoppen onder het bord, om het te schuiven, te draaien en te laten vallen. Elk blok blijft liggen waar het landt, dus denk een stuk vooruit: het vak Volgende rechts laat altijd zien wat eraan komt.",
+        "Is een rij helemaal vol, dan verdwijnt hij voor punten en zakt alles erboven. Eén lijn is 100 punten, twee 300, drie 500, en alle vier tegelijk met één recht I-stuk 800. Dat is de Quad, en die is acht keer zoveel waard als een losse lijn, dus het loont om aan één kant een kolom vrij te houden voor het I-stuk.",
+        "Het spel eindigt als de stapel de bovenkant raakt en een nieuw blok nergens meer kan landen. Je beste score wordt in deze browser bewaard, en de schaduw onder elk vallend blok laat precies zien waar het terechtkomt."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Besturing"
+    },
+    {
+      "h": "Punten en levels",
+      "p": [
+        "Punten krijg je voor lijnen, en een lijn wordt meer waard naarmate je level stijgt: de tabel hieronder geeft de basiswaarde, die je vermenigvuldigt met je level. Snel laten vallen loont ook: één punt per stap bij een zachte val met pijltje omlaag, twee per stap bij een harde val met Space.",
+        "In level één zakt een blok ongeveer één keer per seconde. Elke 10 lijnen gaat het level omhoog en vallen de blokken sneller: in level 5 ruwweg twee keer zo snel, in level 10 ongeveer drie keer. Er is geen laatste level; de vraag is alleen hoelang je het volhoudt."
+      ],
+      "table": {
+        "head": [
+          "Wat er gebeurde",
+          "Punten"
+        ],
+        "rows": [
+          [
+            "Eén lijn weg",
+            "100 × level"
+          ],
+          [
+            "Twee lijnen tegelijk",
+            "300 × level"
+          ],
+          [
+            "Drie lijnen tegelijk",
+            "500 × level"
+          ],
+          [
+            "Vier lijnen: een Quad",
+            "800 × level"
+          ],
+          [
+            "Zachte val, per stap",
+            "1"
+          ],
+          [
+            "Harde val, per stap",
+            "2"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Blokkenbadges",
+      "table": {
+        "head": [
+          "Badge",
+          "Punten"
+        ],
+        "rows": [
+          [
+            "🧱 Blokkenstapelaar",
+            "Minder dan 500"
+          ],
+          [
+            "🎯 Lijnenruimer",
+            "500 tot 1.499"
+          ],
+          [
+            "💥 Combobreker",
+            "1.500 tot 2.999"
+          ],
+          [
+            "🌈 Lijnenmeester",
+            "3.000 tot 4.999"
+          ],
+          [
+            "🏆 Blokkenkampioen",
+            "5.000 tot 7.999"
+          ],
+          [
+            "👑 Grootmeester",
+            "8.000 of meer"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Van de speelhal naar de browser",
+      "p": [
+        "Tetris werd in 1985 gemaakt door Alexey Pajitnov, onderzoeker aan de Sovjet-Academie van Wetenschappen in Moskou. De naam combineert ‘tetra’, Grieks voor vier omdat elk stuk uit vier vierkantjes bestaat, met tennis, zijn favoriete sport. De eerste versie draaide op een Electronika 60-computer en de stukken bestonden uit teksttekens.",
+        "In 1989 ging het spel de wereld over op de Nintendo Game Boy, meegeleverd met het apparaat zelf, en het werd een van de bestverkochte spellen ooit: van die versie alleen al meer dan 35 miljoen exemplaren. De vallende blokken en de jacht op vier lijnen tegelijk zijn sindsdien in honderden spellen nagemaakt, maar de regel is nooit veranderd: vul een lijn, haal hem weg en laat de stapel de bovenkant niet raken."
+      ]
+    },
+    {
+      "h": "Tips om beter te stapelen",
+      "ol": [
+        "Houd een schacht vrij. Laat aan één kant van de stapel een kolom leeg, zodat er altijd een recht I-stuk in kan voor een Quad: vier lijnen tegelijk zijn acht losse lijnen waard.",
+        "Kijk naar het vak Volgende. Rechts zie je het stuk na dit stuk; bedenk waar ze allebei heen gaan voordat je het eerste neerzet.",
+        "Speel vlak. Een vlakke bovenkant zonder diepe gaten vul je veel makkelijker dan een grillige skyline; gaten onder andere blokken komen pas vrij als de lijn erboven weg is.",
+        "Gebruik de schaduw. De vage omtrek onder het vallende blok toont precies waar het landt, zodat je een lastige val kunt controleren.",
+        "Laat snel vallen, beslis sneller. Een zachte val levert één punt per stap op en een harde twee, maar de echte winst is tijd: na een vlugge, zekere val kun je langer nadenken over het volgende stuk.",
+        "Houd op een telefoon een knop vast om door te schuiven. Houd ◀ of ▶ ingedrukt om over het bord te glijden en tik één keer op ⟳ per kwartslag."
+      ]
+    },
+    {
+      "h": "Meer puzzelspellen",
+      "p": [
+        "Voor een rustigere puzzel schuif je edelstenen samen in [[2048]] of leg je stukken op het bord in [[block-puzzle]]. Test je liever je geheugen dan je stapelkunst, draai dan kaarten om in [[memory-match]]. Alle hersenkrakers staan bij de [[cat:puzzle|puzzelspellen]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Hoe draai ik een blok?",
+          "Druk op pijltje omhoog of X op een toetsenbord, of tik op de knop ⟳ onder het bord op een telefoon. Een blok draait met de klok mee, en zit het klem tegen een muur of ander blok, dan schuift het één vak opzij om te passen."
+        ],
+        [
+          "Wat is een Quad?",
+          "Vier lijnen wegspelen met één stuk. Dat kan alleen met het rechte I-stuk, want alleen dat is vier vakjes lang. Een Quad is 800 punten maal je level waard, de hoogste score in één keer."
+        ],
+        [
+          "Hoe snel vallen de blokken?",
+          "In level één ongeveer één stap per seconde. Elke 10 lijnen stijgt het level en de snelheid, dus in level 5 vallen de blokken ruwweg twee keer zo snel als aan het begin."
+        ],
+        [
+          "Wat is de schaduw onder het blok?",
+          "De vage omtrek toont precies waar het blok landt als je het nu laat vallen. Hij beweegt en draait mee met het blok, dus je komt nooit voor verrassingen te staan."
+        ],
+        [
+          "Kan ik een stuk bewaren voor later?",
+          "Niet in deze versie; er is geen bewaarvak. Het vak Volgende laat zien wat eraan komt, dus de kunst is om twee stukken vooruit te plannen in plaats van er een te bewaren."
+        ],
+        [
+          "Wat gebeurt er als de stapel de bovenkant bereikt?",
+          "Het spel eindigt zodra een nieuw blok nergens kan landen. Je score, lijnen en level staan op de resultaatkaart en je beste score wordt in deze browser bewaard."
+        ],
+        [
+          "Wordt mijn beste score bewaard?",
+          "Ja. Je beste score wordt in deze browser op dit apparaat bewaard en staat bovenaan het scherm en op de startkaart."
+        ],
+        [
+          "Is dit de officiële Tetris?",
+          "Nee. Vallende blokken is ons eigen spel, gemaakt voor deze site en geïnspireerd op een klassiek genre. Het is niet verbonden aan of goedgekeurd door The Tetris Company. Tetris is een handelsmerk van de eigenaar."
+        ]
+      ],
+      "h": "Vragen"
+    }
+  ],
+  "nameNote": "Dutch name chosen from general knowledge; not checked against Dutch game portals."
+}

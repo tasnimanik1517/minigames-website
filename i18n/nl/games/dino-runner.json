@@ -1,0 +1,176 @@
+{
+  "title": "Dino Run",
+  "aka": [
+    "dino spel",
+    "chrome dino",
+    "google dino spel",
+    "dinosaurus spel",
+    "t-rex spel",
+    "dino game",
+    "dinosaurus rennen"
+  ],
+  "seoTitle": "Dino Run – Het klassieke dinosaurusspel gratis online",
+  "description": "Speel gratis Dino Run: ren door de woestijn, spring over cactussen en duik onder pterodactylussen door. Het gaat steeds sneller: hoever komt jouw dino?",
+  "tagline": "Spring over cactussen, buk voor vogels: hoever rent jouw dino?",
+  "time": "2 min",
+  "lede": "De klassieke eindeloze renner, in je browser. Een groene dino rent door een zonnige woestijn waar nooit een eind aan komt, en jij kunt alleen springen en bukken. Cactussen versperren de weg: spring eroverheen. Pterodactylussen scheren op hoofdhoogte langs: buk voor de lage en ren onder de hoge door. Het begint in een rustig drafje en wordt elke 100 punten sneller, dus je struikelt altijd een keer. De vraag is alleen hoever je eerst komt.",
+  "controls": [
+    [
+      "Space, pijltje omhoog of tik op het spel",
+      "Over de cactussen springen"
+    ],
+    [
+      "Pijltje omlaag of S, of de knop BUK ingedrukt houden",
+      "Onder de lage pterodactylussen door duiken"
+    ],
+    [
+      "Knop SPRING (rechtsonder)",
+      "Springen op een telefoon"
+    ],
+    [
+      "Knop BUK (linksonder)",
+      "Bukken op een telefoon"
+    ],
+    [
+      "Pauzeknop bovenaan",
+      "Het spel pauzeren (het pauzeert ook vanzelf als je van tabblad wisselt)"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Zo speel je Dino Run",
+      "p": [
+        "Druk op Begin met rennen en de dino gaat vanzelf van start; je hoeft niet te sturen, alleen te springen en te bukken. Tik op het spel, druk op Space of gebruik de grote knop SPRING. Met een sprong haal je een cactus of een groepje, maar hoe hoger je springt, hoe langer je in de lucht hangt. Tik dus laat en kort voor één cactus en vroeg voor een brede groep.",
+        "Pterodactylussen vliegen op twee hoogtes. Een lage komt op hoofdhoogte: houd pijltje omlaag of BUK ingedrukt en de dino maakt zich plat tot de vogel voorbij is. Een hoge vliegt boven zijn kop, dus ren er gewoon onderdoor. Je score is de afstand die je hebt gerend, één punt per meter, met een fanfare bij elke 100 punten."
+      ]
+    },
+    {
+      "h": "Besturing",
+      "controls": true
+    },
+    {
+      "h": "Punten en snelheid",
+      "p": [
+        "Elke meter is één punt, dus een score van 250 betekent 250 meter. Er zijn geen munten of power-ups: afstand is de enige beloning en snelheid de enige vijand. De dino begint in een rustig drafje en gaat sneller naarmate je score stijgt: bij 100 punten rent hij zo’n 20% sneller dan bij de start, en vanaf 700 punten sprint hij voluit, bijna tweeënhalf keer zo snel als in het begin.",
+        "Zodra je een cactus of een vogel raakt, is het spel voorbij. Er is geen tweede kans en geen schild, maar je grootste afstand wordt in deze browser bewaard, dus elke ren is een kans om hem te verbeteren."
+      ],
+      "table": {
+        "head": [
+          "Score",
+          "Snelheid"
+        ],
+        "rows": [
+          [
+            "0 punten",
+            "1,0× – een rustig drafje"
+          ],
+          [
+            "100 punten",
+            "Ongeveer 1,2×"
+          ],
+          [
+            "300 punten",
+            "Ongeveer 1,6×"
+          ],
+          [
+            "500 punten",
+            "Ongeveer 2,1×"
+          ],
+          [
+            "700 punten en meer",
+            "2,5× – volle sprint"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Dinobadges",
+      "table": {
+        "head": [
+          "Badge",
+          "Punten"
+        ],
+        "rows": [
+          [
+            "🦕 Uitgekomen kuiken",
+            "Minder dan 100"
+          ],
+          [
+            "🌵 Cactusontwijker",
+            "100 tot 299"
+          ],
+          [
+            "🏃 Snelle renner",
+            "300 tot 599"
+          ],
+          [
+            "💨 Woestijnracer",
+            "600 tot 999"
+          ],
+          [
+            "🏆 Dinokampioen",
+            "1.000 tot 1.499"
+          ],
+          [
+            "👑 T-Rex-legende",
+            "1.500 of meer"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Van de browser naar de woestijn",
+      "p": [
+        "De rennende dinosaurus begon als het offlinespel van Chrome: als de browser van Google de verbinding kwijtraakte, verscheen er een kleine pixel-T-Rex op de foutpagina, en met Space begon hij door een zwart-witte woestijn te rennen. Hij kwam erbij in 2014, en in 2018 meldde Google dat het spel 270 miljoen keer per maand werd gespeeld, vooral door mensen bij wie net het internet was weggevallen.",
+        "Het idee sloeg aan omdat de regel in één zin past: spring over de cactussen, buk voor de vogels. Geen uitleg, geen knoppen om te leren, geen levens om te tellen, alleen timing. Deze versie houdt die regel en voegt kleur toe: een zonnige woestijn, groene cactussen, paarse pterodactylussen en een dino die bukt, springt en struikelt met iets meer karakter dan het pixelorigineel."
+      ]
+    },
+    {
+      "h": "Tips om verder te rennen",
+      "ol": [
+        "Spring laat, niet vroeg. Spring je te ver van tevoren, dan land je boven op de cactus. Wacht tot hij dichtbij is en tik dan.",
+        "Buk voor de lage vogels, spring niet. Een lage pterodactylus vliegt op hoofdhoogte, en erin springen is de meest voorkomende manier om af te gaan.",
+        "Ren onder de hoge vogels door. Vliegt een vogel ruim boven de kop van de dino, blijf dan rennen; springen vergroot alleen de kans dat je op de volgende cactus landt.",
+        "Let op wat er na een groep komt. Hindernissen komen in groepjes, en de tweede cactus volgt vaak sneller dan de eerste: land en spring meteen weer.",
+        "Gebruik op een telefoon twee duimen. Links houd je BUK vast, rechts tik je SPRING, zodat een lage vogel vlak na een cactus je niets kost.",
+        "Blijf kalm als het sneller gaat. Het tempo stijgt, maar de sprongen blijven even hoog: de timing die je bij 1,0× leerde werkt nog steeds bij 2,0×, alleen sneller na elkaar."
+      ]
+    },
+    {
+      "h": "Meer arcadespellen",
+      "p": [
+        "Voor nog een klassieker waar je steeds opnieuw aan begint, fladder je door de pijpen in [[flying-bird]] of stuiter je over platforms in [[sky-jump]]. Test je liever je mikkunst dan je timing, schiet dan bellen in [[bubble-pop]]. Alle snelle spellen staan bij de [[cat:arcade|arcadespellen]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Hoe spring ik?",
+          "Druk op Space, pijltje omhoog of W op een toetsenbord, tik op het speelveld of gebruik de grote groene knop SPRING op een telefoon. De dino kan alleen springen als hij op de grond staat; een dubbele sprong in de lucht kan niet."
+        ],
+        [
+          "Hoe duik ik onder een vogel door?",
+          "Houd pijltje omlaag of S ingedrukt op een toetsenbord, of houd de knop BUK vast op een telefoon. De dino blijft plat tot je loslaat. Bukken helpt alleen bij de lage pterodactylussen; de hoge vliegen toch al boven zijn kop."
+        ],
+        [
+          "Moet ik springen voor de hoge vogels?",
+          "Nee. Een hoge pterodactylus vliegt boven de kop van de dino, dus ren er gewoon onderdoor. Alleen voor lage vogels moet je bukken en alleen voor cactussen springen."
+        ],
+        [
+          "Hoe snel wordt het?",
+          "De dino begint in een rustig drafje en versnelt met je score: zo’n 20% sneller bij 100 punten, en tot tweeënhalf keer de beginsnelheid na 700 punten. De sprongen blijven altijd even hoog."
+        ],
+        [
+          "Wat gebeurt er als ik een cactus raak?",
+          "De ren is meteen afgelopen en je afstand staat op de resultaatkaart. Je beste score wordt in deze browser bewaard, dus je kunt hem de volgende keer proberen te verbeteren."
+        ],
+        [
+          "Wordt mijn beste score bewaard?",
+          "Ja. Je beste score wordt in deze browser op dit apparaat bewaard en staat bovenaan het scherm en op de startkaart."
+        ]
+      ],
+      "h": "Vragen"
+    }
+  ],
+  "nameNote": "Dutch name chosen from general knowledge; not checked against Dutch game portals."
+}

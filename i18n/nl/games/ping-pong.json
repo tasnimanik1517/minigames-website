@@ -1,0 +1,129 @@
+{
+  "title": "Pingpong",
+  "aka": [
+    "pong",
+    "pong spel",
+    "tafeltennis spel",
+    "ping pong",
+    "pong tegen de computer"
+  ],
+  "seoTitle": "Pingpong – gratis retro batjesspel tegen de computer",
+  "description": "Speel gratis Pingpong: het retroduel met batjes tegen de computer. Sla de bal langs het batje van de CPU; wie als eerste 7 punten heeft, wint.",
+  "tagline": "Het retroduel met batjes. Wie als eerste 7 punten heeft, wint.",
+  "time": "2 min",
+  "lede": "Het spel waar het allemaal mee begon: één bal, twee batjes en een race naar 7. Jij bewaakt de onderkant van de tafel, de computer de bovenkant, en elke rally wordt iets sneller. Sleep je batje of stuur met de pijltjestoetsen, en sla de bal naar waar de computer niet is.",
+  "controls": [
+    [
+      "Sleep met je muis of vinger",
+      "Je batje naar links en rechts bewegen"
+    ],
+    [
+      "Pijltjestoetsen of A / D",
+      "Het batje schuiven"
+    ],
+    [
+      "Pauzeknop bovenaan",
+      "De wedstrijd even stilzetten"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Zo speel je Pingpong",
+      "p": [
+        "Druk op Begin de wedstrijd en de bal vertrekt vanuit het midden. Schuif je batje ernaartoe en sla hem terug naar de kant van de computer. Glipt de bal langs het batje van de computer, dan scoor jij; glipt hij langs het jouwe, dan scoort de computer. Wie als eerste 7 punten heeft, wint de wedstrijd.",
+        "De bal wordt sneller bij elke tik tegen een batje, dus rally’s beginnen rustig en eindigen razend. Waar de bal je batje raakt bepaalt waar hij heen gaat: raak hem met het midden en hij gaat recht, met de rand en hij schiet schuin weg. Mik zo op de hoeken waar de computer niet bij kan."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Besturing"
+    },
+    {
+      "h": "Zo werkt de puntentelling",
+      "p": [
+        "Elke rally eindigt met een punt voor een van de twee. Er zijn geen levens en geen tweede kansen: de wedstrijd is een race naar 7, en het scorebord midden op de tafel houdt alles bij."
+      ],
+      "table": {
+        "head": [
+          "Wat er gebeurt",
+          "Punten"
+        ],
+        "rows": [
+          [
+            "Bal voorbij het batje van de computer",
+            "Jij krijgt 1 punt"
+          ],
+          [
+            "Bal voorbij jouw batje",
+            "CPU krijgt 1 punt"
+          ],
+          [
+            "Wie als eerste 7 punten heeft",
+            "Wint de wedstrijd"
+          ],
+          [
+            "Je langste rally",
+            "Staat op de uitslagkaart"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Het eerste videospel dat iedereen speelde",
+      "p": [
+        "Pong werd in 1972 uitgebracht door Atari en was het eerste videospel dat een commercieel succes werd. Nolan Bushnell en Allan Alcorn bouwden het als oefening, een simpel tafeltennisspel met twee batjes en een vierkante bal. Het eerste prototype, in een bar in Sunnyvale in Californië, kreeg zoveel munten dat het muntbakje binnen een paar dagen vastliep.",
+        "Het werkte omdat iedereen het in vijf seconden snapte: beweeg het batje, raak de bal, laat hem niet voorbij. Die eenvoud maakte Pong tot het voorbeeld voor het hele speelhaltijdperk, en het is nog steeds het zuiverste rallyspel dat er is: geen extra’s, geen levels, alleen jij, de bal en het batje aan de overkant."
+      ]
+    },
+    {
+      "h": "Tips om de computer te verslaan",
+      "ol": [
+        "Blijf bij het midden als de bal aan de kant van de computer is: daarvandaan haal je beide hoeken op tijd.",
+        "Mik met de rand van je batje. Een bal die vlak bij de rand wordt geraakt, vliegt weg in een scherpe hoek waar de computer moeite mee heeft.",
+        "Loop niet achter de bal aan, maar beweeg vroeg. Kijk waar de bal heen gaat, niet waar hij nu is.",
+        "Wordt de rally sneller, maak dan kleine bewegingen. Met grote halen schiet je door en ligt jouw kant van de tafel open.",
+        "De computer zakt terug naar het midden terwijl de bal naar jou komt. Een scherpe slag direct daarna vangt hem buiten positie."
+      ]
+    },
+    {
+      "h": "Meer arcadespellen",
+      "p": [
+        "Laat je graag een bal stuiteren, ruim dan de muur op in [[brick-breaker]] of houd de vogel in de lucht in [[flying-bird]]. Voor een snellere test van je reflexen is er [[dino-runner]]. Alle arcadespellen vind je bij [[cat:arcade|arcadespellen]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Hoe beweeg ik het batje?",
+          "Sleep ergens op de tafel met je muis of vinger, of gebruik Pijltje links en rechts (A en D werken ook)."
+        ],
+        [
+          "Met hoeveel punten win je de wedstrijd?",
+          "Wie als eerste 7 heeft. Er zijn geen levens; elke rally levert één kant een punt op."
+        ],
+        [
+          "Wordt de bal sneller?",
+          "Ja. De bal wordt iets sneller bij elke tik tegen een batje, dus lange rally’s worden een echte test voor je reflexen."
+        ],
+        [
+          "Kan ik de bal richten?",
+          "Ja. Waar de bal je batje raakt bepaalt de hoek: het midden stuurt hem recht, de randen schuin weg."
+        ],
+        [
+          "Wordt mijn aantal overwinningen bewaard?",
+          "Ja. Je gewonnen wedstrijden worden in deze browser op dit apparaat bewaard en staan bovenaan het scherm."
+        ],
+        [
+          "Kan ik de wedstrijd pauzeren?",
+          "Ja. De pauzeknop zet de bal stil in de lucht. Het spel pauzeert ook vanzelf als je naar een ander tabblad of een andere app gaat."
+        ],
+        [
+          "Is dit het officiële Pong?",
+          "Nee. Pingpong is ons eigen spel, gemaakt voor deze site en geïnspireerd op een klassiek genre. Het heeft geen band met Atari en is niet door Atari goedgekeurd. Pong is een merk van de eigenaar."
+        ]
+      ],
+      "h": "Vragen"
+    }
+  ],
+  "nameNote": "Dutch name chosen from general knowledge; not checked against Dutch game portals."
+}

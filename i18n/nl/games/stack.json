@@ -1,0 +1,141 @@
+{
+  "title": "Stapelen",
+  "aka": [
+    "stapelspel",
+    "blokken stapelen",
+    "toren bouwen spel",
+    "stack spel",
+    "stack"
+  ],
+  "seoTitle": "Stapelen – bouw online de hoogste blokkentoren",
+  "description": "Speel gratis Stapelen: tik om het zwaaiende blok op de toren te laten vallen en bouw zo hoog als je kunt. Perfecte worpen houden je toren breed.",
+  "tagline": "Tik om te laten vallen. Stapel hoog. Mis niet.",
+  "time": "1 min",
+  "lede": "De torenbouwer met één tik, in je browser. Een blok zwaait heen en weer boven je toren en één tik laat het vallen. Land je recht, dan groeit de toren; land je scheef, dan wordt het uitstekende deel afgesneden en bouw je verder op een smallere toren. Elk blok krijgt een andere kleur, het zwaaien gaat steeds sneller en één keer helemaal missen maakt er een eind aan. Je leert het in vijf seconden, en na één perfecte worp ben je verkocht.",
+  "controls": [
+    [
+      "Tik, klik of druk op Space",
+      "Het zwaaiende blok op de toren laten vallen"
+    ],
+    [
+      "Pijltje omlaag of Enter",
+      "Ook het blok laten vallen"
+    ],
+    [
+      "Pauzeknop bovenaan",
+      "Het spel pauzeren (het pauzeert ook vanzelf als je van tabblad wisselt)"
+    ],
+    [
+      "Knop Opnieuw stapelen",
+      "Een nieuwe toren beginnen"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Zo speel je Stapelen",
+      "p": [
+        "Druk op Begin met stapelen en een blok zwaait van links naar rechts boven de toren. Tik ergens, klik of druk op Space om het te laten vallen. Komt een deel van het blok op de toren terecht, dan blijft dat liggen: wat over de rand steekt wordt afgesneden en valt weg.",
+        "Elk gestapeld blok is één punt, in grote cijfers bovenaan het scherm. Mis je de toren helemaal, dan is het voorbij. Je ziet hoeveel blokken je hebt gestapeld, welke bouwersrang daarbij hoort en of je je hoogste toren hebt verbeterd, die op dit apparaat wordt bewaard."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Besturing"
+    },
+    {
+      "h": "Perfecte worpen en de krimpende toren",
+      "p": [
+        "Laat je een blok bijna precies boven op het vorige vallen, op een paar pixels na, dan klikt het vast als perfecte worp. De toren houdt dan zijn volle breedte, en perfecte worpen achter elkaar vormen een combo met een gouden badge PERFECT. Hoe langer je reeks, hoe hoger je toren kan worden.",
+        "Elke andere worp maakt de toren smaller: het uitstekende deel gaat eraf en elk blok erboven wordt ook smaller. Een toren die 240 pixels breed begint, kan eindigen als een reepje, dus het gaat er niet om snel te laten vallen maar recht. Het blok zwaait eerst met ongeveer 150 pixels per seconde en wordt met elk gestapeld blok iets sneller, tot ongeveer 380 pixels per seconde."
+      ]
+    },
+    {
+      "h": "Stapelrangen",
+      "table": {
+        "head": [
+          "Rang",
+          "Gestapelde blokken"
+        ],
+        "rows": [
+          [
+            "🧱 Eerste steen",
+            "Minder dan 5"
+          ],
+          [
+            "🏗️ Leerling-bouwer",
+            "5 tot 9"
+          ],
+          [
+            "🏢 Torenbouwer",
+            "10 tot 19"
+          ],
+          [
+            "🌆 Skylinebouwer",
+            "20 tot 29"
+          ],
+          [
+            "🏙️ Meesterstapelaar",
+            "30 tot 39"
+          ],
+          [
+            "👑 Stapelkampioen",
+            "40 of meer"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Het kleine spel dat de hitlijsten beklom",
+      "p": [
+        "Blokken stapelen is een oud idee uit de speelhal: in prijzenautomaten zoals Stacker zetten spelers een schuivende rij lampjes stil boven op de rij eronder. De versie met één tik die de meeste mensen kennen komt van het mobiele spel Stack, in 2016 uitgebracht door Ketchapp. Het vroeg precies één ding, tik op het juiste moment, en werd een van de meest gedownloade spellen van dat jaar, met tientallen kopieën.",
+        "Het idee werkt omdat je meteen ziet wat je doet: bij een slechte worp wordt het uitstekende deel afgesneden, en een perfecte worp klikt vast met een gouden flits. Deze versie is hetzelfde idee, gratis in je browser, met een regenboogtoren die de lucht in klimt terwijl je speelt."
+      ]
+    },
+    {
+      "h": "Tips om hoger te stapelen",
+      "ol": [
+        "Kijk naar het blok, niet naar de toren. Laat los als het zwaaiende blok gelijk hangt met het blok eronder, niet als het aan de rand is.",
+        "Laat liever een fractie te vroeg vallen dan te laat: het blok beweegt het snelst in het midden van zijn zwaai, en een late tik schiet verder door dan een vroege.",
+        "Doe rustig aan na een afgesneden blok. Een smalle toren vergeeft niets, dus wacht tot het blok weer in het midden komt.",
+        "Jaag op perfecte worpen, niet op snelheid. Een perfecte worp houdt je toren breed, en een brede toren is veel meer waard dan twee gehaaste blokken.",
+        "Houd je telefoon met beide handen vast en tik met je duim. De tik is het hele spel, dus houd je duim vlak boven het scherm."
+      ]
+    },
+    {
+      "h": "Meer arcadespellen",
+      "p": [
+        "Nog een klassieker met één tik? Fladder met een vogeltje door de pijpen in [[flying-bird]]. Maak je liever een bord leeg dan dat je een toren bouwt, schuif dan tegels en jaag op 2048 in [[2048]]. Alle snelle spellen voor tussendoor staan bij [[cat:arcade|arcadespellen]]."
+      ]
+    },
+    {
+      "h": "Vragen",
+      "faq": [
+        [
+          "Hoe laat ik een blok vallen?",
+          "Tik ergens op het spel, klik of druk op Space, Pijltje omlaag of Enter. Elke tik laat het zwaaiende blok één keer vallen."
+        ],
+        [
+          "Wat gebeurt er als het blok over de rand steekt?",
+          "Het uitstekende deel wordt afgesneden en valt weg. De toren houdt alleen het deel dat landde, dus hij wordt bij elke scheve worp smaller."
+        ],
+        [
+          "Wat is een perfecte worp?",
+          "Een worp die bijna precies boven op het blok eronder landt, op een paar pixels na. Het blok klikt vast, de toren houdt zijn volle breedte en je perfecte combo groeit."
+        ],
+        [
+          "Gaat het blok sneller zwaaien?",
+          "Ja. Het begint met ongeveer 150 pixels per seconde en wordt met elk gestapeld blok iets sneller, tot ongeveer 380 pixels per seconde."
+        ],
+        [
+          "Wordt mijn hoogste toren bewaard?",
+          "Ja. Je hoogste stapel wordt in deze browser op dit apparaat bewaard en staat bovenaan het scherm en op de startkaart."
+        ],
+        [
+          "Kan ik het spel pauzeren?",
+          "Ja. Gebruik de pauzeknop bovenaan. Het spel pauzeert ook vanzelf als je naar een ander tabblad of een andere app gaat, dus het blok valt nooit terwijl je niet kijkt."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Dutch name chosen from general knowledge; not checked against Dutch game portals."
+}

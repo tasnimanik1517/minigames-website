@@ -1,0 +1,137 @@
+{
+  "title": "Vliegende vogel",
+  "aka": [
+    "flappy bird",
+    "flappy bird spel",
+    "vogel spel",
+    "flappy",
+    "vogeltje vliegen spel"
+  ],
+  "seoTitle": "Vliegende vogel – gratis vogelspel met één tik",
+  "description": "Speel gratis Vliegende vogel: tik om een geel vogeltje door de groene pijpen te laten fladderen. Eén pijp is één punt. Hoever kom jij? Zonder download.",
+  "tagline": "Tik om te fladderen. Mik door de pijpen. Hoever kun jij vliegen?",
+  "time": "1 min",
+  "lede": "De klassieker met één tik, in je browser. Een geel vogeltje, een rij groene pijpen en één knop: tik om te fladderen. Elke pijp die je passeert is een punt, elke tik te veel is een botsing, en hoe verder je vliegt, hoe sneller de pijpen komen. Je leert het in tien seconden en je doet er veel langer over om het goed te kunnen. Je beste vlucht wordt bewaard, dus er is altijd nog een pijp om te halen.",
+  "controls": [
+    [
+      "Tik, klik of druk op Space",
+      "Met de vleugels slaan"
+    ],
+    [
+      "Pijltje omhoog of W",
+      "Ook fladderen"
+    ],
+    [
+      "Pauzeknop bovenaan",
+      "De vlucht pauzeren (die pauzeert ook vanzelf als je van tabblad wisselt)"
+    ],
+    [
+      "Knop Opnieuw fladderen",
+      "Een nieuwe vlucht beginnen"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Zo speel je Vliegende vogel",
+      "p": [
+        "Druk op Begin met fladderen en de vogel hangt in de lucht. Tik ergens, klik of druk op Space om met de vleugels te slaan en een stukje te stijgen; tussen twee slagen trekt de zwaartekracht de vogel weer omlaag. Stuur hem door de opening in elke groene pijp. Elke pijp die je passeert is één punt, dat je in grote cijfers bovenaan het scherm ziet.",
+        "Raak je een pijp of de grond, dan is de vlucht voorbij. Je ziet hoeveel pijpen je hebt gehaald, welke medaille daarbij hoort en of je je beste vlucht hebt verbeterd. Die wordt op dit apparaat bewaard."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Besturing"
+    },
+    {
+      "h": "Zo worden de pijpen sneller",
+      "p": [
+        "De pijpen schuiven in het begin met ongeveer 132 pixels per seconde naar de vogel toe, met een opening van 205 pixels om doorheen te vliegen, en om de 265 pixels komt er een nieuwe pijp. Elke pijp die je haalt maakt de volgende iets sneller, tot ongeveer 200 pixels per seconde. Een vlucht die bij pijp vijf nog rustig voelde, is bij pijp dertig een waas.",
+        "De opening tussen de pijpen wordt nooit kleiner: de uitdaging zit in de snelheid, niet in minder ruimte. De vogel valt met maximaal 700 pixels per seconde, dus laat in een vlucht zakt hij door één gemiste tik verder dan je denkt."
+      ]
+    },
+    {
+      "h": "Vluchtmedailles",
+      "table": {
+        "head": [
+          "Medaille",
+          "Gehaalde pijpen"
+        ],
+        "rows": [
+          [
+            "🥚 Ei",
+            "Minder dan 10"
+          ],
+          [
+            "🥉 Bronzen vlieger",
+            "10 tot 19"
+          ],
+          [
+            "🥈 Zilveren vlieger",
+            "20 tot 29"
+          ],
+          [
+            "🥇 Gouden vlieger",
+            "30 tot 39"
+          ],
+          [
+            "💎 Platina vlieger",
+            "40 of meer"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "De vogel die het internet op zijn kop zette",
+      "p": [
+        "Flappy Bird werd gemaakt door Dong Nguyen, een Vietnamese ontwikkelaar die werkte onder de naam .GEARS. Hij bracht het uit in mei 2013, en maandenlang merkte bijna niemand het op. Begin 2014 schoot het ineens naar de top van de gratis hitlijsten: het zou meer dan 50 miljoen keer zijn gedownload en op het hoogtepunt zo’n 50.000 dollar per dag aan advertenties hebben opgeleverd.",
+        "In februari 2014, op het toppunt van de roem, haalde Nguyen het spel offline omdat het succes hem te veel was geworden. Daardoor werd het alleen maar beroemder: telefoons waarop het spel nog stond werden online te koop aangeboden en de winkels stroomden vol met klonen. Deze versie is hetzelfde idee, gratis in je browser: één tik, één vogel en pijpen die niets vergeven."
+      ]
+    },
+    {
+      "h": "Tips om verder te vliegen",
+      "ol": [
+        "Fladder in een vast ritme in plaats van wild te tikken. Met korte, gelijkmatige tikken blijft de vogel ongeveer in het midden van de opening.",
+        "Mik op het midden van elke opening, niet op de bovenkant. Tussen twee tikken zakt de vogel snel, dus te hoog vliegen kost je speelruimte.",
+        "Kijk naar de volgende pijp, niet naar de vogel. Je vinger kent het ritme al; je ogen horen een pijp vooruit te zijn.",
+        "Fladder niet twee keer achter elkaar, tenzij de vogel valt. Een dubbele slag stuurt hem vaker tegen de bovenste pijp dan dat hij hem redt.",
+        "Houd je telefoon met beide handen vast en tik met je duim. Met één hand wiebelt het scherm juist op het slechtste moment."
+      ]
+    },
+    {
+      "h": "Meer arcadespellen",
+      "p": [
+        "Wil je je reflexen nog eens testen? Kijk hoe snel je tikt als het signaal komt in de [[reaction-time-test]]. Stuur je liever dan dat je fladdert, eet dan eieren en word langer in het klassieke [[snake]]. Alle snelle spellen vind je bij [[cat:arcade|arcadespellen]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Hoe laat ik de vogel vliegen?",
+          "Tik ergens op het spel, klik of druk op Space, Pijltje omhoog of W. Elke tik is één vleugelslag en tilt de vogel een stukje op; tussen twee tikken trekt de zwaartekracht hem omlaag."
+        ],
+        [
+          "Hoe snel worden de pijpen?",
+          "Ze beginnen met ongeveer 132 pixels per seconde en worden per gehaalde pijp 2 pixels per seconde sneller, tot ongeveer 200 pixels per seconde. De opening blijft even groot."
+        ],
+        [
+          "Welke score levert een medaille op?",
+          "10 pijpen is brons, 20 is zilver, 30 is goud en 40 of meer is platina. Met minder dan 10 pijpen krijg je de Ei-medaille."
+        ],
+        [
+          "Wordt mijn beste score bewaard?",
+          "Ja. Je beste vlucht wordt in deze browser op dit apparaat bewaard en staat bovenaan het scherm en op de startkaart."
+        ],
+        [
+          "Kan ik het spel pauzeren?",
+          "Ja. Gebruik de pauzeknop bovenaan. Het spel pauzeert ook vanzelf als je naar een ander tabblad of een andere app gaat, dus de vogel botst nooit terwijl je niet kijkt."
+        ],
+        [
+          "Is dit het officiële Flappy Bird?",
+          "Nee. Vliegende vogel is ons eigen spel, gemaakt voor deze site en geïnspireerd op een klassiek genre. Het heeft geen band met de rechthebbenden en is niet door hen goedgekeurd. Flappy Bird is een merk van de eigenaar."
+        ]
+      ],
+      "h": "Vragen"
+    }
+  ],
+  "nameNote": "Dutch name chosen from general knowledge; not checked against Dutch game portals."
+}

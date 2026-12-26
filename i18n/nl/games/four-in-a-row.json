@@ -1,0 +1,134 @@
+{
+  "title": "Vier op een rij",
+  "aka": [
+    "4 op een rij",
+    "vier op een rij spel",
+    "connect 4",
+    "4 op een rij online",
+    "connect four"
+  ],
+  "seoTitle": "Vier op een rij – gratis tegen computer of vriend",
+  "description": "Speel gratis Vier op een rij: laat rode en gele schijven in zeven kolommen vallen en maak er vier op een rij. Tegen de computer, online of samen op één scherm.",
+  "tagline": "Laat een schijf vallen. Maak er vier op een rij. Versla de computer.",
+  "time": "2 min",
+  "lede": "De bordspelklassieker, in je browser. Jij laat rode schijven vallen, de computer gele, en wie als eerste vier op een rij heeft, horizontaal, verticaal of diagonaal, wint. Het begint met een leeg bord en één simpel idee, en het eindigt ermee dat je in drie richtingen tegelijk dreigingen telt. Je stand tegen de computer wordt bewaard, dus er is altijd een revanche te winnen.",
+  "controls": [
+    [
+      "Tik op een kolompijl of een vak",
+      "Je schijf in die kolom laten vallen"
+    ],
+    [
+      "Toetsen 1 tot 7",
+      "Een schijf in die kolom laten vallen"
+    ],
+    [
+      "Knop Opties onderaan",
+      "Wisselen tussen tegen de computer en 2 spelers, of het niveau aanpassen"
+    ],
+    [
+      "Knop Opnieuw spelen",
+      "Een nieuw spel beginnen"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Zo speel je Vier op een rij",
+      "p": [
+        "Tik op een kolompijl, of op een vak in een kolom, en je rode schijf valt naar de laagste lege plek in die kolom. De computer antwoordt met een gele schijf, en zo gaan jullie om de beurt verder tot iemand vier schijven op een rij heeft: horizontaal, verticaal of diagonaal. Wie dat als eerste lukt, wint. Zijn alle 42 plekken vol zonder rij van vier, dan is het gelijkspel.",
+        "Je kunt ook tegen een vriend spelen: tik op Online spelen en stuur de link, of open de opties en kies 2 spelers om één scherm te delen. Rood begint het eerste spel, daarna wisselt de eerste zet. De computer heeft drie niveaus: Makkelijk speelt slordig en vergeet te blokkeren, Gemiddeld blokkeert de meeste dreigingen en Moeilijk kijkt meerdere zetten vooruit, dus reken op valstrikken."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Besturing"
+    },
+    {
+      "h": "De vier manieren om te winnen",
+      "p": [
+        "Op een bord van Vier op een rij passen 69 verschillende rijen van vier: 24 horizontale, 21 verticale en 24 diagonale. De meeste overwinningen bouw je op: je legt drie schijven met een open uiteinde en dwingt je tegenstander te kiezen welke dreiging hij blokkeert. Verticaal is het eenvoudigst: vier schijven in dezelfde kolom voordat je tegenstander het doorheeft. Een horizontale rij heeft een open rij nodig en een gevulde plek onder elke schijf. Diagonale rijen verrassen mensen het vaakst, omdat de winnende schijf vaak twee kolommen verder valt dan waar de rij begon."
+      ],
+      "table": {
+        "head": [
+          "Rij",
+          "Hoe die ontstaat"
+        ],
+        "rows": [
+          [
+            "↔ Horizontaal",
+            "Vier schijven naast elkaar op één rij"
+          ],
+          [
+            "↕ Verticaal",
+            "Vier schijven boven elkaar in één kolom"
+          ],
+          [
+            "↗ Diagonaal omhoog",
+            "Vier schijven die van links naar rechts oplopen"
+          ],
+          [
+            "↘ Diagonaal omlaag",
+            "Vier schijven die van links naar rechts aflopen"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Een opgelost spel met voordeel voor de beginner",
+      "p": [
+        "Connect Four werd in 1974 voor het eerst verkocht door Milton Bradley, maar het spel zelf is ouder: het stamt af van een tafelspel met de naam The Captain’s Mistress, gespeeld met een rek van ringen en gekleurde ballen. Het bekende plastic rek met rode en gele schijven is sindsdien nauwelijks veranderd.",
+        "In 1988 loste de Nederlandse informaticus Victor Allis Connect Four op: bij perfect spel wint de eerste speler altijd. De winnende openingszet is de middelste kolom. Dat maakt het spel niet saai, het maakt de opening belangrijk. Speel in het midden, bouw in twee richtingen tegelijk dreigingen op en gun je tegenstander nooit drie op een rij met twee open uiteinden."
+      ]
+    },
+    {
+      "h": "Tips om vaker te winnen",
+      "ol": [
+        "Open in de middelste kolom. Die hoort bij meer winnende rijen dan welke andere kolom ook, en bij perfect spel wint de eerste speler vanaf daar.",
+        "Bouw twee dreigingen tegelijk op. Kun je op twee manieren vier maken, dan kan je tegenstander er maar één blokkeren.",
+        "Let op de diagonalen. De meeste spelers zien horizontale en verticale dreigingen wel; de diagonaal die wint is meestal die waar niemand op lette.",
+        "Laat nooit een schijf vallen vlak onder de winnende plek van je tegenstander, tenzij jij er zelf mee wint: je geeft hem de vierde cadeau.",
+        "Tel de open uiteinden. Drie op een rij met twee open uiteinden is bijna niet te stoppen. Is één kant dicht, dan dreigt de andere kant nog steeds, dus blokkeer dat vak zodra er een schijf kan vallen.",
+        "Ga op Moeilijk geen zetten ruilen in het midden. De computer ziet valstrikken meerdere zetten vooruit, dus speel op twee dreigingen in plaats van één."
+      ]
+    },
+    {
+      "h": "Meer bordspellen",
+      "p": [
+        "Zin in nog een klassieker tegen de computer of een vriend? Probeer [[tic-tac-toe]], of het grotere bord van [[tic-tac-toe-4x4-4-in-a-row]], waar je ook met vier op een rij wint. Alle bordspellen vind je bij [[cat:board|bordspellen]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Hoe laat ik een schijf vallen?",
+          "Tik op een kolompijl boven het bord of op een vak in de kolom die je wilt. De schijf valt naar de laagste lege plek. Met de toetsen 1 tot 7 kies je kolom 1 tot 7."
+        ],
+        [
+          "Wie begint?",
+          "Rood begint het eerste spel. Tegen de computer ben jij dat; met 2 spelers is speler 1 rood. Daarna wisselt de beginner elk nieuw spel."
+        ],
+        [
+          "Kan ik tegen een vriend spelen?",
+          "Ja, op twee manieren. Online: tik onder het bord op Online spelen en stuur je vriend de link; het spel begint zodra die opengaat. Op één scherm: open de opties, kies 2 spelers en speel om de beurt, eerst rood, dan geel."
+        ],
+        [
+          "Hoe sterk is de computer?",
+          "Er zijn drie niveaus. Makkelijk vergeet te blokkeren en speelt slordig, Gemiddeld blokkeert de meeste dreigingen, en Moeilijk kijkt meerdere zetten vooruit en zet valstrikken. Begin met Gemiddeld."
+        ],
+        [
+          "Wat gebeurt er als het bord vol raakt?",
+          "Zijn alle 42 plekken bezet en heeft niemand vier op een rij, dan is het gelijkspel. Gelijke spelen worden apart geteld."
+        ],
+        [
+          "Wordt mijn score bewaard?",
+          "Ja. Winst, gelijkspel en verlies tegen de computer worden in deze browser op dit apparaat bewaard, apart per niveau, en staan bovenaan het scherm."
+        ],
+        [
+          "Is dit het officiële Connect Four?",
+          "Nee. Vier op een rij is ons eigen spel, gemaakt voor deze site en geïnspireerd op een klassiek genre. Het heeft geen band met Hasbro en is niet door Hasbro goedgekeurd. Connect Four is een merk van de eigenaar."
+        ]
+      ],
+      "h": "Vragen"
+    }
+  ],
+  "nameNote": "Dutch name chosen from general knowledge; not checked against Dutch game portals."
+}
