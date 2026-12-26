@@ -421,7 +421,7 @@ body.is-fs-lock { overflow: hidden; }
 }
 @media (min-width: 560px) { .share-sheet { align-items: center; } .share-card { border-radius: 22px; } }
 .share-card h2 { font-size: 19px; font-weight: 800; padding-inline-end: 40px; }
-.share-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.share-links { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
 .share-links a, .btn-copy {
   display: flex; align-items: center; justify-content: center; height: 46px; border-radius: 12px; font-weight: 750; text-decoration: none;
   background: var(--surface-2); border: 0; cursor: pointer;
