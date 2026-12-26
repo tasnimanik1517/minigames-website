@@ -110,7 +110,11 @@ function loadLanguage(L) {
     for (const m of JSON.stringify(x).matchAll(LINK)) {
       if (m[1] ? !categoryBySlug[m[2]] : !allGames.some(g => g.slug === m[2])) errors.push(`${where}: link to unknown ${m[1] ? 'category' : 'game'} "${m[2]}"`);
     }
-    if (en.online) for (const k of Object.keys(en.online)) if (!x.online || !x.online[k]) errors.push(`${where}: missing "online.${k}"`);
+    // Without all its "online" texts and its preview card, a language shows the game without the online extras.
+    if (en.online && !(x.online && Object.keys(en.online).every(k => x.online[k]) && fs.existsSync(path.join(ROOT, 'public', slug, `online-${L.code}.jpg`)))) {
+      console.log(`${where}: "online" texts or public/${slug}/online-${L.code}.jpg missing, built without them (see i18n/README.md)`);
+      delete x.online;
+    }
     tr[slug] = x;
   }
   let ingame = {};
@@ -159,11 +163,6 @@ function languageView(L) {
   return { list, cats, catBy: Object.fromEntries(cats.map(c => [c.slug, c])), related, titles, slugs: new Set(list.map(g => g.slug)) };
 }
 const views = Object.fromEntries(built.map(L => [L.code, languageView(L)]));
-// A game with an online mode has a preview card for shared links in every language.
-for (const L of built) for (const g of views[L.code].list) {
-  if (g.online && !fs.existsSync(path.join(ROOT, 'public', g.slug, `online-${L.code}.jpg`))) errors.push(`${g.slug}: missing image public/${g.slug}/online-${L.code}.jpg (run: node tools/online-cards.mjs ${L.code})`);
-}
-if (errors.length) { console.error('Build failed:\n  ' + errors.join('\n  ')); process.exit(1); }
 
 /** Every live language version of a page, given its English path: [{ hreflang, path, name, title }]. */
 function alternatesFor(p0) {

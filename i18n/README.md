@@ -41,7 +41,8 @@ language, released or not. A language is built only once it has its `ui.json` an
 the home page, the button under the game, the link preview card and the invite. `online.button` and
 `online.sub` must read the same as those two texts in `ingame.json`, and the steps in the "online with
 friends" section name the buttons exactly as `ingame.json` does. Then make the card:
-`node tools/online-cards.mjs <code>` (the build stops if it is missing).
+`node tools/online-cards.mjs <code>` (without the texts or the card, the language is built
+without the online extras).
 
 Sections keep the English keys: `h` (heading), `p` (paragraphs), `ol`/`ul` (lists), `after`
 (paragraphs below a list), `dl`
