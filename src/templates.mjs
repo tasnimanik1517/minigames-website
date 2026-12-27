@@ -76,6 +76,15 @@ export function fitTitle(title) {
   return [...title].length > TITLE_MAX && title.endsWith(tail) ? title.slice(0, -tail.length) : title;
 }
 
+/* Facebook reads og:locale only as language_TERRITORY, from its own list of locales ("bn" alone is not
+ * on it). A new language needs a line here; tools/seo-check.mjs fails without one. */
+const OG_LOCALES = {
+  en: 'en_US', bn: 'bn_IN', hi: 'hi_IN', pt: 'pt_BR', es: 'es_ES', ja: 'ja_JP', id: 'id_ID', ar: 'ar_AR',
+  tr: 'tr_TR', ru: 'ru_RU', fr: 'fr_FR', de: 'de_DE', vi: 'vi_VN', ur: 'ur_PK', it: 'it_IT', pl: 'pl_PL',
+  th: 'th_TH', ko: 'ko_KR', fa: 'fa_IR', zh: 'zh_CN', 'zh-tw': 'zh_TW', nl: 'nl_NL', uk: 'uk_UA', ms: 'ms_MY',
+  ro: 'ro_RO', cs: 'cs_CZ', el: 'el_GR', hu: 'hu_HU', sv: 'sv_SE', fi: 'fi_FI', da: 'da_DK',
+};
+
 export function head(p) {
   const canonical = site.url + (p.path || '/');
   const og = p.ogImage || site.url + '/og-default.jpg';
@@ -110,7 +119,8 @@ ${p.noCanonical ? '' : `<meta property="og:url" content="${canonical}">`}
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="${esc(p.ogAlt || p.ogTitle || p.title)}">
-${isEn() ? '' : `<meta property="og:locale" content="${L.hreflang.replace('-', '_')}">\n`}${p.published ? `<meta property="article:published_time" content="${p.published}">\n<meta property="article:modified_time" content="${p.modified || p.published}">\n` : ''}<meta name="twitter:card" content="summary_large_image">
+<meta property="og:locale" content="${OG_LOCALES[L.code]}">
+${p.published ? `<meta property="article:published_time" content="${p.published}">\n<meta property="article:modified_time" content="${p.modified || p.published}">\n` : ''}<meta name="twitter:card" content="summary_large_image">
 <style>${p.css}</style>
 ${p.preload || ''}${env.preview ? '' : `<script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/cdn-cgi/*"}}]},"eagerness":"moderate"}]}</script>\n`}${(p.jsonld || []).map(jsonld).join('\n')}
 </head>`;
@@ -544,6 +554,8 @@ ${footer(alt)}
       <a data-net="facebook" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(shareUrl)}">Facebook</a>
       <a data-net="pinterest" target="_blank" rel="noopener" href="https://www.pinterest.com/pin/create/button/?url=${encodeURIComponent(shareUrl)}&amp;media=${encodeURIComponent(site.url + '/' + g.slug + '/pin.jpg')}&amp;description=${encodeURIComponent(t('share_pin', { title: g.title, tagline: g.tagline, site: site.name }))}">Pinterest</a>
       <a data-net="x" target="_blank" rel="noopener" href="https://x.com/intent/post?text=${encodeURIComponent(t('share_text', { title: g.title }))}&amp;url=${encodeURIComponent(shareUrl)}">X</a>
+      <a data-net="telegram" target="_blank" rel="noopener" href="https://t.me/share/url?url=${encodeURIComponent(shareUrl)}&amp;text=${encodeURIComponent(t('share_text', { title: g.title }))}">Telegram</a>
+      <a data-net="reddit" target="_blank" rel="noopener" href="https://www.reddit.com/submit?url=${encodeURIComponent(shareUrl)}&amp;title=${encodeURIComponent(t('share_text', { title: g.title }))}">Reddit</a>
     </div>
     <button class="btn-copy" type="button" data-url="${shareUrl}">${esc(t('copy_link'))}</button>
     <button class="share-close icon-btn" type="button" aria-label="${esc(t('close'))}">${I.close}</button>
