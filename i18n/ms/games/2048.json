@@ -1,0 +1,190 @@
+{
+  "title": "2048",
+  "aka": [
+    "permainan 2048",
+    "teka-teki 2048",
+    "cantum nombor",
+    "teka-teki nombor gelongsor",
+    "game 2048"
+  ],
+  "seoTitle": "2048 – Teka-teki Nombor Percuma Dalam Talian",
+  "description": "Main 2048 percuma: gelongsorkan permata, cantumkan nombor yang sama dan hasilkan berlian 2048. Papan 3×3, 4×4 dan 5×5, buat asal, tanpa muat turun.",
+  "tagline": "Gelongsor, cantum dan hasilkan permata 2048.",
+  "time": "5–20 minit",
+  "lede": "Teka-teki nombor gelongsor yang dibina semula dengan permata. Setiap cantuman menukar dua permata yang sama menjadi satu yang lebih jarang ditemui, sehinggalah terhasil berlian pelangi 2048. Pilih papan 3×3, 4×4 atau 5×5, simpan tiga peluang buat asal, dan sambung permainan bila-bila masa.",
+  "controls": [
+    [
+      "Kekunci anak panah atau WASD",
+      "Gelongsorkan semua permata ke arah itu"
+    ],
+    [
+      "Leret",
+      "Gelongsor di telefon atau tablet"
+    ],
+    [
+      "Seret dengan tetikus",
+      "Gelongsor di komputer tanpa kekunci"
+    ],
+    [
+      "U atau Ctrl+Z",
+      "Buat asal langkah terakhir (tiga kali setiap permainan)"
+    ],
+    [
+      "N",
+      "Mulakan permainan baharu"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cara bermain 2048",
+      "p": [
+        "Setiap langkah menggelongsorkan semua permata di papan sejauh yang boleh ke satu arah. Apabila dua permata dengan nombor yang sama bertemu, ia bercantum menjadi satu permata bernilai jumlahnya: dua 8 menjadi 16, dan dua 16 menjadi 32.",
+        "Selepas setiap langkah, satu permata baharu muncul di petak kosong. Biasanya 2, dan sekali dalam sepuluh kali 4. Papan makin lama makin penuh, jadi permainan ini tentang membuka ruang lebih cepat daripada ia habis. Apabila tiada lagi gelongsoran atau cantuman yang boleh dibuat, permainan tamat."
+      ]
+    },
+    {
+      "h": "Kawalan",
+      "controls": true
+    },
+    {
+      "h": "Tangga permata",
+      "p": [
+        "Dalam versi ini setiap nombor ada batunya sendiri, jadi anda boleh membaca papan melalui warna sebelum melihat angka. Makin tinggi nombornya, makin terang cahayanya."
+      ],
+      "table": {
+        "head": [
+          "Nombor",
+          "Permata"
+        ],
+        "rows": [
+          [
+            "2",
+            "Akuamarin pucat"
+          ],
+          [
+            "4",
+            "Pudina"
+          ],
+          [
+            "8",
+            "Topaz"
+          ],
+          [
+            "16",
+            "Ambar"
+          ],
+          [
+            "32",
+            "Delima"
+          ],
+          [
+            "64",
+            "Spinel merah jambu"
+          ],
+          [
+            "128",
+            "Emas"
+          ],
+          [
+            "256",
+            "Zamrud"
+          ],
+          [
+            "512",
+            "Nilam"
+          ],
+          [
+            "1024",
+            "Kecubung"
+          ],
+          [
+            "2048",
+            "Berlian pelangi"
+          ],
+          [
+            "4096 dan ke atas",
+            "Oniks dengan nombor emas"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Tiga saiz papan",
+      "dl": [
+        [
+          "3×3 Kecil",
+          "Hanya sembilan petak, jadi setiap langkah penting. Sasaran di sini ialah nilam 512; mencapai 1024 memang satu kejayaan."
+        ],
+        [
+          "4×4 Klasik",
+          "Cabaran asal. Hasilkan berlian 2048, kemudian teruskan ke 4096."
+        ],
+        [
+          "5×5 Besar",
+          "Dua puluh lima petak memberi anda ruang untuk membetulkan kesilapan. Cara santai untuk mencapai 2048 dan papan yang bagus untuk belajar kaedah sudut."
+        ]
+      ]
+    },
+    {
+      "h": "Strategi yang benar-benar menjadi",
+      "p": [
+        "Kebanyakan permainan yang menang mengikut rancangan yang sama: letakkan permata terbesar di satu sudut dan jangan biarkan ia keluar."
+      ],
+      "ol": [
+        "Pilih satu sudut, contohnya kiri bawah, dan gelongsor kebanyakannya ke bawah dan ke kiri supaya permata terbesar kekal di situ.",
+        "Bina rantaian menurun di baris bawah: yang terbesar di sudut, yang kedua besar di sebelahnya dan seterusnya. Cantuman kemudian bergolek seperti domino.",
+        "Pastikan baris bawah sentiasa penuh. Jika ada ruang kosong, gelongsoran ke kanan boleh menarik permata sudut keluar dari tempatnya.",
+        "Gunakan arah ketiga (kanan, dalam contoh ini) hanya apabila perlu, dan elakkan yang keempat (atas) kecuali tiada langkah lain.",
+        "Cantumkan permata kecil awal-awal. Papan yang penuh dengan 2 dan 4 yang berselerak cepat sesak.",
+        "Fikir satu langkah ke hadapan: selepas setiap gelongsoran, permata baharu jatuh di petak kosong secara rawak, dan mungkin di tempat yang paling anda tidak mahu.",
+        "Simpan tiga peluang buat asal untuk kecemasan sebenar, seperti permata yang mendarat di sudut anda."
+      ]
+    },
+    {
+      "h": "Berapa langkah dan mata yang diperlukan untuk 2048",
+      "p": [
+        "Permata baharu ialah 2 atau 4, purata 2.2, dan setiap langkah menambah tepat satu. Mengumpulkan nilai 2048 dalam satu permata memerlukan sekurang-kurangnya kira-kira 930 langkah, dan permainan sebenar mengambil lebih banyak kerana sentiasa ada permata lain di papan.",
+        "Setiap cantuman menambah nombor permata baharu kepada skor anda. Jika permata 2048 dibina sepenuhnya daripada 2, semua cantuman di sepanjang jalan berjumlah tepat 20,480 mata. Sebab itulah skor sekitar 20,000 biasanya bermakna berlian sudah dekat."
+      ]
+    },
+    {
+      "h": "Dari mana datangnya 2048",
+      "p": [
+        "2048 yang asal dibuat oleh pembangun Itali, Gabriele Cirulli, dan dikeluarkan secara percuma pada Mac 2014. Dia membinanya dalam satu hujung minggu, dan idea gelongsor dan cantum itu datang daripada permainan mudah alih Threes!, melalui versi lebih awal yang dipanggil 1024.",
+        "Dalam beberapa minggu sahaja, berjuta-juta orang memainkannya, dan kod sumber terbukanya melahirkan versi yang tidak terkira. Versi ini mengekalkan peraturan klasik dan menambah lukisan permata sendiri, tiga saiz papan, buat asal dan permainan yang disimpan."
+      ]
+    },
+    {
+      "h": "Lagi permainan untuk dicuba",
+      "p": [
+        "Suka mencantum? Jatuhkan buah ke dalam balang dan hasilkan tembikai dalam [[fruit-merge]], atau penuhkan baris dan lajur dalam [[block-puzzle]]. Untuk teka-teki tanpa tekanan masa langsung, susun bola berwarna dalam [[ball-sort]]. Lagi asah minda ada dalam [[cat:puzzle|permainan teka-teki]]."
+      ]
+    },
+    {
+      "h": "Soalan",
+      "faq": [
+        [
+          "Adakah permainan tamat pada 2048?",
+          "Tidak. Apabila anda menghasilkan berlian 2048, anda boleh terus bermain pada papan yang sama dan mengejar 4096 dan seterusnya."
+        ],
+        [
+          "Adakah permainan saya disimpan?",
+          "Ya. Permainan semasa dan skor terbaik anda disimpan pada peranti ini untuk setiap saiz papan, jadi anda boleh menutup halaman dan menyambungnya kemudian."
+        ],
+        [
+          "Bagaimanakah buat asal berfungsi?",
+          "Anda mendapat tiga kali buat asal setiap permainan. Setiap satu membatalkan langkah terakhir, termasuk mata yang diperoleh. Anda tidak boleh membuat asal dua kali berturut-turut."
+        ],
+        [
+          "Mengapa 4 muncul dan bukannya 2?",
+          "Satu daripada sepuluh permata baharu ialah 4. Ia rawak, jadi ambil kira dalam rancangan anda."
+        ],
+        [
+          "Bolehkah saya bermain tanpa papan kekunci?",
+          "Ya. Leret di telefon atau tablet, atau seret merentasi papan dengan tetikus."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Same name in Malay."
+}

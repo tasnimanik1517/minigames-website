@@ -1,0 +1,134 @@
+{
+  "title": "Négyet egy sorba",
+  "aka": [
+    "connect 4",
+    "connect four",
+    "négy egy sorban",
+    "4 egy sorban",
+    "korongos játék online"
+  ],
+  "seoTitle": "Négyet egy sorba – Ingyen online, gép vagy barát ellen",
+  "description": "Játssz ingyen a Négyet egy sorba játékkal: ejts piros és sárga korongokat hét oszlopba, és rakj ki négyet. Számítógép vagy egy barát ellen.",
+  "tagline": "Ejts egy korongot. Rakj ki négyet. Győzd le a számítógépet.",
+  "time": "2 perc",
+  "lede": "A klasszikus társasjáték a böngésződben. Te piros korongokat ejtesz, a számítógép sárgákat, és az nyer, aki előbb rak ki négyet egy sorba: vízszintesen, függőlegesen vagy átlósan. Egy üres táblával és egyetlen magától értetődő ötlettel indul, és azzal végződik, hogy egyszerre három irányban számolod a fenyegetéseket. A számítógép elleni eredményedet megőrzi, így mindig van visszavágó.",
+  "controls": [
+    [
+      "Koppints egy oszlop nyilára vagy egy mezőre",
+      "A korongod abba az oszlopba esik"
+    ],
+    [
+      "1–7. billentyű",
+      "Korong ejtése az adott oszlopba"
+    ],
+    [
+      "Beállítások gomb alul",
+      "Váltás számítógép és 2 játékos között, vagy a nehézség módosítása"
+    ],
+    [
+      "„Új játék” gomb",
+      "Új játék indítása elölről"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Hogyan kell játszani a Négyet egy sorba játékkal",
+      "p": [
+        "Koppints egy oszlop nyilára vagy az oszlop bármelyik mezőjére, és a piros korongod a legalsó üres helyre esik. A számítógép egy sárgával válaszol, és felváltva játszotok, míg valaki négyet nem rak ki egy sorba: vízszintesen, függőlegesen vagy átlósan. Az nyer, akinek előbb sikerül. Ha mind a 42 hely megtelik négyes nélkül, a játék döntetlen.",
+        "Baráttal is játszhatsz: koppints a „Játék online” gombra, és küldd el a linket, vagy nyisd meg a beállításokat, és válts „2 játékos” módra, hogy egy képernyőn játsszatok. Az első játékot a piros kezdi, utána a kezdés váltakozik. A számítógépnek három nehézsége van: a „Könnyű” lazán játszik, és elnézi a blokkolásokat, a „Közepes” a legtöbb fenyegetést kivédi, a „Nehéz” pedig több lépéssel előre lát, úgyhogy számíts csapdákra."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Irányítás"
+    },
+    {
+      "h": "A győzelem négy módja",
+      "p": [
+        "A táblán 69 különböző négyes van: 24 vízszintes, 21 függőleges és 24 átlós. A legtöbb győzelmet építik, nem találják: leraksz három korongot nyitott véggel, és rákényszeríted az ellenfelet, hogy eldöntse, melyik fenyegetést védi ki. A függőleges négyes a legegyszerűbb: ejts négy korongot ugyanabba az oszlopba, mielőtt az ellenfél észreveszi. A vízszinteshez nyitott sor kell, és minden korong alatt betöltött hely. Az átlósak lepik meg leginkább az embereket, mert a nyerő korong gyakran két oszloppal odébb érkezik, mint ahol a vonal kezdődött."
+      ],
+      "table": {
+        "head": [
+          "Vonal",
+          "Hogyan jön létre"
+        ],
+        "rows": [
+          [
+            "↔ Vízszintes",
+            "Négy korong egymás mellett egy sorban"
+          ],
+          [
+            "↕ Függőleges",
+            "Négy korong egymáson egy oszlopban"
+          ],
+          [
+            "↗ Átlósan felfelé",
+            "Négy korong balról jobbra emelkedve"
+          ],
+          [
+            "↘ Átlósan lefelé",
+            "Négy korong balról jobbra süllyedve"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Megoldott játék, a kezdő előnyével",
+      "p": [
+        "A Connect Fourt először a Milton Bradley árulta 1974-ben, de maga a játék régebbi: egy The Captain's Mistress nevű asztali játéktól származik, amelyet kerettel és színes golyókkal játszottak. Az ismerős műanyag rács a piros és sárga korongokkal azóta alig változott.",
+        "1988-ban a holland informatikus, Victor Allis megoldotta a Connect Fourt: hibátlan játékkal mindig a kezdő nyer. A nyerő első lépés a középső oszlop. Ettől a játék nem lesz unalmas, inkább a kezdés lesz fontos. Játssz középen, építs egyszerre két irányba fenyegetést, és sose adj az ellenfélnek mindkét végén nyitott hármast."
+      ]
+    },
+    {
+      "h": "Tippek több győzelemhez",
+      "ol": [
+        "A középső oszloppal kezdj. Több nyerő vonal része, mint bármelyik másik, és hibátlan játékkal a kezdő onnan nyer.",
+        "Építs egyszerre két fenyegetést. Ha kétféleképpen is ki tudod rakni a négyest, az ellenfél csak az egyiket védheti ki.",
+        "Figyelj az átlókra. A legtöbben észreveszik a vízszintes és függőleges fenyegetéseket, de általában az az átló nyer, amelyet senki sem nézett.",
+        "Sose ejts korongot közvetlenül az alá a hely alá, amely az ellenfél négyeséhez hiányzik, hacsak nem nyersz vele: a negyediket adod a kezébe.",
+        "Számold a nyitott végeket. A mindkét végén nyitott hármas szinte megállíthatatlan. Az egyik végén lezárt a másik végén még mindig nyerhet, úgyhogy zárd le azt a helyet, amint korong kerülhet oda.",
+        "„Nehéz” szinten ne csak lépéseket cserélgess középen. A számítógép több lépéssel előre látja a csapdákat, ezért két fenyegetésre játssz, ne egyre."
+      ]
+    },
+    {
+      "h": "További társasjátékok",
+      "p": [
+        "Ha egy másik klasszikust keresel a számítógép vagy egy barát ellen, próbáld ki ezt: [[tic-tac-toe]], vagy a nagyobb táblát, ahol szintén négy egy sorban nyer: [[tic-tac-toe-4x4-4-in-a-row]]. Az összeset a [[cat:board|társasjátékok]] között találod."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Hogyan ejtek le egy korongot?",
+          "Koppints a tábla fölött egy oszlop nyilára, vagy a kívánt oszlop bármelyik mezőjére. A korong a legalsó üres helyre esik. Az 1–7. billentyű az 1–7. oszlopba ejt korongot."
+        ],
+        [
+          "Ki kezd?",
+          "Az első játékot a piros kezdi. A számítógép ellen ez te vagy, „2 játékos” módban pedig az első játékos a piros. Utána minden új játékban más kezd."
+        ],
+        [
+          "Játszhatok egy barát ellen?",
+          "Igen, kétféleképpen. Online játékhoz koppints a tábla alatt a „Játék online” gombra, és küldd el a linket: a játék elindul, amint a barátod megnyitja. Egy képernyőn nyisd meg a beállításokat, válts „2 játékos” módra, és játsszatok felváltva: piros, aztán sárga."
+        ],
+        [
+          "Milyen erős a számítógép?",
+          "Három nehézség van. A „Könnyű” elnézi a blokkolásokat, és lazán játszik, a „Közepes” a legtöbb fenyegetést kivédi, a „Nehéz” több lépéssel előre lát, és csapdákat állít. Kezdd a „Közepes” szinttel."
+        ],
+        [
+          "Mi történik, ha megtelik a tábla?",
+          "Ha mind a 42 hely megtelt, és senkinek sincs négy egy sorban, a játék döntetlen, és a döntetlenek közé számít."
+        ],
+        [
+          "Elmenti a pontszámomat?",
+          "Igen. A számítógép elleni győzelmeidet, döntetlenjeidet és vereségeidet ez a böngésző menti ezen az eszközön, nehézségenként külön, és a képernyő tetején látod őket."
+        ],
+        [
+          "Ez a hivatalos Connect Four?",
+          "Nem. A Négyet egy sorba a saját játékunk, ehhez az oldalhoz készült, és egy klasszikus műfaj ihlette. Nem áll kapcsolatban a Hasbróval, és a cég nem hagyta jóvá. A Connect Four a tulajdonosának védjegye."
+        ]
+      ],
+      "h": "Kérdések"
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Hungarian players name this game; not checked against Hungarian portals or search data yet."
+}

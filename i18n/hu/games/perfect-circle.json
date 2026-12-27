@@ -1,0 +1,145 @@
+{
+  "title": "Tökéletes kör",
+  "aka": [
+    "tökéletes kör rajzolása",
+    "perfect circle",
+    "körrajzoló játék",
+    "milyen kerek a köröd",
+    "rajzolj kört"
+  ],
+  "seoTitle": "Tökéletes kör – Tudsz tökéletes kört rajzolni?",
+  "description": "Rajzolj egy vonallal kört a bolygó köré, és nézd meg tizedszázalékra, milyen kerek. Szerezz jelvényeket a krumplitól egészen Giotto O-jáig.",
+  "tagline": "Rajzolj egy pályát. Milyen kerekre sikerül?",
+  "time": "1 perc",
+  "lede": "Tudsz szabad kézzel tökéletes kört rajzolni? A biztos kéz egyik legrégebbi próbája, itt pedig pályaként rajzolod meg: egyetlen sima hurok egy kis kék bolygó körül, egy mozdulattal. A játék tizedszázalékra megméri, milyen kerek, megmutatja a tökéletes kört, amelyre céloztál, és egy kis holdat küld végig a pályádon.",
+  "controls": [
+    [
+      "Nyomd le, és húzd a bolygó körül",
+      "A kör megrajzolása egérrel vagy egy ujjal"
+    ],
+    [
+      "Menj végig körben",
+      "A játék akkor pontoz, amikor visszaérsz az elejére"
+    ],
+    [
+      "Emeld fel az ujjad vagy engedd el az egérgombot",
+      "Korábbi befejezés (néhány pont levonással)"
+    ],
+    [
+      "Rajzolj újra",
+      "Bármikor új próbát kezdhetsz"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Hogyan kell játszani a Tökéletes körrel",
+      "p": [
+        "Nyomj bárhová az égen, és rajzolj hurkot a bolygó köré anélkül, hogy felemelnéd az ujjad vagy elengednéd az egérgombot. A vonalad zölden világít, ahol sima kört követ, és sárgára, narancssárgára, végül pirosra vált, ahol eltér tőle. A felső nagy szám mutatja, milyen kerek eddig a köröd.",
+        "Amint körbeértél, a játék pontozza a kört, szaggatott vonallal megrajzolja a tökéletest, és egy hold végigrepül a pályádon. Csak három szabály van: a bolygó köré rajzolj, ne keresztül rajta, a kör legyen több mint kétszer olyan széles, mint a bolygó, és legalább a nagy részén menj körbe. Ha kicsit hamarabb állsz meg, minden hiányzó fok 0,15 pontba kerül."
+      ]
+    },
+    {
+      "h": "Irányítás",
+      "controls": true
+    },
+    {
+      "h": "Hogyan működik a pontszám",
+      "p": [
+        "A játék megméri a bolygó közepétől a vonalad egyenletesen elosztott pontjaiig a távolságot. Ezek átlaga a köröd sugara, a pontszám pedig attól függ, mennyire tér el ettől a vonal. Az egyenletes elosztás miatt a lassú, óvatos szakaszok nem számítanak többet a gyorsaknál.",
+        "Az a kör, amelynek a sugara végig pontos, 100%-ot ér. Minden 1% átlagos eltérés 4,5 pontot von le, így egy kör, amelynek a sugara átlagosan 2%-kal ingadozik, körülbelül 91%-ot kap. Ha nem érsz körbe, minden kihagyott fok 0,15 pontba kerül."
+      ]
+    },
+    {
+      "h": "Pályajelvények",
+      "table": {
+        "head": [
+          "Jelvény",
+          "Pontszám"
+        ],
+        "rows": [
+          [
+            "🥔 Krumpli",
+            "50% alatt"
+          ],
+          [
+            "🥚 Tojás",
+            "50–69,9%"
+          ],
+          [
+            "🍪 Keksz",
+            "70–79,9%"
+          ],
+          [
+            "🍊 Narancs",
+            "80–87,9%"
+          ],
+          [
+            "🌕 Telihold",
+            "88–93,9%"
+          ],
+          [
+            "🔮 Kristálygömb",
+            "94–96,9%"
+          ],
+          [
+            "⭕ Giotto O-ja",
+            "97% vagy több"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Giotto O-jának története",
+      "p": [
+        "A legfelső jelvény egy történetről kapta a nevét, amelyet Giorgio Vasari mesélt el a művészek életéről szóló, 1550-ben kiadott könyvében. A történet szerint XI. Benedek pápa egy udvaroncot küldött, hogy mintarajzokat gyűjtsön a festőktől, és így válassza ki, ki díszítse a római Szent Pétert. Amikor az udvaronc Firenzében Giottóhoz ért, a festő fogott egy papírlapot és egy pirosba mártott tollat, a karját az oldalához szorította, mintha körző lenne, és rajzolt egyetlen kört.",
+        "Az udvaronc azt hitte, gúnyt űznek belőle, de a pápa és a tanácsadói értették: egy ennyire kerek kör, szabad kézzel, egyetlen vonással, többet mutat a tudásból, mint bármelyik kép. A történet egy mondást is adott Toszkánának: „kerekebb, mint Giotto O-ja”. Vasari szerint ez szójáték volt, mert a tondo szó egyszerre jelentett tökéletesen kereket és lassú észjárásút."
+      ]
+    },
+    {
+      "h": "Tippek kerekebb körhöz",
+      "ol": [
+        "Könyökből vagy vállból mozogj, ne csuklóból, ahogy Giotto is az oldalához szorította a karját.",
+        "Egyenletes, közepes tempóban rajzolj. Ha nagyon lassú vagy, remeg a vonal, ha kapkodsz, ellipszissé lapul.",
+        "A középen lévő bolygót nézd, ne az ujjbegyedet, és arra gondolj, hogy végig ugyanakkora távolságot tarts.",
+        "Rajzold nagyobbra. Kis körnél minden apró remegés nagy százalék.",
+        "Telefonon támaszd a kezed élét a képernyő szélére vagy az asztalra, hogy stabilabb legyen.",
+        "Vegyél egy levegőt, és rajzolj egyetlen sima mozdulattal. Az elején való habozás dudorként látszik."
+      ]
+    },
+    {
+      "h": "Miért olyan nehéz kört rajzolni",
+      "p": [
+        "A karod úgy működik, mint egy sor zsanér. Ahhoz, hogy az ujjbegyed körben mozogjon, a válladnak, a könyöködnek és a csuklódnak pont a megfelelő pillanatban kell gyorsulnia és lassulnia, és minden eltérés tojássá vagy ellipszissé torzítja a kört. A legtöbben ráadásul bizonyos irányokba kicsit gyorsabban rajzolnak, ami kihúzza a kör egyik oldalát.",
+        "A kör a matematikában is különleges: az adott hosszúságú vonallal rajzolható alakzatok közül ez zárja körül a legnagyobb területet. A szappanbuborék ugyanezt mutatja három dimenzióban: a gömb foglalja magába a legtöbb levegőt a legkevesebb szappanhártyával, ezért gömbölyűek a buborékok."
+      ]
+    },
+    {
+      "h": "További készségtesztek",
+      "p": [
+        "A biztos kéz az egyik képesség, a gyorsaság a másik. Nézd meg, milyen gyorsan reagálsz: [[reaction-time-test]], vagy hány szót írsz percenként: [[typing-speed-test]]. Ha valami nyugodtabbra vágysz, keverj össze új dolgokat itt: [[endless-craft]]. Az összes tesztet a [[cat:skill|készségfejlesztő játékok]] között találod."
+      ]
+    },
+    {
+      "h": "Kérdések",
+      "faq": [
+        [
+          "Hol kell kezdenem?",
+          "Ahol csak szeretnéd, a bolygótól bármilyen távolságra. Az óramutató járásával egyező és ellentétes irány is jó."
+        ],
+        [
+          "Miért nem kapott pontot a köröm?",
+          "A bolygó köré kell mennie anélkül, hogy hozzáérne, több mint kétszer olyan szélesnek kell lennie, mint a bolygó, és legalább a nagy részén körbe kell érnie. A felső üzenet megmondja, melyik szabály nem teljesült."
+        ],
+        [
+          "Egérrel vagy ujjal könnyebb?",
+          "Mindkettő működik. Az egér általában stabilabb, az ujj természetesebb. A rekordodat mindkét esetben megőrzi."
+        ],
+        [
+          "Elmenti a rekordomat?",
+          "Igen. A rekordodat és a próbáid számát ez a böngésző menti ezen az eszközön."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Hungarian players name this game; not checked against Hungarian portals or search data yet."
+}

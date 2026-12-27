@@ -1,0 +1,169 @@
+{
+  "title": "Rumangreb",
+  "aka": [
+    "space invaders",
+    "space invaders spil",
+    "rumspil",
+    "skyd rumvæsner",
+    "retro rumskydespil"
+  ],
+  "seoTitle": "Rumangreb – Gratis retro rumskydespil online",
+  "description": "Spil Rumangreb gratis: flyt kanonen, skyd rumvæsnerne på vej ned, og lad dem ikke lande. Tre liv, uendelige bølger og en ufo, der giver bonus.",
+  "tagline": "Et retro skydespil fra spillehallen: ram rumvæsnerne, før de lander.",
+  "time": "2 min",
+  "lede": "Arkadeklassikeren fra 1978 i din browser. Rækker af pixelinvadere marcherer ned fra toppen af skærmen, går sidelæns og synker lavere, og din lille grønne kanon er det eneste, der står mellem dem og Jorden. Skyd dem alle for at klare bølgen, men den næste kommer hurtigere, og nogle gange suser en rød ufo forbi øverst, 100 point værd. Du har tre liv, så lad hvert skud tælle.",
+  "controls": [
+    [
+      "← → eller A / D, eller træk på brættet",
+      "Flyt kanonen"
+    ],
+    [
+      "Space eller ILD-knappen",
+      "Skyd"
+    ],
+    [
+      "Pauseknappen øverst",
+      "Sæt spillet på pause (det sker også af sig selv, hvis du skifter fane)"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Sådan spiller du Rumangreb",
+      "p": [
+        "Tryk på Begynd at forsvare, så begynder invaderne deres march. Flyt kanonen med piletasterne eller ved at trække på brættet, og tryk på Space eller ILD-knappen for at skyde. Hvert skud ødelægger én invader. De går sidelæns sammen, synker en række, når de når en kant, og skyder igen på dig.",
+        "Du har tre liv. Et skud, der rammer kanonen, koster et liv, og når en invader den grønne jordlinje, er spillet slut med det samme. Skyd dem alle for at klare bølgen: du får 100 bonuspoint, og en hurtigere bølge tager over."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Styring"
+    },
+    {
+      "h": "Point",
+      "p": [
+        "Ikke alle invadere er lige meget værd. De små blæksprutter øverst er mest værd, krabberne i midten giver 20, og de store ottearmede nederst giver 10. Den røde ufo, der nogle gange krydser toppen af skærmen, giver 100 point, så skyd den, når du ser den."
+      ],
+      "table": {
+        "head": [
+          "Mål",
+          "Point"
+        ],
+        "rows": [
+          [
+            "👾 Lille blæksprutte (øverste række)",
+            "30"
+          ],
+          [
+            "🦀 Krabbe (midterste rækker)",
+            "20"
+          ],
+          [
+            "🐙 Ottearmet blæksprutte (nederste rækker)",
+            "10"
+          ],
+          [
+            "🛸 Rød ufo",
+            "100"
+          ],
+          [
+            "🏆 Bonus for klaret bølge",
+            "100"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Invaderrang",
+      "table": {
+        "head": [
+          "Rang",
+          "Point"
+        ],
+        "rows": [
+          [
+            "🚀 Første skud",
+            "Under 100"
+          ],
+          [
+            "👾 Invaderjæger",
+            "100 til 299"
+          ],
+          [
+            "🛡️ Jordens forsvarer",
+            "300 til 599"
+          ],
+          [
+            "🏆 Rumhelt",
+            "600 til 999"
+          ],
+          [
+            "💎 Galaksens vogter",
+            "1.000 til 1.499"
+          ],
+          [
+            "👑 Invadermesteren",
+            "1.500 eller mere"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Spillet, der startede en feber",
+      "p": [
+        "Space Invaders blev udgivet i Japan af Taito i 1978 og skabt af Tomohiro Nishikado. Det var et af de første skydespil med en skærm fuld af fjender, der bevægede sig som en gruppe, og det blev et fænomen: spillehallerne blev fyldt med maskinerne, og det fortælles, at spillet gav mangel på 100-yen-mønter i Japan.",
+        "Nishikado byggede spillet på hardware, der knap kunne flytte så mange figurer, og den berømte fartøgning var et tilfælde: når du skyder invadere, har processoren færre figurer at tegne, så de overlevende bevæger sig hurtigere. Sådan er det også her. De sidste invadere i en bølge er de hurtigste og de farligste."
+      ]
+    },
+    {
+      "h": "Tips til at forsvare Jorden",
+      "ol": [
+        "Skyd de nederste rækker først. De er tættest på at lande, og en ryddet kolonne åbner vejen til rækkerne ovenover.",
+        "Stå under et hul, ikke under en kolonne. Skuddene kommer fra den nederste invader i hver kolonne, så det sikreste sted er under en kolonne, du allerede har ryddet.",
+        "Hold øje med kanterne. Invaderne synker en række, hver gang de når en kant, og når formationen bliver smallere, bliver de nemmere at ramme.",
+        "Hold øje med ufoen. Den krydser toppen hurtigt og giver 100 point, mere end tre små blæksprutter, men jag den aldrig så langt, at du går ind i et skud.",
+        "Sigt, i stedet for at skyde løs. Du kan kun have tre skud på skærmen ad gangen, så vent, til en invader er på linje, og skyd så.",
+        "På mobilen trækker du med den ene tommelfinger for at styre og trykker på ILD med den anden. Kanonen følger fingeren, så du kan bevæge dig, mens du skyder."
+      ]
+    },
+    {
+      "h": "Flere arkadespil",
+      "p": [
+        "Lyst til en hurtig klassiker mere? Knus mursten i [[brick-breaker]], eller slå til muldvarpene i [[whack-a-mole]]. Vil du hellere flyve end skyde, så bask gennem rørene i [[flying-bird]]. Alle de hurtige spil finder du under [[cat:arcade|arkadespil]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Hvordan bevæger jeg mig og skyder?",
+          "Flyt med venstre og højre pil eller A og D, eller træk fingeren hen over brættet. Tryk på Space eller den gule ILD-knap for at skyde."
+        ],
+        [
+          "Hvor mange liv får jeg?",
+          "Tre. Et skud, der rammer kanonen, koster et liv, og kanonen er beskyttet et kort øjeblik, når den kommer tilbage, så du ikke bliver ramt to gange på én gang."
+        ],
+        [
+          "Hvad sker der, hvis invaderne når bunden?",
+          "Så er spillet slut med det samme, også selvom du har liv tilbage. Den grønne linje nederst er den sidste forsvarslinje."
+        ],
+        [
+          "Hvorfor bliver invaderne hurtigere?",
+          "Sådan har det altid været. Når du skyder invadere, er der færre at flytte, så de overlevende går hurtigere, og hver ny bølge starter hurtigere end den forrige."
+        ],
+        [
+          "Hvad er den røde ufo værd?",
+          "100 point. Den krydser toppen af skærmen en gang imellem i høj fart. Skyd den, når du har frit skud."
+        ],
+        [
+          "Bliver min bedste score gemt?",
+          "Ja. Din bedste score gemmes i denne browser på denne enhed og vises øverst på skærmen og på startkortet."
+        ],
+        [
+          "Er det her det officielle Space Invaders?",
+          "Nej. Rumangreb er vores eget spil, lavet til denne side og inspireret af en klassisk genre. Det har ingen forbindelse til Taito og er ikke godkendt af Taito. Space Invaders er et varemærke, der tilhører sin ejer."
+        ]
+      ],
+      "h": "Spørgsmål"
+    }
+  ],
+  "nameNote": "Danish name chosen from general knowledge; not checked against Danish game portals."
+}

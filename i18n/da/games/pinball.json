@@ -1,0 +1,142 @@
+{
+  "title": "Pinball",
+  "aka": [
+    "flipperspil",
+    "flippermaskine",
+    "pinball spil",
+    "pinball online",
+    "gratis pinball"
+  ],
+  "seoTitle": "Pinball – Spil det klassiske flipperspil gratis",
+  "description": "Spil Pinball gratis online: brug flipperne, lad bolden hoppe mod bumperne, og lad den ikke ryge ud. Tre bolde og en jackpot på 500 point.",
+  "tagline": "Tre bolde. To flippere. Lad den ikke ryge ud.",
+  "time": "2 min",
+  "lede": "Arkadeklassikeren skrumpet ned til ét lysende bord. En sølvbold falder ned fra toppen, hopper mod tre klare bumpere, rasler langs slingshotterne og falder mod hullet mellem dine to flippere. Din opgave er at holde den i live. Hver bumper giver 100 point, hver slingshot 10, og tænder du alle tre bumpere med samme bold, vinder du en jackpot på 500 point. Du har tre bolde, og bordet tilgiver aldrig et sent slag.",
+  "controls": [
+    [
+      "Venstre pil eller Z",
+      "Slå med venstre flipper"
+    ],
+    [
+      "Højre pil eller /",
+      "Slå med højre flipper"
+    ],
+    [
+      "Tryk på venstre eller højre halvdel af bordet",
+      "Slå med flipperen i den side (hold nede for at holde den oppe)"
+    ],
+    [
+      "Space eller et tryk",
+      "Skyd bolden af sted"
+    ],
+    [
+      "Pauseknappen øverst",
+      "Sæt spillet på pause (det sker også af sig selv, hvis du skifter fane)"
+    ],
+    [
+      "Knappen Spil igen",
+      "Start et nyt spil med tre bolde"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Sådan spiller du Pinball",
+      "p": [
+        "Tryk på Begynd at spille, og tryk så på skærmen eller Space for at skyde bolden af sted. Den ryger op gennem bumperne og kommer ned mod flipperne igen. Slå på det rigtige tidspunkt for at sende den op igen: venstre flipper er venstre pil eller Z, højre er højre pil eller /, og på mobilen trykker du på venstre eller højre halvdel af bordet. Hold en flipper oppe for at fange bolden og lade den falde til ro, før du skyder.",
+        "Bolden er tabt, når den falder mellem de to flippere, forbi de skrå skinner. Du har tre bolde pr. spil. Når den tredje er væk, er spillet slut, og scoren er endelig. Slår du din rekord, gemmes den nye på denne enhed."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Styring"
+    },
+    {
+      "h": "Sådan gives der point",
+      "p": [
+        "Hvert bumpertræf giver 100 point, og en ramt bumper bliver ved med at lyse, så længe bolden er i spil. Tænd alle tre med samme bold, så vinder du en jackpot på 500 point; derefter slukkes lysene, og du kan vinde den igen. Hvert slingshottræf giver 10 point, og en tur gennem en rullebane tænder en stjerne for 50 point. Tænd begge stjerner med samme bold for en banebonus på 250 point.",
+        "Der er ingen timer og intet niveau: en bold slutter kun, når den ryger ud. En lang tur er langt mere værd end et heldigt hop, for hver bumper på vejen op er 100 point til."
+      ],
+      "table": {
+        "head": [
+          "Hvad der sker",
+          "Point"
+        ],
+        "rows": [
+          [
+            "Bumpertræf",
+            "100"
+          ],
+          [
+            "Alle tre bumpere tændt med samme bold",
+            "500 jackpot"
+          ],
+          [
+            "Slingshottræf",
+            "10"
+          ],
+          [
+            "Rullebane",
+            "50"
+          ],
+          [
+            "Begge baner tændt med samme bold",
+            "250 bonus"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Fra den første pinballmaskine til spillehallen",
+      "p": [
+        "Pinball voksede ud af bagatelle, et selskabsspil, hvor man skød kugler op ad et skråt bræt fuldt af pinde. Den første møntdrevne pinballmaskine, Baffle Ball, kom i 1931, og flipperne, der kendetegner spillet i dag, kom først til i 1947 på Gottliebs Humpty Dumpty. Før det kunne spillerne kun se på, mens kuglen faldt.",
+        "I 1970’erne og 1980’erne stod der pinball i alle spillehaller, med elektronisk pointtavle, blinkende lys og lydeffekter, og The Addams Family (1992) blev den bedst sælgende pinballmaskine nogensinde. Dette bord beholder kernen: to flippere, tre bumpere og en bold, der altid vil ud."
+      ]
+    },
+    {
+      "h": "Tips til en højere score",
+      "ol": [
+        "Slå hellere en anelse for sent end for tidligt. Bolden skal være tæt på flipperen, når den svinger op, så går slaget højt og lige i stedet for til siden.",
+        "Sigt efter bumperne, ikke væggene. En bold op gennem midten falder tilbage gennem bumperne, hvor hvert træf er 100 point.",
+        "Fang bolden, når den ruller langsomt: hold en flipper oppe, lad bolden lægge sig, og slå, når du er klar til at sigte.",
+        "Hold øje med lysene i bumperne. Lyser to, er jackpotten ét godt træf væk, så sigt næste skud mod den mørke.",
+        "Hold mobilen i begge hænder, og tryk med tommelfingrene: venstre for venstre flipper, højre for højre."
+      ]
+    },
+    {
+      "h": "Flere arkadespil",
+      "p": [
+        "Kan du lide at lade en bold hoppe, så styr battet, og knus mursten i [[brick-breaker]]. Vil du have en hurtigere reflekstest mod en flåde af rumvæsner, så prøv [[alien-attack]]. Alle de hurtige spil finder du under [[cat:arcade|arkadespil]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Hvordan bruger jeg flipperne?",
+          "Venstre pil eller Z styrer venstre flipper, højre pil eller / den højre. På mobilen trykker du på venstre eller højre halvdel af bordet. Hold nede for at holde en flipper oppe."
+        ],
+        [
+          "Hvor mange bolde får jeg?",
+          "Tre bolde pr. spil. En bold er slut, når den falder mellem flipperne, og spillet er slut, når den tredje er væk."
+        ],
+        [
+          "Hvordan vinder jeg jackpotten?",
+          "Ram alle tre bumpere med samme bold. Hver ramt bumper bliver ved med at lyse, og når den tredje tændes, får du 500 point, og lysene slukkes."
+        ],
+        [
+          "Hvad er rullebanerne?",
+          "De to cirkler med stjerner til venstre og højre på bordet. Kører bolden gennem en, tændes den for 50 point; begge med samme bold giver en bonus på 250 point."
+        ],
+        [
+          "Bliver min bedste score gemt?",
+          "Ja. Din bedste score gemmes i denne browser på denne enhed og vises øverst på skærmen og på startkortet."
+        ],
+        [
+          "Kan jeg sætte spillet på pause?",
+          "Ja. Brug pauseknappen øverst. Spillet går også på pause af sig selv, hvis du skifter til en anden fane eller app, så du aldrig mister bolden, mens du kigger væk."
+        ]
+      ],
+      "h": "Spørgsmål"
+    }
+  ],
+  "nameNote": "Danish name chosen from general knowledge; not checked against Danish game portals."
+}

@@ -1,0 +1,134 @@
+{
+  "title": "Ædelsten på stribe",
+  "aka": [
+    "match 3",
+    "tre på stribe spil",
+    "juvelspil",
+    "bejeweled",
+    "spil som candy crush"
+  ],
+  "seoTitle": "Ædelsten på stribe – Gratis match 3-spil online",
+  "description": "Spil Ædelsten på stribe gratis: byt om på sten, og få tre eller flere på stribe. 60 sekunder på uret, og kædereaktioner ganger pointene op.",
+  "tagline": "Tres sekunder. Seks ædelsten. Hvor mange kan du matche?",
+  "time": "1 min",
+  "lede": "Seks farver, seks former, tres sekunder. Byt om på to sten ved siden af hinanden for at få tre eller flere ens på stribe, så forsvinder de, stenene ovenover falder ned, og nye kommer til. Danner de selv en stribe, bliver pointene ganget op. Det er den enkleste regel i puslespil og den sværeste at lægge fra sig: ét bytte til, én kæde til, én rekord til.",
+  "controls": [
+    [
+      "Klik på en sten, så på naboen",
+      "Byt om på de to sten"
+    ],
+    [
+      "Træk en sten",
+      "Byt den i den retning, du trækker"
+    ],
+    [
+      "Piletasterne",
+      "Flyt markøren; Enter vælger en sten, og derefter bytter en piletast den"
+    ],
+    [
+      "Tip-knappen",
+      "Lyser et bytte op, der giver et match"
+    ],
+    [
+      "Pauseknappen øverst",
+      "Sæt timeren på 60 sekunder på pause (det sker også af sig selv, hvis du skifter fane)"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Sådan spiller du Ædelsten på stribe",
+      "p": [
+        "Tryk på Spil, så går uret i gang: 60 sekunder. Klik på en sten og så på en nabo for at bytte dem, eller træk bare stenen i den retning, du vil. Ligger der så tre eller flere sten i samme farve i en række eller kolonne, forsvinder de, og du får point. Giver byttet ikke noget, bytter stenene tilbage med det samme, så et forkert gæt koster kun et øjeblik.",
+        "Matchede sten forsvinder, og alt ovenover falder ned, og så opstår der tit et match mere helt af sig selv. Sådanne kædereaktioner, kaskader, ganger dine point op, så et heldigt bræt kan gøre ét bytte til en hel serie. Når uret rammer nul, er din score endelig."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Styring"
+    },
+    {
+      "h": "Sådan gives der point",
+      "p": [
+        "Hver sten, du rydder, giver 10 point ganget med den kaskade, den hører til: det første match efter et bytte giver ×1, kædereaktionen efter det ×2, den næste ×3, og så videre. Længere match rydder flere sten, så fire på stribe giver mere end tre. Og at forberede en kaskade er langt mere værd end at tage det første match, du ser.",
+        "Et bytte, der ikke giver noget, koster ingenting, og der er ingen grænse for tips: Tip-knappen viser altid et bytte, der virker. Det eneste, der slipper op, er tiden, så brug den på at matche, ikke på at stirre."
+      ],
+      "table": {
+        "head": [
+          "Hvad der sker",
+          "Point"
+        ],
+        "rows": [
+          [
+            "Hver sten, første match",
+            "10"
+          ],
+          [
+            "Hver sten, anden kaskade",
+            "20"
+          ],
+          [
+            "Hver sten, tredje kaskade",
+            "30"
+          ],
+          [
+            "Fire på stribe",
+            "40 eller mere, før kaskadebonussen"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Fra Bejeweled til Candy Crush",
+      "p": [
+        "Idéen med tre på stribe er ældre end smartphonen. I Shariki, et DOS-spil fra 1994, byttede man allerede om på sten i et gitter, men det var Bejeweled, som PopCap Games udgav i 2001, der gjorde det til en af verdens mest spillede former for puslespil. Reglen var præcis denne: byt naboer, match tre, se dem forsvinde.",
+        "Candy Crush Saga fra King kom i 2012 og tog samme idé med over på mobilen med timer, et begrænset antal træk og et kort med hundredvis af niveauer. Det blev et af de mest indbringende mobilspil nogensinde. Denne version holder fast i den oprindelige ånd: ét bræt, ét minut, og kun scoren tæller."
+      ]
+    },
+    {
+      "h": "Tips til en højere score",
+      "ol": [
+        "Kig efter kaskaden, ikke matchet. Et bytte, der får stenene til at falde ned i et match til, er dobbelt så meget værd, og et tredje er tredobbelt.",
+        "Match nederst på brættet først. Stenene falder oppefra, så et lavt match rører mere op i brættet end et højt.",
+        "Fire på stribe rydder fire sten og starter tit en kaskade. Det er næsten altid mere værd end to separate treere.",
+        "Brug Tip-knappen, når brættet ser dødt ud. Den finder et bytte, der virker, på et øjeblik og koster ingen point.",
+        "Når der er under 15 sekunder tilbage, så stop jagten på kaskader, og tag hvert match, du ser. Et lille i hånden er bedre end et stort, der aldrig bliver til noget."
+      ]
+    },
+    {
+      "h": "Flere puslespil",
+      "p": [
+        "Vil du hellere skubbe end bytte, så gå efter 2048 i [[2048]]. Vil du have et roligere spil helt uden timer, så vend par i [[memory-match]]. Alle opgaver finder du under [[cat:puzzle|puslespil]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Hvad sker der, hvis mit bytte ikke giver et match?",
+          "Ikke noget slemt. Stenene bytter tilbage med det samme, din score ændrer sig ikke, og uret går videre. Et forkert gæt koster ingen point."
+        ],
+        [
+          "Hvad er en kaskade?",
+          "Når ryddede sten giver plads til nye, der danner et match helt af sig selv. Det første match efter et bytte giver ×1, kaskaden efter det ×2, så ×3, og så videre."
+        ],
+        [
+          "Hvad hvis der ikke er flere træk?",
+          "Så blander brættet sig selv, og spillet fortsætter. Du sidder aldrig fast med et dødt bræt."
+        ],
+        [
+          "Hvor lang er en runde?",
+          "60 sekunder. Uret øverst tæller ned, bliver rødt de sidste ti sekunder, og ved nul slutter runden, som den står."
+        ],
+        [
+          "Bliver min bedste score gemt?",
+          "Ja. Din bedste score gemmes i denne browser på denne enhed og vises øverst på skærmen og på startkortet."
+        ],
+        [
+          "Kan jeg sætte uret på pause?",
+          "Ja. Brug pauseknappen øverst. Spillet går også på pause af sig selv, hvis du skifter til en anden fane eller app, så uret aldrig går, mens du kigger væk."
+        ]
+      ],
+      "h": "Spørgsmål"
+    }
+  ],
+  "nameNote": "Danish name chosen from general knowledge; not checked against Danish game portals."
+}

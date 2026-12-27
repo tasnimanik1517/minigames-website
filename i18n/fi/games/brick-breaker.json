@@ -1,0 +1,157 @@
+{
+  "title": "Tiilenmurskaaja",
+  "aka": [
+    "breakout",
+    "arkanoid",
+    "tiilipeli",
+    "mailapeli tiilillä",
+    "brick breaker"
+  ],
+  "seoTitle": "Tiilenmurskaaja – Ilmainen maila- ja pallopeli netissä",
+  "description": "Pelaa Tiilenmurskaajaa ilmaiseksi: ohjaa mailaa, kimmota palloa ja murskaa joka tiili. Kolme elämää ja joka tasolla nopeampi pallo.",
+  "tagline": "Ohjaa mailaa. Murskaa joka tiili. Älä pudota palloa.",
+  "time": "1 min",
+  "lede": "Pelihallin alkuperäisteos selaimessasi. Kirkkaiden tiilien muuri, yksi pomppiva pallo ja maila alareunassa. Pidä pallo pelissä ohjaamalla mailaa, murskaa kaikki tiilet tason läpäisemiseksi ja katso, kuinka pallo nopeutuu jokaisen kaatuneen muurin jälkeen. Ylin rivi tuo eniten pisteitä, koska siihen on vaikein osua. Mailan reunat ovat ohjauspyöräsi: ne lähettävät pallon jyrkässä kulmassa kaukaisiin nurkkiin.",
+  "controls": [
+    [
+      "Liikuta hiirtä tai vedä sormella",
+      "Mailan ohjaus"
+    ],
+    [
+      "Vasen / oikea nuoli tai A / D",
+      "Ohjaa mailaa myös"
+    ],
+    [
+      "Napauta, klikkaa tai paina Space",
+      "Laukaise pallo"
+    ],
+    [
+      "Taukopainike ylhäällä",
+      "Pelin tauko (peli pysähtyy myös itsestään, jos vaihdat välilehteä)"
+    ],
+    [
+      "”Murskaa taas” -painike",
+      "Aloita uusi peli alusta"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Miten Tiilenmurskaajaa pelataan",
+      "p": [
+        "Paina ”Ala murskata”, niin pallo odottaa mailan päällä. Laukaise se napauttamalla mitä tahansa kohtaa, klikkaamalla tai painamalla Space. Se lentää kohti muuria, ja jokainen tiili, johon se osuu, hajoaa ja tuo pisteitä. Ohjaa mailaa hiirellä, sormella tai nuolinäppäimillä ja ota pallo kiinni sen palatessa.",
+        "Jos pallo livahtaa mailan ohi, menetät yhden kolmesta elämästäsi. Murskaa kaikki tiilet, niin seuraavaa tasoa varten ilmestyy uusi muuri ja nopeampi pallo. Kun kaikki kolme elämää on käytetty, näet pisteesi, murskattujen tiilien määrän ja ansaitsemasi arvonimen."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Ohjaimet"
+    },
+    {
+      "h": "Pisteet, tasot ja nopeus",
+      "p": [
+        "Jokaisesta tiilirivistä saa eri määrän pisteitä: ylimmästä 50, sitten 40, 30, 20 ja alimmasta 10. Täysi 40 tiilen muuri on 1 200 pisteen arvoinen, joten täydellinen taso tuo ison tuloksen. Ylimmät rivit kaatuvat kuitenkin vasta, kun alemmat ovat poissa, ja niille pallolla on pisin matka.",
+        "Pallo lähtee noin 265 pikselin sekuntivauhdilla ja nopeutuu 30 pikseliä sekunnissa jokaisella läpäistyllä tasolla, enintään noin 480:een. Maila ei koskaan pienene, joten haaste on puhtaasti vauhti: tasolla viisi pallo ylittää ruudun alle kahdessa sekunnissa."
+      ]
+    },
+    {
+      "h": "Murskaajan arvonimet",
+      "table": {
+        "head": [
+          "Arvonimi",
+          "Pisteet"
+        ],
+        "rows": [
+          [
+            "🥚 Ensipomppu",
+            "Alle 100"
+          ],
+          [
+            "🧱 Tiilenmurskaaja",
+            "100–299"
+          ],
+          [
+            "🔥 Murskausekspertti",
+            "300–599"
+          ],
+          [
+            "🏆 Tiilitähti",
+            "600–999"
+          ],
+          [
+            "💎 Tiilivirtuoosi",
+            "1 000–1 499"
+          ],
+          [
+            "👑 Tiilimestari",
+            "1 500 tai enemmän"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Atarin koneesta selaimeesi",
+      "p": [
+        "Atari julkaisi Breakoutin vuonna 1976 Pongin jatkoksi. Idean, tiilimuurin toisen pelaajan tilalla, keksivät Nolan Bushnell ja Steve Bristow, ja prototyypin rakensi tunnetusti nuori Steve Wozniak Steve Jobsin rinnalla neljässä päivässä lähes tauotta.",
+        "Pelistä tuli yksi 1970-luvun lopun tunnetuimmista pelihallikoneista, eikä idea ole koskaan kadonnut: jokainen seuraaja, varhaisten kotitietokoneiden peleistä nykyisiin puhelinten mailapeleihin, on versio samasta muurista. Meidän versiomme on sama idea ilmaiseksi selaimessasi, hohtava maila ja kipinöitä perässään vetävä pallo mukana."
+      ]
+    },
+    {
+      "h": "Vinkkejä useampien tiilien murskaamiseen",
+      "ol": [
+        "Ota pallo kiinni mailan reunalla, älä keskellä. Vino kimmahdus osuu ylimmille riveille ja kaukaisiin nurkkiin, joihin suora ei koskaan yllä.",
+        "Pidä maila liikkeessä, älä parkkeeraa sitä. Pienillä, aikaisilla liikkeillä olet pallon alla nopeammin kuin yhdellä isolla viime hetken korjauksella.",
+        "Avaa tarkoituksella ensin alimmat rivit: kun aukko syntyy, pallo livahtaa siitä läpi ja murskaa arvokkaat ylärivit yläpuolelta.",
+        "Puhelimella vedä yhden käden sormella ja katso palloa, älä mailaa. Maila seuraa sormeasi, joten silmien paikka on pallossa.",
+        "Anna pallon tehdä työt ylärivillä. Katon ja ylimmän rivin välissä pomppiva pallo tyhjentää tiiliä itsestään. Ole vain valmiina, kun se tulee alas."
+      ]
+    },
+    {
+      "h": "Lisää arcade-pelejä",
+      "p": [
+        "Jos haluat toisen klassikon, pujottele putkien välistä: [[flying-bird]]. Jos rakennat mieluummin kuin rikot, pinoa sateenkaaritorni: [[stack]]. Kaikki nopeat pelit löydät kohdasta [[cat:arcade|arcade-pelit]]."
+      ]
+    },
+    {
+      "h": "Kysymyksiä",
+      "faq": [
+        [
+          "Miten liikutan mailaa?",
+          "Liikuta hiirtä, vedä sormella pelin yli tai käytä vasenta ja oikeaa nuolta (tai A- ja D-näppäimiä). Puhelimella vedä sormella näytön alareunassa."
+        ],
+        [
+          "Miten laukaisen pallon?",
+          "Napauta peliä mistä tahansa, klikkaa tai paina Space, kun pallo on mailan päällä. Pallo lähtee satunnaisessa kulmassa, joten ole valmiina ottamaan se kiinni."
+        ],
+        [
+          "Miten määrään, minne pallo menee?",
+          "Kimmahduksen kulma riippuu siitä, mihin kohtaan mailaa pallo osuu: keskeltä se lähtee suoraan ylös, reunan läheltä jyrkässä kulmassa. Käytä reunoja, kun haluat yltää muurin kaukaisiin nurkkiin."
+        ],
+        [
+          "Montako pistettä tiilestä saa?",
+          "Ylimmästä rivistä saa 50 pistettä, sitten 40, 30, 20 ja alimmasta 10. Ylemmät tiilet ovat arvokkaampia, koska niihin on vaikeampi osua."
+        ],
+        [
+          "Mitä tapahtuu, kun murskaan kaikki tiilet?",
+          "Pääset seuraavalle tasolle: ilmestyy uusi muuri, ja pallo lentää hieman nopeammin. Vauhti kasvaa joka tasolla."
+        ],
+        [
+          "Montako elämää minulla on?",
+          "Kolme. Menetät yhden aina, kun pallo livahtaa mailan ohi. Kun kaikki kolme on menetetty, peli on ohi."
+        ],
+        [
+          "Tallentuuko ennätykseni?",
+          "Kyllä. Ennätyksesi tallentuu tähän selaimeen tällä laitteella, ja näet sen näytön yläreunassa ja aloituskortissa."
+        ],
+        [
+          "Voinko keskeyttää pelin?",
+          "Kyllä. Käytä yläreunan taukopainiketta. Peli pysähtyy myös itsestään, jos vaihdat toiseen välilehteen tai sovellukseen, joten pallo ei putoa silloin, kun et katso."
+        ],
+        [
+          "Onko tämä virallinen Breakout?",
+          "Ei. Tiilenmurskaaja on oma pelimme, joka on tehty tälle sivustolle ja jonka innoittajana on klassinen pelityyppi. Atari ei ole siinä mukana eikä ole hyväksynyt sitä. Breakout on omistajansa tavaramerkki."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Finnish players name this game; not checked against Finnish portals or search data yet."
+}

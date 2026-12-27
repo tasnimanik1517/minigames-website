@@ -1,0 +1,163 @@
+{
+  "title": "Test de reacție",
+  "aka": [
+    "test de reflexe",
+    "timp de reacție",
+    "cât de rapid reacționezi",
+    "test cu lumini de start",
+    "viteză de clic"
+  ],
+  "seoTitle": "Test de reacție – cât de rapide îți sunt reflexele?",
+  "description": "Test de reacție gratuit: așteaptă ecranul verde, cele cinci lumini roșii sau semnalul sonor și atinge cât poți de repede. Cinci încercări și media în ms.",
+  "tagline": "Așteaptă… așteaptă… atinge!",
+  "time": "1 min",
+  "lede": "Acest test gratuit măsoară cât de repede reacționezi, în milisecunde. Așteaptă semnalul și atinge exact atunci. Cinci încercări îți dau media și o insignă, de la „Leneș somnoros” la „Fulger”. Testează-te cu o schimbare de culoare, un rând de lumini roșii de start sau un sunet și află ce ai mai rapid: ochii sau urechile.",
+  "controls": [
+    [
+      "Atinge panoul mare sau dă clic pe el",
+      "Începe o încercare, apoi reacționează la semnal"
+    ],
+    [
+      "Space sau Enter",
+      "Face același lucru ca o atingere"
+    ],
+    [
+      "Butonul de semnal de sus",
+      "Schimbă între culoare, lumini de start și sunet"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cum funcționează testul de reacție",
+      "p": [
+        "Atinge panoul ca să începi o încercare. Devine roșu și aștepți. După o pauză la întâmplare vine semnalul, iar tu atingi cât poți de repede. Timpul dintre semnal și atingere e reacția ta la acea încercare, măsurată în milisecunde, adică miimi de secundă.",
+        "Dacă atingi prea devreme, încercarea nu se pune: apare mesajul „Prea devreme!” și mai încerci o dată. O atingere la mai puțin de o zecime de secundă după semnal nu se pune nici ea, fiindcă nimeni nu reacționează atât de repede, deci a fost o ghiceală. După cinci încercări bune vezi media, cea mai rapidă încercare și insigna. Așteptarea e mereu alta, cam de la o secundă și jumătate până aproape de cinci, deci nu are rost să ghicești."
+      ]
+    },
+    {
+      "h": "Comenzi",
+      "controls": true
+    },
+    {
+      "h": "Trei feluri de a te testa",
+      "dl": [
+        [
+          "🟢 Culoare",
+          "Testul clasic. Panoul roșu devine verde aprins și tu atingi. Culoarea se schimbă într-un singur cadru, fără tranziție, deci cât se poate de brusc."
+        ],
+        [
+          "🚦 Lumini de start",
+          "Cinci perechi de lumini roșii se aprind una după alta, apoi se sting toate deodată după o pauză la întâmplare. Reacționează la stingere, ca piloții la startul unei curse."
+        ],
+        [
+          "👂 Sunet",
+          "Panoul nu se schimbă, iar tu aștepți un semnal sonor. Pornește întâi sunetul. Modul acesta îți arată cum stă auzul față de văz."
+        ]
+      ]
+    },
+    {
+      "h": "Insignele de reacție",
+      "p": [
+        "Insigna depinde de media celor cinci încercări. Fiecare semnal are recordul lui, deci poți câștiga o insignă mai bună la toate trei."
+      ],
+      "table": {
+        "head": [
+          "Insignă",
+          "Timpul mediu de reacție"
+        ],
+        "rows": [
+          [
+            "⚡ Fulger",
+            "Sub 170 ms"
+          ],
+          [
+            "🐍 Șarpe care lovește",
+            "170–199 ms"
+          ],
+          [
+            "🐸 Broasca vânătoare de muște",
+            "200–239 ms"
+          ],
+          [
+            "🐱 Pisică la pândă",
+            "240–279 ms"
+          ],
+          [
+            "🐶 Cățeluș jucăuș",
+            "280–329 ms"
+          ],
+          [
+            "🐨 Koala confortabil",
+            "330–399 ms"
+          ],
+          [
+            "🦥 Leneș somnoros",
+            "400 ms sau mai mult"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Ce înseamnă o reacție bună?",
+      "p": [
+        "Studiile de laborator despre reacția simplă, în care răspunzi cu o singură mișcare la un semnal așteptat, dau de obicei la adulții tineri o medie de vreo 200–250 de milisecunde la lumină. La sunet, cei mai mulți reacționează puțin mai repede, ceea ce poți verifica singur în modul cu sunet.",
+        "De obicei reacția e cea mai rapidă la sfârșitul adolescenței și în jurul vârstei de douăzeci și ceva de ani, apoi încetinește treptat. Oboseala încetinește pe oricine, la fel și încercarea de a face două lucruri deodată. De aceea rezultatul se poate schimba de la o zi la alta și chiar de la o oră la alta."
+      ]
+    },
+    {
+      "h": "De ce contează dispozitivul",
+      "p": [
+        "Fiecare dispozitiv adaugă o mică întârziere. Un ecran obișnuit arată un cadru nou de 60 de ori pe secundă, cam la fiecare 17 milisecunde, iar ecranul tactil și mouse-ul au nevoie de o clipă ca să anunțe atingerea. Căștile fără fir sau Bluetooth pot întârzia sunetul cu o zecime de secundă sau mai mult, deci pentru testul cu sunet folosește difuzorul sau căști cu fir.",
+        "Testul face tot ce poate: schimbă ecranul și pornește cronometrul în același cadru și numără atingerea din clipa în care degetul sau tasta a coborât, nu când a prelucrat-o jocul. Ca să te compari corect cu rezultatele tale de dinainte, folosește mereu același dispozitiv."
+      ]
+    },
+    {
+      "h": "Sfaturi pentru o reacție mai rapidă",
+      "ol": [
+        "Așază-te comod înainte de start: ține degetul chiar deasupra ecranului, pe butonul mouse-ului sau pe tasta Space.",
+        "Privește centrul panoului și relaxează-te. Mușchii încordați pornesc mai greu.",
+        "Nu încerca să ghicești momentul. Pauza e la întâmplare, iar un start greșit costă mai mult timp decât economisește.",
+        "Joacă mai multe runde. Cei mai mulți devin puțin mai rapizi după ce se încălzesc.",
+        "Compară semnalele. Dacă sunetul îți iese mult mai lent decât culoarea, verifică dacă nu ai căști fără fir."
+      ]
+    },
+    {
+      "h": "Reacția în sport",
+      "p": [
+        "La sprint, blocurile de start măsoară cât de repede se împinge alergătorul după pocnet. După regulile World Athletics, o reacție mai rapidă de o zecime de secundă e start greșit, fiindcă e prea repede ca să fie un răspuns la sunet. În cursele de mașini se pleacă atunci când un rând de lumini roșii se stinge după o pauză la întâmplare, ca piloții să nu poată ghici momentul. De acolo vine modul cu lumini de start."
+      ]
+    },
+    {
+      "h": "Mai multe teste de îndemânare",
+      "p": [
+        "O reacție rapidă ajută în multe jocuri. Pune-o la încercare la tastatură în [[typing-speed-test]] sau schimbă viteza pe precizie și desenează cel mai rotund cerc în [[perfect-circle]]. Mai multe probe scurte găsești la [[cat:skill|jocuri de îndemânare]]."
+      ]
+    },
+    {
+      "h": "Întrebări",
+      "faq": [
+        [
+          "De ce am un rezultat mai slab pe telefon?",
+          "Ecranul tactil înregistrează atingerea puțin mai lent decât butonul mouse-ului sau o tastă, iar multe telefoane mai adaugă o mică întârziere. Compară doar rezultate de pe același dispozitiv."
+        ],
+        [
+          "Se penalizează startul greșit?",
+          "Nu. O atingere înainte de semnal arată doar mesajul „Prea devreme!”, iar tu repeți încercarea."
+        ],
+        [
+          "De ce e atât de diferit rezultatul la sunet?",
+          "Unii oameni sunt într-adevăr mai rapizi la sunet, așa cum arată studiile, dar căștile fără fir și difuzoarele unor telefoane întârzie semnalul. Încearcă difuzorul sau căști cu fir."
+        ],
+        [
+          "Ce înseamnă „ms”?",
+          "Milisecunde, adică miimi de secundă. 250 ms înseamnă un sfert de secundă."
+        ],
+        [
+          "Se salvează cel mai bun scor?",
+          "Da. Cea mai bună medie pentru fiecare semnal se salvează în acest browser, pe acest dispozitiv."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Romanian name chosen from general knowledge; not checked against Romanian game portals."
+}

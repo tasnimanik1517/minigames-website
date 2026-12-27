@@ -1,0 +1,106 @@
+{
+  "title": "Amőba 3x3",
+  "aka": [
+    "tic tac toe",
+    "amőba játék",
+    "x o játék",
+    "háromszor hármas amőba",
+    "amőba online"
+  ],
+  "seoTitle": "Amőba 3x3 – Játssz online a gép ellen vagy ketten",
+  "description": "Játssz ingyen a 3x3-as amőbával a számítógép ellen (Könnyű, Közepes vagy verhetetlen Nehéz), vagy egy baráttal online linkkel vagy egy eszközön.",
+  "tagline": "Három egy sorban nyer. Le tudod győzni a „Nehéz” szintet?",
+  "time": "1 perc",
+  "lede": "Kis amőba egy számítógép ellen három nehézségi szinten, vagy egy barát ellen ugyanazon a képernyőn. A „Nehéz” sosem veszít, úgyhogy ott a döntetlen is győzelem.",
+  "controls": [
+    [
+      "Kattintás vagy koppintás",
+      "Leteszed a jeledet"
+    ],
+    [
+      "1–9",
+      "Jel a mezőre (az 1 a bal felső)"
+    ],
+    [
+      "Nyílbillentyűk, majd Enter",
+      "Lépkedsz a mezők között, és leteszed a jelet"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Szabályok",
+      "p": [
+        "A játékosok felváltva teszik a jelüket, X vagy O, egy 3×3-as rácsra. Az nyer, akinek előbb van három egy sorban vízszintesen, függőlegesen vagy átlósan. Ha mind a kilenc mező megtelik hármas nélkül, a kör döntetlen.",
+        "Ebben a változatban te vagy az X a számítógép ellen. A kezdés körönként váltakozik, így néha a számítógép kezd."
+      ]
+    },
+    {
+      "h": "Irányítás",
+      "controls": true
+    },
+    {
+      "h": "Hogyan ne veszíts soha",
+      "p": [
+        "A hibátlan 3x3-as amőba mindig döntetlen. Ha hibátlanul akarsz játszani, minden lépésnél menj végig ezen a listán, és az első érvényeset lépd meg:"
+      ],
+      "ol": [
+        "Nyerés: ha kettő van egy sorban, és a harmadik mező üres, foglald el.",
+        "Blokkolás: ha az ellenfélnek van kettő egy sorban, foglald el a harmadik mezőt.",
+        "Villa: olyan lépést keress, amely egyszerre két kettest hoz létre. Csak az egyiket lehet blokkolni.",
+        "Villa megelőzése: ha az ellenfél a következő körben villázhat, akadályozd meg, lehetőleg egy saját kettessel, hogy válaszolnia kelljen.",
+        "Foglald el a közepet.",
+        "Ha az ellenfél sarokban van, foglald el az átellenes sarkot.",
+        "Foglalj el egy szabad sarkot.",
+        "Foglalj el egy szabad oldalsó mezőt."
+      ]
+    },
+    {
+      "h": "Nehézségi szintek",
+      "dl": [
+        [
+          "Könnyű",
+          "Többnyire véletlenszerű. Néha észrevesz egy nyerő lépést, a tiédet ritkán blokkolja. Tanuláshoz és kisebb gyerekeknek jó."
+        ],
+        [
+          "Közepes",
+          "Nyer, ha látja a lehetőséget, és általában blokkolja a soraidat, de villával meg lehet fogni."
+        ],
+        [
+          "Nehéz",
+          "Lépés előtt minden lehetséges játékot végignéz, ezért sosem veszít. A célod a döntetlen."
+        ]
+      ]
+    },
+    {
+      "h": "Egy nagyon régi játék",
+      "p": [
+        "Régóta játszanak olyan játékokat, ahol hármat kell egy sorba tenni. A Római Birodalomban a terni lapilli nevű változatot ismerték, Nagy-Britanniában pedig máig noughts and crossesnak hívják.",
+        "1952-ben egy OXO nevű változatot programoztak a Cambridge-i Egyetem EDSAC számítógépére. Ez az egyik legkorábbi videojáték."
+      ]
+    },
+    {
+      "h": "További játékok, amelyeket érdemes kipróbálni",
+      "p": [
+        "Jöhet egy nagyobb tábla? Ez ugyanaz a játék 4×4-es rácson, ahol négy egy sorban nyer: [[tic-tac-toe-4x4-4-in-a-row]]. Ha egy baráttal játszanál egy képernyőn, próbáld ki ezeket: [[rock-paper-scissors]] vagy [[memory-match]]. Továbbiakat a [[cat:two-player|2 személyes játékok]] és a [[cat:strategy|stratégiai játékok]] között találsz."
+      ]
+    },
+    {
+      "h": "Kérdések",
+      "faq": [
+        [
+          "Hogyan játszhatok egy baráttal?",
+          "Kétféleképpen. Online játékhoz koppints a tábla alatt a „Játék online” gombra, és küldd el a linket a barátodnak: a játék elindul, amint megnyitja, és körről körre játszhattok tovább. Egy eszközön nyisd meg a beállításokat, és válaszd a „2 játékos” módot. Az X kezd, utána az O jön."
+        ],
+        [
+          "Mi a legjobb első lépés?",
+          "A közép, utána egy sarok. Ezek adják a legtöbb lehetőséget a hármasra."
+        ],
+        [
+          "Elmenti a pontszámomat?",
+          "Igen. A győzelmeket, vereségeket és döntetleneket az eszközöd számolja, játékmódonként és nehézségenként külön."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "\"Amőba\" on its own is five in a row in Hungary, so the size is in the title. Not checked against search data yet."
+}

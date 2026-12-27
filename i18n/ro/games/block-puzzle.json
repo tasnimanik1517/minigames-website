@@ -1,0 +1,169 @@
+{
+  "title": "Puzzle cu blocuri",
+  "aka": [
+    "block puzzle",
+    "joc cu blocuri",
+    "umple rândul",
+    "puzzle cu piese",
+    "blocuri pe tablă"
+  ],
+  "seoTitle": "Puzzle cu blocuri – gratis online, fără limită de timp",
+  "description": "Joacă Puzzle cu blocuri gratis: trage blocurile de jeleu pe tablă, umple rânduri și coloane și fă combouri. Fără cronometru, cu salvarea jocului.",
+  "tagline": "Umple o linie, sparge-o și fă un combo.",
+  "time": "5–15 min",
+  "lede": "Un puzzle liniștit, cu un pocnet care îți face plăcere. Primești câte trei piese de jeleu; pune-le unde încap, iar fiecare rând sau coloană plină se sparge și face loc. Nu există ceas și nu cade nimic, deci te poți gândi la fiecare mutare.",
+  "controls": [
+    [
+      "Trage o piesă",
+      "Ia-o din tavă și pune-o pe tablă"
+    ],
+    [
+      "Atinge o piesă, apoi tabla",
+      "Pune-o fără să tragi"
+    ],
+    [
+      "1, 2, 3",
+      "Alege o piesă de la tastatură"
+    ],
+    [
+      "Săgeți, apoi Enter",
+      "Mută conturul și pune piesa"
+    ],
+    [
+      "Esc",
+      "Lasă piesa la loc"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cum se joacă Puzzle cu blocuri",
+      "p": [
+        "Trei piese așteaptă în tava de sub tablă. Trage-o pe fiecare acolo unde îi încap toate blocurile. Piesele nu se rotesc, deci un colț deschis spre stânga rămâne mereu deschis spre stânga.",
+        "Când un rând sau o coloană se umple complet, dispare, iar pătratele sunt din nou libere. După ce pui toate cele trei piese, primești alte trei. Jocul se termină când niciuna dintre piesele rămase nu mai încape pe tablă."
+      ]
+    },
+    {
+      "h": "Comenzi",
+      "controls": true
+    },
+    {
+      "h": "Punctaj",
+      "p": [
+        "Fiecare bloc pus aduce un punct. Punctele adevărate vin din linii, iar mai multe linii deodată valorează mult mai mult decât una câte una."
+      ],
+      "table": {
+        "head": [
+          "Ce faci",
+          "Tablă 8×8",
+          "Tablă 10×10"
+        ],
+        "rows": [
+          [
+            "Pui o piesă",
+            "1 pe bloc",
+            "1 pe bloc"
+          ],
+          [
+            "Elimini 1 linie",
+            "80",
+            "100"
+          ],
+          [
+            "Elimini 2 linii deodată",
+            "240",
+            "300"
+          ],
+          [
+            "Elimini 3 linii deodată",
+            "480",
+            "600"
+          ],
+          [
+            "Elimini 4 linii deodată",
+            "800",
+            "1,000"
+          ],
+          [
+            "Golești toată tabla",
+            "Bonus +240",
+            "Bonus +300"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Combo",
+      "p": [
+        "Elimină linii mai multe mutări la rând și combo-ul crește. Îl vezi în contorul de lângă scor, iar fiecare treaptă mai adaugă jumătate din punctele liniilor: a doua eliminare la rând valorează de 1,5 ori mai mult, a treia dublu, a patra de două ori și jumătate și tot așa.",
+        "Nu trebuie să elimini o linie cu fiecare piesă. Combo-ul rezistă la două piese fără eliminare și se termină la a treia. Ai astfel timp să pregătești următoarea lovitură mare."
+      ]
+    },
+    {
+      "h": "Sfaturi pentru un joc lung",
+      "ol": [
+        "Păstrează mereu undeva un loc liber de 3×3. Pătratul mare e cel care termină cele mai multe jocuri.",
+        "Lasă loc și pentru piesele lungi: un rând sau o coloană liberă de cinci pătrate te ferește de bara 1×5.",
+        "Nu lăsa pătrate goale izolate printre blocuri. Le poate umple doar piesa dintr-un singur bloc.",
+        "Pune întâi piesa cea mai incomodă, cât tabla încă îți dă de ales.",
+        "Construiește liniile spre margini și colțuri și ține mijlocul deschis, ca orice piesă să aibă loc.",
+        "O piesă gri în tavă nu încape nicăieri acum. Elimină o linie înainte să rămâi doar cu piese gri.",
+        "Pregătește două linii pe care le termină aceeași piesă și elimină-le împreună pentru bonusul dublu."
+      ]
+    },
+    {
+      "h": "Două mărimi de tablă",
+      "dl": [
+        [
+          "8×8 Clasică",
+          "Tabla obișnuită. Destul de strâmtă ca fiecare piesă să conteze, cu 80 de puncte pentru o singură linie."
+        ],
+        [
+          "10×10 Mare",
+          "Mai mult loc să plănuiești și să repari ce a ieșit prost. Liniile sunt mai lungi, deci fiecare valorează mai mult."
+        ]
+      ]
+    },
+    {
+      "h": "Piese corecte și joc salvat",
+      "p": [
+        "Când primești trei piese noi, jocul verifică dacă măcar una încape, așa că nu pierzi niciodată din cauza unei împărțiri imposibile. Sunt 37 de forme în total, de la un singur bloc la pătratul 3×3, și nu apar la fel de des: cel mai frecvent vin cele mici și mijlocii.",
+        "Tabla, piesele și scorul se salvează pe acest dispozitiv după fiecare mutare, separat pentru fiecare mărime de tablă, împreună cu recordul tău."
+      ]
+    },
+    {
+      "h": "Puzzle-uri cu poliominouri",
+      "p": [
+        "Fiecare piesă din acest joc e un poliomino, adică o formă din pătrate lipite pe câte o latură. Numele a fost dat în 1953 de matematicianul Solomon Golomb, care a scris mai târziu o carte întreagă despre ele. Dominoul are două pătrate, triominoul trei, tetrominoul patru, iar pentominoul cinci.",
+        "Puzzle-urile pe hârtie în care umpli o tablă cu poliominouri există de mult. Să pui piesele una câte una și să elimini liniile pline e o idee mai nouă, devenită populară pe telefoane, fiindcă poți întrerupe jocul după orice mutare și îl poți relua mai târziu."
+      ]
+    },
+    {
+      "h": "Alte jocuri de încercat",
+      "p": [
+        "Dacă îți place să potrivești lucruri, încearcă apoi [[2048]] sau sortează tuburi colorate în [[ball-sort]]. Pentru ceva mai jucăuș, combină lucruri noi în [[endless-craft]]. Mai multe te așteaptă la [[cat:puzzle|jocuri puzzle]]."
+      ]
+    },
+    {
+      "h": "Întrebări",
+      "faq": [
+        [
+          "Pot roti piesele?",
+          "Nu. Ca în majoritatea jocurilor de acest fel, piesele rămân așa cum apar în tavă. Să ții cont de asta face parte din puzzle."
+        ],
+        [
+          "Există limită de timp?",
+          "Nu. Gândește-te la fiecare mutare cât vrei."
+        ],
+        [
+          "De ce e gri una dintre piese?",
+          "Momentan nu încape nicăieri. O poți folosi din nou când dispare o linie și se face loc."
+        ],
+        [
+          "Cum joc pe telefon?",
+          "Trage piesa cu degetul. Stă puțin deasupra vârfului degetului, ca să vezi unde ajunge, iar pătratele se luminează înainte să-i dai drumul."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Romanian name chosen from general knowledge; not checked against Romanian game portals."
+}

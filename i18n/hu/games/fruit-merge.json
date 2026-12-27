@@ -1,0 +1,179 @@
+{
+  "title": "Gyümölcsegyesítő",
+  "aka": [
+    "dinnyés játék",
+    "suika",
+    "watermelon game",
+    "gyümölcsös játék",
+    "fruit merge"
+  ],
+  "seoTitle": "Gyümölcsegyesítő – Ingyenes dinnyés játék online",
+  "description": "Játssz ingyen a Gyümölcsegyesítővel: ejts gyümölcsöket az üvegbe, két egyformából nagyobb lesz, és a láncreakciók egészen a görögdinnyéig visznek.",
+  "tagline": "Ejtsd, lökd, egyesítsd, növessz görögdinnyét.",
+  "time": "5–15 perc",
+  "lede": "Ugrándozó, lédús fejtörő valódi fizikával. Ejts kis gyümölcsöket az üvegbe. Ha két egyforma összeér, a következő nagyobb gyümölccsé olvadnak, és egy egyesítés elindíthatja a következőt. Mássz fel a létrán az apró áfonyától az óriási görögdinnyéig, mielőtt az üveg túlcsordul.",
+  "controls": [
+    [
+      "Mozgasd az egeret vagy az ujjad",
+      "Célzás az üveg fölött"
+    ],
+    [
+      "Kattints, vagy emeld fel az ujjad",
+      "A gyümölcs leejtése"
+    ],
+    [
+      "Nyílbillentyűk vagy A és D",
+      "Célzás billentyűzettel"
+    ],
+    [
+      "Space, Enter vagy lefelé nyíl",
+      "Ejtés"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Hogyan kell játszani a Gyümölcsegyesítővel",
+      "p": [
+        "Célozz a gyümölccsel az üveg tetején, és ejtsd le. A gyümölcsök gurulnak, lökdösődnek és egymásra halmozódnak, mint a valódi tárgyak. Ha két egyforma összeér, ott, ahol találkoztak, a következő méretű gyümölccsé olvadnak, és felszabadul egy kis hely.",
+        "Csak az öt legkisebb gyümölcs esik be, minden nagyobbat egyesítéssel kell megnövesztened. A játék akkor ér véget, ha a halom a felső szaggatott vonal fölé ér, és ott is marad körülbelül két másodpercig. A vonal előtte pirosan villogva figyelmeztet."
+      ]
+    },
+    {
+      "h": "Irányítás",
+      "controls": true
+    },
+    {
+      "h": "A gyümölcslétra és a pontok",
+      "p": [
+        "Minden egyesítés a létrejött gyümölcs pontjait adja. Az üveg alatti csík az egész létrát mutatja, és kivilágítja az összes gyümölcsöt, amelyet ebben a játékban készítettél."
+      ],
+      "table": {
+        "head": [
+          "Fok",
+          "Gyümölcs",
+          "Pont az elkészítéséért"
+        ],
+        "rows": [
+          [
+            "1",
+            "Áfonya",
+            "Készen esik be"
+          ],
+          [
+            "2",
+            "Cseresznye",
+            "3"
+          ],
+          [
+            "3",
+            "Eper",
+            "6"
+          ],
+          [
+            "4",
+            "Lime",
+            "10"
+          ],
+          [
+            "5",
+            "Szilva",
+            "15"
+          ],
+          [
+            "6",
+            "Narancs",
+            "21"
+          ],
+          [
+            "7",
+            "Alma",
+            "28"
+          ],
+          [
+            "8",
+            "Őszibarack",
+            "36"
+          ],
+          [
+            "9",
+            "Mangó",
+            "45"
+          ],
+          [
+            "10",
+            "Kókusz",
+            "55"
+          ],
+          [
+            "11",
+            "Sárgadinnye",
+            "66"
+          ],
+          [
+            "12",
+            "Görögdinnye",
+            "78"
+          ],
+          [
+            "Két görögdinnye",
+            "Mindkettő eltűnik",
+            "200"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Láncok és kombók",
+      "p": [
+        "Az új gyümölcs ott jelenik meg, ahol a két szülője találkozott, és nagyobb mindkettőnél, ezért gyakran hozzáér egy saját méretűhöz, és újra egyesül. Három vagy több egyesítés körülbelül egy másodpercen belül kombó, és a kombó minden egyesítése dupla pontot ér.",
+        "A következő gyümölcsöt felül látod, így mindig tudod, mi jön. Leggyakrabban áfonya és cseresznye érkezik. A szilva, a legnagyobb, ami beeshet, nagyjából húszból egyszer fordul elő."
+      ]
+    },
+    {
+      "h": "Tippek nagy pontszámhoz",
+      "ol": [
+        "Egy sarokban építkezz. A legnagyobb gyümölcsöt tartsd az egyik oldalon alul, és onnan távolodva csökkenjenek a méretek, mint egy lépcső.",
+        "Ne temesd a kis gyümölcsöket nagyok alá. Az üveg alján rekedt áfonya sosem találja meg a párját.",
+        "Minden gyümölcsöt a párja mellé ejts, ne a halom tetejére. A kerek tetőkről nehezen kiszámíthatóan gurulnak le.",
+        "Az üveg közepét tartsd alacsonyabban, mint a széleit, így az új gyümölcsök az épülő párok felé gurulnak.",
+        "Használd a következő gyümölcs előnézetét, és tervezz két ejtéssel előre.",
+        "Ha villogni kezd a vonal, ejts kis gyümölcsöt oda, ahol azonnal egyesülhet. Egy gyors egyesítés lejjebb viszi a halmot."
+      ]
+    },
+    {
+      "h": "Saját fizikával",
+      "p": [
+        "Minden gyümölcs egy kör egy kis fizikai szimulációban, amely képernyőfrissítésenként nyolcszor fut le: a gravitáció húz, az egymásba lógó gyümölcsök a méretük arányában tolják el egymást, az üveg fala és alja pedig bent tart mindent. A nagyok jobban lökik a kicsiket, mint fordítva, ezért emelheti meg egy friss dinnye a fél üveget.",
+        "A gyümölcsök képeit is kód rajzolja, saját arccal, képernyőméretenként egyszer, hogy a játék telefonon is gördülékeny maradjon."
+      ]
+    },
+    {
+      "h": "További játékok, amelyeket érdemes kipróbálni",
+      "p": [
+        "Ha az egyesítést szereted a legjobban, próbáld ki ezt, ahol egyforma drágakövekből lesznek nagyobbak: [[2048]]. Ha fizika nélküli kirakót keresel, tölts ki sorokat itt: [[block-puzzle]]. További pihentető játékok a [[cat:casual|laza játékok]] között."
+      ]
+    },
+    {
+      "h": "Kérdések",
+      "faq": [
+        [
+          "Tényleg lehet görögdinnyét csinálni?",
+          "Igen, de türelem kell hozzá. 2 048 áfonyányi egyesítés szükséges, ezért a jó terv többet számít, mint a szerencse."
+        ],
+        [
+          "Elmenti a játékomat?",
+          "Igen. Minden gyümölcs helyét és a pontszámodat ez az eszköz néhány másodpercenként menti, így bezárhatod az oldalt, és később folytathatod."
+        ],
+        [
+          "Miért vesztettem, ha a gyümölcs csak rövid ideig volt a vonal fölött?",
+          "Körülbelül két másodpercig a vonal fölött kell maradnia, és a frissen ejtett gyümölcs esés közben nem számít. Az vet véget a játéknak, ha a halom a vonal fölött állapodik meg."
+        ],
+        [
+          "Játszhatok billentyűzettel?",
+          "Igen. Célozz a nyílbillentyűkkel vagy az A és D billentyűvel, és ejts a Space, az Enter vagy a lefelé nyíl megnyomásával."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Hungarian players name this game; not checked against Hungarian portals or search data yet."
+}

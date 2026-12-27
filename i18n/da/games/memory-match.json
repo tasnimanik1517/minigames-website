@@ -1,0 +1,156 @@
+{
+  "title": "Vendespil",
+  "aka": [
+    "memory",
+    "vendespil online",
+    "huskespil",
+    "memory spil",
+    "find par"
+  ],
+  "seoTitle": "Vendespil – Gratis huskespil for 1 eller 2 spillere",
+  "description": "Spil Vendespil gratis online: vend to kort, find parrene, og få tre stjerner. Fire størrelser, fire billedserier, alene eller to spillere på samme skærm.",
+  "tagline": "Vend, husk, match. Kan du få tre stjerner?",
+  "time": "1–4 min",
+  "lede": "Det klassiske spil med par og et venligt ansigt. Vend to kort ad gangen, og behold hvert par, du finder. Spil alene mod uret og dit antal træk, eller skiftes med en ven på samme skærm, med dyr, slik, havdyr eller rumbilleder på kortene.",
+  "controls": [
+    [
+      "Klik eller tryk på et kort",
+      "Vend det"
+    ],
+    [
+      "Piletasterne",
+      "Flyt mellem kortene"
+    ],
+    [
+      "Enter eller Space",
+      "Vend det valgte kort"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Sådan spiller du Vendespil",
+      "p": [
+        "Alle kort ligger først med bagsiden opad, og hvert billede findes på præcis to af dem. Vend to kort. Er billederne ens, bliver parret liggende åbent. Ellers vendes de begge tilbage, og du skal huske, hvad der lå hvor.",
+        "Spiller du alene, tæller hvert par kort, du vender, som ét træk, og uret starter med dit første kort. Find alle par på så få træk som muligt."
+      ]
+    },
+    {
+      "h": "Styring",
+      "controls": true
+    },
+    {
+      "h": "Størrelser og stjerner",
+      "p": [
+        "Vælg, hvor mange kort du vil spille med, i indstillingerne under brættet. Dine stjerner afhænger af, hvor mange træk du brugte i forhold til antallet af par."
+      ],
+      "table": {
+        "head": [
+          "Størrelse",
+          "Kort",
+          "Par",
+          "3 stjerner",
+          "2 stjerner"
+        ],
+        "rows": [
+          [
+            "Let",
+            "12",
+            "6",
+            "9 træk eller færre",
+            "14 eller færre"
+          ],
+          [
+            "Normal",
+            "16",
+            "8",
+            "12 eller færre",
+            "18 eller færre"
+          ],
+          [
+            "Svær",
+            "20",
+            "10",
+            "15 eller færre",
+            "22 eller færre"
+          ],
+          [
+            "Ekspert",
+            "30",
+            "15",
+            "23 eller færre",
+            "33 eller færre"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "To spillere på samme skærm",
+      "p": [
+        "Vælg 2 spillere, og giv enheden frem og tilbage. Feltet øverst lyser for den, der har tur. Finder du et par, får du et point og en tur til; misser du, går turen videre. Når det sidste par er fundet, vinder den med flest, og lige mange er uafgjort.",
+        "Med to spillere handler det om mere end din egen hukommelse: hvert kort, modstanderen vender, er gratis viden for dig, så hold lige så godt øje med deres ture som med dine egne."
+      ]
+    },
+    {
+      "h": "Billedserier",
+      "dl": [
+        [
+          "Dyr",
+          "Pandaer, ræve, ugler, frøer, enhjørninger og flere. Den letteste serie for de yngste, fordi hvert billede har et navn, de kender."
+        ],
+        [
+          "Slik",
+          "Donuts, cupcakes, slikkepinde og kager. Flere billeder har samme farver, så denne serie er lidt sværere."
+        ],
+        [
+          "Hav",
+          "Fisk, blæksprutter, krabber, skildpadder og hvaler på lyseblå kort."
+        ],
+        [
+          "Rummet",
+          "Raketter, planeter, kometer og astronauter på mørke kort, med nogle billeder, der ligner hinanden med vilje."
+        ]
+      ]
+    },
+    {
+      "h": "Sådan husker du flere kort",
+      "ol": [
+        "Sig billedets navn i hovedet, når et kort vendes: “ræv, øverst til venstre”. Ord sidder bedre fast end billeder alene.",
+        "Vend kortene i en fast rækkefølge, for eksempel række for række, så du altid ved, hvilke du allerede har set.",
+        "Viser dit første kort et billede, du har set før, så vend dets mage. Er det nyt, så vend et kort, du ikke har set: måske er du heldig, og ellers har du lært et kort mere.",
+        "Del de kort, du kender, op i små grupper, som “parret i hjørnet” eller “de to katte i midterste række”.",
+        "Spild ikke træk på kort, du allerede ved ikke passer sammen."
+      ]
+    },
+    {
+      "h": "Hvorfor det er sværere, end det ser ud",
+      "p": [
+        "Din arbejdshukommelse, den del, der holder styr på det, der sker lige nu, kan kun rumme en håndfuld ting ad gangen. Forskere har længe diskuteret antallet: George Millers berømte artikel fra 1956 foreslog omkring syv, og senere arbejde peger snarere på fire grupper for de fleste. Et bræt med 30 kort er langt over det, og derfor hjælper det så meget at sætte navn på og gruppere.",
+        "Selve spillet er gammelt og har mange navne. På engelsk hedder det ofte Concentration, som også var navnet på en amerikansk tv-quiz bygget over det, og i Storbritannien er det kendt som Pairs eller Pelmanism."
+      ]
+    },
+    {
+      "h": "Flere spil at prøve",
+      "p": [
+        "Træn noget andet med [[reaction-time-test]], eller mød en ven i [[tic-tac-toe]]. Vil du have et afslappet opdagelsesspil, så prøv [[endless-craft]]. Der er flere spil for to under [[cat:two-player|spil for 2 spillere]]."
+      ]
+    },
+    {
+      "h": "Spørgsmål",
+      "faq": [
+        [
+          "Bliver mine bedste resultater gemt?",
+          "Ja. Dit bedste resultat for hver størrelse, først færrest træk og så hurtigste tid, gemmes på denne enhed."
+        ],
+        [
+          "Er det godt for børn?",
+          "Ja. Let med serien Dyr er en blid start, og der er ingen timer, der slutter spillet, så ingen løber tør for tid."
+        ],
+        [
+          "Skifter brættet hver gang?",
+          "Ja. Billederne vælges tilfældigt fra serien og blandes hver gang."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "\"Vendespil\" is the everyday Danish word for the pairs game; memory (a Ravensburger trademark) is only in aka. From general knowledge, not checked online."
+}

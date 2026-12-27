@@ -1,0 +1,137 @@
+{
+  "title": "Ismételd a mintát",
+  "aka": [
+    "simon says",
+    "színes memóriajáték",
+    "simon játék",
+    "ismételd a színeket",
+    "dallamismétlő játék"
+  ],
+  "seoTitle": "Ismételd a mintát – Klasszikus memóriajáték online",
+  "description": "Játssz ingyen az Ismételd a mintát játékkal: figyeld a négy felvillanó színes gombot, és ismételd meg a sorrendet. Minden kör eggyel hosszabb.",
+  "tagline": "Figyeld a mintát. Ismételd meg. Ne hibázz.",
+  "time": "2 perc",
+  "lede": "Az 1978-as asztali klasszikus a böngésződben. Négy nagy színes gomb villan fel egy mintában, mindegyik a saját hangján, és neked pontosan vissza kell játszanod. Az első kör egyetlen fény. Minden kör egy lépéssel hosszabb, és a minta kicsit gyorsabb is lesz, ahogy nő. Egy rossz gomb, és megszakad. Hány kört tudsz megismételni, mielőtt kicsúszik a kezedből?",
+  "controls": [
+    [
+      "Koppints vagy kattints egy gombra",
+      "Felvillan, és megszólal a hangja"
+    ],
+    [
+      "1–4. billentyű vagy a nyílbillentyűk",
+      "Sorrendben zöld, piros, sárga és kék"
+    ],
+    [
+      "Szünet gomb felül",
+      "Játék szüneteltetése (lapváltáskor magától is megáll)"
+    ],
+    [
+      "„Új játék” gomb",
+      "Új minta indítása az első körtől"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Hogyan kell játszani az Ismételd a mintát játékkal",
+      "p": [
+        "Nyomd meg az „Indulhat a figyelés” gombot, és elindulnak a gombok. A zöld, a piros, a sárga és a kék egyenként villan fel, mindegyik a saját hangján, egy olyan mintában, amelyet meg kell jegyezned. Ha a minta véget ért, az üzenet jelzi, hogy te jössz: koppints a gombokra pontosan ugyanabban a sorrendben.",
+        "Ha jól csinálod, egy új lépés kerül a minta végére, így a második kör két fény, a harmadik három, és így tovább. Ha rossz gombra koppintasz, ott vége a játéknak, és látod a megismételt körök számát meg egy jelvényt a memóriádért. A rekordodat ez az eszköz menti."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Irányítás"
+    },
+    {
+      "h": "Hogyan nő a minta",
+      "p": [
+        "Az első minta egyetlen fény, így mindenki sikerrel indul. Minden kör pontosan egy lépést ad a végéhez, ezért a minta sosem meglepetés: a legújabb fény kivételével már mindent megismételtél.",
+        "A minta növekedés közben kicsit gyorsul is. Az első fények valamivel több mint fél másodpercig égnek, a későbbi körökben egy fény már csak körülbelül egyharmad másodperc. A fények közötti szünet nem változik, így a ritmus akkor is egyenletes, ha a hangok gyorsabban jönnek."
+      ]
+    },
+    {
+      "h": "Memóriajelvények",
+      "table": {
+        "head": [
+          "Jelvény",
+          "Megismételt körök"
+        ],
+        "rows": [
+          [
+            "🌱 Első lépés",
+            "3 alatt"
+          ],
+          [
+            "👀 Mintafigyelő",
+            "3–5"
+          ],
+          [
+            "🧠 Emlékőr",
+            "6–8"
+          ],
+          [
+            "🎵 Dallamkövető",
+            "9–11"
+          ],
+          [
+            "⚡ Sorozatsztár",
+            "12–15"
+          ],
+          [
+            "👑 Mintabajnok",
+            "16 vagy több"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "A játék, amellyel kezdődött",
+      "p": [
+        "A Simont 1978-ban adta ki a Milton Bradley, Ralph Baer, az első otthoni játékkonzol mögött álló mérnök, és Howard J. Morrison tervezésében. Az asztali játéknak négy nagy színes gombja volt, zöld, piros, sárga és kék, mindegyik más hangon szólt, és a játékosoknak meg kellett ismételniük a lejátszott sorozatot. Azonnal siker lett: az első széria elfogyott, és valamilyen formában azóta is folyamatosan gyártják.",
+        "Az itteni négy hang ugyanaz, mint az eredetiben: a zöld a legmagasabb, a kék a legmélyebb. Pszichológusok később rájöttek, hogy a játék remek teszt a rövid távú memóriára. A legtöbben körülbelül hét lépést tudnak kényelmesen fejben tartani, és pont itt kezd nehéz lenni a minta. Ha eljutsz a tizedik körig, többre emlékszel, mint amennyit a legtöbb ember egyetlen hallás után vissza tud mondani."
+      ]
+    },
+    {
+      "h": "Tippek hosszabb mintákhoz",
+      "ol": [
+        "Mondd ki hangosan vagy magadban a színeket, ahogy felvillannak: zöld, piros, sárga. Ha szavakként is hallod a mintát, a memóriádnak lesz egy második kapaszkodója.",
+        "A tábla közepét nézd, ne az éppen felvillanó gombot. Középről egyszerre látod mind a négyet, és nem veszíted el a fonalat a fény kergetésével.",
+        "Oszd a mintát hármas-négyes csoportokra, ahogy egy telefonszámot jegyzel meg. Egy tizenkét lépéses minta csak három rövid csoport.",
+        "Ne siess, amikor te jössz. A gombok megvárnak, úgyhogy vegyél egy levegőt, játszd le fejben a mintát, és utána koppintsd le.",
+        "Telefonon tartsd stabilan a készüléket, és a mutatóujjaddal koppints. A nagy gombok sokat megbocsátanak, egy átnyújtózó hüvelykujj nem."
+      ]
+    },
+    {
+      "h": "További memóriajátékok",
+      "p": [
+        "Ha még egy memóriapróbát keresel, fordítsd fel a kártyákat, és találd meg az összes párt itt: [[memory-match]]. Ha inkább a reflexeidet tennéd próbára, nézd meg, milyen gyorsan koppintasz: [[reaction-time-test]]. A régi kedvenceket a [[cat:classic|klasszikus játékok]] között találod."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Milyen hosszú az első minta?",
+          "Egyetlen fény. Az első kör egy gomb, a második hozzáad még egyet, és utána minden kör pontosan egy lépést tesz a már ismert minta végére."
+        ],
+        [
+          "Gyorsul a minta?",
+          "Igen, kicsit. Egy fény eleinte valamivel több mint fél másodpercig ég, a későbbi körökben már csak egyharmad másodperc körül. A fények közötti szünet nem változik, így a ritmus egyenletes."
+        ],
+        [
+          "Mi történik, ha rossz gombra koppintok?",
+          "A játéknak azonnal vége. A már megismételt köreid megmaradnak, és az eredménykártya megmutatja a jelvényedet és az eddigi rekordodat."
+        ],
+        [
+          "Játszhatok billentyűzettel?",
+          "Igen. Az 1–4. billentyű sorrendben a zöldet, a pirosat, a sárgát és a kéket villantja fel, és a nyilak is ezt teszik: fel a zöld, jobbra a piros, le a sárga, balra a kék."
+        ],
+        [
+          "Elmenti a rekordomat?",
+          "Igen. A legtöbb megismételt körödet ez a böngésző menti ezen az eszközön, és a képernyő tetején, valamint a kezdőkártyán látod."
+        ]
+      ],
+      "h": "Kérdések"
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Hungarian players name this game; not checked against Hungarian portals or search data yet."
+}

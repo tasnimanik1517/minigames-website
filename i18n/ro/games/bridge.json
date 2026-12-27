@@ -1,0 +1,131 @@
+{
+  "title": "Bridge și Italian",
+  "aka": [
+    "bridge",
+    "bridge contract",
+    "joc de cărți bridge",
+    "bridge online",
+    "bridge cu prietenii",
+    "bridge cu calculatorul"
+  ],
+  "seoTitle": "Bridge și Italian – jocuri de cărți cu chat vocal",
+  "description": "Joacă bridge sau Italian gratis: licitează, numește atuul și ia levate cu partenerul. Cu calculatorul sau online cu prietenii, până la 4 jucători.",
+  "tagline": "Două jocuri de cărți în echipă la aceeași masă: licitație, atu, levate.",
+  "time": "5–10 min pe mână",
+  "lede": "Două jocuri de cărți clasice, în echipe de doi, la o singură masă verde și liniștită. La bridge licitezi un contract cu partenerul, apoi încerci să iei levatele promise. La Italian vezi cinci cărți, licitezi câte din cele 13 levate va lua echipa ta, numești atuul și joci toată mâna. Joacă împotriva calculatorului sau trimite un link și joacă online cu cel mult trei prieteni, fiecare pe dispozitivul lui, vorbind prin chat vocal.",
+  "controls": [
+    [
+      "Clic pe o carte",
+      "Joac-o (cărțile permise sunt mai luminoase)"
+    ],
+    [
+      "Atinge o carte, apoi din nou",
+      "Joac-o pe telefon sau tabletă"
+    ],
+    [
+      "Panoul de licitație",
+      "Alege un nivel, apoi o culoare, sau pas"
+    ],
+    [
+      "Tab, apoi Enter",
+      "Alege și joacă o carte de la tastatură"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cum se joacă bridge",
+      "p": [
+        "Patru jucători stau în două echipe: tu și jucătorul din fața ta jucați împotriva celor doi din stânga și din dreapta. Se împart toate cărțile, deci fiecare are 13.",
+        "Întâi vine licitația. Fiecare licitație spune câte levate peste șase va lua echipa ta și ce culoare va fi atu, sau NT, adică fără atu. Fiecare trebuie să fie mai mare decât cea dinainte, iar jucătorii pot și să paseze, să contreze sau să recontreze. Când trei jucători pasează la rând, ultima licitație devine contractul.",
+        "Apoi jocul: începe jucătorul din stânga declarantului, partenerul declarantului își întinde cărțile pe masă ca mort, iar declarantul joacă din ambele mâini. Fiecare trebuie să dea carte din culoarea cu care s-a început, dacă poate. Levata o ia cea mai mare carte din acea culoare, dacă nu s-a jucat un atu."
+      ]
+    },
+    {
+      "h": "Cum se joacă Italian",
+      "p": [
+        "Italian e un joc de levate în echipă, jucat în toată Asia de Sud. Rândul merge spre dreapta. Întâi fiecare primește cinci cărți, iar licitația începe doar din ele.",
+        "Jucătorul de după cel care împarte trebuie să deschidă cu cel puțin 7, adică numărul de levate din 13 pe care promite să le ia echipa lui. Apoi fiecare, pe rând, licitează mai mult sau pasează, iar cine pasează iese din licitație. Cel mai mare licitant numește atuul, toți mai primesc opt cărți, iar el începe prima levată. Se joacă toate cele 13 levate."
+      ]
+    },
+    {
+      "h": "Comenzi",
+      "controls": true
+    },
+    {
+      "h": "Punctaj",
+      "dl": [
+        [
+          "Bridge",
+          "Fiecare mână se punctează ca la bridge-ul duplicat: puncte pentru levatele contractului, bonusuri pentru parțială, manșă, șlem mic și mare și penalizări când contractul cade. Cine e vulnerabil se schimbă de la o mână la alta, în ordinea „Chicago”."
+        ],
+        [
+          "Italian",
+          "Dacă echipa care a licitat ia cel puțin atâtea levate câte a promis, primește atâtea puncte, iar dacă nu, le pierde. Cealaltă echipă trebuie să ia cel puțin 5 levate, altfel pierde 5 puncte. Câștigă prima echipă care ajunge la 50 sau la 100 de puncte, după ținta aleasă."
+        ]
+      ]
+    },
+    {
+      "h": "Moduri de joc",
+      "dl": [
+        [
+          "Cu calculatorul",
+          "Joci cu un partener controlat de calculator împotriva a doi jucători controlați de calculator. Calculatorul licitează într-un stil natural și simplu și joacă prudent."
+        ],
+        [
+          "Online cu prietenii",
+          "Alege 2, 3 sau 4 persoane și trimite linkul de invitație. Fiecare joacă pe dispozitivul lui și își vede doar cărțile lui. Primele două persoane joacă în echipă, iar locurile libere le ocupă calculatorul."
+        ],
+        [
+          "Chat vocal",
+          "Într-un joc online toți cei de la masă pot vorbi între ei. Browserul cere o dată acces la microfon, iar tu îl poți opri oricând."
+        ]
+      ]
+    },
+    {
+      "h": "Sfaturi",
+      "ol": [
+        "La bridge, numără-ți punctele de onori înainte să licitezi: as 4, rege 3, damă 2, valet 1. Vreo 12 puncte ajung ca să deschizi.",
+        "Împotriva unui contract fără atu, atacă din cea mai lungă culoare și din vârful unei secvențe de onori, de exemplu K-Q-J.",
+        "La Italian, uită-te câte cărți din aceeași culoare ai între primele cinci. Trei sau mai multe înseamnă un atu bun.",
+        "La Italian, nu licita peste partener fără cărți tari. O licitație ratată costă echipa toată suma.",
+        "Ține minte ce cărți au ieșit. Când cărțile mari dintr-o culoare s-au dus, cele mici ale tale din acea culoare devin câștigătoare."
+      ]
+    },
+    {
+      "h": "Alte jocuri de încercat",
+      "p": [
+        "Un alt joc online cu prietenii, cu chat vocal, e [[ludo]]. Mai multe clasice te așteaptă la [[cat:board|jocuri de societate]]."
+      ]
+    },
+    {
+      "h": "Întrebări",
+      "faq": [
+        [
+          "Pot juca bridge online cu prietenii?",
+          "Da. Alege „Joacă online”, spune câte persoane intră și trimite linkul. Fiecare joacă pe telefonul sau calculatorul lui, iar locurile libere le ocupă calculatorul."
+        ],
+        [
+          "Putem vorbi în timpul jocului?",
+          "Da. Jocurile online au chat vocal pentru cel mult patru persoane. Merge cel mai bine cu Wi-Fi stabil sau internet mobil bun."
+        ],
+        [
+          "Pot juca împotriva calculatorului?",
+          "Da. Alege „Joacă cu calculatorul”. Primești un partener și doi adversari controlați de calculator și poți începe imediat."
+        ],
+        [
+          "Ce este Italian?",
+          "Un joc de cărți în echipă, jucat în Asia de Sud. După ce vezi cinci cărți, licitezi între 7 și 13 levate, cel mai mare licitant numește atuul, iar prima echipă care ajunge la 50 sau la 100 de puncte câștigă."
+        ],
+        [
+          "Se salvează scorul?",
+          "Când joci cu calculatorul, scorul curent se salvează în browser, așa că poți reveni la el mai târziu."
+        ],
+        [
+          "Este gratuit?",
+          "Da. Ambele jocuri sunt gratuite în browser, pe orice telefon, tabletă sau calculator, fără descărcare și fără cont."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Romanian name chosen from general knowledge; not checked against Romanian game portals."
+}

@@ -1,0 +1,180 @@
+{
+  "title": "Bellen schieten",
+  "aka": [
+    "bubble shooter",
+    "bubble shooter spel",
+    "bubbels schieten",
+    "bellen knallen",
+    "bubble pop",
+    "puzzle bobble",
+    "bubbles spel"
+  ],
+  "seoTitle": "Bellen schieten – Gratis bubbelspel online",
+  "description": "Speel gratis Bellen schieten: richt het kanon, breng drie of meer bellen van één kleur bij elkaar en maak het bord leeg voor ze de rode lijn passeren.",
+  "tagline": "Richt. Schiet. Laat er drie of meer knappen voor het bord zakt.",
+  "time": "2 min",
+  "lede": "De ontspannen klassieker, in je browser. Boven in het scherm hangt een bord vol glanzende gekleurde bellen, en onderaan staat je kanon geladen klaar. Richt, schiet en breng drie of meer van één kleur bij elkaar om ze te laten knappen, en zie hoe losse bellen naar beneden vallen voor bonuspunten. Maak het hele bord leeg om het volgende level te halen, maar pas op: na een paar schoten zonder knal zakt het plafond een rij dichter naar de rode lijn.",
+  "controls": [
+    [
+      "Sleep over het bord of beweeg de muis",
+      "Het kanon richten"
+    ],
+    [
+      "Laat je vinger los, klik of druk op Space",
+      "Een bel afschieten"
+    ],
+    [
+      "Pijltje links / rechts",
+      "Ook het kanon richten"
+    ],
+    [
+      "Knop SCHIET onderaan",
+      "Schieten op een telefoon"
+    ],
+    [
+      "Pauzeknop bovenaan",
+      "Het spel pauzeren (het pauzeert ook vanzelf als je van tabblad wisselt)"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Zo speel je Bellen schieten",
+      "p": [
+        "Druk op Begin met schieten en er verschijnt een bord met gekleurde bellen van vijf rijen diep. Sleep met je vinger of muis over het bord om te richten; een stippellijn laat zien waar je bel heen vliegt, inclusief één stuiter tegen de zijmuur. Laat los om te schieten. Je bel blijft plakken waar hij terechtkomt.",
+        "Raken drie of meer bellen van dezelfde kleur elkaar, dan knappen ze voor 10 punten per stuk. Bellen die nergens meer aan hangen vallen ook weg, en ook die zijn elk 10 punten waard. Maak het bord helemaal leeg om het level af te ronden: je krijgt een bonus en een nieuw bord, iets dieper en vanaf level drie met een vijfde kleur. Maar elke zes schoten zonder knal zakt het hele plafond een rij, en passeert er een bel de rode lijn, dan is het spel voorbij."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Besturing"
+    },
+    {
+      "h": "Punten en levels",
+      "p": [
+        "Elke bel die knapt is 10 punten waard, en een groep van vijf of meer levert nog 50 bonuspunten op. Bellen die vallen omdat ze hun steun kwijt zijn, zijn ook 10 punten per stuk waard, dus een goed gemikt schot dat een hele tros losmaakt kan veel meer opleveren dan de drie bellen die knapten.",
+        "Een level afronden levert 150 punten op plus 50 per level, dus de bonus van het eerste level is 200. Level één begint met vijf rijen en vier kleuren; in level drie komen er een zesde rij en een vijfde kleur, paars, bij. Het plafond zakt na elke zes schoten zonder knal, dus als je blijft knallen, blijft het bord hoog."
+      ],
+      "table": {
+        "head": [
+          "Wat er gebeurde",
+          "Punten"
+        ],
+        "rows": [
+          [
+            "Eén bel geknapt",
+            "10"
+          ],
+          [
+            "Groep van vijf of meer",
+            "50 bonus"
+          ],
+          [
+            "Eén bel gevallen",
+            "10"
+          ],
+          [
+            "Bonus voor een leeg bord",
+            "150 + 50 voor elk level"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Bellenbadges",
+      "table": {
+        "head": [
+          "Badge",
+          "Punten"
+        ],
+        "rows": [
+          [
+            "🫧 Eerste knal",
+            "Minder dan 100"
+          ],
+          [
+            "🎯 Scherpschutter",
+            "100 tot 249"
+          ],
+          [
+            "💥 Knalexpert",
+            "250 tot 499"
+          ],
+          [
+            "🌈 Bellenmeester",
+            "500 tot 899"
+          ],
+          [
+            "🏆 Bordveger",
+            "900 tot 1.499"
+          ],
+          [
+            "👑 Bellenkampioen",
+            "1.500 of meer"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Van de speelhal naar de browser",
+      "p": [
+        "Het genre begon met Puzzle Bobble, dat Taito in 1994 uitbracht en dat buiten Japan Bust-A-Move heette. Twee bellendraakjes schoten gekleurde bellen naar een bord, en drie gelijke knapten: dezelfde regel als hier. De draakjes, Bubblun en Bobblun, waren al beroemd van Bubble Bobble, het arcadespel van Taito uit 1986 waarin ze vijanden in bellen vingen en lieten knappen.",
+        "Tien jaar later verhuisde het idee naar het web, waar een simpele Bubble Shooter met de muis een van de meest gespeelde casual spellen van de jaren 2000 werd. Geen levens, geen klok, gewoon richten en knallen; de formule is sindsdien nauwelijks veranderd, omdat het nooit nodig was. Deze versie houdt de klassieke regels aan: vier kleuren om te beginnen, een vijfde vanaf level drie en een plafond dat zakt als je niets laat knappen."
+      ]
+    },
+    {
+      "h": "Tips om meer bellen te laten knappen",
+      "ol": [
+        "Mik op de bellen waar een hele tros aan hangt. Knappen die, dan valt alles wat eraan vastzat naar beneden, en vallende bellen tellen even zwaar als geknapte.",
+        "Gebruik de muren. Een bel stuitert één keer tegen de zijmuur, dus met een schuin schot raak je een kleur die achter een kolom verstopt zit.",
+        "Volg de stippellijn. Die toont de stuiter en stopt waar je bel terechtkomt, zodat je een lastig schot kunt controleren.",
+        "Spaar je kleuren. Het kanon laadt altijd een kleur die nog op het bord staat, en de volgende bel zie je naast het kanon: plan twee schoten vooruit, niet één.",
+        "Ruim als het kan één kleur helemaal op. Met minder kleuren op het bord krijg je vaker de kleur die je nodig hebt.",
+        "Op een telefoon richt je met de ene duim en tik je met de andere op SCHIET. Het kanon volgt je vinger, dus je kunt tot het laatst bijsturen."
+      ]
+    },
+    {
+      "h": "Meer arcadespellen",
+      "p": [
+        "Voor nog een klassieker waar je steeds opnieuw aan begint, sla je stenen kapot in [[brick-breaker]] of snijd je fruit in [[fruit-slice]]. Test je liever je geheugen dan je mikkunst, herhaal dan het patroon in [[simon-says]]. Alle snelle spellen staan bij de [[cat:arcade|arcadespellen]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Hoeveel bellen moeten er bij elkaar komen?",
+          "Drie of meer van dezelfde kleur die elkaar raken. Twee knappen niet; de bel blijft dan gewoon plakken."
+        ],
+        [
+          "Wat gebeurt er met bellen die los hangen?",
+          "Die vallen weg. Elke bel die niet meer met het plafond verbonden is, valt van het bord zodra je schot is verwerkt, voor 10 punten per stuk."
+        ],
+        [
+          "Wanneer zakt het plafond?",
+          "Na elke zes schoten zonder knal. Schoten die bellen laten knappen zetten de teller terug, dus zo blijft het bord hoog. De afteller staat bovenaan bij Zakt over."
+        ],
+        [
+          "Kan ik via de muren schieten?",
+          "Ja. Een bel stuitert één keer tegen de linker- of rechtermuur, en de stippellijn toont die stuiter, zodat je kleuren achter andere bellen kunt raken."
+        ],
+        [
+          "Wat gebeurt er als de bellen de rode lijn passeren?",
+          "Dan is het spel meteen voorbij. De rode stippellijn onderaan is de laatste verdedigingslinie: elke bel die hem raakt beëindigt het spel, zelfs als je het level bijna af had."
+        ],
+        [
+          "Hoeveel kleuren zijn er?",
+          "Eerst vier: rood, blauw, groen en geel. Vanaf level drie komt er een vijfde kleur bij, paars, en begint het bord een rij dieper."
+        ],
+        [
+          "Wordt mijn beste score bewaard?",
+          "Ja. Je beste score wordt in deze browser op dit apparaat bewaard en staat bovenaan het scherm en op de startkaart."
+        ],
+        [
+          "Is dit de officiële Bubble Shooter?",
+          "Nee. Bellen schieten is ons eigen spel, gemaakt voor deze site en geïnspireerd op een klassiek genre. Het is niet verbonden aan of goedgekeurd door de eigenaars. Bubble Shooter is een handelsmerk van de eigenaar."
+        ]
+      ],
+      "h": "Vragen"
+    }
+  ],
+  "nameNote": "Dutch name chosen from general knowledge; not checked against Dutch game portals."
+}

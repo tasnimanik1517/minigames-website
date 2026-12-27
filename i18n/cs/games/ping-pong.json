@@ -1,0 +1,129 @@
+{
+  "title": "Ping-pong",
+  "aka": [
+    "pong",
+    "hra pong",
+    "stolní tenis online",
+    "ping pong proti počítači",
+    "souboj pálek"
+  ],
+  "seoTitle": "Ping-pong – retro hra s pálkou proti počítači",
+  "description": "Hraj ping-pong zdarma: retro souboj pálek proti počítači. Dostaň míček za pálku CPU; kdo má první 7, vyhrává. Bez stahování.",
+  "tagline": "Retro souboj pálek. Vyhrává, kdo má první 7.",
+  "time": "2 min",
+  "lede": "Hra, kterou to všechno začalo: jeden míček, dvě pálky a závod do 7. Ty bráníš spodek stolu, počítač vršek a každá výměna je o něco rychlejší. Pálku táhni nebo ovládej šipkami a posílej míček tam, kde počítač není.",
+  "controls": [
+    [
+      "Tažení myší nebo prstem",
+      "Hýbat pálkou vlevo a vpravo"
+    ],
+    [
+      "Šipky nebo A / D",
+      "Posunout pálku"
+    ],
+    [
+      "Tlačítko pauzy nahoře",
+      "Zastavit zápas na chvilku"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Jak se hraje ping-pong",
+      "p": [
+        "Klepni na „Začít zápas“ a míček vyletí ze středu. Dostaň pod něj pálku a pošli ho na stranu počítače. Když projde kolem jeho pálky, bod je tvůj, když kolem tvojí, je jeho. Zápas vyhraje, kdo první nasbírá 7 bodů.",
+        "S každým úderem míček zrychlí, takže výměny začínají klidně a končí divoce. Směr závisí na místě dotyku: střed pálky pošle míček rovně, okraj v ostrém úhlu. Takhle můžeš mířit do rohů, kam počítač nestihne."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Ovládání"
+    },
+    {
+      "h": "Jak se počítají body",
+      "p": [
+        "Každá výměna dá bod jedné straně. Nejsou tu životy ani druhé šance: zápas je přímý závod do 7 a ukazatel uprostřed stolu počítá celou dobu."
+      ],
+      "table": {
+        "head": [
+          "Co se stane",
+          "Body"
+        ],
+        "rows": [
+          [
+            "Míček projde kolem pálky počítače",
+            "Získáš 1 bod"
+          ],
+          [
+            "Míček projde kolem tvojí pálky",
+            "CPU získá 1 bod"
+          ],
+          [
+            "Kdo má první 7 bodů",
+            "Vyhrává zápas"
+          ],
+          [
+            "Tvoje nejdelší výměna",
+            "Ukáže se na kartě s výsledkem"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "První videohra, kterou hráli všichni",
+      "p": [
+        "Pong vydalo Atari v roce 1972 a byla to první komerčně úspěšná videohra. Nolan Bushnell a Allan Alcorn ji udělali jako cvičení, jednoduchý stolní tenis se dvěma pálkami a čtvercovým míčkem, a první automat v baru v kalifornském Sunnyvale nasbíral tolik mincí, že se za pár dní zasekl.",
+        "Fungovala, protože ji pochopíš za pět sekund: hýbej pálkou, odpal míček, nepusť ho. Ta jednoduchost udělala z Pongu vzor celé éry arkád a pořád je to nejčistší hra na výměny: žádná vylepšení, žádné úrovně, jen ty, míček a pálka naproti."
+      ]
+    },
+    {
+      "h": "Tipy, jak porazit počítač",
+      "ol": [
+        "Když je míček u počítače, drž se u středu: odtud dosáhneš do každého rohu.",
+        "Miř okrajem pálky. Míček trefený u okraje letí v prudkém úhlu, který počítač těžko pokryje.",
+        "Nehoň míček, pohybuj se dopředu. Sleduj, kam letí, ne kde je teď.",
+        "Když výměna zrychlí, dělej malé pohyby. Velké míček přejedou a odkryjí tvou stranu stolu.",
+        "Když míček letí k tobě, počítač se vrací do středu. Úder v ostrém úhlu právě v té chvíli ho zastihne nepřipraveného."
+      ]
+    },
+    {
+      "h": "Další arkádové hry",
+      "p": [
+        "Pokud tě baví odpalovat míček, vyčisti zeď ve hře [[brick-breaker]] nebo udrž ptáčka ve vzduchu ve hře [[flying-bird]]. Rychlejší zkouška postřehu je [[dino-runner]]. Všechny rychlé hry najdeš v kategorii [[cat:arcade|arkádové hry]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Jak se pohybuje pálka?",
+          "Táhni myší nebo prstem kdekoli po stole, nebo mačkej šipky vlevo a vpravo (fungují i A a D)."
+        ],
+        [
+          "Kolik bodů potřebuju k výhře v zápase?",
+          "Vyhrává, kdo má první 7. Životy nejsou, každá výměna dá bod jedné straně."
+        ],
+        [
+          "Zrychluje míček?",
+          "Ano. S každým úderem letí o něco rychleji, takže dlouhé výměny jsou opravdová zkouška postřehu."
+        ],
+        [
+          "Dá se míčkem mířit?",
+          "Ano. Úhel závisí na místě dotyku: střed pošle míček rovně, okraje v ostrém úhlu."
+        ],
+        [
+          "Ukládá se počet výher?",
+          "Ano. Vyhrané zápasy se ukládají v tomto prohlížeči na tomto zařízení a vidíš je nahoře na obrazovce."
+        ],
+        [
+          "Dá se zápas pozastavit?",
+          "Ano. Tlačítko pauzy zastaví míček v letu. Hra se pozastaví i sama, když přepneš kartu nebo aplikaci."
+        ],
+        [
+          "Je to oficiální hra Pong?",
+          "Ne. Ping-pong je naše vlastní hra, vytvořená pro tento web v duchu klasického žánru. Nemá nic společného s Atari a to ji neschválilo. Pong je ochranná známka svého vlastníka."
+        ]
+      ],
+      "h": "Otázky"
+    }
+  ],
+  "nameNote": "Czech name chosen from general knowledge; not checked against Czech game portals."
+}

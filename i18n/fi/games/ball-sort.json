@@ -1,0 +1,188 @@
+{
+  "title": "Pallojen lajittelu",
+  "aka": [
+    "ball sort",
+    "värilajittelu",
+    "lajittelupeli",
+    "pallopeli putkilla",
+    "color sort"
+  ],
+  "seoTitle": "Pallojen lajittelu – Ilmainen väripulma netissä",
+  "description": "Pelaa Pallojen lajittelua ilmaiseksi: siirrä palloja lasiputkesta toiseen, kunnes joka putkessa on yksi väri. Loputtomasti tasoja, vihjeet ja kumoaminen.",
+  "tagline": "Yksi väri per putki. Rauhallinen, ovela, loputon.",
+  "time": "2–5 min per taso",
+  "lede": "Rauhoittava lajittelupulma, jossa on oikeaa syvyyttä. Nosta pallo lasiputkesta, pudota se samanvärisen pallon päälle tai tyhjään putkeen ja jatka, kunnes jokaisessa putkessa on vain yhtä väriä. Tasot eivät lopu koskaan, ja ratkaisuohjelma tarkistaa jokaisen ennen kuin näet sen, joten ratkaisu löytyy aina.",
+  "controls": [
+    [
+      "Napauta putkea ja sitten toista putkea",
+      "Nostaa ylimmän pallon ja pudottaa sen toiseen putkeen"
+    ],
+    [
+      "Napauta samaa putkea uudelleen",
+      "Laskee pallon takaisin"
+    ],
+    [
+      "1–9, 0, Q, W, E, R",
+      "Putkien 1–14 valinta näppäimistöllä"
+    ],
+    [
+      "U tai Ctrl+Z",
+      "Siirron kumoaminen"
+    ],
+    [
+      "H",
+      "Näyttää vihjeen"
+    ],
+    [
+      "Shift+R",
+      "Aloittaa tason alusta"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Miten Pallojen lajittelua pelataan",
+      "p": [
+        "Nosta putken ylin pallo napauttamalla putkea ja napauta sitten putkea, johon haluat siirtää sen. Pallo mahtuu tyhjään putkeen tai samanvärisen pallon päälle, kunhan putki ei ole täynnä. Jokaiseen putkeen mahtuu neljä palloa.",
+        "Putki on valmis, kun siinä on neljä samanväristä palloa: silloin sen reuna muuttuu kultaiseksi. Taso on ratkaistu, kun jokaisella värillä on oma putkensa. Vain putken ylintä palloa voi siirtää, joten pulmassa on enimmäkseen kyse alle hautautuneiden värien esiin kaivamisesta."
+      ]
+    },
+    {
+      "h": "Ohjaimet",
+      "controls": true
+    },
+    {
+      "h": "Miten tasot vaikeutuvat",
+      "p": [
+        "Tasoihin tulee ajan mittaan lisää värejä, mutta vapaita putkia on aina kaksi, joten laudan kasvaessa tilaa on vähemmän. Tasosta 22 alkaen mukana ovat aina kaikki kaksitoista väriä."
+      ],
+      "table": {
+        "head": [
+          "Tasot",
+          "Värit",
+          "Putket"
+        ],
+        "rows": [
+          [
+            "1–2",
+            "3",
+            "5"
+          ],
+          [
+            "3–4",
+            "4",
+            "6"
+          ],
+          [
+            "5–7",
+            "5",
+            "7"
+          ],
+          [
+            "8–9",
+            "6",
+            "8"
+          ],
+          [
+            "10–12",
+            "7",
+            "9"
+          ],
+          [
+            "13–14",
+            "8",
+            "10"
+          ],
+          [
+            "15–16",
+            "9",
+            "11"
+          ],
+          [
+            "17–19",
+            "10",
+            "12"
+          ],
+          [
+            "20–21",
+            "11",
+            "13"
+          ],
+          [
+            "22 ja siitä ylös",
+            "12",
+            "14"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Jokainen taso on ratkaistavissa",
+      "p": [
+        "Tasoja ei piirretä käsin. Jokainen syntyy omasta numerostaan: pallot sekoitetaan putkiin, ja ohjelma pelaa tason läpi ennen kuin näet sen. Jos ohjelma ei pääse loppuun, sekoitus hylätään ja kokeillaan uutta. Jokaisella tasolla on siis vähintään yksi ratkaisu, ja taso 37 on kaikille sama pulma, joten voit vertailla kaverin kanssa.",
+        "Myös liian valmiit sekoitukset, joissa monta samanväristä palloa on jo päällekkäin, hylätään. Ensimmäiset tasot ovat siis helppoja siksi, että ne ovat pieniä, eivät siksi, että ne olisivat puoliksi ratkaistuja."
+      ]
+    },
+    {
+      "h": "Vihjeet, kumoaminen ja lisäputki",
+      "dl": [
+        [
+          "Vihje",
+          "Pyytää ohjelmalta hyvän seuraavan siirron nykytilanteeseesi ja valaisee kyseiset kaksi putkea. Jos tilanteestasi ei ole ulospääsyä, se kehottaa kumoamaan."
+        ],
+        [
+          "Kumoa",
+          "Peruu siirtoja yksi kerrallaan, niin monta kuin haluat. Kumoaminen lasketaan siirroksi, joten puhdas ratkaisu näyttää pienemmän luvun."
+        ],
+        [
+          "Lisäputki",
+          "Lisää yhden tyhjän putken, kerran per taso. Hyödyllinen, kun olet täysin jumissa. Tulosruudussa näkyy, että käytit sitä."
+        ]
+      ]
+    },
+    {
+      "h": "Strategia",
+      "ol": [
+        "Pidä tyhjiä putkia työtilanasi. Yritä olla täyttämättä molempia yhtä aikaa eri väreillä, tai tila loppuu.",
+        "Etsi ennen siirtoa pallo, jonka saa samanvärisen päälle. Ne siirrot eivät maksa mitään.",
+        "Kaiva esiin yksi hautautunut väri kerrallaan sen sijaan, että siirtelisit palloja umpimähkään.",
+        "Kun putkessa on enää yhtä väriä, kerää samaa väriä siihen ja tee se valmiiksi. Valmiin putken voi unohtaa tason loppuun asti.",
+        "Laske, montako tietyn värin palloa on vielä haudattuna. Väri, jonka kaikki neljä palloa ovat lähellä pintaa, on nopea voitto.",
+        "Jos kierrät kehää, kumoa useita siirtoja ja kokeile eri ensimmäistä siirtoa. Kumoamisia on rajattomasti."
+      ]
+    },
+    {
+      "h": "Symbolit värisokeille",
+      "p": [
+        "Kahtatoista väriä on vaikea erottaa, varsinkin jos värinäkö on poikkeava. Laita symbolit päälle putkien alla olevista asetuksista, niin jokainen pallo saa myös pienen valkoisen kuvion: ympyrän, kolmion, neliön, vinoneliön, tähden, sydämen ja niin edelleen. Silloin pulma onnistuu erottamatta värejä lainkaan. Laite muistaa valintasi."
+      ]
+    },
+    {
+      "h": "Lisää pelejä kokeiltavaksi",
+      "p": [
+        "Jos haluat toisen rauhallisen ja värikkään pulman, kokeile näitä: [[block-puzzle]] tai [[2048]]. Jos pidät asioiden löytämisestä askel kerrallaan, täällä voit sekoittaa aineita loputtomiin: [[endless-craft]]. Lisää löydät kohdasta [[cat:puzzle|pulmapelit]]."
+      ]
+    },
+    {
+      "h": "Kysymyksiä",
+      "faq": [
+        [
+          "Voinko siirtää useamman pallon kerralla?",
+          "Et. Yksi pallo liikkuu kerrallaan, ja juuri se tekee myöhemmistä tasoista oikeita pulmia."
+        ],
+        [
+          "Tallentuuko edistymiseni?",
+          "Kyllä. Tasosi, jokaisen pallon paikka ja siirtosi tallentuvat tälle laitteelle, joten voit sulkea sivun kesken tason."
+        ],
+        [
+          "Mitä teen, jos jään jumiin?",
+          "Pyydä ehdotus Vihje-painikkeella, kumoa muutama siirto, lisää lisäputki tai aloita taso alusta. Yhtään tasoa ei tarvitse ohittaa."
+        ],
+        [
+          "Voinko pelata aiemman tason uudelleen?",
+          "Voit aloittaa asetuksista uudelleen tasolta 1. Koska tasot syntyvät numeroistaan, ne ovat täsmälleen samat kuin ennen."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Finnish players name this game; not checked against Finnish portals or search data yet."
+}

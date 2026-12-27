@@ -1,0 +1,173 @@
+{
+  "title": "Himmelshopp",
+  "aka": [
+    "doodle jump",
+    "doodle jump spel",
+    "hoppspel",
+    "hoppa uppåt spel",
+    "studsspel"
+  ],
+  "seoTitle": "Himmelshopp – Gratis oändligt hoppspel online",
+  "description": "Spela Himmelshopp gratis: hopparen studsar av sig själv, du bara styr. Ta dig upp genom molnen via plattformarna, ta fjädrar och se hur högt du kommer.",
+  "tagline": "Studsa högre. Styr hopparen. Titta inte ner.",
+  "time": "1 min",
+  "lede": "Mobilklassikern, i din webbläsare. Din lilla gröna hoppare studsar av sig själv upp genom en ljus himmel full av moln, och allt du behöver göra är att styra. Gröna plattformar är säkra, blå glider i sidled, bruna smulas sönder under fötterna och en fjäder skickar dig dubbelt så högt. Det börjar lugnt, med breda plattformar tätt ihop, och ju högre du klättrar desto längre blir det mellan dem. En missad landning och tyngdkraften vinner.",
+  "controls": [
+    [
+      "Vänster-/högerpil eller A / D",
+      "Styra hopparen i luften"
+    ],
+    [
+      "Dra fingret eller musen",
+      "Styra mot fingret"
+    ],
+    [
+      "Pausknappen högst upp",
+      "Pausa klättringen (den pausas också av sig själv om du byter flik)"
+    ],
+    [
+      "Knappen Hoppa igen",
+      "Starta en ny klättring"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Så spelar du Himmelshopp",
+      "p": [
+        "Tryck på Börja hoppa så studsar hopparen på den lägsta plattformen. Den studsar av sig själv, du trycker aldrig på något för att hoppa. Styr åt vänster och höger med piltangenterna (eller A och D), eller dra fingret eller musen över spelet så styr hopparen mot fingret. När den landar på en plattform studsar den rakt upp igen, så se till att du är ovanför nästa plattform när den kommer ner.",
+        "Kameran följer dig uppåt och höjden räknas i poäng: ett poäng för var tionde pixel du klättrar. Missar du en plattform och faller under skärmens nederkant är klättringen slut. Ditt bästa resultat sparas på den här enheten, så det finns alltid ett högre att slå."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kontroller"
+    },
+    {
+      "h": "Plattformar, fjädrar och färger",
+      "p": [
+        "Det finns tre sorters plattformar. Gröna är stadiga och säkra, dem kan du lita på. Blå glider fram och tillbaka, så du måste tajma landningen och sikta dit plattformen kommer att vara, inte dit den är. Bruna är spruckna: de smulas sönder så fort du rör dem och du faller rakt igenom, så använd dem bara när inget annat finns.",
+        "På vissa gröna plattformar sitter en fjäder. Landar du på den far du upp ungefär dubbelt så högt som en vanlig studs, och så tar du dig över de stora luckorna högre upp. Fjädrar dyker upp först när du klättrat en bit, och de är värda en omväg."
+      ],
+      "table": {
+        "head": [
+          "Plattform",
+          "Vad den gör"
+        ],
+        "rows": [
+          [
+            "🟢 Grön",
+            "Stadig och säker: studsa som vanligt"
+          ],
+          [
+            "🔵 Blå",
+            "Glider i sidled: tajma landningen"
+          ],
+          [
+            "🟤 Brun",
+            "Smulas sönder: du faller igenom"
+          ],
+          [
+            "🌀 Fjäder",
+            "Skickar upp dig ungefär dubbelt så högt"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Klättrarrang",
+      "table": {
+        "head": [
+          "Rang",
+          "Poäng"
+        ],
+        "rows": [
+          [
+            "🌱 Första skuttet",
+            "Under 100"
+          ],
+          [
+            "🐸 Liten hoppare",
+            "100 till 299"
+          ],
+          [
+            "☁️ Molnklättrare",
+            "300 till 599"
+          ],
+          [
+            "🚀 Himmelsraket",
+            "600 till 999"
+          ],
+          [
+            "💎 Högflygare",
+            "1 000 till 1 499"
+          ],
+          [
+            "👑 Himmelsmästaren",
+            "1 500 eller mer"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Från en mobilskiss till ett fenomen",
+      "p": [
+        "Doodle Jump släpptes 2009 av den kroatiska studion Lima Sky, grundad av bröderna Igor och Marko Pušenjak. Det var ett av de första spelen som kändes gjorda för mobilen: figuren studsar av sig själv och du styr genom att luta telefonen, så det gick att spela med en hand på bussen helt utan knappar.",
+        "Det blev ett av sin tids bäst säljande mobilspel, och den enkla idén, klättra så högt du kan, en studs i taget, har kopierats i otaliga hoppspel sedan dess. Den här versionen håller fast vid samma sak: ingen hoppknapp, bara styrning, fjädrar och en himmel som hela tiden är längre bort."
+      ]
+    },
+    {
+      "h": "Tips för att klättra högre",
+      "ol": [
+        "Styr tidigt. Hopparen är alltid på väg upp eller ner, så bestäm var nästa plattform är medan du stiger, inte på vägen ner.",
+        "Använd kanterna. Hopparen dyker upp på andra sidan av skärmen, så en plattform längst till vänster nås också genom att styra ut till höger.",
+        "Landa mitt på blå plattformar. De fortsätter att glida efter landningen, så landar du nära kanten kan du åka rakt av.",
+        "Ta fjädern även om den ligger vid sidan av. En fjäderstuds är ungefär dubbelt så hög som en vanlig och ger dig tid att hitta nästa plattform.",
+        "Håll koll på de streckade höjdmärkena. De kommer var 500:e poäng och visar hur högt du är, och hur mycket glesare plattformarna har blivit."
+      ]
+    },
+    {
+      "h": "Fler arkadspel",
+      "p": [
+        "För en annan klassiker, tryck och flaxa genom rören i [[flying-bird]]. Vill du hellre krossa än klättra, töm muren i [[brick-breaker]]. Alla snabba spel finns bland [[cat:arcade|arkadspelen]]."
+      ]
+    },
+    {
+      "h": "Frågor",
+      "faq": [
+        [
+          "Hur styr jag hopparen?",
+          "Använd vänster- och högerpilen (eller A och D), eller dra fingret eller musen över spelet. Hopparen styr mot fingret och kommer in från andra sidan när den åker ut ur skärmen."
+        ],
+        [
+          "Behöver jag trycka på något för att hoppa?",
+          "Nej. Hopparen studsar av sig själv varje gång den landar på en plattform. Du behöver bara styra den till nästa."
+        ],
+        [
+          "Vad betyder plattformarnas färger?",
+          "Gröna är säkra och stadiga. Blå glider från sida till sida. Bruna smulas sönder så fort du landar och du faller rakt igenom, så använd dem bara som sista utväg."
+        ],
+        [
+          "Vad gör en fjäder?",
+          "En fjäder på en plattform skickar upp dig mycket högre än en vanlig studs, ungefär dubbelt så högt. Landa på en när plattformarna ovanför ligger långt isär."
+        ],
+        [
+          "Vad händer om jag missar en plattform?",
+          "Du faller. Faller du under skärmens nederkant är klättringen slut och du ser din höjd, dina poäng och din klättrarrang."
+        ],
+        [
+          "Hur räknas poängen ut?",
+          "Ett poäng för var tionde pixel du klättrar, så 100 poäng är ungefär tusen pixlar upp. Ditt bästa resultat sparas i den här webbläsaren på den här enheten."
+        ],
+        [
+          "Kan jag pausa spelet?",
+          "Ja. Använd pausknappen högst upp. Klättringen pausas också av sig själv om du byter till en annan flik eller app, så du faller aldrig medan du tittar bort."
+        ],
+        [
+          "Är det här det officiella Doodle Jump?",
+          "Nej. Himmelshopp är vårt eget spel, gjort för den här sajten och inspirerat av en klassisk genre. Det har ingen koppling till Lima Sky och är inte godkänt av dem. Doodle Jump är ett varumärke som tillhör sin ägare."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Swedish name chosen from general knowledge; not checked against Swedish game portals."
+}

@@ -1,0 +1,137 @@
+{
+  "title": "Repülő madár",
+  "aka": [
+    "flappy bird",
+    "madaras játék",
+    "repülő madaras játék",
+    "flappy",
+    "madár a csövek között"
+  ],
+  "seoTitle": "Repülő madár – Ingyenes egygombos madaras játék online",
+  "description": "Játssz ingyen a Repülő madárral: koppints, és vezesd át a kis sárga madarat a zöld csövek között. Egy cső, egy pont. Meddig repülsz?",
+  "tagline": "Koppints a szárnycsapáshoz. Repülj át a csövek között. Meddig jutsz?",
+  "time": "1 perc",
+  "lede": "Az egykoppintásos klasszikus a böngésződben. Egy kis sárga madár, egy sor zöld cső és egyetlen gomb: koppints a szárnycsapáshoz. Minden kikerült cső egy pont, minden fölösleges koppintás ütközés, és a csövek annál gyorsabban jönnek, minél messzebb repülsz. Tíz másodperc megtanulni, és sokkal több, mire mestere leszel. A legjobb repülésedet megőrzi, így mindig van még egy cső, amit megdönthetsz.",
+  "controls": [
+    [
+      "Koppintás, kattintás vagy Space",
+      "A madár csap egyet a szárnyával"
+    ],
+    [
+      "Felfelé nyíl vagy W",
+      "Ez is szárnycsapás"
+    ],
+    [
+      "Szünet gomb felül",
+      "Repülés szüneteltetése (lapváltáskor magától is megáll)"
+    ],
+    [
+      "„Repülj újra” gomb",
+      "Új repülés indítása"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Hogyan kell játszani a Repülő madárral",
+      "p": [
+        "Nyomd meg az „Indulhat a repülés” gombot, és a madár máris a levegőben van. Koppints bárhová, kattints, vagy nyomj Space-t, hogy csapjon egyet a szárnyával, és kicsit feljebb emelkedjen. A szárnycsapások között a gravitáció visszahúzza. Vezesd át minden zöld cső résén. Minden kikerült cső egy pont, amelyet nagy számokkal látsz a képernyő tetején.",
+        "Ha csőhöz vagy a földhöz érsz, vége a repülésnek. Látod, hány csövet kerültél ki, milyen érmet ér, és megdöntötted-e a legjobb repülésedet, amelyet ez az eszköz ment."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Irányítás"
+    },
+    {
+      "h": "Hogyan gyorsulnak a csövek",
+      "p": [
+        "A csövek másodpercenként körülbelül 132 pixellel indulnak a madár felé, 205 pixeles réssel, és 265 pixelenként jön egy új. Minden kikerült cső kicsit gyorsabbá teszi a következőket, körülbelül 200 pixel/másodpercig, így az a repülés, amely az ötödik csőnél még szelíd volt, a harmincadiknál már összemosódik.",
+        "A csövek közötti rés sosem szűkül: a kihívás a sebesség, nem a szorosabb hely. A madár akár 700 pixelt is eshet másodpercenként, így a repülés vége felé egyetlen kihagyott koppintás mélyebbre ejti, mint várnád."
+      ]
+    },
+    {
+      "h": "Repülési érmek",
+      "table": {
+        "head": [
+          "Érem",
+          "Kikerült csövek"
+        ],
+        "rows": [
+          [
+            "🥚 Tojás",
+            "10 alatt"
+          ],
+          [
+            "🥉 Bronz repülő",
+            "10–19"
+          ],
+          [
+            "🥈 Ezüst repülő",
+            "20–29"
+          ],
+          [
+            "🥇 Arany repülő",
+            "30–39"
+          ],
+          [
+            "💎 Platina repülő",
+            "40 vagy több"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "A madár, amely felforgatta az internetet",
+      "p": [
+        "A Flappy Birdöt Dong Nguyen vietnámi fejlesztő készítette, aki a .GEARS nevet használta. 2013 májusában adta ki, és hónapokig szinte senki sem vette észre. Aztán 2014 elején az ingyenes toplisták élére ugrott: a hírek szerint több mint 50 millióan töltötték le, és a csúcson állítólag napi 50 000 dollárt hozott a reklámokból.",
+        "2014 februárjában, a hírneve csúcsán Nguyen levette a játékot, mert szerinte a siker már túl sok volt. Az eltávolítás csak még híresebbé tette: olyan telefonokat árultak a neten, amelyeken még rajta volt, és az áruházakat elárasztották a másolatok. A mi változatunk ugyanez az ötlet, ingyen a böngésződben: egy koppintás, egy madár, és csövek, amelyek nem bocsátanak meg."
+      ]
+    },
+    {
+      "h": "Tippek, hogy messzebb repülj",
+      "ol": [
+        "Egyenletes ritmusban csapkodj, ne össze-vissza. A rövid, egyforma koppintások a rés közepe táján tartják a madarat.",
+        "A rés közepére célozz, ne a tetejére. Ha túl magasan repülsz, a következő szárnycsapás könnyen a felső csőnek visz.",
+        "A következő csövet nézd, ne a madarat. Az ujjad már tudja a ritmust, a szemed járjon egy csővel előrébb.",
+        "Ne koppints kétszer egymás után, hacsak nem zuhan a madár. A dupla szárnycsapás gyakrabban küldi a felső csőbe, mint ahányszor megmenti.",
+        "Telefonon két kézzel fogd a készüléket, és a hüvelykujjaddal koppints. Egy kézben a legrosszabb pillanatban billen meg a képernyő."
+      ]
+    },
+    {
+      "h": "További ügyességi játékok",
+      "p": [
+        "Ha még jobban próbára tennéd a reakciódat, nézd meg, milyen gyorsan koppintasz a jelre: [[reaction-time-test]]. Ha inkább kormányoznál, egyél tojást, és nőj nagyra a klasszikusban: [[snake]]. Az összes gyors játékot az [[cat:arcade|ügyességi játékok]] között találod."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Hogyan repül a madár?",
+          "Koppints bárhová a játékban, kattints, vagy nyomj Space-t, felfelé nyilat vagy W-t. Minden koppintás egy szárnycsapás, amely kicsit megemeli a madarat, közben pedig a gravitáció lefelé húzza."
+        ],
+        [
+          "Milyen gyorsak lesznek a csövek?",
+          "Másodpercenként körülbelül 132 pixellel indulnak, és minden kikerült cső után 2 pixellel gyorsulnak másodpercenként, nagyjából 200-ig. A rés mérete nem változik."
+        ],
+        [
+          "Milyen pontszám kell egy éremhez?",
+          "10 cső bronzot, 20 ezüstöt, 30 aranyat, 40 vagy több pedig platinát ér. 10 cső alatt a tojást kapod."
+        ],
+        [
+          "Elmenti a rekordomat?",
+          "Igen. A legjobb repülésedet ez a böngésző menti ezen az eszközön, és a képernyő tetején, valamint a kezdőkártyán látod."
+        ],
+        [
+          "Meg tudom állítani a játékot?",
+          "Igen. Használd a felső szünet gombot. A játék magától is megáll, ha másik lapra vagy alkalmazásra váltasz, így a madár sosem zuhan le, amíg nem figyelsz."
+        ],
+        [
+          "Ez a hivatalos Flappy Bird?",
+          "Nem. A Repülő madár a saját játékunk, ehhez az oldalhoz készült, és egy klasszikus műfaj ihlette. Nem áll kapcsolatban a tulajdonosaival, és ők nem hagyták jóvá. A Flappy Bird a tulajdonosának védjegye."
+        ]
+      ],
+      "h": "Kérdések"
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Hungarian players name this game; not checked against Hungarian portals or search data yet."
+}

@@ -1,0 +1,145 @@
+{
+  "title": "Bulatan Sempurna",
+  "aka": [
+    "lukis bulatan sempurna",
+    "perfect circle",
+    "cabaran bulatan",
+    "ujian lukis bulatan",
+    "bulatan tangan bebas"
+  ],
+  "seoTitle": "Bulatan Sempurna – Bolehkah Anda Melukisnya?",
+  "description": "Lukis bulatan mengelilingi planet dalam sekali gerakan dan lihat kebulatannya hingga persepuluh peratus. Kumpul lencana daripada Kentang hingga O Giotto.",
+  "tagline": "Lukis satu orbit. Sebulat mana ia boleh jadi?",
+  "time": "1 minit",
+  "lede": "Bolehkah anda melukis bulatan sempurna dengan tangan? Ia antara ujian tertua untuk tangan yang stabil, dan di sini anda melukisnya sebagai orbit: satu gelungan licin mengelilingi planet biru kecil, dalam sekali gerakan. Permainan mengukur kebulatannya hingga persepuluh peratus, menunjukkan bulatan sempurna yang anda sasarkan dan menghantar bulan kecil terbang mengikut orbit anda.",
+  "controls": [
+    [
+      "Tekan dan seret mengelilingi planet",
+      "Lukis bulatan dengan tetikus atau satu jari"
+    ],
+    [
+      "Buat satu pusingan penuh",
+      "Permainan memberi skor apabila anda kembali ke titik mula"
+    ],
+    [
+      "Angkat jari atau lepaskan butang tetikus",
+      "Tamat awal (beberapa mata ditolak)"
+    ],
+    [
+      "Lukis lagi",
+      "Mulakan percubaan baharu bila-bila masa"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cara bermain Bulatan Sempurna",
+      "p": [
+        "Tekan di mana-mana di langit dan lukis gelungan mengelilingi planet tanpa mengangkat jari atau melepaskan butang tetikus. Garis anda bercahaya hijau jika mengikut bulatan yang licin dan bertukar kuning, jingga dan akhirnya merah apabila tersasar. Nombor besar di atas menunjukkan sebulat mana bulatan anda setakat ini.",
+        "Sebaik sahaja anda membuat satu pusingan penuh, permainan memberi skor, melukis bulatan sempurna dengan garis putus-putus dan menghantar bulan mengikut orbit anda. Hanya ada tiga peraturan: kelilingi planet, bukan melaluinya; buat bulatan lebih dua kali lebar planet; dan lukis sekurang-kurangnya sebahagian besar pusingan. Jika berhenti sedikit awal, setiap darjah yang tertinggal menolak 0.15 mata."
+      ]
+    },
+    {
+      "h": "Kawalan",
+      "controls": true
+    },
+    {
+      "h": "Cara skor dikira",
+      "p": [
+        "Permainan mengukur jarak dari pusat planet ke titik-titik yang dijarakkan sama rata di sepanjang garis anda. Purata jarak itu ialah jejari bulatan anda, dan skor bergantung pada sejauh mana garis tersasar daripadanya. Jarak yang sama rata bermakna bahagian yang perlahan dan berhati-hati tidak dikira lebih daripada yang pantas.",
+        "Bulatan yang tepat dengan jejarinya mendapat 100%. Setiap 1% goyangan purata menolak 4.5 mata, jadi bulatan yang jejarinya berubah 2% secara purata mendapat kira-kira 91%. Berhenti awal menolak 0.15 mata bagi setiap darjah yang tertinggal."
+      ]
+    },
+    {
+      "h": "Lencana orbit",
+      "table": {
+        "head": [
+          "Lencana",
+          "Skor"
+        ],
+        "rows": [
+          [
+            "🥔 Kentang",
+            "Bawah 50%"
+          ],
+          [
+            "🥚 Telur",
+            "50% hingga 69.9%"
+          ],
+          [
+            "🍪 Biskut",
+            "70% hingga 79.9%"
+          ],
+          [
+            "🍊 Oren",
+            "80% hingga 87.9%"
+          ],
+          [
+            "🌕 Bulan Penuh",
+            "88% hingga 93.9%"
+          ],
+          [
+            "🔮 Bola Kristal",
+            "94% hingga 96.9%"
+          ],
+          [
+            "⭕ O Giotto",
+            "97% atau lebih"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Kisah O Giotto",
+      "p": [
+        "Lencana teratas dinamakan daripada kisah yang diceritakan oleh Giorgio Vasari dalam bukunya tentang kehidupan para seniman, terbitan 1550. Menurut cerita, Paus Benedict XI menghantar seorang pegawai istana mengumpulkan contoh lukisan daripada pelukis untuk memilih siapa yang akan menghiasi Gereja St Peter di Rom. Apabila pegawai itu sampai kepada Giotto di Florence, pelukis itu mengambil sehelai kertas dan pen bercelup merah, merapatkan lengan ke sisi badan untuk menjadikannya jangka lukis, dan melukis sebuah bulatan.",
+        "Pegawai itu menyangka dirinya dipermainkan, tetapi Paus dan para penasihatnya faham: bulatan sebulat itu, dilukis dengan tangan dalam sekali gerakan, menunjukkan kemahiran lebih daripada mana-mana gambar. Kisah itu memberi Tuscany satu ungkapan, 'lebih bulat daripada O Giotto', yang menurut Vasari ialah gurauan, kerana perkataan tondo bermaksud bulat sempurna dan juga lembap otak."
+      ]
+    },
+    {
+      "h": "Petua untuk bulatan yang lebih bulat",
+      "ol": [
+        "Gerakkan siku atau bahu, bukan pergelangan tangan, seperti Giotto merapatkan lengannya ke sisi.",
+        "Lukis pada kelajuan sederhana yang sekata. Terlalu perlahan membuat garis menggeletar, dan tergesa-gesa menjadikannya bujur.",
+        "Lihat planet di tengah, bukan hujung jari, dan fikirkan untuk mengekalkan jarak yang sama sepanjang pusingan.",
+        "Besarkan. Bulatan kecil menukar setiap goyangan halus menjadi peratusan yang besar.",
+        "Di telefon, sandarkan sisi tangan pada tepi skrin atau meja supaya stabil.",
+        "Tarik nafas dan lukis dalam satu gerakan licin. Teragak-agak pada permulaan kelihatan sebagai bonjolan."
+      ]
+    },
+    {
+      "h": "Mengapa bulatan begitu sukar dilukis",
+      "p": [
+        "Lengan anda berfungsi seperti satu set engsel. Untuk menggerakkan hujung jari dalam bulatan, bahu, siku dan pergelangan tangan perlu melaju dan memperlahan pada saat yang tepat, dan sebarang ketidakserasian menukar bulatan menjadi telur atau bujur. Kebanyakan orang juga melukis sedikit lebih laju ke arah tertentu, yang menarik satu sisi bulatan keluar.",
+        "Bulatan juga istimewa dalam matematik: antara semua bentuk yang boleh dilukis dengan garis sama panjang, bulatan merangkumi luas paling besar. Buih sabun menunjukkan idea yang sama dalam tiga dimensi: buih bulat memuatkan udara paling banyak dengan lapisan sabun paling sedikit, sebab itulah buih terapung sebagai sfera."
+      ]
+    },
+    {
+      "h": "Lagi ujian kemahiran",
+      "p": [
+        "Tangan stabil ialah satu kemahiran, kelajuan satu lagi. Ketahui secepat mana anda bertindak balas dalam [[reaction-time-test]], atau berapa perkataan seminit yang anda mampu dalam [[typing-speed-test]]. Untuk sesuatu yang lebih tenang, campurkan benda baharu dalam [[endless-craft]]. Semua ujian ada dalam [[cat:skill|permainan kemahiran]]."
+      ]
+    },
+    {
+      "h": "Soalan",
+      "faq": [
+        [
+          "Di mana saya perlu mula?",
+          "Di mana-mana sahaja, pada sebarang jarak dari planet. Ikut arah jam atau lawan arah jam, kedua-duanya boleh."
+        ],
+        [
+          "Mengapa bulatan saya tidak mendapat skor?",
+          "Ia mesti mengelilingi planet tanpa menyentuhnya, lebih dua kali lebar planet dan meliputi sekurang-kurangnya sebahagian besar pusingan. Mesej di atas memberitahu peraturan mana yang terlepas."
+        ],
+        [
+          "Lebih mudah dengan tetikus atau jari?",
+          "Kedua-duanya boleh. Tetikus biasanya lebih stabil, jari terasa lebih semula jadi. Skor terbaik anda tetap disimpan."
+        ],
+        [
+          "Adakah skor terbaik saya disimpan?",
+          "Ya. Skor terbaik dan bilangan percubaan disimpan dalam pelayar ini pada peranti ini."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Malay name chosen from general knowledge; not checked against Malay game portals."
+}

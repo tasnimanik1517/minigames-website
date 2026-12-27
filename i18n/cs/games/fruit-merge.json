@@ -1,0 +1,179 @@
+{
+  "title": "Spojování ovoce",
+  "aka": [
+    "hra s ovocem",
+    "spoj ovoce",
+    "melounová hra",
+    "suika game",
+    "ovoce ve sklenici"
+  ],
+  "seoTitle": "Spojování ovoce – vypěstuj meloun, zdarma online",
+  "description": "Hraj Spojování ovoce zdarma: házej ovoce do sklenice, spojuj dva stejné kusy v jeden větší a krok za krokem se dostaň až k melounu.",
+  "tagline": "Házej, spojuj, vypěstuj meloun.",
+  "time": "5–15 min",
+  "lede": "Skákavý šťavnatý hlavolam se skutečnou fyzikou. Pouštěj malé ovoce do sklenice: když se dotknou dva stejné kusy, spojí se v jeden větší a jedno spojení může spustit další. Vyšplhej od drobné borůvky k obřímu melounu, než sklenice přeteče.",
+  "controls": [
+    [
+      "Pohyb myší nebo prstem",
+      "Zamířit ovoce nad sklenicí"
+    ],
+    [
+      "Kliknutí nebo zvednutí prstu",
+      "Pustit ovoce"
+    ],
+    [
+      "Šipky nebo A a D",
+      "Mířit z klávesnice"
+    ],
+    [
+      "Space, Enter nebo šipka dolů",
+      "Pustit"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Jak se hraje Spojování ovoce",
+      "p": [
+        "Zamiř ovoce nad sklenicí a pusť ho. Kusy se kutálejí, narážejí do sebe a skládají se jako skutečné věci. Když se dotknou dva stejné, spojí se v jeden o velikost větší přesně tam, kde se potkaly, a ve sklenici se uvolní místo.",
+        "Pouštět můžeš jen pět nejmenších druhů, všechny větší musíš vypěstovat spojováním. Hra končí, když hromada přesáhne tečkovanou čáru nahoře a zůstane tam asi dvě sekundy. Předtím tě čára varuje červeným blikáním."
+      ]
+    },
+    {
+      "h": "Ovládání",
+      "controls": true
+    },
+    {
+      "h": "Žebříček ovoce a body",
+      "p": [
+        "Každé spojení dává body za ovoce, které vzniklo. Pruh pod sklenicí ukazuje celý žebříček a rozsvítí každé ovoce, které se ti v této hře už povedlo."
+      ],
+      "table": {
+        "head": [
+          "Stupeň",
+          "Ovoce",
+          "Body za vytvoření"
+        ],
+        "rows": [
+          [
+            "1",
+            "Borůvka",
+            "Pouští se"
+          ],
+          [
+            "2",
+            "Třešeň",
+            "3"
+          ],
+          [
+            "3",
+            "Jahoda",
+            "6"
+          ],
+          [
+            "4",
+            "Limetka",
+            "10"
+          ],
+          [
+            "5",
+            "Švestka",
+            "15"
+          ],
+          [
+            "6",
+            "Pomeranč",
+            "21"
+          ],
+          [
+            "7",
+            "Jablko",
+            "28"
+          ],
+          [
+            "8",
+            "Broskev",
+            "36"
+          ],
+          [
+            "9",
+            "Mango",
+            "45"
+          ],
+          [
+            "10",
+            "Kokos",
+            "55"
+          ],
+          [
+            "11",
+            "Žlutý meloun",
+            "66"
+          ],
+          [
+            "12",
+            "Meloun",
+            "78"
+          ],
+          [
+            "Dva melouny",
+            "Oba zmizí",
+            "200"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Řetězy a komba",
+      "p": [
+        "Nové ovoce vzniká tam, kde se potkala dvě předchozí, a je větší než ona, takže se často dotkne dalšího stejně velkého a spojí se znovu. Tři nebo více spojení zhruba během sekundy tvoří kombo a každé spojení v něm dává dvojnásobné body.",
+        "Další ovoce je vidět nahoře, takže vždycky víš, co přijde. Nejčastěji chodí borůvka a třešeň, švestka, největší z pouštěných, přijde asi jednou za dvacet."
+      ]
+    },
+    {
+      "h": "Tipy na vysoké skóre",
+      "ol": [
+        "Stav do jednoho rohu. Největší ovoce drž dole na jedné straně a zbytek čím dál menší, jako schody.",
+        "Nezahrabávej malé ovoce pod velké. Borůvka uvízlá na dně už svou dvojici nikdy nepotká.",
+        "Pouštěj ovoce vedle jeho dvojice, ne na vrchol hromady. Z kulatých vrcholků se kutálí nepředvídatelně.",
+        "Střed sklenice drž níž než kraje, aby se nové ovoce kutálelo ke dvojicím, které stavíš.",
+        "Sleduj další ovoce a plánuj dvě puštění dopředu.",
+        "Když čára začne blikat, pouštěj malé kusy tam, kde se hned spojí. Rychlé spojení hromadu sníží."
+      ]
+    },
+    {
+      "h": "S vlastní fyzikou",
+      "p": [
+        "Každé ovoce je kruh v malé fyzikální simulaci, která proběhne osmkrát při každém překreslení obrazovky: gravitace táhne, ovoce se odstrkuje podle velikosti a stěny a dno sklenice drží všechno uvnitř. Velké kusy odstrkují malé víc než naopak, a proto čerstvý žlutý meloun dokáže nadzvednout půl sklenice.",
+        "I kresby ovoce vznikají z kódu, každá s vlastním obličejem, a kreslí se jen jednou pro každou velikost obrazovky, aby hra na mobilu běžela plynule."
+      ]
+    },
+    {
+      "h": "Další hry na zkoušku",
+      "p": [
+        "Pokud tě nejvíc baví spojování, zkus hru [[2048]], kde se stejné drahokamy spojují ve větší. Hlavolam bez fyziky je [[block-puzzle]], tam zaplňuješ řady. Další klidné hry najdeš v kategorii [[cat:casual|pohodové hry]]."
+      ]
+    },
+    {
+      "h": "Otázky",
+      "faq": [
+        [
+          "Dá se meloun opravdu vypěstovat?",
+          "Ano, ale chce to trpělivost. Je to spojování v hodnotě 2 048 borůvek, takže dobrý plán je důležitější než štěstí."
+        ],
+        [
+          "Uloží se moje hra?",
+          "Ano. Místo každého kusu ovoce i skóre se na tomto zařízení ukládají každých pár sekund, takže stránku můžeš zavřít a pokračovat později."
+        ],
+        [
+          "Proč hra skončila, když bylo ovoce nad čárou jen chvilku?",
+          "Musí tam být asi dvě sekundy a právě puštěné ovoce se při pádu nepočítá. Hru ukončí hromada, která se usadila nad čárou."
+        ],
+        [
+          "Dá se hrát z klávesnice?",
+          "Ano. Miř šipkami nebo A a D a pouštěj klávesou Space, Enter či šipkou dolů."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Czech name chosen from general knowledge; not checked against Czech game portals."
+}

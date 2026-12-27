@@ -1,0 +1,131 @@
+{
+  "title": "Bridž a Italský",
+  "aka": [
+    "bridge",
+    "bridž online",
+    "kontraktový bridž",
+    "karetní hra bridž",
+    "bridž s přáteli",
+    "bridž proti počítači"
+  ],
+  "seoTitle": "Bridž a Italský – karetní hry s hlasovým chatem",
+  "description": "Hraj bridž nebo Italský zdarma: draž, urči trumf a ber s partnerem zdvihy. Proti počítači nebo online s přáteli, až 4 hráči, s hlasovým chatem.",
+  "tagline": "Dvě párové karetní hry u jednoho stolu: dražba, trumf, zdvihy.",
+  "time": "5–10 min na rozdání",
+  "lede": "Dvě klasické párové karetní hry u jednoho klidného zeleného stolu. V bridži s partnerem vydražíš kontrakt a pak se snažíte vzít slíbené zdvihy. V Italském vidíš pět karet, dražíš, kolik ze 13 zdvihů vaše dvojice vezme, určíš trumf a sehrajete celé rozdání. Hraj proti počítači, nebo pošli odkaz a hraj online až se třemi přáteli, každý na svém zařízení a s hlasovým chatem.",
+  "controls": [
+    [
+      "Kliknout na kartu",
+      "Zahrát ji (povolené karty jsou jasnější)"
+    ],
+    [
+      "Klepnout na kartu a potom znovu",
+      "Zahrát ji na mobilu nebo tabletu"
+    ],
+    [
+      "Panel dražby",
+      "Vybrat stupeň a potom barvu, nebo pas"
+    ],
+    [
+      "Tab, potom Enter",
+      "Vybrat a zahrát kartu z klávesnice"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Jak se hraje bridž",
+      "p": [
+        "Čtyři hráči sedí ve dvou dvojicích: ty a hráč naproti hrajete proti hráčům vlevo a vpravo. Rozdají se všechny karty, takže každý má 13.",
+        "Nejdřív dražba. Každý závazek říká, kolik zdvihů nad šest vaše dvojice vezme a která barva bude trumf, nebo NT, tedy bez trumfů. Každý musí být vyšší než předchozí a hráči mohou také pasovat, dát kontra nebo rekontra. Když tři hráči po sobě pasují, stane se poslední závazek kontraktem.",
+        "Potom sehrávka: začíná hráč vlevo od hlavního hráče, partner hlavního hráče vyloží karty jako stolek a hlavní hráč hraje z obou rukou. Každý musí přiznat barvu, kterou se vyneslo, pokud ji má. Zdvih bere nejvyšší karta této barvy, pokud nikdo nezahrál trumf."
+      ]
+    },
+    {
+      "h": "Jak se hraje Italský",
+      "p": [
+        "Italský je párová hra na zdvihy, kterou hrají po celé jižní Asii. Hraje se směrem doprava. Nejdřív každý dostane pět karet a dražba začíná jen z nich.",
+        "Hráč za rozdávajícím musí zahájit nejméně 7, což je počet zdvihů ze 13, které jeho dvojice slibuje vzít. Potom každý postupně zvyšuje, nebo pasuje, a kdo pasoval, z dražby vypadává. Kdo má nejvyšší závazek, určí trumf, všichni dostanou dalších osm karet a on vynáší do prvního zdvihu. Sehraje se všech 13 zdvihů."
+      ]
+    },
+    {
+      "h": "Ovládání",
+      "controls": true
+    },
+    {
+      "h": "Bodování",
+      "dl": [
+        [
+          "Bridž",
+          "Každé rozdání se počítá jako v duplikátním bridži: body za zdvihy kontraktu, prémie za částečný zápis, hru, malý a velký slam a tresty za padlý kontrakt. Kdo je v druhé hře, se mění rozdání od rozdání v pořadí „Chicago“."
+        ],
+        [
+          "Italský",
+          "Když dvojice, která vydražila, vezme aspoň tolik zdvihů, kolik slíbila, získá stejný počet bodů, a když ne, stejný počet ztratí. Druhá dvojice musí vzít nejméně 5 zdvihů, jinak ztratí 5 bodů. Vyhrává dvojice, která první dosáhne 50 nebo 100 bodů podle zvoleného cíle."
+        ]
+      ]
+    },
+    {
+      "h": "Herní režimy",
+      "dl": [
+        [
+          "S počítačem",
+          "Hraješ s počítačovým partnerem proti dvěma počítačovým soupeřům. Počítač draží jednoduchým přirozeným stylem a hraje rozvážně."
+        ],
+        [
+          "Online s přáteli",
+          "Vyber 2, 3 nebo 4 lidi a pošli odkaz s pozvánkou. Každý hraje na svém zařízení a vidí jen své karty. První dva lidé hrají spolu a volná místa obsadí počítač."
+        ],
+        [
+          "Hlasový chat",
+          "V online hře si všichni u stolu můžou povídat. Prohlížeč se jednou zeptá na mikrofon a ty se můžeš kdykoli ztlumit."
+        ]
+      ]
+    },
+    {
+      "h": "Tipy",
+      "ol": [
+        "V bridži si před dražbou spočítej body za honéry: eso 4, král 3, dáma 2, kluk 1. Na zahájení stačí zhruba 12 bodů.",
+        "Proti kontraktu bez trumfů vynášej z nejdelší barvy a z vrcholu sekvence honérů, třeba z K-Q-J.",
+        "V Italském se podívej, kolik karet jedné barvy máš mezi prvními pěti. Tři nebo více znamená dobrý trumf.",
+        "V Italském nepřebíjej partnera bez silných karet. Nesplněný závazek stojí dvojici plnou částku.",
+        "Pamatuj si, které karty už šly. Když jsou vysoké karty barvy pryč, tvoje menší karty té barvy začnou brát."
+      ]
+    },
+    {
+      "h": "Další hry na zkoušku",
+      "p": [
+        "Další online hra s přáteli a hlasovým chatem je [[ludo]]. Další klasiku najdeš v kategorii [[cat:board|deskové hry]]."
+      ]
+    },
+    {
+      "h": "Otázky",
+      "faq": [
+        [
+          "Dá se bridž hrát online s přáteli?",
+          "Ano. Vyber „Hrát online“, zvol, kolik lidí se přidá, a pošli odkaz. Každý hraje na svém mobilu nebo počítači a volná místa obsadí počítač."
+        ],
+        [
+          "Můžeme si při hře povídat?",
+          "Ano. Online hry mají hlasový chat až pro čtyři lidi. Nejlíp funguje se stabilní Wi-Fi nebo dobrým mobilním připojením."
+        ],
+        [
+          "Dá se hrát proti počítači?",
+          "Ano. Vyber „Hrát s počítačem“. Dostaneš počítačového partnera a dva počítačové soupeře a můžeš hned začít."
+        ],
+        [
+          "Co je Italský?",
+          "Párová karetní hra z jižní Asie. Po zhlédnutí pěti karet dražíš 7 až 13 zdvihů, nejvyšší dražitel určí trumf a vyhrává dvojice, která první dosáhne 50 nebo 100 bodů."
+        ],
+        [
+          "Uloží se moje skóre?",
+          "Ve hře proti počítači se průběžné skóre ukládá v prohlížeči, takže se k ní můžeš vrátit později."
+        ],
+        [
+          "Je to zdarma?",
+          "Ano. Obě hry jsou zdarma v prohlížeči na jakémkoli mobilu, tabletu nebo počítači, bez stahování a bez účtu."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Czech name chosen from general knowledge; not checked against Czech game portals."
+}

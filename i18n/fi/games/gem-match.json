@@ -1,0 +1,134 @@
+{
+  "title": "Yhdistä jalokivet",
+  "aka": [
+    "match 3",
+    "jalokivipeli",
+    "candy crush",
+    "bejeweled",
+    "kolme rivissä peli"
+  ],
+  "seoTitle": "Yhdistä jalokivet – Ilmainen match 3 -peli netissä",
+  "description": "Pelaa Yhdistä jalokivet -peliä ilmaiseksi: vaihda vierekkäisiä jalokiviä ja saa kolme tai useampi samaa riviin. 60 sekuntia ja ketjureaktiot.",
+  "tagline": "Kuusikymmentä sekuntia. Kuusi jalokiveä. Montako yhdistät?",
+  "time": "1 min",
+  "lede": "Kuusi väriä, kuusi muotoa, kuusikymmentä sekuntia. Vaihda kahden vierekkäisen jalokiven paikkaa niin, että kolme tai useampi samaa on rivissä. Ne poksahtavat, yläpuolella olevat laskeutuvat ja uusia putoaa tilalle, ja jos nekin osuvat yhteen, pisteet kertautuvat. Se on pulmapelien yksinkertaisin sääntö ja vaikein lopettaa: vielä yksi vaihto, vielä yksi ketju, vielä yksi ennätys.",
+  "controls": [
+    [
+      "Klikkaa jalokiveä ja sitten sen naapuria",
+      "Kaksi jalokiveä vaihtaa paikkaa"
+    ],
+    [
+      "Vedä jalokiveä",
+      "Se vaihtaa paikkaa vetosuuntaan"
+    ],
+    [
+      "Nuolinäppäimet",
+      "Kohdistimen liikutus. Enter valitsee jalokiven, ja nuolinäppäin vaihtaa sen paikkaa"
+    ],
+    [
+      "Vihje-painike",
+      "Näyttää vaihdon, joka tuo osuman"
+    ],
+    [
+      "Taukopainike ylhäällä",
+      "60 sekunnin kellon tauko (kello pysähtyy myös itsestään, jos vaihdat välilehteä)"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Miten Yhdistä jalokivet -peliä pelataan",
+      "p": [
+        "Paina ”Pelaa”, niin kello käynnistyy: 60 sekuntia. Klikkaa jalokiveä ja sitten sen naapuria, niin ne vaihtavat paikkaa, tai vedä jalokiveä suuntaan, johon haluat sen menevän. Jos vaihto tuo kolme tai useamman samanvärisen samalle riville tai sarakkeelle, ne katoavat ja saat pisteitä. Jos osumaa ei tule, jalokivet palaavat heti takaisin, joten väärä arvaus maksaa vain hetken.",
+        "Osuneet jalokivet katoavat ja kaikki yläpuolella laskeutuu, mikä tuo usein itsestään toisen osuman. Nämä ketjureaktiot kertovat pisteesi, joten onnekkaalla laudalla yksi vaihto voi laukaista kokonaisen sarjan. Kun kello on nollassa, tuloksesi on lopullinen."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Ohjaimet"
+    },
+    {
+      "h": "Miten pisteytys toimii",
+      "p": [
+        "Jokaisesta tyhjennetystä jalokivestä saa 10 pistettä kerrottuna ketjun vaiheella: vaihdon ensimmäinen osuma on ×1, sitä seuraava ketjureaktio ×2, seuraava ×3 ja niin edelleen. Pidemmät rivit tyhjentävät useamman kiven kerralla, joten neljä rivissä tuo enemmän kuin kolme, ja ketjun rakentaminen paljon enemmän kuin ensimmäinen näkemäsi osuma.",
+        "Osumattomasta vaihdosta ei rangaista, eikä vihjeillä ole rajaa: Vihje-painike näyttää aina toimivan vaihdon. Ainoa, mikä loppuu, on aika, joten käytä se yhdistämiseen, älä tuijottamiseen."
+      ],
+      "table": {
+        "head": [
+          "Mitä tapahtuu",
+          "Pisteet"
+        ],
+        "rows": [
+          [
+            "Jokainen jalokivi, ensimmäinen osuma",
+            "10"
+          ],
+          [
+            "Jokainen jalokivi, ketjun toinen vaihe",
+            "20"
+          ],
+          [
+            "Jokainen jalokivi, ketjun kolmas vaihe",
+            "30"
+          ],
+          [
+            "Neljä rivissä",
+            "40 tai enemmän, ennen ketjubonusta"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Bejeweledistä Candy Crushiin",
+      "p": [
+        "Kolme rivissä -idea on älypuhelinta vanhempi: jo Sharikissa, vuoden 1994 DOS-pelissä, pelaajat vaihtoivat värillisten palojen paikkoja ruudukossa. Vasta PopCap Gamesin vuonna 2001 julkaisema Bejeweled teki kuitenkin jalokivien vaihtelusta yhden maailman pelatuimmista pulmapeleistä. Sen sääntö oli juuri tämä: vaihda naapureita, yhdistä kolme, katso niiden poksahtavan.",
+        "Kingin vuonna 2012 julkaisema Candy Crush Saga toi saman idean puhelimiin aika- ja siirtorajoineen ja satojen tasojen karttoineen, ja siitä tuli yksi kaikkien aikojen tuottoisimmista mobiilipeleistä. Tämä versio pitää alkuperäisen hengen: yksi lauta, yksi minuutti, ja vain tulos ratkaisee."
+      ]
+    },
+    {
+      "h": "Vinkkejä parempaan tulokseen",
+      "ol": [
+        "Etsi ketjua, älä osumaa. Vaihto, joka pudottaa jalokivet toiseen osumaan, on tuplasti arvokkaampi, ja kolmas kolminkertaisesti.",
+        "Yhdistä ensin laudan alareunassa. Jalokivet putoavat ylhäältä, joten matala osuma sekoittaa lautaa enemmän kuin korkea.",
+        "Jos voit valita kolmen ja neljän väliltä, ota neljä: se tyhjentää useamman kiven ja käynnistää usein ketjun.",
+        "Käytä Vihje-painiketta, kun lauta näyttää kuolleelta. Se löytää toimivan vaihdon hetkessä, eikä siitä rangaista.",
+        "Kun aikaa on alle 15 sekuntia, lopeta ketjujen metsästys ja nappaa jokainen näkemäsi osuma. Pieni varma osuma on parempi kuin iso, joka jäi tekemättä."
+      ]
+    },
+    {
+      "h": "Lisää pulmapelejä",
+      "p": [
+        "Jos liu’utat mieluummin kuin vaihdat, tavoittele 2048-kiveä: [[2048]]. Jos haluat rauhallisemman yhdistelypelin ilman kelloa, käännä pareja: [[memory-match]]. Kaikki pulmat löydät kohdasta [[cat:puzzle|pulmapelit]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Mitä tapahtuu, jos vaihtoni ei tuo osumaa?",
+          "Ei mitään pahaa. Jalokivet palaavat heti paikoilleen, tuloksesi ei muutu ja kello käy edelleen. Väärästä arvauksesta ei rangaista."
+        ],
+        [
+          "Mikä ketjureaktio on?",
+          "Se, kun tyhjennettyjen tilalle putoavat jalokivet osuvat yhteen itsestään. Vaihdon ensimmäinen osuma on ×1, seuraava ×2, sitten ×3 ja niin edelleen."
+        ],
+        [
+          "Mitä jos siirtoja ei ole jäljellä?",
+          "Lauta sekoittuu automaattisesti ja peli jatkuu. Et jää koskaan jumiin kuolleelle laudalle."
+        ],
+        [
+          "Kuinka kauan kierros kestää?",
+          "60 sekuntia. Yläreunan kello laskee alaspäin, muuttuu punaiseksi viimeisiksi kymmeneksi sekunniksi, ja kierros päättyy siihen, kun se on nollassa."
+        ],
+        [
+          "Tallentuuko ennätykseni?",
+          "Kyllä. Ennätyksesi tallentuu tähän selaimeen tällä laitteella, ja näet sen näytön yläreunassa ja aloituskortissa."
+        ],
+        [
+          "Voinko pysäyttää kellon?",
+          "Kyllä. Käytä yläreunan taukopainiketta. Peli pysähtyy myös itsestään, jos vaihdat toiseen välilehteen tai sovellukseen, joten kello ei käy silloin, kun et katso."
+        ]
+      ],
+      "h": "Kysymyksiä"
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Finnish players name this game; not checked against Finnish portals or search data yet."
+}

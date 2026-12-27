@@ -1,0 +1,165 @@
+{
+  "title": "Taie fructe",
+  "aka": [
+    "fruit ninja",
+    "ninja cu fructe",
+    "joc de tăiat fructe",
+    "felii de fructe",
+    "taie fructe online"
+  ],
+  "seoTitle": "Taie fructe – arcade cu fructe, gratis online",
+  "description": "Joacă Taie fructe gratis: fructele zemoase zboară în sus, iar tu le tai cu degetul. Trei vieți, puncte duble pentru combouri și bombe de ocolit.",
+  "tagline": "Glisează. Taie. Nu atinge bombele.",
+  "time": "1 min",
+  "lede": "Cel mai zemos joc arcade din browserul tău. Pepeni, portocale, mere și kiwi zboară de pe tablă, iar degetul tău e lama. Glisează prin ele ca să le tai în două: trei sau mai multe dintr-o mișcare fac un combo cu puncte duble. Dar ai grijă: un fruct ratat costă o viață, iar o bombă atinsă la fel. Ai trei vieți, deci fiecare mișcare contează.",
+  "controls": [
+    [
+      "Glisare cu degetul sau cu mouse-ul prin fruct",
+      "Taie-l în două și ia punctele"
+    ],
+    [
+      "Butonul de pauză de sus",
+      "Pune runda pe pauză (se oprește și singură dacă schimbi fila)"
+    ],
+    [
+      "Butonul „Taie din nou”",
+      "Începe o rundă nouă"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cum se joacă Taie fructe",
+      "p": [
+        "Apasă „Începe să tai” și fructele zboară de jos. Glisează cu degetul sau cu mouse-ul prin fruct ca să-l tai pentru 10 puncte. Fructele urcă în arc și cad înapoi, deci unul netăiat cade de pe tablă, iar fiecare ratat îți ia una dintre cele trei vieți. Primele zece secunde sunt de încălzire: ratările nu costă nimic, ca să prinzi întâi mișcarea.",
+        "Printre fructe zboară și bombe. Sunt negre, rotunde și aruncă scântei, deci nu trece niciodată prin ele. O bombă atinsă costă tot o viață. Când se termină cele trei vieți vezi scorul, câte fructe ai tăiat și cel mai bun combo."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Comenzi"
+    },
+    {
+      "h": "Puncte, combouri și vieți",
+      "p": [
+        "Un fruct aduce 10 puncte. Taie trei sau mai multe dintr-o mișcare și fiecare aduce 20; așa se fac scorurile mari. O mișcare lungă prin tot grupul valorează mult mai mult decât trei tăieturi prudente.",
+        "Începi cu trei vieți. Fructul căzut netăiat ia una, la fel și bomba tăiată din greșeală. Bombele care cad singure nu costă nimic, deci dacă ai îndoieli, lasă bomba să cadă."
+      ],
+      "table": {
+        "head": [
+          "Întâmplare",
+          "Ce se întâmplă"
+        ],
+        "rows": [
+          [
+            "🍉 Tai un fruct",
+            "+10 puncte"
+          ],
+          [
+            "🔪 Tai 3+ dintr-o mișcare",
+            "+20 pe fruct (combo)"
+          ],
+          [
+            "⬇️ Fruct căzut netăiat",
+            "O viață în minus (dar nu în cele 10 secunde de încălzire)"
+          ],
+          [
+            "💣 Bombă căzută netăiată",
+            "Nimic, las-o să cadă"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Rangurile tăietorului",
+      "table": {
+        "head": [
+          "Rang",
+          "Puncte"
+        ],
+        "rows": [
+          [
+            "🌱 Prima felie",
+            "Sub 100"
+          ],
+          [
+            "🍊 Iubitor de fructe",
+            "100–249"
+          ],
+          [
+            "🔪 Țintaș iscusit",
+            "250–499"
+          ],
+          [
+            "🍉 Maestrul feliilor",
+            "500–799"
+          ],
+          [
+            "⚡ Maestrul lamei",
+            "800–1.199"
+          ],
+          [
+            "👑 Campionul feliilor",
+            "1.200 sau mai mult"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "De la sala de jocuri la ecranul tactil",
+      "p": [
+        "Tăiatul fructelor cu lama a devenit o nebunie în 2010, când Fruit Ninja a ajuns pe telefoane și a făcut din ideea simplă „glisează și taie” unul dintre cele mai descărcate jocuri mobile. Secretul e senzația: un fruct care se desface în două cu stropi de suc îți dă o satisfacție pe care niciun buton nu o poate da.",
+        "De atunci ideea a fost reluată de nenumărate jocuri, fiindcă nu are nevoie de explicații: oricine a tăiat vreodată un măr o înțelege imediat. Versiunea de față păstrează regula unei singure mișcări, adaugă combouri pentru mai multe fructe deodată și lasă bombele ca singurul lucru de care nu ai voie să te atingi."
+      ]
+    },
+    {
+      "h": "Sfaturi ca să tai mai multe",
+      "ol": [
+        "Așteaptă grupurile. Fructele vin în valuri, iar o mișcare prin trei deodată dublează prețul fiecăruia. Răbdarea aduce mai mult decât tăieturile mici și grăbite.",
+        "Glisează de-a curmezișul arcului, nu spre un singur fruct. O mișcare lungă pe diagonală, prin mijlocul ecranului, prinde fructe la înălțimi diferite.",
+        "Lasă bombele să cadă. O bombă căzută singură nu costă nimic, deci nu urmări un fruct lângă care zboară una.",
+        "Taie în vârful arcului. Acolo fructul încetinește și plutește o clipă, iar două sau trei deodată se prind cel mai ușor.",
+        "Pe telefon, ține dispozitivul cu o mână și taie cu degetul celeilalte. Mișcările scurte sunt mai rapide și mai precise decât o tragere lungă."
+      ]
+    },
+    {
+      "h": "Mai multe jocuri arcade",
+      "p": [
+        "Alt clasic rapid: lovește cârtițe în [[whack-a-mole]]. Dacă preferi să urci în loc să tai, sari până la nori în [[sky-jump]]. Găsești toate jocurile rapide la [[cat:arcade|jocuri arcade]]."
+      ]
+    },
+    {
+      "h": "Întrebări",
+      "faq": [
+        [
+          "Cum tai un fruct?",
+          "Glisează prin el cu degetul sau cu mouse-ul. Dâra albă a lamei îți arată mișcarea, iar tot ce atinge se taie."
+        ],
+        [
+          "Câte puncte aduce un fruct?",
+          "Singur, 10. Taie trei sau mai multe dintr-o mișcare și fiecare aduce 20."
+        ],
+        [
+          "Ce se întâmplă dacă ratez un fruct?",
+          "Cade de pe tablă și pierzi una dintre cele trei vieți, în afară de primele zece secunde de încălzire. Bombele care cad singure nu costă niciodată o viață."
+        ],
+        [
+          "Ce se întâmplă dacă tai o bombă?",
+          "Pierzi o viață, ecranul clipește roșu, iar runda continuă. După toate trei, runda s-a terminat."
+        ],
+        [
+          "Câte vieți am?",
+          "Trei. Pierzi una pentru fiecare fruct căzut netăiat și pentru fiecare bombă atinsă."
+        ],
+        [
+          "Se salvează cel mai bun scor?",
+          "Da. Cel mai bun scor se salvează în acest browser, pe acest dispozitiv, și apare în partea de sus a ecranului și pe cardul de start."
+        ],
+        [
+          "Pot pune jocul pe pauză?",
+          "Da. Apasă butonul de pauză de sus. Runda se oprește și singură dacă schimbi fila sau aplicația."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Romanian name chosen from general knowledge; not checked against Romanian game portals."
+}

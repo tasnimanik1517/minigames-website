@@ -1,0 +1,175 @@
+{
+  "title": "Dinoløb",
+  "aka": [
+    "dinospil",
+    "chrome dino",
+    "dinosaurspil",
+    "t-rex spil",
+    "løbende dinosaur",
+    "google dino"
+  ],
+  "seoTitle": "Dinoløb – Spil det klassiske dinospil gratis online",
+  "description": "Spil Dinoløb gratis: løb gennem ørkenen, hop over kaktusser, og duk dig under flyveøglerne. Det bliver hele tiden hurtigere. Hvor langt når din dino?",
+  "tagline": "Hop over kaktusserne, duk dig for fuglene. Hvor langt kan din dino løbe?",
+  "time": "2 min",
+  "lede": "Det klassiske uendelige løb i din browser. En lille grøn dino løber gennem en solrig ørken, der aldrig slutter, og det eneste, du kan, er at hoppe og dukke. Kaktusser spærrer vejen: hop over dem. Flyveøgler kommer i hovedhøjde: duk dig under de lave, og løb under de høje. Det starter i roligt luntetempo og bliver hurtigere for hver 100 point, så turen ender altid med, at du snubler. Spørgsmålet er bare, hvor langt du når først.",
+  "controls": [
+    [
+      "Space, pil op eller tryk på spillet",
+      "Hop over kaktusserne"
+    ],
+    [
+      "Pil ned eller S, eller hold DUK-knappen nede",
+      "Duk dig under de lave flyveøgler"
+    ],
+    [
+      "HOP-knappen (nederst til højre)",
+      "Hop på mobilen"
+    ],
+    [
+      "DUK-knappen (nederst til venstre)",
+      "Duk på mobilen"
+    ],
+    [
+      "Pauseknappen øverst",
+      "Sæt spillet på pause (det sker også af sig selv, hvis du skifter fane)"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Sådan spiller du Dinoløb",
+      "p": [
+        "Tryk på Begynd at løbe, så drøner dinoen af sted af sig selv. Du styrer den aldrig, du hopper og dukker kun. Tryk på spillet, på Space eller på den store HOP-knap. Et hop klarer en kaktus eller en klynge, men jo højere hop, desto længere er du i luften. Tryk derfor sent for en enkelt kaktus og tidligt for en bred klynge.",
+        "Flyveøglerne flyver i to højder. En lav kommer i hovedhøjde: hold pil ned eller DUK nede, så gør dinoen sig flad, til den er forbi. En høj flyver over dinoens hoved, så løb bare videre. Din score er distancen, ét point pr. meter, med en fanfare for hver 100 point."
+      ]
+    },
+    {
+      "h": "Styring",
+      "controls": true
+    },
+    {
+      "h": "Point og fart",
+      "p": [
+        "Hver meter er ét point, så en score på 250 betyder 250 meter. Der er ingen mønter eller ekstrakræfter: den eneste belønning er distancen, og den eneste fjende er farten. Dinoen starter i luntetempo og bliver hurtigere med scoren: ved 100 point løber den omkring 20 % hurtigere end i starten, og ved 700 point er den i fuld sprint, næsten to en halv gange startfarten.",
+        "Spillet slutter i samme øjeblik, du rører en kaktus eller en flyveøgle. Der er ingen ny chance og intet skjold, men din rekord gemmes i browseren, så hver tur er en chance for at slå den."
+      ],
+      "table": {
+        "head": [
+          "Score",
+          "Fart"
+        ],
+        "rows": [
+          [
+            "0 point",
+            "1,0×, roligt luntetempo"
+          ],
+          [
+            "100 point",
+            "Omkring 1,2×"
+          ],
+          [
+            "300 point",
+            "Omkring 1,6×"
+          ],
+          [
+            "500 point",
+            "Omkring 2,1×"
+          ],
+          [
+            "700 point og mere",
+            "2,5×, fuld sprint"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Dinomærker",
+      "table": {
+        "head": [
+          "Mærke",
+          "Point"
+        ],
+        "rows": [
+          [
+            "🦕 Nyudklækket",
+            "Under 100"
+          ],
+          [
+            "🌵 Kaktushopper",
+            "100 til 299"
+          ],
+          [
+            "🏃 Hurtig løber",
+            "300 til 599"
+          ],
+          [
+            "💨 Ørkenracer",
+            "600 til 999"
+          ],
+          [
+            "🏆 Dinomesteren",
+            "1.000 til 1.499"
+          ],
+          [
+            "👑 T-Rex-legende",
+            "1.500 eller mere"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Fra browseren til ørkenen",
+      "p": [
+        "Den løbende dinosaur begyndte som offlinespillet i Chrome: når Googles browser mistede forbindelsen, dukkede en lille pixel-T-Rex op på fejlsiden, og et tryk på Space sendte den af sted gennem en sort-hvid ørken. Det blev tilføjet i 2014, og i 2018 oplyste Google, at det blev spillet 270 millioner gange om måneden, mest af folk, hvis internet lige var røget.",
+        "Idéen hang ved, fordi reglen kan stå i én sætning: hop over kaktusserne, duk dig for fuglene. Ingen vejledning, ingen knapper at lære, ingen liv at tælle, bare timing. Denne version beholder reglen og tilføjer farver: en solrig ørken, grønne kaktusser, lilla flyveøgler og en dino, der dukker sig, hopper og snubler med lidt mere personlighed end originalen."
+      ]
+    },
+    {
+      "h": "Tips til at løbe længere",
+      "ol": [
+        "Hop sent, ikke tidligt. Hopper du for langt fra, lander du oven i kaktussen, så vent, til den er tæt på, og tryk så.",
+        "Duk dig for de lave flyveøgler i stedet for at hoppe. De flyver i hovedhøjde, og at hoppe ind i dem er den mest almindelige måde at slutte en tur på.",
+        "Løb under de høje. Flyver en øgle langt over dinoens hoved, så løb videre. Hopper du, risikerer du bare at lande på den næste kaktus.",
+        "Pas på hullet efter en klynge. Forhindringerne kommer i grupper, og den anden kaktus er ofte tættere på end den første: land, og hop straks igen.",
+        "Brug to tommelfingre på mobilen: venstre holder DUK, højre trykker på HOP. Så klarer du en lav flyveøgle lige efter en kaktus.",
+        "Bevar roen, når farten stiger. Spillet bliver hurtigere, men hoppene er lige høje. Den timing, du lærte ved 1,0×, virker stadig ved 2,0×, den kommer bare før."
+      ]
+    },
+    {
+      "h": "Flere arkadespil",
+      "p": [
+        "Lyst til en klassiker mere? Bask gennem rørene i [[flying-bird]], eller hop op ad platformene i [[sky-jump]]. Vil du hellere teste sigtet end timingen, så skyd boblerne i [[bubble-pop]]. Alle de hurtige spil finder du under [[cat:arcade|arkadespil]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Hvordan hopper jeg?",
+          "Tryk på Space, pil op eller W på tastaturet, tryk på spillefladen eller på den store grønne HOP-knap på mobilen. Dinoen hopper kun fra jorden, du kan ikke dobbelthoppe i luften."
+        ],
+        [
+          "Hvordan dukker jeg mig under en flyveøgle?",
+          "Hold pil ned eller S nede på tastaturet, eller DUK-knappen på mobilen. Dinoen gør sig flad, til du slipper. Det hjælper kun mod de lave; de høje flyver alligevel over hovedet."
+        ],
+        [
+          "Skal jeg hoppe for de høje flyveøgler?",
+          "Nej. En høj flyveøgle flyver over dinoens hoved, så løb bare videre. Kun de lave kræver, at du dukker dig, og kun kaktusserne kræver et hop."
+        ],
+        [
+          "Hvor hurtigt bliver det?",
+          "Dinoen starter i luntetempo og bliver hurtigere med scoren: omkring 20 % hurtigere ved 100 point og op til to en halv gange startfarten efter 700 point. Hoppene er lige høje hele vejen."
+        ],
+        [
+          "Hvad sker der, når jeg rammer en kaktus?",
+          "Turen er slut med det samme, og din distance vises på resultatkortet. Din rekord gemmes i browseren, så du kan prøve at slå den næste gang."
+        ],
+        [
+          "Bliver min bedste score gemt?",
+          "Ja. Din bedste score gemmes i denne browser på denne enhed og vises øverst på skærmen og på startkortet."
+        ]
+      ],
+      "h": "Spørgsmål"
+    }
+  ],
+  "nameNote": "Danish name chosen from general knowledge; not checked against Danish game portals."
+}

@@ -1,0 +1,137 @@
+{
+  "title": "Myyränmätkintä",
+  "aka": [
+    "whack a mole",
+    "myyräpeli",
+    "lyö myyrää",
+    "myyränlyöntipeli",
+    "huvipuiston myyräpeli"
+  ],
+  "seoTitle": "Myyränmätkintä – Pelaa klassista myyräpeliä netissä",
+  "description": "Pelaa Myyränmätkintää ilmaiseksi: myyrät kurkistavat yhdeksästä kolosta 30 sekunnin ajan. Napauta ne ennen kuin ne piiloutuvat ja paranna ennätystäsi.",
+  "tagline": "Kolmekymmentä sekuntia. Yhdeksän koloa. Montako myyrää mätkit?",
+  "time": "1 min",
+  "lede": "Huvipuistoklassikko selaimessasi. Myyrät kurkistavat yhdeksästä kolosta, virnistävät sinulle ja painuvat taas piiloon, ja sinulla on 30 sekuntia mätkiä niin monta kuin ehdit. Alku on lempeä ja loppu pelkkää viuhunaa: viimeisinä sekunteina myyrä on esillä alle puoli sekuntia, ja kaksi voi olla ylhäällä yhtä aikaa. Ennätyksesi tallentuu, joten aina on vielä yksi myyrä voitettavana.",
+  "controls": [
+    [
+      "Napauta tai klikkaa myyrää",
+      "Mätkäisy, josta saa yhden pisteen"
+    ],
+    [
+      "Napauta tai klikkaa tyhjää koloa",
+      "Mitään pahaa ei tapahdu, se on vain huti"
+    ],
+    [
+      "Taukopainike ylhäällä",
+      "Kierroksen tauko (kierros pysähtyy myös itsestään, jos vaihdat välilehteä)"
+    ],
+    [
+      "”Pelaa uudelleen” -painike",
+      "Aloittaa uuden 30 sekunnin kierroksen"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Miten Myyränmätkintää pelataan",
+      "p": [
+        "Paina ”Ala mätkiä” ja tarkkaile koloja. Myyrä kurkistaa satunnaisesta kolosta ja pysyy ylhäällä hetken, aluksi hieman alle sekunnin. Napauta tai klikkaa sitä ennen kuin se piiloutuu, niin saat pisteen. Tyhjän kolon napauttamisesta ei seuraa mitään pahaa: ei rangaistusta eikä menetettyä aikaa, se vain lasketaan hudiksi, kun tarkkuutesi lasketaan lopussa.",
+        "Kierros kestää 30 sekuntia, ja aika näkyy näytön yläreunassa. Kun kello loppuu, näet mätkittyjen myyrien määrän, tarkkuutesi, karanneiden määrän ja tuloksesi merkin. Jos paransit ennätystäsi, uusi tallentuu tälle laitteelle."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Ohjaimet"
+    },
+    {
+      "h": "Miten kierros kiihtyy",
+      "p": [
+        "Alussa myyrä on ylhäällä noin 950 millisekuntia, lähes kokonaisen sekunnin, ja myyriä on aina vain yksi kerrallaan. Mitä pidemmälle kierros etenee, sitä lyhyemmäksi hetki käy, kunnes lopun lähellä myyrä on esillä alle 500 millisekuntia ja seuraavaan on vain lyhyt tauko.",
+        "Noin 12 sekunnin kohdalla myyrät lakkaavat vuorottelemasta: kaksi voi olla ylhäällä yhtä aikaa eri koloissa, ja sinun on valittava, kumman otat ensin. Viimeiset viisi sekuntia tunnistat punaiseksi muuttuvasta kellosta, ja viimeiset kolme kuuluvat ääneen, joten pidä sormi valmiina ja silmät keskimmäisissä koloissa, joista ehdit nurkkiin nopeimmin."
+      ]
+    },
+    {
+      "h": "Mätkintämerkit",
+      "table": {
+        "head": [
+          "Merkki",
+          "Mätkityt myyrät"
+        ],
+        "rows": [
+          [
+            "🌱 Taimi",
+            "Alle 10"
+          ],
+          [
+            "🐾 Myyränbongaaja",
+            "10–14"
+          ],
+          [
+            "🔨 Näppärä nuijija",
+            "15–19"
+          ],
+          [
+            "⚡ Nopeat kädet",
+            "20–24"
+          ],
+          [
+            "🏆 Myyrämestari",
+            "25–29"
+          ],
+          [
+            "👑 Myyränmätkinnän mestari",
+            "30 tai enemmän"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Huvipuistosta selaimeen",
+      "p": [
+        "Myyrien mätkiminen alkoi huvipuistojen ja pelihallien koneena. Japanissa oli vastaava kone jo 1970-luvun puolivälissä, ja vuonna 1976 Aaron Fechter floridalaisesta Creative Engineeringistä rakensi amerikkalaisen version. Hänen koneensa, jossa oli pehmeä nuija ja kolorivistä pomppaavat myyrät, levisi huvipuistoihin ja pelihalleihin kaikkialle maailmaan.",
+        "Peli antoi arkienglannille sanonnan: ongelman sanotaan olevan kuin whack-a-mole, kun sen korjaaminen yhdessä paikassa saa sen pomppaamaan esiin toisaalla. Näillä myyrillä on koneiston sijaan pikselit, ja nuija on sormesi, mutta tunne on sama, jota pelaajat ovat jahdanneet vuodesta 1976."
+      ]
+    },
+    {
+      "h": "Vinkkejä useampiin myyriin",
+      "ol": [
+        "Lepuuta katsettasi keskimmäisessä kolossa ja seuraa koko kenttää yhtä aikaa. Huomaat liikkeen reunoilla nopeammin silmäkulmasta kuin tuijottamalla yhtä koloa.",
+        "Pidä sormi tai hiiri aivan kentän yläpuolella liikkeelle valmiina, älä lepuuta sitä näytöllä tai pöydällä.",
+        "Liiku suorina linjoina kolosta koloon ja napauta päättäväisesti. Villi huitominen menee myyrän ohi ja tuhlaa hetken, jona se on ylhäällä.",
+        "Kun kaksi myyrää on ylhäällä, mätkäise se, joka ilmestyi ensin: se myös piiloutuu ensin.",
+        "Puhelimella pidä laitetta toisessa kädessä ja napauta toisen sormella. Yksi peukalo joutuu kurkottamaan liian kauas."
+      ]
+    },
+    {
+      "h": "Lisää arcade-pelejä",
+      "p": [
+        "Jos haluat toisen testin nopeille reaktioille, katso, kuinka nopeasti napautat merkin tullessa: [[reaction-time-test]]. Jos ohjaat mieluummin kuin mätkit, syö munia ja kasva pitkäksi klassikossa: [[snake]]. Kaikki nopeat pelit löydät kohdasta [[cat:arcade|arcade-pelit]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Mitä tapahtuu, jos napautan tyhjää koloa?",
+          "Ei mitään pahaa. Rangaistusta ei ole, ja kello käy normaalisti. Napautus lasketaan hudiksi, mikä vaikuttaa vain tulosnäytön tarkkuuslukuun."
+        ],
+        [
+          "Kuinka kauan kierros kestää?",
+          "30 sekuntia. Yläreunan kello laskee alaspäin, muuttuu punaiseksi viimeisiksi viideksi sekunniksi, ja kierros päättyy siihen, kun se on nollassa."
+        ],
+        [
+          "Nopeutuvatko myyrät oikeasti?",
+          "Kyllä. Alussa myyrä on ylhäällä noin 950 millisekuntia ja lopun lähellä alle 500 millisekuntia, ja noin 12 sekunnin jälkeen kaksi myyrää voi olla ylhäällä yhtä aikaa."
+        ],
+        [
+          "Tallentuuko ennätykseni?",
+          "Kyllä. Ennätyksesi tallentuu tähän selaimeen tällä laitteella, ja näet sen näytön yläreunassa ja aloituskortissa."
+        ],
+        [
+          "Voinko keskeyttää kierroksen?",
+          "Kyllä. Käytä yläreunan taukopainiketta. Kierros pysähtyy myös itsestään, jos vaihdat toiseen välilehteen tai sovellukseen, joten kello ei käy silloin, kun et katso."
+        ]
+      ],
+      "h": "Kysymyksiä"
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Finnish players name this game; not checked against Finnish portals or search data yet."
+}

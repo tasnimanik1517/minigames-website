@@ -1,0 +1,137 @@
+{
+  "title": "Flygande fågeln",
+  "aka": [
+    "flappy bird",
+    "flappy bird spel",
+    "fågelspel",
+    "flappy",
+    "flygande fågel spel"
+  ],
+  "seoTitle": "Flygande fågeln – Gratis fågelspel med ett tryck",
+  "description": "Spela Flygande fågeln gratis: tryck för att flaxa en liten gul fågel genom de gröna rören. Ett rör är ett poäng. Hur långt kan du flyga? Utan nedladdning.",
+  "tagline": "Tryck för att flaxa. Pricka öppningen. Hur långt kan du flyga?",
+  "time": "1 min",
+  "lede": "Klassikern med ett enda tryck, i din webbläsare. En liten gul fågel, en rad gröna rör och en knapp: tryck för att flaxa. Varje rör du klarar är ett poäng, varje tryck för mycket är en krasch, och rören kommer allt snabbare ju längre du flyger. Det tar tio sekunder att lära sig och mycket längre att bemästra. Din bästa flygtur sparas, så det finns alltid ett rör till att slå.",
+  "controls": [
+    [
+      "Tryck, klicka eller tryck på Space",
+      "Slå med vingarna"
+    ],
+    [
+      "Uppåtpilen eller W",
+      "Flaxar också"
+    ],
+    [
+      "Pausknappen högst upp",
+      "Pausa flygturen (den pausas också av sig själv om du byter flik)"
+    ],
+    [
+      "Knappen Flaxa igen",
+      "Starta en ny flygtur"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Så spelar du Flygande fågeln",
+      "p": [
+        "Tryck på Börja flaxa så är fågeln i luften. Tryck var som helst, klicka eller tryck på Space för att slå med vingarna och stiga lite; mellan slagen drar tyngdkraften ner den igen. Styr fågeln genom öppningen i varje grönt rör. Varje rör du klarar är ett poäng, som visas med stora siffror högst upp på skärmen.",
+        "Nuddar du ett rör eller marken är flygturen slut. Du ser hur många rör du klarade, vilken medalj det ger och om du slog din bästa flygtur, som sparas på den här enheten."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kontroller"
+    },
+    {
+      "h": "Så blir rören snabbare",
+      "p": [
+        "Rören börjar glida mot fågeln i ungefär 132 pixlar per sekund, med en öppning på 205 pixlar att flyga igenom, och ett nytt rör kommer var 265:e pixel. Varje rör du klarar gör nästa lite snabbare, upp till ungefär 200 pixlar per sekund. En flygtur som kändes lugn vid rör fem blir ett töcken vid rör trettio.",
+        "Öppningen mellan rören krymper aldrig: utmaningen är farten, inte mindre plats. Fågeln faller med upp till 700 pixlar per sekund, så sent i en flygtur sjunker den längre än du tror av ett enda missat tryck."
+      ]
+    },
+    {
+      "h": "Flygmedaljer",
+      "table": {
+        "head": [
+          "Medalj",
+          "Klarade rör"
+        ],
+        "rows": [
+          [
+            "🥚 Ägg",
+            "Under 10"
+          ],
+          [
+            "🥉 Bronsflygare",
+            "10 till 19"
+          ],
+          [
+            "🥈 Silverflygare",
+            "20 till 29"
+          ],
+          [
+            "🥇 Guldflygare",
+            "30 till 39"
+          ],
+          [
+            "💎 Platinaflygare",
+            "40 eller mer"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Fågeln som tog över internet",
+      "p": [
+        "Flappy Bird gjordes av Dong Nguyen, en vietnamesisk utvecklare som arbetade under namnet .GEARS. Han släppte det i maj 2013, och i månader var det nästan ingen som märkte det. I början av 2014 sköt det plötsligt upp i toppen av gratislistorna: det uppges ha laddats ner mer än 50 miljoner gånger och som mest dragit in omkring 50 000 dollar om dagen på annonser.",
+        "I februari 2014, när det var som mest omtalat, tog Nguyen bort spelet och sa att framgången hade blivit för mycket för honom. Det gjorde det bara mer berömt: telefoner med spelet kvar lades ut till försäljning och en våg av kloner fyllde butikerna. Den här versionen är samma idé, gratis i webbläsaren: ett tryck, en fågel och rör som inte förlåter."
+      ]
+    },
+    {
+      "h": "Tips för att flyga längre",
+      "ol": [
+        "Flaxa i jämn takt i stället för att trycka vilt. Korta, jämna tryck håller fågeln nära mitten av öppningen.",
+        "Sikta på mitten av varje öppning, inte på överkanten. Fågeln sjunker snabbt mellan trycken, och flyger du för högt har du ingen marginal.",
+        "Titta på nästa rör, inte på fågeln. Fingret kan redan takten; ögonen ska ligga ett rör före.",
+        "Flaxa inte två gånger i rad om fågeln inte faller. Ett dubbelt slag skickar den oftare in i det övre röret än det räddar den.",
+        "Håll mobilen med båda händerna och tryck med tummen. Med en hand vinglar skärmen i värsta möjliga ögonblick."
+      ]
+    },
+    {
+      "h": "Fler arkadspel",
+      "p": [
+        "För ett annat test av snabba reaktioner, se hur fort du trycker när signalen kommer i [[reaction-time-test]]. Vill du hellre styra än flaxa, ät ägg och bli längre i klassiska [[snake]]. Alla snabba spel finns bland [[cat:arcade|arkadspelen]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Hur får jag fågeln att flyga?",
+          "Tryck var som helst på spelet, klicka eller tryck på Space, uppåtpilen eller W. Varje tryck är ett vingslag som lyfter fågeln lite; mellan trycken drar tyngdkraften ner den."
+        ],
+        [
+          "Hur snabba blir rören?",
+          "De börjar på ungefär 132 pixlar per sekund och ökar med 2 pixlar per sekund för varje klarat rör, upp till ungefär 200 pixlar per sekund. Öppningen är alltid lika stor."
+        ],
+        [
+          "Vilken poäng ger medalj?",
+          "10 rör ger brons, 20 silver, 30 guld och 40 eller fler platina. Med färre än 10 rör får du medaljen Ägg."
+        ],
+        [
+          "Sparas mitt bästa resultat?",
+          "Ja. Din bästa flygtur sparas i den här webbläsaren på den här enheten och visas högst upp på skärmen och på startkortet."
+        ],
+        [
+          "Kan jag pausa spelet?",
+          "Ja. Använd pausknappen högst upp. Spelet pausas också av sig självt om du byter till en annan flik eller app, så fågeln kraschar aldrig medan du tittar bort."
+        ],
+        [
+          "Är det här det officiella Flappy Bird?",
+          "Nej. Flygande fågeln är vårt eget spel, gjort för den här sajten och inspirerat av en klassisk genre. Det har ingen koppling till rättighetshavarna och är inte godkänt av dem. Flappy Bird är ett varumärke som tillhör sin ägare."
+        ]
+      ],
+      "h": "Frågor"
+    }
+  ],
+  "nameNote": "Swedish name chosen from general knowledge; not checked against Swedish game portals."
+}

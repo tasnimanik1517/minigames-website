@@ -1,0 +1,112 @@
+{
+  "title": "Amőba 4x4",
+  "aka": [
+    "4x4 amőba",
+    "tic tac toe 4x4",
+    "négyszer négyes amőba",
+    "amőba 4 egy sorban",
+    "nagy amőba",
+    "amőba 4x4 online"
+  ],
+  "seoTitle": "Amőba 4x4 – Négy egy sorban, játssz online ingyen",
+  "description": "Játssz ingyen az Amőba 4x4-gyel online. A nagyobb 4×4-es táblán négy egy sorban nyer. A gép ellen vagy egy baráttal, online vagy egy képernyőn.",
+  "tagline": "A nagyobb tábla. Négy egy sorban nyer.",
+  "time": "1 perc",
+  "lede": "Amőba 4×4-es táblán, ahol a győzelemhez négy kell egy sorba. A klasszikus kicsi ([[tic-tac-toe]]) jó játékosok között mindig döntetlen. A nagyobb táblán van hely igazi támadásoknak, csapdáknak és fordításoknak.",
+  "controls": [
+    [
+      "Kattintás vagy koppintás",
+      "Leteszed a jeledet"
+    ],
+    [
+      "Nyílbillentyűk, majd Enter",
+      "Lépkedsz a mezők között, és leteszed a jelet"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Szabályok",
+      "p": [
+        "A játékosok felváltva teszik a jelüket, X vagy O, egy 4×4-es rácsra. Az nyer, akinek előbb van négy egy sorban vízszintesen, függőlegesen vagy átlósan. Csak tíz nyerő vonal van: négy sor, négy oszlop és a két hosszú átló. Ha mind a tizenhat mező megtelik négyes nélkül, a kör döntetlen.",
+        "Ebben a változatban te vagy az X a számítógép ellen. A kezdés körönként váltakozik, így néha a számítógép kezd."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Irányítás"
+    },
+    {
+      "h": "Hogyan működik a nagyobb tábla",
+      "ol": [
+        "Nyerés: ha három van egy sorban, és a negyedik mező üres, foglald el.",
+        "Blokkolás: ha az ellenfélnek van három egy sorban, foglald el a negyedik mezőt. Abban a körben semmi más nem számít.",
+        "Olyan mezőket foglalj el, amelyek három vonalon is rajta vannak: a négy középső mező és a négy sarok egyenként három vonalhoz tartozik a tízből. Az oldalsó mezők csak kettőhöz.",
+        "Építs dupla fenyegetést: olyan lépést keress, amely egyszerre két vonalon ad hármast. Csak az egyiket lehet blokkolni.",
+        "Korán számolj az átlókkal. Csak kettő van, ezért könnyű nem észrevenni, ha az egyik csendben megtelik."
+      ],
+      "p": [
+        "3×3-as táblán a hibátlan játék mindig döntetlen. 4×4-en egyetlen hiba nem végzetes, de egy hármas üres negyedik mezővel komoly fenyegetés: azonnal válaszolni kell rá. Itt néhány szokással lehet nyerni:"
+      ]
+    },
+    {
+      "dl": [
+        [
+          "Könnyű",
+          "Többnyire véletlenszerű. Néha észrevesz egy nyerő lépést, a tiédet ritkán blokkolja. Jó a nagyobb tábla megtanulásához."
+        ],
+        [
+          "Közepes",
+          "Nyer, ha látja a lehetőséget, és általában blokkolja a soraidat, de csak pár lépéssel lát előre, így egy dupla fenyegetés megfoghatja."
+        ],
+        [
+          "Nehéz",
+          "Minden lépés előtt állások ezreit nézi végig előre, szigorú időkereten belül. Nagyon erős, de a 4×4-es táblán nem hibátlan, mint a 3×3-ason, tehát le lehet győzni."
+        ]
+      ],
+      "h": "Nehézségi szintek"
+    },
+    {
+      "h": "Miért négy egy sorban?",
+      "p": [
+        "A három egy sorban kis táblán megoldott játék: két figyelmes játékos mindig döntetlent játszik. Ha a cél négy egy sorban egy 4×4-es táblán, a szabályok ugyanolyan egyszerűek maradnak, de a játék kinyílik, kicsit úgy, ahogy a Connect Four (1974) tette a korongos játékokkal, vagy a Qubic, az 1960-as évek 4×4×4-es, négyet egy sorba játéka.",
+        "Ha az eredetit szereted jobban, itt a klasszikus 3×3-as: [[tic-tac-toe]]."
+      ]
+    },
+    {
+      "h": "További játékok, amelyeket érdemes kipróbálni",
+      "p": [
+        "Kezdd az eredetivel ([[tic-tac-toe]]), vagy játssz egy baráttal egy képernyőn: [[rock-paper-scissors]] és [[memory-match]]. Továbbiakat a [[cat:two-player|2 személyes játékok]] és a [[cat:strategy|stratégiai játékok]] között találsz."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Hogyan lehet nyerni az Amőba 4x4-ben?",
+          "Tegyél le négyet a jeleidből egy sorba, vízszintesen, függőlegesen vagy átlósan. A táblán tíz nyerő vonal van: négy sor, négy oszlop és a két hosszú átló. Ha mind a tizenhat mező megtelik négyes nélkül, a kör döntetlen."
+        ],
+        [
+          "Mi az a 4x4-es amőbatábla?",
+          "Egy 4×4-es rács tizenhat mezővel, héttel többel, mint a klasszikus 3×3-as. A győzelemhez három helyett négy jel kell egy sorba, így marad hely támadásoknak, csapdáknak és fordításoknak."
+        ],
+        [
+          "Miben más, mint a sima amőba?",
+          "A tábla 3×3 helyett 4×4-es, és három helyett négy jel kell egy sorba. Minden más (sorrend, döntetlen, módok) ugyanúgy működik."
+        ],
+        [
+          "Hogyan játszhatok egy baráttal?",
+          "Kétféleképpen. Online játékhoz koppints a tábla alatt a „Játék online” gombra, és küldd el a linket a barátodnak: a játék elindul, amint megnyitja, és körről körre játszhattok tovább. Egy eszközön nyisd meg a beállításokat, és válaszd a „2 játékos” módot. Az X kezd, utána az O jön."
+        ],
+        [
+          "Le lehet győzni a „Nehéz” szintet?",
+          "Igen. A nagy táblán a számítógép csak addig keres, ameddig az időkerete engedi, és nem oldja meg az egész játékot, ezért egy jól felépített dupla fenyegetés legyőzheti. A 3×3-as táblán a „Nehéz” sosem veszít."
+        ],
+        [
+          "Elmenti a pontszámomat?",
+          "Igen. A győzelmeket, vereségeket és döntetleneket az eszközöd számolja, játékmódonként és nehézségenként külön."
+        ]
+      ],
+      "h": "Kérdések"
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Hungarian players name this game; not checked against Hungarian portals or search data yet."
+}

@@ -1,0 +1,78 @@
+{
+  "title": "Batu Kertas Gunting",
+  "aka": [
+    "batu gunting kertas",
+    "wan tu som",
+    "suit",
+    "rock paper scissors",
+    "batu kertas gunting dalam talian"
+  ],
+  "seoTitle": "Batu Kertas Gunting – Main Lawan Komputer atau Kawan",
+  "description": "Main Batu Kertas Gunting lawan komputer yang mempelajari corak anda, atau dengan kawan dalam talian atau pada satu peranti. Percuma, tanpa muat turun.",
+  "tagline": "Bolehkah anda memperdaya komputer yang belajar?",
+  "time": "1–3 minit",
+  "lede": "Batu Kertas Gunting menentang komputer yang boleh mempelajari tabiat anda. Main pusingan tanpa had atau perlawanan terbaik daripada beberapa pusingan, atau hulurkan peranti kepada kawan.",
+  "controls": [
+    [
+      "R, P atau S",
+      "Batu, Kertas atau Gunting"
+    ],
+    [
+      "Klik atau ketik",
+      "Pilih langkah"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Peraturan",
+      "p": [
+        "Anda dan lawan masing-masing memilih Batu, Kertas atau Gunting, kemudian kedua-dua tangan ditunjukkan. Batu mematahkan Gunting, Gunting memotong Kertas dan Kertas membalut Batu. Pilihan yang sama bermakna seri.",
+        "Main pusingan tanpa had, atau pilih Terbaik daripada 3 atau Terbaik daripada 5 dalam pilihan. Menentang komputer, rentetan menang dan rentetan terbaik anda direkodkan."
+      ]
+    },
+    {
+      "h": "Kawalan",
+      "controls": true
+    },
+    {
+      "h": "Cara komputer memilih",
+      "dl": [
+        [
+          "Mudah",
+          "Memilih secara rawak sepenuhnya, jadi setiap langkah ada peluang yang sama."
+        ],
+        [
+          "Biasa",
+          "Selepas beberapa pusingan ia perasan langkah yang paling kerap anda guna dan sering memainkan langkah yang mengalahkannya."
+        ],
+        [
+          "Sukar",
+          "Mengingati apa yang biasa anda mainkan selepas satu atau dua langkah terakhir dan memainkan penawarnya. Ia menambah sedikit unsur rawak supaya tidak mudah diramal."
+        ]
+      ],
+      "p": [
+        "Untuk mengalahkan Sukar, elakkan corak. Mengulang langkah selepas menang, atau sentiasa beralih ke langkah yang akan mengalahkan langkah terakhir anda, ialah tabiat yang paling cepat dipelajarinya."
+      ]
+    },
+    {
+      "h": "Bermain dengan kawan",
+      "p": [
+        "Untuk bermain dalam talian, ketik Main dalam talian dan hantar pautan kepada kawan anda. Anda berdua memilih langkah, dan tiada siapa nampak pilihan yang lain sehingga kedua-duanya memilih. Kemudian kedua-dua tangan dibuka serentak, dan skor dikira untuk anda berdua.",
+        "Untuk berkongsi satu peranti, pilih 2 Pemain dalam pilihan. Pemain 1 mengetik langkah yang kekal tersembunyi. Pemain 2 kemudian memilih, dan kedua-dua tangan dibuka serentak."
+      ]
+    },
+    {
+      "h": "Dari mana asalnya",
+      "p": [
+        "Permainan tangan seperti ini sudah dimainkan di Asia Timur sejak berabad-abad. Versi yang dikenali kebanyakan dunia tersebar dari Jepun, di mana ia dipanggil janken, pada abad ke-20. Hari ini ia digunakan di mana-mana untuk membuat keputusan pantas."
+      ]
+    },
+    {
+      "h": "Lagi permainan untuk dicuba",
+      "p": [
+        "Jika anda suka meneka fikiran komputer, langkah seterusnya ialah [[tic-tac-toe]]. Untuk ujian kelajuan semata-mata, lihat sepantas mana anda bertindak balas dalam [[reaction-time-test]]. Lagi permainan untuk dua orang ada dalam [[cat:two-player|permainan 2 pemain]]."
+      ]
+    }
+  ],
+  "nameNote": "Malay name chosen from general knowledge; not checked against Malay game portals."
+}

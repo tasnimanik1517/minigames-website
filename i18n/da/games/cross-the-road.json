@@ -1,0 +1,134 @@
+{
+  "title": "Over vejen",
+  "aka": [
+    "crossy road",
+    "kyllingen over vejen",
+    "kryds vejen spil",
+    "frogger",
+    "hop over vejen"
+  ],
+  "seoTitle": "Over vejen – Gratis spil med kyllingen online",
+  "description": "Spil Over vejen gratis: hop med en kylling over travle veje og floder. Undgå bilerne, sejl med træstammerne, saml mønter, og se, hvor langt du når.",
+  "tagline": "Én kylling. Uendelig trafik. Hvor langt kan du hoppe?",
+  "time": "2 min",
+  "lede": "Én kylling, én uendelig vej. Hop frem over græsset, undgå bilerne, der suser forbi, og sejl så med en træstamme over floden. Og så én gang til, og én gang til, indtil trafikken vinder. Det starter roligt med langsomme biler og store huller, og jo længere du kommer, desto hurtigere og tættere bliver det. Din længste distance gemmes, så der er altid en række mere at slå.",
+  "controls": [
+    [
+      "Piletasterne eller WASD",
+      "Hop op, ned, til venstre eller højre"
+    ],
+    [
+      "Swipe eller tryk rundt om kyllingen",
+      "Hop mod fingeren"
+    ],
+    [
+      "Pauseknappen øverst",
+      "Sæt turen på pause (det sker også af sig selv, hvis du skifter fane)"
+    ],
+    [
+      "Knappen Spil igen",
+      "Start en ny tur"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Sådan spiller du Over vejen",
+      "p": [
+        "Tryk på Spil, og hop frem med piletasterne, WASD, et swipe eller et tryk rundt om kyllingen. Hvert hop er ét felt: over græs, over vejen eller op på en træstamme i floden. Din score er den længste række, du når, plus 5 point for hver mønt, du samler op undervejs.",
+        "De første tre rækker er sikkert græs, så du når at lære at hoppe, før noget bevæger sig. Derefter blandes græs, vej og flod, på ny i hver runde, så to ture aldrig er ens."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Styring"
+    },
+    {
+      "h": "Veje, floder og det, der tager livet af dig",
+      "p": [
+        "På vejen suser biler og lastbiler forbi i én retning. Træder du ud på det forkerte tidspunkt, bliver du mast, så hold øje med hullerne, hop mellem køretøjerne, og bliv aldrig stående midt på vejen. Trafikken bliver hurtigere og hullerne mindre, jo længere du kommer.",
+        "I floden er vandet selv faren: hopper du i uden en træstamme, siger det plask. Træstammerne driver langs floden og tager dig med, så kom hurtigt over, og sejl aldrig ud over kanten af skærmen. Et træ på en græsrække spærrer for dig, så gå udenom.",
+        "På nogle græsrækker ligger der mønter. Hop på en for 5 bonuspoint, men kun hvis omvejen ikke stiller dig foran en lastbil."
+      ]
+    },
+    {
+      "h": "Score og mønter",
+      "table": {
+        "head": [
+          "Hvad du gør",
+          "Point"
+        ],
+        "rows": [
+          [
+            "Hver række, du krydser",
+            "1"
+          ],
+          [
+            "Hver mønt, du samler",
+            "5"
+          ],
+          [
+            "Din længste distance",
+            "Gemmes på denne enhed"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Fra Frogger til kyllingen",
+      "p": [
+        "At hoppe gennem trafik er en af spillehallens ældste idéer: i Frogger, som Konami udgav i 1981, krydsede en frø veje og floder på præcis denne måde, og det blev et af de mest kopierede arkadespil nogensinde.",
+        "Crossy Road, som det australske studie Hipster Whale udgav i 2014, tog samme idé, skiftede frøen ud med en kylling, gjorde turen uendelig og tilføjede mønter. Det blev et hit på mobilen, rundede 100 millioner downloads og gjorde den gamle vittighed om, hvorfor kyllingen gik over vejen, til et rigtigt spil. Denne version følger samme regel: ét hop ad gangen, og trafikken stopper aldrig."
+      ]
+    },
+    {
+      "h": "Tips til at nå længere",
+      "ol": [
+        "Hop i korte ryk, og stop på sikkert græs for at læse vejen forude. At styrte ud i trafikken er den mest almindelige måde at blive mast på.",
+        "Tim hoppet, så du lander lige bag en bil, i det hul, den efterlader, i stedet for at jage hullet foran den.",
+        "På floden hopper du op midt på en træstamme og kommer over med to eller tre hurtige hop. Stammen bærer dig sidelæns, så længe du står på den.",
+        "Mønter er en omvej værd i starten, når trafikken er langsom. Senere er de 5 point sjældent et farligt sidehop værd.",
+        "Swipe på mobilen i stedet for at trykke: et swipe går altid i den retning, du mente, også selvom fingeren lander skævt."
+      ]
+    },
+    {
+      "h": "Flere arkadespil",
+      "p": [
+        "Kan du bedre lide at styre end at hoppe, så spis æg, og bliv længere i klassiske [[snake]]. Prøv [[dino-runner]] for en anden uendelig tur med spring. Alle de hurtige spil finder du under [[cat:arcade|arkadespil]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Hvorfor døde jeg på floden?",
+          "Vandet er dødbringende, medmindre du står på en træstamme. Hop op på en, kom over med hurtige hop, og sejl aldrig ud over kanten af skærmen, for den tager dig med."
+        ],
+        [
+          "Bliver bilerne hurtigere?",
+          "Ja. Farten og tætheden stiger, jo længere du kommer, og hullerne bliver mindre, så det bliver sværere, jo længere du overlever."
+        ],
+        [
+          "Hvad kan mønterne bruges til?",
+          "Hver mønt giver 5 bonuspoint. De ligger kun på græsrækker, og trafikken ændrer sig ikke, fordi du samler dem."
+        ],
+        [
+          "Kan jeg hoppe baglæns?",
+          "Ja. Hop ned for at gå tilbage til en række, du allerede har krydset. Nyttigt, når vejen er fuld af lastbiler, og du skal bruge et sikkert sted at vente."
+        ],
+        [
+          "Bliver min bedste score gemt?",
+          "Ja. Din bedste score gemmes i denne browser på denne enhed og vises øverst på skærmen og på startkortet."
+        ],
+        [
+          "Kan jeg sætte spillet på pause?",
+          "Ja. Brug pauseknappen øverst. Spillet går også på pause af sig selv, hvis du skifter til en anden fane eller app."
+        ],
+        [
+          "Er det her det officielle Crossy Road?",
+          "Nej. Over vejen er vores eget spil, lavet til denne side og inspireret af en klassisk genre. Det har ingen forbindelse til Hipster Whale og er ikke godkendt af dem. Crossy Road er et varemærke, der tilhører sin ejer."
+        ]
+      ],
+      "h": "Spørgsmål"
+    }
+  ],
+  "nameNote": "Danish name chosen from general knowledge; not checked against Danish game portals."
+}

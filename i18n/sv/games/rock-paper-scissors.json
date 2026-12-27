@@ -1,0 +1,78 @@
+{
+  "title": "Sten sax påse",
+  "aka": [
+    "sten sax påse online",
+    "sten påse sax",
+    "sten sax papper",
+    "rps",
+    "rock paper scissors"
+  ],
+  "seoTitle": "Sten sax påse – Spela online mot datorn",
+  "description": "Spela Sten sax påse online mot en dator som lär sig dina mönster, eller med en kompis online eller på samma enhet. Gratis, ingen nedladdning.",
+  "tagline": "Kan du överlista en dator som lär sig?",
+  "time": "1–3 min",
+  "lede": "Sten sax påse mot en dator som kan lära sig dina vanor. Spela oändliga rundor eller bäst av flera, eller skicka enheten till en kompis.",
+  "controls": [
+    [
+      "R, P eller S",
+      "Spela Sten, Påse eller Sax"
+    ],
+    [
+      "Klicka eller tryck",
+      "Välj ett drag"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Regler",
+      "p": [
+        "Du och motståndaren väljer var sin: Sten, Sax eller Påse. Sedan visas båda händerna. Sten krossar Sax, Sax klipper Påse och Påse slår in Sten. Samma val två gånger är oavgjort.",
+        "Spela oändliga rundor eller välj Bäst av 3 eller Bäst av 5 i alternativen. Mot datorn räknas din vinstsvit och din längsta svit."
+      ]
+    },
+    {
+      "h": "Kontroller",
+      "controls": true
+    },
+    {
+      "h": "Så väljer datorn",
+      "dl": [
+        [
+          "Lätt",
+          "Väljer helt slumpvis, så alla drag är lika sannolika."
+        ],
+        [
+          "Normal",
+          "Märker efter några rundor vilket drag du använder mest och spelar ofta det som slår det."
+        ],
+        [
+          "Svår",
+          "Minns vad du brukar spela efter dina senaste ett eller två drag och svarar på det. Lite slump är inblandat så att den inte heller blir förutsägbar."
+        ]
+      ],
+      "p": [
+        "För att slå Svår, undvik mönster. Att upprepa efter en vinst, eller alltid byta till draget som hade slagit ditt förra, är vanorna den lär sig snabbast."
+      ]
+    },
+    {
+      "h": "Spela med en kompis",
+      "p": [
+        "För att spela online trycker du på Spela online och skickar länken till din kompis. Ni väljer var sitt drag, och ingen ser den andras val förrän båda har valt. Sedan visas båda händerna samtidigt, och ställningen räknas för er båda.",
+        "För att dela en enhet väljer du 2 spelare i alternativen. Spelare 1 trycker på ett drag, som hålls dolt. Sedan väljer spelare 2 och båda händerna visas samtidigt."
+      ]
+    },
+    {
+      "h": "Var det kommer ifrån",
+      "p": [
+        "Sådana här handlekar har funnits i Östasien i århundraden. Versionen som större delen av världen känner till spreds från Japan, där den heter janken, under 1900-talet. I dag används den överallt för att avgöra snabba beslut."
+      ]
+    },
+    {
+      "h": "Fler spel att prova",
+      "p": [
+        "Gillar du att överlista datorn är ett parti [[tic-tac-toe]] ett naturligt nästa steg. För ett rent snabbhetstest, se hur fort du reagerar i [[reaction-time-test]]. Fler spel för två finns bland [[cat:two-player|spel för 2 spelare]]."
+      ]
+    }
+  ],
+  "nameNote": "Swedish name chosen from general knowledge; not checked against Swedish game portals."
+}

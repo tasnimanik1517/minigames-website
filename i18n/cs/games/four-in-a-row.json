@@ -1,0 +1,134 @@
+{
+  "title": "Čtyři v řadě",
+  "aka": [
+    "connect 4",
+    "4 v řadě",
+    "čtyři žetony",
+    "hra se žetony",
+    "čtyři v řadě online"
+  ],
+  "seoTitle": "Čtyři v řadě – online proti počítači i kamarádovi",
+  "description": "Hraj Čtyři v řadě zdarma: vhazuj žetony do sedmi sloupců a spoj čtyři. Proti počítači nebo s kamarádem, online či na jedné obrazovce.",
+  "tagline": "Vhoď žeton. Spoj čtyři. Poraz počítač.",
+  "time": "2 min",
+  "lede": "Desková klasika v tvém prohlížeči. Ty vhazuješ červené žetony, počítač žluté a vyhrává, kdo první spojí čtyři za sebou: vodorovně, svisle nebo úhlopříčně. Začíná to prázdnou plochou a jedním jednoduchým nápadem a končí počítáním hrozeb ve třech směrech najednou. Bilance proti počítači se ukládá, takže na odvetu je vždycky příležitost.",
+  "controls": [
+    [
+      "Klepnout na šipku nad sloupcem nebo na políčko v něm",
+      "Vhodit žeton do tohoto sloupce"
+    ],
+    [
+      "Klávesy 1–7",
+      "Vhodit žeton do tohoto sloupce"
+    ],
+    [
+      "Tlačítko možností dole",
+      "Přepnout mezi počítačem a 2 hráči nebo změnit obtížnost"
+    ],
+    [
+      "Tlačítko „Hrát znovu“",
+      "Začít od začátku"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Jak se hrají Čtyři v řadě",
+      "p": [
+        "Klepni na šipku nad sloupcem nebo na jakékoli políčko v něm a červený žeton spadne na nejnižší volné místo. Počítač odpoví žlutým a střídáte se, dokud někdo nespojí čtyři žetony: vodorovně, svisle nebo úhlopříčně. Kdo je první, vyhrává. Když se všech 42 míst zaplní bez čtveřice, je remíza.",
+        "Hrát můžeš i s kamarádem: klepni na „Hrát online“ a pošli odkaz, nebo otevři možnosti a vyber „2 hráči“ pro hru na jedné obrazovce. První hru začíná červená, potom se první tah střídá. Počítač má tři úrovně: lehká hraje ledabyle a přehlíží bloky, střední zastaví většinu hrozeb a těžká vidí několik tahů dopředu, takže čekej pasti."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Ovládání"
+    },
+    {
+      "h": "Čtyři způsoby výhry",
+      "p": [
+        "Na ploše je 69 různých čtveřic: 24 vodorovných, 21 svislých a 24 úhlopříčných. Většina výher se staví, ne nachází: položíš tři žetony s otevřeným koncem a donutíš soupeře vybrat, kterou hrozbu zablokuje. Svislá je nejjednodušší: naskládej čtyři žetony do jednoho sloupce, než si toho soupeř všimne. Vodorovná potřebuje volnou řadu a obsazené místo pod každým žetonem. Úhlopříčky překvapí, protože vítězný žeton často padá dva sloupce od začátku řady."
+      ],
+      "table": {
+        "head": [
+          "Řada",
+          "Jak vznikne"
+        ],
+        "rows": [
+          [
+            "↔ Vodorovná",
+            "Čtyři žetony vedle sebe v jedné řadě"
+          ],
+          [
+            "↕ Svislá",
+            "Čtyři žetony nad sebou v jednom sloupci"
+          ],
+          [
+            "↗ Úhlopříčka nahoru",
+            "Čtyři žetony stoupající zleva doprava"
+          ],
+          [
+            "↘ Úhlopříčka dolů",
+            "Čtyři žetony klesající zleva doprava"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Vyřešená hra s výhodou pro začínajícího",
+      "p": [
+        "Connect Four poprvé prodala firma Milton Bradley v roce 1974, ale samotná hra je starší: vychází ze stolní hry The Captain's Mistress, která měla rám s kroužky a barevné kuličky. Známá plastová mřížka s červenými a žlutými žetony se od té doby skoro nezměnila.",
+        "V roce 1988 nizozemský informatik Victor Allis hru Connect Four vyřešil: při dokonalé hře vždycky vyhraje ten, kdo začíná. Vítězný první tah je prostřední sloupec. Hra kvůli tomu není nudnější, jen je důležité zahájení. Hraj do středu, stav hrozby ve dvou směrech a nikdy soupeři nedaruj trojici se dvěma otevřenými konci."
+      ]
+    },
+    {
+      "h": "Tipy, jak vyhrávat častěji",
+      "ol": [
+        "Začni prostředním sloupcem. Patří do víc vítězných řad než kterýkoli jiný a při dokonalé hře z něj první hráč vyhrává.",
+        "Vytvoř dvě hrozby najednou. Když máš ke čtveřici dvě různé cesty, soupeř zavře jen jednu.",
+        "Hlídej úhlopříčky. Vodorovných a svislých hrozeb si všimne skoro každý, ale většinou vyhraje úhlopříčka, kterou nikdo nesledoval.",
+        "Nikdy nedávej žeton přímo pod místo, které soupeři doplní čtveřici, pokud to není tvůj vítězný tah. Jinak mu čtvrtý žeton daruješ.",
+        "Počítej otevřené konce. Trojici se dvěma otevřenými konci skoro nejde zastavit a trojice s jedním zavřeným hrozí pořád z druhé strany, takže to místo obsaď, jakmile tam žeton může spadnout.",
+        "Na těžké úrovni neplýtvej tahy ve středu bez plánu. Počítač vidí pasti několik tahů dopředu, takže sázej na dvě hrozby, ne na jednu."
+      ]
+    },
+    {
+      "h": "Další deskové hry",
+      "p": [
+        "Další klasika proti počítači nebo s kamarádem je [[tic-tac-toe]] a na větší ploše hry [[tic-tac-toe-4x4-4-in-a-row]] také vyhrává čtveřice. Všechny hry ke stolu najdeš v kategorii [[cat:board|deskové hry]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Jak vhodím žeton?",
+          "Klepni na šipku nahoře nebo na jakékoli místo ve sloupci. Žeton spadne na nejnižší volné místo. Klávesy 1–7 vhodí žeton do sloupců 1–7."
+        ],
+        [
+          "Kdo začíná?",
+          "První hru začíná červená. Proti počítači jsi to ty, v režimu pro 2 hráče první hráč. Potom se začátek každou hru střídá."
+        ],
+        [
+          "Dá se hrát s kamarádem?",
+          "Ano, dvěma způsoby. Pro hru online klepni pod plochou na „Hrát online“ a pošli odkaz: hra začne, jakmile ho kamarád otevře. Pro hru na jedné obrazovce otevři možnosti, vyber „2 hráči“ a střídejte se: nejdřív červená, potom žlutá."
+        ],
+        [
+          "Jak dobrý je počítač?",
+          "Má tři úrovně. Lehká přehlíží bloky a hraje ledabyle, střední zastaví většinu hrozeb a těžká vidí několik tahů dopředu a líčí pasti. Začni střední."
+        ],
+        [
+          "Co když se plocha zaplní?",
+          "Když je všech 42 míst obsazených a nikdo nemá čtyři v řadě, je to remíza a přičte se k počtu remíz."
+        ],
+        [
+          "Uloží se moje skóre?",
+          "Ano. Výhry, remízy a prohry proti počítači se ukládají v tomto prohlížeči na tomto zařízení, pro každou úroveň zvlášť, a vidíš je nahoře na obrazovce."
+        ],
+        [
+          "Je to oficiální hra Connect Four?",
+          "Ne. Čtyři v řadě je naše vlastní hra, vytvořená pro tento web v duchu klasického žánru. Nemá nic společného s firmou Hasbro a ta ji neschválila. Connect Four je ochranná známka svého vlastníka."
+        ]
+      ],
+      "h": "Otázky"
+    }
+  ],
+  "nameNote": "Czech name chosen from general knowledge; not checked against Czech game portals."
+}

@@ -1,0 +1,145 @@
+{
+  "title": "Täydellinen ympyrä",
+  "aka": [
+    "piirrä täydellinen ympyrä",
+    "perfect circle",
+    "ympyrän piirtäminen",
+    "ympyrätesti",
+    "kuinka pyöreä ympyrä"
+  ],
+  "seoTitle": "Täydellinen ympyrä – Osaatko piirtää täydellisen ympyrän?",
+  "description": "Piirrä ympyrä planeetan ympäri yhdellä vedolla ja näe pyöreys prosentin kymmenesosan tarkkuudella. Ansaitse merkkejä perunasta Giotton O:hon.",
+  "tagline": "Piirrä kiertorata. Kuinka pyöreän saat?",
+  "time": "1 min",
+  "lede": "Osaatko piirtää täydellisen ympyrän vapaalla kädellä? Se on yksi vakaan käden vanhimmista kokeista, ja täällä piirrät sen kiertoradaksi: yksi sulava silmukka pienen sinisen planeetan ympäri yhdellä vedolla. Peli mittaa pyöreyden prosentin kymmenesosan tarkkuudella, näyttää täydellisen ympyrän, jota tavoittelit, ja lähettää pienen kuun lentämään rataasi pitkin.",
+  "controls": [
+    [
+      "Paina ja vedä planeetan ympäri",
+      "Ympyrän piirto hiirellä tai yhdellä sormella"
+    ],
+    [
+      "Kierrä koko matka",
+      "Peli antaa pisteet, kun palaat alkuun"
+    ],
+    [
+      "Nosta sormi tai hiiren painike",
+      "Lopetat aikaisin (muutama piste vähemmän)"
+    ],
+    [
+      "Piirrä uudelleen",
+      "Uusi yritys milloin tahansa"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Miten Täydellistä ympyrää pelataan",
+      "p": [
+        "Paina mitä tahansa kohtaa taivaalla ja piirrä silmukka planeetan ympäri nostamatta sormea tai hiiren painiketta. Viivasi hohtaa vihreänä, kun se seuraa sulavaa ympyrää, ja muuttuu keltaiseksi, oranssiksi ja lopulta punaiseksi, kun se horjuu siitä. Yläreunan iso luku näyttää, kuinka pyöreä ympyräsi on tähän mennessä.",
+        "Heti kun olet kiertänyt koko matkan, peli pisteyttää ympyräsi, piirtää täydellisen ympyrän katkoviivalla ja antaa kuun lentää rataasi pitkin. Sääntöjä on vain kolme: kierrä planeetta, älä mene sen läpi, tee ympyrästä yli kaksi kertaa planeetan levyinen, ja kierrä ainakin suurin osa matkasta. Jos lopetat hieman kesken, jokainen puuttuva aste maksaa 0,15 pistettä."
+      ]
+    },
+    {
+      "h": "Ohjaimet",
+      "controls": true
+    },
+    {
+      "h": "Miten tulos lasketaan",
+      "p": [
+        "Peli mittaa etäisyyden planeetan keskipisteestä viivasi tasavälisiin pisteisiin. Etäisyyksien keskiarvo on ympyräsi säde, ja tulos riippuu siitä, kuinka paljon viiva poikkeaa siitä. Tasavälisyyden ansiosta viivan hitaat, varovaiset kohdat eivät paina enempää kuin nopeat.",
+        "Ympyrä, joka noudattaa sädettään täsmälleen, saa 100 %. Jokainen 1 % keskimääräistä horjuntaa vie 4,5 pistettä, joten ympyrä, jonka säde heittelee keskimäärin 2 %, saa noin 91 %. Kesken jättäminen maksaa 0,15 pistettä jokaisesta puuttuvasta asteesta."
+      ]
+    },
+    {
+      "h": "Ratamerkit",
+      "table": {
+        "head": [
+          "Merkki",
+          "Tulos"
+        ],
+        "rows": [
+          [
+            "🥔 Peruna",
+            "Alle 50 %"
+          ],
+          [
+            "🥚 Muna",
+            "50–69,9 %"
+          ],
+          [
+            "🍪 Keksi",
+            "70–79,9 %"
+          ],
+          [
+            "🍊 Appelsiini",
+            "80–87,9 %"
+          ],
+          [
+            "🌕 Täysikuu",
+            "88–93,9 %"
+          ],
+          [
+            "🔮 Kristallipallo",
+            "94–96,9 %"
+          ],
+          [
+            "⭕ Giotton O",
+            "97 % tai enemmän"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Tarina Giotton O:sta",
+      "p": [
+        "Ylin merkki on saanut nimensä tarinasta, jonka Giorgio Vasari kertoi vuonna 1550 julkaistussa taiteilijaelämäkertojen kokoelmassaan. Paavi Benedictus XI, tarina kertoo, lähetti hovimiehen keräämään maalareilta mallipiirroksia valitakseen, kuka koristaisi Rooman Pietarinkirkon. Kun hovimies saapui Giotton luo Firenzeen, maalari otti paperiarkin ja punaiseen kastetun kynän, painoi käsivartensa kylkeään vasten kuin harpiksi ja piirsi yhden ainoan ympyrän.",
+        "Hovimies luuli, että hänestä tehtiin pilaa, mutta paavi ja hänen neuvonantajansa ymmärsivät: niin pyöreä ympyrä, vapaalla kädellä ja yhdellä vedolla, osoitti enemmän taitoa kuin mikään kuva. Tarina antoi Toscanalle sanonnan ”pyöreämpi kuin Giotton O”, jonka Vasari selittää olleen sanaleikki, sillä sana tondo tarkoitti sekä täysin pyöreää että hidasälyistä."
+      ]
+    },
+    {
+      "h": "Vinkkejä pyöreämpään ympyrään",
+      "ol": [
+        "Liikuta kyynärpäätä tai olkapäätä, älä rannetta, aivan kuten Giotto lukitsi käsivartensa kylkeään vasten.",
+        "Piirrä tasaista keskivauhtia. Hyvin hitaasti piirretty viiva tärisee, ja kiirehtiminen litistää sen soikioksi.",
+        "Katso keskellä olevaa planeettaa, älä sormenpäätäsi, ja ajattele pitäväsi saman etäisyyden siihen koko matkan.",
+        "Tee siitä isompi. Pienessä ympyrässä jokainen pikku horjahdus on iso prosentti.",
+        "Puhelimella tue kämmenen reunaa näytön laitaan tai pöytään.",
+        "Hengitä ja piirrä yhdellä sulavalla liikkeellä. Alun epäröinti näkyy kuhmuna."
+      ]
+    },
+    {
+      "h": "Miksi ympyrän piirtäminen on niin vaikeaa",
+      "p": [
+        "Käsivartesi toimii kuin sarja saranoita. Jotta sormenpää liikkuisi ympyrää, olkapään, kyynärpään ja ranteen on kiihdytettävä ja hidastettava juuri oikeilla hetkillä, ja jokainen epätahti tekee ympyrästä munan tai soikion. Useimmat myös piirtävät joihinkin suuntiin hieman nopeammin kuin toisiin, mikä vetää ympyrän toista laitaa ulospäin.",
+        "Ympyrä on erityinen myös matematiikassa: kaikista muodoista, jotka tietyn mittaisella viivalla voi piirtää, se rajaa suurimman pinta-alan. Saippuakuplat näyttävät saman kolmessa ulottuvuudessa: pyöreä kupla sulkee sisäänsä eniten ilmaa vähimmällä saippuakalvolla, ja siksi kuplat ovat palloja."
+      ]
+    },
+    {
+      "h": "Lisää taitotestejä",
+      "p": [
+        "Vakaa käsi on yksi taito, nopeus toinen. Selvitä, kuinka nopeasti reagoit: [[reaction-time-test]], tai montako sanaa kirjoitat minuutissa: [[typing-speed-test]]. Jos haluat jotain rauhallisempaa, sekoita uusia asioita: [[endless-craft]]. Kaikki testit löydät kohdasta [[cat:skill|taitopelit]]."
+      ]
+    },
+    {
+      "h": "Kysymyksiä",
+      "faq": [
+        [
+          "Mistä minun pitää aloittaa?",
+          "Mistä haluat, millä tahansa etäisyydellä planeetasta. Sekä myötä- että vastapäivään käy."
+        ],
+        [
+          "Miksi ympyräni ei saanut tulosta?",
+          "Sen on kierrettävä planeetta koskettamatta sitä, oltava yli kaksi kertaa planeetan levyinen ja kierrettävä ainakin suurin osa matkasta. Yläreunan viesti kertoo, mikä sääntö jäi täyttymättä."
+        ],
+        [
+          "Onko se helpompaa hiirellä vai sormella?",
+          "Molemmat toimivat. Hiiri on yleensä vakaampi, sormi tuntuu luonnollisemmalta. Ennätyksesi tallentuu kummassakin tapauksessa."
+        ],
+        [
+          "Tallentuuko ennätykseni?",
+          "Kyllä. Paras tuloksesi ja yritystesi määrä tallentuvat tähän selaimeen tällä laitteella."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Finnish players name this game; not checked against Finnish portals or search data yet."
+}

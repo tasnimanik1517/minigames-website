@@ -1,0 +1,141 @@
+{
+  "title": "Palikkatorni",
+  "aka": [
+    "stack",
+    "torninrakennuspeli",
+    "pinoamispeli",
+    "rakenna torni",
+    "stack peli netissä"
+  ],
+  "seoTitle": "Palikkatorni – Pelaa palikoiden pinoamispeliä netissä",
+  "description": "Pelaa Palikkatornia ilmaiseksi: pudota heiluva palikka napauttamalla ja rakenna mahdollisimman korkea torni. Täydellinen pudotus pitää tornin leveänä.",
+  "tagline": "Pudota napauttamalla. Pinoa korkealle. Älä osu ohi.",
+  "time": "1 min",
+  "lede": "Yhden napautuksen torninrakennus selaimessasi. Palikka heiluu edestakaisin tornisi yläpuolella, ja yksi napautus pudottaa sen. Jos se osuu tarkasti, torni kasvaa, ja jos se osuu vinoon, ylimenevä osa leikkautuu pois ja jatkat kapeammalla tornilla. Jokainen palikka on eri värinen, heilunta nopeutuu, ja yksi täysi huti päättää pelin. Oppiminen vie viisi sekuntia ja koukuttuminen yhden täydellisen pudotuksen.",
+  "controls": [
+    [
+      "Napauta, klikkaa tai paina Space",
+      "Heiluvan palikan pudotus torniin"
+    ],
+    [
+      "Alanuoli tai Enter",
+      "Pudottaa palikan myös"
+    ],
+    [
+      "Taukopainike ylhäällä",
+      "Pelin tauko (peli pysähtyy myös itsestään, jos vaihdat välilehteä)"
+    ],
+    [
+      "”Pinoa taas” -painike",
+      "Aloittaa uuden tornin"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Miten Palikkatornia pelataan",
+      "p": [
+        "Paina ”Ala pinota”, niin palikka alkaa heilua vasemmalle ja oikealle tornin yläpuolella. Pudota se napauttamalla mitä tahansa kohtaa, klikkaamalla tai painamalla Space. Jos mikä tahansa osa palikasta osuu torniin, se jää: reunan yli roikkuva osa leikkautuu ja putoaa, ja torniin jää vain osunut osa.",
+        "Jokaisesta pinotusta palikasta saa pisteen, joka näkyy isoin numeroin näytön yläreunassa. Jos osut kokonaan ohi, peli on ohi: näet, montako palikkaa pinosit, minkä rakentajan arvonimen sait ja paransitko parasta torniasi, joka on tallennettu tälle laitteelle."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Ohjaimet"
+    },
+    {
+      "h": "Täydelliset pudotukset ja kapeneva torni",
+      "p": [
+        "Pudota palikka lähes tarkasti alla olevan päälle, muutaman pikselin sisään, niin se napsahtaa paikalleen täydellisenä pudotuksena. Täydellinen pudotus pitää tornin täysleveänä, ja peräkkäiset rakentavat kombon, joka näkyy kultaisena TÄYDELLINEN-merkkinä. Mitä useamman ketjutat, sitä korkeammaksi tornisi voi kasvaa.",
+        "Jokainen epätäydellinen pudotus kaventaa tornia: ylimenevä osa leikkautuu pois, ja jokainen sen päälle tuleva palikka on kapeampi. 240 pikselin levyisenä alkanut torni voi päätyä suikaleeksi, joten tärkeintä ei ole pudottaa nopeasti vaan suoraan. Palikka alkaa heilua noin 150 pikseliä sekunnissa ja nopeutuu hieman jokaisesta pinotusta palikasta, enintään noin 380 pikseliin sekunnissa."
+      ]
+    },
+    {
+      "h": "Rakentajan arvonimet",
+      "table": {
+        "head": [
+          "Arvonimi",
+          "Pinotut palikat"
+        ],
+        "rows": [
+          [
+            "🧱 Ensitiili",
+            "Alle 5"
+          ],
+          [
+            "🏗️ Rakentajan oppipoika",
+            "5–9"
+          ],
+          [
+            "🏢 Torninrakentaja",
+            "10–19"
+          ],
+          [
+            "🌆 Horisontin rakentaja",
+            "20–29"
+          ],
+          [
+            "🏙️ Tornivirtuoosi",
+            "30–39"
+          ],
+          [
+            "👑 Tornimestari",
+            "40 tai enemmän"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Pikkupeli, joka pinosi itsensä listojen kärkeen",
+      "p": [
+        "Palikoiden pinoaminen on vanha pelihallien idea: Stackerin kaltaisissa palkintokoneissa pelaaja pysäyttää liukuvan valorivin niin, että se jää alemman rivin päälle. Useimpien tuntema yhden napautuksen versio tuli Ketchappin vuonna 2016 julkaisemasta mobiilipelistä Stack. Se pyysi täsmälleen yhtä asiaa, napauta oikealla hetkellä, ja siitä tuli yksi vuoden ladatuimmista peleistä, jota kopioitiin kymmeninä versioina.",
+        "Idea toimii, koska palaute on välitön: näet ylimenevän osan leikkautuvan heti, kun ajoitat väärin, ja täydellisen pudotuksen napsahtavan paikalleen kultaisella välähdyksellä. Meidän versiomme on sama idea ilmaiseksi selaimessasi, ja sateenkaaritorni kohoaa taivaalle pelatessasi."
+      ]
+    },
+    {
+      "h": "Vinkkejä korkeampaan torniin",
+      "ol": [
+        "Katso palikkaa, älä tornia. Pudota, kun heiluva palikka on alla olevan kohdalla, älä kun se on reunassa.",
+        "Napauta hitusen ennen kuin palikka on kohdallaan: heilunnan keskellä vauhti on kova, ja sormesi reagoidessa palikka on jo ehtinyt liikkua.",
+        "Kaventuneen pudotuksen jälkeen hidasta. Kapea torni ei anna mitään anteeksi, joten odota, että palikka palaa keskelle.",
+        "Tavoittele täydellisiä pudotuksia, älä vauhtia. Täydellinen pudotus pitää tornin leveänä, ja leveä torni on paljon arvokkaampi kuin kaksi hätäistä palikkaa.",
+        "Puhelimella pidä laitetta kaksin käsin ja napauta peukalolla. Napautus on koko peli, joten pidä peukaloa näytön yläpuolella."
+      ]
+    },
+    {
+      "h": "Lisää arcade-pelejä",
+      "p": [
+        "Jos haluat toisen yhden napautuksen klassikon, räpyttele pikkulinnulla putkien välistä: [[flying-bird]]. Jos tyhjennät mieluummin lautaa kuin rakennat tornia, tavoittele 2048:aa: [[2048]]. Kaikki nopeat pelit löydät kohdasta [[cat:arcade|arcade-pelit]]."
+      ]
+    },
+    {
+      "h": "Kysymyksiä",
+      "faq": [
+        [
+          "Miten pudotan palikan?",
+          "Napauta peliä mistä tahansa, klikkaa tai paina Space, alanuolta tai Enter. Jokainen napautus pudottaa heiluvan palikan kerran."
+        ],
+        [
+          "Mitä tapahtuu, jos palikka roikkuu reunan yli?",
+          "Ylimenevä osa leikkautuu ja putoaa. Torniin jää vain osunut osa, joten se kapenee jokaisesta vinosta pudotuksesta."
+        ],
+        [
+          "Mikä on täydellinen pudotus?",
+          "Pudotus, joka osuu lähes tarkasti alla olevan palikan päälle, muutaman pikselin sisään. Se napsahtaa paikalleen, pitää tornin täysleveänä ja kasvattaa komboasi."
+        ],
+        [
+          "Heiluuko palikka nopeammin pelin edetessä?",
+          "Kyllä. Se alkaa noin 150 pikselistä sekunnissa ja nopeutuu hieman jokaisesta pinotusta palikasta, enintään noin 380 pikseliin sekunnissa."
+        ],
+        [
+          "Tallentuuko paras tornini?",
+          "Kyllä. Paras tornisi tallentuu tähän selaimeen tällä laitteella, ja näet sen näytön yläreunassa ja aloituskortissa."
+        ],
+        [
+          "Voinko keskeyttää pelin?",
+          "Kyllä. Käytä yläreunan taukopainiketta. Peli pysähtyy myös itsestään, jos vaihdat toiseen välilehteen tai sovellukseen, joten palikka ei putoa silloin, kun et katso."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Finnish players name this game; not checked against Finnish portals or search data yet."
+}

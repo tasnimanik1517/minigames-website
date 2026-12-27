@@ -1,0 +1,111 @@
+{
+  "title": "Boter, kaas en eieren 4x4",
+  "aka": [
+    "tic tac toe 4x4",
+    "boter kaas en eieren 4x4",
+    "4 op een rij 4x4",
+    "groot boter kaas en eieren",
+    "vier op een rij boter kaas en eieren"
+  ],
+  "seoTitle": "Boter, kaas en eieren 4x4 – vier op een rij, gratis",
+  "description": "Speel gratis Boter, kaas en eieren 4x4: vier op een rij wint op het grotere bord van 4×4. Tegen de computer, een vriend online of samen op één scherm.",
+  "tagline": "Het grotere bord. Vier op een rij wint.",
+  "time": "1 min",
+  "lede": "Boter, kaas en eieren op een bord van 4×4, waar je vier op een rij nodig hebt om te winnen. Het klassieke spel (zie [[tic-tac-toe]]) wordt tussen goede spelers altijd gelijkspel; het grotere bord geeft ruimte voor echte aanvallen, valstrikken en comebacks.",
+  "controls": [
+    [
+      "Klik of tik",
+      "Je teken plaatsen"
+    ],
+    [
+      "Pijltjestoetsen, daarna Enter",
+      "Van vak naar vak gaan en plaatsen"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Regels",
+      "p": [
+        "Spelers zetten om de beurt hun teken, X of O, in een rooster van 4×4. Wie als eerste vier op een rij heeft, horizontaal, verticaal of diagonaal, wint. Er zijn maar tien winnende rijen: vier horizontale, vier verticale en de twee lange diagonalen. Zijn alle zestien vakken vol zonder rij van vier, dan is de ronde gelijkspel.",
+        "In deze versie ben jij X tegen de computer. De eerste zet wisselt elke ronde, dus soms begint de computer."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Besturing"
+    },
+    {
+      "h": "Zo speelt het grotere bord",
+      "ol": [
+        "Win: heb je er drie op een rij en is het vierde vak vrij, neem het.",
+        "Blokkeer: heeft je tegenstander er drie op een rij, neem dan het vierde vak. Niets anders telt die beurt.",
+        "Neem vakken die op drie rijen liggen: de vier middelste vakken en de vier hoeken horen elk bij drie van de tien rijen. Vakken aan de zijkant maar bij twee.",
+        "Bouw een dubbele dreiging: zoek een zet die in twee rijen tegelijk drie op een rij maakt. Er kan er maar één worden geblokkeerd.",
+        "Tel de diagonalen vroeg. Er zijn er maar twee, dus een diagonaal die stilletjes volloopt mis je makkelijk."
+      ],
+      "p": [
+        "Op een bord van 3×3 is perfect spel altijd gelijkspel. Op 4×4 is één fout niet fataal, maar een rij van drie met het vierde vak vrij is een geladen dreiging: daar moet je meteen op antwoorden. Met een paar gewoontes win je hier:"
+      ]
+    },
+    {
+      "dl": [
+        [
+          "Makkelijk",
+          "Vooral willekeurig. Ziet soms een winnende zet en blokkeert zelden die van jou. Goed om het grotere bord te leren kennen."
+        ],
+        [
+          "Gemiddeld",
+          "Pakt de winst als hij die ziet en blokkeert meestal je rijen, maar kijkt maar een paar zetten vooruit, dus een dubbele dreiging kan hem verrassen."
+        ],
+        [
+          "Moeilijk",
+          "Bekijkt voor elke zet duizenden stellingen vooruit, binnen een strikte tijdslimiet. Heel sterk, maar op het bord van 4×4 niet perfect zoals op 3×3, dus hij is te verslaan."
+        ]
+      ],
+      "h": "Moeilijkheidsgraden"
+    },
+    {
+      "h": "Waarom vier op een rij?",
+      "p": [
+        "Drie op een rij op een klein bord is opgelost: twee oplettende spelers spelen altijd gelijk. Met vier op een rij op een bord van 4×4 blijven de regels simpel, maar komt er ruimte in het spel, een beetje zoals Connect Four (1974) dat deed voor stapelspellen, en Qubic, het 4×4×4-spel met vier op een rij uit de jaren 1960.",
+        "Speel je liever het origineel, dan vind je het klassieke 3×3-spel bij [[tic-tac-toe]]."
+      ]
+    },
+    {
+      "h": "Meer spellen om te proberen",
+      "p": [
+        "Begin met het originele [[tic-tac-toe]], of speel [[rock-paper-scissors]] en [[memory-match]] met een vriend op één scherm. Meer spellen voor twee staan bij [[cat:two-player|spellen voor 2 spelers]] en meer denkspellen bij [[cat:strategy|strategiespellen]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Hoe win je Boter, kaas en eieren 4x4?",
+          "Krijg vier van je tekens op een rij, horizontaal, verticaal of diagonaal. Het bord heeft tien winnende rijen: vier horizontale, vier verticale en de twee lange diagonalen. Zijn alle zestien vakken vol zonder rij van vier, dan is de ronde gelijkspel."
+        ],
+        [
+          "Wat is een bord van 4x4?",
+          "Een rooster van 4×4 met zestien vakken, zeven meer dan het klassieke bord van 3×3. Je hebt vier tekens op een rij nodig in plaats van drie, en dat geeft ruimte voor echte aanvallen, valstrikken en comebacks."
+        ],
+        [
+          "Wat is het verschil met gewoon Boter, kaas en eieren?",
+          "Het bord is 4×4 in plaats van 3×3 en je hebt vier tekens op een rij nodig in plaats van drie. Al het andere (beurten, gelijkspel, spelvormen) werkt hetzelfde."
+        ],
+        [
+          "Hoe speel ik met een vriend?",
+          "Op twee manieren. Om online te spelen tik je onder het bord op Online spelen en stuur je de link naar je vriend: het spel begint zodra die de link opent, en jullie kunnen samen ronde na ronde spelen. Om één apparaat te delen open je de opties en kies je 2 spelers. X begint, daarna O."
+        ],
+        [
+          "Is Moeilijk te verslaan?",
+          "Ja. Op het grote bord zoekt de computer zo diep als zijn tijd toelaat in plaats van het hele spel op te lossen, dus een goed gebouwde dubbele dreiging kan hem verslaan. Op het bord van 3×3 verliest Moeilijk nooit."
+        ],
+        [
+          "Wordt mijn score bewaard?",
+          "Ja. Winst, verlies en gelijkspel worden op je apparaat bijgehouden, apart voor elke spelvorm en moeilijkheidsgraad."
+        ]
+      ],
+      "h": "Vragen"
+    }
+  ],
+  "nameNote": "Dutch name chosen from general knowledge; not checked against Dutch game portals."
+}

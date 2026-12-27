@@ -1,0 +1,112 @@
+{
+  "title": "Snake",
+  "aka": [
+    "snake spel",
+    "slang spel",
+    "slangenspel",
+    "nokia snake",
+    "snake online"
+  ],
+  "seoTitle": "Snake – speel de klassieke Snake gratis online",
+  "description": "Speel gratis Snake: een levensechte slang op de bosgrond. Eet eieren, word langer en verbeter je record met vegen of pijltjestoetsen. Zonder download.",
+  "tagline": "Eet de eieren, word langer en bijt niet in je eigen staart.",
+  "time": "1–5 min",
+  "lede": "Het klassieke Snake met een levensechte slang in zijn eigen omgeving: een grazige bosgrond met stenen eromheen. Veeg of gebruik de pijltjestoetsen, eet de eieren en zie elk ei door het lijf van de slang glijden. Je beste score wordt op je apparaat bewaard.",
+  "controls": [
+    [
+      "Pijltjestoetsen of WASD",
+      "De slang sturen"
+    ],
+    [
+      "Tik of veeg",
+      "Sturen op een telefoon of tablet"
+    ],
+    [
+      "Space of P",
+      "Pauzeren en verdergaan"
+    ],
+    [
+      "Enter",
+      "Een nieuw spel beginnen"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Zo speel je Snake",
+      "p": [
+        "Stuur de slang naar het ei. Elk ei is één punt waard en maakt de slang één stukje langer. Je ziet het na het doorslikken door het lijf glijden.",
+        "De slang stopt nooit en wordt bij elk ei iets sneller. Het spel is voorbij als hij tegen de stenen aan de rand of tegen zijn eigen lijf botst."
+      ]
+    },
+    {
+      "h": "Besturing",
+      "controls": true
+    },
+    {
+      "h": "Klassiek of zonder muren?",
+      "dl": [
+        [
+          "Klassiek",
+          "Om het bord liggen stenen. Raak je ze, dan is het spel voorbij. Zo werd het oorspronkelijk gespeeld."
+        ],
+        [
+          "Zonder muren",
+          "Hoog gras in plaats van stenen. Ga je aan de ene kant het bord uit, dan kom je aan de andere kant terug, dus alleen je eigen staart kan je tegenhouden. Een goede vorm om lange potjes te oefenen."
+        ]
+      ],
+      "p": [
+        "Elke vorm heeft zijn eigen beste score, dus je kunt ze allebei proberen zonder een record kwijt te raken."
+      ]
+    },
+    {
+      "h": "Het gouden ei",
+      "p": [
+        "Na elk zevende ei verschijnt een gouden ei met een ring eromheen. De ring loopt in ongeveer vijf seconden leeg. Ben je op tijd, dan krijg je 5 bonuspunten. Het gouden ei maakt de slang niet langer, dus het is een omweg waard, ook als het bord vol is."
+      ]
+    },
+    {
+      "h": "Tips voor een hoge score",
+      "ul": [
+        "Plan je bochten een paar vakken vooruit. Op topsnelheid reageer je te laat, dus bereid elke bocht vroeg voor.",
+        "Is de slang lang, ga dan in nette lussen langs de randen. Zo blijft het midden vrij voor het volgende ei.",
+        "Kijk of er een uitweg is voordat je een smalle opening in gaat.",
+        "Je kunt snel twee richtingen indrukken, bijvoorbeeld omhoog en dan rechts, voor een krappe U-bocht. Het spel onthoudt ze allebei.",
+        "Even pauze nodig? Druk op Space. Het spel pauzeert ook vanzelf als je van tabblad wisselt."
+      ]
+    },
+    {
+      "h": "Waar Snake vandaan komt",
+      "p": [
+        "Het idee gaat terug op het arcadespel Blockade uit 1976. Snake werd een wereldhit in 1997, toen Nokia een versie op zijn mobiele telefoons zette, en is sindsdien een geliefd spel voor tussendoor."
+      ]
+    },
+    {
+      "h": "Meer spellen om te proberen",
+      "p": [
+        "Hou je van snelle reflexspellen? Ontdek hoe snel je echt bent in de [[reaction-time-test]], of kies een rustiger uitdaging met [[block-puzzle]]. Meer snelle spellen staan bij [[cat:arcade|arcadespellen]] en [[cat:classic|klassieke spellen]]."
+      ]
+    },
+    {
+      "h": "Vragen",
+      "faq": [
+        [
+          "Kan ik Snake op mijn telefoon spelen?",
+          "Ja. Tik op het bord in de richting waar je heen wilt, of veeg ergens op het bord om te draaien. Het werkt in elke moderne mobiele browser."
+        ],
+        [
+          "Waarom eieren in plaats van appels?",
+          "Echte slangen eten geen fruit, maar veel soorten eten wel eieren. Deze versie speelt zich af waar slangen leven en gebruikt dus het voedsel waar een slang echt op afgaat."
+        ],
+        [
+          "Wordt mijn record bewaard?",
+          "Je beste score wordt in je browser op dit apparaat bewaard, apart per spelvorm. Wis je je browsergegevens, dan begint hij opnieuw."
+        ],
+        [
+          "Moet ik iets downloaden?",
+          "Nee. Snake draait in je browser, zonder installatie en zonder account."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Dutch name chosen from general knowledge; not checked against Dutch game portals."
+}

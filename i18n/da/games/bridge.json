@@ -1,0 +1,131 @@
+{
+  "title": "Bridge & Italian",
+  "aka": [
+    "bridge",
+    "kontraktbridge",
+    "bridge kortspil",
+    "bridge online",
+    "bridge mod computeren",
+    "spil bridge med venner"
+  ],
+  "seoTitle": "Bridge & Italian – Gratis kortspil med stemmechat",
+  "description": "Spil kontraktbridge eller Italian gratis online: meld, vælg trumf, og tag stik med en makker. Mod computeren eller med op til 4 venner og stemmechat.",
+  "tagline": "To makkerkortspil ved samme bord: meld, vælg trumf, tag stik.",
+  "time": "5–10 min pr. spil",
+  "lede": "To klassiske kortspil for makkerpar ved ét roligt grønt bord. I Bridge melder du og din makker jer op til en kontrakt og prøver så at tage de stik, I lovede. I Italian ser du fem kort, melder, hvor mange af de 13 stik jeres side tager, vælger trumf og spiller hele hånden. Spil mod computeren, eller send et link, og spil online med op til tre venner, hver på sin egen mobil eller computer, og snak sammen i stemmechatten imens.",
+  "controls": [
+    [
+      "Klik på et kort",
+      "Spil det (de kort, du må spille, er lyse)"
+    ],
+    [
+      "Tryk på et kort, og tryk så igen",
+      "Spil det på mobil eller tablet"
+    ],
+    [
+      "Meldeboksen",
+      "Vælg et trin og så en farve, eller Pas"
+    ],
+    [
+      "Tab, derefter Enter",
+      "Vælg og spil et kort med tastaturet"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Sådan spiller du Bridge",
+      "p": [
+        "Fire spillere danner to makkerpar: dig og spilleren over for dig mod spillerne til venstre og højre. Alle kort deles ud, så hver spiller har 13.",
+        "Først kommer meldingerne. Hver melding siger, hvor mange stik over seks jeres side tager, og hvilken farve der er trumf, eller NT for sans. Hver melding skal være højere end den forrige, og du kan også melde pas, doble eller redoble. Når tre spillere melder pas i træk, bliver den sidste melding kontrakten.",
+        "Så kommer spillet: spilleren til venstre for spilføreren spiller ud, spilførerens makker lægger sine kort op som bordet, og spilføreren spiller begge hænder. Alle skal bekende farve, hvis de kan. Det højeste kort i farven tager stikket, medmindre nogen spiller trumf."
+      ]
+    },
+    {
+      "h": "Sådan spiller du Italian",
+      "p": [
+        "Italian er et stikspil for makkerpar, der spilles i hele Sydasien. Spillet går mod højre. Alle får først fem kort, og meldingerne begynder ud fra dem.",
+        "Spilleren efter kortgiveren skal åbne med mindst 7, altså det antal stik ud af 13, som siden lover at tage. Derefter kan hver spiller på skift hæve eller melde pas, og den, der melder pas, er ude af meldingerne. Den, der melder højest, vælger trumf, alle får deres sidste otte kort, og melderen spiller ud til første stik. Alle 13 stik spilles."
+      ]
+    },
+    {
+      "h": "Styring",
+      "controls": true
+    },
+    {
+      "h": "Pointgivning",
+      "dl": [
+        [
+          "Bridge",
+          "Hvert spil tælles som i turneringsbridge: stikpoint for kontrakten, bonus for delkontrakt, udgang, lilleslem og storeslem, og straf, når en kontrakt går ned. Hvem der er i zonen, skifter fra spil til spil i Chicago-rækkefølge."
+        ],
+        [
+          "Italian",
+          "Tager den meldende side mindst så mange stik, som den meldte, får den lige så mange point; ellers mister den lige så mange. Den anden side skal tage mindst 5 stik, ellers mister den 5 point. Den side, der først når målet på 50 eller 100 point, vinder."
+        ]
+      ]
+    },
+    {
+      "h": "Spiltyper",
+      "dl": [
+        [
+          "Med computeren",
+          "Du spiller med en computermakker mod to computerspillere. Computeren melder enkelt og naturligt og spiller fornuftigt."
+        ],
+        [
+          "Online med venner",
+          "Vælg 2, 3 eller 4 personer, og send invitationslinket. Alle spiller på deres egen enhed og ser kun deres egne kort. De to første spiller som makkere, og computeren tager de tomme pladser."
+        ],
+        [
+          "Stemmechat",
+          "I et onlinespil kan alle ved bordet snakke i stemmechatten. Browseren spørger én gang om mikrofonen, og du kan altid slå din fra."
+        ]
+      ]
+    },
+    {
+      "h": "Tips",
+      "ol": [
+        "Tæl dine honnørpoint, før du melder i Bridge: es 4, konge 3, dame 2, knægt 1. Omkring 12 point er nok til at åbne.",
+        "Spil ud fra din længste farve mod en sanskontrakt og fra toppen af en honnørsekvens, for eksempel K-D-B.",
+        "Se i Italian på, hvor mange kort i samme farve du har blandt de første fem. Tre eller flere giver en god trumf.",
+        "Meld ikke over din makker i Italian uden en stærk hånd. En tabt melding koster jer hele beløbet.",
+        "Hold øje med, hvilke kort der er gået. Når de høje kort i en farve er ude, bliver dine mindre kort vindere."
+      ]
+    },
+    {
+      "h": "Flere spil at prøve",
+      "p": [
+        "Vil du have et andet spil at spille online med venner og stemmechat, så prøv [[ludo]]. Der er flere klassikere under [[cat:board|brætspil]]."
+      ]
+    },
+    {
+      "h": "Spørgsmål",
+      "faq": [
+        [
+          "Kan jeg spille Bridge online med venner?",
+          "Ja. Vælg Spil online, angiv, hvor mange der er med, og send linket. Alle spiller på deres egen mobil eller computer, og computeren tager de tomme pladser."
+        ],
+        [
+          "Kan vi snakke sammen, mens vi spiller?",
+          "Ja. Onlinespil har stemmechat for op til fire personer. Den virker bedst på en stabil wi-fi- eller mobilforbindelse."
+        ],
+        [
+          "Kan jeg spille mod computeren?",
+          "Ja. Vælg Spil mod computeren. Du får en computermakker og to computermodstandere og kan gå i gang med det samme."
+        ],
+        [
+          "Hvad er Italian?",
+          "Et kortspil for makkerpar, der spilles i Sydasien. Du melder 7 til 13 stik efter at have set fem kort, den, der melder højest, vælger trumf, og den side, der først når 50 eller 100 point, vinder."
+        ],
+        [
+          "Bliver min score gemt?",
+          "Mod computeren gemmes stillingen i det spil, du er i gang med, i browseren, så du kan vende tilbage senere."
+        ],
+        [
+          "Er det gratis?",
+          "Ja. Begge spil er gratis i browseren på mobil, tablet og computer, uden download og uden konto."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Danish name chosen from general knowledge; not checked against Danish game portals."
+}

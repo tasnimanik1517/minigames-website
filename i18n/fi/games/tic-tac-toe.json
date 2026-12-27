@@ -1,0 +1,106 @@
+{
+  "title": "Ristinolla",
+  "aka": [
+    "ristinolla netissä",
+    "tic tac toe",
+    "xo peli",
+    "ristinolla 3x3",
+    "ristinolla tietokonetta vastaan"
+  ],
+  "seoTitle": "Ristinolla – Pelaa netissä tietokonetta tai kaveria",
+  "description": "Pelaa Ristinollaa ilmaiseksi tietokonetta vastaan (Helppo, Keskitaso tai voittamaton Vaikea) tai kaverin kanssa netissä linkillä tai samalla laitteella.",
+  "tagline": "Kolme rivissä voittaa. Pärjäätkö vaikealle tasolle?",
+  "time": "1 min",
+  "lede": "Ristinolla tietokonetta vastaan kolmella vaikeustasolla tai kaveria vastaan samalla näytöllä. Vaikea taso ei koskaan häviä, joten tasapelikin on voitto.",
+  "controls": [
+    [
+      "Klikkaus tai napautus",
+      "Aseta merkkisi"
+    ],
+    [
+      "1–9",
+      "Merkki ruutuun (1 on vasen yläkulma)"
+    ],
+    [
+      "Nuolinäppäimet ja sitten Enter",
+      "Liiku ruudusta toiseen ja aseta merkki"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Säännöt",
+      "p": [
+        "Pelaajat asettavat vuorotellen merkkinsä, X tai O, 3×3-ruudukkoon. Se voittaa, joka saa ensin kolme riviin vaakaan, pystyyn tai vinoon. Jos kaikki yhdeksän ruutua täyttyvät ilman riviä, kierros on tasapeli.",
+        "Tässä versiossa sinä olet X tietokonetta vastaan. Aloittaja vaihtuu joka kierroksella, joten joskus tietokone aloittaa."
+      ]
+    },
+    {
+      "h": "Ohjaimet",
+      "controls": true
+    },
+    {
+      "h": "Miten et häviä koskaan",
+      "p": [
+        "Täydellinen Ristinolla päättyy aina tasan. Kun haluat pelata täydellisesti, käy tämä lista läpi joka siirrolla ja tee ensimmäinen, joka sopii:"
+      ],
+      "ol": [
+        "Voita: jos sinulla on kaksi rivissä ja kolmas ruutu on vapaa, ota se.",
+        "Torju: jos vastustajalla on kaksi rivissä, ota kolmas ruutu.",
+        "Haarukka: tee siirto, joka luo kaksi kahden riviä yhtä aikaa. Vain toisen voi torjua.",
+        "Estä haarukka: jos vastustaja voi tehdä haarukan seuraavalla vuorolla, estä se, mieluiten tekemällä itse kaksi riviin, jolloin hänen on vastattava.",
+        "Ota keskusta.",
+        "Jos vastustaja on kulmassa, ota vastakkainen kulma.",
+        "Ota mikä tahansa vapaa kulma.",
+        "Ota mikä tahansa vapaa sivuruutu."
+      ]
+    },
+    {
+      "h": "Vaikeustasot",
+      "dl": [
+        [
+          "Helppo",
+          "Enimmäkseen satunnainen. Huomaa joskus voittosiirron ja torjuu sinun siirtosi harvoin. Hyvä opetteluun ja pienille pelaajille."
+        ],
+        [
+          "Keskitaso",
+          "Voittaa, kun näkee tilaisuuden, ja torjuu yleensä rivisi, mutta haarukka voi yllättää sen."
+        ],
+        [
+          "Vaikea",
+          "Käy läpi jokaisen mahdollisen pelin ennen siirtoaan, joten se ei koskaan häviä. Tavoitteesi on tasapeli."
+        ]
+      ]
+    },
+    {
+      "h": "Hyvin vanha peli",
+      "p": [
+        "Kolme rivissä -pelejä on pelattu pitkään. Rooman valtakunnassa pelattiin versiota nimeltä terni lapilli, ja Britanniassa pelin nimi on yhä noughts and crosses.",
+        "Vuonna 1952 Cambridgen yliopiston EDSAC-tietokoneelle ohjelmoitiin versio nimeltä OXO. Se on yksi varhaisimmista videopeleistä."
+      ]
+    },
+    {
+      "h": "Lisää pelejä kokeiltavaksi",
+      "p": [
+        "Haluatko isomman laudan? Tämä on sama peli 4×4-ruudukolla, jolla neljä rivissä voittaa: [[tic-tac-toe-4x4-4-in-a-row]]. Jos haluat pelata kaverin kanssa samalla näytöllä, kokeile näitä: [[rock-paper-scissors]] tai [[memory-match]]. Lisää on kohdissa [[cat:two-player|kaksinpelit]] ja [[cat:strategy|strategiapelit]]."
+      ]
+    },
+    {
+      "h": "Kysymyksiä",
+      "faq": [
+        [
+          "Miten pelaan kaverin kanssa?",
+          "Kahdella tavalla. Jos haluat pelata netissä, napauta laudan alta ”Pelaa netissä” ja lähetä linkki kaverillesi: peli alkaa heti, kun hän avaa sen, ja voitte pelata kierroksen toisensa perään. Yhdellä laitteella avaa asetukset ja valitse ”2 pelaajaa”. X aloittaa, sitten O."
+        ],
+        [
+          "Mikä on paras ensimmäinen siirto?",
+          "Keskusta ja sen jälkeen kulma. Ne antavat eniten tapoja saada kolme riviin."
+        ],
+        [
+          "Tallentuvatko pisteeni?",
+          "Kyllä. Voitot, tappiot ja tasapelit lasketaan laitteellasi, erikseen jokaiselle pelitavalle ja vaikeustasolle."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Finnish players name this game; not checked against Finnish portals or search data yet."
+}

@@ -1,0 +1,161 @@
+{
+  "title": "Ludo",
+  "aka": [
+    "ki nevet a végén",
+    "ludo online",
+    "ludo barátokkal",
+    "ki nevet a végén online",
+    "ludo king",
+    "ludo játék"
+  ],
+  "seoTitle": "Ludo online barátokkal – Ingyen, app nélkül",
+  "description": "Játssz Ludót online a barátaiddal: küldj egy linket, és 2–4 játékos lép be a saját telefonjáról, hangcsevegéssel. App nélkül, vagy a gép ellen.",
+  "tagline": "Dobj 6-ost, fuss körbe a táblán, és vidd haza mind a négy bábudat.",
+  "online": {
+    "button": "Játssz online barátokkal",
+    "sub": "2–4 játékos · hangcsevegés · app nélkül",
+    "cta": "Ludózz a barátaiddal",
+    "inviteTitle": "Gyere ludózni velem!",
+    "inviteText": "Nyisd meg a linket, és már benne is vagy a játékban. Mindenki a saját telefonján játszik, app és regisztráció nélkül.",
+    "homeFaq": [
+      "Játszhatok online a barátaimmal?",
+      "Igen. Nyisd meg a Ludót, készíts egy meghívólinket, és küldd el egy, két vagy három barátodnak. Mindenki a saját telefonján vagy számítógépén játszik, és hangcsevegéssel beszélgethettek is."
+    ]
+  },
+  "time": "10–20 perc",
+  "lede": "A családi társasjáték, amelyen mindenki felnőtt, ingyen a böngésződben. Dobj a kockával, hatossal hozd ki a bábuidat, futtasd körbe őket a táblán, és vidd haza mind a négyet mindenki más előtt. Lépj rá egy ellenfélre, és küldd vissza a bázisára, vagy bújj meg egy csillagon, ahol senki sem érhet hozzád. Játssz a számítógép ellen egy vagy három ellenféllel, vagy add körbe a telefont két, három vagy négy barát között. Online is játszhatsz a barátaiddal, mindenki a saját telefonján, és játék közben hangcsevegéssel beszélgethettek.",
+  "controls": [
+    [
+      "Koppints a kockára, vagy nyomj Space-t",
+      "Dobás a kockával"
+    ],
+    [
+      "Koppints egy világító bábura",
+      "Lépés azzal a bábuval"
+    ],
+    [
+      "1–4. billentyű",
+      "Bábu kiválasztása billentyűzettel"
+    ],
+    [
+      "P vagy Esc",
+      "A játék szüneteltetése"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Hogyan kell ludózni",
+      "p": [
+        "Minden játékosnak négy bábuja vár a saját színű bázisán, a tábla egyik sarkában. A körödben dobsz a kockával. Ahhoz, hogy egy bábut kihozz a színes startmezőre, 6-os kell. Utána minden dobással egy bábu lép annyi mezőt az óramutató járása szerint, amennyit dobtál.",
+        "Ha egy bábu körbeért, befordul a középre vezető színes sávba. Az nyer, aki elsőként viszi be mind a négy bábuját a középen lévő célháromszögbe."
+      ]
+    },
+    {
+      "h": "Így ludózhatsz online a barátaiddal",
+      "ol": [
+        "Koppints a „Játssz online barátokkal” gombra, és válassz 2, 3 vagy 4 játékost.",
+        "Koppints a „Meghívólink készítése” gombra, és küldd el a linket WhatsAppon, Messengeren vagy bármelyik más alkalmazásban.",
+        "A barátaid a saját telefonjukon vagy számítógépükön nyitják meg a linket. A játék elindul, amint mindenki csatlakozott.",
+        "Koppints a játék tetején a „Hangcsevegés” gombra, hogy játék közben beszélgessetek."
+      ],
+      "after": [
+        "Nem kell appot telepíteni, és fiók sem kell. Ha valaki újratölti az oldalt, vagy megszakad a kapcsolata, ugyanabba a játékba, ugyanoda tér vissza."
+      ]
+    },
+    {
+      "h": "Irányítás",
+      "controls": true
+    },
+    {
+      "h": "A játék szabályai",
+      "ul": [
+        "A 6-os kihoz egy bábut a bázisról, és minden 6-os után újra dobhatsz.",
+        "Ha háromszor egymás után 6-ost dobsz, a körödnek azonnal vége.",
+        "Ha pontosan egy ellenfél bábujára lépsz, kiütöd: visszakerül a bázisára, te pedig még egyet dobhatsz.",
+        "A színes startmezők és a szürke csillagok biztonságos mezők. Ott senkit sem lehet kiütni.",
+        "A célba pontos dobással kell érkezni. Ha a dobás a középen túlra vinné a bábut, az nem léphet.",
+        "Egy bábu hazaviteléért is jár egy plusz dobás.",
+        "Ha nincs szabályos lépésed, a következő játékos jön."
+      ]
+    },
+    {
+      "h": "Játékmódok",
+      "dl": [
+        [
+          "Te a számítógép ellen",
+          "A pirossal játszol egy számítógépes játékos ellen, aki a sárgával ül szemben. Értelmesen játszik: üt, amikor tud, és vigyáz a bábuira."
+        ],
+        [
+          "Te 3 számítógép ellen",
+          "Teljes, négyszínű játék három számítógépes játékos ellen. Több bábu a táblán több ütést és nagyobb zűrzavart jelent."
+        ],
+        [
+          "2, 3 vagy 4 játékos",
+          "Mindenki ugyanazon a telefonon, táblagépen vagy számítógépen játszik, és felváltva dob. Az üzenet melletti pont színe mutatja, ki következik."
+        ],
+        [
+          "Online barátokkal",
+          "Készíts meghívólinket 2, 3 vagy 4 játékosnak, és küldd el a barátaidnak. Mindenki a saját telefonján vagy számítógépén játszik, és a játék tetején lévő „Hangcsevegés” gombbal beszélgethettek."
+        ]
+      ]
+    },
+    {
+      "h": "Tippek, hogy nyerj a ludóban",
+      "ol": [
+        "Hozd ki korán a bábuidat. Ha több van a táblán, minden dobásnál több lehetőséged van.",
+        "Ne állj meg közvetlenül egy ellenfél előtt. Ha egy bábud egy–hat mezővel jár előtte, a következő dobásával kiütheti.",
+        "Használd a biztonságos mezőket. A csillagokon és a startmezőkön remekül lehet várakozni.",
+        "Oszd el a kockázatot. Ha egyetlen bábut viszel végig, a többi a bázison ragad, amikor 6-ost dobsz.",
+        "Üss, amikor csak tudsz, főleg olyan bábut, amely már majdnem körbeért. Az fáj a legjobban az ellenfelednek.",
+        "A cél közelében gondolj a pontos dobásra. Tarts egy bábut néhány mezőre a középtől, hogy a kis dobások is hasznosak legyenek."
+      ]
+    },
+    {
+      "h": "Honnan származik a ludo",
+      "p": [
+        "A ludo a pacsisziból ered, egy versenyjátékból, amelyet Indiában sok évszázada játszanak, a leghíresebben óriási táblákon, királyi udvarokban, ahol emberek voltak a bábuk. Egyszerűsített, kockás és négyzet alakú változatát 1896-ban szabadalmaztatták Angliában Ludo néven, ami latinul azt jelenti: „játszom”.",
+        "Ma a világ egyik legtöbbet játszott társasjátéka, különösen Dél-Ázsiában, ahol családok és baráti társaságok kedvence, és sokan Ludu néven ismerik."
+      ]
+    },
+    {
+      "h": "További játékok, amelyeket érdemes kipróbálni",
+      "p": [
+        "Ha egy másik társasjátékot keresel egy baráttal, egy képernyőn, próbáld ki ezeket: [[four-in-a-row]] vagy [[tic-tac-toe]]. Továbbiakat a [[cat:two-player|2 személyes játékok]] és a [[cat:board|társasjátékok]] között találsz."
+      ]
+    },
+    {
+      "h": "Kérdések",
+      "faq": [
+        [
+          "Ludózhatok a barátaimmal?",
+          "Igen. Válaszd a „Játék online” lehetőséget, készíts meghívólinket, és küldd el a barátaidnak, hogy mindenki a saját telefonján vagy számítógépén játsszon. Vagy válassz 2, 3 vagy 4 játékost, és játsszatok felváltva egy eszközön."
+        ],
+        [
+          "Beszélgethetünk egymással játék közben?",
+          "Igen. Online játékban koppints felül a „Hangcsevegés” gombra, és engedélyezd a mikrofont. A hangotok közvetlenül az eszközeitek között megy, ingyen, app és fiók nélkül, és bármikor elnémíthatod a mikrofonodat."
+        ],
+        [
+          "Ludózhatok a számítógép ellen?",
+          "Igen. Válassz egy vagy három számítógépes játékost. A számítógép kiüti a bábuidat, amikor tudja, úgyhogy vigyázz."
+        ],
+        [
+          "Kell 6-os az induláshoz?",
+          "Igen. Egy bábu csak 6-ossal hagyhatja el a bázist, és minden 6-os után újra dobhatsz."
+        ],
+        [
+          "Melyik mezők biztonságosak?",
+          "A színes startmezők és a szürke csillaggal jelölt mezők. A biztonságos mezőn álló bábut nem lehet kiütni."
+        ],
+        [
+          "Ingyenes itt a ludo?",
+          "Igen. Ingyen játszhatsz a böngésződben bármilyen telefonon, táblagépen vagy számítógépen, letöltés és fiók nélkül."
+        ],
+        [
+          "Ez a hivatalos Ludo King játék?",
+          "Nem. Ez a hagyományos társasjáték saját változata, ehhez az oldalhoz készült. Egyetlen ludós alkalmazáshoz sincs köze."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "\"Ludo\" is kept as the title; \"Ki nevet a végén?\", the usual Hungarian name of the board game, is in aka only. Not checked against search data yet."
+}

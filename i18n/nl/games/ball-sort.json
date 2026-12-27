@@ -1,0 +1,189 @@
+{
+  "title": "Ballen sorteren",
+  "aka": [
+    "ball sort puzzle",
+    "ballen sorteren spel",
+    "kleuren sorteren",
+    "knikkers sorteren",
+    "kleurpuzzel met buizen",
+    "ball sort nederlands"
+  ],
+  "seoTitle": "Ballen sorteren – Gratis kleurenpuzzel online",
+  "description": "Speel gratis Ballen sorteren: verplaats knikkers tussen glazen buizen tot elke buis één kleur bevat. Eindeloos veel oplosbare levels, hints en ongedaan maken.",
+  "tagline": "Eén kleur per buis. Rustig, slim, eindeloos.",
+  "time": "2–5 min per level",
+  "lede": "Een rustgevende sorteerpuzzel met echte diepgang. Til een knikker uit een glazen buis, laat hem op een knikker van dezelfde kleur of in een lege buis vallen, en ga door tot elke buis één kleur bevat. De levels raken nooit op, en elk level is door een oplosser gecontroleerd voordat je het ziet, dus er is altijd een weg.",
+  "controls": [
+    [
+      "Tik op een buis en dan op een andere",
+      "De bovenste knikker optillen en in de tweede buis laten vallen"
+    ],
+    [
+      "Tik nog een keer op dezelfde buis",
+      "De knikker terugleggen"
+    ],
+    [
+      "1 tot 9, 0, Q, W, E, R",
+      "Buis 1 tot 14 kiezen met het toetsenbord"
+    ],
+    [
+      "U of Ctrl+Z",
+      "Een zet ongedaan maken"
+    ],
+    [
+      "H",
+      "Een hint tonen"
+    ],
+    [
+      "Shift+R",
+      "Het level opnieuw beginnen"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Zo speel je Ballen sorteren",
+      "p": [
+        "Tik op een buis om de bovenste knikker op te tillen en tik dan op de buis waar hij heen moet. Een knikker mag in een lege buis, of boven op een knikker van dezelfde kleur, zolang die buis nog niet vol is. In elke buis passen vier knikkers.",
+        "Een buis is klaar als er vier knikkers van één kleur in zitten; de rand wordt dan goud. Het level is opgelost als elke kleur zijn eigen buis heeft. Alleen de bovenste knikker van een buis kan bewegen, dus de puzzel draait vooral om het opgraven van de kleuren die onderop liggen."
+      ]
+    },
+    {
+      "h": "Besturing",
+      "controls": true
+    },
+    {
+      "h": "Zo worden de levels moeilijker",
+      "p": [
+        "Er komen gaandeweg meer kleuren bij, terwijl het aantal vrije buizen twee blijft, dus je hebt steeds minder ruimte naarmate het bord groeit. Vanaf level 22 heeft elk level alle twaalf kleuren."
+      ],
+      "table": {
+        "head": [
+          "Levels",
+          "Kleuren",
+          "Buizen"
+        ],
+        "rows": [
+          [
+            "1–2",
+            "3",
+            "5"
+          ],
+          [
+            "3–4",
+            "4",
+            "6"
+          ],
+          [
+            "5–7",
+            "5",
+            "7"
+          ],
+          [
+            "8–9",
+            "6",
+            "8"
+          ],
+          [
+            "10–12",
+            "7",
+            "9"
+          ],
+          [
+            "13–14",
+            "8",
+            "10"
+          ],
+          [
+            "15–16",
+            "9",
+            "11"
+          ],
+          [
+            "17–19",
+            "10",
+            "12"
+          ],
+          [
+            "20–21",
+            "11",
+            "13"
+          ],
+          [
+            "22 en hoger",
+            "12",
+            "14"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Elk level is oplosbaar",
+      "p": [
+        "De levels zijn niet met de hand getekend. Elk level wordt opgebouwd uit zijn nummer: de knikkers worden over de buizen geschud en daarna speelt een oplosser het level helemaal uit voordat jij het ziet. Lukt dat niet, dan wordt die verdeling weggegooid en een nieuwe geprobeerd. Elk level heeft dus minstens één oplossing, en level 37 is voor iedereen dezelfde puzzel, zodat je met een vriend kunt vergelijken.",
+        "Verdelingen die al te netjes beginnen, met veel gelijke knikkers op elkaar, gaan ook de prullenbak in. De eerste levels zijn dus makkelijk omdat ze klein zijn, niet omdat ze al half opgelost zijn."
+      ]
+    },
+    {
+      "h": "Hints, ongedaan maken en de extra buis",
+      "dl": [
+        [
+          "Hint",
+          "Vraagt de oplosser om een goede volgende zet vanuit je huidige stand en laat de twee buizen oplichten. Is er geen uitweg meer, dan zegt hij dat je beter zetten ongedaan kunt maken."
+        ],
+        [
+          "Ongedaan maken",
+          "Neemt zetten één voor één terug, zo vaak je wilt. Het telt mee als zet in je totaal, dus een foutloze oplossing geeft een lager getal."
+        ],
+        [
+          "Extra buis",
+          "Voegt één lege buis toe, één keer per level. Handig als je helemaal vastzit; op het resultaatscherm staat dat je hem hebt gebruikt."
+        ]
+      ]
+    },
+    {
+      "h": "Strategie",
+      "ol": [
+        "Zie de lege buizen als je werkplek. Vul ze liever niet allebei tegelijk met verschillende kleuren, want dan heb je geen ruimte meer.",
+        "Zoek voor elke zet eerst een knikker die op dezelfde kleur kan. Zulke zetten kosten niets.",
+        "Werk aan één verborgen kleur tegelijk in plaats van zomaar knikkers te verplaatsen.",
+        "Zit er maar één kleur in een buis, stapel die kleur daar dan verder en maak hem af. Een volle buis kun je de rest van het level vergeten.",
+        "Tel hoeveel knikkers van een kleur nog verborgen zijn. Een kleur met alle vier bovenaan is snel gewonnen.",
+        "Draai je in kringetjes rond, maak dan een paar zetten ongedaan en probeer een andere eerste zet. Ongedaan maken is onbeperkt."
+      ]
+    },
+    {
+      "h": "Symbolen voor kleurenblinden",
+      "p": [
+        "Twaalf kleuren zijn lastig uit elkaar te houden, zeker als je kleurenblind bent. Zet de symbolen aan in de opties onder de buizen en elke knikker krijgt er een klein wit vormpje bij: een cirkel, driehoek, vierkant, ruit, ster, hart enzovoort. De puzzel is dan te spelen zonder kleuren te onderscheiden. Je keuze wordt op dit apparaat onthouden."
+      ]
+    },
+    {
+      "h": "Meer spellen om te proberen",
+      "p": [
+        "Voor nog zo’n rustige, kleurige puzzel probeer je [[block-puzzle]] of voeg je edelstenen samen in [[2048]]. Ontdek je graag stap voor stap nieuwe dingen, dan kun je in [[endless-craft]] eindeloos elementen mengen. Meer vind je bij de [[cat:puzzle|puzzelspellen]]."
+      ]
+    },
+    {
+      "h": "Vragen",
+      "faq": [
+        [
+          "Kan ik meer dan één knikker tegelijk verplaatsen?",
+          "Nee. Er beweegt één knikker tegelijk, en juist dat maakt de latere levels tot een echte puzzel."
+        ],
+        [
+          "Wordt mijn voortgang bewaard?",
+          "Ja. Je level, de plaats van elke knikker en je zetten worden op dit apparaat bewaard, dus je kunt de pagina midden in een level sluiten."
+        ],
+        [
+          "Wat als ik vastzit?",
+          "Gebruik Hint voor een suggestie, maak een paar zetten ongedaan, voeg de extra buis toe of begin het level opnieuw. Je hoeft nooit een level over te slaan."
+        ],
+        [
+          "Kan ik een eerder level nog eens spelen?",
+          "Je kunt in de opties opnieuw beginnen bij level 1. Omdat levels uit hun nummer ontstaan, zijn ze precies hetzelfde als eerst."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Dutch name chosen from general knowledge; not checked against Dutch game portals."
+}

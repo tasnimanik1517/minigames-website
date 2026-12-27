@@ -1,0 +1,142 @@
+{
+  "title": "Pinball",
+  "aka": [
+    "mesin pinball",
+    "game pinball",
+    "main pinball",
+    "pinball arked",
+    "pinball dalam talian"
+  ],
+  "seoTitle": "Pinball – Permainan Pinball Arked Klasik Percuma",
+  "description": "Main pinball percuma: gerakkan flipper, lantunkan bola pada bamper dan jangan biar ia jatuh. Tiga bola; nyalakan ketiga-tiga bamper untuk jackpot 500 mata.",
+  "tagline": "Tiga bola. Dua flipper. Jangan biar ia jatuh.",
+  "time": "2 minit",
+  "lede": "Klasik arked yang dimuatkan pada satu meja bercahaya. Bola perak jatuh dari atas, melantun pada tiga bamper terang, menggegarkan lastik dan turun ke celah antara dua flipper anda. Tugas anda ialah memastikan ia terus hidup. Setiap bamper bernilai 100 mata, setiap lastik 10, dan jika anda menyalakan ketiga-tiga bamper dengan bola yang sama anda memenangi jackpot 500 mata. Anda ada tiga bola, dan meja tidak pernah memaafkan pukulan yang terlambat.",
+  "controls": [
+    [
+      "Anak panah kiri atau kekunci Z",
+      "Gerakkan flipper kiri"
+    ],
+    [
+      "Anak panah kanan atau kekunci /",
+      "Gerakkan flipper kanan"
+    ],
+    [
+      "Ketik separuh kiri atau kanan meja",
+      "Gerakkan flipper sebelah itu (tahan untuk kekal di atas)"
+    ],
+    [
+      "Space atau ketik",
+      "Lancarkan bola"
+    ],
+    [
+      "Butang jeda di bahagian atas",
+      "Jeda permainan (juga terjeda sendiri jika anda menukar tab)"
+    ],
+    [
+      "Butang Main lagi",
+      "Mulakan permainan baharu dengan tiga bola"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cara bermain Pinball",
+      "p": [
+        "Tekan Mula bermain, kemudian ketik atau tekan Space untuk melancarkan bola. Ia meluncur naik melalui bamper dan turun semula ke arah flipper. Gerakkan pada saat yang tepat untuk menghantarnya naik semula: flipper kiri dengan anak panah kiri atau kekunci Z, flipper kanan dengan anak panah kanan atau kekunci /, dan di telefon ketik separuh kiri atau kanan meja. Tahan flipper di atas untuk menakung bola dan biarkan ia tenang sebelum menembak.",
+        "Bola terlepas apabila ia jatuh di antara dua flipper, melepasi pemandu yang condong. Anda ada tiga bola setiap permainan. Apabila yang ketiga jatuh, permainan tamat dan skor anda muktamad. Jika anda memecahkan rekod, skor baharu disimpan pada peranti ini."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kawalan"
+    },
+    {
+      "h": "Cara pemarkahan berfungsi",
+      "p": [
+        "Setiap kali kena bamper bernilai 100 mata, dan bamper kekal menyala sepanjang bola itu selepas anda mengenainya. Nyalakan ketiga-tiga bamper dengan bola yang sama untuk jackpot 500 mata; kemudian lampu dipadam dan anda boleh memenanginya lagi. Setiap lastik bernilai 10 mata, dan melalui lorong bintang menyalakan bintang untuk 50 mata; nyalakan kedua-dua bintang dengan bola yang sama untuk bonus lorong 250 mata.",
+        "Tiada pemasa dan tiada tahap: hanya kejatuhan yang menamatkan bola. Rali panjang jauh lebih bernilai daripada satu lantunan bertuah, kerana setiap bamper dalam perjalanan naik ialah 100 mata lagi."
+      ],
+      "table": {
+        "head": [
+          "Apa yang terjadi",
+          "Mata"
+        ],
+        "rows": [
+          [
+            "Kena bamper",
+            "100"
+          ],
+          [
+            "Ketiga-tiga bamper menyala dengan satu bola",
+            "Jackpot 500"
+          ],
+          [
+            "Kena lastik",
+            "10"
+          ],
+          [
+            "Lorong bintang",
+            "50"
+          ],
+          [
+            "Kedua-dua lorong menyala dengan satu bola",
+            "Bonus 250"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Dari mesin pinball pertama ke pusat arked",
+      "p": [
+        "Pinball berkembang daripada bagatelle, permainan ruang tamu di mana pemain menembak bola di papan condong yang dipenuhi pin. Mesin pinball syiling pertama, Baffle Ball, muncul pada tahun 1931, dan flipper yang mencirikan permainan ini hari ini ditambah pada tahun 1947 pada Humpty Dumpty buatan Gottlieb. Sebelum itu pemain hanya boleh melihat bola jatuh.",
+        "Menjelang 1970-an dan 1980-an, pinball ada di setiap pusat arked dengan skor elektronik, lampu berkelip dan kesan bunyi, dan mesin seperti The Addams Family (1992) menjadi mesin pinball paling laris sepanjang zaman. Meja ini mengekalkan intinya: dua flipper, tiga bamper dan bola yang sentiasa mahu jatuh."
+      ]
+    },
+    {
+      "h": "Petua untuk skor lebih tinggi",
+      "ol": [
+        "Gerakkan sedikit lewat, bukan awal. Bola patut dekat dengan flipper semasa ia naik, supaya pukulan menghantarnya tinggi dan lurus, bukan ke sisi.",
+        "Sasarkan bamper, bukan dinding. Bola yang naik di tengah meja turun semula melalui bamper, di mana setiap kena bernilai 100 mata.",
+        "Takung bola apabila ia bergolek perlahan: tahan flipper di atas, biarkan bola tenang, kemudian pukul apabila anda sedia menyasar.",
+        "Perhatikan lampu bamper. Dua yang menyala bermakna jackpot tinggal satu pukulan. Sasarkan tembakan seterusnya pada bamper yang gelap.",
+        "Di telefon, pegang peranti dengan dua tangan dan ketik dengan ibu jari: ibu jari kiri untuk flipper kiri, ibu jari kanan untuk flipper kanan."
+      ]
+    },
+    {
+      "h": "Lagi permainan arked",
+      "p": [
+        "Jika anda suka melantunkan bola, kemudikan pemukul dan pecahkan bata dalam [[brick-breaker]]. Untuk ujian refleks yang lebih pantas menentang armada alien, cuba [[alien-attack]]. Semua permainan pantas ada dalam [[cat:arcade|permainan arked]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Bagaimana saya menggerakkan flipper?",
+          "Anak panah kiri atau Z menggerakkan flipper kiri, anak panah kanan atau / yang kanan. Di telefon, ketik separuh kiri atau kanan meja. Tahan untuk mengekalkan flipper di atas."
+        ],
+        [
+          "Berapa bola yang saya dapat?",
+          "Tiga bola setiap permainan. Satu bola tamat apabila jatuh di antara flipper, dan permainan tamat apabila bola ketiga jatuh."
+        ],
+        [
+          "Bagaimana saya memenangi jackpot?",
+          "Kenakan ketiga-tiga bamper dengan bola yang sama. Setiap bamper kekal menyala selepas dikenai, dan menyalakan yang ketiga memberi 500 mata serta memadamkan semula lampu."
+        ],
+        [
+          "Apakah lorong bintang?",
+          "Dua bulatan bintang di kiri dan kanan meja. Lalukan bola melalui satu daripadanya untuk menyalakannya dan mendapat 50 mata; nyalakan kedua-duanya dengan bola yang sama untuk bonus 250 mata."
+        ],
+        [
+          "Adakah skor terbaik saya disimpan?",
+          "Ya. Skor terbaik anda disimpan dalam pelayar ini pada peranti ini, dan dipaparkan di bahagian atas skrin serta pada kad mula."
+        ],
+        [
+          "Bolehkah saya menjeda permainan?",
+          "Ya. Gunakan butang jeda di atas, dan permainan juga terjeda sendiri jika anda beralih ke tab atau aplikasi lain, jadi bola tidak jatuh semasa anda tidak melihat."
+        ]
+      ],
+      "h": "Soalan"
+    }
+  ],
+  "nameNote": "Same name in Malay."
+}

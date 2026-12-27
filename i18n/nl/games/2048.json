@@ -1,0 +1,192 @@
+{
+  "title": "2048",
+  "aka": [
+    "2048",
+    "2048 spel",
+    "2048 online",
+    "2048 puzzel",
+    "getallen samenvoegen",
+    "schuifpuzzel met getallen",
+    "2048 gratis spelen"
+  ],
+  "seoTitle": "2048 – Gratis online getallenpuzzel spelen",
+  "description": "Speel 2048 gratis online: schuif de edelstenen, voeg gelijke getallen samen en smeed de 2048-diamant. Borden van 3×3, 4×4 en 5×5, met ongedaan maken.",
+  "tagline": "Schuif, voeg samen en smeed de 2048-steen.",
+  "time": "5–20 min",
+  "lede": "De schuifpuzzel met getallen, opnieuw gemaakt met juwelen. Elke keer dat je samenvoegt, worden twee gelijke edelstenen één zeldzamere, tot je de regenboogkleurige 2048-diamant smeedt. Kies een bord van 3×3, 4×4 of 5×5, houd drie keer ongedaan maken achter de hand en ga verder met je spel wanneer je wilt.",
+  "controls": [
+    [
+      "Pijltjestoetsen of WASD",
+      "Alle edelstenen in die richting schuiven"
+    ],
+    [
+      "Vegen",
+      "Schuiven op een telefoon of tablet"
+    ],
+    [
+      "Slepen met de muis",
+      "Schuiven op een computer zonder toetsen"
+    ],
+    [
+      "U of Ctrl+Z",
+      "De laatste zet ongedaan maken (drie per spel)"
+    ],
+    [
+      "N",
+      "Een nieuw spel beginnen"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Zo speel je 2048",
+      "p": [
+        "Bij elke zet schuiven alle edelstenen op het bord zo ver mogelijk in één richting. Botsen twee stenen met hetzelfde getal tegen elkaar, dan smelten ze samen tot één steen met de som: twee 8’en worden een 16 en twee 16’en worden een 32.",
+        "Na elke zet verschijnt er een nieuwe steen op een vrij vak. Meestal is het een 2, en één op de tien keer een 4. Het bord loopt langzaam vol, dus het gaat erom sneller ruimte te maken dan die opraakt. Kun je niet meer schuiven en niets meer samenvoegen, dan is het spel afgelopen."
+      ]
+    },
+    {
+      "h": "Besturing",
+      "controls": true
+    },
+    {
+      "h": "De ladder van edelstenen",
+      "p": [
+        "In deze versie heeft elk getal zijn eigen steen, zodat je het bord aan de kleuren kunt aflezen nog voor je de cijfers leest. Hoe hoger het getal, hoe feller de gloed."
+      ],
+      "table": {
+        "head": [
+          "Getal",
+          "Edelsteen"
+        ],
+        "rows": [
+          [
+            "2",
+            "Lichte aquamarijn"
+          ],
+          [
+            "4",
+            "Mintgroene steen"
+          ],
+          [
+            "8",
+            "Topaas"
+          ],
+          [
+            "16",
+            "Barnsteen"
+          ],
+          [
+            "32",
+            "Robijn"
+          ],
+          [
+            "64",
+            "Roze spinel"
+          ],
+          [
+            "128",
+            "Goud"
+          ],
+          [
+            "256",
+            "Smaragd"
+          ],
+          [
+            "512",
+            "Saffier"
+          ],
+          [
+            "1024",
+            "Amethist"
+          ],
+          [
+            "2048",
+            "Regenboogdiamant"
+          ],
+          [
+            "4096 en hoger",
+            "Onyx met gouden cijfers"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Drie bordgroottes",
+      "dl": [
+        [
+          "3×3 Klein",
+          "Maar negen vakken, dus elke zet telt. Het doel is hier de saffier van 512; 1024 is een echte prestatie."
+        ],
+        [
+          "4×4 Klassiek",
+          "De oorspronkelijke uitdaging. Smeed de 2048-diamant en ga daarna door voor 4096."
+        ],
+        [
+          "5×5 Groot",
+          "Vijfentwintig vakken geven je ruimte om fouten te herstellen. Een ontspannen manier om 2048 te halen en een goed bord om de hoekmethode te leren."
+        ]
+      ]
+    },
+    {
+      "h": "Een strategie die echt werkt",
+      "p": [
+        "De meeste gewonnen spellen volgen hetzelfde plan: zet je grootste steen in een hoek en laat hem daar nooit meer weg."
+      ],
+      "ol": [
+        "Kies een hoek, bijvoorbeeld linksonder, en schuif vooral omlaag en naar links, zodat je grootste steen daar blijft.",
+        "Bouw op de onderste rij een aflopende reeks: de grootste in de hoek, daarnaast de op één na grootste, enzovoort. Het samenvoegen rolt dan als dominostenen door de reeks.",
+        "Houd de onderste rij vol. Zit er een gat in, dan kan een schuif naar rechts je hoeksteen van zijn plaats trekken.",
+        "Gebruik de derde richting (rechts, in dit voorbeeld) als het moet, en vermijd de vierde (omhoog) tenzij er geen andere zet is.",
+        "Voeg kleine stenen vroeg samen. Een bord vol losse 2’en en 4’en is zo vol.",
+        "Kijk één zet vooruit: na het schuiven valt er een nieuwe steen op een willekeurig leeg vak, en dat kan precies zijn waar je hem niet wilt.",
+        "Bewaar je drie keer ongedaan maken voor echte noodgevallen, zoals een steen die in jouw hoek belandt."
+      ]
+    },
+    {
+      "h": "Hoeveel zetten en punten kost een 2048?",
+      "p": [
+        "Nieuwe stenen komen als 2 en 4, gemiddeld 2,2 waard, en elke zet voegt er precies één toe. Om 2048 aan waarde in één steen te verzamelen heb je dus minstens zo’n 930 zetten nodig, en in het echt meer, omdat er altijd andere stenen op het bord liggen.",
+        "Bij elke samenvoeging komt het nieuwe getal bij je score. Is een 2048-steen helemaal uit 2’en opgebouwd, dan leveren alle samenvoegingen samen precies 20.480 punten op. Daarom betekent een score rond de 20.000 meestal dat de diamant dichtbij is."
+      ]
+    },
+    {
+      "h": "Waar 2048 vandaan komt",
+      "p": [
+        "De oorspronkelijke 2048 is gemaakt door de Italiaanse ontwikkelaar Gabriele Cirulli en verscheen gratis in maart 2014. Hij bouwde het in een weekend; het idee van schuiven en samenvoegen kwam van het mobiele spel Threes!, via een eerdere variant met de naam 1024.",
+        "Binnen enkele weken speelden miljoenen mensen het, en dankzij de open broncode ontstonden er talloze versies. Deze houdt zich aan de klassieke regels en voegt eigen edelstenen, drie bordgroottes, ongedaan maken en bewaarde spellen toe."
+      ]
+    },
+    {
+      "h": "Meer spellen om te proberen",
+      "p": [
+        "Houd je van samenvoegen? Laat fruit in een pot vallen en kweek een watermeloen in [[fruit-merge]], of vul rijen en kolommen in [[block-puzzle]]. Voor een puzzel zonder enige tijdsdruk sorteer je gekleurde ballen in [[ball-sort]]. Meer hersenkrakers vind je bij de [[cat:puzzle|puzzelspellen]]."
+      ]
+    },
+    {
+      "h": "Vragen",
+      "faq": [
+        [
+          "Eindigt het spel bij 2048?",
+          "Nee. Als je de 2048-diamant hebt gesmeed, kun je op hetzelfde bord doorgaan en mikken op 4096 en verder."
+        ],
+        [
+          "Wordt mijn spel bewaard?",
+          "Ja. Je huidige spel en beste score worden per bordgrootte op dit apparaat bewaard, dus je kunt de pagina sluiten en later verdergaan."
+        ],
+        [
+          "Hoe werkt ongedaan maken?",
+          "Je kunt het drie keer per spel. Elke keer neem je je laatste zet terug, inclusief de punten die hij opleverde. Twee keer achter elkaar kan niet."
+        ],
+        [
+          "Waarom verscheen er een 4 in plaats van een 2?",
+          "Eén op de tien nieuwe stenen is een 4. Het is toeval, dus houd er rekening mee."
+        ],
+        [
+          "Kan ik zonder toetsenbord spelen?",
+          "Ja. Veeg op een telefoon of tablet, of sleep met je muis over het bord."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Same name in Dutch."
+}

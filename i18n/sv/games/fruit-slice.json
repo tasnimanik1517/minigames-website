@@ -1,0 +1,165 @@
+{
+  "title": "Skär frukt",
+  "aka": [
+    "fruit ninja",
+    "skära frukt spel",
+    "fruktspel",
+    "fruit slice",
+    "hacka frukt spel"
+  ],
+  "seoTitle": "Skär frukt – Spela fruktspelet gratis online",
+  "description": "Spela Skär frukt gratis: saftig frukt flyger upp från brädan och du sveper för att skära. Tre liv, dubbla poäng för kombon och bomber att undvika.",
+  "tagline": "Svep. Skär. Rör inte bomberna.",
+  "time": "1 min",
+  "lede": "Det saftigaste arkadspelet i din webbläsare. Vattenmeloner, apelsiner, äpplen och kiwi flyger upp från skärbrädan, och ditt finger är kniven. Svep genom dem för att dela dem; tre eller fler i ett drag är en kombo värd dubbla poäng. Men se upp: missar du en frukt förlorar du ett liv, och att nudda en bomb kostar också ett. Du har tre liv, så låt varje svep räknas.",
+  "controls": [
+    [
+      "Svep eller dra över frukten",
+      "Dela den och få poäng"
+    ],
+    [
+      "Pausknappen högst upp",
+      "Pausa rundan (den pausas också av sig själv om du byter flik)"
+    ],
+    [
+      "Knappen Skär igen",
+      "Starta en ny runda"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Så spelar du Skär frukt",
+      "p": [
+        "Tryck på Börja skära så börjar frukten flyga upp nerifrån. Svep eller dra fingret eller musen över en frukt för att dela den och få 10 poäng. Frukten far upp i en båge och faller ner igen, så det du struntar i faller av brädan. Varje missad frukt kostar ett av dina tre liv, utom under de första tio sekunderna: det är en uppvärmning där missar inte kostar något, så att du hinner lära dig svepet.",
+        "Bomber flyger upp bland frukten. De är svarta, runda och gnistrar: svep aldrig genom en. Att nudda en bomb kostar också ett liv. När alla tre liven är slut ser du din poäng, hur många frukter du skar och din bästa kombo."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kontroller"
+    },
+    {
+      "h": "Poäng, kombon och liv",
+      "p": [
+        "Varje frukt är värd 10 poäng för sig. Skär du tre eller fler i ett enda svep är varje frukt värd 20 i stället, och det är så höga poäng blir till: ett långt svep genom en klunga är värt mycket mer än tre försiktiga små snitt.",
+        "Du börjar med tre liv. En frukt som faller oskuren kostar ett liv, och det gör också en bomb du skär av misstag. Bomber som faller av sig själva kostar ingenting, så låt bomben falla om du är osäker."
+      ],
+      "table": {
+        "head": [
+          "Händelse",
+          "Vad som händer"
+        ],
+        "rows": [
+          [
+            "🍉 Skära en frukt",
+            "+10 poäng"
+          ],
+          [
+            "🔪 Skära 3 eller fler i ett svep",
+            "+20 per frukt (kombo)"
+          ],
+          [
+            "⬇️ Frukt faller oskuren",
+            "Förlora ett liv (inte under uppvärmningen på 10 sekunder)"
+          ],
+          [
+            "💣 Bomb faller oskuren",
+            "Ingenting, låt den falla"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Skärarrang",
+      "table": {
+        "head": [
+          "Rang",
+          "Poäng"
+        ],
+        "rows": [
+          [
+            "🌱 Första snittet",
+            "Under 100"
+          ],
+          [
+            "🍊 Fruktfantast",
+            "100 till 249"
+          ],
+          [
+            "🔪 Prickskytt",
+            "250 till 499"
+          ],
+          [
+            "🍉 Skärexpert",
+            "500 till 799"
+          ],
+          [
+            "⚡ Knivmästare",
+            "800 till 1 199"
+          ],
+          [
+            "👑 Skärmästaren",
+            "1 200 eller mer"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Från arkadmaskin till pekskärm",
+      "p": [
+        "Att skära frukt blev en feber 2010, när Fruit Ninja kom till mobilen och gjorde en enkel idé, svep för att skära, till ett av de mest nedladdade mobilspelen någonsin. Hemligheten var känslan: frukt som spricker i två halvor med ett stänk saft är tillfredsställande på ett sätt som ett knapptryck aldrig blir.",
+        "Idén har kopierats i otaliga spel sedan dess, för den behöver ingen genomgång: den som någon gång delat ett äpple förstår direkt. Den här versionen behåller den enda rörelsen, lägger till kombon för flera frukter i ett svep och låter bomberna vara det enda du aldrig får röra."
+      ]
+    },
+    {
+      "h": "Tips för att skära mer frukt",
+      "ol": [
+        "Vänta på klungor. Frukten kommer i vågor, och ett svep genom tre på en gång ger dubbelt per frukt. Tålamod lönar sig mer än snabba små snitt.",
+        "Svep tvärs över bågen, inte mot en enstaka frukt. Ett långt diagonalt drag genom mitten av skärmen fångar frukt på olika höjd i en rörelse.",
+        "Låt bomberna falla. En bomb som faller av brädan kostar inget, så jaga aldrig en frukt med en bomb precis bredvid.",
+        "Skär nära bågens topp. Där saktar frukten in och hänger ett ögonblick: lättaste läget att ta två eller tre på en gång.",
+        "Håll mobilen i ena handen och svep med ett finger på den andra. Korta svep är snabbare och säkrare än långa drag."
+      ]
+    },
+    {
+      "h": "Fler arkadspel",
+      "p": [
+        "Sugen på en snabb klassiker till? Slå till mullvadar i [[whack-a-mole]]. Vill du hellre klättra än skära, studsa uppåt i [[sky-jump]]. Alla snabba spel finns bland [[cat:arcade|arkadspelen]]."
+      ]
+    },
+    {
+      "h": "Frågor",
+      "faq": [
+        [
+          "Hur skär jag frukten?",
+          "Svep eller dra fingret eller musen över en frukt. Det vita spåret visar var du svepte, och allt det korsar blir skuret."
+        ],
+        [
+          "Hur många poäng är en frukt värd?",
+          "10 poäng för sig. Skär du tre eller fler i ett svep är varje frukt värd 20 poäng i stället."
+        ],
+        [
+          "Vad händer om jag missar en frukt?",
+          "Den faller av brädan och du förlorar ett av dina tre liv, utom under de första tio sekunderna, en uppvärmning där missar inte kostar något. Bomber som faller av brädan kostar aldrig ett liv."
+        ],
+        [
+          "Vad händer om jag skär en bomb?",
+          "Du förlorar ett liv, skärmen blinkar rött och rundan fortsätter. När alla tre liven är slut är rundan över."
+        ],
+        [
+          "Hur många liv får jag?",
+          "Tre. Du förlorar ett för varje frukt som faller oskuren och för varje bomb du rör."
+        ],
+        [
+          "Sparas mitt bästa resultat?",
+          "Ja. Ditt bästa resultat sparas i den här webbläsaren på den här enheten och visas högst upp på skärmen och på startkortet."
+        ],
+        [
+          "Kan jag pausa spelet?",
+          "Ja. Använd pausknappen högst upp. Rundan pausas också av sig själv om du byter till en annan flik eller app."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Swedish name chosen from general knowledge; not checked against Swedish game portals."
+}

@@ -1,0 +1,174 @@
+{
+  "title": "Alergarea dinozaurului",
+  "aka": [
+    "dinozaurul din chrome",
+    "joc cu dinozaur",
+    "dino offline",
+    "t-rex aleargă",
+    "dinozaur care sare"
+  ],
+  "seoTitle": "Alergarea dinozaurului – clasicul dino, gratis",
+  "description": "Joacă Alergarea dinozaurului gratis: aleargă prin deșert, sari cactușii și ferește-te de pterodactili. Din ce în ce mai rapid. Cât de departe ajungi?",
+  "tagline": "Sari cactușii, lasă-te sub păsări. Cât de departe ajungi?",
+  "time": "2 min",
+  "lede": "Clasicul alergării fără sfârșit, în browserul tău. Un mic dinozaur verde aleargă printr-un deșert însorit care nu se termină, iar tu ai doar o săritură și o lăsare în jos. Cactușii îți taie calea și trebuie săriți. Pterodactilii zboară la înălțimea capului: sub cei joși te lași, pe sub cei înalți alergi. Totul începe cu o alergare ușoară și accelerează la fiecare 100 de puncte, deci cursa se termină mereu cu o împiedicare. Întrebarea e doar cât de departe ajungi.",
+  "controls": [
+    [
+      "Space, săgeată sus sau atingerea jocului",
+      "Sari cactușii"
+    ],
+    [
+      "Săgeată jos sau S ori butonul JOS ținut apăsat",
+      "Te lași sub pterodactilii joși"
+    ],
+    [
+      "Butonul SARI (dreapta jos)",
+      "Sari pe telefon"
+    ],
+    [
+      "Butonul JOS (stânga jos)",
+      "Te lași pe telefon"
+    ],
+    [
+      "Butonul de pauză de sus",
+      "Pune jocul pe pauză (se oprește și singur dacă schimbi fila)"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cum se joacă Alergarea dinozaurului",
+      "p": [
+        "Apasă „Începe cursa” și dinozaurul aleargă singur. Nu trebuie să-l conduci, doar să sari și să te lași în jos. Atinge jocul, apasă Space sau butonul mare SARI. O săritură trece un cactus sau chiar un grup, dar cu cât săritura e mai înaltă, cu atât stai mai mult în aer. Așa că atinge târziu pentru un singur cactus și devreme pentru un grup lat.",
+        "Pterodactilii zboară la două înălțimi. Cel jos vine la nivelul capului: ține săgeata în jos sau butonul JOS și dinozaurul se lipește de pământ până trece pasărea. Cel înalt trece pe deasupra, deci aleargă mai departe. Scorul e distanța, un punct pe metru, iar la fiecare 100 de puncte auzi un semnal."
+      ]
+    },
+    {
+      "h": "Comenzi",
+      "controls": true
+    },
+    {
+      "h": "Puncte și viteză",
+      "p": [
+        "Fiecare metru e un punct, deci scorul 250 înseamnă 250 de metri. Nu există monede sau puteri speciale: singura răsplată e distanța, singurul dușman e viteza. Dinozaurul pornește încet și accelerează odată cu scorul: la 100 de puncte aleargă cu vreo 20% mai repede decât la start, iar la 700 e în plină viteză, de aproape două ori și jumătate mai rapid.",
+        "Jocul se termină în clipa în care atingi un cactus sau o pasăre. Nu există a doua șansă și nici scut, dar cea mai bună distanță se salvează în acest browser, deci fiecare cursă e o ocazie s-o depășești."
+      ],
+      "table": {
+        "head": [
+          "Scor",
+          "Viteză"
+        ],
+        "rows": [
+          [
+            "0 puncte",
+            "1,0×, alergare ușoară"
+          ],
+          [
+            "100 de puncte",
+            "Cam 1,2×"
+          ],
+          [
+            "300 de puncte",
+            "Cam 1,6×"
+          ],
+          [
+            "500 de puncte",
+            "Cam 2,1×"
+          ],
+          [
+            "700 de puncte sau mai mult",
+            "2,5×, viteză maximă"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Insignele dinozaurului",
+      "table": {
+        "head": [
+          "Insignă",
+          "Puncte"
+        ],
+        "rows": [
+          [
+            "🦕 Pui de dinozaur",
+            "Sub 100"
+          ],
+          [
+            "🌵 Ocolitor de cactuși",
+            "100–299"
+          ],
+          [
+            "🏃 Alergător iute",
+            "300–599"
+          ],
+          [
+            "💨 Alergător în deșert",
+            "600–999"
+          ],
+          [
+            "🏆 Campion dinozaur",
+            "1.000–1.499"
+          ],
+          [
+            "👑 Legenda T-Rex",
+            "1.500 sau mai mult"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "De la browser în deșert",
+      "p": [
+        "Dinozaurul care aleargă a început în jocul offline din Chrome: când browserul Google pierdea conexiunea, pe pagina de eroare apărea un mic T-Rex pixelat care alerga printr-un deșert alb-negru când apăsai Space. A fost adăugat în 2014, iar în 2018 Google spunea că e jucat de 270 de milioane de ori pe lună, mai ales de oameni rămași fără internet.",
+        "Ideea a prins fiindcă regula încape într-o propoziție: sari cactușii, lasă-te sub păsări. Fără tutorial, fără butoane de învățat, fără vieți, doar simțul momentului. Versiunea de față păstrează regula și adaugă culoare: un deșert însorit, cactuși verzi, pterodactili mov și un dinozaur cu ceva mai multă personalitate decât originalul pixelat."
+      ]
+    },
+    {
+      "h": "Sfaturi ca să alergi mai departe",
+      "ol": [
+        "Sari târziu, nu devreme. O săritură făcută de departe se termină exact pe cactus. Așteaptă să fie aproape și abia atunci atinge.",
+        "Sub păsările joase te lași, nu sari. Pterodactilul jos zboară la nivelul capului, iar săritura spre el e cel mai frecvent motiv de împiedicare.",
+        "Pe sub păsările înalte alergi. Dacă pasărea e mult deasupra capului, mergi mai departe: săritura riscă doar să te aducă pe următorul cactus.",
+        "Urmărește spațiul de după un grup. Obstacolele vin în valuri, iar al doilea cactus e adesea mai aproape decât pare. Aterizează și sari imediat din nou.",
+        "Pe telefon, joacă cu ambele degete mari. Stângul ține JOS, dreptul apasă SARI, deci o pasăre joasă imediat după un cactus nu e o problemă.",
+        "Nu te panica atunci când accelerează. Jocul e mai rapid, dar înălțimea săriturii e aceeași. Momentul bun la 1,0× e bun și la 2,0×, doar că vine mai devreme."
+      ]
+    },
+    {
+      "h": "Mai multe jocuri arcade",
+      "p": [
+        "Alt clasic: strecoară-te printre țevi în [[flying-bird]] sau sari pe platforme în [[sky-jump]]. Dacă vrei să-ți testezi ochiul, trage cu bule în [[bubble-pop]]. Găsești toate jocurile rapide la [[cat:arcade|jocuri arcade]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Cum sar?",
+          "Apasă Space, săgeată sus sau W pe tastatură, atinge jocul ori apasă butonul mare verde SARI pe telefon. Dinozaurul sare doar de pe pământ, nu există săritură dublă."
+        ],
+        [
+          "Cum mă las sub o pasăre?",
+          "Ține apăsată săgeata în jos sau S pe tastatură ori butonul JOS pe telefon. Dinozaurul stă lipit de pământ până dai drumul. Ai nevoie doar la pterodactilii joși, cei înalți trec oricum pe deasupra."
+        ],
+        [
+          "Trebuie să sar păsările înalte?",
+          "Nu. Pterodactilul înalt trece peste capul dinozaurului, deci aleargă pe sub el. Te lași doar sub cei joși și sari doar cactușii."
+        ],
+        [
+          "Cât de rapid devine?",
+          "Dinozaurul pornește încet și accelerează cu scorul: cu vreo 20% mai repede la 100 de puncte și până la de două ori și jumătate după 700. Înălțimea săriturii rămâne aceeași."
+        ],
+        [
+          "Ce se întâmplă când ating un cactus?",
+          "Cursa se termină pe loc și vezi distanța pe cardul cu rezultatul. Recordul se salvează în acest browser, ca să-l poți depăși data viitoare."
+        ],
+        [
+          "Se salvează cel mai bun scor?",
+          "Da. Cel mai bun scor se salvează în acest browser, pe acest dispozitiv, și apare în partea de sus a ecranului și pe cardul de start."
+        ]
+      ],
+      "h": "Întrebări"
+    }
+  ],
+  "nameNote": "Romanian name chosen from general knowledge; not checked against Romanian game portals."
+}

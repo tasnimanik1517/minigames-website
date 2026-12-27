@@ -1,0 +1,156 @@
+{
+  "title": "Hitta paren",
+  "aka": [
+    "memory",
+    "memoryspel",
+    "minnesspel",
+    "para ihop kort",
+    "memory online"
+  ],
+  "seoTitle": "Hitta paren – Gratis memoryspel för 1 eller 2 spelare",
+  "description": "Spela Hitta paren gratis: vänd två kort, hitta paren och få tre stjärnor. Fyra storlekar, fyra bildserier, ensam eller två spelare på samma skärm.",
+  "tagline": "Vänd, minns, para ihop. Får du tre stjärnor?",
+  "time": "1–4 min",
+  "lede": "Det klassiska parspelet med glad min. Vänd två kort åt gången och behåll varje par du hittar. Spela ensam mot klockan och antalet drag, eller turas om med en kompis på samma skärm, med djur, godis, havsdjur eller rymdbilder på korten.",
+  "controls": [
+    [
+      "Klicka eller tryck på ett kort",
+      "Vända det"
+    ],
+    [
+      "Piltangenterna",
+      "Flytta mellan korten"
+    ],
+    [
+      "Enter eller Space",
+      "Vända det valda kortet"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Så spelar du Hitta paren",
+      "p": [
+        "Alla kort ligger först med baksidan upp, och varje bild finns på exakt två av dem. Vänd två kort. Är bilderna lika får paret ligga kvar öppet. Annars vänds båda tillbaka, och du ska komma ihåg vad som låg var.",
+        "När du spelar ensam räknas varje par kort du vänder som ett drag, och klockan startar med ditt första kort. Hitta alla par på så få drag som möjligt."
+      ]
+    },
+    {
+      "h": "Kontroller",
+      "controls": true
+    },
+    {
+      "h": "Storlekar och stjärnor",
+      "p": [
+        "Välj hur många kort du vill spela med i alternativen under brädet. Stjärnorna beror på hur många drag du behövde jämfört med antalet par."
+      ],
+      "table": {
+        "head": [
+          "Storlek",
+          "Kort",
+          "Par",
+          "3 stjärnor",
+          "2 stjärnor"
+        ],
+        "rows": [
+          [
+            "Lätt",
+            "12",
+            "6",
+            "9 drag eller färre",
+            "14 eller färre"
+          ],
+          [
+            "Normal",
+            "16",
+            "8",
+            "12 eller färre",
+            "18 eller färre"
+          ],
+          [
+            "Svår",
+            "20",
+            "10",
+            "15 eller färre",
+            "22 eller färre"
+          ],
+          [
+            "Expert",
+            "30",
+            "15",
+            "23 eller färre",
+            "33 eller färre"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Två spelare på samma skärm",
+      "p": [
+        "Välj 2 spelare och skicka enheten fram och tillbaka. Rutan högst upp lyser för den som står på tur. Hittar du ett par får du ett poäng och fortsätter; missar du går turen över. När sista paret är hittat vinner den som har flest, och lika många är oavgjort.",
+        "Med två spelare gäller det mer än ditt eget minne: varje kort motståndaren vänder är gratis information, så följ hens drag lika noga som dina egna."
+      ]
+    },
+    {
+      "h": "Bildserier",
+      "dl": [
+        [
+          "Djur",
+          "Pandor, rävar, ugglor, grodor, enhörningar och fler. Lättast för yngre spelare, eftersom varje bild har ett namn de kan."
+        ],
+        [
+          "Godis",
+          "Munkar, muffins, klubbor och tårtor. Flera bilder har liknande färger, så den här serien är lite klurigare."
+        ],
+        [
+          "Hav",
+          "Fiskar, bläckfiskar, krabbor, sköldpaddor och valar på ljusblå kort."
+        ],
+        [
+          "Rymden",
+          "Raketer, planeter, kometer och astronauter på mörka kort, med några bilder som är lika med flit."
+        ]
+      ]
+    },
+    {
+      "h": "Så minns du fler kort",
+      "ol": [
+        "Säg bildens namn i huvudet när ett kort vänds: ”räv, uppe till vänster”. Ord fastnar bättre än bara bilder.",
+        "Vänd korten i en fast ordning, till exempel rad för rad, så att du alltid vet vilka du redan har sett.",
+        "Visar ditt första kort en bild du sett förut, vänd dess par. Är den ny, vänd ett kort du inte har sett: du kan ha tur, och annars har du lärt dig ett kort till.",
+        "Dela in korten du kan i små grupper, som ”paret i hörnet” eller ”de två katterna i mittenraden”.",
+        "Slösa inte drag på kort du redan vet inte hör ihop."
+      ]
+    },
+    {
+      "h": "Varför det är svårare än det ser ut",
+      "p": [
+        "Arbetsminnet, den del som håller reda på det som händer just nu, rymmer bara en handfull saker åt gången. Forskare har länge diskuterat antalet: George Millers berömda artikel från 1956 föreslog ungefär sju, och senare arbeten pekar snarare på fyra grupper för de flesta. Ett bräde med 30 kort är långt mer än så, och därför gör knepen med namn och grupper så stor skillnad.",
+        "Själva spelet är gammalt och har många namn. På engelska kallas det ofta Concentration, som också var namnet på ett amerikanskt tv-program byggt kring det, och i Storbritannien är det känt som Pairs eller Pelmanism."
+      ]
+    },
+    {
+      "h": "Fler spel att prova",
+      "p": [
+        "Träna en annan färdighet i [[reaction-time-test]], eller möt en kompis i [[tic-tac-toe]]. För ett lugnt upptäckarspel, prova [[endless-craft]]. Fler spel för två finns bland [[cat:two-player|spel för 2 spelare]]."
+      ]
+    },
+    {
+      "h": "Frågor",
+      "faq": [
+        [
+          "Sparas mina bästa resultat?",
+          "Ja. Ditt bästa resultat för varje storlek, först minst antal drag och sedan snabbaste tid, sparas på den här enheten."
+        ],
+        [
+          "Passar det för barn?",
+          "Ja. Lätt med serien Djur är en mjuk start, och ingen timer avslutar spelet, så ingen får ont om tid."
+        ],
+        [
+          "Är brädet nytt varje gång?",
+          "Ja. Bilderna väljs slumpvis ur serien och blandas varje gång."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Memory is a Ravensburger trademark in Sweden too, so the title is generic and memory is only in aka. From general knowledge, not checked online."
+}

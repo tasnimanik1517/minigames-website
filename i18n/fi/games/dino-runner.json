@@ -1,0 +1,174 @@
+{
+  "title": "Dinojuoksu",
+  "aka": [
+    "dinopeli",
+    "chrome dino",
+    "dinosauruspeli",
+    "t-rex peli",
+    "dinopeli ilman nettiä"
+  ],
+  "seoTitle": "Dinojuoksu – Pelaa klassista dinosauruspeliä netissä",
+  "description": "Pelaa Dinojuoksua ilmaiseksi: pinko aavikon halki, hyppää kaktusten yli ja kyyristy lentoliskojen ali. Vauhti kasvaa. Kuinka pitkälle dinosi pääsee?",
+  "tagline": "Hyppää kaktukset, kyyristy lintujen ali: kuinka pitkälle dino juoksee?",
+  "time": "2 min",
+  "lede": "Loputtoman juoksun klassikko selaimessasi. Pieni vihreä dino pinkoo aurinkoisella aavikolla, joka ei lopu koskaan, ja sinä vain hyppäät ja kyyristyt. Kaktukset tukkivat maan, joten loikkaa niiden yli. Lentoliskot syöksyvät pään korkeudella: kyyristy matalien ali ja juokse korkeiden ali. Alku on kevyttä hölkkää, ja vauhti kasvaa joka 100 pisteen välein, joten juoksu päättyy aina kompastumiseen. Kysymys on vain siitä, kuinka pitkälle ehdit sitä ennen.",
+  "controls": [
+    [
+      "Space, ylänuoli tai pelin napautus",
+      "Hyppy kaktusten yli"
+    ],
+    [
+      "Alanuoli tai S, tai pidä KYYRY-painiketta pohjassa",
+      "Kyyristyminen matalien lentoliskojen ali"
+    ],
+    [
+      "HYPPY-painike (oikealla alhaalla)",
+      "Hyppy puhelimella"
+    ],
+    [
+      "KYYRY-painike (vasemmalla alhaalla)",
+      "Kyyristyminen puhelimella"
+    ],
+    [
+      "Taukopainike ylhäällä",
+      "Pelin tauko (peli pysähtyy myös itsestään, jos vaihdat välilehteä)"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Miten Dinojuoksua pelataan",
+      "p": [
+        "Paina ”Ala juosta”, niin dino lähtee itsestään. Et ohjaa sitä, vaan ainoastaan hyppäät ja kyyristyt. Napauta peliä, paina Space tai isoa HYPPY-painiketta. Hyppy ylittää kaktuksen tai kaktusryhmän, mutta mitä korkeampi hyppy, sitä kauemmin olet ilmassa. Yhden kaktuksen kohdalla napauta siis myöhään ja lyhyesti, leveän ryhmän kohdalla ajoissa.",
+        "Lentoliskot lentävät kahdella korkeudella. Matala tulee pään korkeudella: pidä alanuolta tai KYYRY-painiketta pohjassa, niin dino litistyy, kunnes lintu on mennyt. Korkea lentää dinon pään yläpuolella, joten juokse vain sen ali. Pisteesi ovat juoksemasi matka, yksi piste per metri, ja 100 pisteen välein kuuluu fanfaari."
+      ]
+    },
+    {
+      "h": "Ohjaimet",
+      "controls": true
+    },
+    {
+      "h": "Pisteet ja nopeus",
+      "p": [
+        "Jokaisesta juostusta metristä saa yhden pisteen, joten 250 pistettä tarkoittaa 250 metriä. Kolikoita tai tehosteita ei ole: ainoa palkinto on matka, ainoa vihollinen vauhti. Dino aloittaa kevyellä hölkällä ja nopeutuu pisteidesi mukana: 100 pisteessä se juoksee noin 20 % nopeammin kuin alussa, ja 700 pisteessä se on täydessä spurtissa, lähes kaksi ja puoli kertaa lähtövauhdissa.",
+        "Peli päättyy heti, kun kosketat kaktusta tai lintua. Toista mahdollisuutta tai kilpeä ei ole. Pisin matkasi tallentuu kuitenkin tähän selaimeen, joten jokainen juoksu on tilaisuus parantaa sitä."
+      ],
+      "table": {
+        "head": [
+          "Tulos",
+          "Nopeus"
+        ],
+        "rows": [
+          [
+            "0 pistettä",
+            "1,0× (kevyt hölkkä)"
+          ],
+          [
+            "100 pistettä",
+            "Noin 1,2×"
+          ],
+          [
+            "300 pistettä",
+            "Noin 1,6×"
+          ],
+          [
+            "500 pistettä",
+            "Noin 2,1×"
+          ],
+          [
+            "700 pistettä ja yli",
+            "2,5× (täysi spurtti)"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Dinomerkit",
+      "table": {
+        "head": [
+          "Merkki",
+          "Pisteet"
+        ],
+        "rows": [
+          [
+            "🦕 Vastakuoriutunut",
+            "Alle 100"
+          ],
+          [
+            "🌵 Kaktuksenväistäjä",
+            "100–299"
+          ],
+          [
+            "🏃 Nopea juoksija",
+            "300–599"
+          ],
+          [
+            "💨 Aavikkokiitäjä",
+            "600–999"
+          ],
+          [
+            "🏆 Dinomestari",
+            "1 000–1 499"
+          ],
+          [
+            "👑 T-Rex-legenda",
+            "1 500 tai enemmän"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Selaimesta aavikolle",
+      "p": [
+        "Juokseva dinosaurus alkoi Chromen offline-pelinä: kun Googlen selain menetti yhteyden, virhesivulle ilmestyi pieni pikselinen T-Rex, ja Space sai sen juoksemaan mustavalkoisella aavikolla. Se lisättiin vuonna 2014, ja vuonna 2018 Google kertoi, että sitä pelattiin 270 miljoonaa kertaa kuussa, enimmäkseen niiden toimesta, joiden netti oli juuri katkennut.",
+        "Idea jäi elämään, koska sääntö mahtuu yhteen lauseeseen: hyppää kaktukset, kyyristy lintujen ali. Ei opastusta, ei opeteltavia painikkeita, ei laskettavia elämiä, vain ajoitusta. Tämä versio pitää säännön ja lisää väriä: aurinkoisen aavikon, vihreät kaktukset, violetit lentoliskot ja dinon, joka kyyristyy, hyppää ja kompastuu hieman persoonallisemmin kuin alkuperäinen pikselihahmo."
+      ]
+    },
+    {
+      "h": "Vinkkejä pidemmälle juoksemiseen",
+      "ol": [
+        "Hyppää myöhään, älä aikaisin. Liian kaukaa hypätessä laskeudut kaktuksen päälle. Odota, että se on lähellä, ja napauta sitten.",
+        "Kyyristy matalien lintujen ali, älä hyppää. Matala lentolisko lentää pään korkeudella, ja siihen hyppääminen on yleisin tapa päättää juoksu.",
+        "Juokse korkeiden lintujen ali. Jos lintu lentää selvästi dinon pään yläpuolella, jatka juoksua. Hypätessä vain riskeeraat laskeutua seuraavaan kaktukseen.",
+        "Tarkkaile ryhmän jälkeistä väliä. Esteet tulevat ryhmissä, ja toinen kaktus on usein lähempänä kuin ensimmäinen. Laskeudu ja hyppää heti uudelleen.",
+        "Puhelimella käytä kahta peukaloa. Vasen pitää KYYRY-painiketta, oikea napauttaa HYPPY, joten matala lintu heti kaktuksen jälkeen ei yllätä.",
+        "Pysy rauhallisena vauhdin kasvaessa. Peli nopeutuu, mutta hypyt pysyvät yhtä korkeina. Vauhdissa 1,0× oppimasi ajoitus toimii myös vauhdissa 2,0×, se vain tulee aiemmin."
+      ]
+    },
+    {
+      "h": "Lisää arcade-pelejä",
+      "p": [
+        "Jos haluat toisen nopean klassikon, kokeile näitä: [[flying-bird]] tai [[sky-jump]]. Jos testaat mieluummin tähtäystäsi kuin ajoitustasi, ammu kuplia: [[bubble-pop]]. Kaikki nopeat pelit löydät kohdasta [[cat:arcade|arcade-pelit]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Miten hyppään?",
+          "Paina näppäimistöllä Space, ylänuoli tai W, napauta pelialuetta tai paina puhelimella isoa vihreää HYPPY-painiketta. Dino hyppää vain maasta, joten kaksoishyppyä ilmassa ei ole."
+        ],
+        [
+          "Miten kyyristyn linnun ali?",
+          "Pidä näppäimistöllä alanuolta tai S-näppäintä pohjassa tai puhelimella KYYRY-painiketta. Dino pysyy litteänä, kunnes päästät irti. Kyyristymistä tarvitaan vain matalien lentoliskojen kohdalla, korkeat lentävät joka tapauksessa pään yli."
+        ],
+        [
+          "Pitääkö korkeiden lintujen kohdalla hypätä?",
+          "Ei. Korkea lentolisko lentää dinon pään yläpuolella, joten juokse vain sen ali. Kyyristyä tarvitsee vain matalien lintujen kohdalla ja hypätä vain kaktusten."
+        ],
+        [
+          "Kuinka nopeaksi peli muuttuu?",
+          "Dino aloittaa kevyellä hölkällä ja nopeutuu pisteidesi mukana: noin 20 % nopeammaksi 100 pisteessä ja jopa kaksi ja puoli kertaa lähtövauhtiin 700 pisteen jälkeen. Hypyt pysyvät koko ajan yhtä korkeina."
+        ],
+        [
+          "Mitä tapahtuu, kun osun kaktukseen?",
+          "Juoksu päättyy heti, ja matkasi näkyy tuloskortissa. Ennätyksesi tallentuu tähän selaimeen, joten voit yrittää parantaa sitä seuraavalla kerralla."
+        ],
+        [
+          "Tallentuuko ennätykseni?",
+          "Kyllä. Ennätyksesi tallentuu tähän selaimeen tällä laitteella, ja näet sen näytön yläreunassa ja aloituskortissa."
+        ]
+      ],
+      "h": "Kysymyksiä"
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Finnish players name this game; not checked against Finnish portals or search data yet."
+}

@@ -1,0 +1,156 @@
+{
+  "title": "Padanan Kad",
+  "aka": [
+    "permainan ingatan",
+    "memory game",
+    "cari pasangan kad",
+    "kad padanan",
+    "uji ingatan"
+  ],
+  "seoTitle": "Padanan Kad – Permainan Ingatan Percuma, 1 atau 2 Pemain",
+  "description": "Main Padanan Kad percuma: buka dua kad, cari pasangan dan dapatkan tiga bintang. Empat saiz, empat set gambar, seorang diri atau dua pemain pada satu skrin.",
+  "tagline": "Buka, ingat, padankan. Bolehkah anda dapat tiga bintang?",
+  "time": "1–4 minit",
+  "lede": "Permainan pasangan klasik dengan wajah yang mesra. Buka dua kad setiap kali dan simpan setiap pasangan yang ditemui. Main sendirian menentang jam dan bilangan langkah, atau bergilir dengan kawan pada skrin yang sama, dengan gambar haiwan, manisan, hidupan laut atau angkasa pada kad.",
+  "controls": [
+    [
+      "Klik atau ketik satu kad",
+      "Buka kad itu"
+    ],
+    [
+      "Kekunci anak panah",
+      "Bergerak antara kad"
+    ],
+    [
+      "Enter atau Space",
+      "Buka kad yang dipilih"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cara bermain Padanan Kad",
+      "p": [
+        "Semua kad bermula tertutup, dan setiap gambar ada pada tepat dua kad. Buka mana-mana dua kad. Jika gambarnya sama, pasangan itu kekal terbuka. Jika tidak, kedua-duanya tertutup semula, dan tugas anda ialah mengingati apa ada di mana.",
+        "Dalam permainan sendirian, setiap dua kad yang dibuka dikira satu langkah, dan jam bermula dengan kad pertama. Cari semua pasangan dengan langkah sesedikit mungkin."
+      ]
+    },
+    {
+      "h": "Kawalan",
+      "controls": true
+    },
+    {
+      "h": "Saiz dan bintang",
+      "p": [
+        "Pilih berapa kad untuk dimainkan dalam pilihan di bawah papan. Bintang anda bergantung pada bilangan langkah berbanding jumlah pasangan."
+      ],
+      "table": {
+        "head": [
+          "Saiz",
+          "Kad",
+          "Pasangan",
+          "3 bintang",
+          "2 bintang"
+        ],
+        "rows": [
+          [
+            "Mudah",
+            "12",
+            "6",
+            "9 langkah atau kurang",
+            "14 atau kurang"
+          ],
+          [
+            "Biasa",
+            "16",
+            "8",
+            "12 atau kurang",
+            "18 atau kurang"
+          ],
+          [
+            "Sukar",
+            "20",
+            "10",
+            "15 atau kurang",
+            "22 atau kurang"
+          ],
+          [
+            "Pakar",
+            "30",
+            "15",
+            "23 atau kurang",
+            "33 atau kurang"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Dua pemain pada satu skrin",
+      "p": [
+        "Tukar ke 2 pemain dan hulurkan peranti silih berganti. Penanda di atas menyala untuk pemain yang mendapat giliran. Jumpa pasangan dan anda mendapat satu mata serta main lagi; tersilap dan giliran beralih. Apabila pasangan terakhir ditemui, pemain dengan lebih banyak pasangan menang, dan jumlah yang sama bermakna seri.",
+        "Permainan dua pemain bukan sekadar ingatan sendiri: setiap kad yang dibuka lawan ialah maklumat percuma untuk anda, jadi perhatikan gilirannya seteliti giliran anda."
+      ]
+    },
+    {
+      "h": "Set gambar",
+      "dl": [
+        [
+          "Haiwan",
+          "Panda, musang, burung hantu, katak, unikorn dan banyak lagi. Set paling mudah untuk kanak-kanak kerana setiap gambar ada nama yang mereka tahu."
+        ],
+        [
+          "Manisan",
+          "Donat, kek cawan, lolipop dan kek. Beberapa gambar berkongsi warna, jadi set ini sedikit lebih mencabar."
+        ],
+        [
+          "Lautan",
+          "Ikan, kurita, ketam, penyu dan ikan paus pada kad biru lembut."
+        ],
+        [
+          "Angkasa",
+          "Roket, planet, komet dan angkasawan pada kad gelap, dengan beberapa gambar yang sengaja dibuat serupa."
+        ]
+      ]
+    },
+    {
+      "h": "Cara mengingati lebih banyak kad",
+      "ol": [
+        "Sebut nama gambar dalam hati apabila kad dibuka: 'musang, kiri atas'. Perkataan lebih mudah melekat daripada gambar sahaja.",
+        "Buka kad mengikut urutan tetap, contohnya baris demi baris, supaya anda sentiasa tahu kad mana yang sudah dilihat.",
+        "Apabila kad pertama menunjukkan gambar yang pernah dilihat, buka pasangannya. Jika gambarnya baharu, buka kad yang belum dilihat: mungkin anda bertuah, dan jika tidak anda tahu satu kad lagi.",
+        "Kumpulkan kad yang anda tahu dalam kelompok kecil, seperti 'pasangan di sudut' atau 'dua kucing di baris tengah'.",
+        "Jangan bazirkan langkah pada kad yang anda sudah tahu tidak sepadan."
+      ]
+    },
+    {
+      "h": "Mengapa ia lebih sukar daripada yang disangka",
+      "p": [
+        "Ingatan kerja anda, bahagian yang menyimpan perkara sekarang, hanya memuatkan beberapa perkara serentak. Penyelidik sudah lama membahaskan jumlahnya: kertas terkenal George Miller pada tahun 1956 mencadangkan kira-kira tujuh, dan kajian kemudian menunjukkan lebih dekat kepada empat kelompok bagi kebanyakan orang. Papan dengan 30 kad jauh melebihi itu, sebab itulah helah menamakan dan mengelompokkan di atas sangat membantu.",
+        "Permainan ini sudah lama dan ada banyak nama. Dalam bahasa Inggeris ia sering dipanggil Concentration, yang juga nama kuiz televisyen Amerika berdasarkan permainan ini, dan di Britain ia dikenali sebagai Pairs atau Pelmanism."
+      ]
+    },
+    {
+      "h": "Lagi permainan untuk dicuba",
+      "p": [
+        "Latih kemahiran lain dengan [[reaction-time-test]], atau lawan kawan dalam [[tic-tac-toe]]. Untuk permainan penemuan yang santai, cuba [[endless-craft]]. Lagi permainan untuk dua orang ada dalam [[cat:two-player|permainan 2 pemain]]."
+      ]
+    },
+    {
+      "h": "Soalan",
+      "faq": [
+        [
+          "Adakah keputusan terbaik saya disimpan?",
+          "Ya. Keputusan terbaik untuk setiap saiz, langkah paling sedikit dahulu dan kemudian masa terpantas, disimpan pada peranti ini."
+        ],
+        [
+          "Adakah ia sesuai untuk kanak-kanak?",
+          "Ya. Mod mudah dengan set haiwan ialah permulaan yang lembut, dan tiada pemasa yang menamatkan permainan, jadi tiada siapa kesuntukan masa."
+        ],
+        [
+          "Adakah papan berubah setiap permainan?",
+          "Ya. Gambar dipilih secara rawak daripada set dan dikocok setiap kali."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Malay name chosen from general knowledge; not checked against Malay game portals."
+}

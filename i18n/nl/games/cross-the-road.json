@@ -1,0 +1,136 @@
+{
+  "title": "Steek de weg over",
+  "aka": [
+    "crossy road",
+    "kip steekt de weg over",
+    "kip spel weg oversteken",
+    "frogger",
+    "oversteekspel",
+    "kippenspel",
+    "cross the road"
+  ],
+  "seoTitle": "Steek de weg over – Gratis kippenspel online",
+  "description": "Speel gratis Steek de weg over: laat een kip over drukke wegen en rivieren springen. Ontwijk auto’s, rijd mee op boomstammen en pak de munten.",
+  "tagline": "Eén kip. Eindeloos verkeer. Hoever kun jij springen?",
+  "time": "2 min",
+  "lede": "Eén kip, één eindeloze weg. Spring vooruit over het gras, ontwijk de auto’s die voorbijrazen en rijd op een boomstam de rivier over, en dat steeds opnieuw, tot het verkeer uiteindelijk wint. Het begint rustig, met trage auto’s en grote gaten, en hoe verder je springt, hoe sneller en drukker het wordt. Je grootste afstand wordt bewaard, dus er is altijd nog een rij om te verbeteren.",
+  "controls": [
+    [
+      "Pijltjestoetsen of WASD",
+      "Omhoog, omlaag, naar links of rechts springen"
+    ],
+    [
+      "Veeg of tik rond de kip",
+      "Naar je vinger toe springen"
+    ],
+    [
+      "Pauzeknop bovenaan",
+      "De oversteek pauzeren (die pauzeert ook vanzelf als je van tabblad wisselt)"
+    ],
+    [
+      "Knop Opnieuw spelen",
+      "Een nieuwe oversteek beginnen"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Zo speel je Steek de weg over",
+      "p": [
+        "Druk op Spelen en laat de kip vooruit springen met de pijltjestoetsen, WASD, een veeg of een tik rond de kip. Elke sprong is één vak: over gras, over de weg of op een boomstam in de rivier. Je score is de verste rij die je bereikt, plus 5 punten voor elke munt die je onderweg oppakt.",
+        "De eerste drie rijen zijn veilig gras, zodat je kunt leren springen voordat er iets beweegt. Daarna is de wereld een mix van gras, weg en rivier die elke keer opnieuw wordt gemaakt, dus geen twee oversteken zijn hetzelfde."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Besturing"
+    },
+    {
+      "h": "Wegen, rivieren en waar je aan doodgaat",
+      "p": [
+        "Op een weg razen auto’s en vrachtwagens in één richting voorbij. Stap je op het verkeerde moment een rijbaan op, dan word je geplet, dus let op de gaten, spring tussen de voertuigen door en blijf nooit midden op de weg staan. Hoe verder je komt, hoe sneller het verkeer en hoe kleiner de gaten.",
+        "Op een rivier is het water zelf het gevaar: spring je erin zonder boomstam, dan plons je meteen naar beneden. Boomstammen drijven mee met de stroom en nemen je mee als je erop staat, dus steek snel over en rijd nooit mee tot buiten het scherm. Een boom op een grasrij houdt je tegen; ga eromheen.",
+        "Op sommige grasrijen liggen munten. Spring erop om er een te pakken voor 5 bonuspunten, maar alleen als je daardoor niet voor een vrachtwagen belandt."
+      ]
+    },
+    {
+      "h": "Score en munten",
+      "table": {
+        "head": [
+          "Wat je doet",
+          "Punten"
+        ],
+        "rows": [
+          [
+            "Elke overgestoken rij",
+            "1"
+          ],
+          [
+            "Elke gepakte munt",
+            "5"
+          ],
+          [
+            "Je grootste afstand",
+            "Bewaard op dit apparaat"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Van Frogger tot de kip",
+      "p": [
+        "Door het verkeer springen is een van de oudste ideeën in de speelhal: in Frogger, dat Konami in 1981 uitbracht, stak een kikker op precies deze manier wegen en rivieren over, en het werd een van de meest gekopieerde arcadespellen ooit.",
+        "Crossy Road, in 2014 uitgebracht door de Australische studio Hipster Whale, nam hetzelfde idee, verving de kikker door een kip, maakte de oversteek eindeloos en voegde munten toe. Het werd een hit op telefoons, haalde meer dan 100 miljoen downloads en maakte van ‘waarom stak de kip de weg over?’ een spel dat je echt kunt spelen. Deze versie houdt dezelfde regel aan: één sprong tegelijk, en het verkeer stopt nooit."
+      ]
+    },
+    {
+      "h": "Tips om verder te komen",
+      "ol": [
+        "Spring in korte stukjes en wacht op veilig gras om de weg voor je te bekijken. Het verkeer in rennen is de meest voorkomende manier om geplet te worden.",
+        "Zorg dat je net achter een auto landt, in het gat dat hij achterlaat, in plaats van op het gat ervoor te jagen.",
+        "Spring bij rivieren op het midden van een boomstam en steek met twee of drie snelle sprongen over: de stam neemt je zijwaarts mee zolang je erop staat.",
+        "In het begin, als het verkeer traag is, zijn munten de omweg waard. Later zijn 5 punten zelden een riskante sprong opzij waard.",
+        "Veeg op een telefoon in plaats van te tikken: een veeg springt altijd in de richting die je bedoelde, ook als je vinger niet precies goed landt."
+      ]
+    },
+    {
+      "h": "Meer arcadespellen",
+      "p": [
+        "Stuur je liever dan je springt, eet dan eieren en word langer in het klassieke [[snake]]. Voor nog een eindeloze ren met grotere sprongen probeer je [[dino-runner]]. Alle snelle spellen staan bij de [[cat:arcade|arcadespellen]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Waarom ging ik dood bij de rivier?",
+          "Het water is dodelijk tenzij je op een boomstam staat. Spring op een stam, steek snel over en rijd nooit mee tot buiten het scherm: hij neemt je mee."
+        ],
+        [
+          "Gaan de auto’s sneller rijden?",
+          "Ja. Hoe verder je springt, hoe sneller en drukker het verkeer en hoe kleiner de gaten, dus het wordt steeds moeilijker naarmate je langer overleeft."
+        ],
+        [
+          "Wat doen munten?",
+          "Elke munt is 5 bonuspunten waard. Munten liggen alleen op grasrijen, en er een pakken verandert niets aan het verkeer."
+        ],
+        [
+          "Kan ik terugspringen?",
+          "Ja. Spring omlaag om terug te gaan naar een rij die je al bent overgestoken; handig als de weg voor je vol vrachtwagens zit en je een veilige plek nodig hebt."
+        ],
+        [
+          "Wordt mijn beste score bewaard?",
+          "Ja. Je beste score wordt in deze browser op dit apparaat bewaard en staat bovenaan het scherm en op de startkaart."
+        ],
+        [
+          "Kan ik het spel pauzeren?",
+          "Ja. Gebruik de pauzeknop bovenaan. Het spel pauzeert ook vanzelf als je naar een ander tabblad of een andere app gaat."
+        ],
+        [
+          "Is dit het officiële Crossy Road?",
+          "Nee. Steek de weg over is ons eigen spel, gemaakt voor deze site en geïnspireerd op een klassiek genre. Het is niet verbonden aan of goedgekeurd door Hipster Whale. Crossy Road is een handelsmerk van de eigenaar."
+        ]
+      ],
+      "h": "Vragen"
+    }
+  ],
+  "nameNote": "Dutch name chosen from general knowledge; not checked against Dutch game portals."
+}

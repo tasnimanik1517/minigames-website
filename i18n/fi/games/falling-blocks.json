@@ -1,0 +1,191 @@
+{
+  "title": "Putoavat palikat",
+  "aka": [
+    "tetris",
+    "tetris netissä",
+    "tetris ilmaiseksi",
+    "palikkapeli tetris",
+    "klassinen tetris"
+  ],
+  "seoTitle": "Putoavat palikat – Ilmainen palikkapeli netissä",
+  "description": "Pelaa Putoavat palikat -peliä ilmaiseksi: siirrä ja käännä paloja, täytä rivejä ja tavoittele neljän rivin Quadia. Nopeutuu 10 rivin välein.",
+  "tagline": "Pinoa palikat, tyhjennä rivit: neljä kerralla on Quad.",
+  "time": "5 min",
+  "lede": "Putoavien palikoiden klassikko selaimessasi. Seitsemän muotoa, I, O, T, S, Z, J ja L, putoaa yksi kerrallaan 10 ruutua leveään kuiluun. Siirrä pala vasemmalle tai oikealle, käännä se paikalleen ja tyhjennä rivi täyttämällä se kokonaan. Jos jätät aukkoja, pino kasvaa, ja jos tyhjennät neljä riviä yhdellä I-palalla, se on Quad. Taso yksi alkaa tarkoituksella hitaasti, ja sitten palikat putoavat nopeammin 10 rivin välein.",
+  "controls": [
+    [
+      "Vasen / oikea nuoli",
+      "Putoavan palikan siirto"
+    ],
+    [
+      "Ylänuoli tai X",
+      "Palikan kääntö"
+    ],
+    [
+      "Alanuoli",
+      "Pehmeä pudotus (nopeampi, +1 piste per askel)"
+    ],
+    [
+      "Space",
+      "Pikapudotus: palikka iskeytyy alas (+2 pistettä per askel)"
+    ],
+    [
+      "Laudan alla olevat painikkeet",
+      "Siirto, kääntö ja pudotus puhelimella"
+    ],
+    [
+      "Taukopainike ylhäällä",
+      "Pelin tauko (peli pysähtyy myös itsestään, jos vaihdat välilehteä)"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Miten Putoavat palikat -peliä pelataan",
+      "p": [
+        "Paina ”Ala pinota”, niin ensimmäinen palikka putoaa. Siirrä sitä nuolinäppäimillä, tai puhelimella laudan alla olevilla isoilla painikkeilla, vasemmalle tai oikealle, käännä ja pudota. Jokainen palikka jää siihen, mihin se laskeutuu, joten mieti yksi pala eteenpäin: oikealla oleva ”Seuraava”-ruutu näyttää aina, mitä on tulossa.",
+        "Kun rivi on aivan täynnä, se katoaa ja tuo pisteitä, ja kaikki sen yläpuolella laskeutuu. Yhdestä rivistä saa 100 pistettä, kahdesta 300, kolmesta 500 ja neljästä kerralla yhdellä suoralla I-palalla 800. Neljän rivin tyhjennys on Quad, ja se on kahdeksan yksittäisen rivin arvoinen, joten toisella reunalla kannattaa pitää yhden sarakkeen aukkoa I-palalle.",
+        "Peli päättyy, kun pino yltää huipulle eikä uudella palikalla ole paikkaa. Ennätyksesi tallentuu tähän selaimeen, ja haaleat ääriviivat jokaisen putoavan palikan alla näyttävät tarkasti, mihin se laskeutuu."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Ohjaimet"
+    },
+    {
+      "h": "Pisteet ja tasot",
+      "p": [
+        "Pisteet tulevat rivien tyhjentämisestä, ja rivin arvo kasvaa tason mukana: alla oleva taulukko näyttää perusarvon, joka kerrotaan tasollasi. Myös nopea pudottaminen kannattaa: yksi piste per askel pehmeästä pudotuksesta alanuolella, kaksi per askel pikapudotuksesta Space-näppäimellä.",
+        "Tasolla yksi palikka putoaa askeleen noin kerran sekunnissa. Joka 10. tyhjennetyn rivin jälkeen taso nousee ja palikat putoavat nopeammin: tasolla 5 noin kaksi kertaa ja tasolla 10 noin kolme kertaa niin nopeasti. Viimeistä tasoa ei ole. Kysymys on vain siitä, kuinka pitkään pysyt mukana."
+      ],
+      "table": {
+        "head": [
+          "Mitä tapahtui",
+          "Pisteet"
+        ],
+        "rows": [
+          [
+            "Yksi rivi",
+            "100 × taso"
+          ],
+          [
+            "Kaksi riviä kerralla",
+            "300 × taso"
+          ],
+          [
+            "Kolme riviä kerralla",
+            "500 × taso"
+          ],
+          [
+            "Neljä riviä eli Quad",
+            "800 × taso"
+          ],
+          [
+            "Pehmeä pudotus, per askel",
+            "1"
+          ],
+          [
+            "Pikapudotus, per askel",
+            "2"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Palikkamerkit",
+      "table": {
+        "head": [
+          "Merkki",
+          "Pisteet"
+        ],
+        "rows": [
+          [
+            "🧱 Palikkapinoaja",
+            "Alle 500"
+          ],
+          [
+            "🎯 Rivintyhjentäjä",
+            "500–1 499"
+          ],
+          [
+            "💥 Kombomestari",
+            "1 500–2 999"
+          ],
+          [
+            "🌈 Rivimestari",
+            "3 000–4 999"
+          ],
+          [
+            "🏆 Palikkamestari",
+            "5 000–7 999"
+          ],
+          [
+            "👑 Suurmestari",
+            "8 000 tai enemmän"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Pelihallista selaimeen",
+      "p": [
+        "Tetriksen loi vuonna 1985 Aleksei Pažitnov, Neuvostoliiton tiedeakatemian tutkija Moskovassa. Nimi yhdistää kreikan neljää tarkoittavan ”tetran”, koska jokainen pala koostuu neljästä neliöstä, ja tenniksen, Pažitnovin lempilajin. Ensimmäinen versio toimi Elektronika 60 -tietokoneella, ja palat oli tehty tekstimerkeistä.",
+        "Peli levisi maailmalle Nintendon Game Boyn mukana vuonna 1989, konsolin kylkiäisenä, ja siitä tuli yksi kaikkien aikojen myydyimmistä peleistä: pelkästään tätä versiota myytiin yli 35 miljoonaa. Putoavia palikoita ja neljän rivin Tetriksen metsästystä on sittemmin kopioitu sadoissa peleissä, mutta alkuperäinen sääntö ei ole muuttunut: täytä rivi, tyhjennä rivi, älä anna pinon yltää huipulle."
+      ]
+    },
+    {
+      "h": "Vinkkejä parempaan pinoamiseen",
+      "ol": [
+        "Pidä yllä kuilua. Jätä yksi sarake tyhjäksi pinon toiselle reunalle, jotta suora I-pala mahtuu aina Quadiin. Neljä riviä kerralla on kahdeksan yksittäisen rivin arvoinen.",
+        "Seuraa ”Seuraava”-ruutua. Seuraava pala näkyy oikealla, joten suunnittele molempien paikka ennen kuin lasket ensimmäisen.",
+        "Pelaa tasaisesti. Tasainen pinta ilman syviä koloja on paljon helpompi täyttää kuin rosoinen. Muiden palikoiden alle hautautuneet kolot avautuvat vain tyhjentämällä rivin niiden yläpuolelta.",
+        "Käytä haamupalaa. Haaleat ääriviivat putoavan palikan alla näyttävät tarkasti, mihin se laskeutuu, joten voit tarkistaa hankalan pudotuksen etukäteen.",
+        "Pudota nopeasti, päätä vielä nopeammin. Pehmeästä pudotuksesta saa pisteen ja pikapudotuksesta kaksi per askel, mutta oikea hyöty on aika: nopea ja varma pudotus jättää enemmän miettimisaikaa seuraavalle palalle.",
+        "Puhelimella pidä painiketta pohjassa, niin liike jatkuu. Pidä ◀ tai ▶ pohjassa, kun haluat laudan yli, ja napauta ⟳ kerran jokaista neljänneskierrosta kohden."
+      ]
+    },
+    {
+      "h": "Lisää pulmapelejä",
+      "p": [
+        "Jos haluat rauhallisemman pulman, yhdistä jalokiviä: [[2048]], tai sovita paloja: [[block-puzzle]]. Jos testaat mieluummin muistiasi kuin pinoamista, käännä kortteja: [[memory-match]]. Kaikki aivopähkinät löydät kohdasta [[cat:puzzle|pulmapelit]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Miten käännän palikkaa?",
+          "Paina näppäimistöllä ylänuolta tai X-näppäintä tai napauta puhelimella laudan alla olevaa ⟳-painiketta. Palikka kääntyy myötäpäivään, ja jos se on kiinni seinässä tai toisessa palikassa, se siirtyy ruudun sivulle mahtuakseen."
+        ],
+        [
+          "Mikä Quad on?",
+          "Neljän rivin tyhjennys yhdellä palalla. Siihen pystyy vain suora I-pala, koska se on ainoa neljän neliön mittainen. Siitä saa 800 pistettä kertaa taso, pelin suurin yksittäinen pistemäärä."
+        ],
+        [
+          "Kuinka nopeasti palikat putoavat?",
+          "Tasolla yksi askel kestää noin sekunnin. Joka 10. tyhjennetyn rivin jälkeen taso nousee ja vauhti kasvaa, joten tasolla 5 palikat putoavat noin kaksi kertaa niin nopeasti kuin alussa."
+        ],
+        [
+          "Mikä haamupala on?",
+          "Haaleat ääriviivat putoavan palikan alla näyttävät tarkasti, mihin se laskeutuu, jos pudotat sen nyt. Ne seuraavat palikkaa siirtäessäsi ja kääntäessäsi, joten yllätyksiä ei tule."
+        ],
+        [
+          "Voinko säästää palan myöhemmäksi?",
+          "Et tässä versiossa, säästöruutua ei ole. ”Seuraava”-ruutu näyttää tulevan palan, joten taito on suunnitella kaksi palaa eteenpäin eikä säästää yhtä."
+        ],
+        [
+          "Mitä tapahtuu, kun pino yltää huipulle?",
+          "Peli päättyy heti, kun uudella palikalla ei ole paikkaa. Pisteesi, rivisi ja tasosi näkyvät tuloskortissa, ja ennätyksesi tallentuu tähän selaimeen."
+        ],
+        [
+          "Tallentuuko ennätykseni?",
+          "Kyllä. Ennätyksesi tallentuu tähän selaimeen tällä laitteella, ja näet sen näytön yläreunassa ja aloituskortissa."
+        ],
+        [
+          "Onko tämä virallinen Tetris?",
+          "Ei. Putoavat palikat on oma pelimme, joka on tehty tälle sivustolle ja jonka innoittajana on klassinen pelityyppi. The Tetris Company ei ole siinä mukana eikä ole hyväksynyt sitä. Tetris on omistajansa tavaramerkki."
+        ]
+      ],
+      "h": "Kysymyksiä"
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Finnish players name this game; not checked against Finnish portals or search data yet."
+}

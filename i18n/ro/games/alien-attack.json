@@ -1,0 +1,169 @@
+{
+  "title": "Atacul extratereștrilor",
+  "aka": [
+    "space invaders",
+    "invadatori spațiali",
+    "joc cu extratereștri",
+    "joc de împușcat în spațiu",
+    "arcade clasic"
+  ],
+  "seoTitle": "Atacul extratereștrilor – arcade retro gratis online",
+  "description": "Joacă Atacul extratereștrilor gratis: mișcă tunul, doboară extratereștrii și nu-i lăsa să aterizeze. Trei vieți, valuri fără sfârșit și o farfurie bonus.",
+  "tagline": "Arcade retro: doboară-i înainte să aterizeze.",
+  "time": "2 min",
+  "lede": "Clasicul arcade din 1978, în browserul tău. Rânduri de invadatori pixelați coboară mărșăluind, pășind lateral și apropiindu-se la fiecare trecere, iar între ei și Pământ e doar micul tău tun verde. Doboară-i pe toți ca să golești valul, dar următorul e mai rapid, iar din când în când o farfurie roșie de 100 de puncte trece în viteză pe sus. Ai trei vieți, deci fă să conteze fiecare foc.",
+  "controls": [
+    [
+      "← → sau A / D ori tragere pe tablă",
+      "Mișcă tunul"
+    ],
+    [
+      "Space sau butonul FOC",
+      "Trage"
+    ],
+    [
+      "Butonul de pauză de sus",
+      "Pune jocul pe pauză (se oprește și singur dacă schimbi fila)"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cum se joacă Atacul extratereștrilor",
+      "p": [
+        "Apasă „Începe apărarea” și invadatorii pornesc la drum. Mișcă tunul cu săgețile sau cu degetul pe tablă și trage cu Space ori cu butonul FOC. Fiecare glonț doboară un extraterestru. Ei pășesc lateral împreună, coboară un rând de fiecare dată când ajung la margine și trag înapoi.",
+        "Ai trei vieți. O lovitură în tun te costă una, iar dacă un singur invadator ajunge la linia verde a solului, jocul se termină pe loc. Doboară-i pe toți ca să termini valul: primești 100 de puncte bonus, iar în locul lui vine un val mai rapid."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Comenzi"
+    },
+    {
+      "h": "Puncte",
+      "p": [
+        "Extratereștrii nu valorează la fel. Calmarul mic de sus aduce cel mai mult, crabii din mijloc 20, iar caracatițele mari de jos 10. Farfuria roșie care trece uneori pe sus valorează 100 de puncte, deci doboar-o de câte ori o vezi."
+      ],
+      "table": {
+        "head": [
+          "Țintă",
+          "Puncte"
+        ],
+        "rows": [
+          [
+            "👾 Calmar (rândul de sus)",
+            "30"
+          ],
+          [
+            "🦀 Crab (rândurile din mijloc)",
+            "20"
+          ],
+          [
+            "🐙 Caracatiță (rândurile de jos)",
+            "10"
+          ],
+          [
+            "🛸 Farfurie roșie",
+            "100"
+          ],
+          [
+            "🏆 Bonus de val",
+            "100"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Rangurile apărătorului",
+      "table": {
+        "head": [
+          "Rang",
+          "Puncte"
+        ],
+        "rows": [
+          [
+            "🚀 Prima salvă",
+            "Sub 100"
+          ],
+          [
+            "👾 Vânător de invadatori",
+            "100–299"
+          ],
+          [
+            "🛡️ Apărătorul Pământului",
+            "300–599"
+          ],
+          [
+            "🏆 As al spațiului",
+            "600–999"
+          ],
+          [
+            "💎 Paznicul galaxiei",
+            "1.000–1.499"
+          ],
+          [
+            "👑 Campion împotriva invadatorilor",
+            "1.500 sau mai mult"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Jocul care a pornit o adevărată nebunie",
+      "p": [
+        "Space Invaders a fost lansat în Japonia de Taito în 1978 și creat de Tomohiro Nishikado. A fost unul dintre primele jocuri de tras cu un ecran plin de dușmani care se mișcă împreună și a devenit un fenomen: sălile de jocuri s-au umplut de el, iar legenda spune că a provocat în Japonia o criză de monede de 100 de yeni.",
+        "Nishikado l-a construit pe un hardware care abia ducea atâtea figuri, iar faimoasa accelerare a fost un accident: cu cât rămâneau mai puțini extratereștri, cu atât procesorul avea mai puțin de desenat, deci restul se mișcau mai repede. Aici e la fel, de aceea ultimii câțiva invadatori dintr-un val sunt cei mai rapizi și mai periculoși."
+      ]
+    },
+    {
+      "h": "Sfaturi pentru apărarea Pământului",
+      "ol": [
+        "Doboară întâi rândurile de jos. Extratereștrii de jos sunt cei mai aproape de aterizare, iar o coloană golită îți deschide calea spre rândurile de sus.",
+        "Stai sub un gol, nu sub o coloană. Gloanțele vin de la cel mai de jos extraterestru al coloanei, deci cel mai sigur e acolo unde i-ai doborât deja pe toți.",
+        "Fii atent la margini. La fiecare margine extratereștrii coboară un rând, dar cu cât formația lor e mai îngustă, cu atât îi lovești mai ușor.",
+        "Așteaptă farfuria. Trece repede pe sus și valorează 100 de puncte, mai mult decât trei calmari, dar nu alerga după ea direct în calea unui glonț.",
+        "Țintește, nu trage la întâmplare. Poți avea doar trei gloanțe pe ecran deodată, iar focurile trase aiurea se irosesc. Așteaptă un extraterestru în linie, apoi trage.",
+        "Pe telefon, mișcă tunul cu un deget mare și apasă FOC cu celălalt. Tunul îți urmează degetul, deci te poți mișca și trage în același timp."
+      ]
+    },
+    {
+      "h": "Mai multe jocuri arcade",
+      "p": [
+        "Mai vrei clasice rapide? Sparge zidul în [[brick-breaker]] sau lovește cârtițe în [[whack-a-mole]]. Dacă preferi zborul în locul focului, strecoară-te printre țevi în [[flying-bird]]. Găsești toate jocurile rapide la [[cat:arcade|jocuri arcade]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Cum mă mișc și cum trag?",
+          "Mergi la stânga și la dreapta cu săgețile sau cu tastele A și D ori trage cu degetul pe tablă. Ca să tragi, apasă Space sau butonul galben FOC."
+        ],
+        [
+          "Câte vieți am?",
+          "Trei. O lovitură în tun ia o viață, apoi tunul revine cu o scurtă protecție, ca să nu fii lovit de două ori la rând."
+        ],
+        [
+          "Ce se întâmplă dacă extratereștrii ajung jos?",
+          "Jocul se termină imediat, chiar dacă mai ai vieți. Linia verde de jos e ultima apărare."
+        ],
+        [
+          "De ce accelerează extratereștrii?",
+          "Așa a fost dintotdeauna. Cu cât rămân mai puțini, cu atât pășesc mai repede, iar fiecare val nou pornește mai rapid decât cel dinainte."
+        ],
+        [
+          "Cât valorează farfuria roșie?",
+          "100 de puncte. Din când în când trece repede prin partea de sus a ecranului. Doboar-o oricând ai linia liberă."
+        ],
+        [
+          "Se salvează cel mai bun scor?",
+          "Da. Cel mai bun scor se salvează în acest browser, pe acest dispozitiv, și apare în partea de sus a ecranului și pe cardul de start."
+        ],
+        [
+          "Este acesta jocul oficial Space Invaders?",
+          "Nu. Atacul extratereștrilor este jocul nostru, făcut pentru acest site în spiritul genului clasic. Nu are legătură cu Taito și nu este aprobat de această companie. Space Invaders este marca proprietarului său."
+        ]
+      ],
+      "h": "Întrebări"
+    }
+  ],
+  "nameNote": "Romanian name chosen from general knowledge; not checked against Romanian game portals."
+}

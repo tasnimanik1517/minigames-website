@@ -1,0 +1,131 @@
+{
+  "title": "Bridge & Italian",
+  "aka": [
+    "bridge",
+    "kontraktsbridge",
+    "kortspel bridge",
+    "bridge online",
+    "bridge mot datorn",
+    "spela bridge med vänner"
+  ],
+  "seoTitle": "Bridge & Italian – Gratis kortspel med röstchatt",
+  "description": "Spela kontraktsbridge eller Italian gratis online: bjud, välj trumf och ta stick med en partner. Mot datorn eller med upp till 4 vänner och röstchatt.",
+  "tagline": "Två kortspel med partner vid samma bord: bjud, välj trumf, ta stick.",
+  "time": "5–10 min per giv",
+  "lede": "Två klassiska kortspel för par vid ett lugnt grönt bord. I Bridge bjuder du och din partner på ett kontrakt och försöker sedan ta de stick ni lovade. I Italian ser du fem kort, bjuder hur många av de 13 sticken er sida ska ta, väljer trumf och spelar hela handen. Spela mot datorn, eller skicka en länk och spela online med upp till tre kompisar, var och en på sin egen mobil eller dator, och prata med varandra i röstchatten.",
+  "controls": [
+    [
+      "Klicka på ett kort",
+      "Spela det (korten du får spela är ljusa)"
+    ],
+    [
+      "Tryck på ett kort, tryck sedan igen",
+      "Spela det på mobil eller surfplatta"
+    ],
+    [
+      "Budlådan",
+      "Välja en nivå och sedan en färg, eller Pass"
+    ],
+    [
+      "Tab, sedan Enter",
+      "Välja och spela ett kort med tangentbordet"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Så spelar du Bridge",
+      "p": [
+        "Fyra spelare bildar två par: du och spelaren mittemot, mot spelarna till vänster och höger. Alla kort delas ut, så var och en har 13.",
+        "Först kommer budgivningen. Varje bud säger hur många stick över sex er sida ska ta och vilken färg som är trumf, eller NT för sang. Varje bud måste vara högre än det förra, och du kan också passa, dubbla eller redubbla. När tre spelare passar i rad blir det sista budet kontraktet.",
+        "Sedan spelet: spelaren till vänster om spelföraren spelar ut, spelförarens partner lägger upp sina kort som träkarl, och spelföraren spelar båda händerna. Alla måste följa färg om de kan. Det högsta kortet i färgen tar sticket, om ingen spelar trumf."
+      ]
+    },
+    {
+      "h": "Så spelar du Italian",
+      "p": [
+        "Italian är ett sticktagningsspel för par som spelas runt om i Sydasien. Spelet går åt höger. Alla får först fem kort, och budgivningen bygger på dem.",
+        "Spelaren efter given måste öppna med minst 7, antalet stick av 13 som sidan lovar att ta. Sedan kan var och en i tur och ordning höja eller passa, och den som passar är ute ur budgivningen. Den som bjudit högst väljer trumf, alla får sina åtta andra kort, och budgivaren spelar ut till första sticket. Alla 13 stick spelas."
+      ]
+    },
+    {
+      "h": "Kontroller",
+      "controls": true
+    },
+    {
+      "h": "Poängräkning",
+      "dl": [
+        [
+          "Bridge",
+          "Varje giv räknas som i tävlingsbridge: stickpoäng för kontraktet, bonus för delkontrakt, utgång, lillslam och storslam, och straff när ett kontrakt går bet. Vem som är i zonen växlar från giv till giv, i Chicagoordning."
+        ],
+        [
+          "Italian",
+          "Tar budsidan minst så många stick som den bjöd får den lika många poäng; annars förlorar den lika många. Den andra sidan måste ta minst 5 stick, annars förlorar den 5 poäng. Den sida som först når målet, 50 eller 100 poäng, vinner."
+        ]
+      ]
+    },
+    {
+      "h": "Spellägen",
+      "dl": [
+        [
+          "Med datorn",
+          "Du spelar med en datorpartner mot två datorspelare. Datorn bjuder enkelt och naturligt och spelar vettigt."
+        ],
+        [
+          "Online med kompisar",
+          "Välj 2, 3 eller 4 personer och skicka inbjudningslänken. Alla spelar på sin egen enhet och ser bara sina egna kort. De två första spelar som partner, och datorn tar de tomma platserna."
+        ],
+        [
+          "Röstchatt",
+          "I ett onlinespel kan alla vid bordet prata i röstchatten. Webbläsaren frågar en gång om mikrofonen, och du kan när som helst stänga av din."
+        ]
+      ]
+    },
+    {
+      "h": "Tips",
+      "ol": [
+        "Räkna dina honnörspoäng innan du bjuder i Bridge: ess 4, kung 3, dam 2, knekt 1. Omkring 12 poäng räcker för att öppna.",
+        "Spela ut från din längsta färg mot ett sangkontrakt, och från toppen av en honnörssekvens, till exempel K-D-Kn.",
+        "Titta i Italian på hur många kort i samma färg du har bland de fem första. Tre eller fler gör en bra trumf.",
+        "Bjud inte över din partner i Italian utan en stark hand. Ett missat bud kostar er hela summan.",
+        "Håll koll på vilka kort som har gått. När de höga korten i en färg är borta blir dina mindre kort vinnare."
+      ]
+    },
+    {
+      "h": "Fler spel att prova",
+      "p": [
+        "För ett annat spel att spela online med kompisar och röstchatt, prova [[ludo]]. Fler klassiker finns bland [[cat:board|brädspelen]]."
+      ]
+    },
+    {
+      "h": "Frågor",
+      "faq": [
+        [
+          "Kan jag spela Bridge online med kompisar?",
+          "Ja. Välj Spela online, ange hur många som ska vara med och skicka länken. Alla spelar på sin egen mobil eller dator, och datorn fyller de tomma platserna."
+        ],
+        [
+          "Kan vi prata medan vi spelar?",
+          "Ja. Onlinespel har röstchatt för upp till fyra personer. Den fungerar bäst med ett stabilt wifi eller mobilnät."
+        ],
+        [
+          "Kan jag spela mot datorn?",
+          "Ja. Välj Spela mot datorn. Du får en datorpartner och två datormotståndare och kan börja direkt."
+        ],
+        [
+          "Vad är Italian?",
+          "Ett kortspel för par som spelas i Sydasien. Du bjuder 7 till 13 stick efter att ha sett fem kort, den som bjudit högst väljer trumf, och den sida som först når 50 eller 100 poäng vinner."
+        ],
+        [
+          "Sparas min poäng?",
+          "Mot datorn sparas ställningen i det pågående spelet i webbläsaren, så du kan återkomma senare."
+        ],
+        [
+          "Är det gratis?",
+          "Ja. Båda spelen är gratis i webbläsaren på mobil, surfplatta och dator, utan nedladdning och utan konto."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Swedish name chosen from general knowledge; not checked against Swedish game portals."
+}

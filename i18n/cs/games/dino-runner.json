@@ -1,0 +1,174 @@
+{
+  "title": "Běh dinosaura",
+  "aka": [
+    "dinosaurus z chromu",
+    "dino hra",
+    "hra s dinosaurem",
+    "dino offline",
+    "t-rex běží"
+  ],
+  "seoTitle": "Běh dinosaura – klasická dino hra zdarma online",
+  "description": "Hraj Běh dinosaura zdarma: běž pouští, přeskakuj kaktusy a krč se pod pterodaktyly. Čím dál, tím rychleji. Jak daleko doběhneš?",
+  "tagline": "Přeskakuj kaktusy, krč se pod ptáky. Jak daleko doběhneš?",
+  "time": "2 min",
+  "lede": "Klasika nekonečného běhu v tvém prohlížeči. Malý zelený dinosaurus uhání slunnou pouští, která nekončí, a ty máš jen jeden skok a jedno přikrčení. V cestě stojí kaktusy, ty se přeskakují. Pterodaktylové létají ve výšce hlavy: pod nízkými se krčíš, pod vysokými běžíš. Začíná to lehkým klusem a každých 100 bodů se zrychluje, takže běh vždycky skončí zakopnutím. Otázka je jen, jak daleko do té doby doběhneš.",
+  "controls": [
+    [
+      "Space, šipka nahoru nebo klepnutí do hry",
+      "Přeskočit kaktusy"
+    ],
+    [
+      "Šipka dolů nebo S, případně držení tlačítka DOLŮ",
+      "Přikrčit se pod nízkými pterodaktyly"
+    ],
+    [
+      "Tlačítko SKOK (vpravo dole)",
+      "Skok na mobilu"
+    ],
+    [
+      "Tlačítko DOLŮ (vlevo dole)",
+      "Přikrčení na mobilu"
+    ],
+    [
+      "Tlačítko pauzy nahoře",
+      "Pozastavit hru (při přepnutí karty se pozastaví i sama)"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Jak se hraje Běh dinosaura",
+      "p": [
+        "Klepni na „Začít běh“ a dinosaurus běží sám. Neřídíš ho, jen skáčeš a krčíš se. Klepni do hry, stiskni Space nebo velké tlačítko SKOK. Jeden skok překoná kaktus i celou skupinku, ale čím vyšší skok, tím déle jsi ve vzduchu. U jednoho kaktusu proto klepni pozdě a u široké skupiny brzy.",
+        "Pterodaktylové létají ve dvou výškách. Nízký letí v úrovni hlavy: drž šipku dolů nebo tlačítko DOLŮ a dinosaurus se přitiskne k zemi, dokud pták nepřeletí. Vysoký přeletí nad hlavou, takže prostě běž dál. Skóre je vzdálenost, jeden bod za metr, a každých 100 bodů zazní signál."
+      ]
+    },
+    {
+      "h": "Ovládání",
+      "controls": true
+    },
+    {
+      "h": "Body a rychlost",
+      "p": [
+        "Každý metr je jeden bod, takže skóre 250 znamená 250 metrů. Žádné mince ani vylepšení: jedinou odměnou je vzdálenost, jediným nepřítelem rychlost. Dinosaurus vybíhá pomalu a zrychluje se skóre: na 100 bodech běží asi o 20 % rychleji než na startu a na 700 letí naplno, skoro dvaapůlkrát rychleji.",
+        "Hra končí ve chvíli, kdy se dotkneš kaktusu nebo ptáka. Druhá šance ani štít nejsou, ale nejlepší vzdálenost se ukládá v tomto prohlížeči, takže každý běh je příležitost ji překonat."
+      ],
+      "table": {
+        "head": [
+          "Skóre",
+          "Rychlost"
+        ],
+        "rows": [
+          [
+            "0 bodů",
+            "1,0×, lehký klus"
+          ],
+          [
+            "100 bodů",
+            "Asi 1,2×"
+          ],
+          [
+            "300 bodů",
+            "Asi 1,6×"
+          ],
+          [
+            "500 bodů",
+            "Asi 2,1×"
+          ],
+          [
+            "700 bodů a více",
+            "2,5×, plná rychlost"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Odznaky dinosaura",
+      "table": {
+        "head": [
+          "Odznak",
+          "Body"
+        ],
+        "rows": [
+          [
+            "🦕 Dinosauří mládě",
+            "Méně než 100"
+          ],
+          [
+            "🌵 Kličkař mezi kaktusy",
+            "100–299"
+          ],
+          [
+            "🏃 Svižný běžec",
+            "300–599"
+          ],
+          [
+            "💨 Pouštní sprinter",
+            "600–999"
+          ],
+          [
+            "🏆 Dino šampion",
+            "1 000–1 499"
+          ],
+          [
+            "👑 Legenda T-Rex",
+            "1 500 nebo více"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Z prohlížeče do pouště",
+      "p": [
+        "Běžící dinosaurus začal v offline hře Chromu: když prohlížeč od Googlu ztratil připojení, objevil se na chybové stránce malý pixelový T-Rex, který po stisku Space běžel černobílou pouští. Přibyl v roce 2014 a v roce 2018 Google uvedl, že se hraje 270 milionkrát měsíčně, hlavně mezi lidmi, kterým zrovna vypadl internet.",
+        "Nápad se ujal, protože se pravidlo vejde do jedné věty: přeskakuj kaktusy, krč se pod ptáky. Žádný návod, žádné učení tlačítek, žádné životy, jen cit pro správný okamžik. Tahle verze pravidlo drží a přidává barvy: slunnou poušť, zelené kaktusy, fialové pterodaktyly a dinosaura s trochu větší osobností, než měl pixelový originál."
+      ]
+    },
+    {
+      "h": "Tipy, jak doběhnout dál",
+      "ol": [
+        "Skákej pozdě, ne brzy. Skok zdálky skončí přesně na kaktusu. Počkej, až bude blízko, a teprve potom klepni.",
+        "Pod nízkými ptáky se krč, neskákej. Nízký pterodaktyl letí v úrovni hlavy a skok proti němu je nejčastější důvod zakopnutí.",
+        "Pod vysokými ptáky běž. Když je pták vysoko nad hlavou, prostě pokračuj: skok jen riskuje dopad na další kaktus.",
+        "Sleduj mezeru za skupinou. Překážky chodí ve vlnách a druhý kaktus je často blíž, než se zdá. Dopadni a hned skoč znovu.",
+        "Na mobilu hraj oběma palci. Levý drží DOLŮ, pravý mačká SKOK, takže nízký pták hned za kaktusem není problém.",
+        "Nepanikař, když se zrychlí. Hra je rychlejší, ale výška skoku stejná. Načasování z 1,0× platí i na 2,0×, jen přijde dřív."
+      ]
+    },
+    {
+      "h": "Další arkádové hry",
+      "p": [
+        "Další klasika: proleť mezi trubkami ve hře [[flying-bird]] nebo skákej po plošinách ve hře [[sky-jump]]. Pokud chceš prověřit mušku, střílej ve hře [[bubble-pop]]. Všechny rychlé hry najdeš v kategorii [[cat:arcade|arkádové hry]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Jak se skáče?",
+          "Na klávesnici stiskni Space, šipku nahoru nebo W, klepni do hry nebo na mobilu na velké zelené tlačítko SKOK. Dinosaurus skáče jen ze země, dvojitý skok není."
+        ],
+        [
+          "Jak se přikrčím pod ptákem?",
+          "Drž šipku dolů nebo S na klávesnici či tlačítko DOLŮ na mobilu. Dinosaurus se tiskne k zemi, dokud nepustíš. Potřebuješ to jen u nízkých pterodaktylů, vysocí přeletí tak jako tak."
+        ],
+        [
+          "Musím vysoké ptáky přeskakovat?",
+          "Ne. Vysoký pterodaktyl letí dinosaurovi nad hlavou, takže pod ním prostě proběhni. Krč se jen pod nízkými a přeskakuj jen kaktusy."
+        ],
+        [
+          "Jak rychlé to bude?",
+          "Dinosaurus vybíhá pomalu a zrychluje se skóre: asi o 20 % na 100 bodech a až dvaapůlkrát po 700. Výška skoku zůstává stejná."
+        ],
+        [
+          "Co se stane, když narazím do kaktusu?",
+          "Běh okamžitě skončí a vzdálenost uvidíš na kartě s výsledkem. Rekord se ukládá v tomto prohlížeči, takže ho příště můžeš překonat."
+        ],
+        [
+          "Uloží se můj nejlepší výsledek?",
+          "Ano. Nejlepší výsledek se ukládá v tomto prohlížeči na tomto zařízení a vidíš ho nahoře na obrazovce i na úvodní kartě."
+        ]
+      ],
+      "h": "Otázky"
+    }
+  ],
+  "nameNote": "Czech name chosen from general knowledge; not checked against Czech game portals."
+}

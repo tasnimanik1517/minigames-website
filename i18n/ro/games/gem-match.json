@@ -1,0 +1,134 @@
+{
+  "title": "Nestemate",
+  "aka": [
+    "trei la rând",
+    "joc cu diamante",
+    "joc cu bijuterii",
+    "candy crush",
+    "potrivește trei"
+  ],
+  "seoTitle": "Nestemate – joc de potrivit trei, gratis online",
+  "description": "Joacă Nestemate gratis: schimbă între ele pietre vecine ca să aliniezi trei sau mai multe la fel. 60 de secunde, iar reacțiile în lanț înmulțesc punctele.",
+  "tagline": "Șaizeci de secunde. Șase nestemate. Câte potrivești?",
+  "time": "1 min",
+  "lede": "Șase culori, șase forme, șaizeci de secunde. Schimbă două pietre vecine ca să aliniezi trei sau mai multe la fel și ele se sparg, cele de deasupra coboară, de sus cad altele, iar dacă și acelea se potrivesc singure, punctele se înmulțesc. Cea mai simplă regulă dintre puzzle-uri și cea mai greu de lăsat: încă un schimb, încă un lanț, încă un record.",
+  "controls": [
+    [
+      "Clic pe o piatră, apoi pe una vecină",
+      "Schimbă-le între ele"
+    ],
+    [
+      "Trage o piatră",
+      "Schimb-o în direcția mișcării"
+    ],
+    [
+      "Săgeți",
+      "Mută cursorul; Enter alege piatra, iar o săgeată o schimbă"
+    ],
+    [
+      "Butonul de indiciu",
+      "Luminează un schimb care aduce o potrivire"
+    ],
+    [
+      "Butonul de pauză de sus",
+      "Oprește cronometrul de 60 de secunde (se oprește și singur dacă schimbi fila)"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cum se joacă Nestemate",
+      "p": [
+        "Apasă „Joacă” și timpul pornește: 60 de secunde. Dă clic pe o piatră, apoi pe una vecină ca să le schimbi sau pur și simplu trage-o în direcția dorită. Dacă ies trei sau mai multe de aceeași culoare pe un rând sau pe o coloană, dispar și aduc puncte. Dacă nu, pietrele revin imediat la loc, deci o greșeală costă doar o clipă.",
+        "Pietrele potrivite dispar, iar tot ce era deasupra cade și face adesea singur o a doua potrivire. Aceste reacții în lanț înmulțesc punctele, deci pe o tablă bună un singur schimb poate trage după el un șir întreg. Când cronometrul ajunge la zero, scorul rămâne definitiv."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Comenzi"
+    },
+    {
+      "h": "Cum se calculează scorul",
+      "p": [
+        "Fiecare piatră eliminată aduce 10 puncte, înmulțite cu numărul ei în lanț: prima potrivire după schimb e ×1, reacția următoare ×2, apoi ×3 și tot așa. Potrivirile mai lungi elimină mai multe pietre, deci patru aduc mai mult decât trei, iar un lanț pregătit valorează mult mai mult decât prima potrivire care îți iese în cale.",
+        "Un schimb fără potrivire nu e penalizat, iar indiciile sunt nelimitate: butonul arată mereu un schimb bun. Se termină doar timpul, deci potrivește, nu doar privi."
+      ],
+      "table": {
+        "head": [
+          "Ce se întâmplă",
+          "Puncte"
+        ],
+        "rows": [
+          [
+            "Fiecare piatră, prima potrivire",
+            "10"
+          ],
+          [
+            "Fiecare piatră, a doua din lanț",
+            "20"
+          ],
+          [
+            "Fiecare piatră, a treia din lanț",
+            "30"
+          ],
+          [
+            "Patru la rând",
+            "40 sau mai mult, înainte de bonusul de lanț"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "De la Bejeweled la Candy Crush",
+      "p": [
+        "Ideea de a potrivi trei e mai veche decât telefoanele inteligente: în Shariki, un joc pentru DOS din 1994, se schimbau deja piese pe o tablă, dar Bejeweled, de la PopCap Games, a făcut în 2001 din schimbul de pietre unul dintre cele mai populare feluri de puzzle. Regula era aceeași: schimbă două vecine, potrivește trei, privește cum dispar.",
+        "Candy Crush Saga, lansat de King în 2012, a dus ideea pe telefoane, cu cronometru, limite de mutări și o hartă cu sute de niveluri, și a devenit unul dintre cele mai profitabile jocuri mobile. Versiunea de față păstrează spiritul de la început: o tablă, un minut și contează doar scorul."
+      ]
+    },
+    {
+      "h": "Sfaturi pentru un scor mai mare",
+      "ol": [
+        "Caută lanțul, nu doar potrivirea. Un schimb care lasă pietrele să cadă într-o a doua potrivire valorează dublu, iar a treia triplu.",
+        "Potrivește întâi în partea de jos. Pietrele cad de sus, deci o potrivire jos mișcă mai mult din tablă decât una sus.",
+        "O potrivire de patru elimină patru pietre și mișcă mai mult tabla, deci dacă ai de ales între trei și patru, ia patru.",
+        "Când ți se pare că nu mai sunt mutări, apasă indiciul. Găsește imediat un schimb bun și nu e penalizat.",
+        "Când au rămas mai puțin de 15 secunde, nu mai vâna lanțuri, ci ia fiecare potrivire pe care o vezi. Una mică făcută bate una mare la care nu ai mai ajuns."
+      ]
+    },
+    {
+      "h": "Mai multe jocuri puzzle",
+      "p": [
+        "Dacă preferi să glisezi în loc să schimbi, vânează nestemata 2048 în [[2048]]. Un joc de potrivit mai calm, fără niciun cronometru, e [[memory-match]]. Găsești toate puzzle-urile la [[cat:puzzle|jocuri puzzle]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Ce se întâmplă dacă un schimb nu aduce o potrivire?",
+          "Nimic rău. Pietrele revin imediat la loc, scorul rămâne același, iar timpul merge mai departe. Greșelile nu sunt penalizate."
+        ],
+        [
+          "Ce e un lanț?",
+          "E când pietrele care cad în locul celor eliminate fac singure altă potrivire. Prima potrivire după schimb e ×1, următoarea ×2, apoi ×3 și tot așa."
+        ],
+        [
+          "Ce se întâmplă dacă nu mai sunt mutări?",
+          "Tabla se amestecă singură și jocul continuă, deci nu te blochezi niciodată."
+        ],
+        [
+          "Cât durează o rundă?",
+          "60 de secunde. Ceasul de sus numără înapoi, se înroșește în ultimele zece secunde, iar la zero runda se termină pe loc."
+        ],
+        [
+          "Se salvează cel mai bun scor?",
+          "Da. Cel mai bun scor se salvează în acest browser, pe acest dispozitiv, și apare în partea de sus a ecranului și pe cardul de start."
+        ],
+        [
+          "Pot opri cronometrul?",
+          "Da. Apasă butonul de pauză de sus. Jocul se oprește și singur dacă schimbi fila sau aplicația, deci timpul nu curge cât nu te uiți."
+        ]
+      ],
+      "h": "Întrebări"
+    }
+  ],
+  "nameNote": "Romanian name chosen from general knowledge; not checked against Romanian game portals."
+}

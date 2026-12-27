@@ -1,0 +1,141 @@
+{
+  "title": "Stabl",
+  "aka": [
+    "stablespil",
+    "stabl blokke",
+    "byg tårn spil",
+    "stack spil",
+    "tårn af blokke"
+  ],
+  "seoTitle": "Stabl – Byg det højeste bloktårn online",
+  "description": "Spil Stabl gratis: tryk for at slippe den svingende blok på tårnet, og byg så højt, du kan. Perfekte slip holder tårnet bredt. Ingen download.",
+  "tagline": "Tryk for at slippe. Stabl højt. Ram ikke ved siden af.",
+  "time": "1 min",
+  "lede": "Tårnbyggeren med ét tryk i din browser. En blok svinger frem og tilbage over tårnet, og ét tryk slipper den. Lander den lige, vokser tårnet; lander den skævt, bliver det, der stikker ud, skåret af, og du bygger videre på et smallere tårn. Hver blok får en ny farve, svinget bliver hurtigere, og rammer du helt ved siden af, er det slut. Det tager fem sekunder at lære, og efter ét perfekt slip er du solgt.",
+  "controls": [
+    [
+      "Tryk, klik eller tryk på Space",
+      "Slip den svingende blok på tårnet"
+    ],
+    [
+      "Pil ned eller Enter",
+      "Slipper også blokken"
+    ],
+    [
+      "Pauseknappen øverst",
+      "Sæt spillet på pause (det sker også af sig selv, hvis du skifter fane)"
+    ],
+    [
+      "Knappen Stabl igen",
+      "Start et nyt tårn"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Sådan spiller du Stabl",
+      "p": [
+        "Tryk på Begynd at stable, så svinger en blok fra side til side over tårnet. Tryk et vilkårligt sted, klik, eller tryk på Space for at slippe den. Lander en del af blokken på tårnet, bliver den liggende: det, der hænger ud over kanten, bliver skåret af og falder væk, og tårnet beholder kun det, der landede.",
+        "Hver blok, du stabler, er ét point, som vises med store tal øverst på skærmen. Rammer du helt ved siden af tårnet, er omgangen slut: du ser, hvor mange blokke du stablede, hvilken byggerrang det giver, og om du slog dit højeste tårn, som gemmes på denne enhed."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Styring"
+    },
+    {
+      "h": "Perfekte slip og det krympende tårn",
+      "p": [
+        "Slipper du en blok næsten præcis oven på den forrige, inden for få pixels, klikker den på plads som et perfekt slip. Så beholder tårnet sin fulde bredde, og perfekte slip i træk bygger en kombo med et gyldent mærke, PERFEKT. Jo længere stribe, desto højere kan tårnet blive.",
+        "Alle andre slip trimmer tårnet: det, der stikker ud, bliver skåret af, og alle blokke ovenover bliver smallere. Et tårn, der starter med at være 240 pixels bredt, kan ende som en strimmel, så det gælder ikke om at slippe hurtigt, men om at slippe lige. Blokken svinger først med omkring 150 pixels i sekundet og bliver lidt hurtigere for hver stablet blok, op til omkring 380 pixels i sekundet."
+      ]
+    },
+    {
+      "h": "Stablerang",
+      "table": {
+        "head": [
+          "Rang",
+          "Stablede blokke"
+        ],
+        "rows": [
+          [
+            "🧱 Første mursten",
+            "Under 5"
+          ],
+          [
+            "🏗️ Byggelærling",
+            "5 til 9"
+          ],
+          [
+            "🏢 Tårnbygger",
+            "10 til 19"
+          ],
+          [
+            "🌆 Skylinebygger",
+            "20 til 29"
+          ],
+          [
+            "🏙️ Mesterstabler",
+            "30 til 39"
+          ],
+          [
+            "👑 Stablemesteren",
+            "40 eller mere"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Det lille spil, der stablede sig op ad hitlisterne",
+      "p": [
+        "At stable blokke er en gammel idé fra spillehallen: i gevinstmaskiner som Stacker stopper man en glidende række lys præcis oven på rækken under. Versionen med ét tryk, som de fleste kender, kommer fra mobilspillet Stack, som Ketchapp udgav i 2016. Det krævede præcis én ting, tryk på det rigtige tidspunkt, og blev et af årets mest downloadede spil, kopieret i dusinvis af versioner.",
+        "Idéen virker, fordi du ser resultatet med det samme: ved et dårligt slip bliver kanten skåret af, og ved et perfekt klikker blokken fast med et gyldent glimt. Denne version er samme idé, gratis i browseren, med et regnbuetårn, der klatrer mod himlen, mens du spiller."
+      ]
+    },
+    {
+      "h": "Tips til at stable højere",
+      "ol": [
+        "Kig på blokken, ikke på tårnet. Slip, når den svingende blok er på linje med den under, ikke når den når kanten.",
+        "Slip hellere en anelse tidligt end sent: blokken bevæger sig hurtigst midt i svinget, og et sent tryk går længere over end et tidligt.",
+        "Tag det roligt efter en trimmet blok. Et smalt tårn tilgiver intet, så vent, til blokken kommer tilbage mod midten.",
+        "Gå efter perfekte slip, ikke fart. Et perfekt slip holder tårnet bredt, og et bredt tårn er langt mere værd end to forhastede blokke.",
+        "Hold mobilen med begge hænder, og tryk med tommelfingeren. Trykket er hele spillet, så hold tommelfingeren lige over skærmen."
+      ]
+    },
+    {
+      "h": "Flere arkadespil",
+      "p": [
+        "Lyst til en anden klassiker med ét tryk? Bask med en lille fugl gennem rørene i [[flying-bird]]. Vil du hellere rydde et bræt end bygge et tårn, så skub brikker, og gå efter 2048 i [[2048]]. Alle de hurtige spil finder du under [[cat:arcade|arkadespil]]."
+      ]
+    },
+    {
+      "h": "Spørgsmål",
+      "faq": [
+        [
+          "Hvordan slipper jeg en blok?",
+          "Tryk et vilkårligt sted på spillet, klik, eller tryk på Space, pil ned eller Enter. Hvert tryk slipper den svingende blok én gang."
+        ],
+        [
+          "Hvad sker der, hvis blokken hænger ud over kanten?",
+          "Det, der stikker ud, bliver skåret af og falder væk. Tårnet beholder kun den del, der landede, så det bliver smallere for hvert skævt slip."
+        ],
+        [
+          "Hvad er et perfekt slip?",
+          "Et slip, der lander næsten præcis oven på blokken under, inden for få pixels. Blokken klikker på plads, tårnet beholder sin fulde bredde, og din perfekte kombo vokser."
+        ],
+        [
+          "Svinger blokken hurtigere, mens jeg spiller?",
+          "Ja. Den starter på omkring 150 pixels i sekundet og bliver lidt hurtigere for hver stablet blok, op til omkring 380 pixels i sekundet."
+        ],
+        [
+          "Bliver mit højeste tårn gemt?",
+          "Ja. Din højeste stabel gemmes i denne browser på denne enhed og vises øverst på skærmen og på startkortet."
+        ],
+        [
+          "Kan jeg sætte spillet på pause?",
+          "Ja. Brug pauseknappen øverst. Spillet går også på pause af sig selv, hvis du skifter til en anden fane eller app, så blokken aldrig falder, mens du kigger væk."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Danish name chosen from general knowledge; not checked against Danish game portals."
+}

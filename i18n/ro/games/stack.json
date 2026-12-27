@@ -1,0 +1,141 @@
+{
+  "title": "Turnul de blocuri",
+  "aka": [
+    "stack",
+    "construiește un turn",
+    "joc cu turn",
+    "așază blocuri",
+    "turn din blocuri"
+  ],
+  "seoTitle": "Turnul de blocuri – construiește cât mai sus, gratis",
+  "description": "Joacă Turnul de blocuri gratis: atinge ca să lași blocul și construiește cât mai sus. Căderile perfecte păstrează lățimea, o ratare încheie totul.",
+  "tagline": "Atinge ca să lași. Construiește sus. Nu rata.",
+  "time": "1 min",
+  "lede": "Un constructor de turnuri cu o singură atingere, în browserul tău. Un bloc se leagănă deasupra turnului, iar o atingere îl lasă să cadă. Dacă îl pui drept, turnul crește; dacă îl pui strâmb, ce atârnă se taie și continui pe ceva mai îngust. Cu înălțimea, blocurile își schimbă culoarea, legănatul se grăbește, iar o ratare completă încheie totul. Îl înveți în cinci secunde și nu-l mai lași după prima cădere perfectă.",
+  "controls": [
+    [
+      "Atinge, dă clic sau apasă Space",
+      "Lasă blocul pe turn"
+    ],
+    [
+      "Săgeată jos sau Enter",
+      "Lasă și ea blocul"
+    ],
+    [
+      "Butonul de pauză de sus",
+      "Pune jocul pe pauză (se oprește și singur dacă schimbi fila)"
+    ],
+    [
+      "Butonul „Construiește din nou”",
+      "Începe un turn nou"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cum se joacă Turnul de blocuri",
+      "p": [
+        "Apasă „Începe construcția” și un bloc se leagănă deasupra turnului. Atinge oriunde, dă clic sau apasă Space ca să-l lași. Dacă măcar o parte a căzut pe turn, rămâne: ce atârnă se taie și cade, iar turnul păstrează doar ce a nimerit.",
+        "Fiecare bloc așezat e un punct, iar cifrele mari de sus îți arată scorul. Dacă ratezi de tot, jocul s-a terminat: vezi câte blocuri ai așezat, rangul de constructor și dacă ai depășit recordul salvat pe acest dispozitiv."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Comenzi"
+    },
+    {
+      "h": "Căderi perfecte și turnul care se îngustează",
+      "p": [
+        "Lasă blocul aproape exact peste cel dinainte, cu o abatere de câțiva pixeli, și se așază ca o cădere perfectă. Ea păstrează toată lățimea turnului, iar câteva la rând fac un combo cu inscripția aurie „PERFECT”. Cu cât șirul e mai lung, cu atât turnul poate crește mai mult.",
+        "Orice cădere imperfectă taie turnul: ce atârnă dispare și toate blocurile următoare sunt mai înguste. Un turn care începe cu 240 de pixeli poate ajunge o fâșie, deci nu contează să lași repede, ci drept. Blocul se leagănă cu vreo 150 de pixeli pe secundă și se grăbește puțin la fiecare bloc așezat, până pe la 380."
+      ]
+    },
+    {
+      "h": "Rangurile constructorului",
+      "table": {
+        "head": [
+          "Rang",
+          "Blocuri așezate"
+        ],
+        "rows": [
+          [
+            "🧱 Prima cărămidă",
+            "Sub 5"
+          ],
+          [
+            "🏗️ Ucenic constructor",
+            "5–9"
+          ],
+          [
+            "🏢 Constructor de turnuri",
+            "10–19"
+          ],
+          [
+            "🌆 Creator de orizonturi",
+            "20–29"
+          ],
+          [
+            "🏙️ Maestrul turnurilor",
+            "30–39"
+          ],
+          [
+            "👑 Campionul turnurilor",
+            "40 sau mai mult"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Jocul mic care a cucerit topurile",
+      "p": [
+        "Așezatul blocurilor e o idee arcade veche: în aparatele cu premii precum Stacker trebuie să oprești la timp un rând mișcător de lumini deasupra celui dinainte. Versiunea cu o atingere pe care o știu cei mai mulți vine din jocul mobil Stack, de la Ketchapp, din 2016. Cerea un singur lucru, să atingi la momentul potrivit, și a ajuns printre cele mai descărcate jocuri ale anului, cu zeci de copii.",
+        "Ideea merge fiindcă rezultatul se vede pe loc: ai ratat puțin, bucata e tăiată; ai nimerit perfect, blocul se așază cu o sclipire aurie. Aici e aceeași idee, gratis în browser, cu un turn curcubeu care crește spre cer."
+      ]
+    },
+    {
+      "h": "Sfaturi ca să construiești mai sus",
+      "ol": [
+        "Uită-te la bloc, nu la turn. Lasă-l când ajunge exact deasupra celui dinainte, nu când ajunge la margine.",
+        "Atinge cu o clipă înainte să fie aliniat: blocul se mișcă tot timpul, iar o atingere târzie trece pe lângă.",
+        "După o cădere tăiată, nu te grăbi. Un turn îngust nu iartă nimic, deci așteaptă ca blocul să revină spre centru.",
+        "Vânează căderile perfecte, nu viteza. Ele păstrează lățimea, iar un turn lat valorează mai mult decât două blocuri grăbite.",
+        "Pe telefon, ține dispozitivul cu ambele mâini și atinge cu degetul mare. Tot jocul e o atingere, deci ține degetul pregătit deasupra ecranului."
+      ]
+    },
+    {
+      "h": "Mai multe jocuri arcade",
+      "p": [
+        "Alt clasic cu o singură atingere: strecoară pasărea printre țevi în [[flying-bird]]. Dacă preferi să golești tabla în loc să construiești, glisează nestemate și vânează 2048 în [[2048]]. Găsești toate jocurile rapide la [[cat:arcade|jocuri arcade]]."
+      ]
+    },
+    {
+      "h": "Întrebări",
+      "faq": [
+        [
+          "Cum las un bloc?",
+          "Atinge jocul oriunde, dă clic sau apasă Space, săgeată jos ori Enter. Fiecare atingere lasă blocul o singură dată."
+        ],
+        [
+          "Ce se întâmplă dacă blocul atârnă?",
+          "Partea care atârnă se taie și cade. Turnul păstrează doar ce a nimerit, deci se îngustează la fiecare cădere imprecisă."
+        ],
+        [
+          "Ce e o cădere perfectă?",
+          "E când blocul ajunge aproape exact peste cel dinainte, cu o abatere de câțiva pixeli. Se așază pe loc, păstrează toată lățimea și crește combo-ul."
+        ],
+        [
+          "Blocul se leagănă mai repede cu timpul?",
+          "Da. Pornește cu vreo 150 de pixeli pe secundă și se grăbește puțin la fiecare bloc așezat, până pe la 380."
+        ],
+        [
+          "Se salvează cel mai înalt turn al meu?",
+          "Da. Cel mai bun turn se salvează în acest browser, pe acest dispozitiv. Îl vezi în partea de sus a ecranului și pe cardul de start."
+        ],
+        [
+          "Pot pune jocul pe pauză?",
+          "Da. Apasă butonul de pauză de sus. Jocul se oprește și singur dacă schimbi fila sau aplicația, deci blocul nu cade cât nu te uiți."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Romanian name chosen from general knowledge; not checked against Romanian game portals."
+}

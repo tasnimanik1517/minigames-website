@@ -1,0 +1,161 @@
+{
+  "title": "Ludo",
+  "aka": [
+    "ludo spel",
+    "ludo online",
+    "fia med knuff",
+    "ludo king",
+    "ludo med vänner",
+    "ludo mot datorn"
+  ],
+  "seoTitle": "Ludo online med kompisar – Gratis, utan app",
+  "description": "Spela Ludo online med kompisar: skicka en länk så är 2–4 spelare med på sina egna mobiler, med gratis röstchatt. Ingen app. Eller spela mot datorn.",
+  "tagline": "Slå en sexa, spring runt brädet och få hem alla fyra pjäserna.",
+  "online": {
+    "button": "Spela online med kompisar",
+    "sub": "2–4 spelare · röstchatt · ingen app",
+    "cta": "Spela Ludo med kompisar",
+    "inviteTitle": "Spela Ludo med mig!",
+    "inviteText": "Öppna länken så är du med i spelet. Alla spelar på sin egen mobil, utan app och utan registrering.",
+    "homeFaq": [
+      "Kan jag spela online med mina kompisar?",
+      "Ja. Öppna Ludo, skapa en inbjudningslänk och skicka den till en, två eller tre kompisar. Alla spelar på sin egen mobil eller dator, och ni kan prata med varandra i röstchatten."
+    ]
+  },
+  "time": "10–20 min",
+  "lede": "Familjespelet som alla har vuxit upp med, gratis i din webbläsare. Slå tärningen, få ut dina pjäser med en sexa, spring runt brädet och få hem alla fyra före de andra. Hamna på en motståndare och skicka hem pjäsen till boet, eller göm dig på en stjärna där ingen kan röra dig. Spela mot datorn, med en eller tre motståndare, eller skicka runt mobilen mellan två, tre eller fyra kompisar. Ni kan också spela online, var och en på sin egen mobil, och prata i röstchatten under tiden.",
+  "controls": [
+    [
+      "Tryck på tärningen eller på Space",
+      "Slå tärningen"
+    ],
+    [
+      "Tryck på en lysande pjäs",
+      "Flytta den pjäsen"
+    ],
+    [
+      "Tangenterna 1 till 4",
+      "Välja en pjäs med tangentbordet"
+    ],
+    [
+      "P eller Esc",
+      "Pausa spelet"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Så spelar du Ludo",
+      "p": [
+        "Varje spelare har fyra pjäser som väntar i sitt färgade bo i ett hörn av brädet. När det är din tur slår du tärningen. Du behöver en 6:a för att få ut en pjäs på din färgade startruta; därefter flyttar varje slag en pjäs så många rutor framåt, medurs runt brädet.",
+        "När en pjäs har gått hela varvet svänger den in på den färgade banan som leder mot mitten. Den som först får in alla fyra pjäserna i triangeln i mitten vinner."
+      ]
+    },
+    {
+      "h": "Så spelar du Ludo online med kompisar",
+      "ol": [
+        "Tryck på ”Spela online med kompisar” och välj 2, 3 eller 4 spelare.",
+        "Tryck på ”Skapa inbjudningslänken” och skicka länken via WhatsApp, Messenger eller någon annan app.",
+        "Dina kompisar öppnar länken på sin egen mobil eller dator. Spelet startar så fort alla är med.",
+        "Tryck på ”Röstchatt” högst upp i spelet för att prata medan ni spelar."
+      ],
+      "after": [
+        "Du behöver varken installera en app eller skapa ett konto. Om någon laddar om sidan eller tappar anslutningen kommer hen tillbaka till samma spel på samma ställe."
+      ]
+    },
+    {
+      "h": "Kontroller",
+      "controls": true
+    },
+    {
+      "h": "Reglerna i det här spelet",
+      "ul": [
+        "En 6:a tar ut en pjäs ur boet, och en 6:a ger alltid ett extra slag.",
+        "Slår du tre 6:or i rad är din tur slut direkt.",
+        "Hamnar du exakt på en motståndares pjäs slår du ut den: den går tillbaka till sitt bo och du får ett extra slag.",
+        "Färgade startrutor och grå stjärnor är säkra rutor. Där kan ingen slås ut.",
+        "Du måste slå exakt rätt för att komma hem. Skulle pjäsen gå förbi mitten kan den inte flyttas.",
+        "Att få hem en pjäs ger också ett extra slag.",
+        "Har du inget möjligt drag går turen vidare till nästa spelare."
+      ]
+    },
+    {
+      "h": "Spellägen",
+      "dl": [
+        [
+          "Du mot datorn",
+          "Du spelar röd mot en datorspelare med gul, som sitter mittemot. Datorn spelar vettigt: den slår ut när den kan och håller sina pjäser säkra."
+        ],
+        [
+          "Du mot 3 datorer",
+          "Ett helt spel med fyra färger mot tre datorspelare. Fler pjäser på brädet betyder fler utslagningar och mer kaos."
+        ],
+        [
+          "2, 3 eller 4 spelare",
+          "Alla spelar på samma mobil, surfplatta eller dator och turas om att slå. Färgen på pricken bredvid meddelandet visar vems tur det är."
+        ],
+        [
+          "Online med kompisar",
+          "Skapa en inbjudningslänk för 2, 3 eller 4 spelare och skicka den till dina kompisar. Alla spelar på sin egen mobil eller dator, och ni kan prata med varandra med knappen Röstchatt högst upp i spelet."
+        ]
+      ]
+    },
+    {
+      "h": "Tips för att vinna i Ludo",
+      "ol": [
+        "Få ut pjäserna tidigt. Med fler pjäser på brädet har du mer att välja på vid varje slag.",
+        "Stanna inte precis framför en motståndare. En pjäs en till sex rutor framför kan slås ut vid nästa slag.",
+        "Använd de säkra rutorna. Stjärnorna och startrutorna är perfekta ställen att vänta på.",
+        "Sprid riskerna. Går en pjäs hela varvet ensam står de andra kvar i boet när du slår en 6:a.",
+        "Slå ut när du kan, särskilt en pjäs som nästan gått hela varvet. Det kostar motståndaren mest.",
+        "Tänk på exakta tal nära målet. Håll en pjäs några rutor från mitten så att även små slag är användbara."
+      ]
+    },
+    {
+      "h": "Var Ludo kommer ifrån",
+      "p": [
+        "Ludo härstammar från Pachisi, ett kapplöpningsspel som spelats i Indien i många hundra år, berömt för jättelika bräden på kungliga gårdar med människor som pjäser. En förenklad version med tärning och kvadratiskt bräde patenterades i England 1896 under namnet Ludo, latin för ”jag spelar”.",
+        "I dag är det ett av världens mest spelade brädspel, särskilt i Sydasien, där det är en favorit bland familjer och vänner och många känner det som Ludu. I Sverige är Fia med knuff en nära släkting."
+      ]
+    },
+    {
+      "h": "Fler spel att prova",
+      "p": [
+        "För ett annat brädspel att spela med en kompis på samma skärm, prova [[four-in-a-row]] eller [[tic-tac-toe]]. Fler spel för två finns bland [[cat:two-player|spel för 2 spelare]] och fler klassiker bland [[cat:board|brädspelen]]."
+      ]
+    },
+    {
+      "h": "Frågor",
+      "faq": [
+        [
+          "Kan jag spela Ludo med kompisar?",
+          "Ja. Välj Spela online, skapa en inbjudningslänk och skicka den, så spelar var och en på sin egen mobil eller dator. Eller välj 2, 3 eller 4 spelare och turas om på samma enhet."
+        ],
+        [
+          "Kan vi prata med varandra medan vi spelar?",
+          "Ja. Tryck på Röstchatt högst upp i ett onlinespel och tillåt mikrofonen. Rösterna går direkt mellan era enheter, gratis, utan app och utan konto, och du kan stänga av mikrofonen när du vill."
+        ],
+        [
+          "Kan jag spela Ludo mot datorn?",
+          "Ja. Välj att spela mot en eller tre datorspelare. Datorn slår ut dina pjäser när den kan, så se upp."
+        ],
+        [
+          "Behöver jag en 6:a för att börja?",
+          "Ja. En pjäs kan bara lämna boet när du slår en 6:a, och varje 6:a ger ett extra slag."
+        ],
+        [
+          "Vilka rutor är säkra?",
+          "De färgade startrutorna och rutorna med en grå stjärna. En pjäs på en säker ruta kan inte slås ut."
+        ],
+        [
+          "Är Ludo gratis här?",
+          "Ja. Ludo är gratis att spela i webbläsaren på mobil, surfplatta och dator, utan nedladdning och utan konto."
+        ],
+        [
+          "Är det här det officiella Ludo King?",
+          "Nej. Det här är vår egen version av det traditionella brädspelet, gjord för den här sajten. Den har ingen koppling till någon Ludo-app."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Swedish players know the close relative \"Fia med knuff\" (in aka). The rules here are Ludo's, so Ludo is the title."
+}

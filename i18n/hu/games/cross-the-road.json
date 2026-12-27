@@ -1,0 +1,134 @@
+{
+  "title": "Kelj át az úton",
+  "aka": [
+    "crossy road",
+    "csirkés játék",
+    "átkelős játék",
+    "csirke átmegy az úton",
+    "frogger"
+  ],
+  "seoTitle": "Kelj át az úton – Ingyenes csirkés játék online",
+  "description": "Játssz ingyen a Kelj át az úton játékkal: ugrálj át a csirkével utakon és folyókon. Kerüld az autókat, utazz a rönkökön, gyűjtsd az érméket.",
+  "tagline": "Egy csirke. Végtelen forgalom. Meddig ugrasz?",
+  "time": "2 perc",
+  "lede": "Egy csirke, egy végtelen út. Ugorj előre a füvön, kerüld ki az úton áradó autókat, aztán utazz át egy rönkön a folyón, és csináld újra meg újra, míg végül a forgalom győz. Szelíden indul, lassú autókkal és nagy résekkel, és minél messzebb jutsz, annál gyorsabb és zsúfoltabb. A legjobb távolságodat megőrzi, így mindig van még egy sor, amit megdönthetsz.",
+  "controls": [
+    [
+      "Nyílbillentyűk vagy WASD",
+      "Ugrás fel, le, balra vagy jobbra"
+    ],
+    [
+      "Húzz vagy koppints a csirke köré",
+      "Ugrás az ujjad felé"
+    ],
+    [
+      "Szünet gomb felül",
+      "Átkelés szüneteltetése (lapváltáskor magától is megáll)"
+    ],
+    [
+      "„Új játék” gomb",
+      "Új átkelés indítása"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Hogyan kell játszani a Kelj át az úton játékkal",
+      "p": [
+        "Nyomd meg a „Játék” gombot, és ugrálj előre a csirkével a nyílbillentyűkkel, a WASD-vel, húzással vagy a csirke köré koppintva. Minden ugrás egy mező: fűre, útra vagy egy rönkre a folyón. A pontszámod a legtávolabbi sor, amelyet elértél, plusz 5 pont minden útközben felvett érméért.",
+        "Az első három sor biztonságos fű, hogy megtanuld az ugrást, mielőtt bármi mozogna. Utána a világ fű, út és folyó keveréke, amely minden játékban újonnan születik, így nincs két egyforma átkelés."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Irányítás"
+    },
+    {
+      "h": "Utak, folyók és ami véget vet az útnak",
+      "p": [
+        "Az úton autók és teherautók áradnak egy irányba. Ha rosszkor lépsz a sávba, kilapítanak. Figyeld tehát a réseket, ugorj a járművek közé, és sose időzz az út közepén. Minél messzebb jutsz, annál gyorsabb a forgalom, és annál kisebbek a rések.",
+        "A folyón maga a víz a veszély: ha rönk nélkül ugrasz, azonnal elmerülsz. A rönkök sodródnak, és ha rajtuk állsz, visznek magukkal, ezért kelj át gyorsan, és sose menj ki egy rönkkel a képernyő szélén. Egy fa a füves sorban elállja az utadat, úgyhogy kerüld ki.",
+        "Néhány füves sorban érmék vannak. Ugorj rá az egyikre 5 bónuszpontért, de csak akkor, ha a kitérő nem visz egy teherautó elé."
+      ]
+    },
+    {
+      "h": "Pontszám és érmék",
+      "table": {
+        "head": [
+          "Mit csinálsz",
+          "Pont"
+        ],
+        "rows": [
+          [
+            "Minden megtett sor",
+            "1"
+          ],
+          [
+            "Minden felvett érme",
+            "5"
+          ],
+          [
+            "Legjobb távolságod",
+            "Ezen az eszközön mentve"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "A Froggertől a csirkéig",
+      "p": [
+        "A forgalmon való átugrálás az egyik legrégebbi játéktermi ötlet: a Konami 1981-es Frogger című játékában egy béka kelt át utakon és folyókon pontosan így, és minden idők egyik legtöbbet másolt játéktermi játéka lett.",
+        "A Crossy Road, amelyet 2014-ben adott ki az ausztrál Hipster Whale stúdió, ugyanezt az ötletet vette elő, a békát csirkére cserélte, végtelenné tette az átkelést, és érméket adott hozzá. Nagy siker lett telefonon, túllépte a 100 millió letöltést, és a „miért ment át a csirke az úton?” viccből valódi játékot csinált. Ez a változat ugyanazt a szabályt tartja: egyszerre egy ugrás, és a forgalom sosem áll meg."
+      ]
+    },
+    {
+      "h": "Tippek, hogy messzebb juss",
+      "ol": [
+        "Rövid sorozatokban ugorj, és a biztonságos füvön állj meg felmérni az utat. A legtöbbeket kapkodás közben lapítják ki.",
+        "Úgy időzíts, hogy közvetlenül egy autó mögé, a mögötte hagyott résbe érkezz, ne az előtte lévőt kergesd.",
+        "A folyónál a rönk közepe tájára ugorj, és két-három gyors ugrással kelj át. A rönk végig oldalra visz, amíg rajta állsz.",
+        "Az elején, lassú forgalomnál megérik az érmék a kitérőt. Később az 5 pont ritkán ér meg egy kockázatos oldalsó ugrást.",
+        "Telefonon inkább húzz, mint koppints: húzásnál mindig arra ugrasz, amerre akartál, még ha kicsit mellé is teszed az ujjad."
+      ]
+    },
+    {
+      "h": "További ügyességi játékok",
+      "p": [
+        "Ha jobban szeretsz kormányozni, mint ugrani, egyél tojást, és nőj nagyra a klasszikusban: [[snake]]. Ha egy másik végtelen futást keresel, itt nagyokat ugorhatsz: [[dino-runner]]. Az összes gyors játékot az [[cat:arcade|ügyességi játékok]] között találod."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Miért ért véget a játék a folyónál?",
+          "A víz halálos, hacsak nem rönkön állsz. Ugorj rönkre, kelj át gyors ugrásokkal, és sose maradj rajta a képernyő széléig, mert magával visz."
+        ],
+        [
+          "Gyorsulnak az autók?",
+          "Igen. Minél messzebb jutsz, annál gyorsabb és sűrűbb a forgalom, a járművek közötti rések pedig szűkülnek, így az átkelés egyre nehezebb."
+        ],
+        [
+          "Mire jók az érmék?",
+          "Minden érme 5 bónuszpontot ad a pontszámodhoz. Csak füves sorokban jelennek meg, és a felvételük sosem változtat a forgalmon."
+        ],
+        [
+          "Ugorhatok hátrafelé?",
+          "Igen. Ugorj lefelé, hogy visszalépj egy már megtett sorba. Jól jön, ha előtted tele van az út teherautókkal, és biztonságos helyen akarsz várni."
+        ],
+        [
+          "Elmenti a rekordomat?",
+          "Igen. A rekordodat ez a böngésző menti ezen az eszközön, és a képernyő tetején, valamint a kezdőkártyán látod."
+        ],
+        [
+          "Meg tudom állítani a játékot?",
+          "Igen. Használd a felső szünet gombot. A játék magától is megáll, ha másik lapra vagy alkalmazásra váltasz."
+        ],
+        [
+          "Ez a hivatalos Crossy Road?",
+          "Nem. A Kelj át az úton a saját játékunk, ehhez az oldalhoz készült, és egy klasszikus műfaj ihlette. Nem áll kapcsolatban a Hipster Whale-lel, és a cég nem hagyta jóvá. A Crossy Road a tulajdonosának védjegye."
+        ]
+      ],
+      "h": "Kérdések"
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Hungarian players name this game; not checked against Hungarian portals or search data yet."
+}

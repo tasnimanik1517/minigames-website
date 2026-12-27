@@ -1,0 +1,190 @@
+{
+  "title": "2048",
+  "aka": [
+    "2048 peli",
+    "numeropulma",
+    "numeroiden yhdistely",
+    "2048 suomeksi",
+    "2048 netissä"
+  ],
+  "seoTitle": "2048 – Pelaa numeropulmaa netissä ilmaiseksi",
+  "description": "Pelaa 2048:aa netissä ilmaiseksi: liu’uta jalokiviä, yhdistä samat numerot ja tao 2048-timantti. Laudat 3×3, 4×4 ja 5×5, kumoaminen, ei latausta.",
+  "tagline": "Liu’uta, yhdistä ja tao 2048-jalokivi.",
+  "time": "5–20 min",
+  "lede": "Liukuva numeropulma uudelleen tehtynä jalokivillä. Jokainen yhdistäminen muuttaa kaksi samanlaista kiveä yhdeksi harvinaisemmaksi, kunnes taot sateenkaaren värisen 2048-timantin. Valitse 3×3-, 4×4- tai 5×5-lauta, säästä kolme kumoamista pahan päivän varalle ja palaa peliisi milloin haluat.",
+  "controls": [
+    [
+      "Nuolinäppäimet tai WASD",
+      "Kaikki jalokivet liukuvat siihen suuntaan"
+    ],
+    [
+      "Pyyhkäisy sormella",
+      "Liu’utus puhelimella tai tabletilla"
+    ],
+    [
+      "Vetäminen hiirellä",
+      "Liu’utus tietokoneella ilman näppäimiä"
+    ],
+    [
+      "U tai Ctrl+Z",
+      "Viimeisen siirron kumoaminen (kolme per peli)"
+    ],
+    [
+      "N",
+      "Aloita uusi peli"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Miten 2048:aa pelataan",
+      "p": [
+        "Jokainen siirto liu’uttaa kaikki laudan jalokivet niin pitkälle yhteen suuntaan kuin ne pääsevät. Kun kaksi samannumeroista kiveä törmää, ne yhdistyvät yhdeksi, jonka arvo on niiden summa: kahdesta 8:sta tulee 16 ja kahdesta 16:sta 32.",
+        "Jokaisen siirron jälkeen vapaaseen ruutuun ilmestyy uusi jalokivi. Yleensä se on 2 ja kerran kymmenestä 4. Lauta täyttyy vähitellen, joten pelissä on kyse siitä, että teet tilaa nopeammin kuin se loppuu. Kun mikään liu’utus tai yhdistäminen ei enää onnistu, peli on ohi."
+      ]
+    },
+    {
+      "h": "Ohjaimet",
+      "controls": true
+    },
+    {
+      "h": "Jalokivien tikapuut",
+      "p": [
+        "Tässä versiossa jokaisella numerolla on oma kivensä, joten näet laudan tilanteen väreistä jo ennen numeroita. Mitä suurempi numero, sitä kirkkaampi hehku."
+      ],
+      "table": {
+        "head": [
+          "Numero",
+          "Jalokivi"
+        ],
+        "rows": [
+          [
+            "2",
+            "Vaalea akvamariini"
+          ],
+          [
+            "4",
+            "Minttu"
+          ],
+          [
+            "8",
+            "Topaasi"
+          ],
+          [
+            "16",
+            "Meripihka"
+          ],
+          [
+            "32",
+            "Rubiini"
+          ],
+          [
+            "64",
+            "Vaaleanpunainen spinelli"
+          ],
+          [
+            "128",
+            "Kulta"
+          ],
+          [
+            "256",
+            "Smaragdi"
+          ],
+          [
+            "512",
+            "Safiiri"
+          ],
+          [
+            "1024",
+            "Ametisti"
+          ],
+          [
+            "2048",
+            "Sateenkaaritimantti"
+          ],
+          [
+            "4096 ja yli",
+            "Onyksi kultaisin numeroin"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Kolme laudan kokoa",
+      "dl": [
+        [
+          "3×3 Pieni",
+          "Vain yhdeksän ruutua, joten jokaisella siirrolla on väliä. Tavoite on 512-safiiri, ja 1024 on jo todellinen saavutus."
+        ],
+        [
+          "4×4 Klassinen",
+          "Alkuperäinen haaste. Tao 2048-timantti ja jatka sitten kohti 4096:ta."
+        ],
+        [
+          "5×5 Iso",
+          "Kaksikymmentäviisi ruutua antaa tilaa korjata virheitä. Rento tapa päästä 2048:aan ja hyvä lauta kulmamenetelmän opetteluun."
+        ]
+      ]
+    },
+    {
+      "h": "Strategia, joka todella toimii",
+      "p": [
+        "Useimmat voittoisat pelit noudattavat samaa suunnitelmaa: vie suurin jalokivesi yhteen kulmaan äläkä koskaan päästä sitä sieltä."
+      ],
+      "ol": [
+        "Valitse kulma, vaikkapa vasen alakulma, ja liu’uta enimmäkseen alas ja vasemmalle, jotta suurin kivesi pysyy siellä.",
+        "Rakenna alariville laskeva ketju: suurin kulmaan, sen viereen seuraavaksi suurin ja niin edelleen. Silloin yhdistämiset etenevät ketjussa kuin dominopalikat.",
+        "Pidä alarivi täynnä. Jos siinä on aukko, liu’utus oikealle voi vetää kulmakiven paikaltaan.",
+        "Käytä kolmatta suuntaa (tässä esimerkissä oikealle), kun on pakko, ja vältä neljättä (ylös), ellei muuta siirtoa ole.",
+        "Yhdistä pienet kivet ajoissa. Lauta, joka on täynnä hajallaan olevia 2:ia ja 4:iä, täyttyy nopeasti.",
+        "Mieti yksi siirto eteenpäin: liu’utuksen jälkeen uusi kivi putoaa satunnaiseen tyhjään ruutuun, ja se voi osua juuri sinne, mihin vähiten haluat.",
+        "Säästä kolme kumoamista oikeisiin hätätilanteisiin, kuten siihen, että kivi osuu kulmaasi."
+      ]
+    },
+    {
+      "h": "Montako siirtoa ja pistettä 2048 vaatii",
+      "p": [
+        "Uudet kivet ovat 2:ia ja 4:iä, keskimäärin 2,2:n arvoisia, ja jokainen siirto lisää tasan yhden. Jotta yhteen kiveen kertyisi 2048:n arvo, tarvitaan siis vähintään noin 930 siirtoa, ja oikeassa pelissä enemmän, koska laudalla on aina muitakin kiviä.",
+        "Jokainen yhdistäminen lisää tulokseesi uuden kiven numeron. Jos 2048-kivi rakennetaan pelkistä 2:ista, kaikki matkan yhdistämiset tekevät yhteensä tasan 20 480 pistettä. Siksi noin 20 000 pisteen tulos tarkoittaa yleensä, että timantti on lähellä."
+      ]
+    },
+    {
+      "h": "Mistä 2048 on peräisin",
+      "p": [
+        "Alkuperäisen 2048:n teki italialainen kehittäjä Gabriele Cirulli, ja se julkaistiin ilmaiseksi maaliskuussa 2014. Hän rakensi sen viikonlopussa, ja idea liu’uttamisesta ja yhdistämisestä tuli mobiilipelistä Threes! sen aiemman muunnelman, 1024:n, kautta.",
+        "Muutamassa viikossa sitä pelasivat miljoonat, ja sen avoimesta lähdekoodista syntyi lukemattomia versioita. Tämä pitää klassiset säännöt ja lisää omat jalokivet, kolme laudan kokoa, kumoamisen ja tallennetut pelit."
+      ]
+    },
+    {
+      "h": "Lisää pelejä kokeiltavaksi",
+      "p": [
+        "Pidätkö yhdistämisestä? Pudota hedelmiä purkkiin ja kasvata vesimeloni: [[fruit-merge]], tai täytä rivejä ja sarakkeita: [[block-puzzle]]. Jos haluat pulman ilman mitään kiirettä, järjestä värilliset pallot: [[ball-sort]]. Lisää aivopähkinöitä löydät kohdasta [[cat:puzzle|pulmapelit]]."
+      ]
+    },
+    {
+      "h": "Kysymyksiä",
+      "faq": [
+        [
+          "Päättyykö peli 2048:aan?",
+          "Ei. Kun olet takonut 2048-timantin, voit jatkaa samalla laudalla ja tavoitella 4096:ta ja vieläkin enemmän."
+        ],
+        [
+          "Tallentuuko pelini?",
+          "Kyllä. Nykyinen pelisi ja ennätyksesi tallentuvat tälle laitteelle jokaiselle laudan koolle erikseen, joten voit sulkea sivun ja jatkaa myöhemmin."
+        ],
+        [
+          "Miten kumoaminen toimii?",
+          "Saat kolme kumoamista per peli. Jokainen peruu viimeisen siirtosi ja sen tuomat pisteet. Kahta peräkkäistä siirtoa ei voi kumota."
+        ],
+        [
+          "Miksi sain 4:n enkä 2:ta?",
+          "Yksi uusi jalokivi kymmenestä on 4. Se on sattumaa, joten varaudu siihen."
+        ],
+        [
+          "Voinko pelata ilman näppäimistöä?",
+          "Kyllä. Pyyhkäise puhelimella tai tabletilla tai vedä hiirellä laudan yli."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Finnish players name this game; not checked against Finnish portals or search data yet."
+}

@@ -1,0 +1,159 @@
+{
+  "title": "Brick Breaker",
+  "aka": [
+    "breakout",
+    "breakout spel",
+    "stenen breken spel",
+    "muur kapot schieten spel",
+    "balletje en batje spel",
+    "arkanoid spel",
+    "brick breaker online"
+  ],
+  "seoTitle": "Brick Breaker – Gratis spel met bal en batje online",
+  "description": "Speel gratis Brick Breaker: bestuur het batje, laat de bal stuiteren en sla elke steen kapot. Drie levens en elk level een snellere bal.",
+  "tagline": "Bestuur het batje. Sla elke steen kapot. Laat de bal niet vallen.",
+  "time": "1 min",
+  "lede": "De oervorm uit de speelhal, in je browser. Een muur van felle stenen, één stuiterende bal en onderaan een batje. Houd de bal met het batje in het spel, sla alle stenen kapot om het level te halen en zie de bal bij elke muur sneller gaan. De bovenste rij levert de meeste punten op omdat je er het moeilijkst bij komt, en de randen van het batje zijn je stuur: daarmee stuur je de bal onder scherpe hoeken naar de verste hoeken.",
+  "controls": [
+    [
+      "Beweeg de muis of sleep met je vinger",
+      "Het batje besturen"
+    ],
+    [
+      "Pijltje links / rechts of A / D",
+      "Ook het batje besturen"
+    ],
+    [
+      "Tik, klik of druk op Space",
+      "De bal wegschieten"
+    ],
+    [
+      "Pauzeknop bovenaan",
+      "Het spel pauzeren (het pauzeert ook vanzelf als je van tabblad wisselt)"
+    ],
+    [
+      "Knop Opnieuw stenen breken",
+      "Een nieuw spel beginnen"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Zo speel je Brick Breaker",
+      "p": [
+        "Druk op Begin met breken en de bal ligt klaar op het batje. Tik ergens, klik of druk op Space om hem weg te schieten. Hij vliegt naar de muur en elke steen die hij raakt, breekt en levert punten op. Vang de bal met je muis, vinger of de pijltjestoetsen op als hij terugkomt.",
+        "Glipt de bal langs het batje, dan verlies je een van je drie levens. Zijn alle stenen weg, dan verschijnt er een verse muur voor het volgende level, met een snellere bal. Zijn alle drie de levens op, dan zie je je score, hoeveel stenen je hebt gebroken en welke rang daarbij hoort."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Besturing"
+    },
+    {
+      "h": "Punten, levels en snelheid",
+      "p": [
+        "Elke rij stenen is een ander aantal punten waard: de bovenste 50, dan 40, 30, 20, en de onderste 10. Een volle muur van 40 stenen levert 1.200 punten op, dus een perfect level telt flink aan. Maar de bovenste rijen vallen pas als de rijen eronder weg zijn, en de bal moet het verst reizen om er te komen.",
+        "De bal begint met ongeveer 265 pixels per seconde en gaat per level 30 pixels per seconde sneller, tot zo’n 480 pixels per seconde. Het batje wordt nooit kleiner, dus het draait puur om het tempo: in level vijf steekt de bal het scherm in minder dan twee seconden over."
+      ]
+    },
+    {
+      "h": "Brekersrangen",
+      "table": {
+        "head": [
+          "Rang",
+          "Punten"
+        ],
+        "rows": [
+          [
+            "🥚 Eerste stuiter",
+            "Minder dan 100"
+          ],
+          [
+            "🧱 Stenenbreker",
+            "100 tot 299"
+          ],
+          [
+            "🔥 Sloopspecialist",
+            "300 tot 599"
+          ],
+          [
+            "🏆 Stenenster",
+            "600 tot 999"
+          ],
+          [
+            "💎 Stenenmeester",
+            "1.000 tot 1.499"
+          ],
+          [
+            "👑 Stenenkampioen",
+            "1.500 of meer"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Van een Atari-kast naar je browser",
+      "p": [
+        "Breakout werd in 1976 uitgebracht door Atari, als vervolg op Pong. Nolan Bushnell en Steve Bristow bedachten het idee, een muur van stenen in plaats van een tweede speler, en het prototype werd zoals bekend gebouwd door een jonge Steve Wozniak, met Steve Jobs aan zijn zijde, in vier dagen van vrijwel onafgebroken werk.",
+        "Het spel werd een van de beeldbepalende speelkasten van eind jaren 1970, en het idee is nooit verdwenen: elke brickbreaker sindsdien, van de meegeleverde spellen op de eerste thuiscomputers tot de batjesspellen op telefoons van nu, is een versie van diezelfde muur. Deze versie is hetzelfde idee, gratis in je browser, met een gloeiend batje en een bal die een spoor van vonken achterlaat."
+      ]
+    },
+    {
+      "h": "Tips om meer stenen te breken",
+      "ol": [
+        "Vang de bal met de rand van het batje, niet met het midden. Een schuine stuiter bereikt de bovenste rijen en verre hoeken waar een rechte nooit komt.",
+        "Houd het batje in beweging. Met kleine, vroege bewegingen zit je eerder onder de bal dan met één grote correctie op het laatste moment.",
+        "Ruim de onderste rijen expres eerst op: zodra er een gat is, glipt de bal erdoor en slaat hij de dure bovenste rijen van bovenaf kapot.",
+        "Op een telefoon sleep je met één vinger en kijk je naar de bal, niet naar het batje. Het batje volgt je vinger, dus je ogen horen bij de bal.",
+        "Laat de bal het werk doen bij de bovenste rijen. Een bal die tussen het plafond en de bovenste rij stuitert, ruimt vanzelf stenen op; wees alleen klaar als hij weer naar beneden komt."
+      ]
+    },
+    {
+      "h": "Meer arcadespellen",
+      "p": [
+        "Voor nog een klassieker waar je steeds opnieuw aan begint, tik je om door de pijpen te fladderen in [[flying-bird]]. Bouw je liever dan je sloopt, stapel dan een regenboogtoren in [[stack]]. Alle snelle spellen staan bij de [[cat:arcade|arcadespellen]]."
+      ]
+    },
+    {
+      "h": "Vragen",
+      "faq": [
+        [
+          "Hoe beweeg ik het batje?",
+          "Beweeg de muis, sleep je vinger over het spel of gebruik pijltje links en rechts (of A en D). Op een telefoon sleep je je vinger langs de onderkant van het scherm."
+        ],
+        [
+          "Hoe schiet ik de bal weg?",
+          "Tik ergens op het spel, klik of druk op Space als de bal op het batje ligt. Hij vliegt onder een willekeurige hoek weg, dus sta klaar om hem te vangen."
+        ],
+        [
+          "Hoe bepaal ik waar de bal heen gaat?",
+          "De hoek hangt af van waar de bal het batje raakt: in het midden gaat hij recht omhoog, dicht bij een rand schiet hij schuin weg. Gebruik de randen om de verste hoeken van de muur te bereiken."
+        ],
+        [
+          "Hoeveel punten is elke steen waard?",
+          "De bovenste rij is 50 punten waard, dan 40, 30, 20, en de onderste 10. Hogere stenen leveren meer op omdat je er moeilijker bij komt."
+        ],
+        [
+          "Wat gebeurt er als ik alle stenen heb gebroken?",
+          "Je haalt het volgende level: er verschijnt een verse muur en de bal vliegt iets sneller. De snelheid blijft met elk level stijgen."
+        ],
+        [
+          "Hoeveel levens krijg ik?",
+          "Drie. Je verliest er een als de bal langs het batje glipt. Ben je ze alle drie kwijt, dan is het spel voorbij."
+        ],
+        [
+          "Wordt mijn beste score bewaard?",
+          "Ja. Je beste score wordt in deze browser op dit apparaat bewaard en staat bovenaan het scherm en op de startkaart."
+        ],
+        [
+          "Kan ik het spel pauzeren?",
+          "Ja. Gebruik de pauzeknop bovenaan. Het spel pauzeert ook vanzelf als je naar een ander tabblad of een andere app gaat, dus de bal valt nooit terwijl je niet kijkt."
+        ],
+        [
+          "Is dit het officiële Breakout?",
+          "Nee. Brick Breaker is ons eigen spel, gemaakt voor deze site en geïnspireerd op een klassiek genre. Het is niet verbonden aan of goedgekeurd door Atari. Breakout is een handelsmerk van de eigenaar."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Dutch name chosen from general knowledge; not checked against Dutch game portals."
+}

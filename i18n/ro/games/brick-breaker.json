@@ -1,0 +1,157 @@
+{
+  "title": "Sparge cărămizi",
+  "aka": [
+    "brick breaker",
+    "breakout",
+    "joc cu paletă și bilă",
+    "spargere de cărămizi",
+    "zidul de cărămizi"
+  ],
+  "seoTitle": "Sparge cărămizi – joc cu paletă și bilă, gratis online",
+  "description": "Joacă Sparge cărămizi gratis: mișcă paleta, lovește bila și sparge toate cărămizile. Trei vieți și o bilă tot mai rapidă. Câte cărămizi poți sparge?",
+  "tagline": "Mișcă paleta. Sparge toate cărămizile. Nu scăpa bila.",
+  "time": "1 min",
+  "lede": "Originalul din sala de jocuri, în browserul tău. Un zid de cărămizi colorate, o bilă care sare și o paletă jos. Mișcă paleta ca să ții bila în joc, sparge toate cărămizile ca să termini nivelul și vezi cum bila devine mai rapidă la fiecare zid. Rândul de sus valorează cel mai mult, fiindcă e cel mai greu de atins, iar marginile paletei sunt volanul tău: trimit bila în unghi ascuțit spre colțurile îndepărtate.",
+  "controls": [
+    [
+      "Mișcare cu mouse-ul sau cu degetul",
+      "Mișcă paleta"
+    ],
+    [
+      "Săgeată stânga / dreapta sau A / D",
+      "Mișcă și ele paleta"
+    ],
+    [
+      "Atinge, dă clic sau apasă Space",
+      "Lansează bila"
+    ],
+    [
+      "Butonul de pauză de sus",
+      "Pune jocul pe pauză (se oprește și singur dacă schimbi fila)"
+    ],
+    [
+      "Butonul „Sparge din nou”",
+      "Începe un joc de la zero"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cum se joacă Sparge cărămizi",
+      "p": [
+        "Apasă „Începe să spargi” și bila așteaptă pe paletă. Atinge oriunde, dă clic sau apasă Space ca s-o lansezi. Urcă spre zid, iar fiecare cărămidă atinsă se sparge și aduce puncte. Mișcă paleta cu mouse-ul, cu degetul sau cu săgețile ca să prinzi bila la întoarcere.",
+        "Dacă bila trece de paletă, pierzi una dintre cele trei vieți. Sparge toate cărămizile și apare un zid nou, la nivelul următor, cu o bilă mai rapidă. Când se termină cele trei vieți vezi scorul, câte cărămizi ai spart și rangul câștigat."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Comenzi"
+    },
+    {
+      "h": "Puncte, niveluri și viteză",
+      "p": [
+        "Fiecare rând de cărămizi are prețul lui: cel de sus 50, apoi 40, 30, 20, iar cel de jos 10. Un zid întreg de 40 de cărămizi valorează 1.200 de puncte, deci un nivel terminat contează mult. Dar rândurile de sus cad de obicei după cele de jos și sunt cel mai departe de bilă.",
+        "Bila pornește cu vreo 265 de pixeli pe secundă și câștigă 30 la fiecare nivel, până pe la 480 de pixeli pe secundă. Paleta nu se micșorează niciodată, așa că provocarea e doar viteza: la nivelul cinci bila traversează ecranul în mai puțin de două secunde."
+      ]
+    },
+    {
+      "h": "Rangurile spărgătorului",
+      "table": {
+        "head": [
+          "Rang",
+          "Puncte"
+        ],
+        "rows": [
+          [
+            "🥚 Prima săritură",
+            "Sub 100"
+          ],
+          [
+            "🧱 Sparge cărămizi",
+            "100–299"
+          ],
+          [
+            "🔥 Specialist în spargeri",
+            "300–599"
+          ],
+          [
+            "🏆 Steaua cărămizilor",
+            "600–999"
+          ],
+          [
+            "💎 Maestrul cărămizilor",
+            "1.000–1.499"
+          ],
+          [
+            "👑 Campionul cărămizilor",
+            "1.500 sau mai mult"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "De la aparatul Atari la browserul tău",
+      "p": [
+        "Breakout a fost lansat de Atari în 1976, ca urmaș al jocului Pong. Nolan Bushnell și Steve Bristow au avut ideea de a pune un zid de cărămizi în locul celui de-al doilea jucător, iar prototipul l-a construit tânărul Steve Wozniak, împreună cu Steve Jobs, în patru zile aproape fără somn.",
+        "Jocul a devenit unul dintre marile aparate ale sfârșitului anilor 1970, iar ideea nu a dispărut niciodată: orice joc de spart cărămizi de atunci, de la primele calculatoare de acasă la telefoanele de azi, e o versiune a aceluiași zid. Aici e aceeași idee, gratis în browser, cu o paletă strălucitoare și o bilă care lasă o dâră de scântei."
+      ]
+    },
+    {
+      "h": "Sfaturi ca să spargi mai multe cărămizi",
+      "ol": [
+        "Prinde bila cu marginea paletei, nu cu mijlocul. O săritură în unghi ajunge la rândurile de sus și în colțurile unde una dreaptă nu ajunge niciodată.",
+        "Ține paleta în mișcare. Mișcările mici, făcute din timp, te aduc sub bilă mai repede decât un salt mare în ultima clipă.",
+        "Curăță intenționat întâi rândurile de jos. Imediat ce apare un gol, bila se strecoară prin el și sparge de sus rândurile valoroase.",
+        "Pe telefon, folosește un singur deget și uită-te la bilă, nu la paletă. Paleta îți urmează degetul, deci ochii trebuie să fie pe bilă.",
+        "Lasă bila să lucreze pentru tine. Când sare între tavan și rândul de sus, sparge singură cărămizi. Fii doar pregătit când coboară."
+      ]
+    },
+    {
+      "h": "Mai multe jocuri arcade",
+      "p": [
+        "Alt clasic de care nu te mai desprinzi: strecoară-te printre țevi în [[flying-bird]]. Dacă preferi să construiești în loc să spargi, ridică un turn curcubeu în [[stack]]. Găsești toate jocurile rapide la [[cat:arcade|jocuri arcade]]."
+      ]
+    },
+    {
+      "h": "Întrebări",
+      "faq": [
+        [
+          "Cum mișc paleta?",
+          "Mișcă mouse-ul, trage cu degetul pe joc sau apasă săgețile stânga și dreapta (ori A și D). Pe telefon, trage cu degetul în partea de jos a ecranului."
+        ],
+        [
+          "Cum lansez bila?",
+          "Când bila stă pe paletă, atinge jocul oriunde, dă clic sau apasă Space. Pleacă într-un unghi la întâmplare, deci fii gata s-o prinzi."
+        ],
+        [
+          "Cum controlez direcția bilei?",
+          "Unghiul depinde de locul în care o lovești: mijlocul paletei o trimite drept în sus, iar marginea în unghi ascuțit. Folosește marginile ca să ajungi la colțurile zidului."
+        ],
+        [
+          "Câte puncte aduce fiecare cărămidă?",
+          "Rândul de sus aduce 50 de puncte, apoi 40, 30, 20, iar cel de jos 10. Cărămizile de sus valorează mai mult fiindcă sunt mai greu de atins."
+        ],
+        [
+          "Ce se întâmplă când sparg toate cărămizile?",
+          "Treci la nivelul următor: apare un zid nou, iar bila zboară puțin mai repede. Viteza crește la fiecare nivel."
+        ],
+        [
+          "Câte vieți am?",
+          "Trei. Pierzi una de fiecare dată când bila trece de paletă. După a treia, jocul s-a terminat."
+        ],
+        [
+          "Se salvează cel mai bun scor?",
+          "Da. Cel mai bun scor se salvează în acest browser, pe acest dispozitiv, și apare în partea de sus a ecranului și pe cardul de start."
+        ],
+        [
+          "Pot pune jocul pe pauză?",
+          "Da. Apasă butonul de pauză de sus. Jocul se oprește și singur dacă schimbi fila sau aplicația, deci bila nu cade cât nu te uiți."
+        ],
+        [
+          "Este acesta jocul oficial Breakout?",
+          "Nu. Sparge cărămizi este jocul nostru, făcut pentru acest site în spiritul genului clasic. Nu are legătură cu Atari și nu este aprobat de această companie. Breakout este marca proprietarului său."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Romanian name chosen from general knowledge; not checked against Romanian game portals."
+}

@@ -1,0 +1,161 @@
+{
+  "title": "Ludo",
+  "aka": [
+    "ludo netissä",
+    "kimble",
+    "ludo kavereiden kanssa",
+    "ludo king",
+    "ludopeli",
+    "ludo ilmaiseksi"
+  ],
+  "seoTitle": "Ludo netissä kavereiden kanssa – Ilmaiseksi, ei sovellusta",
+  "description": "Pelaa Ludoa netissä kavereiden kanssa: lähetä linkki, ja 2–4 pelaajaa liittyy omalla puhelimellaan äänipuhelun kera. Tai pelaa tietokonetta vastaan.",
+  "tagline": "Heitä 6, kierrä lauta ja vie kaikki neljä nappulaa kotiin.",
+  "online": {
+    "button": "Pelaa netissä kavereiden kanssa",
+    "sub": "2–4 pelaajaa · äänipuhelu · ei sovellusta",
+    "cta": "Pelaa Ludoa kavereiden kanssa",
+    "inviteTitle": "Pelaa Ludoa kanssani!",
+    "inviteText": "Avaa linkki, niin olet pelissä. Jokainen pelaa omalla puhelimellaan ilman sovellusta ja rekisteröitymistä.",
+    "homeFaq": [
+      "Voinko pelata netissä kavereideni kanssa?",
+      "Kyllä. Avaa Ludo, luo kutsulinkki ja lähetä se yhdelle, kahdelle tai kolmelle kaverille. Jokainen pelaa omalla puhelimellaan tai tietokoneellaan, ja voitte jutella äänipuhelussa."
+    ]
+  },
+  "time": "10–20 min",
+  "lede": "Koko perheen lautapeli, jonka parissa kaikki kasvoivat, ilmaiseksi selaimessasi. Heitä noppaa, tuo nappulasi peliin kutosella, kierrä lauta ja vie kaikki neljä kotiin ennen muita. Osu vastustajaan ja lähetä hänet lähtöpesään, tai piiloudu tähdelle, jossa kukaan ei voi koskea sinuun. Pelaa tietokonetta vastaan, yhtä tai kolmea vastustajaa, tai anna puhelimen kiertää kahden, kolmen tai neljän kaverin kesken. Voit pelata kavereiden kanssa myös netissä, jokainen omalla puhelimellaan, ja jutella äänipuhelussa pelatessa.",
+  "controls": [
+    [
+      "Napauta noppaa tai paina Space",
+      "Nopan heitto"
+    ],
+    [
+      "Napauta hohtavaa nappulaa",
+      "Kyseisen nappulan siirto"
+    ],
+    [
+      "Näppäimet 1–4",
+      "Nappulan valinta näppäimistöllä"
+    ],
+    [
+      "P tai Esc",
+      "Pelin tauko"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Miten Ludoa pelataan",
+      "p": [
+        "Jokaisella pelaajalla on neljä nappulaa, jotka odottavat omanvärisessä lähtöpesässä laudan kulmassa. Vuorollasi heität noppaa. Tarvitset 6:n, jotta nappula pääsee värilliseen lähtöruutuun. Sen jälkeen jokainen heitto siirtää yhtä nappulaa silmäluvun verran eteenpäin, myötäpäivään laudan ympäri.",
+        "Kun nappula on kiertänyt koko matkan, se kääntyy värilliselle kaistalle, joka johtaa laudan keskelle. Voittaja on se, joka saa ensimmäisenä kaikki neljä nappulaa keskellä olevaan kotikolmioon."
+      ]
+    },
+    {
+      "h": "Näin pelaat Ludoa netissä kavereiden kanssa",
+      "ol": [
+        "Napauta ”Pelaa netissä kavereiden kanssa” ja valitse 2, 3 tai 4 pelaajaa.",
+        "Napauta ”Luo kutsulinkki” ja lähetä linkki WhatsAppilla, Messengerillä tai millä tahansa muulla sovelluksella.",
+        "Kaverisi avaavat linkin omalla puhelimellaan tai tietokoneellaan. Peli alkaa heti, kun kaikki ovat mukana.",
+        "Napauta pelin yläreunasta ”Äänipuhelu”, niin voitte jutella pelatessanne."
+      ],
+      "after": [
+        "Sovellusta ei tarvitse asentaa eikä tiliä luoda. Jos joku lataa sivun uudelleen tai yhteys katkeaa, hän palaa samaan peliin samaan kohtaan."
+      ]
+    },
+    {
+      "h": "Ohjaimet",
+      "controls": true
+    },
+    {
+      "h": "Tämän pelin säännöt",
+      "ul": [
+        "6 tuo nappulan ulos lähtöpesästä, ja 6 antaa aina uuden heiton.",
+        "Kolme 6:ta peräkkäin, ja vuorosi päättyy heti.",
+        "Osu täsmälleen vastustajan nappulaan, niin syöt sen: se palaa lähtöpesäänsä, ja saat lisäheiton.",
+        "Värilliset lähtöruudut ja harmaat tähdet ovat turvaruutuja. Niissä ketään ei voi syödä.",
+        "Kotiin pääsee vain tasaluvulla. Jos heitto veisi nappulan keskustan yli, se ei voi liikkua.",
+        "Lisäheiton saa myös, kun nappula pääsee kotiin.",
+        "Jos sinulla ei ole laillista siirtoa, vuoro siirtyy seuraavalle."
+      ]
+    },
+    {
+      "h": "Pelitavat",
+      "dl": [
+        [
+          "Sinä vastaan tietokone",
+          "Pelaat punaisilla yhtä tietokonepelaajaa vastaan, joka istuu vastapäätä keltaisilla. Tietokone pelaa järkevästi: se syö, kun voi, ja pitää nappulansa turvassa."
+        ],
+        [
+          "Sinä vastaan 3 tietokonetta",
+          "Täysi neljän värin peli kolmea tietokonepelaajaa vastaan. Mitä enemmän nappuloita laudalla, sitä enemmän syöntejä ja kaaosta."
+        ],
+        [
+          "2, 3 tai 4 pelaajaa",
+          "Kaikki pelaavat samalla puhelimella, tabletilla tai tietokoneella ja heittävät vuorotellen. Viestin vieressä olevan pisteen väri kertoo, kenen vuoro on."
+        ],
+        [
+          "Netissä kavereiden kanssa",
+          "Luo kutsulinkki 2, 3 tai 4 pelaajalle ja lähetä se kavereillesi. Jokainen pelaa omalla puhelimellaan tai tietokoneellaan, ja voitte jutella pelin yläreunan ”Äänipuhelu”-painikkeella."
+        ]
+      ]
+    },
+    {
+      "h": "Vinkkejä Ludon voittamiseen",
+      "ol": [
+        "Tuo nappulat peliin ajoissa. Kun laudalla on useampi, sinulla on joka heitolla enemmän vaihtoehtoja.",
+        "Älä pysähdy aivan vastustajan eteen. Yhdestä kuuteen ruutua vastustajan edellä oleva nappula voidaan syödä seuraavalla heitolla.",
+        "Käytä turvaruutuja. Tähdet ja lähtöruudut ovat täydellisiä odotuspaikkoja.",
+        "Hajauta riskiä. Jos kierrätät vain yhtä nappulaa, muut jäävät jumiin lähtöpesään, kun heität 6:n.",
+        "Syö aina, kun voit, varsinkin nappula, joka on melkein kiertänyt laudan. Se maksaa vastustajallesi eniten.",
+        "Mieti kodin lähellä tasalukuja. Pidä nappula muutaman ruudun päässä keskustasta, jotta pienistäkin heitoista on hyötyä."
+      ]
+    },
+    {
+      "h": "Mistä Ludo on peräisin",
+      "p": [
+        "Ludo juontuu pachisista, kilpajuoksupelistä, jota on pelattu Intiassa vuosisatoja, tunnetuimmin jättimäisillä laudoilla kuninkaallisilla pihoilla ihmiset pelinappuloina. Yksinkertaistettu versio nopalla ja neliön muotoisella laudalla patentoitiin Englannissa vuonna 1896 nimellä Ludo, joka on latinaa ja tarkoittaa ”minä pelaan”.",
+        "Nykyään se on yksi maailman pelatuimmista lautapeleistä, erityisesti Etelä-Aasiassa, jossa se on perheiden ja kaveriporukoiden suosikki ja monet tuntevat sen nimellä Ludu."
+      ]
+    },
+    {
+      "h": "Lisää pelejä kokeiltavaksi",
+      "p": [
+        "Jos haluat toisen lautapelin kaverin kanssa samalle näytölle, kokeile näitä: [[four-in-a-row]] tai [[tic-tac-toe]]. Lisää pelejä kahdelle on kohdassa [[cat:two-player|kaksinpelit]] ja lisää klassikoita kohdassa [[cat:board|lautapelit]]."
+      ]
+    },
+    {
+      "h": "Kysymyksiä",
+      "faq": [
+        [
+          "Voinko pelata Ludoa kavereiden kanssa?",
+          "Kyllä. Valitse ”Pelaa netissä”, luo kutsulinkki ja lähetä se kavereillesi, niin jokainen pelaa omalla puhelimellaan tai tietokoneellaan. Tai valitse 2, 3 tai 4 pelaajaa ja pelatkaa vuorotellen samalla laitteella."
+        ],
+        [
+          "Voimmeko jutella keskenämme pelatessamme?",
+          "Kyllä. Napauta nettipelissä ylhäältä ”Äänipuhelu” ja salli mikrofoni. Äänenne kulkee suoraan laitteidenne välillä, ilmaiseksi, ilman sovellusta ja ilman tiliä, ja voit mykistää mikrofonisi milloin tahansa."
+        ],
+        [
+          "Voinko pelata Ludoa tietokonetta vastaan?",
+          "Kyllä. Valitse vastaasi yksi tai kolme tietokonepelaajaa. Tietokone syö nappulasi, kun voi, joten ole varuillasi."
+        ],
+        [
+          "Tarvitsenko 6:n aloittaakseni?",
+          "Kyllä. Nappula pääsee lähtöpesästä vain heitolla 6, ja jokainen 6 antaa uuden heiton."
+        ],
+        [
+          "Mitkä ruudut ovat turvallisia?",
+          "Värilliset lähtöruudut ja harmaalla tähdellä merkityt ruudut. Turvaruudussa olevaa nappulaa ei voi syödä."
+        ],
+        [
+          "Onko Ludo täällä ilmainen?",
+          "Kyllä. Ludoa voi pelata ilmaiseksi selaimessa millä tahansa puhelimella, tabletilla tai tietokoneella, ilman latausta ja ilman tiliä."
+        ],
+        [
+          "Onko tämä virallinen Ludo King -peli?",
+          "Ei. Tämä on oma versiomme perinteisestä lautapelistä, tehty tälle sivustolle. Se ei liity mihinkään Ludo-sovellukseen."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "\"Kimble\" is a product name for a similar Finnish board game, so it is in aka only. Not checked against search data yet."
+}

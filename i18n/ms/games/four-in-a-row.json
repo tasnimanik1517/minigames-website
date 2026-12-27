@@ -1,0 +1,134 @@
+{
+  "title": "Empat Sebaris",
+  "aka": [
+    "connect 4",
+    "connect four",
+    "permainan empat sebaris",
+    "empat dalam satu baris",
+    "game 4 sebaris"
+  ],
+  "seoTitle": "Empat Sebaris – Percuma Lawan Komputer atau Kawan",
+  "description": "Main Empat Sebaris percuma: jatuhkan cip merah dan kuning ke tujuh lajur dan bariskan empat. Lawan komputer, atau kawan dalam talian atau pada satu skrin.",
+  "tagline": "Jatuhkan cip. Bariskan empat. Kalahkan komputer.",
+  "time": "2 minit",
+  "lede": "Klasik permainan papan dalam pelayar anda. Anda menjatuhkan cip merah, komputer kuning, dan yang pertama membariskan empat, melintang, menegak atau menyerong, menang. Ia bermula dengan papan kosong dan satu idea yang jelas, dan berakhir dengan anda mengira ancaman dari tiga arah serentak. Rekod anda menentang komputer disimpan, jadi sentiasa ada perlawanan semula untuk dimenangi.",
+  "controls": [
+    [
+      "Ketik anak panah lajur atau satu petak",
+      "Jatuhkan cip anda ke lajur itu"
+    ],
+    [
+      "Kekunci 1 hingga 7",
+      "Jatuhkan cip di lajur itu"
+    ],
+    [
+      "Butang pilihan di bawah",
+      "Tukar antara lawan komputer dan 2 Pemain, atau ubah tahap kesukaran"
+    ],
+    [
+      "Butang Main lagi",
+      "Mulakan permainan baharu"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cara bermain Empat Sebaris",
+      "p": [
+        "Ketik anak panah lajur, atau mana-mana petak dalam lajur, dan cip merah anda jatuh ke petak kosong paling bawah. Komputer membalas dengan cip kuning, dan anda bergilir sehingga seseorang membariskan empat cip: melintang, menegak atau menyerong. Yang pertama berbuat demikian menang. Jika kesemua 42 petak penuh tanpa barisan empat, permainan seri.",
+        "Anda juga boleh bermain dengan kawan: ketik Main dalam talian dan hantar pautan, atau buka pilihan dan pilih 2 Pemain untuk berkongsi satu skrin. Merah memulakan permainan pertama, dan selepas itu giliran pertama bertukar-tukar. Komputer ada tiga tahap: Mudah bermain longgar dan terlepas halangan, Sederhana menghalang kebanyakan ancaman, dan Sukar membaca beberapa langkah ke hadapan, jadi jangkakan perangkap."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kawalan"
+    },
+    {
+      "h": "Empat cara untuk menang",
+      "p": [
+        "Terdapat 69 garis empat yang berbeza pada papan Empat Sebaris: 24 melintang, 21 menegak dan 24 menyerong. Kebanyakan kemenangan dibina, bukan dijumpai: anda meletakkan tiga cip dengan hujung terbuka dan memaksa lawan memilih ancaman mana yang hendak dihalang. Garis menegak paling mudah: jatuhkan empat cip dalam lajur yang sama sebelum lawan perasan. Garis melintang memerlukan baris terbuka dan petak yang sudah terisi di bawah setiap cip. Garis menyerong selalu mengejutkan orang, kerana cip yang menang sering mendarat dua lajur dari tempat garis itu bermula."
+      ],
+      "table": {
+        "head": [
+          "Garis",
+          "Cara ia terbentuk"
+        ],
+        "rows": [
+          [
+            "↔ Melintang",
+            "Empat cip sebelah-menyebelah dalam satu baris"
+          ],
+          [
+            "↕ Menegak",
+            "Empat cip bertindih dalam satu lajur"
+          ],
+          [
+            "↗ Serong naik",
+            "Empat cip menaik dari kiri ke kanan"
+          ],
+          [
+            "↘ Serong turun",
+            "Empat cip menurun dari kiri ke kanan"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Permainan yang sudah diselesaikan",
+      "p": [
+        "Connect Four mula dijual oleh Milton Bradley pada tahun 1974, tetapi permainannya lebih tua: ia berasal daripada permainan meja The Captain's Mistress yang dimainkan dengan bingkai gelang dan bola berwarna. Grid plastik dengan cip merah dan kuning yang kita kenal hampir tidak berubah sejak itu.",
+        "Pada tahun 1988, saintis komputer Belanda Victor Allis menyelesaikan Connect Four: dengan permainan sempurna, pemain pertama sentiasa menang. Langkah pertama yang menang ialah lajur tengah. Itu tidak menjadikan permainan membosankan, sebaliknya menjadikan pembukaan penting. Main di tengah, bina ancaman dari dua arah serentak, dan jangan beri lawan tiga sebaris dengan kedua-dua hujung terbuka."
+      ]
+    },
+    {
+      "h": "Petua untuk lebih kerap menang",
+      "ol": [
+        "Buka di lajur tengah. Ia sebahagian daripada lebih banyak garis menang berbanding lajur lain, dan pemain pertama menang dari situ dengan permainan sempurna.",
+        "Bina dua ancaman serentak. Jika anda ada dua cara berbeza untuk membuat empat, lawan hanya boleh menghalang satu.",
+        "Perhatikan garis menyerong. Kebanyakan pemain nampak ancaman melintang dan menegak; garis menyerong yang menang biasanya yang tidak diperhatikan sesiapa.",
+        "Jangan jatuhkan cip betul-betul di bawah petak yang diperlukan lawan untuk melengkapkan empat, kecuali ia memenangkan anda. Jika tidak, anda menghadiahkan cip keempat kepadanya.",
+        "Kira hujung yang terbuka. Tiga sebaris dengan dua hujung terbuka hampir mustahil dihalang; tiga dengan satu hujung tertutup masih mengancam di hujung yang satu lagi, jadi halang petak itu sebaik sahaja cip boleh mendarat di situ.",
+        "Pada tahap Sukar, jangan bertukar langkah di tengah tanpa rancangan. Komputer membaca perangkap beberapa langkah ke hadapan, jadi kejar dua ancaman, bukan satu."
+      ]
+    },
+    {
+      "h": "Lagi permainan papan",
+      "p": [
+        "Untuk satu lagi klasik menentang komputer atau kawan, cuba [[tic-tac-toe]], atau papan lebih besar [[tic-tac-toe-4x4-4-in-a-row]] yang juga dimenangi dengan empat sebaris. Semua permainan papan ada dalam [[cat:board|permainan papan]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Bagaimana saya menjatuhkan cip?",
+          "Ketik anak panah lajur di atas papan, atau mana-mana petak dalam lajur yang anda mahu. Cip jatuh ke petak kosong paling bawah. Kekunci 1 hingga 7 menjatuhkan cip di lajur 1 hingga 7."
+        ],
+        [
+          "Siapa yang mula dahulu?",
+          "Merah mula dalam permainan pertama. Dalam mod lawan komputer, itu anda; dalam mod 2 Pemain, pemain pertama ialah Merah. Selepas itu, pemain yang mula bertukar setiap permainan baharu."
+        ],
+        [
+          "Bolehkah saya bermain menentang kawan?",
+          "Ya, dengan dua cara. Untuk bermain dalam talian, ketik Main dalam talian di bawah papan dan hantar pautan: permainan bermula sebaik sahaja kawan anda membukanya. Untuk berkongsi satu skrin, buka pilihan dan pilih 2 Pemain, kemudian bergilir: Merah, lalu Kuning."
+        ],
+        [
+          "Sesukar mana komputer?",
+          "Ada tiga tahap. Mudah terlepas halangan dan bermain longgar, Sederhana menghalang kebanyakan ancaman, dan Sukar membaca beberapa langkah ke hadapan serta memasang perangkap. Mulakan dengan Sederhana."
+        ],
+        [
+          "Apa yang berlaku jika papan penuh?",
+          "Jika kesemua 42 petak penuh dan tiada siapa mendapat empat sebaris, permainan seri dan dikira dalam jumlah seri."
+        ],
+        [
+          "Adakah skor saya disimpan?",
+          "Ya. Kemenangan, seri dan kekalahan anda menentang komputer disimpan dalam pelayar ini pada peranti ini, berasingan untuk setiap tahap, dan dipaparkan di atas skrin."
+        ],
+        [
+          "Adakah ini Connect Four yang rasmi?",
+          "Tidak. Empat Sebaris ialah permainan kami sendiri, dibuat untuk laman ini dan diilhamkan oleh genre klasik. Ia tidak berkaitan dengan atau disokong oleh Hasbro. Connect Four ialah tanda dagangan pemiliknya."
+        ]
+      ],
+      "h": "Soalan"
+    }
+  ],
+  "nameNote": "Malay name chosen from general knowledge; not checked against Malay game portals."
+}

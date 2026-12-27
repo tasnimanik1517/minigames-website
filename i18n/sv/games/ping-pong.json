@@ -1,0 +1,129 @@
+{
+  "title": "Pingis",
+  "aka": [
+    "pong",
+    "pong spel",
+    "bordtennis spel",
+    "pingis spel",
+    "pong mot datorn"
+  ],
+  "seoTitle": "Pingis – Gratis retrospel med racket mot datorn",
+  "description": "Spela Pingis gratis: retroduellen med racket mot datorn. Slå bollen förbi datorns racket. Först till 7 vinner matchen. Ingen nedladdning.",
+  "tagline": "Retroduellen med racket. Först till 7 vinner.",
+  "time": "2 min",
+  "lede": "Spelet som startade allt: en boll, två racketar och ett lopp till 7. Du vaktar bordets nederkant, datorn överkanten, och varje bollduell blir lite snabbare. Dra din racket eller styr med piltangenterna, och skicka bollen dit datorn inte är.",
+  "controls": [
+    [
+      "Dra med musen eller fingret",
+      "Flytta racketen åt vänster och höger"
+    ],
+    [
+      "Piltangenterna eller A / D",
+      "Föra racketen"
+    ],
+    [
+      "Pausknappen högst upp",
+      "Frysa matchen en stund"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Så spelar du Pingis",
+      "p": [
+        "Tryck på Starta matchen så servas bollen från mitten. För racketen till bollen och slå tillbaka den mot datorns sida. Slinker den förbi datorns racket får du poäng; slinker den förbi din får datorn poäng. Först till 7 poäng vinner matchen.",
+        "Bollen blir snabbare för varje racketträff, så duellerna börjar lugnt och slutar hektiskt. Var bollen träffar racketen avgör vart den går: mitt på går den rakt, vid kanten skjuter den iväg i skarp vinkel. Sikta så på hörnen som datorn inte når."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kontroller"
+    },
+    {
+      "h": "Så räknas poängen",
+      "p": [
+        "Varje bollduell slutar med poäng för en sida. Det finns inga liv och inga andra chanser: matchen är ett rakt lopp till 7, och resultattavlan mitt på bordet räknar hela vägen."
+      ],
+      "table": {
+        "head": [
+          "Vad som händer",
+          "Poäng"
+        ],
+        "rows": [
+          [
+            "Bollen går förbi datorns racket",
+            "Du får 1 poäng"
+          ],
+          [
+            "Bollen går förbi din racket",
+            "CPU får 1 poäng"
+          ],
+          [
+            "Först till 7 poäng",
+            "Vinner matchen"
+          ],
+          [
+            "Din längsta bollduell",
+            "Visas på resultatkortet"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Det första tv-spelet alla spelade",
+      "p": [
+        "Pong släpptes av Atari 1972 och var det första tv-spelet som blev en kommersiell succé. Nolan Bushnell och Allan Alcorn byggde det som en övning, ett enkelt bordtennisspel med två racketar och en fyrkantig boll. Den första prototypen, i en bar i Sunnyvale i Kalifornien, fick in så många mynt att myntlådan fastnade inom några dagar.",
+        "Det fungerade för att alla förstod det på fem sekunder: flytta racketen, träffa bollen, släpp den inte förbi dig. Enkelheten gjorde Pong till mallen för hela arkadtiden, och det är fortfarande det renaste duellspel du kan spela: inga extrakrafter, inga nivåer, bara du, bollen och racketen på andra sidan."
+      ]
+    },
+    {
+      "h": "Tips för att slå datorn",
+      "ol": [
+        "Håll dig nära mitten när bollen är på datorns sida: därifrån hinner du till båda hörnen.",
+        "Sikta med racketens kant. En boll som träffas nära kanten flyger iväg i en brant vinkel som datorn har svårt att täcka.",
+        "Jaga inte bollen, rör dig tidigt. Titta på vart den är på väg, inte var den är nu.",
+        "Gör små justeringar när farten ökar. Stora svep går för långt och lämnar din sida öppen.",
+        "Datorn glider tillbaka mot mitten medan bollen är på väg till dig. Ett skarpt slag direkt efter fångar den ur position."
+      ]
+    },
+    {
+      "h": "Fler arkadspel",
+      "p": [
+        "Gillar du att studsa bollar, töm muren i [[brick-breaker]] eller håll fågeln i luften i [[flying-bird]]. För ett snabbare reflextest, prova [[dino-runner]]. Alla arkadspel finns bland [[cat:arcade|arkadspelen]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Hur flyttar jag racketen?",
+          "Dra med musen eller fingret var som helst på bordet, eller använd vänster- och högerpilen (A och D fungerar också)."
+        ],
+        [
+          "Hur många poäng krävs för att vinna matchen?",
+          "Först till 7. Det finns inga liv, varje bollduell ger poäng till en sida."
+        ],
+        [
+          "Blir bollen snabbare?",
+          "Ja. Bollen blir lite snabbare för varje racketträff, så långa dueller blir ett riktigt reflextest."
+        ],
+        [
+          "Kan jag sikta med bollen?",
+          "Ja. Var bollen träffar racketen bestämmer vinkeln: mitten skickar den rakt, kanterna i skarp vinkel."
+        ],
+        [
+          "Sparas antalet vinster?",
+          "Ja. Dina matchvinster sparas i den här webbläsaren på den här enheten och visas högst upp på skärmen."
+        ],
+        [
+          "Kan jag pausa matchen?",
+          "Ja. Pausknappen fryser bollen i luften, och spelet pausas också av sig självt om du byter till en annan flik eller app."
+        ],
+        [
+          "Är det här det officiella Pong?",
+          "Nej. Pingis är vårt eget spel, gjort för den här sajten och inspirerat av en klassisk genre. Det har ingen koppling till Atari och är inte godkänt av Atari. Pong är ett varumärke som tillhör sin ägare."
+        ]
+      ],
+      "h": "Frågor"
+    }
+  ],
+  "nameNote": "Swedish name chosen from general knowledge; not checked against Swedish game portals."
+}

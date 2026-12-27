@@ -1,0 +1,111 @@
+{
+  "title": "Kryds og bolle 4x4",
+  "aka": [
+    "tic tac toe 4x4",
+    "fire på stribe kryds og bolle",
+    "kryds og bolle fire på stribe",
+    "stort kryds og bolle",
+    "kryds og bolle 4x4 online"
+  ],
+  "seoTitle": "Kryds og bolle 4x4 – Få fire på stribe, gratis",
+  "description": "Spil Kryds og bolle 4x4 gratis: fire på stribe vinder på det større bræt på 4×4. Mod computeren, mod en ven online eller på samme skærm. Ingen download.",
+  "tagline": "Det større bræt. Fire på stribe vinder.",
+  "time": "1 min",
+  "lede": "Kryds og bolle på et bræt på 4×4, hvor du skal have fire på stribe for at vinde. Det klassiske spil (se [[tic-tac-toe]]) ender altid uafgjort mellem gode spillere; det større bræt giver plads til rigtige angreb, fælder og comebacks.",
+  "controls": [
+    [
+      "Klik eller tryk",
+      "Sæt dit tegn"
+    ],
+    [
+      "Piletasterne, derefter Enter",
+      "Flyt mellem felterne og sæt"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Regler",
+      "p": [
+        "Spillerne skiftes til at sætte deres tegn, X eller O, i et gitter på 4×4. Den første, der får fire på stribe, vandret, lodret eller diagonalt, vinder. Der er kun ti vindende linjer: fire rækker, fire kolonner og de to lange diagonaler. Er alle seksten felter fyldt uden fire på stribe, er runden uafgjort.",
+        "I denne version er du X mod computeren. Første træk skifter hver runde, så nogle gange begynder computeren."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Styring"
+    },
+    {
+      "h": "Sådan spiller det større bræt",
+      "ol": [
+        "Vind: har du tre på stribe, og er det fjerde felt ledigt, så tag det.",
+        "Blokér: har modstanderen tre på stribe, så tag det fjerde felt. Intet andet betyder noget i den tur.",
+        "Tag felter, der ligger på tre linjer: de fire felter i midten og de fire hjørner hører hver til tre af de ti linjer. Felterne i siden hører kun til to.",
+        "Byg en dobbelttrussel: gå efter et træk, der giver tre på stribe på to linjer på én gang. Kun den ene kan blokeres.",
+        "Tæl diagonalerne tidligt. Der er kun to, så en diagonal, der stille bliver fyldt, er let at overse."
+      ],
+      "p": [
+        "På et bræt på 3×3 ender perfekt spil altid uafgjort. På 4×4 er en enkelt fejl ikke afgørende, men tre på stribe med det fjerde felt ledigt er en ladt trussel, der skal besvares med det samme. Et par vaner, der vinder spil her:"
+      ]
+    },
+    {
+      "dl": [
+        [
+          "Let",
+          "Mest tilfældigt. Ser nogle gange et vindende træk og blokerer sjældent dit. God til at lære det større bræt."
+        ],
+        [
+          "Mellem",
+          "Tager en sejr, når den ser en, og blokerer som regel dine linjer, men tænker kun et par træk frem, så en dobbelttrussel kan fange den."
+        ],
+        [
+          "Svær",
+          "Undersøger tusindvis af stillinger, før den trækker, inden for en fast tidsgrænse. Meget stærk, men på brættet på 4×4 er den ikke perfekt som på 3×3, så den kan slås."
+        ]
+      ],
+      "h": "Sværhedsgrader"
+    },
+    {
+      "h": "Hvorfor fire på stribe?",
+      "p": [
+        "Tre på stribe på et lille bræt er løst: to omhyggelige spillere ender altid uafgjort. Fire på stribe på et bræt på 4×4 beholder de enkle regler, men åbner spillet, lidt som Connect Four (1974) gjorde det for spil, hvor man stabler brikker, og som Qubic, 4×4×4-spillet med fire på stribe fra 1960’erne.",
+        "Foretrækker du originalen, finder du det klassiske 3×3-spil i [[tic-tac-toe]]."
+      ]
+    },
+    {
+      "h": "Flere spil at prøve",
+      "p": [
+        "Start med originalen, [[tic-tac-toe]], eller spil [[rock-paper-scissors]] og [[memory-match]] med en ven på samme skærm. Der er flere spil for to under [[cat:two-player|spil for 2 spillere]] og flere tænkespil under [[cat:strategy|strategispil]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Hvordan vinder man Kryds og bolle 4x4?",
+          "Få fire af dine tegn på stribe, vandret, lodret eller diagonalt. Brættet har ti vindende linjer: fire rækker, fire kolonner og de to lange diagonaler. Er alle seksten felter fyldt uden fire på stribe, er runden uafgjort."
+        ],
+        [
+          "Hvad er et bræt på 4x4?",
+          "Et gitter på 4×4 med seksten felter, syv flere end det klassiske på 3×3. Du skal have fire tegn på stribe i stedet for tre, og det giver plads til rigtige angreb, fælder og comebacks."
+        ],
+        [
+          "Hvad er forskellen på almindelig Kryds og bolle?",
+          "Brættet er 4×4 i stedet for 3×3, og du skal have fire på stribe i stedet for tre. Alt andet (ture, uafgjort, spiltyper) fungerer på samme måde."
+        ],
+        [
+          "Hvordan spiller jeg med en ven?",
+          "På to måder. For at spille online trykker du på Spil online under brættet og sender linket til din ven: spillet starter, så snart linket bliver åbnet, og I kan spille runde efter runde. For at dele én enhed åbner du indstillingerne og vælger 2 spillere. X begynder, derefter O."
+        ],
+        [
+          "Kan Svær slås?",
+          "Ja. På det store bræt søger computeren så dybt, som tiden tillader, i stedet for at løse hele spillet, så en velbygget dobbelttrussel kan slå den. På brættet på 3×3 taber Svær aldrig."
+        ],
+        [
+          "Bliver min score gemt?",
+          "Ja. Sejre, nederlag og uafgjorte tælles på din enhed, hver for sig for hver spiltype og sværhedsgrad."
+        ]
+      ],
+      "h": "Spørgsmål"
+    }
+  ],
+  "nameNote": "Danish name chosen from general knowledge; not checked against Danish game portals."
+}

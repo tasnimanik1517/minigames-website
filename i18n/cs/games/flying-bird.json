@@ -1,0 +1,137 @@
+{
+  "title": "Létající ptáček",
+  "aka": [
+    "flappy bird",
+    "ptáček mezi trubkami",
+    "hra s ptáčkem",
+    "hra na jedno klepnutí",
+    "flappy online"
+  ],
+  "seoTitle": "Létající ptáček – hra na jedno klepnutí zdarma",
+  "description": "Hraj Létajícího ptáčka zdarma: klepáním proveď žlutého ptáčka mezi zelenými trubkami. Jedna trubka, jeden bod. Jak daleko doletíš?",
+  "tagline": "Klepnutím mávni. Proleť mezi trubkami. Jak daleko?",
+  "time": "1 min",
+  "lede": "Klasika na jedno klepnutí v tvém prohlížeči. Malý žlutý ptáček, řada zelených trubek a jediné tlačítko: klepni a mávne křídly. Každá proletěná trubka je bod, každé zbytečné klepnutí náraz a trubky přicházejí čím dál rychleji. Naučíš se to za deset sekund, ovládneš to mnohem později a nejlepší let se ukládá, takže k rekordu vždycky chybí ještě jedna trubka.",
+  "controls": [
+    [
+      "Klepni, klikni nebo stiskni Space",
+      "Mávnout křídly"
+    ],
+    [
+      "Šipka nahoru nebo W",
+      "Také mávnutí křídly"
+    ],
+    [
+      "Tlačítko pauzy nahoře",
+      "Pozastavit let (při přepnutí karty se pozastaví i sám)"
+    ],
+    [
+      "Tlačítko „Letět znovu“",
+      "Začít nový let"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Jak se hraje Létající ptáček",
+      "p": [
+        "Klepni na „Začít let“ a ptáček je ve vzduchu. Klepni kamkoli, klikni nebo stiskni Space, ať mávne křídly a kousek vystoupá; mezi mávnutími ho gravitace táhne dolů. Proveď ho mezerou v každé zelené trubce. Jedna proletěná trubka je jeden bod a velké číslice nahoře ukazují skóre.",
+        "Když se dotkneš trubky nebo země, let končí. Uvidíš počet proletěných trubek, získanou medaili a jestli padl rekord uložený na tomto zařízení."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Ovládání"
+    },
+    {
+      "h": "Jak trubky zrychlují",
+      "p": [
+        "Trubky se k ptáčkovi blíží rychlostí asi 132 pixelů za sekundu, mezera má 205 pixelů a nová trubka přichází každých 265. Každá proletěná trubka ty další trochu popožene, až k asi 200 pixelům za sekundu, takže let, který je u páté trubky klidný, se u třicáté rozmaže před očima.",
+        "Mezera mezi trubkami se nikdy nezmenšuje: výzvou je rychlost, ne těsnost. Ptáček padá rychlostí až 700 pixelů za sekundu, takže ke konci ho jediné zmeškané klepnutí srazí níž, než čekáš."
+      ]
+    },
+    {
+      "h": "Medaile za let",
+      "table": {
+        "head": [
+          "Medaile",
+          "Proletěné trubky"
+        ],
+        "rows": [
+          [
+            "🥚 Vejce",
+            "Méně než 10"
+          ],
+          [
+            "🥉 Bronzový letec",
+            "10–19"
+          ],
+          [
+            "🥈 Stříbrný letec",
+            "20–29"
+          ],
+          [
+            "🥇 Zlatý letec",
+            "30–39"
+          ],
+          [
+            "💎 Platinový letec",
+            "40 nebo více"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Ptáček, který rozvrátil internet",
+      "p": [
+        "Flappy Bird vytvořil Dong Nguyen, vývojář z Vietnamu pracující pod jménem .GEARS. Vydal ho v květnu 2013 a několik měsíců si ho skoro nikdo nevšiml. Začátkem roku 2014 pak vystřelil na vrchol žebříčků zdarma: mluvilo se o více než 50 milionech stažení a na vrcholu o zhruba $50 000 denně z reklam.",
+        "V únoru 2014, na vrcholu slávy, Nguyen hru stáhl s tím, že úspěch přerostl únosnou mez. Slávu jí to jen přidalo: telefony s nainstalovanou hrou se nabízely k prodeji a obchody zaplavily klony. Tady je stejný nápad, zdarma v prohlížeči: jedno klepnutí, jeden ptáček a trubky, které neodpouštějí."
+      ]
+    },
+    {
+      "h": "Tipy, jak doletět dál",
+      "ol": [
+        "Mávej v rytmu, ne chaoticky. Krátká stejná klepnutí drží ptáčka blízko středu mezery.",
+        "Miř na střed mezery, ne nahoru. Když letíš těsně pod horní trubkou, další mávnutí tě do ní pošle.",
+        "Sleduj další trubku, ne ptáčka. Prst už rytmus zná a oči patří trubce před tebou.",
+        "Nemávej dvakrát po sobě, pokud ptáček nepadá. Dvojité mávnutí ho častěji hodí do horní trubky, než zachrání.",
+        "Na mobilu drž zařízení oběma rukama a klepej palcem. V jedné ruce se obrazovka zakymácí v nejhorší chvíli."
+      ]
+    },
+    {
+      "h": "Další arkádové hry",
+      "p": [
+        "Další test postřehu: zjisti, jak rychle klepneš na signál, ve hře [[reaction-time-test]]. Pokud radši zatáčíš, než máváš, jez vejce a rosť v klasické hře [[snake]]. Všechny rychlé hry najdeš v kategorii [[cat:arcade|arkádové hry]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Jak ptáčka rozletím?",
+          "Klepni kamkoli do hry, klikni nebo stiskni Space, šipku nahoru či W. Každé klepnutí je jedno mávnutí, které ptáčka kousek zvedne, a mezi klepnutími klesá."
+        ],
+        [
+          "Jak rychlé jsou trubky?",
+          "Začínají asi na 132 pixelech za sekundu a za každou proletěnou trubku přidají 2, až k asi 200. Mezera zůstává stejná."
+        ],
+        [
+          "Za jaké skóre je medaile?",
+          "10 trubek je bronz, 20 stříbro, 30 zlato a 40 nebo více platina. Pod 10 trubek dostaneš medaili „Vejce“."
+        ],
+        [
+          "Uloží se můj nejlepší výsledek?",
+          "Ano. Nejlepší let se ukládá v tomto prohlížeči na tomto zařízení. Vidíš ho nahoře na obrazovce i na úvodní kartě."
+        ],
+        [
+          "Dá se hra pozastavit?",
+          "Ano. Klepni nahoře na tlačítko pauzy. Hra se pozastaví i sama, když přepneš kartu nebo aplikaci, takže ptáček nenarazí, když se nedíváš."
+        ],
+        [
+          "Je to oficiální hra Flappy Bird?",
+          "Ne. Létající ptáček je naše vlastní hra, vytvořená pro tento web v duchu klasického žánru. Nemá nic společného s vlastníky originálu a ti ji neschválili. Flappy Bird je ochranná známka svého vlastníka."
+        ]
+      ],
+      "h": "Otázky"
+    }
+  ],
+  "nameNote": "Czech name chosen from general knowledge; not checked against Czech game portals."
+}

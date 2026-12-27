@@ -1,0 +1,175 @@
+{
+  "title": "Dinolöparen",
+  "aka": [
+    "dinospel",
+    "chrome dino",
+    "dinosauriespel",
+    "t-rex spel",
+    "springande dinosaurie",
+    "google dino"
+  ],
+  "seoTitle": "Dinolöparen – Spela det klassiska dinospelet online",
+  "description": "Spela Dinolöparen gratis: spring genom öknen, hoppa över kaktusar och ducka under flygödlor. Det blir snabbare hela tiden. Hur långt kommer din dino?",
+  "tagline": "Hoppa över kaktusarna, ducka för fåglarna. Hur långt kommer din dino?",
+  "time": "2 min",
+  "lede": "Den klassiska oändliga löpningen, i din webbläsare. En liten grön dino springer genom en solig öken som aldrig tar slut, och allt du kan göra är att hoppa och ducka. Kaktusar står i vägen: hoppa över dem. Flygödlor kommer i huvudhöjd: ducka under de låga och spring under de höga. Det börjar i lugn joggingtakt och blir snabbare för varje 100 poäng, så turen slutar alltid med att du snubblar. Frågan är bara hur långt du hinner först.",
+  "controls": [
+    [
+      "Space, uppåtpilen eller tryck på spelet",
+      "Hoppa över kaktusarna"
+    ],
+    [
+      "Nedåtpilen eller S, eller håll DUCKA-knappen intryckt",
+      "Ducka under de låga flygödlorna"
+    ],
+    [
+      "HOPPA-knappen (nere till höger)",
+      "Hoppa på mobilen"
+    ],
+    [
+      "DUCKA-knappen (nere till vänster)",
+      "Ducka på mobilen"
+    ],
+    [
+      "Pausknappen högst upp",
+      "Pausa spelet (det pausas också av sig självt om du byter flik)"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Så spelar du Dinolöparen",
+      "p": [
+        "Tryck på Börja springa så sticker dinon iväg av sig själv. Du styr den aldrig, du bara hoppar och duckar. Tryck på spelet, på Space eller på den stora HOPPA-knappen. Ett hopp klarar en kaktus eller en klunga, men ju högre hopp, desto längre är du i luften. Tryck därför sent för en ensam kaktus och tidigt för en bred klunga.",
+        "Flygödlorna flyger på två höjder. En låg kommer i huvudhöjd: håll nedåtpilen eller DUCKA intryckt så gör sig dinon platt tills den har passerat. En hög flyger över dinons huvud, så spring bara vidare. Din poäng är sträckan, ett poäng per meter, med en fanfar var 100:e poäng."
+      ]
+    },
+    {
+      "h": "Kontroller",
+      "controls": true
+    },
+    {
+      "h": "Poäng och fart",
+      "p": [
+        "Varje meter är ett poäng, så 250 poäng betyder 250 meter. Det finns inga mynt eller extrakrafter: den enda belöningen är sträckan och den enda fienden är farten. Dinon börjar i lugn joggingtakt och blir snabbare med poängen: vid 100 poäng springer den ungefär 20 % snabbare än vid starten, och vid 700 poäng går det för fullt, nästan två och en halv gånger så fort som i början.",
+        "Spelet är slut i samma stund som du rör en kaktus eller en flygödla. Det finns ingen andra chans och ingen sköld, men ditt rekord sparas i webbläsaren, så varje tur är en chans att slå det."
+      ],
+      "table": {
+        "head": [
+          "Poäng",
+          "Fart"
+        ],
+        "rows": [
+          [
+            "0 poäng",
+            "1,0×, lugn joggingtakt"
+          ],
+          [
+            "100 poäng",
+            "Cirka 1,2×"
+          ],
+          [
+            "300 poäng",
+            "Cirka 1,6×"
+          ],
+          [
+            "500 poäng",
+            "Cirka 2,1×"
+          ],
+          [
+            "700 poäng och mer",
+            "2,5×, full fart"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Dinomärken",
+      "table": {
+        "head": [
+          "Märke",
+          "Poäng"
+        ],
+        "rows": [
+          [
+            "🦕 Nykläckt",
+            "Under 100"
+          ],
+          [
+            "🌵 Kaktushoppare",
+            "100 till 299"
+          ],
+          [
+            "🏃 Snabb löpare",
+            "300 till 599"
+          ],
+          [
+            "💨 Ökenlöpare",
+            "600 till 999"
+          ],
+          [
+            "🏆 Dinomästaren",
+            "1 000 till 1 499"
+          ],
+          [
+            "👑 T-Rex-legend",
+            "1 500 eller mer"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Från webbläsaren till öknen",
+      "p": [
+        "Den springande dinosaurien började som offlinespelet i Chrome: när Googles webbläsare tappade uppkopplingen dök en liten pixlig T-Rex upp på felsidan, och med ett tryck på Space sprang den genom en svartvit öken. Det lades till 2014, och 2018 uppgav Google att det spelades 270 miljoner gånger i månaden, mest av folk vars internet just hade försvunnit.",
+        "Idén fastnade för att regeln ryms i en mening: hoppa över kaktusarna, ducka för fåglarna. Ingen genomgång, inga knappar att lära sig, inga liv att räkna, bara tajming. Den här versionen behåller regeln och lägger till färg: en solig öken, gröna kaktusar, lila flygödlor och en dino som duckar, hoppar och snubblar med lite mer personlighet än originalet."
+      ]
+    },
+    {
+      "h": "Tips för att springa längre",
+      "ol": [
+        "Hoppa sent, inte tidigt. Hoppar du för långt ifrån landar du på kaktusen, så vänta tills den är nära och tryck då.",
+        "Ducka för de låga flygödlorna i stället för att hoppa. De flyger i huvudhöjd, och att hoppa in i dem är det vanligaste sättet att avsluta en tur.",
+        "Spring under de höga. Flyger en ödla långt över dinons huvud, spring vidare. Hoppar du riskerar du bara att landa på nästa kaktus.",
+        "Se upp med luckan efter en klunga. Hindren kommer i grupper, och den andra kaktusen är ofta närmare än den första: landa och hoppa genast igen.",
+        "Använd två tummar på mobilen: vänster håller DUCKA, höger trycker på HOPPA. Då klarar du en låg flygödla direkt efter en kaktus.",
+        "Håll dig lugn när farten ökar. Spelet blir snabbare men hoppen är lika höga. Tajmingen du lärde dig vid 1,0× fungerar även vid 2,0×, den kommer bara tidigare."
+      ]
+    },
+    {
+      "h": "Fler arkadspel",
+      "p": [
+        "Sugen på en klassiker till? Flaxa genom rören i [[flying-bird]] eller studsa uppför plattformarna i [[sky-jump]]. Vill du hellre testa siktet än tajmingen, skjut bubblorna i [[bubble-pop]]. Alla snabba spel finns bland [[cat:arcade|arkadspelen]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Hur hoppar jag?",
+          "Tryck på Space, uppåtpilen eller W på tangentbordet, tryck på spelytan eller på den stora gröna HOPPA-knappen på mobilen. Dinon hoppar bara från marken, dubbelhopp i luften går inte."
+        ],
+        [
+          "Hur duckar jag under en flygödla?",
+          "Håll nedåtpilen eller S intryckt på tangentbordet, eller DUCKA-knappen på mobilen. Dinon gör sig platt tills du släpper. Det hjälper bara mot de låga; de höga flyger ändå över huvudet."
+        ],
+        [
+          "Måste jag hoppa för de höga flygödlorna?",
+          "Nej. En hög flygödla flyger över dinons huvud, så spring bara vidare. Bara de låga kräver att du duckar, och bara kaktusarna kräver ett hopp."
+        ],
+        [
+          "Hur snabbt blir det?",
+          "Dinon börjar i lugn joggingtakt och blir snabbare med poängen: ungefär 20 % snabbare vid 100 poäng och upp till två och en halv gånger startfarten efter 700 poäng. Hoppen är lika höga hela tiden."
+        ],
+        [
+          "Vad händer när jag springer in i en kaktus?",
+          "Turen är slut direkt och din sträcka visas på resultatkortet. Ditt rekord sparas i webbläsaren, så du kan försöka slå det nästa gång."
+        ],
+        [
+          "Sparas mitt bästa resultat?",
+          "Ja. Ditt bästa resultat sparas i den här webbläsaren på den här enheten och visas högst upp på skärmen och på startkortet."
+        ]
+      ],
+      "h": "Frågor"
+    }
+  ],
+  "nameNote": "Swedish name chosen from general knowledge; not checked against Swedish game portals."
+}

@@ -1,0 +1,163 @@
+{
+  "title": "Reakcióidő-teszt",
+  "aka": [
+    "reakcióteszt",
+    "reflex teszt",
+    "reakcióidő mérés",
+    "reaction test",
+    "rajtlámpás reakcióteszt"
+  ],
+  "seoTitle": "Reakcióidő-teszt – Milyen gyorsak a reflexeid?",
+  "description": "Ingyenes reakcióidő-teszt: várd meg a zöld képernyőt, az öt piros rajtlámpát vagy a sípszót, és koppints. Öt próba, átlag ezredmásodpercben.",
+  "tagline": "Várj… várj… koppints!",
+  "time": "1 perc",
+  "lede": "Ez az ingyenes teszt azt méri, milyen gyorsan reagálsz, ezredmásodpercben. Várd meg a jelet, és koppints abban a pillanatban, amikor megjön. Csináld meg ötször, és megkapod az átlagodat egy jelvénnyel együtt, az „Álmos lajhár” szintjétől a „Villám” szintjéig. Próbáld ki színváltással, egy sor piros rajtlámpával vagy sípszóval, és derítsd ki, a szemed vagy a füled gyorsabb.",
+  "controls": [
+    [
+      "Koppints vagy kattints a nagy panelre",
+      "Próba indítása, majd reagálás a jelre"
+    ],
+    [
+      "Space vagy Enter",
+      "Ugyanaz, mint egy koppintás"
+    ],
+    [
+      "Jelzés gomb felül",
+      "Váltás a szín, a rajtlámpák és a hang között"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Hogyan működik a reakcióidő-teszt",
+      "p": [
+        "Koppints a panelre egy próba indításához. Pirosra vált, te pedig vársz. Véletlen hosszúságú szünet után megjön a jel, és koppintasz, amilyen gyorsan csak tudsz. A jel és a koppintás között eltelt idő a reakcióidőd, ezredmásodpercben mérve.",
+        "Ha túl korán koppintasz, a próba nem számít: „Túl korán!” üzenetet kapsz, és egyszerűen újra próbálod. A jel után egy tizedmásodpercen belüli koppintás sem számít, mert ilyen gyorsan senki sem reagál, tehát csak tipp lehetett. Öt jó próba után látod az átlagodat, a leggyorsabb próbádat és a jelvényedet. A várakozás minden próbánál más, körülbelül másfél és majdnem öt másodperc között, így a tippelés nem segít."
+      ]
+    },
+    {
+      "h": "Irányítás",
+      "controls": true
+    },
+    {
+      "h": "Három módszer a próbára",
+      "dl": [
+        [
+          "🟢 Szín",
+          "A klasszikus teszt. A piros panel élénkzöldre vált, és te koppintasz. A szín egyetlen képkocka alatt, átmenet nélkül vált, hogy a változás a lehető leghirtelenebb legyen."
+        ],
+        [
+          "🚦 Rajtlámpák",
+          "Öt pár piros lámpa gyullad ki egymás után, majd véletlen hosszúságú szünet után egyszerre kialszik. A kialvásra reagálj, mint a pilóták egy autóverseny rajtjánál."
+        ],
+        [
+          "👂 Hang",
+          "A panel nem változik, te pedig a sípszóra figyelsz. Előtte kapcsold be a hangot. Ez a mód megmutatja, hogyan teljesít a hallásod a látásodhoz képest."
+        ]
+      ]
+    },
+    {
+      "h": "Reakciójelvények",
+      "p": [
+        "A jelvényed az öt próbád átlagától függ. Minden jelzésnek saját rekordja van, így mindháromban megpróbálhatsz jobb jelvényt szerezni."
+      ],
+      "table": {
+        "head": [
+          "Jelvény",
+          "Átlagos reakcióidő"
+        ],
+        "rows": [
+          [
+            "⚡ Villám",
+            "170 ms alatt"
+          ],
+          [
+            "🐍 Lecsapó kígyó",
+            "170–199 ms"
+          ],
+          [
+            "🐸 Légykapó béka",
+            "200–239 ms"
+          ],
+          [
+            "🐱 Lecsapó macska",
+            "240–279 ms"
+          ],
+          [
+            "🐶 Játékos kutyakölyök",
+            "280–329 ms"
+          ],
+          [
+            "🐨 Kényelmes koala",
+            "330–399 ms"
+          ],
+          [
+            "🦥 Álmos lajhár",
+            "400 ms vagy több"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Mi számít jó reakcióidőnek?",
+      "p": [
+        "Az egyszerű reakcióidőt mérő laborvizsgálatok, ahol egy várt jelre egy mozdulattal felelsz, fényre reagáló fiatal felnőtteknél általában 200 és 250 ezredmásodperc körüli átlagot találnak. A legtöbben a hangra kicsit gyorsabban reagálnak, mint a fényre, és ezt a „Hang” módban magad is ellenőrizheted.",
+        "A reakcióidő általában a tizenéves kor végén és a húszas években a legjobb, aztán a korral fokozatosan lassul. A fáradtság mindenkit lelassít, ahogy az is, ha egyszerre két dolgot próbálsz csinálni. Ezért változhat az eredményed napról napra vagy akár óráról órára."
+      ]
+    },
+    {
+      "h": "Miért számít az eszközöd",
+      "p": [
+        "Minden eszköz tesz egy kis késleltetést a valódi világ és a játék közé. Egy átlagos képernyő másodpercenként 60-szor mutat új képet, nagyjából 17 ezredmásodpercenként, az érintőképernyőknek és az egereknek pedig kell egy pillanat, hogy jelentsék a koppintást. A vezeték nélküli és Bluetooth-fülhallgató egy tizedmásodpercet vagy még többet is késhet, ezért a hangteszthez használj hangszórót vagy vezetékes fülhallgatót.",
+        "A teszt megteszi, ami rajta múlik: ugyanabban a képkockában váltja a képernyőt és indítja az órát, és attól a pillanattól mér, amikor az ujjad vagy a billentyű lement, nem attól, amikor a játék feldolgozta. A korábbi eredményeiddel akkor hasonlítsd össze igazságosan, ha mindig ugyanazt az eszközt használod."
+      ]
+    },
+    {
+      "h": "Tippek gyorsabb reakcióhoz",
+      "ol": [
+        "Helyezkedj el kényelmesen, mielőtt kezded: tartsd az ujjad közvetlenül a képernyő fölött, vagy pihentesd az egérgombon vagy a Space-en.",
+        "Nézd a panel közepét, és lazíts. A feszes izmok lassabban indulnak.",
+        "Ne próbáld kitalálni, mikor jön a jel. A szünet véletlen, és a korai rajt több idődbe kerül, mint amennyit nyersz vele.",
+        "Játssz néhány kört. A legtöbben kicsit gyorsulnak, ahogy bemelegednek.",
+        "Hasonlítsd össze a jelzéseket. Ha a hangnál sokkal lassabb vagy, mint a színnél, nézd meg, nem vezeték nélküli-e a fülhallgatód."
+      ]
+    },
+    {
+      "h": "Reakcióidő a sportban",
+      "p": [
+        "A sprintben a rajtgépek mérik, milyen gyorsan lökik el magukat a futók a lövés után. A World Athletics szabályai szerint az egy tizedmásodpercnél gyorsabb reakció hibás rajtnak számít, mert úgy tartják, ez túl gyors ahhoz, hogy a hangra adott válasz legyen, és nem tipp. Az autóversenyeken akkor rajtolnak, amikor egy sor piros lámpa véletlen szünet után kialszik, így a pilóták nem láthatják előre a pontos pillanatot. Ebből született a „Rajtlámpák” mód."
+      ]
+    },
+    {
+      "h": "További készségtesztek",
+      "p": [
+        "A gyors reakció sok játékban segít. Nézd meg, mire mész vele a billentyűzeten: [[typing-speed-test]], vagy cseréld a gyorsaságot pontosságra, és rajzold meg a legkerekebb kört: [[perfect-circle]]. További rövid kihívások a [[cat:skill|készségfejlesztő játékok]] között."
+      ]
+    },
+    {
+      "h": "Kérdések",
+      "faq": [
+        [
+          "Miért lassabb a reakcióidőm telefonon?",
+          "Az érintőképernyőnek kicsit több idő kell egy koppintás észleléséhez, mint egy egérgombnak vagy billentyűnek, és sok telefon saját kis késleltetést is hozzáad. Ugyanazon az eszközön elért eredményeket hasonlíts össze."
+        ],
+        [
+          "Ellenem számít a korai rajt?",
+          "Nem. A jel előtti koppintásra csak a „Túl korán!” üzenet jelenik meg, és megismétled azt a próbát."
+        ],
+        [
+          "Miért annyira más az eredményem hangra?",
+          "Van, aki hangra gyorsabb, ahogy a kutatások is mutatják, de a vezeték nélküli fülhallgató és némelyik telefon hangszórója késlelteti a sípszót. Próbáld hangszóróval vagy vezetékes fülhallgatóval."
+        ],
+        [
+          "Mit jelent az ms?",
+          "Ezredmásodpercet. 250 ms egy negyed másodperc."
+        ],
+        [
+          "Elmenti a rekordomat?",
+          "Igen. Jelzésenként a legjobb átlagodat ez a böngésző menti ezen az eszközön."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Hungarian players name this game; not checked against Hungarian portals or search data yet."
+}

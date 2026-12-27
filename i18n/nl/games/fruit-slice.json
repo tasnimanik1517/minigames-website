@@ -1,0 +1,165 @@
+{
+  "title": "Fruit snijden",
+  "aka": [
+    "fruit ninja",
+    "fruit snijden spel",
+    "fruit hakken",
+    "fruit slice",
+    "fruitspel"
+  ],
+  "seoTitle": "Fruit snijden – speel het fruitsnijspel gratis online",
+  "description": "Speel gratis Fruit snijden: sappig fruit vliegt omhoog en jij veegt om het te snijden. Drie levens, dubbele punten voor combo’s en bommen om te ontwijken.",
+  "tagline": "Veeg. Snijd. Blijf van de bommen af.",
+  "time": "1 min",
+  "lede": "Het sappigste arcadespel in je browser. Watermeloenen, sinaasappels, appels en kiwi’s vliegen op van de snijplank en jouw vinger is het mes. Veeg erdoorheen om ze doormidden te snijden; drie of meer in één haal is een combo die dubbel telt. Maar pas op: mis je een vrucht, dan verlies je een leven, en ook één tik tegen een bom kost een leven. Je hebt er drie, dus laat elke veeg tellen.",
+  "controls": [
+    [
+      "Veeg of sleep over het fruit",
+      "Het doormidden snijden voor punten"
+    ],
+    [
+      "Pauzeknop bovenaan",
+      "De ronde pauzeren (die pauzeert ook vanzelf als je van tabblad wisselt)"
+    ],
+    [
+      "Knop Opnieuw snijden",
+      "Een nieuwe ronde beginnen"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Zo speel je Fruit snijden",
+      "p": [
+        "Druk op Begin met snijden en het fruit vliegt van onderen het bord op. Veeg of sleep met je vinger of muis over een vrucht om hem doormidden te snijden voor 10 punten. Fruit maakt een boog en valt weer omlaag, dus wat je laat gaan valt van het bord. Elke gemiste vrucht kost je een van je drie levens, behalve in de eerste tien seconden: dat is een warming-up waarin missen niets kost, zodat je eerst de veeg kunt oefenen.",
+        "Tussen het fruit vliegen ook bommen omhoog. Ze zijn zwart, rond en vonken: veeg er nooit doorheen. Ook een bom raken kost een leven. Zijn alle drie de levens op, dan zie je je score, hoeveel vruchten je hebt gesneden en je beste combo."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Besturing"
+    },
+    {
+      "h": "Punten, combo’s en levens",
+      "p": [
+        "Elke losse vrucht is 10 punten waard. Snijd je er drie of meer in één veeg, dan telt elke vrucht voor 20. Zo ontstaan hoge scores: een lange veeg door een groepje fruit is veel meer waard dan drie voorzichtige sneetjes.",
+        "Je begint met drie levens. Een vrucht die ongesneden van het bord valt kost een leven, en een bom die je per ongeluk snijdt ook. Bommen die vanzelf van het bord vallen kosten niets, dus laat een bom bij twijfel gewoon vallen."
+      ],
+      "table": {
+        "head": [
+          "Gebeurtenis",
+          "Wat er gebeurt"
+        ],
+        "rows": [
+          [
+            "🍉 Een vrucht snijden",
+            "+10 punten"
+          ],
+          [
+            "🔪 3 of meer in één veeg",
+            "+20 per vrucht (combo)"
+          ],
+          [
+            "⬇️ Fruit valt ongesneden",
+            "Een leven kwijt (niet in de warming-up van 10 seconden)"
+          ],
+          [
+            "💣 Bom valt ongesneden",
+            "Niets, laat maar vallen"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Snijdersrangen",
+      "table": {
+        "head": [
+          "Rang",
+          "Punten"
+        ],
+        "rows": [
+          [
+            "🌱 Eerste snee",
+            "Minder dan 100"
+          ],
+          [
+            "🍊 Fruitfan",
+            "100 tot 249"
+          ],
+          [
+            "🔪 Scherpschutter",
+            "250 tot 499"
+          ],
+          [
+            "🍉 Snijmeester",
+            "500 tot 799"
+          ],
+          [
+            "⚡ Meester van het mes",
+            "800 tot 1.199"
+          ],
+          [
+            "👑 Snijkampioen",
+            "1.200 of meer"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Van speelhalkast naar touchscreen",
+      "p": [
+        "Fruit snijden met een mes werd in 2010 een rage, toen Fruit Ninja op telefoons verscheen en van een simpel idee, vegen om te snijden, een van de meest gedownloade mobiele spellen ooit maakte. Het geheim was het gevoel: fruit dat met een spat sap in tweeën barst geeft een voldoening die een druk op een knop nooit geeft.",
+        "Het idee is sindsdien in talloze snijspellen overgenomen, omdat er geen uitleg bij nodig is: wie ooit een appel heeft gesneden, snapt het meteen. Deze versie houdt vast aan die ene beweging, voegt combo’s toe voor meerdere vruchten in één veeg en houdt de bommen als het enige wat je nooit mag aanraken."
+      ]
+    },
+    {
+      "h": "Tips om meer fruit te snijden",
+      "ol": [
+        "Wacht op groepjes. Fruit komt in golven, en bij een veeg door drie vruchten tegelijk telt elke vrucht dubbel. Geduld levert meer op dan snelle sneetjes.",
+        "Veeg dwars door de boog in plaats van naar één vrucht. Een lange diagonale haal door het midden van het scherm pakt fruit op verschillende hoogtes in één beweging.",
+        "Laat bommen vallen. Een bom die van het bord valt kost niets, dus jaag nooit op fruit met een bom er vlak naast.",
+        "Snijd bij het hoogste punt van de boog. Daar vertraagt het fruit en hangt het even stil: het makkelijkste moment om er twee of drie tegelijk te pakken.",
+        "Houd je telefoon in één hand en veeg met een vinger van de andere. Korte vegen zijn sneller en preciezer dan lange halen."
+      ]
+    },
+    {
+      "h": "Meer arcadespellen",
+      "p": [
+        "Nog een snelle klassieker? Mep de mollen in [[whack-a-mole]]. Klim je liever dan dat je snijdt, stuiter dan de lucht in met [[sky-jump]]. Alle snelle spellen voor tussendoor staan bij [[cat:arcade|arcadespellen]]."
+      ]
+    },
+    {
+      "h": "Vragen",
+      "faq": [
+        [
+          "Hoe snijd ik het fruit?",
+          "Veeg of sleep met je vinger of muis over een vrucht. Het witte spoor van het mes laat zien waar je veegde: alles wat het spoor kruist wordt gesneden."
+        ],
+        [
+          "Hoeveel punten is een vrucht waard?",
+          "Los 10 punten. Snijd je drie of meer vruchten in één veeg, dan is elke vrucht 20 punten waard."
+        ],
+        [
+          "Wat gebeurt er als ik een vrucht mis?",
+          "Die valt van het bord en je verliest een van je drie levens, behalve in de eerste tien seconden, een warming-up waarin missen niets kost. Bommen die van het bord vallen kosten nooit een leven."
+        ],
+        [
+          "Wat gebeurt er als ik een bom snijd?",
+          "Je verliest een leven, het scherm flitst rood en de ronde gaat door. Ben je alle drie je levens kwijt, dan is de ronde voorbij."
+        ],
+        [
+          "Hoeveel levens krijg ik?",
+          "Drie. Je verliest er een voor elke vrucht die ongesneden valt en voor elke bom die je raakt."
+        ],
+        [
+          "Wordt mijn beste score bewaard?",
+          "Ja. Je beste score wordt in deze browser op dit apparaat bewaard en staat bovenaan het scherm en op de startkaart."
+        ],
+        [
+          "Kan ik het spel pauzeren?",
+          "Ja. Gebruik de pauzeknop bovenaan. De ronde pauzeert ook vanzelf als je naar een ander tabblad of een andere app gaat."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Dutch name chosen from general knowledge; not checked against Dutch game portals."
+}

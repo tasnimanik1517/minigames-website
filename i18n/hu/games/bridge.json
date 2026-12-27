@@ -1,0 +1,131 @@
+{
+  "title": "Bridzs és olasz",
+  "aka": [
+    "bridzs",
+    "bridge",
+    "bridzs online",
+    "bridzs barátokkal",
+    "kártyajáték barátokkal online",
+    "bridzs számítógép ellen"
+  ],
+  "seoTitle": "Bridzs és olasz – Ingyenes online kártya hangcsevegéssel",
+  "description": "Játssz ingyen bridzset vagy olaszt online: licitálj, mondj adut, és vidd el az ütéseket a partnereddel. Számítógéppel vagy akár 4 baráttal.",
+  "tagline": "Két páros kártyajáték egy asztalnál: licitálj, mondj adut, vidd az ütéseket.",
+  "time": "Osztásonként 5–10 perc",
+  "lede": "Két klasszikus páros kártyajáték egy nyugodt zöld asztalnál. A bridzsben a partnereddel felvételt licitáltok, aztán megpróbáljátok elvinni a vállalt ütéseket. Az olaszban öt lapot látsz, megmondod, hogy a 13 ütésből hányat visz az oldalad, adut mondasz, és lejátszod az egész leosztást. Játssz a számítógép ellen, vagy küldj egy linket, és játssz online legfeljebb három baráttal, mindenki a saját telefonján vagy számítógépén, közben pedig hangcsevegéssel beszélgethettek.",
+  "controls": [
+    [
+      "Kattints egy lapra",
+      "Kijátszod (a kijátszható lapok világosak)"
+    ],
+    [
+      "Koppints egy lapra, majd újra ugyanarra",
+      "Kijátszás telefonon vagy táblagépen"
+    ],
+    [
+      "Licitdoboz",
+      "Válassz szintet, majd színt vagy passzt"
+    ],
+    [
+      "Tab, majd Enter",
+      "Lap kiválasztása és kijátszása billentyűzettel"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Hogyan kell bridzsezni",
+      "p": [
+        "Négy játékos két párban ül: te és a szemben ülő játszotok a bal és a jobb oldali játékos ellen. Az összes lapot kiosztják, így mindenkinek 13 van.",
+        "Először jön a licit. Minden licit megmondja, hogy hat fölött hány ütést visz az oldalad, és melyik szín lesz az adu, vagy NT, ha nincs adu. Minden licitnek magasabbnak kell lennie az előzőnél, és passzolni, kontrázni vagy rekontrázni is lehet. Ha három játékos egymás után passzol, az utolsó licitből lesz a felvétel.",
+        "Aztán jön a lejátszás: a felvevő bal oldalán ülő játékos hív, a felvevő partnere asztalként kiteríti a lapjait, és a felvevő mindkét kézzel játszik. Aki tud, annak színt kell adnia. A hívott szín legmagasabb lapja viszi az ütést, hacsak valaki nem aduzik."
+      ]
+    },
+    {
+      "h": "Hogyan kell olaszozni",
+      "p": [
+        "Az olasz páros, ütésvivő kártyajáték, amelyet egész Dél-Ázsiában játszanak. A játék jobbra halad körbe. Először mindenki öt lapot kap, és a licit ebből az öt lapból indul.",
+        "Az osztó utáni játékosnak legalább 7-tel kell nyitnia, vagyis annyi ütést vállal a 13-ból az oldala. Utána sorban mindenki emelhet vagy passzolhat, és aki passzolt, kiesik a licitből. A legmagasabbat licitáló adut mond, mindenki megkapja a másik nyolc lapot, és ő hív az első ütésre. Mind a 13 ütést lejátsszátok."
+      ]
+    },
+    {
+      "h": "Irányítás",
+      "controls": true
+    },
+    {
+      "h": "Pontozás",
+      "dl": [
+        [
+          "Bridzs",
+          "Minden osztást a versenybridzs szerint pontoz a játék: ütéspontok a felvételért, bónusz a részjátékért, a gémért, a kisszlemért és a nagyszlemért, és büntetés, ha a felvétel elbukik. Hogy ki van mannban, osztásról osztásra változik, a chicagói sorrend szerint."
+        ],
+        [
+          "Olasz",
+          "Ha a licitáló oldal legalább annyi ütést visz, amennyit vállalt, annyi pontot kap, különben ugyanannyit veszít. A másik oldalnak legalább 5 ütést kell vinnie, különben 5 pontot veszít. Az az oldal nyer, amelyik előbb éri el a célt, az 50 vagy a 100 pontot."
+        ]
+      ]
+    },
+    {
+      "h": "Játékmódok",
+      "dl": [
+        [
+          "A számítógéppel",
+          "Egy számítógépes partnerrel játszol két számítógépes ellenfél ellen. A gép egyszerű, természetes stílusban licitál, és értelmesen játszik."
+        ],
+        [
+          "Online barátokkal",
+          "Válassz 2, 3 vagy 4 embert, és küldd el a meghívólinket. Mindenki a saját eszközén játszik, és csak a saját lapjait látja. Az első két ember egy párban játszik, az üres helyekre a számítógép ül."
+        ],
+        [
+          "Hangcsevegés",
+          "Online játékban az asztalnál mindenki beszélgethet hangcsevegéssel. A böngésződ egyszer kéri a mikrofont, és bármikor elnémíthatod magad."
+        ]
+      ]
+    },
+    {
+      "h": "Tippek",
+      "ol": [
+        "Bridzsben licit előtt számold meg a figurapontjaidat: ász 4, király 3, dáma 2, bubi 1. Körülbelül 12 pont elég a nyitáshoz.",
+        "Adu nélküli felvétel ellen a leghosszabb színedből hívj, és egy figurasor tetejéről, például K-Q-J.",
+        "Az olaszban nézd meg, hogy az első öt lapod közül hány egyszínű. Három vagy több jó adunak.",
+        "Az olaszban erős lapok nélkül ne licitáld túl a partneredet. Egy elbukott licit a teljes értékébe kerül az oldaladnak.",
+        "Figyeld, mely lapok mentek el. Ha egy szín magas lapjai kint vannak, a kisebbjeid nyerővé válnak."
+      ]
+    },
+    {
+      "h": "További játékok, amelyeket érdemes kipróbálni",
+      "p": [
+        "Ha egy másik játékot keresel, amelyet online, barátokkal és hangcsevegéssel játszhatsz, próbáld ki ezt: [[ludo]]. További klasszikusok a [[cat:board|társasjátékok]] között."
+      ]
+    },
+    {
+      "h": "Kérdések",
+      "faq": [
+        [
+          "Játszhatok bridzset online a barátaimmal?",
+          "Igen. Válaszd a „Játék online” lehetőséget, add meg, hányan lesztek, és küldd el a linket. Mindenki a saját telefonján vagy számítógépén játszik, az üres helyekre a számítógép ül."
+        ],
+        [
+          "Beszélgethetünk játék közben?",
+          "Igen. Az online játékokban legfeljebb négy fő hangcsevegéssel beszélgethet. Stabil Wi-Fi vagy mobilkapcsolat mellett működik a legjobban."
+        ],
+        [
+          "Játszhatok a számítógép ellen?",
+          "Igen. Válaszd a „Játssz a számítógéppel” lehetőséget. Kapsz egy számítógépes partnert és két számítógépes ellenfelet, és azonnal kezdhetsz."
+        ],
+        [
+          "Mi az az olasz?",
+          "Egy Dél-Ázsiában játszott páros kártyajáték. Öt lap megnézése után 7–13 ütést licitálsz, a legmagasabb licit mond adut, és az az oldal nyer, amelyik előbb éri el az 50 vagy a 100 pontot."
+        ],
+        [
+          "Elmenti a pontszámomat?",
+          "A számítógép elleni játék állását a böngésződ megőrzi, így később visszatérhetsz hozzá."
+        ],
+        [
+          "Ingyenes?",
+          "Igen. Mindkét játék ingyenes a böngésződben, bármilyen telefonon, táblagépen vagy számítógépen, letöltés és fiók nélkül."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Hungarian players name this game; not checked against Hungarian portals or search data yet."
+}

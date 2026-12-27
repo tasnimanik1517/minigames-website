@@ -1,0 +1,156 @@
+{
+  "title": "Găsește perechile",
+  "aka": [
+    "joc de memorie",
+    "memory",
+    "perechi de cărți",
+    "joc cu perechi",
+    "antrenează memoria"
+  ],
+  "seoTitle": "Găsește perechile – joc de memorie pentru 1–2 jucători",
+  "description": "Joacă Găsește perechile gratis: întoarce câte două cărți, caută perechile și ia trei stele. Patru mărimi, patru seturi de imagini, 1 sau 2 jucători.",
+  "tagline": "Întoarce, ține minte, potrivește. Iei trei stele?",
+  "time": "1–4 min",
+  "lede": "Clasicul joc cu perechi, cu o față prietenoasă. Întoarce câte două cărți și păstrează fiecare pereche găsită. Joacă singur împotriva ceasului și a numărului de mutări sau pe rând cu un prieten pe același ecran, cu animale, dulciuri, viețuitoare marine ori spațiu pe cărți.",
+  "controls": [
+    [
+      "Clic pe o carte sau atingerea ei",
+      "Întoarce-o"
+    ],
+    [
+      "Săgeți",
+      "Treci de la o carte la alta"
+    ],
+    [
+      "Enter sau Space",
+      "Întoarce cartea aleasă"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cum se joacă Găsește perechile",
+      "p": [
+        "La început toate cărțile sunt cu fața în jos, iar fiecare imagine apare pe exact două. Întoarce oricare două. Dacă imaginile sunt la fel, perechea rămâne deschisă. Dacă nu, se întorc la loc, iar treaba ta e să ții minte unde era fiecare.",
+        "Când joci singur, fiecare două cărți întoarse înseamnă o mutare, iar timpul pornește de la prima. Găsește toate perechile în cât mai puține mutări."
+      ]
+    },
+    {
+      "h": "Comenzi",
+      "controls": true
+    },
+    {
+      "h": "Mărimi și stele",
+      "p": [
+        "Numărul de cărți îl alegi în opțiunile de sub tablă. Stelele depind de câte mutări ți-au trebuit față de numărul de perechi."
+      ],
+      "table": {
+        "head": [
+          "Mărime",
+          "Cărți",
+          "Perechi",
+          "3 stele",
+          "2 stele"
+        ],
+        "rows": [
+          [
+            "Ușor",
+            "12",
+            "6",
+            "9 mutări sau mai puțin",
+            "14 sau mai puțin"
+          ],
+          [
+            "Normal",
+            "16",
+            "8",
+            "12 sau mai puțin",
+            "18 sau mai puțin"
+          ],
+          [
+            "Greu",
+            "20",
+            "10",
+            "15 sau mai puțin",
+            "22 sau mai puțin"
+          ],
+          [
+            "Expert",
+            "30",
+            "15",
+            "23 sau mai puțin",
+            "33 sau mai puțin"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Doi jucători pe un ecran",
+      "p": [
+        "Treci la 2 jucători și dați dispozitivul din mână în mână. Insigna de sus se aprinde pentru cel la rând. Găsești o pereche, primești un punct și mai muți o dată; greșești, rândul trece mai departe. Când s-a găsit ultima pereche câștigă cine are mai multe, iar la număr egal e remiză.",
+        "În doi nu contează doar memoria ta: fiecare carte întoarsă de adversar e un indiciu gratuit pentru tine, deci urmărește-i mutările la fel de atent ca pe ale tale."
+      ]
+    },
+    {
+      "h": "Seturi de imagini",
+      "dl": [
+        [
+          "Animale",
+          "Urși panda, vulpi, bufnițe, broaște, unicorni și alții. Setul cel mai ușor pentru copii mici, fiindcă toate imaginile au nume cunoscute."
+        ],
+        [
+          "Dulciuri",
+          "Gogoși, brioșe, acadele și prăjituri. Unele imagini au culori asemănătoare, deci acest set e puțin mai șmecher."
+        ],
+        [
+          "Ocean",
+          "Pești, caracatițe, crabi, țestoase și balene pe cărți de un albastru deschis."
+        ],
+        [
+          "Spațiu",
+          "Rachete, planete, comete și astronauți pe cărți închise la culoare, iar unele imagini seamănă intenționat."
+        ]
+      ]
+    },
+    {
+      "h": "Cum ții minte mai multe cărți",
+      "ol": [
+        "Spune imaginea în gând când se întoarce cartea: „vulpe, stânga sus”. Cuvintele se țin minte mai bine decât imaginile singure.",
+        "Întoarce cărțile într-o ordine fixă, de exemplu rând cu rând, ca să știi mereu pe care le-ai văzut.",
+        "Dacă prima carte arată o imagine cunoscută, întoarce perechea ei. Dacă e nouă, deschide o carte nevăzută: poate ai noroc, iar dacă nu, ai mai aflat una.",
+        "Leagă cărțile cunoscute în grupuri mici, de exemplu „pereche în colț” sau „două pisici pe rândul din mijloc”.",
+        "Nu irosi mutări pe cărți despre care știi deja că sunt diferite."
+      ]
+    },
+    {
+      "h": "De ce e mai greu decât pare",
+      "p": [
+        "Memoria de lucru, cea care ține ce se întâmplă chiar acum, are loc doar pentru câteva lucruri. Cercetătorii discută de mult câte: un articol celebru al lui George Miller, din 1956, vorbea de vreo șapte, iar studii mai noi arată pentru majoritatea oamenilor spre patru grupuri. O tablă de 30 de cărți e mult peste această limită, de aceea trucurile cu nume și grupuri ajută atât de mult.",
+        "Jocul în sine e vechi și are multe nume. În engleză i se spune adesea Concentration, așa cum s-a numit și un concurs televizat american bazat pe el, iar în Marea Britanie e cunoscut ca Pairs sau Pelmanism."
+      ]
+    },
+    {
+      "h": "Alte jocuri de încercat",
+      "p": [
+        "Altă abilitate o antrenezi în [[reaction-time-test]], iar cu un prieten puteți juca [[tic-tac-toe]]. Pentru descoperiri liniștite, încearcă [[endless-craft]]. Mai multe jocuri pentru două persoane găsești la [[cat:two-player|jocuri în 2]]."
+      ]
+    },
+    {
+      "h": "Întrebări",
+      "faq": [
+        [
+          "Se salvează cele mai bune rezultate?",
+          "Da. Cel mai bun rezultat pentru fiecare mărime, întâi după mutări, apoi după timp, se salvează pe acest dispozitiv."
+        ],
+        [
+          "E potrivit jocul pentru copii?",
+          "Da. Modul ușor cu animale e un început blând, iar niciun cronometru nu întrerupe jocul, deci nimeni nu rămâne fără timp."
+        ],
+        [
+          "Se schimbă tabla de fiecare dată?",
+          "Da. De fiecare dată imaginile se aleg la întâmplare din set și se amestecă."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Romanian name chosen from general knowledge; not checked against Romanian game portals."
+}

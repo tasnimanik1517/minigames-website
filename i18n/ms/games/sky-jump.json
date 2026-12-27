@@ -1,0 +1,173 @@
+{
+  "title": "Lompat Langit",
+  "aka": [
+    "doodle jump",
+    "game lompat",
+    "lompat platform",
+    "permainan lompat tanpa henti",
+    "panjat langit"
+  ],
+  "seoTitle": "Lompat Langit – Permainan Lompat Tanpa Henti Percuma",
+  "description": "Main Lompat Langit percuma: pelompat melantun sendiri, anda hanya mengemudi. Naiki platform menembusi awan, capai spring dan lihat setinggi mana anda sampai.",
+  "tagline": "Lantun lebih tinggi. Kemudikan pelompat. Jangan pandang bawah.",
+  "time": "1 minit",
+  "lede": "Klasik poket dalam pelayar anda. Pelompat hijau kecil anda melantun sendiri, naik ke langit cerah yang penuh awan, dan anda hanya perlu mengemudi. Platform hijau selamat, yang biru menggelongsor ke sisi, yang perang runtuh di bawah kaki, dan spring melontarkan anda dua kali lebih tinggi. Ia bermula lembut dengan platform lebar yang rapat, dan makin tinggi anda mendaki makin jauh jaraknya. Sekali terlepas mendarat, graviti menang.",
+  "controls": [
+    [
+      "Anak panah kiri / kanan atau A / D",
+      "Kemudikan pelompat di udara"
+    ],
+    [
+      "Seret jari atau tetikus",
+      "Kemudi ke arah jari anda"
+    ],
+    [
+      "Butang jeda di bahagian atas",
+      "Jeda pendakian (juga terjeda sendiri jika anda menukar tab)"
+    ],
+    [
+      "Butang Lompat lagi",
+      "Mulakan pendakian baharu"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cara bermain Lompat Langit",
+      "p": [
+        "Tekan Mula melompat dan pelompat mula melantun di platform paling bawah. Ia melantun sendiri, jadi anda tidak perlu menekan apa-apa untuk melompat. Kemudi ke kiri dan kanan dengan kekunci anak panah (atau A dan D), atau seret jari atau tetikus di permainan, dan pelompat bergerak ke arah jari anda. Apabila mendarat di platform ia terus melantun naik, jadi tugas anda ialah berada di atas platform seterusnya apabila ia turun.",
+        "Kamera mengikut anda naik dan ketinggian dikira sebagai mata: satu mata setiap sepuluh piksel pendakian. Jika anda terlepas platform dan jatuh ke bawah skrin, pendakian tamat. Skor terbaik disimpan pada peranti ini, jadi sentiasa ada rekod lebih tinggi untuk dikejar."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kawalan"
+    },
+    {
+      "h": "Platform, spring dan warna",
+      "p": [
+        "Setiap platform ialah satu daripada tiga jenis. Platform hijau kukuh dan selamat, yang boleh anda percayai. Platform biru menggelongsor dari sisi ke sisi, jadi anda perlu mengatur masa mendarat dan menyasar tempat ia akan berada, bukan tempat ia sekarang. Platform perang sudah retak: ia runtuh sebaik disentuh dan anda terus jatuh, jadi guna hanya apabila tiada tempat lain.",
+        "Sesetengah platform hijau ada spring. Mendarat di atasnya dan anda melantun kira-kira dua kali lebih tinggi daripada biasa, cara untuk melepasi ruang besar di langit yang lebih tinggi. Spring hanya muncul selepas anda mendaki sedikit, dan berbaloi untuk dituju walaupun di luar laluan."
+      ],
+      "table": {
+        "head": [
+          "Platform",
+          "Kesannya"
+        ],
+        "rows": [
+          [
+            "🟢 Hijau",
+            "Kukuh dan selamat, lantunan biasa"
+          ],
+          [
+            "🔵 Biru",
+            "Menggelongsor ke sisi, atur masa mendarat"
+          ],
+          [
+            "🟤 Perang",
+            "Runtuh apabila didarati, anda jatuh"
+          ],
+          [
+            "🌀 Spring",
+            "Melontarkan anda kira-kira dua kali lebih tinggi"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Pangkat pendaki",
+      "table": {
+        "head": [
+          "Pangkat",
+          "Mata"
+        ],
+        "rows": [
+          [
+            "🌱 Lompatan Pertama",
+            "Bawah 100"
+          ],
+          [
+            "🐸 Pelompat Kecil",
+            "100 hingga 299"
+          ],
+          [
+            "☁️ Pendaki Awan",
+            "300 hingga 599"
+          ],
+          [
+            "🚀 Roket Langit",
+            "600 hingga 999"
+          ],
+          [
+            "💎 Terbang Tinggi",
+            "1,000 hingga 1,499"
+          ],
+          [
+            "👑 Juara Langit",
+            "1,500 atau lebih"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Daripada lakaran telefon menjadi fenomena",
+      "p": [
+        "Doodle Jump dikeluarkan pada tahun 2009 oleh studio Croatia Lima Sky yang diasaskan oleh adik-beradik Igor dan Marko Pušenjak. Ia antara permainan pertama yang terasa dibuat khas untuk telefon: watak melantun sendiri dan anda mengemudi dengan mencondongkan peranti, jadi ia boleh dimainkan sebelah tangan di dalam bas tanpa sebarang butang.",
+        "Ia menjadi antara permainan mudah alih paling laris pada zamannya, dan idea ringkasnya, daki setinggi yang boleh satu lantunan pada satu masa, ditiru dalam banyak permainan lompat sejak itu. Versi di sini mengekalkan idea yang sama: tiada butang lompat, hanya kemudi, spring dan langit yang makin jauh."
+      ]
+    },
+    {
+      "h": "Petua mendaki lebih tinggi",
+      "ol": [
+        "Kemudi awal. Pelompat sentiasa naik atau turun, jadi tentukan di mana platform seterusnya semasa anda masih naik, bukan semasa turun.",
+        "Gunakan sisi skrin. Pelompat yang keluar di satu sisi muncul semula di sisi lain, jadi platform dekat tepi kiri boleh dicapai dengan keluar dari tepi kanan.",
+        "Sasarkan tengah platform biru. Platform itu terus bergerak, jadi pendaratan dekat tepinya mudah tersasar.",
+        "Ambil spring walaupun di luar laluan. Lantunan spring mencapai kira-kira dua kali ketinggian biasa dan memberi anda masa mencari platform seterusnya.",
+        "Lihat garis putus-putus ketinggian. Ia muncul setiap 500 mata pendakian dan menunjukkan setinggi mana anda sudah naik."
+      ]
+    },
+    {
+      "h": "Lagi permainan arked",
+      "p": [
+        "Untuk satu lagi klasik, lalui celah paip dalam [[flying-bird]]. Jika anda lebih suka memecahkan daripada mendaki, bersihkan dinding dalam [[brick-breaker]]. Semua permainan pantas ada dalam [[cat:arcade|permainan arked]]."
+      ]
+    },
+    {
+      "h": "Soalan",
+      "faq": [
+        [
+          "Bagaimana saya menggerakkan pelompat?",
+          "Guna anak panah kiri dan kanan (atau A dan D), atau seret jari atau tetikus di permainan. Pelompat bergerak ke arah jari anda, dan jika keluar di satu sisi skrin ia muncul di sisi lain."
+        ],
+        [
+          "Perlukah saya menekan apa-apa untuk melompat?",
+          "Tidak. Pelompat melantun sendiri setiap kali mendarat di platform. Tugas anda hanya mengemudinya ke platform seterusnya."
+        ],
+        [
+          "Apakah maksud warna platform?",
+          "Platform hijau selamat dan kukuh. Platform biru menggelongsor dari sisi ke sisi. Platform perang runtuh sebaik didarati dan anda terus jatuh, jadi guna hanya sebagai pilihan terakhir."
+        ],
+        [
+          "Apakah fungsi spring?",
+          "Spring di atas platform melontarkan anda jauh lebih tinggi daripada lantunan biasa, kira-kira dua kali ganda. Mendarat di atasnya apabila platform di atas berjauhan."
+        ],
+        [
+          "Apa yang berlaku jika saya terlepas platform?",
+          "Anda jatuh. Jika jatuh ke bawah skrin, pendakian tamat dan anda melihat ketinggian, mata dan pangkat pendaki."
+        ],
+        [
+          "Bagaimana skor dikira?",
+          "Satu mata setiap sepuluh piksel pendakian, jadi 100 mata ialah kira-kira seribu piksel. Skor terbaik disimpan dalam pelayar ini pada peranti ini."
+        ],
+        [
+          "Bolehkah saya menjeda permainan?",
+          "Ya. Gunakan butang jeda di atas, dan pendakian juga terjeda sendiri jika anda beralih ke tab atau aplikasi lain, jadi anda tidak jatuh semasa tidak melihat."
+        ],
+        [
+          "Adakah ini Doodle Jump yang rasmi?",
+          "Tidak. Lompat Langit ialah permainan kami sendiri, dibuat untuk laman ini dan diilhamkan oleh genre klasik. Ia tidak berkaitan dengan atau disokong oleh Lima Sky. Doodle Jump ialah tanda dagangan pemiliknya."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Malay name chosen from general knowledge; not checked against Malay game portals."
+}

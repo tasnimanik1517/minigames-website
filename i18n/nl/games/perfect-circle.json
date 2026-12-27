@@ -1,0 +1,145 @@
+{
+  "title": "Perfecte cirkel",
+  "aka": [
+    "perfecte cirkel tekenen",
+    "perfect circle",
+    "cirkel tekenen spel",
+    "hoe rond is jouw cirkel",
+    "cirkeltest"
+  ],
+  "seoTitle": "Perfecte cirkel – kun jij een perfecte cirkel tekenen?",
+  "description": "Teken in één keer een cirkel om de planeet en zie tot op een tiende procent hoe rond hij is. Verdien badges, van Aardappel tot De O van Giotto.",
+  "tagline": "Teken een baan. Hoe rond kun jij het?",
+  "time": "1 min",
+  "lede": "Kun jij uit de losse hand een perfecte cirkel tekenen? Het is een van de oudste proeven voor een vaste hand, en hier teken je hem als een baan om een planeet: één vloeiende lus om een blauw planeetje, in één keer. Het spel meet tot op een tiende procent hoe rond hij is, laat de perfecte cirkel zien die je probeerde te maken en stuurt een maantje langs jouw baan.",
+  "controls": [
+    [
+      "Druk en sleep om de planeet",
+      "Je cirkel tekenen met de muis of één vinger"
+    ],
+    [
+      "Ga helemaal rond",
+      "Het spel geeft je score zodra je terug bent bij het begin"
+    ],
+    [
+      "Til je vinger op of laat de muisknop los",
+      "Eerder stoppen (kost een paar punten)"
+    ],
+    [
+      "Opnieuw tekenen",
+      "Een nieuwe poging beginnen, wanneer je wilt"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Zo speel je Perfecte cirkel",
+      "p": [
+        "Druk ergens in de lucht en teken een lus om de planeet zonder je vinger op te tillen of de muisknop los te laten. Je lijn gloeit groen waar hij een mooie cirkel volgt en wordt geel, oranje en ten slotte rood waar hij afwijkt. Het grote getal bovenaan laat zien hoe rond je cirkel tot nu toe is.",
+        "Ben je helemaal rond, dan geeft het spel je score, tekent het de perfecte cirkel als stippellijn en vliegt er een maan langs jouw baan. Er zijn maar drie regels: ga om de planeet heen, niet erdoorheen; maak de cirkel meer dan twee keer zo breed als de planeet; en ga minstens het grootste deel rond. Stop je iets te vroeg, dan kost elke ontbrekende graad 0,15 punt."
+      ]
+    },
+    {
+      "h": "Besturing",
+      "controls": true
+    },
+    {
+      "h": "Zo werkt de score",
+      "p": [
+        "Het spel meet de afstand van het midden van de planeet tot punten die gelijkmatig over je lijn verdeeld zijn. Het gemiddelde daarvan is de straal van je cirkel, en de score hangt af van hoe ver de lijn daarvan afwijkt. Door de gelijke verdeling tellen langzame, voorzichtige stukken niet zwaarder dan snelle.",
+        "Een cirkel die precies zijn straal volgt scoort 100%. Elke 1% gemiddelde afwijking kost 4,5 punten, dus een cirkel waarvan de straal gemiddeld 2% schommelt scoort ongeveer 91%. Te vroeg stoppen kost 0,15 punt per graad die je overslaat."
+      ]
+    },
+    {
+      "h": "Baanbadges",
+      "table": {
+        "head": [
+          "Badge",
+          "Score"
+        ],
+        "rows": [
+          [
+            "🥔 Aardappel",
+            "Minder dan 50%"
+          ],
+          [
+            "🥚 Ei",
+            "50% tot 69,9%"
+          ],
+          [
+            "🍪 Koekje",
+            "70% tot 79,9%"
+          ],
+          [
+            "🍊 Sinaasappel",
+            "80% tot 87,9%"
+          ],
+          [
+            "🌕 Volle maan",
+            "88% tot 93,9%"
+          ],
+          [
+            "🔮 Kristallen bol",
+            "94% tot 96,9%"
+          ],
+          [
+            "⭕ De O van Giotto",
+            "97% of meer"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Het verhaal van de O van Giotto",
+      "p": [
+        "De hoogste badge is genoemd naar een verhaal van Giorgio Vasari in zijn Levens van de kunstenaars, gepubliceerd in 1550. Paus Benedictus XI zou een hoveling op pad hebben gestuurd om proeftekeningen van schilders te verzamelen, om te kiezen wie de Sint-Pieter in Rome mocht versieren. Toen de hoveling in Florence bij Giotto kwam, nam de schilder een vel papier en een pen met rode inkt, drukte zijn arm tegen zijn zij als een passer en tekende één enkele cirkel.",
+        "De hoveling dacht dat hij voor de gek werd gehouden, maar de paus en zijn adviseurs begrepen het: een cirkel die zo rond was, in één streek uit de losse hand, toonde meer kunnen dan welk schilderij ook. Het verhaal gaf Toscane een gezegde, ‘ronder dan de O van Giotto’. Volgens Vasari was dat een grap, want het woord tondo betekende zowel volmaakt rond als traag van begrip."
+      ]
+    },
+    {
+      "h": "Tips voor een rondere cirkel",
+      "ol": [
+        "Beweeg vanuit je elleboog of schouder, niet vanuit je pols, zoals Giotto zijn arm tegen zijn zij klemde.",
+        "Teken in een gelijkmatig, gemiddeld tempo. Heel langzaam maakt de lijn bibberig, en haast drukt hem plat tot een ovaal.",
+        "Kijk naar de planeet in het midden in plaats van naar je vingertop, en probeer de hele weg dezelfde afstand te houden.",
+        "Maak hem groter. Bij een kleine cirkel wordt elke trilling meteen een groot percentage.",
+        "Laat op een telefoon de zijkant van je hand rusten op de rand van het scherm of op tafel.",
+        "Haal adem en teken in één vloeiende beweging. Aarzelen aan het begin zie je terug als een bobbel."
+      ]
+    },
+    {
+      "h": "Waarom cirkels zo moeilijk te tekenen zijn",
+      "p": [
+        "Je arm werkt als een stel scharnieren. Om een vingertop in een cirkel te bewegen, moeten schouder, elleboog en pols precies op het juiste moment versnellen en vertragen, en elke afwijking maakt van de cirkel een ei of een ovaal. De meeste mensen tekenen bovendien in sommige richtingen iets sneller dan in andere, en dat trekt één kant van de cirkel uit.",
+        "Ook in de wiskunde is de cirkel bijzonder: van alle vormen die je met een lijn van een bepaalde lengte kunt tekenen, omsluit de cirkel de grootste oppervlakte. Zeepbellen laten hetzelfde zien in drie dimensies: een ronde bel bevat de meeste lucht met het minste zeepvlies, en daarom zweven bellen als bollen."
+      ]
+    },
+    {
+      "h": "Meer behendigheidstests",
+      "p": [
+        "Een vaste hand is één vaardigheid, snelheid een andere. Ontdek hoe snel je reageert in de [[reaction-time-test]], of hoeveel woorden per minuut je haalt in de [[typing-speed-test]]. Voor iets rustigs meng je nieuwe dingen in [[endless-craft]]. Alle tests vind je bij [[cat:skill|behendigheidsspellen]]."
+      ]
+    },
+    {
+      "h": "Vragen",
+      "faq": [
+        [
+          "Waar moet ik beginnen?",
+          "Waar je wilt, op elke afstand van de planeet. Met de klok mee of ertegenin, het kan allebei."
+        ],
+        [
+          "Waarom kreeg mijn cirkel geen score?",
+          "Hij moet om de planeet heen gaan zonder die te raken, meer dan twee keer zo breed zijn als de planeet en minstens grotendeels rond gaan. Het bericht bovenaan vertelt welke regel je miste."
+        ],
+        [
+          "Gaat het makkelijker met een muis of met een vinger?",
+          "Het kan allebei. Een muis is meestal stabieler, een vinger voelt natuurlijker. Je beste score wordt in beide gevallen bewaard."
+        ],
+        [
+          "Wordt mijn beste score bewaard?",
+          "Ja. Je beste score en het aantal pogingen worden in deze browser op dit apparaat bewaard."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Dutch name chosen from general knowledge; not checked against Dutch game portals."
+}

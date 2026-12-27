@@ -1,0 +1,169 @@
+{
+  "title": "Alienhyökkäys",
+  "aka": [
+    "space invaders",
+    "avaruusolio peli",
+    "avaruuspeli",
+    "space invaders netissä",
+    "avaruusräiskintä"
+  ],
+  "seoTitle": "Alienhyökkäys – Ilmainen retro avaruusräiskintä netissä",
+  "description": "Pelaa Alienhyökkäystä ilmaiseksi: liikuta tykkiä, ammu laskeutuvat alienit äläkä päästä niitä maahan. Kolme elämää ja loputtomasti aaltoja.",
+  "tagline": "Retroräiskintä pelihallista: ammu alienit ennen kuin ne laskeutuvat.",
+  "time": "2 min",
+  "lede": "Vuoden 1978 pelihalliklassikko selaimessasi. Pikselivalloittajien rivit marssivat ruudun yläreunasta, astelevat sivuttain ja laskeutuvat koko ajan alemmas, ja niiden ja Maan välissä on vain pieni vihreä tykkisi. Ammu ne kaikki, niin aalto on ohi, mutta seuraava tulee nopeammin, ja silloin tällöin yläreunassa vilahtaa punainen ufo, josta saa 100 pistettä. Sinulla on kolme elämää, joten jokaisen laukauksen on osuttava.",
+  "controls": [
+    [
+      "← → tai A / D tai vedä laudalla",
+      "Tykin liikuttaminen"
+    ],
+    [
+      "Space tai TULI-painike",
+      "Ampuminen"
+    ],
+    [
+      "Taukopainike ylhäällä",
+      "Pelin tauko (peli pysähtyy myös itsestään, jos vaihdat välilehteä)"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Miten Alienhyökkäystä pelataan",
+      "p": [
+        "Paina ”Ala puolustaa”, niin valloittajat lähtevät marssimaan. Liikuta tykkiä nuolinäppäimillä tai vetämällä laudalla ja ammu painamalla Space tai napauttamalla TULI. Luotisi lentävät ylös ja tuhoavat yhden valloittajan kukin. Valloittajat astelevat sivuttain yhdessä, laskeutuvat rivin alemmas aina reunaan osuessaan ja ampuvat takaisin.",
+        "Sinulla on kolme elämää. Tykkiin osuva alienin luoti vie yhden elämän, ja jos yksikin valloittaja pääsee vihreälle maaviivalle, peli on heti ohi. Ammu kaikki valloittajat, niin aalto päättyy: saat 100 pisteen bonuksen, ja tilalle tulee nopeampi aalto."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Ohjaimet"
+    },
+    {
+      "h": "Pisteet",
+      "p": [
+        "Kaikki valloittajat eivät ole samanarvoisia. Yläreunan pienistä kalmareista saa eniten, keskellä olevista ravuista 20 ja alarivien isoista mustekaloista 10. Ruudun yläreunassa joskus kulkevasta punaisesta ufosta saa 100 pistettä. Ammu se aina, kun näet sen."
+      ],
+      "table": {
+        "head": [
+          "Kohde",
+          "Pisteet"
+        ],
+        "rows": [
+          [
+            "👾 Kalmari (ylin rivi)",
+            "30"
+          ],
+          [
+            "🦀 Rapu (keskirivit)",
+            "20"
+          ],
+          [
+            "🐙 Mustekala (alarivit)",
+            "10"
+          ],
+          [
+            "🛸 Punainen ufo",
+            "100"
+          ],
+          [
+            "🏆 Bonus aallosta",
+            "100"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Puolustajan arvonimet",
+      "table": {
+        "head": [
+          "Arvonimi",
+          "Pisteet"
+        ],
+        "rows": [
+          [
+            "🚀 Ensilaukaus",
+            "Alle 100"
+          ],
+          [
+            "👾 Valloittajien metsästäjä",
+            "100–299"
+          ],
+          [
+            "🛡️ Maan puolustaja",
+            "300–599"
+          ],
+          [
+            "🏆 Avaruusässä",
+            "600–999"
+          ],
+          [
+            "💎 Galaksin vartija",
+            "1 000–1 499"
+          ],
+          [
+            "👑 Valloittajien voittaja",
+            "1 500 tai enemmän"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Peli, joka sai maailman sekaisin",
+      "p": [
+        "Taito julkaisi Space Invadersin Japanissa vuonna 1978, ja sen suunnitteli Tomohiro Nishikado. Se oli ensimmäisiä ammuntapelejä, joissa paikallaan pysyvä ruutu täyttyi ryhmänä liikkuvista vihollisista, ja siitä tuli ilmiö: pelihallit täyttyivät sen koneista, ja tarinan mukaan Japanissa tuli pula 100 jenin kolikoista, kun pelaajat syöttivät niitä koneisiin.",
+        "Nishikado teki pelin laitteelle, joka jaksoi hädin tuskin liikuttaa niin montaa hahmoa, ja kuuluisa nopeutuminen oli vahinko: kun ammut valloittajia, prosessorilla on vähemmän piirrettävää, joten jäljelle jääneet liikkuvat nopeammin. Sama toistuu täällä. Aallon viimeiset valloittajat ovat nopeimpia ja vaarallisimpia."
+      ]
+    },
+    {
+      "h": "Vinkkejä Maan puolustamiseen",
+      "ol": [
+        "Ammu alimmat rivit ensin. Alimmat valloittajat ovat lähimpänä maata, ja tyhjä sarake avaa väylän ylemmille riveille.",
+        "Pysy aukon alla, älä sarakkeen alla. Luodit lähtevät jokaisen sarakkeen alimmalta valloittajalta, joten turvallisin paikka on jo tyhjentämäsi sarakkeen alla.",
+        "Pidä silmällä reunoja. Valloittajat laskeutuvat rivin aina, kun ne osuvat reunaan. Mitä kapeampi muodostelma, sitä myöhemmin ne ehtivät sinne, joten ammu reunimmaiset sarakkeet ajoissa.",
+        "Vaani ufoa. Se kulkee yläreunassa nopeasti ja tuo 100 pistettä, enemmän kuin kolme kalmaria, mutta älä jahtaa sitä niin kauas, että kävelet luotiin.",
+        "Tähtää, älä suihkuta. Ruudulla voi olla vain kolme luotiasi kerrallaan, joten umpimähkäiset laukaukset menevät hukkaan. Odota, että valloittaja on kohdallasi, ja ammu sitten.",
+        "Puhelimella ohjaa vetämällä toisella peukalolla ja napauta TULI toisella. Tykki seuraa sormeasi, joten voit liikkua ampuessasi."
+      ]
+    },
+    {
+      "h": "Lisää arcade-pelejä",
+      "p": [
+        "Jos haluat toisen nopean klassikon, kokeile näitä: [[brick-breaker]] tai [[whack-a-mole]]. Jos lennät mieluummin kuin ammut, pujottele putkien välistä: [[flying-bird]]. Kaikki nopeat pelit löydät kohdasta [[cat:arcade|arcade-pelit]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Miten liikun ja ammun?",
+          "Liiku vasemmalla ja oikealla nuolella, A- ja D-näppäimillä tai vetämällä sormella laudan yli. Ammu painamalla Space tai napauttamalla keltaista TULI-painiketta."
+        ],
+        [
+          "Montako elämää minulla on?",
+          "Kolme. Tykkiin osuva luoti vie yhden elämän, ja tykki palaa hetken suojattuna, jottei sinuun osu kahta kertaa peräkkäin."
+        ],
+        [
+          "Mitä tapahtuu, jos valloittajat pääsevät alas?",
+          "Peli päättyy heti, vaikka elämiä olisi jäljellä. Alareunan vihreä viiva on viimeinen puolustuslinja."
+        ],
+        [
+          "Miksi valloittajat nopeutuvat?",
+          "Niin ne ovat tehneet aina. Kun tuhoat valloittajia, liikuteltavia on vähemmän, joten jäljelle jääneet astelevat nopeammin, ja jokainen uusi aalto alkaa edellistä nopeampana."
+        ],
+        [
+          "Paljonko punaisesta ufosta saa?",
+          "100 pistettä. Se kulkee ruudun yläreunassa aina silloin tällöin nopeasti. Ammu se heti, kun linja on vapaa."
+        ],
+        [
+          "Tallentuuko ennätykseni?",
+          "Kyllä. Ennätyksesi tallentuu tähän selaimeen tällä laitteella, ja näet sen näytön yläreunassa ja aloituskortissa."
+        ],
+        [
+          "Onko tämä virallinen Space Invaders?",
+          "Ei. Alienhyökkäys on oma pelimme, joka on tehty tälle sivustolle ja jonka innoittajana on klassinen pelityyppi. Taito ei ole siinä mukana eikä ole hyväksynyt sitä. Space Invaders on omistajansa tavaramerkki."
+        ]
+      ],
+      "h": "Kysymyksiä"
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Finnish players name this game; not checked against Finnish portals or search data yet."
+}

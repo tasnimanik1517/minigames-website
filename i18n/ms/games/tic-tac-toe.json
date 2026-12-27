@@ -1,0 +1,106 @@
+{
+  "title": "Pangkah Bulat",
+  "aka": [
+    "tic tac toe",
+    "XO",
+    "pangkah kosong",
+    "tictactoe",
+    "main XO"
+  ],
+  "seoTitle": "Pangkah Bulat (Tic Tac Toe) – Lawan Komputer atau Kawan",
+  "description": "Main Pangkah Bulat percuma lawan komputer (Mudah, Sederhana atau Sukar yang tidak terkalahkan), atau dengan kawan melalui pautan atau pada satu peranti.",
+  "tagline": "Tiga sebaris menang. Bolehkah anda kalahkan mod Sukar?",
+  "time": "1 minit",
+  "lede": "Tic Tac Toe menentang komputer dengan tiga tahap kesukaran, atau menentang kawan pada skrin yang sama. Mod Sukar tidak pernah kalah, jadi seri pun sudah satu kemenangan.",
+  "controls": [
+    [
+      "Klik atau ketik",
+      "Letakkan tanda anda"
+    ],
+    [
+      "1 hingga 9",
+      "Letakkan di petak (1 ialah kiri atas)"
+    ],
+    [
+      "Kekunci anak panah, kemudian Enter",
+      "Bergerak antara petak dan letakkan tanda"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Peraturan",
+      "p": [
+        "Pemain bergilir meletakkan tanda, X atau O, pada grid 3×3. Yang pertama mendapat tiga sebaris melintang, menegak atau menyerong menang. Jika kesemua sembilan petak penuh tanpa garis, pusingan seri.",
+        "Dalam versi ini anda X menentang komputer. Giliran pertama bertukar setiap pusingan, jadi kadang-kadang komputer yang mula."
+      ]
+    },
+    {
+      "h": "Kawalan",
+      "controls": true
+    },
+    {
+      "h": "Cara supaya tidak pernah kalah",
+      "p": [
+        "Permainan yang sempurna sentiasa berakhir seri. Untuk bermain dengan sempurna, ikut senarai ini pada setiap langkah dan ambil yang pertama sesuai:"
+      ],
+      "ol": [
+        "Menang: jika anda ada dua sebaris dan petak ketiga kosong, ambil.",
+        "Halang: jika lawan ada dua sebaris, ambil petak ketiga.",
+        "Serampang: buat langkah yang mencipta dua garis berdua serentak. Hanya satu boleh dihalang.",
+        "Halang serampang: jika lawan boleh membuat serampang pada giliran seterusnya, hentikan, sebaiknya dengan membuat dua sebaris sendiri supaya dia terpaksa membalas.",
+        "Ambil petak tengah.",
+        "Jika lawan di satu sudut, ambil sudut bertentangan.",
+        "Ambil mana-mana sudut yang kosong.",
+        "Ambil mana-mana petak sisi yang kosong."
+      ]
+    },
+    {
+      "h": "Tahap kesukaran",
+      "dl": [
+        [
+          "Mudah",
+          "Kebanyakannya rawak. Kadang-kadang ia nampak langkah menang dan jarang menghalang anda. Sesuai untuk belajar atau untuk kanak-kanak."
+        ],
+        [
+          "Sederhana",
+          "Mengambil kemenangan apabila nampak dan biasanya menghalang garis anda, tetapi boleh diperangkap dengan serampang."
+        ],
+        [
+          "Sukar",
+          "Melihat setiap kemungkinan permainan sebelum bergerak, jadi ia tidak pernah kalah. Sasaran anda ialah seri."
+        ]
+      ]
+    },
+    {
+      "h": "Permainan yang sangat lama",
+      "p": [
+        "Permainan tiga sebaris sudah lama dimainkan. Orang di Empayar Rom memainkan versi yang dipanggil terni lapilli, dan di Britain ia masih dipanggil noughts and crosses.",
+        "Pada tahun 1952 versi yang dipanggil OXO diprogramkan pada komputer EDSAC di Universiti Cambridge. Ia antara permainan video terawal."
+      ]
+    },
+    {
+      "h": "Lagi permainan untuk dicuba",
+      "p": [
+        "Sedia untuk papan lebih besar? [[tic-tac-toe-4x4-4-in-a-row]] ialah permainan yang sama pada grid 4×4 di mana empat sebaris menang. Untuk satu lagi permainan dengan kawan pada satu skrin, cuba [[rock-paper-scissors]] atau bergilir dalam [[memory-match]]. Lagi permainan untuk dua orang ada dalam [[cat:two-player|permainan 2 pemain]], dan lagi permainan berfikir dalam [[cat:strategy|permainan strategi]]."
+      ]
+    },
+    {
+      "h": "Soalan",
+      "faq": [
+        [
+          "Bagaimana saya bermain dengan kawan?",
+          "Ada dua cara. Untuk bermain dalam talian, ketik Main dalam talian di bawah papan dan hantar pautan kepada kawan anda: permainan bermula sebaik sahaja dia membukanya, dan anda boleh terus bermain pusingan demi pusingan. Untuk berkongsi satu peranti, buka pilihan dan pilih 2 Pemain. X mula dahulu, kemudian O."
+        ],
+        [
+          "Apakah langkah pertama terbaik?",
+          "Petak tengah, diikuti sudut. Kedua-duanya memberi anda paling banyak cara untuk membuat tiga sebaris."
+        ],
+        [
+          "Adakah skor saya disimpan?",
+          "Ya. Kemenangan, kekalahan dan seri dikira pada peranti anda, berasingan untuk setiap mod dan tahap kesukaran."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "\"Pangkah bulat\" is an everyday Malay name; Tic Tac Toe is also used. From general knowledge, not checked online."
+}

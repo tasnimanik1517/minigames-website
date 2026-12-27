@@ -1,0 +1,179 @@
+{
+  "title": "Fruit samenvoegen",
+  "aka": [
+    "fruit merge",
+    "watermeloen spel",
+    "fruit combineren",
+    "suika game",
+    "fruit laten vallen spel"
+  ],
+  "seoTitle": "Fruit samenvoegen – maak een watermeloen, gratis online",
+  "description": "Speel gratis Fruit samenvoegen: laat fruit in de pot vallen, breng twee dezelfde bij elkaar voor een grotere vrucht en werk je op tot de watermeloen.",
+  "tagline": "Laat vallen, bots, voeg samen en maak een watermeloen.",
+  "time": "5–15 min",
+  "lede": "Een stuiterende, sappige puzzel met echte natuurkunde. Laat kleine vruchten in de pot vallen; raken twee dezelfde elkaar, dan worden ze samen de volgende, grotere vrucht, en de ene samenvoeging kan de volgende op gang brengen. Klim van een piepkleine blauwe bes naar een reusachtige watermeloen voordat de pot overloopt.",
+  "controls": [
+    [
+      "Beweeg de muis of je vinger",
+      "De vrucht boven de pot richten"
+    ],
+    [
+      "Klik, of til je vinger op",
+      "De vrucht laten vallen"
+    ],
+    [
+      "Pijltjestoetsen of A en D",
+      "Richten met het toetsenbord"
+    ],
+    [
+      "Space, Enter of Pijltje omlaag",
+      "Laten vallen"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Zo speel je Fruit samenvoegen",
+      "p": [
+        "Richt de vrucht boven de pot en laat hem vallen. Het fruit rolt, botst en stapelt zich op als echte voorwerpen. Raken twee dezelfde vruchten elkaar, dan worden ze op die plek één vrucht van de volgende maat, en komt er weer ruimte in de pot.",
+        "Je laat alleen de vijf kleinste vruchten vallen; alles wat groter is moet je zelf maken door samen te voegen. Het spel is afgelopen als het fruit boven de stippellijn bovenaan uitkomt en daar ongeveer twee seconden blijft. Eerst knippert de lijn rood als waarschuwing."
+      ]
+    },
+    {
+      "h": "Besturing",
+      "controls": true
+    },
+    {
+      "h": "De fruitladder en de punten",
+      "p": [
+        "Elke samenvoeging levert de punten op van de vrucht die ontstaat. De strook onder de pot toont de hele ladder en laat elke vrucht oplichten die je in dit spel hebt gemaakt."
+      ],
+      "table": {
+        "head": [
+          "Trede",
+          "Vrucht",
+          "Punten als je hem maakt"
+        ],
+        "rows": [
+          [
+            "1",
+            "Blauwe bes",
+            "Valt in de pot"
+          ],
+          [
+            "2",
+            "Kers",
+            "3"
+          ],
+          [
+            "3",
+            "Aardbei",
+            "6"
+          ],
+          [
+            "4",
+            "Limoen",
+            "10"
+          ],
+          [
+            "5",
+            "Pruim",
+            "15"
+          ],
+          [
+            "6",
+            "Sinaasappel",
+            "21"
+          ],
+          [
+            "7",
+            "Appel",
+            "28"
+          ],
+          [
+            "8",
+            "Perzik",
+            "36"
+          ],
+          [
+            "9",
+            "Mango",
+            "45"
+          ],
+          [
+            "10",
+            "Kokosnoot",
+            "55"
+          ],
+          [
+            "11",
+            "Meloen",
+            "66"
+          ],
+          [
+            "12",
+            "Watermeloen",
+            "78"
+          ],
+          [
+            "Twee watermeloenen",
+            "Beide verdwijnen",
+            "200"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Kettingen en combo’s",
+      "p": [
+        "Een nieuwe vrucht ontstaat waar de twee vorige elkaar raakten en is groter dan allebei. Vaak komt hij daardoor tegen een vrucht van zijn eigen maat aan en gaat het samenvoegen door. Drie of meer samenvoegingen binnen ongeveer een seconde tellen als combo, en in een combo telt elke samenvoeging dubbel.",
+        "Bovenaan zie je de volgende vrucht, dus je weet altijd wat er komt. Blauwe bessen en kersen komen het vaakst; een pruim, de grootste vrucht die je kunt laten vallen, komt ongeveer één op de twintig keer."
+      ]
+    },
+    {
+      "h": "Tips voor een hoge score",
+      "ol": [
+        "Bouw in één hoek. Houd je grootste vrucht onderaan aan één kant en laat de maten daarvandaan kleiner worden, als een trap.",
+        "Begraaf klein fruit niet onder groot fruit. Een blauwe bes die onderin vastzit, komt zijn partner nooit tegen.",
+        "Laat elke vrucht naast zijn evenbeeld vallen, niet boven op de stapel. Fruit glijdt van ronde bovenkanten af op manieren die je moeilijk voorspelt.",
+        "Houd het midden van de pot lager dan de zijkanten, zodat nieuw fruit naar de paren rolt die je aan het bouwen bent.",
+        "Gebruik het voorbeeld van de volgende vrucht om twee worpen vooruit te plannen.",
+        "Begint de lijn te knipperen, laat dan klein fruit vallen waar het meteen samengaat. Een snelle samenvoeging verlaagt de stapel."
+      ]
+    },
+    {
+      "h": "Gebouwd met eigen natuurkunde",
+      "p": [
+        "Elke vrucht is een cirkel in een kleine simulatie die acht keer per schermverversing wordt doorgerekend: de zwaartekracht trekt, overlappend fruit duwt elkaar weg naar verhouding van de grootte, en de wanden en bodem van de pot houden alles binnen. Groot fruit duwt klein fruit harder weg dan andersom, en daarom kan een verse meloen de halve pot optillen.",
+        "Ook de plaatjes van het fruit zijn met code getekend, elk met een eigen gezicht, en worden per schermgrootte één keer geschilderd, zodat het spel ook op telefoons soepel loopt."
+      ]
+    },
+    {
+      "h": "Meer spellen om te proberen",
+      "p": [
+        "Vind je samenvoegen het leukst, probeer dan [[2048]], waar gelijke edelstenen samen grotere worden. Liever een puzzel zonder natuurkunde? Vul lijnen in [[block-puzzle]]. Meer ontspannen spellen staan bij [[cat:casual|casual spellen]]."
+      ]
+    },
+    {
+      "h": "Vragen",
+      "faq": [
+        [
+          "Is het mogelijk om een watermeloen te maken?",
+          "Ja, al vraagt het geduld. Er zitten 2.048 blauwe bessen aan samenvoegingen in, dus goed plannen telt meer dan geluk."
+        ],
+        [
+          "Wordt mijn spel bewaard?",
+          "Ja. De plek van elke vrucht en je score worden om de paar seconden op dit apparaat bewaard, dus je kunt de pagina sluiten en later verdergaan."
+        ],
+        [
+          "Waarom verloor ik terwijl het fruit maar even over de lijn was?",
+          "Het moet ongeveer twee seconden boven de lijn blijven, en fruit dat je net hebt losgelaten telt niet mee zolang het valt. Komt een stapel boven de lijn tot rust, dan is het spel afgelopen."
+        ],
+        [
+          "Kan ik met een toetsenbord spelen?",
+          "Ja. Richt met de pijltjestoetsen of A en D en laat vallen met Space, Enter of Pijltje omlaag."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Dutch name chosen from general knowledge; not checked against Dutch game portals."
+}

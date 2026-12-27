@@ -1,0 +1,169 @@
+{
+  "title": "Blockpussel",
+  "aka": [
+    "block puzzle",
+    "blockspel",
+    "pussel med block",
+    "fylla rader spel",
+    "blockpussel gratis"
+  ],
+  "seoTitle": "Blockpussel – Gratis pusselspel online utan tidsgräns",
+  "description": "Spela Blockpussel gratis: dra geléblock till brädet, fyll rader och kolumner så att de försvinner och bygg stora kombon. Ingen timer, sparade spel.",
+  "tagline": "Fyll en rad, se den poppa, bygg en kombo.",
+  "time": "5–15 min",
+  "lede": "Ett lugnt pussel med ett härligt popp. Du får tre gelébitar åt gången och lägger dem där de får plats, och varje full rad eller kolumn spricker och ger ny plats. Det finns ingen klocka och ingen tyngdkraft, så du kan tänka igenom varje drag.",
+  "controls": [
+    [
+      "Dra en bit",
+      "Ta den från brickan och släpp den på brädet"
+    ],
+    [
+      "Tryck på en bit, sedan på brädet",
+      "Placera den utan att dra"
+    ],
+    [
+      "1, 2, 3",
+      "Välja en bit med tangentbordet"
+    ],
+    [
+      "Piltangenterna, sedan Enter",
+      "Flytta konturen och placera biten"
+    ],
+    [
+      "Esc",
+      "Lägga tillbaka den valda biten"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Så spelar du Blockpussel",
+      "p": [
+        "Tre bitar väntar på brickan under brädet. Dra var och en till en plats där alla dess block får rum. Bitarna går inte att vrida, så en hörnbit som öppnar sig åt vänster gör alltid det.",
+        "När en rad eller kolumn är helt fylld försvinner den och rutorna blir lediga igen. När alla tre bitarna är placerade får du tre nya. Spelet är slut när ingen av bitarna du har kvar får plats på brädet."
+      ]
+    },
+    {
+      "h": "Kontroller",
+      "controls": true
+    },
+    {
+      "h": "Poängräkning",
+      "p": [
+        "Varje block du placerar ger ett poäng. De riktiga poängen kommer från att ta bort rader, och flera på en gång är värt mycket mer än en i taget."
+      ],
+      "table": {
+        "head": [
+          "Vad du gör",
+          "Bräde 8×8",
+          "Bräde 10×10"
+        ],
+        "rows": [
+          [
+            "Placera en bit",
+            "1 per block",
+            "1 per block"
+          ],
+          [
+            "Ta bort 1 rad",
+            "80",
+            "100"
+          ],
+          [
+            "Ta bort 2 rader på en gång",
+            "240",
+            "300"
+          ],
+          [
+            "Ta bort 3 rader på en gång",
+            "480",
+            "600"
+          ],
+          [
+            "Ta bort 4 rader på en gång",
+            "800",
+            "1,000"
+          ],
+          [
+            "Tömma hela brädet",
+            "+240 bonus",
+            "+300 bonus"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Kombon",
+      "p": [
+        "Ta bort rader i flera omgångar i rad så bygger du en kombo. Räknaren bredvid poängen visar den, och varje steg ger en halv gång till på radpoängen: den andra i rad ger 1,5 gånger, den tredje dubbelt, den fjärde två och en halv gång, och så vidare.",
+        "Du måste inte ta bort något med varje bit. Kombon överlever två placeringar utan borttagning och tar slut vid den tredje. Det ger dig tid att förbereda nästa stora borttagning utan att förlora sviten."
+      ]
+    },
+    {
+      "h": "Tips för långa spel",
+      "ol": [
+        "Håll en yta på 3×3 fri någonstans. Den stora kvadraten är biten som avslutar flest spel.",
+        "Lämna plats åt de långa bitarna också: en ledig rad eller kolumn på fem räddar 1×5-biten.",
+        "Undvik ensamma tomma rutor omgivna av block. Bara biten med ett block kan fylla dem.",
+        "Placera den krångligaste biten först, medan brädet har flest möjligheter.",
+        "Bygg rader nära kanterna och hörnen och håll mitten öppen, så att alla former har en plats.",
+        "En grå bit på brickan får inte plats på brädet just nu. Ta bort en rad innan du bara har grå bitar kvar.",
+        "Förbered två rader som blir klara med samma bit och ta bort dem tillsammans för dubbel bonus."
+      ]
+    },
+    {
+      "h": "Två brädstorlekar",
+      "dl": [
+        [
+          "8×8 Klassiskt",
+          "Standardbrädet. Så trångt att varje placering räknas, med 80 poäng för en rad."
+        ],
+        [
+          "10×10 Stort",
+          "Mer plats att planera och återhämta sig efter en dålig giv. Raderna är längre, så varje borttagning är värd mer."
+        ]
+      ]
+    },
+    {
+      "h": "Rättvisa givar och sparade spel",
+      "p": [
+        "När tre nya bitar delas ut kontrollerar spelet att minst en av dem får plats, så du förlorar aldrig på en giv som inte gick att spela. De 37 formerna, från ett enda block till kvadraten på 3×3, kommer olika ofta. Små och medelstora bitar är vanligast.",
+        "Brädet, bitarna och poängen sparas på den här enheten efter varje drag, separat för varje brädstorlek, tillsammans med ditt rekord."
+      ]
+    },
+    {
+      "h": "Ett pussel av polyominoer",
+      "p": [
+        "Varje bit i spelet är en polyomino: en form av kvadrater som sitter ihop kant mot kant. Matematikern Solomon Golomb gav dem namnet 1953 och skrev senare en hel bok om dem. Dominobrickor har två kvadrater, trominoer tre, tetrominoer fyra och pentominoer fem.",
+        "Pussel där man fyller ett rutnät med polyominoer har länge funnits i tryck. Att lägga dem en i taget och ta bort fulla rader är en nyare idé som blev populär på mobilen, eftersom man kan pausa efter vilket drag som helst och fortsätta senare."
+      ]
+    },
+    {
+      "h": "Fler spel att prova",
+      "p": [
+        "Gillar du att passa ihop saker? Prova [[2048]] härnäst, eller sortera färgglada rör i [[ball-sort]]. Vill du ha något lekfullare kan du blanda fram nya saker i [[endless-craft]]. Fler finns bland [[cat:puzzle|pusselspelen]]."
+      ]
+    },
+    {
+      "h": "Frågor",
+      "faq": [
+        [
+          "Kan jag rotera bitarna?",
+          "Nej. Som i de flesta spel av det här slaget behåller bitarna den form du ser på brickan. Att planera runt det är en del av pusslet."
+        ],
+        [
+          "Finns det en tidsgräns?",
+          "Nej. Ta så lång tid du vill på varje drag."
+        ],
+        [
+          "Varför är en av mina bitar grå?",
+          "Den får inte plats någonstans på brädet just nu. Den går att använda igen när en rad försvinner och ger plats."
+        ],
+        [
+          "Hur spelar jag på mobilen?",
+          "Dra biten med fingret. Den svävar lite ovanför fingertoppen så att du ser var den landar, och rutorna lyser upp innan du släpper."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Swedish name chosen from general knowledge; not checked against Swedish game portals."
+}

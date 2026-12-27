@@ -1,0 +1,157 @@
+{
+  "title": "Pecah Bata",
+  "aka": [
+    "brick breaker",
+    "breakout",
+    "permainan pecah batu bata",
+    "game bola dan pemukul",
+    "pemecah bata"
+  ],
+  "seoTitle": "Pecah Bata – Permainan Bola dan Pemukul Percuma",
+  "description": "Main Pecah Bata percuma: kemudikan pemukul, lantunkan bola dan pecahkan semua bata. Tiga nyawa, bola makin laju setiap tahap. Berapa bata anda boleh pecahkan?",
+  "tagline": "Kemudikan pemukul. Pecahkan semua bata. Jangan biar bola jatuh.",
+  "time": "1 minit",
+  "lede": "Klasik asal pusat arked dalam pelayar anda. Dinding bata berwarna terang, sebiji bola yang melantun dan pemukul di bawah. Kemudikan pemukul supaya bola terus dalam permainan, pecahkan semua bata untuk menamatkan tahap, dan lihat bola makin laju dengan setiap dinding. Baris atas paling bernilai kerana paling sukar dicapai, dan tepi pemukul ialah stereng anda: ia menghantar bola pada sudut tajam ke penjuru yang jauh.",
+  "controls": [
+    [
+      "Gerakkan tetikus atau seret jari",
+      "Kemudikan pemukul"
+    ],
+    [
+      "Anak panah kiri / kanan atau A / D",
+      "Ini juga menggerakkan pemukul"
+    ],
+    [
+      "Ketik, klik atau tekan Space",
+      "Lancarkan bola"
+    ],
+    [
+      "Butang jeda di bahagian atas",
+      "Jeda permainan (juga terjeda sendiri jika anda menukar tab)"
+    ],
+    [
+      "Butang Pecahkan lagi",
+      "Mulakan permainan baharu"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cara bermain Pecah Bata",
+      "p": [
+        "Tekan Mula memecah dan bola menunggu di atas pemukul. Ketik di mana-mana, klik atau tekan Space untuk melancarkannya. Bola terbang ke arah dinding, dan setiap bata yang disentuhnya pecah dan memberi mata. Kemudikan pemukul dengan tetikus, jari atau kekunci anak panah untuk menyambut bola yang turun semula.",
+        "Jika bola terlepas dari pemukul, anda kehilangan satu daripada tiga nyawa. Pecahkan semua bata dan dinding baharu muncul untuk tahap seterusnya, dengan bola lebih laju. Apabila ketiga-tiga nyawa habis, anda melihat skor, bilangan bata yang dipecahkan dan pangkat yang anda peroleh."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kawalan"
+    },
+    {
+      "h": "Mata, tahap dan kelajuan",
+      "p": [
+        "Setiap baris bata bernilai mata berbeza: baris atas 50, kemudian 40, 30, 20, dan baris bawah 10. Dinding penuh 40 bata bernilai 1,200 mata, jadi menamatkan satu tahap memang skor yang besar. Tetapi baris atas biasanya pecah selepas yang di bawah, dan bola perlu pergi paling jauh untuk mencapainya.",
+        "Bola bermula pada kira-kira 265 piksel sesaat dan bertambah laju 30 piksel sesaat dengan setiap tahap, hingga kira-kira 480 piksel sesaat. Pemukul tidak pernah mengecil, jadi cabarannya semata-mata kelajuan: pada tahap lima bola merentasi skrin dalam masa kurang dua saat."
+      ]
+    },
+    {
+      "h": "Pangkat pemecah",
+      "table": {
+        "head": [
+          "Pangkat",
+          "Mata"
+        ],
+        "rows": [
+          [
+            "🥚 Lantunan Pertama",
+            "Bawah 100"
+          ],
+          [
+            "🧱 Pemecah Bata",
+            "100 hingga 299"
+          ],
+          [
+            "🔥 Pakar Pemusnah",
+            "300 hingga 599"
+          ],
+          [
+            "🏆 Bintang Bata",
+            "600 hingga 999"
+          ],
+          [
+            "💎 Pakar Bata",
+            "1,000 hingga 1,499"
+          ],
+          [
+            "👑 Juara Bata",
+            "1,500 atau lebih"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Dari mesin Atari ke pelayar anda",
+      "p": [
+        "Breakout dikeluarkan oleh Atari pada tahun 1976 sebagai sambungan kepada Pong. Nolan Bushnell dan Steve Bristow mendapat idea dinding bata sebagai ganti pemain kedua, dan prototaipnya dibina oleh Steve Wozniak yang masih muda, bersama Steve Jobs, dalam empat hari kerja hampir tanpa henti.",
+        "Permainan ini menjadi salah satu mesin arked paling penting pada akhir 1970-an, dan ideanya tidak pernah hilang: setiap permainan pecah bata sejak itu, daripada permainan pada komputer rumah terawal hingga yang di telefon hari ini, ialah satu versi dinding yang sama. Versi di sini idea yang sama, percuma dalam pelayar anda, dengan pemukul bercahaya dan bola yang meninggalkan percikan."
+      ]
+    },
+    {
+      "h": "Petua memecahkan lebih banyak bata",
+      "ol": [
+        "Sambut bola dengan tepi pemukul, bukan tengahnya. Lantunan bersudut sampai ke baris atas dan penjuru jauh yang tidak pernah disentuh lantunan lurus.",
+        "Sentiasa gerakkan pemukul. Pergerakan kecil dan awal membawa anda ke bawah bola lebih cepat daripada satu pembetulan besar pada saat akhir.",
+        "Sengaja bersihkan baris bawah dahulu. Sebaik sahaja ada celah, bola menyelinap masuk dan memecahkan baris atas yang bernilai tinggi dari atas.",
+        "Di telefon, seret dengan satu jari dan lihat bola, bukan pemukul. Pemukul mengikut jari anda, jadi mata anda patut pada bola.",
+        "Biar bola buat kerja di baris atas. Bola yang melantun antara siling dengan baris atas memecahkan bata sendiri. Cuma bersedia apabila ia turun semula."
+      ]
+    },
+    {
+      "h": "Lagi permainan arked",
+      "p": [
+        "Untuk satu lagi klasik yang buat anda mahu sekali lagi, lalui celah paip dalam [[flying-bird]]. Jika anda lebih suka membina daripada memecahkan, bina menara pelangi dalam [[stack]]. Semua permainan pantas ada dalam [[cat:arcade|permainan arked]]."
+      ]
+    },
+    {
+      "h": "Soalan",
+      "faq": [
+        [
+          "Bagaimana saya menggerakkan pemukul?",
+          "Gerakkan tetikus, seret jari di permainan, atau guna anak panah kiri dan kanan (atau A dan D). Di telefon, seret jari di bahagian bawah skrin."
+        ],
+        [
+          "Bagaimana saya melancarkan bola?",
+          "Ketik di mana-mana di permainan, klik atau tekan Space semasa bola berada di atas pemukul. Bola terbang pada sudut rawak, jadi bersedia untuk menyambutnya."
+        ],
+        [
+          "Bagaimana saya mengawal arah bola?",
+          "Sudut lantunan bergantung pada tempat bola mengenai pemukul: kena di tengah, ia naik lurus; kena dekat tepi, ia terbang pada sudut tajam. Gunakan tepi untuk mencapai penjuru jauh dinding."
+        ],
+        [
+          "Berapa mata nilai setiap bata?",
+          "Baris atas bernilai 50 mata, kemudian 40, 30, 20, dan baris bawah 10. Bata yang lebih tinggi lebih bernilai kerana lebih sukar dicapai."
+        ],
+        [
+          "Apa yang berlaku apabila semua bata dipecahkan?",
+          "Anda sampai ke tahap seterusnya: dinding baharu muncul dan bola terbang sedikit lebih laju. Kelajuan terus meningkat dengan setiap tahap."
+        ],
+        [
+          "Berapa nyawa yang saya dapat?",
+          "Tiga. Anda kehilangan satu setiap kali bola terlepas dari pemukul. Habis ketiga-tiganya, permainan tamat."
+        ],
+        [
+          "Adakah skor terbaik saya disimpan?",
+          "Ya. Skor terbaik anda disimpan dalam pelayar ini pada peranti ini, dan dipaparkan di bahagian atas skrin serta pada kad mula."
+        ],
+        [
+          "Bolehkah saya menjeda permainan?",
+          "Ya. Gunakan butang jeda di atas, dan permainan juga terjeda sendiri jika anda beralih ke tab atau aplikasi lain, jadi bola tidak jatuh semasa anda tidak melihat."
+        ],
+        [
+          "Adakah ini Breakout yang rasmi?",
+          "Tidak. Pecah Bata ialah permainan kami sendiri, dibuat untuk laman ini dan diilhamkan oleh genre klasik. Ia tidak berkaitan dengan atau disokong oleh Atari. Breakout ialah tanda dagangan pemiliknya."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Malay name chosen from general knowledge; not checked against Malay game portals."
+}

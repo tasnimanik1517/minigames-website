@@ -1,0 +1,188 @@
+{
+  "title": "Golyórendező",
+  "aka": [
+    "ball sort",
+    "színrendező játék",
+    "golyós logikai játék",
+    "golyóválogató",
+    "color sort"
+  ],
+  "seoTitle": "Golyórendező – Ingyenes színválogató játék online",
+  "description": "Játssz ingyen a Golyórendezővel: pakold a golyókat a csövek között, míg mindegyikben egy szín marad. Végtelen szint, segítség és visszavonás.",
+  "tagline": "Csövenként egy szín. Nyugodt, okos, végtelen.",
+  "time": "Szintenként 2–5 perc",
+  "lede": "Megnyugtató válogatós játék valódi mélységgel. Emelj ki egy golyót az egyik üvegcsőből, tedd egy ugyanolyan színűre vagy egy üres csőbe, és folytasd, míg minden csőben egyetlen szín nem marad. A szintek sosem fogynak el, és mindegyiket egy megoldóprogram ellenőrzi, mielőtt meglátod, tehát mindig van megoldás.",
+  "controls": [
+    [
+      "Koppints egy csőre, majd egy másikra",
+      "Felemeli a felső golyót, és a második csőbe ejti"
+    ],
+    [
+      "Koppints újra ugyanarra a csőre",
+      "Visszateszi a golyót"
+    ],
+    [
+      "1-től 9-ig, 0, Q, W, E, R",
+      "Az 1–14. cső kiválasztása billentyűzettel"
+    ],
+    [
+      "U vagy Ctrl+Z",
+      "Lépés visszavonása"
+    ],
+    [
+      "H",
+      "Segítség kérése"
+    ],
+    [
+      "Shift+R",
+      "Szint újrakezdése"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Hogyan kell játszani a Golyórendezővel",
+      "p": [
+        "Koppints egy csőre a felső golyó felemeléséhez, majd arra a csőre, ahová tenni szeretnéd. A golyó üres csőbe vagy azonos színű golyó tetejére kerülhet, ha a cső még nincs tele. Egy csőbe négy golyó fér.",
+        "Egy cső akkor van kész, ha négy egyszínű golyó van benne: ilyenkor aranyszínű lesz a pereme. A szint akkor van megoldva, ha minden színnek saját csöve van. Mindig csak a felső golyó mozdítható, ezért a feladvány nagyrészt arról szól, hogy kiásd az alul lévő színeket."
+      ]
+    },
+    {
+      "h": "Irányítás",
+      "controls": true
+    },
+    {
+      "h": "Hogyan nehezednek a szintek",
+      "p": [
+        "A szintek idővel új színeket hoznak, a szabad csövek száma viszont kettő marad, így a tábla növekedésével egyre kevesebb helyed van. A 22. szinttől mindig mind a tizenkét szín szerepel."
+      ],
+      "table": {
+        "head": [
+          "Szintek",
+          "Színek",
+          "Csövek"
+        ],
+        "rows": [
+          [
+            "1–2",
+            "3",
+            "5"
+          ],
+          [
+            "3–4",
+            "4",
+            "6"
+          ],
+          [
+            "5–7",
+            "5",
+            "7"
+          ],
+          [
+            "8–9",
+            "6",
+            "8"
+          ],
+          [
+            "10–12",
+            "7",
+            "9"
+          ],
+          [
+            "13–14",
+            "8",
+            "10"
+          ],
+          [
+            "15–16",
+            "9",
+            "11"
+          ],
+          [
+            "17–19",
+            "10",
+            "12"
+          ],
+          [
+            "20–21",
+            "11",
+            "13"
+          ],
+          [
+            "22 és afölött",
+            "12",
+            "14"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Minden szint megoldható",
+      "p": [
+        "A szinteket nem kézzel rajzolják. Mindegyik a saját számából születik: a golyók megkeverve kerülnek a csövekbe, aztán egy program végigjátssza a szintet, mielőtt te meglátnád. Ha nem jut a végére, a keverést eldobja, és újat próbál. Vagyis minden szintnek van legalább egy megoldása, és a 37. szint mindenkinek ugyanaz, így összevetheted egy barátoddal.",
+        "A túl rendezett keveréseket, ahol sok egyforma golyó már együtt van, szintén eldobja. Az első szintek tehát azért könnyűek, mert kicsik, és nem azért, mert félig meg vannak oldva."
+      ]
+    },
+    {
+      "h": "Segítség, visszavonás és a plusz cső",
+      "dl": [
+        [
+          "Segítség",
+          "Jó következő lépést kér a programtól a jelenlegi helyzetedhez, és kivilágítja a két csövet. Ha innen nincs kiút, azt mondja, hogy vonj vissza."
+        ],
+        [
+          "Visszavonás",
+          "Egyesével veszi vissza a lépéseket, ahányat csak akarsz. A visszavonás is lépésnek számít, így a tiszta megoldás kisebb számot mutat."
+        ],
+        [
+          "Plusz cső",
+          "Még egy üres csövet ad, szintenként egyszer. Akkor hasznos, ha teljesen elakadtál. Az eredményképernyő jelzi, hogy használtad."
+        ]
+      ]
+    },
+    {
+      "h": "Stratégia",
+      "ol": [
+        "Tekintsd az üres csöveket munkaterületnek. Lehetőleg ne töltsd meg mindkettőt egyszerre különböző színekkel, mert elfogy a helyed.",
+        "Lépés előtt keress olyan golyót, amely azonos színre tehető. Ezek a lépések semmibe sem kerülnek.",
+        "Egyszerre egy eltemetett színt áss ki, ne véletlenszerűen pakolgasd a golyókat.",
+        "Ha egy csőben már csak egy szín van, gyűjtsd oda azt a színt, és fejezd be. A kész csővel a szint végéig nem kell foglalkoznod.",
+        "Számold meg, egy színből hány golyó van még eltemetve. Ha mind a négy a tetején van, az gyors győzelem.",
+        "Ha körbe-körbe jársz, vonj vissza több lépést, és próbálj más első lépést. A visszavonás korlátlan."
+      ]
+    },
+    {
+      "h": "Jelek színtévesztőknek",
+      "p": [
+        "Tizenkét színt nehéz megkülönböztetni, főleg színtévesztőként. Kapcsold be a jeleket a csövek alatti beállításokban, és minden golyó kap egy kis fehér alakzatot is: kört, háromszöget, négyzetet, rombuszt, csillagot, szívet és így tovább. Így a feladvány színek nélkül is megoldható. Az eszköz megjegyzi a választásodat."
+      ]
+    },
+    {
+      "h": "További játékok, amelyeket érdemes kipróbálni",
+      "p": [
+        "Ha egy másik nyugodt, színes feladványt keresel, próbáld ki ezeket: [[block-puzzle]] vagy [[2048]]. Ha szeretsz lépésről lépésre felfedezni, itt a végtelenségig keverheted az elemeket: [[endless-craft]]. A többit a [[cat:puzzle|logikai játékok]] között találod."
+      ]
+    },
+    {
+      "h": "Kérdések",
+      "faq": [
+        [
+          "Mozgathatok egyszerre több golyót?",
+          "Nem. Egyszerre egy golyó mozog, és éppen ettől lesznek a későbbi szintek igazi feladványok."
+        ],
+        [
+          "Elmenti a haladásomat?",
+          "Igen. A szintet, minden golyó helyét és a lépéseidet ez az eszköz menti, így a szint közepén is bezárhatod az oldalt."
+        ],
+        [
+          "Mi van, ha elakadok?",
+          "Kérj ötletet a „Segítség” gombbal, vonj vissza néhány lépést, adj hozzá egy plusz csövet, vagy kezdd újra a szintet. Szintet sosem kell kihagynod."
+        ],
+        [
+          "Játszhatok újra egy korábbi szintet?",
+          "A beállításokban újrakezdheted az 1. szinttől. Mivel a szintek a számukból születnek, pontosan ugyanolyanok lesznek, mint korábban."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Hungarian players name this game; not checked against Hungarian portals or search data yet."
+}

@@ -1,0 +1,142 @@
+{
+  "title": "Flipperkast",
+  "aka": [
+    "flipperkast spel",
+    "pinball",
+    "flipperen online",
+    "flipperspel",
+    "pinball spel gratis"
+  ],
+  "seoTitle": "Flipperkast – speel de klassieke pinball gratis online",
+  "description": "Speel gratis Flipperkast: beweeg de flippers, laat de bal tegen de bumpers stuiteren en houd hem in het spel. Drie ballen en een jackpot van 500 punten.",
+  "tagline": "Drie ballen. Twee flippers. Laat de bal niet wegglippen.",
+  "time": "2 min",
+  "lede": "De klassieker uit de speelhal, op één stralende tafel. Een zilveren bal valt van boven, stuitert tegen drie felle bumpers, ratelt langs de slingshots en valt naar het gat tussen je twee flippers. Aan jou om hem in het spel te houden. Elke bumper is 100 punten waard, elke slingshot 10, en laat je met dezelfde bal alle drie de bumpers oplichten, dan win je een jackpot van 500 punten. Je hebt drie ballen, en de tafel vergeeft nooit een te late flip.",
+  "controls": [
+    [
+      "Pijltje links of toets Z",
+      "De linkerflipper bewegen"
+    ],
+    [
+      "Pijltje rechts of toets /",
+      "De rechterflipper bewegen"
+    ],
+    [
+      "Tik op de linker- of rechterhelft van de tafel",
+      "De flipper aan die kant bewegen (ingedrukt houden om hem omhoog te houden)"
+    ],
+    [
+      "Space of tikken",
+      "De bal wegschieten"
+    ],
+    [
+      "Pauzeknop bovenaan",
+      "Het spel pauzeren (het pauzeert ook vanzelf als je van tabblad wisselt)"
+    ],
+    [
+      "Knop Opnieuw spelen",
+      "Een nieuw spel met drie ballen beginnen"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Zo speel je Flipperkast",
+      "p": [
+        "Druk op Begin met spelen en tik of druk dan op Space om de bal weg te schieten. Hij vliegt langs de bumpers omhoog en komt terug naar je flippers. Flip op het juiste moment om hem weer omhoog te sturen: links met Pijltje links of Z, rechts met Pijltje rechts of /, en op een telefoon tik je op de linker- of rechterhelft van de tafel. Houd een flipper omhoog om de bal op te vangen en tot rust te laten komen voordat je schiet.",
+        "De bal is kwijt als hij tussen de twee flippers door valt, voorbij de schuine geleiders. Je hebt drie ballen per spel. Is de derde weg, dan is het spel afgelopen en staat je score vast. Verbeter je je record, dan wordt het nieuwe op dit apparaat bewaard."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Besturing"
+    },
+    {
+      "h": "Zo werkt de puntentelling",
+      "p": [
+        "Elke geraakte bumper is 100 punten waard, en een geraakte bumper blijft branden zolang die bal in het spel is. Laat alle drie de bumpers met dezelfde bal branden en je wint een jackpot van 500 punten; daarna gaan de lampen uit en kun je hem opnieuw winnen. Een slingshot raken is 10 punten waard, en door een rolbaan gaan laat een ster oplichten voor 50 punten. Laat beide sterren met dezelfde bal branden voor een baanbonus van 250 punten.",
+        "Er is geen timer en geen level: een bal eindigt alleen als hij wegvalt. Een lange rally is veel meer waard dan een gelukkige stuiter, want elke bumper onderweg is weer 100 punten."
+      ],
+      "table": {
+        "head": [
+          "Wat er gebeurt",
+          "Punten"
+        ],
+        "rows": [
+          [
+            "Bumper geraakt",
+            "100"
+          ],
+          [
+            "Alle drie de bumpers verlicht met één bal",
+            "500 jackpot"
+          ],
+          [
+            "Slingshot geraakt",
+            "10"
+          ],
+          [
+            "Rolbaan",
+            "50"
+          ],
+          [
+            "Beide banen verlicht met één bal",
+            "250 bonus"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Van de eerste flipperkast naar de speelhal",
+      "p": [
+        "De flipperkast komt voort uit bagatelle, een salonspel waarbij spelers ballen over een schuin bord vol pinnen schoten. De eerste flipperkast met muntinworp, Baffle Ball, verscheen in 1931. De flippers waar het spel nu om draait kwamen er pas in 1947 bij, op Humpty Dumpty van Gottlieb; daarvoor konden spelers alleen toekijken hoe de bal viel.",
+        "In de jaren 1970 en 1980 stond er in elke speelhal wel een flipperkast, met elektronische telling, knipperende lampen en geluidseffecten. The Addams Family (1992) werd de best verkochte flipperkast aller tijden. Deze tafel houdt de kern over: twee flippers, drie bumpers en een bal die altijd weg wil."
+      ]
+    },
+    {
+      "h": "Tips voor een hogere score",
+      "ol": [
+        "Flip liever een fractie te laat dan te vroeg. De bal moet dicht bij de flipper zijn als die omhoogzwaait, dan gaat hij hoog en recht in plaats van opzij.",
+        "Mik op de bumpers, niet op de wanden. Een bal door het midden omhoog valt terug langs de bumpers, en daar is elke tik 100 punten.",
+        "Vang de bal op als hij langzaam rolt: houd een flipper omhoog, laat de bal tot rust komen en flip als je klaar bent om te mikken.",
+        "Let op de lampen van de bumpers. Branden er twee, dan is de jackpot nog één goede tik weg: mik het volgende schot op de donkere bumper.",
+        "Houd je telefoon met beide handen vast en tik met je duimen: de linkerduim voor de linkerflipper, de rechterduim voor de rechter."
+      ]
+    },
+    {
+      "h": "Meer arcadespellen",
+      "p": [
+        "Laat je graag een bal over een tafel stuiteren, bestuur dan het batje en sla stenen kapot in [[brick-breaker]]. Voor een snellere test van je reflexen tegen een vloot aliens is er [[alien-attack]]. Alle snelle spellen vind je bij [[cat:arcade|arcadespellen]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Hoe beweeg ik de flippers?",
+          "Pijltje links of Z beweegt de linkerflipper, Pijltje rechts of / de rechter. Tik op een telefoon op de linker- of rechterhelft van de tafel. Houd ingedrukt om een flipper omhoog te houden."
+        ],
+        [
+          "Hoeveel ballen krijg ik?",
+          "Drie ballen per spel. Een bal is kwijt als hij tussen de flippers door valt, en na de derde is het spel afgelopen."
+        ],
+        [
+          "Hoe win ik de jackpot?",
+          "Raak alle drie de bumpers met dezelfde bal. Elke geraakte bumper blijft branden, en zodra de derde aangaat krijg je 500 punten en gaan de lampen weer uit."
+        ],
+        [
+          "Wat zijn de rolbanen?",
+          "De twee cirkels met een ster links en rechts op de tafel. Gaat de bal door zo’n baan, dan licht die op voor 50 punten; beide met dezelfde bal geeft een bonus van 250 punten."
+        ],
+        [
+          "Wordt mijn beste score bewaard?",
+          "Ja. Je beste score wordt in deze browser op dit apparaat bewaard en staat bovenaan het scherm en op de startkaart."
+        ],
+        [
+          "Kan ik het spel pauzeren?",
+          "Ja. Gebruik de pauzeknop bovenaan. Het spel pauzeert ook vanzelf als je naar een ander tabblad of een andere app gaat, dus je bent de bal nooit kwijt terwijl je niet kijkt."
+        ]
+      ],
+      "h": "Vragen"
+    }
+  ],
+  "nameNote": "Dutch name chosen from general knowledge; not checked against Dutch game portals."
+}

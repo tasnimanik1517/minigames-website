@@ -1,0 +1,157 @@
+{
+  "title": "Knus mursten",
+  "aka": [
+    "breakout",
+    "breakout spil",
+    "brick breaker",
+    "murstensspil",
+    "bold og bat spil"
+  ],
+  "seoTitle": "Knus mursten – Gratis spil med bat og bold online",
+  "description": "Spil Knus mursten gratis: styr battet, lad bolden hoppe, og knus hver mursten. Tre liv og hurtigere bold på hvert niveau. Hvor mange kan du knuse?",
+  "tagline": "Styr battet. Knus hver mursten. Tab ikke bolden.",
+  "time": "1 min",
+  "lede": "Arkadeklassikeren i din browser. En mur af farvestrålende mursten, en hoppende bold og et bat i bunden. Styr battet for at holde bolden i spil, knus alle mursten for at klare niveauet, og se bolden blive hurtigere for hver mur. Den øverste række er mest værd, fordi den er sværest at nå, og battets kanter er dit rat: de sender bolden af sted i skarpe vinkler mod de fjerne hjørner.",
+  "controls": [
+    [
+      "Flyt musen, eller træk med fingeren",
+      "Styr battet"
+    ],
+    [
+      "Venstre/højre pil eller A / D",
+      "Styrer også battet"
+    ],
+    [
+      "Tryk, klik eller tryk på Space",
+      "Skyd bolden af sted"
+    ],
+    [
+      "Pauseknappen øverst",
+      "Sæt spillet på pause (det sker også af sig selv, hvis du skifter fane)"
+    ],
+    [
+      "Knappen Knus igen",
+      "Start et nyt spil"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Sådan spiller du Knus mursten",
+      "p": [
+        "Tryk på Begynd at knuse, så ligger bolden og venter på battet. Tryk et vilkårligt sted, klik, eller tryk på Space for at skyde den af sted. Den flyver op mod muren, og hver mursten, den rammer, går i stykker og giver point. Styr battet med musen, fingeren eller piletasterne, og grib bolden på vej ned.",
+        "Slipper bolden forbi battet, mister du et af dine tre liv. Knuser du alle mursten, kommer der en ny mur på næste niveau med en hurtigere bold. Når alle tre liv er brugt, ser du din score, hvor mange mursten du knuste, og hvilken knuserrang det giver."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Styring"
+    },
+    {
+      "h": "Point, niveauer og fart",
+      "p": [
+        "Hver række er forskelligt værd: den øverste giver 50, så 40, 30, 20, og den nederste 10. En hel mur på 40 mursten giver 1.200 point, så et perfekt niveau er meget værd. Men de øverste rækker falder som regel først, når de nederste er væk, og bolden har længst derop.",
+        "Bolden starter med omkring 265 pixels i sekundet og øger med 30 pixels i sekundet for hvert niveau, du klarer, op til omkring 480 pixels i sekundet. Battet bliver aldrig mindre, så udfordringen er kun farten: på niveau fem krydser bolden skærmen på under to sekunder."
+      ]
+    },
+    {
+      "h": "Knuserrang",
+      "table": {
+        "head": [
+          "Rang",
+          "Point"
+        ],
+        "rows": [
+          [
+            "🥚 Første hop",
+            "Under 100"
+          ],
+          [
+            "🧱 Knus mursten",
+            "100 til 299"
+          ],
+          [
+            "🔥 Knusespecialist",
+            "300 til 599"
+          ],
+          [
+            "🏆 Murstensstjerne",
+            "600 til 999"
+          ],
+          [
+            "💎 Murstensekspert",
+            "1.000 til 1.499"
+          ],
+          [
+            "👑 Murstensmesteren",
+            "1.500 eller mere"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Fra en Atari-maskine til din browser",
+      "p": [
+        "Breakout blev udgivet af Atari i 1976 som en opfølger til Pong. Nolan Bushnell og Steve Bristow fik idéen, en mur af mursten i stedet for en modspiller, og prototypen blev som bekendt bygget af en ung Steve Wozniak med Steve Jobs ved sin side på fire dage med næsten uafbrudt arbejde.",
+        "Spillet blev en af de store arkademaskiner i slutningen af 1970’erne, og idéen er aldrig forsvundet: alle murstensspil siden, fra dem, der fulgte med de første hjemmecomputere, til nutidens mobilspil, er versioner af den samme mur. Denne er samme idé, gratis i din browser, med et glødende bat og en bold, der efterlader et spor af gnister."
+      ]
+    },
+    {
+      "h": "Tips til at knuse flere mursten",
+      "ol": [
+        "Grib bolden med kanten af battet, ikke med midten. Et skævt hop når de øverste rækker og hjørnerne, hvor et lige hop aldrig kommer.",
+        "Hold battet i bevægelse. Små, tidlige bevægelser får dig hurtigere under bolden end én stor korrektion i sidste øjeblik.",
+        "Tag de nederste rækker først med vilje: når der kommer et hul, smutter bolden igennem og knuser de værdifulde øverste rækker oppefra.",
+        "På mobilen trækker du med en finger og kigger på bolden, ikke på battet. Battet følger alligevel din finger.",
+        "Lad bolden gøre arbejdet deroppe. En bold, der hopper mellem loftet og den øverste række, knuser mursten helt selv. Vær bare klar, når den kommer ned."
+      ]
+    },
+    {
+      "h": "Flere arkadespil",
+      "p": [
+        "Lyst til en klassiker mere? Bask gennem rørene i [[flying-bird]]. Vil du hellere bygge end knuse, så stabl et regnbuetårn i [[stack]]. Alle de hurtige spil finder du under [[cat:arcade|arkadespil]]."
+      ]
+    },
+    {
+      "h": "Spørgsmål",
+      "faq": [
+        [
+          "Hvordan bevæger jeg battet?",
+          "Flyt musen, træk fingeren hen over spillet, eller brug venstre og højre pil (eller A og D). På mobilen trækker du fingeren langs bunden af skærmen."
+        ],
+        [
+          "Hvordan skyder jeg bolden af sted?",
+          "Tryk et vilkårligt sted på spillet, klik, eller tryk på Space, når bolden ligger på battet. Den flyver af sted i en tilfældig vinkel, så vær klar til at gribe den."
+        ],
+        [
+          "Hvordan styrer jeg, hvor bolden flyver hen?",
+          "Vinklen afhænger af, hvor bolden rammer battet: i midten går den lige op, tæt på en kant flyver den skævt af sted. Brug kanterne til at nå murens hjørner."
+        ],
+        [
+          "Hvor mange point giver hver mursten?",
+          "Den øverste række giver 50 point, så 40, 30, 20, og den nederste 10. De høje er mere værd, fordi de er sværere at nå."
+        ],
+        [
+          "Hvad sker der, når jeg knuser alle mursten?",
+          "Du når næste niveau: der kommer en ny mur, og bolden flyver lidt hurtigere. Farten stiger for hvert niveau."
+        ],
+        [
+          "Hvor mange liv får jeg?",
+          "Tre. Du mister ét, hver gang bolden slipper forbi battet. Når alle tre er væk, er spillet slut."
+        ],
+        [
+          "Bliver min bedste score gemt?",
+          "Ja. Din bedste score gemmes i denne browser på denne enhed og vises øverst på skærmen og på startkortet."
+        ],
+        [
+          "Kan jeg sætte spillet på pause?",
+          "Ja. Brug pauseknappen øverst. Spillet går også på pause af sig selv, hvis du skifter til en anden fane eller app, så bolden falder aldrig, mens du kigger væk."
+        ],
+        [
+          "Er det her det officielle Breakout?",
+          "Nej. Knus mursten er vores eget spil, lavet til denne side og inspireret af en klassisk genre. Det har ingen forbindelse til Atari og er ikke godkendt af Atari. Breakout er et varemærke, der tilhører sin ejer."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Danish name chosen from general knowledge; not checked against Danish game portals."
+}

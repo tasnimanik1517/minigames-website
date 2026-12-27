@@ -1,0 +1,190 @@
+{
+  "title": "2048",
+  "aka": [
+    "joc 2048",
+    "puzzle 2048",
+    "unește numerele",
+    "joc cu numere",
+    "2048 online"
+  ],
+  "seoTitle": "2048 – puzzle cu numere, gratis online",
+  "description": "Joacă 2048 gratis: glisează nestematele, unește numerele egale și creează diamantul 2048. Table 3×3, 4×4 și 5×5, cu anulare și fără descărcare.",
+  "tagline": "Glisează, unește și creează nestemata 2048.",
+  "time": "5–20 min",
+  "lede": "Un puzzle cu numere, cu nestemate în loc de plăci. Fiecare unire transformă două pietre la fel într-una singură, mai rară, până la diamantul curcubeu 2048. Alege o tablă 3×3, 4×4 sau 5×5, păstrează cele trei anulări pentru nevoie și revino la jocul tău oricând vrei.",
+  "controls": [
+    [
+      "Săgeți sau WASD",
+      "Glisează toate nestematele în direcția aceea"
+    ],
+    [
+      "Glisare cu degetul",
+      "Mutare pe telefon sau tabletă"
+    ],
+    [
+      "Tragere cu mouse-ul",
+      "Mutare pe calculator fără taste"
+    ],
+    [
+      "U sau Ctrl+Z",
+      "Anulează ultima mutare (de trei ori pe joc)"
+    ],
+    [
+      "N",
+      "Începe un joc nou"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cum se joacă 2048",
+      "p": [
+        "Fiecare mutare împinge toate nestematele de pe tablă până la capăt, într-o singură direcție. Când se întâlnesc două pietre cu același număr, se unesc într-una care valorează suma lor: din două de 8 iese 16, iar din două de 16 iese 32.",
+        "După fiecare mutare apare o nestemată nouă pe un pătrat liber. De obicei e un 2, iar o dată din zece e un 4. Tabla se umple încetul cu încetul, așa că totul e să faci loc mai repede decât se termină. Când nimic nu mai poate glisa sau se poate uni, jocul s-a încheiat."
+      ]
+    },
+    {
+      "h": "Comenzi",
+      "controls": true
+    },
+    {
+      "h": "Scara nestematelor",
+      "p": [
+        "În această versiune fiecare număr are piatra lui, așa că poți citi tabla după culoare înainte să vezi cifrele. Cu cât numărul e mai mare, cu atât strălucirea e mai puternică."
+      ],
+      "table": {
+        "head": [
+          "Număr",
+          "Nestemată"
+        ],
+        "rows": [
+          [
+            "2",
+            "Acvamarin pal"
+          ],
+          [
+            "4",
+            "Mentă"
+          ],
+          [
+            "8",
+            "Topaz"
+          ],
+          [
+            "16",
+            "Chihlimbar"
+          ],
+          [
+            "32",
+            "Rubin"
+          ],
+          [
+            "64",
+            "Spinel roz"
+          ],
+          [
+            "128",
+            "Aur"
+          ],
+          [
+            "256",
+            "Smarald"
+          ],
+          [
+            "512",
+            "Safir"
+          ],
+          [
+            "1024",
+            "Ametist"
+          ],
+          [
+            "2048",
+            "Diamant curcubeu"
+          ],
+          [
+            "4096 și peste",
+            "Onix cu cifre aurii"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Trei mărimi de tablă",
+      "dl": [
+        [
+          "3×3 Mică",
+          "Doar nouă pătrate, deci fiecare mutare contează. Aici ținta e safirul 512, iar 1024 e o adevărată realizare."
+        ],
+        [
+          "4×4 Clasică",
+          "Provocarea originală. Creează diamantul 2048, apoi mergi mai departe spre 4096."
+        ],
+        [
+          "5×5 Mare",
+          "Douăzeci și cinci de pătrate îți lasă loc să repari greșelile. Un drum relaxat spre 2048 și o tablă bună ca să înveți metoda colțului."
+        ]
+      ]
+    },
+    {
+      "h": "O strategie care chiar funcționează",
+      "p": [
+        "Cele mai multe jocuri câștigate urmează același plan: pune cea mai mare nestemată într-un colț și nu o lăsa să plece de acolo."
+      ],
+      "ol": [
+        "Alege un colț, de exemplu stânga jos, și mută mai ales în jos și la stânga, ca nestemata cea mare să stea pe loc.",
+        "Construiește un șir descrescător pe rândul de jos: cea mai mare în colț, lângă ea a doua ca mărime și tot așa. Atunci unirile cad una după alta ca piesele de domino.",
+        "Ține plin rândul de jos. Dacă are un gol, o mutare la dreapta poate scoate piatra din colț.",
+        "Folosește a treia direcție (dreapta, în acest exemplu) când ai nevoie și evit-o pe a patra (sus) dacă ai altă mutare.",
+        "Unește devreme nestematele mici. O tablă presărată cu 2 și 4 se umple repede.",
+        "Gândește cu o mutare înainte: după glisare, o nestemată nouă cade pe un pătrat gol la întâmplare și poate ajunge exact unde nu o vrei.",
+        "Păstrează cele trei anulări pentru urgențe adevărate, de exemplu când ți-a intrat o piatră în colț."
+      ]
+    },
+    {
+      "h": "Câte mutări și puncte îți trebuie pentru 2048",
+      "p": [
+        "Nestematele noi valorează 2 sau 4, în medie 2,2, iar fiecare mutare adaugă exact una. Ca să aduni valoarea 2048 într-o singură piatră ai nevoie de cel puțin vreo 930 de mutări, iar în practică de mai multe, fiindcă pe tablă rămân mereu și alte nestemate.",
+        "Fiecare unire adaugă la scor numărul pietrei noi. Dacă o nestemată 2048 e făcută numai din 2, toate unirile de pe drum dau exact 20.480 de puncte. De aceea un scor de vreo 20.000 înseamnă de obicei că diamantul e aproape."
+      ]
+    },
+    {
+      "h": "De unde vine 2048",
+      "p": [
+        "Jocul original 2048 a fost creat de dezvoltatorul italian Gabriele Cirulli, care l-a lansat gratuit în martie 2014. L-a făcut într-un weekend, iar ideea de a glisa și a uni vine din jocul de telefon Threes!, printr-o variantă anterioară numită 1024.",
+        "În câteva săptămâni îl jucau milioane de oameni, iar codul deschis a dus la nenumărate versiuni. Aceasta păstrează regulile clasice și adaugă nestemate desenate special, trei mărimi de tablă, anulare și salvarea jocului."
+      ]
+    },
+    {
+      "h": "Alte jocuri de încercat",
+      "p": [
+        "Îți place să unești lucruri? Lasă fructe în borcan și crește un pepene în [[fruit-merge]] sau umple rânduri și coloane în [[block-puzzle]]. Pentru un puzzle fără nicio grabă, sortează bile colorate în [[ball-sort]]. Mai multe provocări pentru minte te așteaptă la [[cat:puzzle|jocuri puzzle]]."
+      ]
+    },
+    {
+      "h": "Întrebări",
+      "faq": [
+        [
+          "Jocul se termină la 2048?",
+          "Nu. După ce creezi diamantul 2048 poți continua pe aceeași tablă, spre 4096 și mai departe."
+        ],
+        [
+          "Jocul meu se salvează?",
+          "Da. Jocul curent și cel mai bun scor se salvează pe acest dispozitiv pentru fiecare mărime de tablă, așa că poți închide pagina și continua mai târziu."
+        ],
+        [
+          "Cum funcționează anularea?",
+          "Ai trei anulări pe joc. Fiecare ia înapoi ultima mutare, cu tot cu punctele ei. Nu poți anula de două ori la rând."
+        ],
+        [
+          "De ce a apărut un 4 și nu un 2?",
+          "Una din zece nestemate noi e un 4. E pură întâmplare, așa că ia-o în calcul."
+        ],
+        [
+          "Pot juca fără tastatură?",
+          "Da. Glisează cu degetul pe telefon sau tabletă ori trage cu mouse-ul pe tablă."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Same name in Romanian."
+}

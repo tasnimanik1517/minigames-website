@@ -1,0 +1,169 @@
+{
+  "title": "Palikkapulma",
+  "aka": [
+    "block puzzle",
+    "palikkapeli",
+    "palapeli palikoilla",
+    "palikkapuzzle",
+    "rivintyhjennyspeli"
+  ],
+  "seoTitle": "Palikkapulma – Ilmainen peli netissä ilman aikarajaa",
+  "description": "Pelaa Palikkapulmaa ilmaiseksi: vedä hyytelöpalikat laudalle, täytä rivejä ja sarakkeita ja rakenna komboja. Ei ajastinta, ei latausta.",
+  "tagline": "Täytä rivi, katso sen poksahtavan, rakenna kombo.",
+  "time": "5–15 min",
+  "lede": "Rauhallinen pulma, jossa on tyydyttävä poksahdus. Saat kolme hyytelöpalaa kerrallaan ja pudotat ne sinne, minne ne mahtuvat. Jokainen täysi rivi tai sarake poksahtaa ja tekee tilaa. Kelloa tai painovoimaa ei ole, joten saat miettiä jokaisen siirron rauhassa.",
+  "controls": [
+    [
+      "Vedä palaa",
+      "Poimi se alustalta ja pudota laudalle"
+    ],
+    [
+      "Napauta palaa ja sitten lautaa",
+      "Asettaminen ilman vetämistä"
+    ],
+    [
+      "1, 2, 3",
+      "Palan valinta näppäimistöllä"
+    ],
+    [
+      "Nuolinäppäimet ja sitten Enter",
+      "Ääriviivan siirto ja palan asettaminen"
+    ],
+    [
+      "Esc",
+      "Valitun palan palautus"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Miten Palikkapulmaa pelataan",
+      "p": [
+        "Laudan alla olevalla alustalla odottaa kolme palaa. Vedä jokainen paikkaan, johon kaikki sen palikat mahtuvat. Paloja ei voi kääntää, joten vasemmalle avautuva kulmapala avautuu aina vasemmalle.",
+        "Kun rivi tai sarake täyttyy kokonaan, se katoaa ja sen ruudut vapautuvat. Kun olet asettanut kaikki kolme palaa, saat kolme uutta. Peli päättyy, kun mikään hallussasi olevista paloista ei enää mahdu mihinkään."
+      ]
+    },
+    {
+      "h": "Ohjaimet",
+      "controls": true
+    },
+    {
+      "h": "Pisteytys",
+      "p": [
+        "Jokaisesta asetetusta palikasta saa yhden pisteen. Oikeat pisteet tulevat rivien tyhjentämisestä, ja useampi kerralla tuo paljon enemmän kuin yksi kerrallaan."
+      ],
+      "table": {
+        "head": [
+          "Mitä teet",
+          "8×8-lauta",
+          "10×10-lauta"
+        ],
+        "rows": [
+          [
+            "Palan asettaminen",
+            "1 per palikka",
+            "1 per palikka"
+          ],
+          [
+            "1 rivi",
+            "80",
+            "100"
+          ],
+          [
+            "2 riviä kerralla",
+            "240",
+            "300"
+          ],
+          [
+            "3 riviä kerralla",
+            "480",
+            "600"
+          ],
+          [
+            "4 riviä kerralla",
+            "800",
+            "1,000"
+          ],
+          [
+            "Koko laudan tyhjennys",
+            "+240 bonus",
+            "+300 bonus"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Kombot",
+      "p": [
+        "Tyhjennä rivejä monella peräkkäisellä vuorolla, niin rakennat kombon. Sen näet tuloksesi vieressä olevasta laskurista, ja jokainen askel lisää rivipisteisiin puolet: toinen peräkkäinen tyhjennys maksaa 1,5-kertaisesti, kolmas kaksinkertaisesti, neljäs kaksi ja puoli kertaa ja niin edelleen.",
+        "Joka asetuksella ei tarvitse tyhjentää. Kombo kestää kaksi asetusta ilman tyhjennystä ja päättyy kolmanteen. Ehdit siis valmistella seuraavan ison tyhjennyksen putken katkeamatta."
+      ]
+    },
+    {
+      "h": "Vinkkejä pitkiin peleihin",
+      "ol": [
+        "Pidä jossakin auki 3×3-tila. Iso neliö on pala, johon useimmat pelit päättyvät.",
+        "Jätä tilaa myös pitkille paloille: vapaa viiden ruudun rivi tai sarake varmistaa paikan 1×5-tangolle.",
+        "Vältä yksittäisiä tyhjiä ruutuja, joiden ympärillä on palikoita. Vain yhden palikan pala täyttää ne.",
+        "Aseta hankalin pala ensin, kun laudalla on vielä eniten vaihtoehtoja.",
+        "Rakenna rivit reunojen ja kulmien lähelle ja pidä keskusta auki, jotta joka muodolle löytyy paikka.",
+        "Alustan harmaa pala ei mahdu juuri nyt mihinkään. Tyhjennä rivi, ennen kuin kädessäsi on vain harmaita paloja.",
+        "Valmistele kaksi riviä, jotka täyttyvät samalla palalla, ja tyhjennä ne yhdessä tuplabonuksella."
+      ]
+    },
+    {
+      "h": "Kaksi laudan kokoa",
+      "dl": [
+        [
+          "8×8 Klassinen",
+          "Tavallinen lauta. Niin tiukka, että jokaisella asetuksella on väliä, ja yhdestä rivistä saa 80 pistettä."
+        ],
+        [
+          "10×10 Iso",
+          "Enemmän tilaa suunnitella ja toipua huonosta jaosta. Rivit ovat pidempiä, joten jokainen tyhjennys tuo enemmän."
+        ]
+      ]
+    },
+    {
+      "h": "Reilut jaot ja tallennetut pelit",
+      "p": [
+        "Kun uusi kolmikko jaetaan, peli tarkistaa, että ainakin yksi pala mahtuu, joten et koskaan häviä jakoon, jota ei voinut pelata. 37 muotoa yhdestä palikasta 3×3-neliöön tulevat vastaan eri tahtiin. Pienet ja keskikokoiset ovat yleisimpiä.",
+        "Lautasi, palasi ja pisteesi tallentuvat tälle laitteelle jokaisen siirron jälkeen, erikseen joka laudan koolle, samoin ennätyksesi."
+      ]
+    },
+    {
+      "h": "Pulma polyominoista",
+      "p": [
+        "Jokainen pelin pala on polyomino: muoto, jossa neliöt on liitetty toisiinsa sivuistaan. Nimen antoi matemaatikko Solomon Golomb vuonna 1953, ja myöhemmin hän kirjoitti niistä kokonaisen kirjan. Dominossa on kaksi neliötä, trominossa kolme, tetrominossa neljä ja pentominossa viisi.",
+        "Painettuja pulmia, joissa ruudukko täytetään polyominoilla, on ollut pitkään. Palojen asettaminen yksi kerrallaan ja täysien rivien tyhjentäminen on uudempi idea, joka yleistyi puhelimissa, koska pelin voi keskeyttää minkä tahansa siirron jälkeen ja jatkaa myöhemmin."
+      ]
+    },
+    {
+      "h": "Lisää pelejä kokeiltavaksi",
+      "p": [
+        "Jos pidät asioiden sovittamisesta yhteen, kokeile seuraavaksi tätä: [[2048]], tai lajittele värikkäitä putkia: [[ball-sort]]. Kun haluat jotain leikkisämpää, sekoita uusia asioita: [[endless-craft]]. Lisää löydät kohdasta [[cat:puzzle|pulmapelit]]."
+      ]
+    },
+    {
+      "h": "Kysymyksiä",
+      "faq": [
+        [
+          "Voinko kääntää paloja?",
+          "Et. Kuten useimmissa tällaisissa peleissä, palat pysyvät aina siinä muodossa, jossa näet ne alustalla. Sen huomioiminen on osa pulmaa."
+        ],
+        [
+          "Onko pelissä aikaraja?",
+          "Ei. Käytä jokaiseen siirtoon niin paljon aikaa kuin haluat."
+        ],
+        [
+          "Miksi yksi paloistani on harmaa?",
+          "Se ei mahdu tällä hetkellä mihinkään laudalla. Siitä tulee taas käytettävä, kun rivi tyhjenee ja tilaa avautuu."
+        ],
+        [
+          "Miten pelaan puhelimella?",
+          "Vedä palaa sormella. Se leijuu hieman sormenpääsi yläpuolella, jotta näet, mihin se laskeutuu, ja ruudut syttyvät ennen kuin päästät irti."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Finnish players name this game; not checked against Finnish portals or search data yet."
+}

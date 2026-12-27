@@ -1,0 +1,179 @@
+{
+  "title": "Saml frugt",
+  "aka": [
+    "frugtspil",
+    "vandmelonspil",
+    "suika game",
+    "fruit merge",
+    "slip frugt spil"
+  ],
+  "seoTitle": "Saml frugt – Lav en vandmelon, gratis online",
+  "description": "Spil Saml frugt gratis: slip frugt i krukken, saml to ens til en større frugt, og fortsæt hele vejen op til vandmelonen.",
+  "tagline": "Slip, bump, saml, og lav en vandmelon.",
+  "time": "5–15 min",
+  "lede": "Et hoppende, saftigt puslespil med rigtig fysik. Slip små frugter i krukken; når to ens rører hinanden, bliver de til den næste, større frugt, og én sammensmeltning kan sætte gang i den næste. Klatr fra et lillebitte blåbær til en kæmpe vandmelon, før krukken løber over.",
+  "controls": [
+    [
+      "Flyt musen eller fingeren",
+      "Sigt med frugten over krukken"
+    ],
+    [
+      "Klik, eller løft fingeren",
+      "Slip frugten"
+    ],
+    [
+      "Piletasterne eller A og D",
+      "Sigt med tastaturet"
+    ],
+    [
+      "Space, Enter eller pil ned",
+      "Slip"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Sådan spiller du Saml frugt",
+      "p": [
+        "Sigt med frugten over krukken, og slip den. Frugten ruller, bumper og stabler sig som rigtige ting. Når to frugter af samme slags rører hinanden, bliver de til én frugt i næste størrelse, præcis hvor de mødtes, og der bliver plads i krukken.",
+        "Kun de fem mindste frugter bliver sluppet ned; alt, hvad der er større, skal du selv lave ved at samle. Spillet er slut, når frugten når over den stiplede linje øverst og bliver der i omkring to sekunder. Først blinker linjen rødt som advarsel."
+      ]
+    },
+    {
+      "h": "Styring",
+      "controls": true
+    },
+    {
+      "h": "Frugtstigen og pointene",
+      "p": [
+        "Hver sammensmeltning giver pointene for den frugt, der bliver skabt. Striben under krukken viser hele stigen og lyser hver frugt op, som du har lavet i spillet."
+      ],
+      "table": {
+        "head": [
+          "Trin",
+          "Frugt",
+          "Point for at lave den"
+        ],
+        "rows": [
+          [
+            "1",
+            "Blåbær",
+            "Bliver sluppet ned"
+          ],
+          [
+            "2",
+            "Kirsebær",
+            "3"
+          ],
+          [
+            "3",
+            "Jordbær",
+            "6"
+          ],
+          [
+            "4",
+            "Lime",
+            "10"
+          ],
+          [
+            "5",
+            "Blomme",
+            "15"
+          ],
+          [
+            "6",
+            "Appelsin",
+            "21"
+          ],
+          [
+            "7",
+            "Æble",
+            "28"
+          ],
+          [
+            "8",
+            "Fersken",
+            "36"
+          ],
+          [
+            "9",
+            "Mango",
+            "45"
+          ],
+          [
+            "10",
+            "Kokosnød",
+            "55"
+          ],
+          [
+            "11",
+            "Melon",
+            "66"
+          ],
+          [
+            "12",
+            "Vandmelon",
+            "78"
+          ],
+          [
+            "To vandmeloner",
+            "Begge forsvinder",
+            "200"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Kæder og komboer",
+      "p": [
+        "En ny frugt opstår, hvor de to forrige mødtes, og er større end dem begge. Derfor lander den ofte op ad en anden frugt i sin egen størrelse og smelter sammen igen. Tre eller flere sammensmeltninger inden for omkring et sekund tæller som en kombo, og i en kombo giver hver af dem dobbelt.",
+        "Den næste frugt vises øverst, så du altid ved, hvad der kommer. Blåbær og kirsebær er mest almindelige; en blomme, den største frugt, der kan slippes, kommer omkring én ud af tyve gange."
+      ]
+    },
+    {
+      "h": "Tips til en høj score",
+      "ol": [
+        "Byg i ét hjørne. Hold din største frugt nederst i den ene side, og lad størrelserne falde derfra som en trappe.",
+        "Begrav ikke små frugter under store. Et blåbær, der sidder fast i bunden, møder aldrig sin makker.",
+        "Slip hver frugt ved siden af sin mage, ikke oven på bunken. Frugt glider af runde toppe på måder, der er svære at forudse.",
+        "Hold midten af krukken lavere end siderne, så ny frugt ruller hen mod de par, du bygger.",
+        "Brug visningen af næste frugt til at planlægge to slip frem.",
+        "Når linjen begynder at blinke, så slip små frugter, hvor de kan smelte sammen med det samme. Det sænker bunken."
+      ]
+    },
+    {
+      "h": "Bygget med sin egen fysik",
+      "p": [
+        "Hver frugt er en cirkel i en lille fysiksimulering, der kører otte gange pr. skærmopdatering: tyngdekraften trækker, frugter, der overlapper, skubber hinanden væk i forhold til deres størrelse, og krukkens vægge og bund holder det hele inde. Store frugter skubber mere til små end omvendt, og derfor kan en ny melon løfte den halve krukke.",
+        "Billederne af frugterne er også tegnet i kode med hver deres ansigt og bliver malet én gang pr. skærmstørrelse, så spillet kører glat på mobilen."
+      ]
+    },
+    {
+      "h": "Flere spil at prøve",
+      "p": [
+        "Kan du bedst lide at samle, så prøv [[2048]], hvor ens ædelsten bliver til større. Vil du have et puslespil uden fysik, så fyld linjer i [[block-puzzle]]. Der er flere afslappende spil under [[cat:casual|hyggespil]]."
+      ]
+    },
+    {
+      "h": "Spørgsmål",
+      "faq": [
+        [
+          "Kan man virkelig lave en vandmelon?",
+          "Ja, men det kræver tålmodighed. Det svarer til at samle 2.048 blåbær, så god planlægning betyder mere end held."
+        ],
+        [
+          "Bliver mit spil gemt?",
+          "Ja. Hver frugts placering og din score gemmes på denne enhed med få sekunders mellemrum, så du kan lukke siden og fortsætte senere."
+        ],
+        [
+          "Hvorfor tabte jeg, når frugten kun var over linjen et kort øjeblik?",
+          "Den skal være over linjen i omkring to sekunder, og frugt, du lige har sluppet, tæller ikke, mens den falder. En bunke, der falder til ro over linjen, slutter spillet."
+        ],
+        [
+          "Kan jeg spille med tastatur?",
+          "Ja. Sigt med piletasterne eller A og D, og slip med Space, Enter eller pil ned."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Danish name chosen from general knowledge; not checked against Danish game portals."
+}

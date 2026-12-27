@@ -1,0 +1,137 @@
+{
+  "title": "Lovește cârtița",
+  "aka": [
+    "whack a mole",
+    "joc cu cârtițe",
+    "cârtița și ciocanul",
+    "prinde cârtița",
+    "joc de lovit"
+  ],
+  "seoTitle": "Lovește cârtița – jocul clasic, gratis online",
+  "description": "Joacă Lovește cârtița gratis: cârtițele ies din nouă găuri timp de 30 de secunde. Lovește-le înainte să se ascundă și depășește-ți recordul.",
+  "tagline": "Treizeci de secunde. Nouă găuri. Câte cârtițe lovești?",
+  "time": "1 min",
+  "lede": "Clasicul de la bâlci, în browserul tău. Cârtițele ies din nouă găuri, rânjesc și se ascund, iar tu ai 30 de secunde ca să lovești cât mai multe. La început e liniște, la final nebunie: în ultimele secunde o cârtiță stă afară mai puțin de o jumătate de secundă și pot apărea două deodată. Recordul se salvează, deci mai e mereu o cârtiță până la el.",
+  "controls": [
+    [
+      "Atinge o cârtiță sau dă clic pe ea",
+      "Lovește-o pentru un punct"
+    ],
+    [
+      "Atinge o gaură goală",
+      "Nimic grav, se numără doar ca ratare"
+    ],
+    [
+      "Butonul de pauză de sus",
+      "Pune runda pe pauză (se oprește și singură dacă schimbi fila)"
+    ],
+    [
+      "Butonul „Joacă din nou”",
+      "Începe o rundă nouă de 30 de secunde"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cum se joacă Lovește cârtița",
+      "p": [
+        "Apasă „Începe să lovești” și fii cu ochii pe găuri. O cârtiță iese la întâmplare și rămâne o clipă, la început mai puțin de o secundă. Atinge-o înainte să se ascundă ca să iei punctul. O gaură goală nu aduce nici penalizare, nici timp pierdut, apare doar la final ca ratare în precizie.",
+        "Runda ține 30 de secunde, iar timpul se vede sus. Când expiră, vezi câte cârtițe ai lovit, precizia, câte au scăpat și insigna. Dacă ți-ai depășit recordul, cel nou se salvează pe acest dispozitiv."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Comenzi"
+    },
+    {
+      "h": "Cum accelerează runda",
+      "p": [
+        "La început o cârtiță stă afară vreo 950 de milisecunde, aproape o secundă, și e mereu una singură. Pe parcurs clipa se scurtează, iar spre final e sub 500 de milisecunde, cu o pauză foarte mică până la următoarea.",
+        "Cam pe la secunda 12 cârtițele nu își mai așteaptă rândul: pot ieși două deodată din găuri diferite și trebuie să alegi pe care o lovești întâi. În ultimele cinci secunde ceasul se înroșește, iar ultimele trei ticăie, deci ține degetul pregătit și privește găurile din mijloc, de unde ajungi cel mai repede în colțuri."
+      ]
+    },
+    {
+      "h": "Insignele de lovitor",
+      "table": {
+        "head": [
+          "Insignă",
+          "Lovituri"
+        ],
+        "rows": [
+          [
+            "🌱 Răsad",
+            "Sub 10"
+          ],
+          [
+            "🐾 Descoperitor de cârtițe",
+            "10–14"
+          ],
+          [
+            "🔨 Lovitor priceput",
+            "15–19"
+          ],
+          [
+            "⚡ Mâini iuți",
+            "20–24"
+          ],
+          [
+            "🏆 Maestrul cârtițelor",
+            "25–29"
+          ],
+          [
+            "👑 Campion la lovit cârtițe",
+            "30 sau mai mult"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "De la bâlci la browser",
+      "p": [
+        "Jocul a început ca aparat de bâlci și de sală de jocuri. În Japonia exista un aparat cu cârtițe încă de la mijlocul anilor 1970, iar în 1976 Aaron Fechter, de la Creative Engineering din Florida, a construit versiunea americană. Aparatul lui, cu ciocan moale și cârtițe care ies dintr-un rând de găuri, a ajuns în bâlciuri și săli din toată lumea.",
+        "Jocul a dat limbii engleze o expresie: despre o problemă se spune că e whack-a-mole când o rezolvi într-un loc și apare în altul. Aici cârtițele sunt din pixeli, nu din mecanisme, iar ciocanul e degetul tău, dar senzația e cea după care aleargă jucătorii din 1976."
+      ]
+    },
+    {
+      "h": "Sfaturi ca să lovești mai des",
+      "ol": [
+        "Privește gaura din mijloc și cuprinde toată tabla. Mișcarea de pe margini o prinzi cu coada ochiului mai repede decât dacă fixezi o singură gaură.",
+        "Ține degetul sau mouse-ul chiar deasupra tablei, gata de mișcare, nu sprijinit pe ecran ori pe masă.",
+        "Mergi direct de la o gaură la alta și atinge hotărât. Mișcările largi trec pe lângă cârtiță și irosesc clipa.",
+        "Când ies două, lovește-o întâi pe cea apărută prima: tot ea se ascunde prima.",
+        "Pe telefon, ține dispozitivul cu o mână și lovește cu degetul celeilalte. Un singur deget mare are prea mult de întins peste toată tabla."
+      ]
+    },
+    {
+      "h": "Mai multe jocuri arcade",
+      "p": [
+        "Alt test de reflexe: vezi cât de repede atingi la semnal în [[reaction-time-test]]. Dacă preferi să conduci în loc să lovești, mănâncă ouă și crește în clasicul [[snake]]. Găsești toate jocurile rapide la [[cat:arcade|jocuri arcade]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Ce se întâmplă dacă ating o gaură goală?",
+          "Nimic grav. Nu e penalizare, iar timpul merge ca de obicei. Atingerea se numără ca ratare și schimbă doar precizia de pe ecranul cu rezultatul."
+        ],
+        [
+          "Cât durează o rundă?",
+          "30 de secunde. Ceasul de sus numără înapoi, se înroșește în ultimele cinci secunde, iar la zero runda se termină pe loc."
+        ],
+        [
+          "Cârtițele chiar devin mai rapide?",
+          "Da. La început o cârtiță stă afară vreo 950 de milisecunde, iar spre final sub 500, și după vreo 12 secunde pot ieși două deodată."
+        ],
+        [
+          "Se salvează cel mai bun scor?",
+          "Da. Cel mai bun scor se salvează în acest browser, pe acest dispozitiv, și apare în partea de sus a ecranului și pe cardul de start."
+        ],
+        [
+          "Pot pune o rundă pe pauză?",
+          "Da. Apasă butonul de pauză de sus. Runda se oprește și singură dacă schimbi fila sau aplicația, deci timpul nu curge cât nu te uiți."
+        ]
+      ],
+      "h": "Întrebări"
+    }
+  ],
+  "nameNote": "Romanian name chosen from general knowledge; not checked against Romanian game portals."
+}

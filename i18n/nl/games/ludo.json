@@ -1,0 +1,161 @@
+{
+  "title": "Ludo",
+  "aka": [
+    "ludo spel",
+    "ludo online",
+    "mens erger je niet",
+    "ludo king",
+    "ludo met vrienden",
+    "ludo tegen de computer"
+  ],
+  "seoTitle": "Ludo online met vrienden – gratis multiplayer, geen app",
+  "description": "Speel Ludo online met vrienden: stuur een link en 2–4 spelers doen mee op hun eigen telefoon, met gratis voicechat. Zonder app. Of tegen de computer.",
+  "tagline": "Gooi een zes, ren het bord rond en breng alle vier je pionnen thuis.",
+  "online": {
+    "button": "Online spelen met vrienden",
+    "sub": "2–4 spelers · voicechat · geen app",
+    "cta": "Speel Ludo met vrienden",
+    "inviteTitle": "Speel Ludo met mij!",
+    "inviteText": "Open de link en je zit in het spel. Iedereen speelt op zijn eigen telefoon, zonder app en zonder aanmelden.",
+    "homeFaq": [
+      "Kan ik online met mijn vrienden spelen?",
+      "Ja. Open Ludo, maak een uitnodigingslink en stuur die naar één, twee of drie vrienden. Ieder speelt op zijn eigen telefoon of computer, en jullie kunnen met elkaar praten via de voicechat."
+    ]
+  },
+  "time": "10–20 min",
+  "lede": "Het familiebordspel waar iedereen mee opgroeide, gratis in je browser. Gooi de dobbelsteen, breng je pionnen met een zes in het spel, ren het bord rond en krijg ze als eerste alle vier thuis. Kom je op een tegenstander, dan moet die terug naar zijn basis; op een ster kan niemand je raken. Speel tegen de computer, met één of drie tegenstanders, of geef de telefoon door aan twee, drie of vier vrienden op één apparaat. Je kunt ook online met vrienden spelen, ieder op zijn eigen telefoon, en tijdens het spelen praten via de voicechat.",
+  "controls": [
+    [
+      "Tik op de dobbelsteen of druk op Space",
+      "De dobbelsteen gooien"
+    ],
+    [
+      "Tik op een oplichtende pion",
+      "Die pion verplaatsen"
+    ],
+    [
+      "Toetsen 1 tot 4",
+      "Een pion kiezen met het toetsenbord"
+    ],
+    [
+      "P of Esc",
+      "Het spel pauzeren"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Zo speel je Ludo",
+      "p": [
+        "Elke speler heeft vier pionnen die wachten in hun gekleurde basis in een hoek van het bord. Als je aan de beurt bent, gooi je de dobbelsteen. Je hebt een 6 nodig om een pion op je gekleurde startvak te zetten; daarna gaat een pion bij elke worp zoveel vakken vooruit als je gooit, met de klok mee het bord rond.",
+        "Is een pion helemaal rond, dan slaat hij af naar de gekleurde baan die naar het midden loopt. Wie als eerste alle vier zijn pionnen in de driehoek in het midden heeft, wint."
+      ]
+    },
+    {
+      "h": "Zo speel je Ludo online met vrienden",
+      "ol": [
+        "Tik op ‘Online spelen met vrienden’ en kies 2, 3 of 4 spelers.",
+        "Tik op ‘Uitnodigingslink maken’ en stuur de link via WhatsApp, Messenger of een andere app.",
+        "Je vrienden openen de link op hun eigen telefoon of computer. Het spel begint zodra iedereen er is.",
+        "Tik bovenaan het spel op ‘Voicechat’ om tijdens het spelen te praten."
+      ],
+      "after": [
+        "Je hoeft geen app te installeren en geen account te maken. Wie de pagina herlaadt of de verbinding verliest, komt op hetzelfde punt terug in hetzelfde spel."
+      ]
+    },
+    {
+      "h": "Besturing",
+      "controls": true
+    },
+    {
+      "h": "De regels in dit spel",
+      "ul": [
+        "Met een 6 breng je een pion uit de basis, en na een 6 mag je altijd nog een keer gooien.",
+        "Gooi je drie keer achter elkaar 6, dan is je beurt meteen voorbij.",
+        "Kom je precies op een pion van een ander, dan sla je hem: hij gaat terug naar zijn basis en jij mag nog een keer gooien.",
+        "Gekleurde startvakken en grijze sterren zijn veilige vakken. Daar kan niemand worden geslagen.",
+        "Je moet het exacte aantal gooien om thuis te komen. Zou een pion voorbij het midden gaan, dan kan die pion niet zetten.",
+        "Ook als je een pion thuisbrengt, mag je nog een keer gooien.",
+        "Kun je geen zet doen, dan gaat de beurt naar de volgende speler."
+      ]
+    },
+    {
+      "h": "Spelvormen",
+      "dl": [
+        [
+          "Jij tegen de computer",
+          "Jij speelt met rood tegen één computerspeler met geel, die tegenover je zit. De computer speelt verstandig: hij slaat als het kan en houdt zijn pionnen veilig."
+        ],
+        [
+          "Jij tegen 3 computers",
+          "Een volledig spel met vier kleuren tegen drie computerspelers. Meer pionnen op het bord betekent meer slaan en meer chaos."
+        ],
+        [
+          "2, 3 of 4 spelers",
+          "Iedereen speelt op dezelfde telefoon, tablet of computer en gooit om de beurt. De kleur van de stip naast het bericht laat zien wie aan de beurt is."
+        ],
+        [
+          "Online met vrienden",
+          "Maak een uitnodigingslink voor 2, 3 of 4 spelers en stuur die naar je vrienden. Iedereen speelt op zijn eigen telefoon of computer, en via de knop Voicechat bovenaan het spel kunnen jullie met elkaar praten."
+        ]
+      ]
+    },
+    {
+      "h": "Tips om te winnen met Ludo",
+      "ol": [
+        "Breng je pionnen vroeg in het spel. Met meer pionnen op het bord heb je bij elke worp meer keuze.",
+        "Stop niet vlak voor een tegenstander. Een pion die één tot zes vakken voor hem staat, kan bij zijn volgende worp worden geslagen.",
+        "Gebruik de veilige vakken. De sterren en startvakken zijn perfecte plekken om te wachten.",
+        "Spreid het risico. Laat je één pion helemaal rondgaan, dan staan de andere nog vast in de basis als je een 6 gooit.",
+        "Sla wanneer je kunt, vooral een pion die bijna rond is. Dat kost je tegenstander het meest.",
+        "Denk vlak bij huis aan de precieze aantallen. Houd een pion een paar vakken van het midden, zodat ook lage worpen nut hebben."
+      ]
+    },
+    {
+      "h": "Waar komt Ludo vandaan?",
+      "p": [
+        "Ludo komt van Pachisi, een racespel dat al vele eeuwen in India wordt gespeeld, beroemd om de reusachtige borden op koninklijke binnenplaatsen met mensen als speelstukken. Een vereenvoudigde versie met een dobbelsteen en een vierkant bord kreeg in 1896 in Engeland octrooi onder de naam Ludo, Latijn voor ‘ik speel’.",
+        "Tegenwoordig is het een van de meest gespeelde bordspellen ter wereld, vooral in Zuid-Azië, waar families en vrienden er dol op zijn en velen het kennen als Ludu. In Nederland en België lijkt Mens erger je niet er sterk op."
+      ]
+    },
+    {
+      "h": "Meer spellen om te proberen",
+      "p": [
+        "Nog een bordspel voor twee op één scherm? Probeer [[four-in-a-row]] of [[tic-tac-toe]]. Meer spellen voor twee staan bij [[cat:two-player|spellen voor 2 spelers]] en meer klassiekers bij [[cat:board|bordspellen]]."
+      ]
+    },
+    {
+      "h": "Vragen",
+      "faq": [
+        [
+          "Kan ik Ludo met vrienden spelen?",
+          "Ja. Kies Online spelen, maak een uitnodigingslink en stuur die naar je vrienden, zodat ieder op zijn eigen telefoon of computer speelt. Of kies 2, 3 of 4 spelers en speel om de beurt op hetzelfde apparaat."
+        ],
+        [
+          "Kunnen we tijdens het spelen met elkaar praten?",
+          "Ja. Tik in een onlinespel bovenaan op Voicechat en sta de microfoon toe. Jullie stemmen gaan rechtstreeks van apparaat naar apparaat, gratis, zonder app en zonder account, en je kunt je microfoon altijd dempen."
+        ],
+        [
+          "Kan ik Ludo tegen de computer spelen?",
+          "Ja. Kies of je tegen één of drie computerspelers speelt. De computer slaat je pionnen als hij kan, dus pas op."
+        ],
+        [
+          "Heb ik een 6 nodig om te beginnen?",
+          "Ja. Een pion kan de basis alleen verlaten als je een 6 gooit, en na elke 6 mag je nog een keer gooien."
+        ],
+        [
+          "Welke vakken zijn veilig?",
+          "De gekleurde startvakken en de vakken met een grijze ster. Een pion op een veilig vak kan niet worden geslagen."
+        ],
+        [
+          "Is Ludo hier gratis?",
+          "Ja. Je speelt Ludo gratis in je browser op elke telefoon, tablet of computer, zonder iets te downloaden en zonder account."
+        ],
+        [
+          "Is dit het officiële Ludo King?",
+          "Nee. Dit is onze eigen versie van het traditionele bordspel, gemaakt voor deze site. Het heeft niets te maken met een Ludo-app."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Dutch name chosen from general knowledge; not checked against Dutch game portals."
+}

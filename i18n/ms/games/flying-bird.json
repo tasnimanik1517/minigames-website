@@ -1,0 +1,137 @@
+{
+  "title": "Burung Terbang",
+  "aka": [
+    "flappy bird",
+    "game burung",
+    "burung dan paip",
+    "permainan burung kepak",
+    "flappy"
+  ],
+  "seoTitle": "Burung Terbang – Permainan Burung Satu Ketikan Percuma",
+  "description": "Main Burung Terbang percuma: ketik untuk membawa burung kuning kecil melalui paip hijau. Satu paip, satu mata. Sejauh mana anda boleh terbang? Tanpa muat turun.",
+  "tagline": "Ketik untuk mengepak. Lalui celah paip. Sejauh mana anda terbang?",
+  "time": "1 minit",
+  "lede": "Klasik satu ketikan dalam pelayar anda. Seekor burung kuning kecil, sebaris paip hijau dan satu butang: ketik untuk mengepak. Setiap paip yang dilepasi ialah satu mata, setiap ketikan berlebihan ialah satu pelanggaran, dan paip datang makin laju makin jauh anda terbang. Belajarnya sepuluh saat sahaja, mahirnya jauh lebih lama, dan penerbangan terbaik anda disimpan, jadi sentiasa ada satu paip lagi untuk dikejar.",
+  "controls": [
+    [
+      "Ketik, klik atau tekan Space",
+      "Kepakkan sayap burung"
+    ],
+    [
+      "Anak panah atas atau W",
+      "Ini juga mengepak"
+    ],
+    [
+      "Butang jeda di bahagian atas",
+      "Jeda penerbangan (juga terjeda sendiri jika anda menukar tab)"
+    ],
+    [
+      "Butang Kepak lagi",
+      "Mulakan penerbangan baharu"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cara bermain Burung Terbang",
+      "p": [
+        "Tekan Mula mengepak dan burung sudah di udara. Ketik di mana-mana, klik atau tekan Space untuk mengepakkan sayap dan menaikkannya sedikit; antara kepakan, graviti menariknya turun. Bawa burung melalui celah setiap paip hijau. Setiap paip yang dilepasi ialah satu mata, ditunjukkan dengan nombor besar di atas skrin.",
+        "Sentuh paip atau tanah dan penerbangan tamat. Anda melihat berapa paip yang dilepasi, pingat yang diperoleh, dan sama ada anda memecahkan rekod yang disimpan pada peranti ini."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kawalan"
+    },
+    {
+      "h": "Bagaimana paip makin laju",
+      "p": [
+        "Paip bergerak ke arah burung pada kira-kira 132 piksel sesaat, dengan celah 205 piksel untuk dilalui, dan paip baharu tiba setiap 265 piksel. Setiap paip yang dilepasi menjadikan yang berikutnya sedikit lebih laju, hingga kira-kira 200 piksel sesaat, jadi penerbangan yang terasa tenang pada paip kelima menjadi kabur pada paip ketiga puluh.",
+        "Celah antara paip tidak pernah mengecil: cabarannya ialah kelajuan, bukan ruang yang lebih sempit. Burung jatuh pada kelajuan hingga 700 piksel sesaat, jadi pada akhir penerbangan satu ketikan yang terlepas menjatuhkannya lebih jauh daripada jangkaan."
+      ]
+    },
+    {
+      "h": "Pingat penerbangan",
+      "table": {
+        "head": [
+          "Pingat",
+          "Paip dilepasi"
+        ],
+        "rows": [
+          [
+            "🥚 Telur",
+            "Bawah 10"
+          ],
+          [
+            "🥉 Penerbang Gangsa",
+            "10 hingga 19"
+          ],
+          [
+            "🥈 Penerbang Perak",
+            "20 hingga 29"
+          ],
+          [
+            "🥇 Penerbang Emas",
+            "30 hingga 39"
+          ],
+          [
+            "💎 Penerbang Platinum",
+            "40 atau lebih"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Burung yang menggegarkan internet",
+      "p": [
+        "Flappy Bird dibuat oleh Dong Nguyen, pembangun Vietnam yang bekerja dengan nama .GEARS. Dia mengeluarkannya pada Mei 2013, dan selama berbulan-bulan hampir tiada siapa yang perasan. Kemudian, pada awal 2014, ia melonjak ke puncak carta percuma: dilaporkan dimuat turun lebih 50 juta kali, dan pada kemuncaknya dikatakan menjana kira-kira $50,000 sehari daripada iklan.",
+        "Pada Februari 2014, di puncak kemasyhurannya, Nguyen menurunkan permainan itu dan berkata kejayaannya sudah keterlaluan. Tindakan itu menjadikannya lebih terkenal: telefon yang masih memasang permainan itu diiklankan untuk dijual, dan gelombang tiruan memenuhi gedung aplikasi. Versi di sini idea yang sama, percuma dalam pelayar anda: satu ketikan, seekor burung dan paip yang tidak memaafkan."
+      ]
+    },
+    {
+      "h": "Petua terbang lebih jauh",
+      "ol": [
+        "Kepak dengan rentak yang sekata, bukan ketikan melulu. Ketikan pendek dan rata mengekalkan burung dekat bahagian tengah celah.",
+        "Sasarkan tengah celah, bukan bahagian atasnya. Jika terbang terlalu rapat dengan paip atas, kepakan seterusnya akan melanggarnya.",
+        "Lihat paip seterusnya, bukan burung. Jari anda sudah tahu rentaknya; mata anda patut satu paip di hadapan.",
+        "Jangan kepak dua kali berturut-turut kecuali burung sedang jatuh. Kepakan berganda lebih kerap melanggar paip atas daripada menyelamatkan.",
+        "Di telefon, pegang peranti dengan dua tangan dan ketik dengan ibu jari. Dengan sebelah tangan, skrin bergoyang pada saat paling buruk."
+      ]
+    },
+    {
+      "h": "Lagi permainan arked",
+      "p": [
+        "Untuk satu lagi ujian refleks, lihat secepat mana anda mengetik apabila isyarat tiba dalam [[reaction-time-test]]. Jika anda lebih suka mengemudi daripada mengepak, makan telur dan jadi lebih panjang dalam klasik [[snake]]. Semua permainan pantas ada dalam [[cat:arcade|permainan arked]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Bagaimana saya membuat burung terbang?",
+          "Ketik di mana-mana di permainan, klik, atau tekan Space, anak panah atas atau W. Setiap ketikan mengepak sekali dan menaikkan burung sedikit; antara ketikan, graviti menariknya turun."
+        ],
+        [
+          "Selaju mana paip akan jadi?",
+          "Ia bermula pada kira-kira 132 piksel sesaat dan bertambah 2 piksel sesaat bagi setiap paip yang dilepasi, hingga kira-kira 200 piksel sesaat. Saiz celah tetap sama."
+        ],
+        [
+          "Berapa skor untuk mendapat pingat?",
+          "10 paip mendapat Gangsa, 20 Perak, 30 Emas, dan 40 atau lebih Platinum. Bawah 10 paip mendapat pingat Telur."
+        ],
+        [
+          "Adakah skor terbaik saya disimpan?",
+          "Ya. Penerbangan terbaik anda disimpan dalam pelayar ini pada peranti ini, dan dipaparkan di bahagian atas skrin serta pada kad mula."
+        ],
+        [
+          "Bolehkah saya menjeda permainan?",
+          "Ya. Gunakan butang jeda di atas, dan permainan juga terjeda sendiri jika anda beralih ke tab atau aplikasi lain, jadi burung tidak terhempas semasa anda tidak melihat."
+        ],
+        [
+          "Adakah ini Flappy Bird yang rasmi?",
+          "Tidak. Burung Terbang ialah permainan kami sendiri, dibuat untuk laman ini dan diilhamkan oleh genre klasik. Ia tidak berkaitan dengan atau disokong oleh pemiliknya. Flappy Bird ialah tanda dagangan pemiliknya."
+        ]
+      ],
+      "h": "Soalan"
+    }
+  ],
+  "nameNote": "Malay name chosen from general knowledge; not checked against Malay game portals."
+}

@@ -1,0 +1,141 @@
+{
+  "title": "Věž z bloků",
+  "aka": [
+    "stack",
+    "postav věž",
+    "stavění věže",
+    "skládání bloků na sebe",
+    "věžička z kostek"
+  ],
+  "seoTitle": "Věž z bloků – postav nejvyšší, zdarma online",
+  "description": "Hraj Věž z bloků zdarma: klepnutím pusť blok a stav co nejvýš. Dokonalé dopady drží šířku, jedno minutí a je konec.",
+  "tagline": "Klepni a pusť. Stav vysoko. Nemiň.",
+  "time": "1 min",
+  "lede": "Stavění věže na jedno klepnutí v tvém prohlížeči. Nad věží se houpe blok a klepnutím ho pustíš. Položíš ho rovně a věž roste, křivě a přesah se odřízne a stavíš dál na užším. S výškou bloky mění barvu, houpání zrychluje a jedno úplné minutí všechno ukončí. Naučíš se to za pět sekund a po prvním dokonalém dopadu nepřestaneš.",
+  "controls": [
+    [
+      "Klepni, klikni nebo stiskni Space",
+      "Pustit blok na věž"
+    ],
+    [
+      "Šipka dolů nebo Enter",
+      "Také pustí blok"
+    ],
+    [
+      "Tlačítko pauzy nahoře",
+      "Pozastavit hru (při přepnutí karty se pozastaví i sama)"
+    ],
+    [
+      "Tlačítko „Stavět znovu“",
+      "Začít novou věž"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Jak se hraje Věž z bloků",
+      "p": [
+        "Klepni na „Začít stavět“ a nad věží se rozhoupe blok. Pustíš ho klepnutím kamkoli, kliknutím nebo klávesou Space. Když aspoň kus dopadne na věž, zůstane tam: co přesahuje, se odřízne a spadne a věž si nechá jen to, co sedlo.",
+        "Každý položený blok je bod a velké číslice nahoře ukazují skóre. Když úplně mineš, hra končí: uvidíš počet bloků, stavitelskou hodnost a jestli padl rekord uložený na tomto zařízení."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Ovládání"
+    },
+    {
+      "h": "Dokonalé dopady a věž, která se zužuje",
+      "p": [
+        "Pusť blok skoro přesně na ten předchozí, s odchylkou pár pixelů, a dosedne jako dokonalý dopad. Zachová celou šířku věže a několik za sebou tvoří kombo se zlatým nápisem „PERFEKTNÍ“. Čím delší řada, tím výš může věž růst.",
+        "Každý nedokonalý dopad věž ořízne: přesah zmizí a všechny další bloky jsou užší. Z věže, která začíná na 240 pixelech, může zbýt proužek, takže nejde o to pouštět rychle, ale rovně. Blok se houpe rychlostí asi 150 pixelů za sekundu a s každým položeným trochu zrychlí, až k asi 380."
+      ]
+    },
+    {
+      "h": "Hodnosti stavitele",
+      "table": {
+        "head": [
+          "Hodnost",
+          "Položené bloky"
+        ],
+        "rows": [
+          [
+            "🧱 První cihla",
+            "Méně než 5"
+          ],
+          [
+            "🏗️ Učeň stavitel",
+            "5–9"
+          ],
+          [
+            "🏢 Stavitel věží",
+            "10–19"
+          ],
+          [
+            "🌆 Tvůrce panoramat",
+            "20–29"
+          ],
+          [
+            "🏙️ Mistr věží",
+            "30–39"
+          ],
+          [
+            "👑 Šampion věží",
+            "40 nebo více"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Malá hra, která ovládla žebříčky",
+      "p": [
+        "Skládání bloků je starý arkádový nápad: u výherních automatů jako Stacker musíš včas zastavit pohyblivou řadu světel nad tou předchozí. Verze na jedno klepnutí, kterou zná většina lidí, přišla s mobilní hrou Stack od Ketchappu v roce 2016. Chtěla jedinou věc, klepnout ve správnou chvíli, a stala se jednou z nejstahovanějších her roku s desítkami kopií.",
+        "Nápad funguje, protože výsledek vidíš okamžitě: kousek vedle a přesah je pryč, přesně a blok dosedne se zlatým zábleskem. Tady je stejný nápad, zdarma v prohlížeči, s duhovou věží, která roste do nebe."
+      ]
+    },
+    {
+      "h": "Tipy, jak stavět výš",
+      "ol": [
+        "Sleduj blok, ne věž. Pusť ho, když je přesně nad předchozím, ne když dojede ke kraji.",
+        "Klepni o chviličku dřív, než je blok zarovnaný: pořád se hýbe a pozdní klepnutí mine.",
+        "Po oříznutém dopadu nespěchej. Úzká věž nic neodpustí, takže počkej, až se blok vrátí ke středu.",
+        "Jdi po dokonalých dopadech, ne po rychlosti. Drží šířku a široká věž je cennější než dva uspěchané bloky.",
+        "Na mobilu drž zařízení oběma rukama a klepej palcem. Celá hra je jedno klepnutí, tak měj prst připravený nad displejem."
+      ]
+    },
+    {
+      "h": "Další arkádové hry",
+      "p": [
+        "Další klasika na jedno klepnutí: proveď ptáčka mezi trubkami ve hře [[flying-bird]]. Pokud radši čistíš plochu, než stavíš, posouvej drahokamy a jdi si pro 2048 ve hře [[2048]]. Všechny rychlé hry najdeš v kategorii [[cat:arcade|arkádové hry]]."
+      ]
+    },
+    {
+      "h": "Otázky",
+      "faq": [
+        [
+          "Jak pustím blok?",
+          "Klepni kamkoli do hry, klikni nebo stiskni Space, šipku dolů či Enter. Každé klepnutí pustí blok jednou."
+        ],
+        [
+          "Co když blok přesahuje?",
+          "Přesah se odřízne a spadne. Věž si nechá jen to, co sedlo, takže se s každým nepřesným dopadem zúží."
+        ],
+        [
+          "Co je dokonalý dopad?",
+          "Když blok dopadne skoro přesně na předchozí, s odchylkou pár pixelů. Dosedne, zachová celou šířku a zvýší kombo."
+        ],
+        [
+          "Houpe se blok časem rychleji?",
+          "Ano. Začíná asi na 150 pixelech za sekundu a s každým položeným trochu zrychlí, až k asi 380."
+        ],
+        [
+          "Ukládá se moje nejvyšší věž?",
+          "Ano. Nejlepší věž se ukládá v tomto prohlížeči na tomto zařízení. Vidíš ji nahoře na obrazovce i na úvodní kartě."
+        ],
+        [
+          "Dá se hra pozastavit?",
+          "Ano. Klepni nahoře na tlačítko pauzy. Hra se pozastaví i sama, když přepneš kartu nebo aplikaci, takže blok nespadne, když se nedíváš."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Czech name chosen from general knowledge; not checked against Czech game portals."
+}

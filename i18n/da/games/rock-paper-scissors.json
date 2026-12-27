@@ -1,0 +1,78 @@
+{
+  "title": "Sten saks papir",
+  "aka": [
+    "sten saks papir online",
+    "sten papir saks",
+    "saks papir sten",
+    "rps",
+    "rock paper scissors"
+  ],
+  "seoTitle": "Sten saks papir – Spil online mod computeren",
+  "description": "Spil Sten saks papir online mod en computer, der lærer dine mønstre, eller med en ven online eller på samme enhed. Gratis, ingen download.",
+  "tagline": "Kan du snyde en computer, der lærer?",
+  "time": "1–3 min",
+  "lede": "Sten saks papir mod en computer, der kan lære dine vaner. Spil uendelige runder eller bedst af flere, eller giv enheden til en ven.",
+  "controls": [
+    [
+      "R, P eller S",
+      "Spil Sten, Papir eller Saks"
+    ],
+    [
+      "Klik eller tryk",
+      "Vælg et træk"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Regler",
+      "p": [
+        "Du og modstanderen vælger hver især Sten, Saks eller Papir, og så vises begge hænder. Sten knuser Saks, Saks klipper Papir, og Papir pakker Sten ind. Samme valg to gange er uafgjort.",
+        "Spil uendelige runder, eller vælg Bedst af 3 eller Bedst af 5 i indstillingerne. Mod computeren tælles din sejrsstribe og din længste stribe."
+      ]
+    },
+    {
+      "h": "Styring",
+      "controls": true
+    },
+    {
+      "h": "Sådan vælger computeren",
+      "dl": [
+        [
+          "Let",
+          "Vælger helt tilfældigt, så alle træk er lige sandsynlige."
+        ],
+        [
+          "Normal",
+          "Lægger efter et par runder mærke til det træk, du bruger mest, og spiller tit det, der slår det."
+        ],
+        [
+          "Svær",
+          "Husker, hvad du plejer at spille efter dine sidste ét eller to træk, og svarer på det. Den blander lidt tilfældighed ind, så den heller ikke selv er forudsigelig."
+        ]
+      ],
+      "p": [
+        "Undgå mønstre, hvis du vil slå Svær. At gentage efter en sejr eller altid skifte til det træk, der ville have slået dit forrige, er de vaner, den lærer hurtigst."
+      ]
+    },
+    {
+      "h": "Spil med en ven",
+      "p": [
+        "For at spille online trykker du på Spil online og sender linket til din ven. I vælger begge et træk, og ingen af jer kan se den andens valg, før begge har valgt. Så vises begge hænder på én gang, og stillingen tælles for jer begge.",
+        "For at dele én enhed vælger du 2 spillere i indstillingerne. Spiller 1 trykker på et træk, som holdes skjult. Så vælger spiller 2, og begge hænder vises på én gang."
+      ]
+    },
+    {
+      "h": "Hvor det kommer fra",
+      "p": [
+        "Den slags håndspil er blevet spillet i Østasien i århundreder. Den version, det meste af verden kender, bredte sig fra Japan, hvor den hedder janken, i løbet af det 20. århundrede. I dag bruges den overalt til at afgøre hurtige beslutninger."
+      ]
+    },
+    {
+      "h": "Flere spil at prøve",
+      "p": [
+        "Kan du lide at være klogere end computeren, er et spil [[tic-tac-toe]] det naturlige næste skridt. Vil du have en ren test af fart, så se, hvor hurtigt du reagerer i [[reaction-time-test]]. Der er flere spil for to under [[cat:two-player|spil for 2 spillere]]."
+      ]
+    }
+  ],
+  "nameNote": "Danish name chosen from general knowledge; not checked against Danish game portals."
+}

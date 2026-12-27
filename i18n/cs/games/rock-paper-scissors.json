@@ -1,0 +1,77 @@
+{
+  "title": "Kámen, nůžky, papír",
+  "aka": [
+    "kámen nůžky papír online",
+    "střihat",
+    "rock paper scissors",
+    "kámen nůžky papír pro dva"
+  ],
+  "seoTitle": "Kámen, nůžky, papír – online nebo proti počítači",
+  "description": "Hraj Kámen, nůžky, papír proti počítači, který se učí tvoje zvyky, nebo s kamarádem, online či na jednom zařízení. Zdarma.",
+  "tagline": "Přelstíš počítač, který se učí?",
+  "time": "1–3 min",
+  "lede": "Kámen, nůžky, papír proti počítači, který se dokáže naučit tvoje zvyky. Hraj kola bez konce, zápas na více výher, nebo předej zařízení kamarádovi.",
+  "controls": [
+    [
+      "R, P nebo S",
+      "Kámen, papír nebo nůžky"
+    ],
+    [
+      "Kliknutí nebo klepnutí",
+      "Vybrat tah"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Pravidla",
+      "p": [
+        "Ty i soupeř vyberete kámen, nůžky nebo papír a potom oba ukážete. Kámen ztupí nůžky, nůžky stříhají papír a papír obalí kámen. Stejná volba je remíza.",
+        "Hraj kola bez konce, nebo v možnostech vyber zápas na 2 výhry ze 3 či 3 výhry z 5. Proti počítači se počítá aktuální i nejdelší série výher."
+      ]
+    },
+    {
+      "h": "Ovládání",
+      "controls": true
+    },
+    {
+      "h": "Jak vybírá počítač",
+      "dl": [
+        [
+          "Lehká",
+          "Vybírá úplně náhodně, takže každý tah je stejně pravděpodobný."
+        ],
+        [
+          "Normální",
+          "Po pár kolech si všimne, co ukazuješ nejčastěji, a často odpoví tahem, který to porazí."
+        ],
+        [
+          "Těžká",
+          "Pamatuje si, co většinou ukazuješ po posledním jednom nebo dvou tazích, a hraje proti tomu. Trocha náhody brání tomu, aby se dal sám předvídat."
+        ]
+      ],
+      "p": [
+        "Na těžké úrovni ho porazíš, když se vyhneš vzorcům. Opakovat tah po výhře nebo vždycky přejít na ten, který by porazil předchozí, jsou zvyky, které se naučí nejrychleji."
+      ]
+    },
+    {
+      "h": "Hra s kamarádem",
+      "p": [
+        "Pro hru online klepni na „Hrát online“ a pošli kamarádovi odkaz. Oba vybíráte a volbu toho druhého neuvidíte, dokud nevyberete oba. Potom se obě ruce ukážou najednou a skóre se počítá pro oba.",
+        "Pro hru na jednom zařízení vyber v možnostech „2 hráči“. Hráč 1 klepne na tah, který zůstane skrytý. Potom vybere hráč 2 a obě ruce se ukážou najednou."
+      ]
+    },
+    {
+      "h": "Odkud hra pochází",
+      "p": [
+        "Podobné hry rukama se ve východní Asii hrají už několik století. Verze, kterou zná většina světa, se ve 20. století rozšířila z Japonska, kde se jí říká janken. Dnes se s ní všude rychle rozhodují malé spory."
+      ]
+    },
+    {
+      "h": "Další hry na zkoušku",
+      "p": [
+        "Pokud tě baví přelstít počítač, přirozený další krok je [[tic-tac-toe]]. Pro čistou rychlost zjisti, jak reaguješ, ve hře [[reaction-time-test]]. Další hry pro dva lidi najdeš v kategorii [[cat:two-player|hry pro 2]]."
+      ]
+    }
+  ],
+  "nameNote": "\"Kámen, nůžky, papír\" is the everyday Czech name. From general knowledge, not checked online."
+}

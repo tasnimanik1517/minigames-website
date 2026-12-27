@@ -1,0 +1,178 @@
+{
+  "title": "Bubliny",
+  "aka": [
+    "bubble shooter",
+    "střílení bublin",
+    "hra bubliny",
+    "barevné kuličky",
+    "bubble pop"
+  ],
+  "seoTitle": "Bubliny – střílej a spojuj, zdarma online",
+  "description": "Hraj Bubliny zdarma: miř, spoj tři nebo více bublin stejné barvy a vyčisti plochu, než překročí červenou čáru.",
+  "tagline": "Miř. Střílej. Tři a víc musí prasknout, než spadne strop.",
+  "time": "2 min",
+  "lede": "Pohodová klasika v tvém prohlížeči. Nahoře visí plocha lesklých barevných bublin a dole čeká nabité dělo. Miř, střílej a spoj tři nebo více stejné barvy, ať prasknou; ty, které zůstanou bez opory, spadnou za body navíc. Vyčisti celou plochu a postoupíš do další úrovně, ale pozor: po několika výstřelech bez prasknutí strop klesne o řadu blíž k červené čáře.",
+  "controls": [
+    [
+      "Táhnout po ploše nebo hýbat myší",
+      "Mířit dělem"
+    ],
+    [
+      "Zvednout prst, kliknout nebo stisknout Space",
+      "Vystřelit bublinu"
+    ],
+    [
+      "Šipka vlevo / vpravo",
+      "Také míří dělem"
+    ],
+    [
+      "Tlačítko STŘÍLET dole",
+      "Výstřel na mobilu"
+    ],
+    [
+      "Tlačítko pauzy nahoře",
+      "Pozastavit hru (při přepnutí karty se pozastaví i sama)"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Jak se hrají Bubliny",
+      "p": [
+        "Klepni na „Začít střílet“ a objeví se plocha barevných bublin o pěti řadách. Pohybem prstu nebo myši miř: tečkovaná čára ukazuje dráhu bubliny i s jedním odrazem od boční stěny. Puštěním vystřelíš. Bublina se přilepí tam, kde se plochy dotkne.",
+        "Spoj tři nebo více bublin stejné barvy a prasknou, každá za 10 bodů. Bubliny, nad kterými už nic není, také spadnou, každá za 10 bodů. Vyčištěním celé plochy úroveň dokončíš: dostaneš bonus a novou, o něco hlubší plochu a od třetí úrovně i pátou barvu. Každých šest výstřelů bez prasknutí ale sníží strop o řadu, a když červenou čáru překročí jediná bublina, hra končí."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Ovládání"
+    },
+    {
+      "h": "Body a úrovně",
+      "p": [
+        "Každá prasklá bublina dává 10 bodů a skupina pěti a více přidá bonus dalších 50 bodů. Bubliny, které spadnou bez opory, dávají také po 10, takže přesný výstřel, který odřízne celý hrozen, může vynést mnohem víc než tři prasklé.",
+        "Dokončená úroveň dává 150 bodů plus 50 za každou úroveň, takže bonus první úrovně je 200. První úroveň začíná s pěti řadami a čtyřmi barvami, třetí přidá šestou řadu a pátou barvu, fialovou. Strop klesá po každých šesti výstřelech bez prasknutí, takže pravidelné trefy drží plochu nahoře."
+      ],
+      "table": {
+        "head": [
+          "Co se stalo",
+          "Body"
+        ],
+        "rows": [
+          [
+            "Jedna prasklá bublina",
+            "10"
+          ],
+          [
+            "Skupina pěti a více",
+            "Bonus 50"
+          ],
+          [
+            "Jedna spadlá bublina",
+            "10"
+          ],
+          [
+            "Bonus za úroveň",
+            "150 + 50 za úroveň"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Odznaky za bubliny",
+      "table": {
+        "head": [
+          "Odznak",
+          "Body"
+        ],
+        "rows": [
+          [
+            "🫧 První lupnutí",
+            "Méně než 100"
+          ],
+          [
+            "🎯 Ostrostřelec",
+            "100–249"
+          ],
+          [
+            "💥 Znalec bublin",
+            "250–499"
+          ],
+          [
+            "🌈 Mistr bublin",
+            "500–899"
+          ],
+          [
+            "🏆 Čistič plochy",
+            "900–1 499"
+          ],
+          [
+            "👑 Šampion bublin",
+            "1 500 nebo více"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Z herny do prohlížeče",
+      "p": [
+        "Střílečky s bublinami začaly hrou Puzzle Bobble, kterou Taito vydalo v roce 1994 a mimo Japonsko je známá jako Bust-A-Move. Dva dráčci stříleli barevné bubliny do plochy a tři stejné praskly, stejné pravidlo jako tady. Dráčci Bub a Bob už byli slavní z Bubble Bobble, arkády Taito z roku 1986, kde chytali nepřátele do bublin a nechávali je prasknout.",
+        "O deset let později se nápad dostal na internet a jednoduchá střílečka s mířením myší se stala jednou z nejhranějších pohodových her po roce 2000. Bez životů, bez časomíry, jen miř a střílej. Recept se od té doby skoro nezměnil, protože nemusel. Tahle verze drží klasická pravidla: na začátku čtyři barvy, pátá od třetí úrovně a strop, který klesá, když se přestaneš trefovat."
+      ]
+    },
+    {
+      "h": "Tipy, jak jich prasknout víc",
+      "ol": [
+        "Miř na bubliny, na kterých visí celý hrozen. Když prasknou, všechno bez opory spadne a spadlé bubliny dávají stejně bodů jako prasklé.",
+        "Využívej stěny. Bublina se jednou odrazí od boční stěny, takže výstřel pod úhlem dosáhne na barvu schovanou za sloupcem.",
+        "Sleduj tečkovanou čáru. Ukazuje odraz a končí tam, kde se bublina zastaví, takže si těžký výstřel můžeš předem ověřit.",
+        "Plánuj barvy. Dělo vždy nabíjí barvu, která je ještě na ploše, a další bublina je vidět vedle. Mysli dva výstřely dopředu, ne jeden.",
+        "Když to jde, odstraň jednu barvu úplně. Čím méně barev na ploše, tím častěji dělo nabije tu, kterou potřebuješ.",
+        "Na mobilu miř jedním palcem a druhým mačkej STŘÍLET. Dělo jde za prstem, takže můžeš míření opravit až do chvíle výstřelu."
+      ]
+    },
+    {
+      "h": "Další arkádové hry",
+      "p": [
+        "Další klasika, od které se neodtrhneš: rozbij zeď ve hře [[brick-breaker]] nebo krájej ovoce ve hře [[fruit-slice]]. Pokud chceš místo mušky prověřit paměť, zkus hru [[simon-says]]. Všechny rychlé hry najdeš v kategorii [[cat:arcade|arkádové hry]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Kolik bublin musím spojit?",
+          "Tři nebo více stejné barvy, které se dotýkají. Dvě neprasknou, bublina se jen přilepí k ploše."
+        ],
+        [
+          "Co se stane s bublinami bez opory?",
+          "Spadnou. Každá bublina, která už není spojená se stropem, hned po výstřelu spadne z plochy a dá 10 bodů."
+        ],
+        [
+          "Kdy klesá strop?",
+          "Po každých šesti výstřelech, které nic nerozbily. Povedený výstřel počítadlo vynuluje, takže pravidelné trefy drží plochu nahoře. Odpočet vidíš nahoře u nápisu „Klesne za“."
+        ],
+        [
+          "Dá se střílet odrazem od stěn?",
+          "Ano. Bublina se jednou odrazí od levé nebo pravé stěny a tečkovaná čára to ukáže, takže dosáhneš na barvy za jinými bublinami."
+        ],
+        [
+          "Co když bubliny překročí červenou čáru?",
+          "Hra okamžitě končí. Červená tečkovaná čára dole je poslední hranice: stačí jediný dotyk, i kdyby ti do konce úrovně chyběl kousek."
+        ],
+        [
+          "Kolik je tam barev?",
+          "Na začátku čtyři: červená, modrá, zelená a žlutá. Od třetí úrovně přibude pátá, fialová, a plocha začíná o řadu hlubší."
+        ],
+        [
+          "Uloží se můj nejlepší výsledek?",
+          "Ano. Nejlepší výsledek se ukládá v tomto prohlížeči na tomto zařízení a vidíš ho nahoře na obrazovce i na úvodní kartě."
+        ],
+        [
+          "Je to oficiální hra Bubble Shooter?",
+          "Ne. Bubliny jsou naše vlastní hra, vytvořená pro tento web v duchu klasického žánru. Nemá nic společného s vlastníky originálu a ti ji neschválili. Bubble Shooter je ochranná známka svého vlastníka."
+        ]
+      ],
+      "h": "Otázky"
+    }
+  ],
+  "nameNote": "Czech name chosen from general knowledge; not checked against Czech game portals."
+}

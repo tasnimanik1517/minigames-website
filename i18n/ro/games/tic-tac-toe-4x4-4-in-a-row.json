@@ -1,0 +1,111 @@
+{
+  "title": "X și 0 4x4",
+  "aka": [
+    "x și 0 patru pe patru",
+    "x și 0 mare",
+    "x și 0 patru în linie",
+    "tic tac toe 4x4",
+    "x și zero 4x4"
+  ],
+  "seoTitle": "X și 0 4x4 – patru în linie, gratis online",
+  "description": "Joacă X și 0 4x4 gratis. Pe o tablă mai mare, de 4×4, câștigă patru în linie. Cu calculatorul sau cu un prieten, online ori pe același ecran.",
+  "tagline": "O tablă mai mare. Câștigă patru în linie.",
+  "time": "1 min",
+  "lede": "X și 0 pe o tablă 4×4, unde îți trebuie patru în linie ca să câștigi. Jocul clasic ([[tic-tac-toe]]) se termină între jucători buni inevitabil la egalitate, iar pe o tablă mai mare e loc pentru atacuri adevărate, capcane și reveniri.",
+  "controls": [
+    [
+      "Clic sau atingere",
+      "Pune semnul"
+    ],
+    [
+      "Săgeți, apoi Enter",
+      "Treci de la un pătrat la altul și pune semnul"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Reguli",
+      "p": [
+        "Jucătorii își pun pe rând semnul, X sau O, pe o tablă 4×4. Câștigă primul care face patru în linie pe orizontală, pe verticală sau pe diagonală. Sunt doar zece linii câștigătoare: patru rânduri, patru coloane și cele două diagonale lungi. Dacă toate cele șaisprezece pătrate se umplu fără patru în linie, runda e remiză.",
+        "În această versiune ești X împotriva calculatorului. Prima mutare se schimbă la fiecare rundă, așa că uneori începe calculatorul."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Comenzi"
+    },
+    {
+      "h": "Cum se joacă tabla mai mare",
+      "ol": [
+        "Victorie: dacă ai trei în linie și al patrulea pătrat e liber, ocupă-l.",
+        "Blocaj: dacă adversarul are trei în linie, ocupă al patrulea pătrat. La mutarea aceea nimic altceva nu contează.",
+        "Ocupă pătratele aflate pe trei linii: cele patru din centru și cele patru din colțuri fac parte fiecare din trei dintre cele zece linii. Cele de pe margine doar din două.",
+        "Construiește o amenințare dublă: caută mutarea care îți dă trei în linie pe două linii deodată. Se poate bloca doar una.",
+        "Numără din timp diagonalele. Sunt doar două, iar o diagonală care se umple pe tăcute e ușor de scăpat din vedere."
+      ],
+      "p": [
+        "Pe o tablă 3×3 jocul perfect se termină mereu la egalitate. Pe 4×4 o singură greșeală nu e fatală, dar trei în linie cu al patrulea pătrat liber sunt o amenințare la care trebuie să răspunzi imediat. Câteva obiceiuri câștigă aici:"
+      ]
+    },
+    {
+      "dl": [
+        [
+          "Ușor",
+          "Mai mult la întâmplare. Uneori vede o mutare câștigătoare și rareori îți blochează linia. Bun ca să te obișnuiești cu tabla mai mare."
+        ],
+        [
+          "Mediu",
+          "Câștigă când vede ocazia și de obicei îți blochează liniile, dar privește doar câteva mutări înainte, deci poate fi prins cu o amenințare dublă."
+        ],
+        [
+          "Greu",
+          "Înainte de fiecare mutare trece prin mii de poziții, într-o limită strictă de timp. E foarte puternic, dar pe 4×4 nu e perfect ca la versiunea 3×3, deci poate fi bătut."
+        ]
+      ],
+      "h": "Niveluri de dificultate"
+    },
+    {
+      "h": "De ce patru în linie?",
+      "p": [
+        "Trei în linie pe tabla mică e un joc rezolvat: doi jucători atenți termină mereu la egalitate. Patru în linie pe o tablă 4×4 păstrează regulile simple, dar dă spațiu, cam cum a făcut Connect Four (1974) pentru jocurile cu discuri și Qubic, jocul 4×4×4 cu patru în linie din anii 1960.",
+        "Dacă preferi originalul, jocul clasic 3×3 este [[tic-tac-toe]]."
+      ]
+    },
+    {
+      "h": "Alte jocuri de încercat",
+      "p": [
+        "Începe cu originalul, [[tic-tac-toe]], sau joacă cu un prieten pe același ecran [[rock-paper-scissors]] ori [[memory-match]]. Mai multe jocuri pentru două persoane găsești la [[cat:two-player|jocuri în 2]], iar provocări pentru minte la [[cat:strategy|jocuri de strategie]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Cum câștigi la X și 0 4x4?",
+          "Pune patru semne de-ale tale în linie, pe orizontală, pe verticală sau pe diagonală. Tabla are zece linii câștigătoare: patru rânduri, patru coloane și cele două diagonale lungi. Dacă toate cele șaisprezece pătrate se umplu fără patru în linie, runda e remiză."
+        ],
+        [
+          "Ce e tabla 4x4 la X și 0?",
+          "O grilă 4×4 cu șaisprezece pătrate, cu șapte mai multe decât clasica 3×3. Ca să câștigi îți trebuie patru semne în linie, nu trei, deci e loc pentru atacuri adevărate, capcane și reveniri."
+        ],
+        [
+          "Prin ce diferă de X și 0 obișnuit?",
+          "Tabla e 4×4 în loc de 3×3, iar ca să câștigi îți trebuie patru semne în linie, nu trei. Restul (mutările, remizele, modurile) e la fel."
+        ],
+        [
+          "Cum joc cu un prieten?",
+          "În două feluri. Ca să jucați online, apasă „Joacă online” sub tablă și trimite-i prietenului linkul: jocul pornește imediat ce îl deschide, iar apoi puteți juca rundă după rundă. Ca să jucați pe un singur dispozitiv, deschide opțiunile și alege „2 jucători”. X începe, apoi O."
+        ],
+        [
+          "Se poate câștiga la nivelul greu?",
+          "Da. Pe tabla mare calculatorul caută cât de adânc îi permite timpul, nu rezolvă tot jocul, deci o amenințare dublă bine construită îl poate învinge. Pe tabla 3×3 nivelul greu nu pierde niciodată."
+        ],
+        [
+          "Se salvează scorul?",
+          "Da. Victoriile, înfrângerile și remizele se numără pe dispozitivul tău, separat pentru fiecare mod și dificultate."
+        ]
+      ],
+      "h": "Întrebări"
+    }
+  ],
+  "nameNote": "Romanian name chosen from general knowledge; not checked against Romanian game portals."
+}

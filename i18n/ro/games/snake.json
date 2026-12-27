@@ -1,0 +1,112 @@
+{
+  "title": "Șarpele",
+  "aka": [
+    "snake",
+    "jocul șarpele",
+    "snake nokia",
+    "șarpele online",
+    "șarpe clasic"
+  ],
+  "seoTitle": "Șarpele – jocul clasic, gratis online",
+  "description": "Joacă Șarpele gratis: un șarpe realist într-o poiană. Mănâncă ouă, crește și depășește-ți recordul cu degetul sau cu săgețile. Fără descărcare.",
+  "tagline": "Mănâncă ouă, crește și nu-ți mușca propria coadă.",
+  "time": "1–5 min",
+  "lede": "Clasicul joc cu șarpele, cu un șarpe realist în locul lui firesc: o poiană cu iarbă, mărginită de pietre. Glisează sau folosește săgețile, mănâncă ouă și vezi cum fiecare îi trece prin corp. Recordul se salvează pe dispozitivul tău.",
+  "controls": [
+    [
+      "Săgeți sau WASD",
+      "Condu șarpele"
+    ],
+    [
+      "Atingere sau glisare",
+      "Condu pe telefon sau tabletă"
+    ],
+    [
+      "Space sau P",
+      "Pauză și continuare"
+    ],
+    [
+      "Enter",
+      "Începe un joc nou"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cum se joacă Șarpele",
+      "p": [
+        "Condu șarpele la ou. Fiecare ou aduce un punct și face șarpele cu un segment mai lung, iar ce a înghițit se vede cum îi trece prin corp.",
+        "Șarpele nu se oprește niciodată și devine puțin mai rapid la fiecare ou. Jocul se termină când se lovește de pietrele de pe margine sau de propriul corp."
+      ]
+    },
+    {
+      "h": "Comenzi",
+      "controls": true
+    },
+    {
+      "h": "Clasic sau fără ziduri?",
+      "dl": [
+        [
+          "Clasic",
+          "Terenul e mărginit de pietre. Le atingi și jocul s-a terminat. Așa s-a jucat de la început."
+        ],
+        [
+          "Fără ziduri",
+          "În locul pietrelor e iarbă înaltă. Ieși printr-o parte și intri prin cealaltă, deci te poate opri doar propria coadă. Un mod bun ca să înveți cursele lungi."
+        ]
+      ],
+      "p": [
+        "Fiecare mod are recordul lui, deci le poți încerca pe amândouă fără să pierzi nimic."
+      ]
+    },
+    {
+      "h": "Oul de aur",
+      "p": [
+        "Tot al șaptelea ou aduce unul de aur, cu un inel în jur. Inelul se topește în vreo cinci secunde. Ajungi la timp și primești 5 puncte bonus. Oul de aur nu lungește șarpele, deci merită un ocol chiar și când terenul e plin."
+      ]
+    },
+    {
+      "h": "Sfaturi pentru un scor mai bun",
+      "ul": [
+        "Plănuiește virajele cu câteva pătrate înainte. La viteză maximă reacționezi cu întârziere, deci pregătește-le din timp.",
+        "Când șarpele e lung, mergi în bucle ordonate de-a lungul marginilor. Așa mijlocul rămâne liber pentru oul următor.",
+        "Înainte să intri într-un loc strâmt, asigură-te că ai pe unde ieși.",
+        "Poți apăsa repede două direcții, de exemplu sus și apoi dreapta, ca să întorci scurt. Jocul le ține minte pe amândouă.",
+        "Dacă ai nevoie de o pauză, apasă Space. Jocul se oprește și singur când schimbi fila."
+      ]
+    },
+    {
+      "h": "De unde vine Șarpele",
+      "p": [
+        "Ideea vine din jocul arcade Blockade, din 1976. Șarpele a devenit un hit mondial în 1997, când Nokia l-a pus pe telefoanele sale, iar de atunci e jocul preferat pentru câteva minute libere."
+      ]
+    },
+    {
+      "h": "Alte jocuri de încercat",
+      "p": [
+        "Îți plac jocurile de reflexe? Vezi cât de rapid ești în [[reaction-time-test]] sau încearcă o provocare mai calmă, [[block-puzzle]]. Mai multe jocuri rapide găsești la [[cat:arcade|jocuri arcade]] și [[cat:classic|jocuri clasice]]."
+      ]
+    },
+    {
+      "h": "Întrebări",
+      "faq": [
+        [
+          "Pot juca Șarpele pe telefon?",
+          "Da. Atinge terenul în partea în care vrei să mergi sau glisează oriunde ca să virezi. Funcționează în orice browser mobil modern."
+        ],
+        [
+          "De ce ouă și nu mere?",
+          "Șerpii adevărați nu mănâncă fructe, dar mulți mănâncă ouă. Jocul se petrece în mediul lor natural, deci și mâncarea se potrivește."
+        ],
+        [
+          "Se salvează recordul meu?",
+          "Recordul se salvează în browser, pe acest dispozitiv, separat pentru fiecare mod. Dacă ștergi datele browserului, dispare."
+        ],
+        [
+          "Trebuie să descarc ceva?",
+          "Nu. Jocul rulează în browser, fără instalare și fără cont."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "\"Șarpele\" is the everyday Romanian name; \"snake\" is kept as an aka. From general knowledge, not checked online."
+}

@@ -5,7 +5,8 @@
  * for the game's own page. The words come from "online" in games/<slug>/meta.json and
  * i18n/<code>/games/<slug>.json; run this again after changing them.
  *   npm i --no-save @fontsource/poppins @fontsource/noto-sans @fontsource/baloo-da-2 @fontsource/baloo-2 \
- *     @fontsource/noto-sans-arabic @fontsource/noto-sans-jp
+ *     @fontsource/noto-sans-arabic @fontsource/noto-sans-jp @fontsource/noto-sans-kr @fontsource/noto-sans-sc \
+ *     @fontsource/noto-sans-tc @fontsource/noto-sans-thai
  *   node tools/online-cards.mjs [code ...]
  * FONT_DIR points at another node_modules folder that holds the fonts. */
 import fs from 'node:fs';
@@ -24,7 +25,7 @@ const rj = p => JSON.parse(fs.readFileSync(path.join(ROOT, p), 'utf8'));
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
 
 // Poppins has Latin letters only; each other script gets a rounded, friendly face of its own.
-const FACE = { bn: 'Baloo Da 2', hi: 'Baloo 2', ar: 'Noto Sans Arabic', ur: 'Noto Sans Arabic', fa: 'Noto Sans Arabic', ja: 'Noto Sans JP', ru: 'Noto Sans', uk: 'Noto Sans', el: 'Noto Sans', vi: 'Noto Sans' };
+const FACE = { bn: 'Baloo Da 2', hi: 'Baloo 2', ar: 'Noto Sans Arabic', ur: 'Noto Sans Arabic', fa: 'Noto Sans Arabic', ja: 'Noto Sans JP', ko: 'Noto Sans KR', zh: 'Noto Sans SC', 'zh-tw': 'Noto Sans TC', th: 'Noto Sans Thai', ru: 'Noto Sans', uk: 'Noto Sans', el: 'Noto Sans', vi: 'Noto Sans' };
 const fontCss = face => [500, 700, 800].map(w => path.join(FONTS, face.toLowerCase().replace(/ /g, '-'), `${w}.css`))
   .filter(f => fs.existsSync(f)).map(f => `<link rel="stylesheet" href="${pathToFileURL(f)}">`).join('');
 
@@ -43,7 +44,7 @@ function card(L, g, board) {
 .panel{position:absolute;inset-block:0;inset-inline-start:0;width:610px;padding:46px 0 46px;padding-inline-start:56px;display:flex;flex-direction:column}
 .brand{display:flex;align-items:center;gap:13px;font:700 25px Poppins,sans-serif;direction:ltr;align-self:flex-start}
 .mid{margin-block:auto;display:grid;gap:18px}
-h1{margin:0;font-weight:800;line-height:${/^(Poppins|Noto Sans)$/.test(f) ? 1.08 : 1.2};letter-spacing:${f === 'Poppins' ? '-.02em' : 0};text-wrap:balance;word-break:${L.code === 'ja' ? 'auto-phrase' : 'normal'}}
+h1{margin:0;font-weight:800;line-height:${/^(Poppins|Noto Sans)$/.test(f) ? 1.08 : 1.2};letter-spacing:${f === 'Poppins' ? '-.02em' : 0};text-wrap:balance;word-break:${L.code === 'ja' ? 'auto-phrase' : L.code === 'ko' ? 'keep-all' : 'normal'}}
 p{margin:0;font-size:25px;font-weight:500;line-height:1.4;color:rgba(255,255,255,.9);max-width:520px}
 .pills{display:flex;flex-wrap:wrap;gap:10px}
 .pills span{background:#FFC22E;color:#2b1d00;font-weight:700;font-size:22px;line-height:1.3;padding:9px 19px;border-radius:999px;white-space:nowrap}

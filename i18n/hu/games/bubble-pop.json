@@ -1,0 +1,178 @@
+{
+  "title": "Buborékpukkasztó",
+  "aka": [
+    "bubble shooter",
+    "buboréklövő",
+    "buborékos játék",
+    "bubble shooter magyar",
+    "golyós lövöldözős játék"
+  ],
+  "seoTitle": "Buborékpukkasztó – Ingyenes buboréklövő játék online",
+  "description": "Játssz ingyen a Buborékpukkasztóval: célozz az ágyúval, pukkassz ki három vagy több egyforma színt, és tisztítsd le a táblát a piros vonal előtt.",
+  "tagline": "Célozz. Lőj. Pukkassz ki hármat vagy többet, mielőtt leér a tábla.",
+  "time": "2 perc",
+  "lede": "A laza klasszikus a böngésződben. Fényes, színes buborékokkal teli tábla lóg a képernyő tetejéről, alul pedig ott az ágyúd, töltve. Célozz, lőj, és hozz össze három vagy több egyforma színt, hogy kipukkadjanak. A lógva maradt buborékok bónuszpontokért lehullanak. Tisztítsd le az egész táblát a következő szinthez, de vigyázz: néhány olyan lövés után, amely semmit sem pukkaszt ki, a plafon egy sorral közelebb süllyed a piros vonalhoz.",
+  "controls": [
+    [
+      "Húzz a táblán, vagy mozgasd az egeret",
+      "Célzás az ágyúval"
+    ],
+    [
+      "Engedd fel az ujjad, kattints, vagy nyomj Space-t",
+      "Buborék kilövése"
+    ],
+    [
+      "Balra / jobbra nyíl",
+      "Így is célozhatsz"
+    ],
+    [
+      "LŐJ gomb alul",
+      "Lövés telefonon"
+    ],
+    [
+      "Szünet gomb felül",
+      "Játék szüneteltetése (lapváltáskor magától is megáll)"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Hogyan kell játszani a Buborékpukkasztóval",
+      "p": [
+        "Nyomd meg az „Indulhat a pukkasztás” gombot, és megjelenik egy öt sor mély tábla színes buborékokkal. Húzd az ujjad vagy az egeret a táblán a célzáshoz. Pontozott vonal mutatja, merre repül a buborék, az oldalfalról való egy visszapattanással együtt. Aztán engedd fel a lövéshez. A buborék ott tapad meg, ahová érkezik.",
+        "Hozz össze három vagy több egyforma színű buborékot, és darabonként 10 pontért kipukkadnak. Amelyek fölött nem marad semmi, azok is lehullanak, szintén darabonként 10 pontért. Tisztítsd le az összes buborékot a szint végéhez: bónuszt kapsz, és új tábla jön, kicsit mélyebb, a harmadik szinttől pedig ötödik színnel. De minden hatodik lövés, amely semmit sem pukkaszt ki, egy sorral lejjebb viszi a plafont, és ha bármelyik buborék átlépi a piros vonalat, a játéknak vége."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Irányítás"
+    },
+    {
+      "h": "Pontok és szintek",
+      "p": [
+        "Minden kipukkasztott buborék 10 pontot ér, az öt vagy több buborékból álló csoport pedig még 50 pont bónuszt. A támasz nélkül maradt, lehulló buborékok szintén 10 pontot érnek egyenként, így egy jól elhelyezett lövés, amely egy egész fürtöt leválaszt, sokkal többet érhet, mint a három kipukkasztott buborék.",
+        "Egy szint letisztítása 150 pontot ér, plusz szintenként 50-et, így az első szint bónusza 200. Az első szint öt sorral és négy színnel indul, a harmadikon jön a hatodik sor és az ötödik szín, a lila. A plafon minden hatodik eredménytelen lövésnél süllyed, tehát ha folyamatosan pukkasztasz, a tábla fent marad."
+      ],
+      "table": {
+        "head": [
+          "Mi történt",
+          "Pont"
+        ],
+        "rows": [
+          [
+            "Egy kipukkasztott buborék",
+            "10"
+          ],
+          [
+            "Ötös vagy nagyobb csoport",
+            "50 bónusz"
+          ],
+          [
+            "Egy lehullott buborék",
+            "10"
+          ],
+          [
+            "Bónusz a szintért",
+            "150 + szintenként 50"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Buborékjelvények",
+      "table": {
+        "head": [
+          "Jelvény",
+          "Pont"
+        ],
+        "rows": [
+          [
+            "🫧 Első pukkanás",
+            "100 alatt"
+          ],
+          [
+            "🎯 Mesterlövész",
+            "100–249"
+          ],
+          [
+            "💥 Pukkasztóprofi",
+            "250–499"
+          ],
+          [
+            "🌈 Buborékmester",
+            "500–899"
+          ],
+          [
+            "🏆 Táblatakarító",
+            "900–1 499"
+          ],
+          [
+            "👑 Buborékbajnok",
+            "1 500 vagy több"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "A játékteremből a böngészőbe",
+      "p": [
+        "A buboréklövő játékok a Puzzle Bobble című játékkal kezdődtek, amelyet a Taito adott ki 1994-ben, Japánon kívül Bust-A-Move néven. Két kis sárkány lőtt színes buborékokat egy táblára, és három egyforma kipukkadt: ugyanaz a szabály, mint itt. A sárkányokat, Bubblunt és Bobblunt, már ismerték a Taito 1986-os Bubble Bobble című játéktermi játékából, ahol buborékba zárták az ellenségeiket, és kipukkasztották őket.",
+        "Egy évtizeddel később az ötlet a webre költözött, ahol egy egyszerű, egérrel célzós Bubble Shooter a 2000-es évek egyik legtöbbet játszott laza játéka lett. Nincs élet, nincs óra, csak célzás és pukkanás. A recept azóta alig változott, mert nem is kellett. Ez a változat megtartja a klasszikus szabályokat: négy szín az elején, a harmadik szinttől egy ötödik, és egy plafon, amely süllyed, ha nem pukkasztasz."
+      ]
+    },
+    {
+      "h": "Tippek több pukkanáshoz",
+      "ol": [
+        "Azokra a buborékokra célozz, amelyek egy egész fürtöt tartanak. Ha ezek kipukkadnak, minden lehullik, ami alattuk lóg, és a lehulló buborékok ugyanannyit érnek, mint a kipukkadók.",
+        "Használd a falakat. A buborék egyszer visszapattan az oldalfalról, így ferde lövéssel olyan színt is elérsz, amely egy oszlop mögött bújik meg.",
+        "Kövesd a pontozott vonalat. Mutatja a visszapattanást, és ott áll meg, ahová a buborék érkezik, így egy trükkös lövést előre ellenőrizhetsz.",
+        "Spórolj a színekkel. Az ágyúba mindig olyan szín kerül, amely még a táblán van, a következő buborék pedig ott látszik mellette. Két lövéssel tervezz előre, ne eggyel.",
+        "Ha lehet, tüntess el teljesen egy színt. Kevesebb színnél gyakrabban kapod azt, amire szükséged van.",
+        "Telefonon az egyik hüvelykujjaddal húzva célozz, a másikkal nyomd a LŐJ gombot. Az ágyú követi az ujjadat, így az utolsó pillanatig igazíthatsz."
+      ]
+    },
+    {
+      "h": "További ügyességi játékok",
+      "p": [
+        "Ha egy másik gyors klasszikust keresel, próbáld ki ezeket: [[brick-breaker]] vagy [[fruit-slice]]. Ha inkább a memóriádat tennéd próbára, mint a célzásodat, itt a helyed: [[simon-says]]. Az összes gyors játékot az [[cat:arcade|ügyességi játékok]] között találod."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Hány buborék kell egy pukkanáshoz?",
+          "Három vagy több egyforma színű, egymáshoz érő buborék. Egy pár nem pukkad ki, a buborék csak rátapad a táblára."
+        ],
+        [
+          "Mi lesz a lógva maradt buborékokkal?",
+          "Lehullanak. Amelyik buborék már nem kapcsolódik a plafonhoz, a lövésed után azonnal leesik, darabonként 10 pontért."
+        ],
+        [
+          "Mikor süllyed a plafon?",
+          "Minden hatodik olyan lövés után, amely semmit sem pukkaszt ki. A sikeres lövések nullázzák a számlálót, így ha folyamatosan pukkasztasz, a tábla fent marad. A visszaszámlálást felül látod: „Süllyedésig”."
+        ],
+        [
+          "Lőhetek falról visszapattintva?",
+          "Igen. A buborék egyszer visszapattan a bal vagy a jobb falról, és a pontozott célzóvonal ezt mutatja is, így más buborékok mögötti színeket is elérsz."
+        ],
+        [
+          "Mi történik, ha a buborékok átlépik a piros vonalat?",
+          "A játéknak azonnal vége. Az alsó piros szaggatott vonal az utolsó védelmi vonal: ha egy buborék hozzáér, a játék véget ér, akkor is, ha már majdnem kész voltál a szinttel."
+        ],
+        [
+          "Hány szín van?",
+          "Először négy: piros, kék, zöld és sárga. A harmadik szinttől egy ötödik is jön, a lila, és a tábla egy sorral mélyebben indul."
+        ],
+        [
+          "Elmenti a rekordomat?",
+          "Igen. A rekordodat ez a böngésző menti ezen az eszközön, és a képernyő tetején, valamint a kezdőkártyán látod."
+        ],
+        [
+          "Ez a hivatalos Bubble Shooter?",
+          "Nem. A Buborékpukkasztó a saját játékunk, ehhez az oldalhoz készült, és egy klasszikus műfaj ihlette. Nem áll kapcsolatban a tulajdonosaival, és ők nem hagyták jóvá. A Bubble Shooter a tulajdonosának védjegye."
+        ]
+      ],
+      "h": "Kérdések"
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Hungarian players name this game; not checked against Hungarian portals or search data yet."
+}

@@ -1,0 +1,137 @@
+{
+  "title": "Slå mullvaden",
+  "aka": [
+    "whack a mole",
+    "slå på mullvaden",
+    "mullvadsspel",
+    "slå mullvadar",
+    "tivolispel mullvad"
+  ],
+  "seoTitle": "Slå mullvaden – Spela tivoliklassikern gratis online",
+  "description": "Spela Slå mullvaden gratis: mullvadar tittar upp ur nio hål i 30 sekunder. Slå till innan de dyker ner och jaga rekordet medan de blir snabbare.",
+  "tagline": "Trettio sekunder. Nio hål. Hur många mullvadar hinner du slå?",
+  "time": "1 min",
+  "lede": "Tivoliklassikern, i din webbläsare. Mullvadar tittar upp ur nio hål, flinar mot dig och dyker ner igen, och du har 30 sekunder på dig att slå så många du kan. Det börjar lugnt och slutar i ett töcken: de sista sekunderna är varje mullvad uppe i mindre än en halv sekund, och två kan vara uppe samtidigt. Ditt bästa resultat sparas, så det finns alltid en mullvad till att slå.",
+  "controls": [
+    [
+      "Tryck eller klicka på en mullvad",
+      "Slå den för ett poäng"
+    ],
+    [
+      "Tryck eller klicka på ett tomt hål",
+      "Inget farligt, det räknas bara som en miss"
+    ],
+    [
+      "Pausknappen högst upp",
+      "Pausa rundan (den pausas också av sig själv om du byter flik)"
+    ],
+    [
+      "Knappen Spela igen",
+      "Starta en ny runda på 30 sekunder"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Så spelar du Slå mullvaden",
+      "p": [
+        "Tryck på Börja slå och håll ögonen på hålen. En mullvad tittar upp ur ett slumpvist hål och är uppe en kort stund, mindre än en sekund i början. Tryck eller klicka på den innan den dyker ner så får du ett poäng. Trycker du på ett tomt hål händer inget farligt: inget straff och ingen förlorad tid, det räknas bara som en miss när din träffsäkerhet räknas ut på slutet.",
+        "Rundan är 30 sekunder lång, och tiden visas högst upp på skärmen. När klockan har gått ut ser du hur många mullvadar du slog, din träffsäkerhet, hur många som kom undan och ett märke för ditt resultat. Slår du ditt rekord sparas det nya på den här enheten."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kontroller"
+    },
+    {
+      "h": "Så blir rundan snabbare",
+      "p": [
+        "I början är en mullvad uppe i ungefär 950 millisekunder, nästan en hel sekund, och det är aldrig mer än en uppe åt gången. Ju längre rundan går, desto kortare blir tiden, tills en mullvad mot slutet är uppe i mindre än 500 millisekunder med bara en kort paus innan nästa.",
+        "Efter ungefär 12 sekunder slutar mullvadarna att vänta på varandra: två kan vara uppe samtidigt i olika hål, och du får välja vilken du tar först. De sista fem sekunderna blir klockan röd och de sista tre tickar högt, så håll fingret redo och ögonen på mittenhålen, därifrån når du hörnen snabbast."
+      ]
+    },
+    {
+      "h": "Mullvadsmärken",
+      "table": {
+        "head": [
+          "Märke",
+          "Träffade mullvadar"
+        ],
+        "rows": [
+          [
+            "🌱 Grodd",
+            "Under 10"
+          ],
+          [
+            "🐾 Mullvadsspanare",
+            "10 till 14"
+          ],
+          [
+            "🔨 Händig slagare",
+            "15 till 19"
+          ],
+          [
+            "⚡ Snabba händer",
+            "20 till 24"
+          ],
+          [
+            "🏆 Mullvadsmästare",
+            "25 till 29"
+          ],
+          [
+            "👑 Mullvadsslagarnas mästare",
+            "30 eller fler"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Från tivolit till webbläsaren",
+      "p": [
+        "Spelet började som en maskin på tivoli och i arkadhallar. I Japan fanns redan i mitten av 1970-talet en maskin där man slog på mullvadar, och 1976 byggde Aaron Fechter på Creative Engineering i Florida den amerikanska versionen. Hans maskin, med en mjuk klubba och mullvadar som tittade upp ur en rad hål, spreds till tivolin och arkadhallar över hela världen.",
+        "Spelet gav engelskan ett uttryck: man säger att ett problem är som whack-a-mole när det dyker upp på ett nytt ställe så fort man har löst det på ett annat. Mullvadarna här är gjorda av pixlar i stället för maskindelar och ditt finger är klubban, men känslan är densamma som spelare har jagat sedan 1976."
+      ]
+    },
+    {
+      "h": "Tips för att slå fler mullvadar",
+      "ol": [
+        "Vila blicken på mittenhålet och håll koll på hela planen. Rörelser i kanten ser du snabbare i ögonvrån än om du stirrar på ett hål.",
+        "Håll fingret eller musen strax ovanför planen, redo att röra sig, i stället för att vila det mot skärmen eller bordet.",
+        "Rör dig rakt från hål till hål och tryck bestämt. Vilda svep går förbi mullvaden och slösar bort ögonblicket när den är uppe.",
+        "Är två mullvadar uppe, slå den som kom först: det är den som snart dyker ner.",
+        "Håll mobilen i ena handen och tryck med ett finger på den andra. En ensam tumme får för långt att sträcka sig."
+      ]
+    },
+    {
+      "h": "Fler arkadspel",
+      "p": [
+        "För ett annat test av snabba reaktioner, se hur fort du trycker när signalen kommer i [[reaction-time-test]]. Vill du hellre styra än slå, ät ägg och bli längre i klassiska [[snake]]. Alla snabba spel finns bland [[cat:arcade|arkadspelen]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Vad händer om jag trycker på ett tomt hål?",
+          "Inget farligt. Det finns inget straff och klockan går som vanligt. Trycket räknas som en miss och påverkar bara träffsäkerheten på resultatskärmen."
+        ],
+        [
+          "Hur lång är en runda?",
+          "30 sekunder. Klockan högst upp räknar ner, blir röd de sista fem sekunderna, och vid noll är rundan slut som den står."
+        ],
+        [
+          "Blir mullvadarna verkligen snabbare?",
+          "Ja. En mullvad är uppe i ungefär 950 millisekunder i början och mindre än 500 mot slutet, och efter ungefär 12 sekunder kan två vara uppe samtidigt."
+        ],
+        [
+          "Sparas mitt bästa resultat?",
+          "Ja. Ditt bästa resultat sparas i den här webbläsaren på den här enheten och visas högst upp på skärmen och på startkortet."
+        ],
+        [
+          "Kan jag pausa rundan?",
+          "Ja. Använd pausknappen högst upp. Rundan pausas också av sig själv om du byter till en annan flik eller app, så klockan går aldrig medan du tittar bort."
+        ]
+      ],
+      "h": "Frågor"
+    }
+  ],
+  "nameNote": "Swedish name chosen from general knowledge; not checked against Swedish game portals."
+}

@@ -1,0 +1,191 @@
+{
+  "title": "Blocuri căzătoare",
+  "aka": [
+    "tetris",
+    "tetris online",
+    "joacă tetris gratis",
+    "blocuri care cad",
+    "joc cu piese care cad"
+  ],
+  "seoTitle": "Blocuri căzătoare – potrivește piesele, gratis online",
+  "description": "Joacă Blocuri căzătoare gratis: mută și rotește piesele, umple linii și vânează un Quad de patru. Mai rapid la fiecare 10 linii. Fără descărcare.",
+  "tagline": "Așază blocurile și umple liniile. Patru deodată fac un Quad.",
+  "time": "5 min",
+  "lede": "Clasicul blocurilor care cad, în browserul tău. Șapte piese, I, O, T, S, Z, J și L, cad una câte una într-un puț lat de 10 pătrate. Mută-le la stânga sau la dreapta, rotește-le și umple un rând întreg ca să dispară. Dacă lași goluri, grămada crește; dacă elimini patru linii cu o singură piesă I, faci un Quad. Nivelul unu e lent intenționat, dar blocurile cad mai repede la fiecare 10 linii.",
+  "controls": [
+    [
+      "Săgeată stânga / dreapta",
+      "Mută blocul care cade"
+    ],
+    [
+      "Săgeată sus sau X",
+      "Rotește blocul"
+    ],
+    [
+      "Săgeată jos",
+      "Cădere lentă (mai rapid, +1 punct pe pătrat)"
+    ],
+    [
+      "Space",
+      "Cădere bruscă (+2 puncte pe pătrat)"
+    ],
+    [
+      "Butoanele de sub tablă",
+      "Mută, rotește și lasă piesa pe telefon"
+    ],
+    [
+      "Butonul de pauză de sus",
+      "Pune jocul pe pauză (se oprește și singur dacă schimbi fila)"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cum se joacă Blocuri căzătoare",
+      "p": [
+        "Apasă „Începe construcția” și cade primul bloc. Cu săgețile, iar pe telefon cu butoanele mari de sub tablă, îl muți, îl rotești și îl lași să cadă. Fiecare bloc rămâne unde a aterizat, deci gândește cu o piesă înainte: căsuța „Urmează” din dreapta o arată mereu pe următoarea.",
+        "Un rând complet plin dispare și aduce puncte, iar tot ce era deasupra coboară. O linie valorează 100 de puncte, două 300, trei 500, iar toate patru deodată, cu piesa dreaptă I, 800. Acesta e Quadul și valorează cât opt linii separate, deci merită să ții liberă o coloană pentru piesa I.",
+        "Jocul se termină când grămada ajunge sus și un bloc nou nu mai are loc. Recordul se salvează în acest browser, iar umbra de sub fiecare bloc arată exact unde va ateriza."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Comenzi"
+    },
+    {
+      "h": "Puncte și niveluri",
+      "p": [
+        "Punctele vin din liniile eliminate și cresc cu nivelul: tabelul de mai jos arată valorile de bază, înmulțite cu nivelul tău. Aduce puncte și căderea rapidă: unul pe pătrat cu săgeata în jos și două pe pătrat cu Space.",
+        "La nivelul unu blocul coboară cam un pătrat pe secundă. La fiecare 10 linii eliminate nivelul crește și blocurile cad mai repede: la nivelul 5 cam de două ori, la nivelul 10 cam de trei ori. Nu există un ultim nivel, întrebarea e doar cât timp ții pasul."
+      ],
+      "table": {
+        "head": [
+          "Ce s-a întâmplat",
+          "Puncte"
+        ],
+        "rows": [
+          [
+            "O linie eliminată",
+            "100 × nivel"
+          ],
+          [
+            "Două linii deodată",
+            "300 × nivel"
+          ],
+          [
+            "Trei linii deodată",
+            "500 × nivel"
+          ],
+          [
+            "Patru linii: un Quad",
+            "800 × nivel"
+          ],
+          [
+            "Cădere lentă, pe pătrat",
+            "1"
+          ],
+          [
+            "Cădere bruscă, pe pătrat",
+            "2"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Insignele blocurilor",
+      "table": {
+        "head": [
+          "Insignă",
+          "Puncte"
+        ],
+        "rows": [
+          [
+            "🧱 Constructor de blocuri",
+            "Sub 500"
+          ],
+          [
+            "🎯 Curățător de linii",
+            "500–1.499"
+          ],
+          [
+            "💥 Maestrul combourilor",
+            "1.500–2.999"
+          ],
+          [
+            "🌈 Maestrul liniilor",
+            "3.000–4.999"
+          ],
+          [
+            "🏆 Campionul blocurilor",
+            "5.000–7.999"
+          ],
+          [
+            "👑 Mare maestru",
+            "8.000 sau mai mult"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "De la sala de jocuri la browser",
+      "p": [
+        "Tetris a fost creat în 1985 de Aleksei Pajitnov, cercetător la Academia de Științe a Uniunii Sovietice, la Moscova. Numele vine din „tetra”, „patru” în greacă, fiindcă fiecare piesă are patru pătrate, și din tenis, sportul lui preferat. Prima versiune rula pe un calculator Elektronika 60, iar piesele erau din caractere de text.",
+        "A cucerit lumea în 1989 pe Nintendo Game Boy, împreună cu care era vândut, și a devenit unul dintre cele mai vândute jocuri din istorie: numai din acea versiune s-au vândut peste 35 de milioane. Blocurile care cad și vânătoarea de patru linii au fost reluate de sute de jocuri, dar regula nu s-a schimbat niciodată: umple o linie, elimină o linie, nu lăsa grămada să ajungă sus."
+      ]
+    },
+    {
+      "h": "Sfaturi ca să așezi mai bine",
+      "ol": [
+        "Păstrează o coloană liberă. Lasă marginea goală, ca piesa I să poată cădea oricând pentru un Quad. Patru linii deodată valorează cât opt separate.",
+        "Uită-te la căsuța „Urmează”. Piesa următoare se vede în dreapta, deci plănuiește locul amândurora înainte s-o pui pe prima.",
+        "Construiește plat. Un vârf neted, fără gropi adânci, se umple mult mai ușor. Un gol îngropat se redeschide doar când dispare linia de deasupra.",
+        "Folosește umbra. Conturul palid de sub bloc arată locul exact de aterizare, deci poți verifica o cădere bruscă înainte s-o faci.",
+        "Lasă repede, hotărăște și mai repede. Căderea lentă dă un punct pe pătrat, cea bruscă două, dar câștigul adevărat e timpul de gândit la piesa următoare.",
+        "Pe telefon, ține butonul apăsat ca să continui mișcarea. Ține ◀ sau ▶ ca să traversezi tabla și atinge ⟳ o dată pentru un sfert de tură."
+      ]
+    },
+    {
+      "h": "Mai multe jocuri puzzle",
+      "p": [
+        "Pentru un puzzle mai calm, unește nestemate în [[2048]] sau potrivește piese în [[block-puzzle]]. Dacă vrei să-ți testezi memoria, întoarce cărți în [[memory-match]]. Găsești toate provocările pentru minte la [[cat:puzzle|jocuri puzzle]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Cum rotesc un bloc?",
+          "Apasă săgeata în sus sau X pe tastatură ori butonul ⟳ de sub tablă pe telefon. Blocul se rotește în sensul acelor de ceasornic, iar lângă un perete sau alt bloc se dă un pătrat la o parte ca să încapă."
+        ],
+        [
+          "Ce este un Quad?",
+          "Patru linii eliminate cu o singură piesă. Poate doar piesa dreaptă I, fiindcă e singura lungă de patru pătrate. Aduce 800 de puncte înmulțite cu nivelul, cel mai mult dintr-o lovitură."
+        ],
+        [
+          "Cât de repede cad blocurile?",
+          "La nivelul unu, cam un pătrat pe secundă. La fiecare 10 linii eliminate cresc nivelul și viteza, deci la nivelul 5 blocurile cad cam de două ori mai repede decât la început."
+        ],
+        [
+          "Ce e umbra de sub bloc?",
+          "Conturul palid arată exact unde aterizează blocul dacă îl lași acum. Se mișcă și se rotește odată cu blocul, deci nu ai surprize."
+        ],
+        [
+          "Pot păstra o piesă pentru mai târziu?",
+          "Nu în această versiune, nu există o căsuță pentru asta. „Urmează” arată piesa care vine, deci arta e să plănuiești cu două piese înainte."
+        ],
+        [
+          "Ce se întâmplă când grămada ajunge sus?",
+          "Jocul se termină când un bloc nou nu mai are loc. Scorul, liniile și nivelul apar pe cardul cu rezultatul, iar recordul se salvează în acest browser."
+        ],
+        [
+          "Se salvează cel mai bun scor?",
+          "Da. Cel mai bun scor se salvează în acest browser, pe acest dispozitiv, și apare în partea de sus a ecranului și pe cardul de start."
+        ],
+        [
+          "Este acesta jocul oficial Tetris?",
+          "Nu. Blocuri căzătoare este jocul nostru, făcut pentru acest site în spiritul genului clasic. Nu are legătură cu The Tetris Company și nu este aprobat de această companie. Tetris este marca proprietarului său."
+        ]
+      ],
+      "h": "Întrebări"
+    }
+  ],
+  "nameNote": "\"Blocuri căzătoare\" is a descriptive title; the trademark is only an aka."
+}

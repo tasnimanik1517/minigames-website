@@ -1,0 +1,165 @@
+{
+  "title": "Krájení ovoce",
+  "aka": [
+    "fruit ninja",
+    "ovocný nindža",
+    "sekání ovoce",
+    "hra s ovocem a čepelí",
+    "rozkroj ovoce"
+  ],
+  "seoTitle": "Krájení ovoce – ovocná arkáda zdarma online",
+  "description": "Hraj Krájení ovoce zdarma: šťavnaté ovoce vylétá vzhůru a ty ho krájíš tahem prstu. Tři životy, dvojnásobné body za komba a bomby k uhýbání.",
+  "tagline": "Přejeď. Rozkroj. Nedotkni se bomb.",
+  "time": "1 min",
+  "lede": "Nejšťavnatější arkáda v tvém prohlížeči. Melouny, pomeranče, jablka a kiwi vylétají z plochy a tvůj prst je čepel. Přejeď přes ně a rozkroj je napůl: tři nebo více jedním tahem je kombo s dvojnásobnými body. Ale pozor: minuté ovoce stojí život a dotyk bomby taky. Máš tři životy, takže záleží na každém tahu.",
+  "controls": [
+    [
+      "Přejet prstem nebo myší přes ovoce",
+      "Rozkrojit ho a získat body"
+    ],
+    [
+      "Tlačítko pauzy nahoře",
+      "Pozastavit kolo (při přepnutí karty se pozastaví i samo)"
+    ],
+    [
+      "Tlačítko „Krájet znovu“",
+      "Začít nové kolo"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Jak se hraje Krájení ovoce",
+      "p": [
+        "Klepni na „Začít krájet“ a ovoce začne létat zdola. Přejeď přes něj prstem nebo myší a za 10 bodů ho rozkroj. Ovoce letí obloukem a padá zpátky, takže nerozkrojené spadne z plochy a každé minuté ti vezme jeden ze tří životů. Prvních deset sekund je rozcvička: minutí nic nestojí, ať si nejdřív osvojíš pohyb.",
+        "Mezi ovocem létají i bomby. Jsou černé, kulaté a jiskří, takže přes ně nikdy nepřejížděj. Dotyk bomby také stojí život. Až tři životy dojdou, uvidíš skóre, počet rozkrojeného ovoce a nejlepší kombo."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Ovládání"
+    },
+    {
+      "h": "Body, komba a životy",
+      "p": [
+        "Jedno ovoce dává 10 bodů. Rozkroj tři nebo více jedním tahem a každé dá 20; tak vznikají velká skóre. Jeden dlouhý tah přes celou skupinu vynese mnohem víc než tři opatrné řezy.",
+        "Začínáš se třemi životy. Nerozkrojené spadlé ovoce jeden vezme, stejně jako omylem rozkrojená bomba. Bomby, které spadnou samy, nic nestojí, takže když váháš, nech bombu spadnout."
+      ],
+      "table": {
+        "head": [
+          "Událost",
+          "Co se stane"
+        ],
+        "rows": [
+          [
+            "🍉 Rozkrojit ovoce",
+            "+10 bodů"
+          ],
+          [
+            "🔪 Rozkrojit 3+ jedním tahem",
+            "+20 za ovoce (kombo)"
+          ],
+          [
+            "⬇️ Ovoce spadlo nerozkrojené",
+            "O život méně (ale ne během 10sekundové rozcvičky)"
+          ],
+          [
+            "💣 Bomba spadla nerozkrojená",
+            "Nic, nech ji padat"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Hodnosti kráječe",
+      "table": {
+        "head": [
+          "Hodnost",
+          "Body"
+        ],
+        "rows": [
+          [
+            "🌱 První řez",
+            "Méně než 100"
+          ],
+          [
+            "🍊 Milovník ovoce",
+            "100–249"
+          ],
+          [
+            "🔪 Ostrostřelec",
+            "250–499"
+          ],
+          [
+            "🍉 Mistr řezů",
+            "500–799"
+          ],
+          [
+            "⚡ Mistr čepele",
+            "800–1 199"
+          ],
+          [
+            "👑 Šampion řezů",
+            "1 200 nebo více"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Z herny na dotykový displej",
+      "p": [
+        "Krájení ovoce čepelí se stalo mánií v roce 2010, kdy na mobily přišla hra Fruit Ninja a z jednoduchého nápadu „přejeď a rozkroj“ udělala jednu z nejstahovanějších mobilních her. Tajemství je v pocitu: ovoce, které se rozletí napůl se sprškou šťávy, potěší tak, jak to žádné tlačítko nedokáže.",
+        "Od té doby nápad převzalo nespočet her, protože nepotřebuje vysvětlení: kdo někdy krájel jablko, chápe ho hned. Tahle verze drží pravidlo jednoho tahu, přidává komba za několik kusů najednou a bomby nechává jako jedinou věc, které se nesmíš dotknout."
+      ]
+    },
+    {
+      "h": "Tipy, jak rozkrojit víc",
+      "ol": [
+        "Čekej na skupiny. Ovoce chodí ve vlnách a tah přes tři najednou zdvojnásobí cenu každého. Trpělivost vynáší víc než malé rychlé řezy.",
+        "Táhni napříč obloukem, ne k jednomu kusu. Dlouhý šikmý tah středem obrazovky zachytí ovoce v různých výškách.",
+        "Nech bomby spadnout. Bomba, která spadla sama, nic nestojí, takže se nežeň za ovocem, vedle kterého jedna letí.",
+        "Krájej na vrcholu oblouku. Ovoce tam zpomalí a na okamžik visí, takže dva nebo tři kusy najednou zachytíš nejsnáz.",
+        "Na mobilu drž zařízení jednou rukou a krájej prstem druhé. Krátké švihy jsou rychlejší a přesnější než dlouhé tažení."
+      ]
+    },
+    {
+      "h": "Další arkádové hry",
+      "p": [
+        "Další rychlá klasika: plácej krtky ve hře [[whack-a-mole]]. Pokud radši stoupáš, než krájíš, vyskákej k mrakům ve hře [[sky-jump]]. Všechny rychlé hry najdeš v kategorii [[cat:arcade|arkádové hry]]."
+      ]
+    },
+    {
+      "h": "Otázky",
+      "faq": [
+        [
+          "Jak ovoce rozkrojím?",
+          "Přejeď přes něj prstem nebo myší. Bílá stopa čepele ukazuje tvůj tah a rozkrojí se všechno, co zasáhne."
+        ],
+        [
+          "Kolik bodů dává ovoce?",
+          "Samotné 10. Rozkroj tři nebo více jedním tahem a každé dá 20."
+        ],
+        [
+          "Co když ovoce minu?",
+          "Spadne z plochy a přijdeš o jeden ze tří životů, kromě prvních deseti sekund rozcvičky. Bomby, které spadnou samy, život nikdy nestojí."
+        ],
+        [
+          "Co když rozkrojím bombu?",
+          "Přijdeš o jeden život, obrazovka červeně blikne a kolo pokračuje. Po třetím ztraceném životě kolo končí."
+        ],
+        [
+          "Kolik mám životů?",
+          "Tři. O jeden přijdeš za každé nerozkrojené ovoce, které spadne, a za každou zasaženou bombu."
+        ],
+        [
+          "Uloží se můj nejlepší výsledek?",
+          "Ano. Nejlepší výsledek se ukládá v tomto prohlížeči na tomto zařízení a vidíš ho nahoře na obrazovce i na úvodní kartě."
+        ],
+        [
+          "Dá se hra pozastavit?",
+          "Ano. Klepni nahoře na tlačítko pauzy. Kolo se pozastaví i samo, když přepneš kartu nebo aplikaci."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Czech name chosen from general knowledge; not checked against Czech game portals."
+}

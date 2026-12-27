@@ -1,0 +1,169 @@
+{
+  "title": "Rymdattack",
+  "aka": [
+    "space invaders",
+    "space invaders spel",
+    "rymdspel",
+    "skjut rymdvarelser",
+    "retro rymdskjutare"
+  ],
+  "seoTitle": "Rymdattack – Gratis retro rymdskjutare online",
+  "description": "Spela Rymdattack gratis: flytta kanonen, skjut de sjunkande rymdvarelserna och låt dem inte landa. Tre liv, oändliga vågor och ett ufo med bonus.",
+  "tagline": "En retroskjutare från arkaden: skjut rymdvarelserna innan de landar.",
+  "time": "2 min",
+  "lede": "Arkadklassikern från 1978, i din webbläsare. Rader av pixliga invaderare marscherar ner från skärmens överkant, går i sidled och sjunker lägre, och din lilla gröna kanon är det enda som står mellan dem och jorden. Skjut alla för att klara vågen, men nästa kommer snabbare, och ibland drar ett rött ufo värt 100 poäng förbi högst upp. Du har tre liv, så låt varje skott räknas.",
+  "controls": [
+    [
+      "← → eller A / D, eller dra på brädet",
+      "Flytta kanonen"
+    ],
+    [
+      "Space eller ELD-knappen",
+      "Skjuta"
+    ],
+    [
+      "Pausknappen högst upp",
+      "Pausa spelet (det pausas också av sig självt om du byter flik)"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Så spelar du Rymdattack",
+      "p": [
+        "Tryck på Börja försvara så börjar invaderarna marschera. Flytta kanonen med piltangenterna eller genom att dra på brädet, och tryck på Space eller ELD-knappen för att skjuta. Varje skott förstör en invaderare. De rör sig i sidled tillsammans, sjunker en rad när de når en kant och skjuter tillbaka.",
+        "Du har tre liv. Ett skott som träffar kanonen kostar ett liv, och når någon invaderare den gröna marklinjen är spelet slut direkt. Skjut alla för att klara vågen: du får 100 bonuspoäng och en snabbare våg tar vid."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kontroller"
+    },
+    {
+      "h": "Poäng",
+      "p": [
+        "Alla invaderare är inte värda lika mycket. De små bläckfiskarna högst upp är värda mest, krabborna i mitten är värda 20 och de stora åttaarmade längst ner är värda 10. Det röda ufot som ibland korsar skärmens överkant är värt 100 poäng, så skjut det när du ser det."
+      ],
+      "table": {
+        "head": [
+          "Mål",
+          "Poäng"
+        ],
+        "rows": [
+          [
+            "👾 Liten bläckfisk (översta raden)",
+            "30"
+          ],
+          [
+            "🦀 Krabba (mittenraderna)",
+            "20"
+          ],
+          [
+            "🐙 Åttaarmad bläckfisk (nedersta raderna)",
+            "10"
+          ],
+          [
+            "🛸 Rött ufo",
+            "100"
+          ],
+          [
+            "🏆 Bonus för klarad våg",
+            "100"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Invaderarrang",
+      "table": {
+        "head": [
+          "Rang",
+          "Poäng"
+        ],
+        "rows": [
+          [
+            "🚀 Första skottet",
+            "Under 100"
+          ],
+          [
+            "👾 Invaderarjägare",
+            "100 till 299"
+          ],
+          [
+            "🛡️ Jordens försvarare",
+            "300 till 599"
+          ],
+          [
+            "🏆 Rymdess",
+            "600 till 999"
+          ],
+          [
+            "💎 Galaxens väktare",
+            "1 000 till 1 499"
+          ],
+          [
+            "👑 Invaderarnas mästare",
+            "1 500 eller mer"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Spelet som startade en feber",
+      "p": [
+        "Space Invaders släpptes i Japan av Taito 1978 och skapades av Tomohiro Nishikado. Det var ett av de första skjutspelen där en skärm full av fiender rörde sig som en grupp, och det blev ett fenomen: arkadhallarna fylldes med maskiner, och det sägs att spelet orsakade brist på 100-yensmynt i Japan när spelarna matade in dem.",
+        "Nishikado byggde spelet på hårdvara som knappt orkade flytta så många figurer, och den berömda fartökningen var en olyckshändelse: när du skjuter invaderare har processorn färre figurer att rita, så de som är kvar rör sig snabbare. Så är det även här. De sista invaderarna i en våg är snabbast och farligast."
+      ]
+    },
+    {
+      "h": "Tips för att försvara jorden",
+      "ol": [
+        "Skjut de nedersta raderna först. De är närmast att landa, och en tömd kolumn öppnar vägen till raderna ovanför.",
+        "Stå under en lucka, inte under en kolumn. Skotten kommer från den lägsta invaderaren i varje kolumn, så säkrast är det under en kolumn du redan har tömt.",
+        "Håll koll på kanterna. Invaderarna sjunker en rad varje gång de når en kant, och när formationen blir smalare blir det lättare att träffa.",
+        "Håll utkik efter ufot. Det korsar överkanten snabbt och är värt 100 poäng, mer än tre små bläckfiskar, men jaga det aldrig så långt att du går in i ett skott.",
+        "Sikta, spruta inte. Du kan bara ha tre skott på skärmen samtidigt, så vänta tills en invaderare är i linje och skjut då.",
+        "På mobilen drar du med ena tummen för att styra och trycker på ELD med den andra. Kanonen följer fingret, så du kan röra dig medan du skjuter."
+      ]
+    },
+    {
+      "h": "Fler arkadspel",
+      "p": [
+        "Sugen på en snabb klassiker till? Krossa tegelstenar i [[brick-breaker]] eller slå till mullvadar i [[whack-a-mole]]. Vill du hellre flyga än skjuta, flaxa genom rören i [[flying-bird]]. Alla snabba spel finns bland [[cat:arcade|arkadspelen]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Hur flyttar jag mig och skjuter?",
+          "Flytta med vänster- och högerpilen eller A och D, eller dra fingret över brädet. Tryck på Space eller den gula ELD-knappen för att skjuta."
+        ],
+        [
+          "Hur många liv får jag?",
+          "Tre. Ett skott som träffar kanonen kostar ett liv, och kanonen är skyddad en kort stund när den kommer tillbaka så att du inte träffas två gånger på en gång."
+        ],
+        [
+          "Vad händer om invaderarna når botten?",
+          "Då är spelet slut direkt, även om du har liv kvar. Den gröna linjen längst ner är sista försvarslinjen."
+        ],
+        [
+          "Varför blir invaderarna snabbare?",
+          "Så har det alltid varit. När du skjuter invaderare blir det färre att flytta, så de som är kvar går snabbare, och varje ny våg börjar snabbare än den förra."
+        ],
+        [
+          "Vad är det röda ufot värt?",
+          "100 poäng. Det korsar skärmens överkant då och då, i hög fart. Skjut det när du har fri sikt."
+        ],
+        [
+          "Sparas mitt bästa resultat?",
+          "Ja. Ditt bästa resultat sparas i den här webbläsaren på den här enheten och visas högst upp på skärmen och på startkortet."
+        ],
+        [
+          "Är det här det officiella Space Invaders?",
+          "Nej. Rymdattack är vårt eget spel, gjort för den här sajten och inspirerat av en klassisk genre. Det har ingen koppling till Taito och är inte godkänt av Taito. Space Invaders är ett varumärke som tillhör sin ägare."
+        ]
+      ],
+      "h": "Frågor"
+    }
+  ],
+  "nameNote": "Swedish name chosen from general knowledge; not checked against Swedish game portals."
+}

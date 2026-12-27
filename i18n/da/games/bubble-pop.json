@@ -1,0 +1,178 @@
+{
+  "title": "Skyd bobler",
+  "aka": [
+    "bubble shooter",
+    "boblespil",
+    "bubble shooter gratis",
+    "skyd bobler spil",
+    "bobler spil"
+  ],
+  "seoTitle": "Skyd bobler – Gratis boblespil online",
+  "description": "Spil Skyd bobler gratis: sigt med kanonen, saml tre eller flere bobler i samme farve, og ryd brættet, før det krydser den røde linje.",
+  "tagline": "Sigt. Skyd. Spræng tre eller flere, og ryd brættet, før det synker.",
+  "time": "2 min",
+  "lede": "Hyggeklassikeren i din browser. Et bræt fuldt af blanke farvede bobler hænger fra toppen af skærmen, og din kanon står i bunden, ladt og klar. Sigt, skyd, og saml tre eller flere i samme farve, så springer de, og bobler, der mister grebet, falder ned for ekstra point. Ryd hele brættet for at nå næste niveau, men pas på: efter nogle skud uden træf synker loftet en række tættere på den røde linje.",
+  "controls": [
+    [
+      "Træk på brættet, eller flyt musen",
+      "Sigt med kanonen"
+    ],
+    [
+      "Slip fingeren, klik, eller tryk på Space",
+      "Skyd en boble"
+    ],
+    [
+      "Venstre/højre pil",
+      "Sigter også med kanonen"
+    ],
+    [
+      "SKYD-knappen nederst",
+      "Skyd på mobilen"
+    ],
+    [
+      "Pauseknappen øverst",
+      "Sæt spillet på pause (det sker også af sig selv, hvis du skifter fane)"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Sådan spiller du Skyd bobler",
+      "p": [
+        "Tryk på Begynd at skyde, så kommer der et bræt med farvede bobler, fem rækker dybt. Træk fingeren eller musen hen over brættet for at sigte. En prikket linje viser, hvor boblen flyver hen, også med ét hop mod sidevæggen. Slip for at skyde. Boblen sætter sig fast, hvor den lander.",
+        "Tre eller flere bobler i samme farve springer og giver 10 point hver. Bobler, der ikke længere har noget over sig, falder også, også for 10 point hver. Ryd hele brættet for at klare niveauet: du får en bonus og et nyt bræt, lidt dybere og fra niveau tre med en femte farve. Men hver gang seks skud ikke sprænger noget, synker hele loftet en række, og krydser en boble den røde linje, er spillet slut."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Styring"
+    },
+    {
+      "h": "Point og niveauer",
+      "p": [
+        "Hver boble, du sprænger, giver 10 point, og en gruppe på fem eller flere giver 50 bonuspoint oveni. Bobler, der falder, fordi de mister støtten, giver også 10 point hver, så et velplaceret skud, der løsner en hel klynge, kan være langt mere værd end de tre bobler, det sprængte.",
+        "Et klaret niveau giver 150 point plus 50 pr. niveau, så bonussen på niveau ét er 200. Niveau ét starter med fem rækker og fire farver; niveau tre tilføjer en sjette række og en femte farve, lilla. Loftet synker efter hvert sjette skud uden træf, så jævnlige træffere holder brættet højt oppe."
+      ],
+      "table": {
+        "head": [
+          "Hvad der skete",
+          "Point"
+        ],
+        "rows": [
+          [
+            "Én boble sprængt",
+            "10"
+          ],
+          [
+            "Gruppe på fem eller flere",
+            "50 bonus"
+          ],
+          [
+            "Én boble faldet",
+            "10"
+          ],
+          [
+            "Bonus for klaret niveau",
+            "150 + 50 pr. niveau"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Boblemærker",
+      "table": {
+        "head": [
+          "Mærke",
+          "Point"
+        ],
+        "rows": [
+          [
+            "🫧 Første knald",
+            "Under 100"
+          ],
+          [
+            "🎯 Skarpskytte",
+            "100 til 249"
+          ],
+          [
+            "💥 Knaldekspert",
+            "250 til 499"
+          ],
+          [
+            "🌈 Bobleekspert",
+            "500 til 899"
+          ],
+          [
+            "🏆 Brætrydder",
+            "900 til 1.499"
+          ],
+          [
+            "👑 Boblemesteren",
+            "1.500 eller mere"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Fra spillehallen til browseren",
+      "p": [
+        "Boblespillene begyndte med Puzzle Bobble, som Taito udgav i 1994, og som uden for Japan hed Bust-A-Move. To små bobledrager skød farvede bobler mod et bræt, og tre ens sprang: samme regel som her. Dragerne, Bubblun og Bobblun, var allerede kendt fra Taitos Bubble Bobble, arkadespillet fra 1986, hvor de fangede fjender i bobler og sprængte dem.",
+        "Ti år senere flyttede idéen ud på nettet, hvor et enkelt Bubble Shooter, som man sigtede i med musen, blev et af 2000’ernes mest spillede spil. Ingen liv, ingen timer, bare sigt og skyd. Opskriften har knap ændret sig siden, for det har aldrig været nødvendigt. Denne version har de klassiske regler: fire farver fra start, en femte fra niveau tre og et loft, der synker, når du holder op med at ramme."
+      ]
+    },
+    {
+      "h": "Tips til at sprænge flere bobler",
+      "ol": [
+        "Sigt efter de bobler, der holder en klynge oppe. Når de springer, falder alt, hvad der mister grebet, og faldne bobler giver lige så meget som sprængte.",
+        "Brug væggene. En boble hopper én gang mod sidevæggen, så et skævt skud kan nå en farve, der gemmer sig bag en kolonne.",
+        "Følg den prikkede linje. Den viser hoppet og slutter, hvor boblen lander, så du kan tjekke et svært skud, før du slipper.",
+        "Hold hus med farverne. Kanonen lader altid en farve, der stadig er på brættet, og den næste boble vises ved siden af. Planlæg to skud frem, ikke ét.",
+        "Ryd en farve helt, når du kan. Med færre farver på brættet får du oftere dem, du har brug for.",
+        "På mobilen trækker du med den ene tommelfinger for at sigte og trykker på SKYD med den anden. Kanonen følger fingeren, så du kan justere helt frem til skuddet."
+      ]
+    },
+    {
+      "h": "Flere arkadespil",
+      "p": [
+        "Lyst til en klassiker mere? Knus mursten i [[brick-breaker]], eller skær frugt i [[fruit-slice]]. Vil du hellere teste hukommelsen end sigtet, så gentag mønsteret i [[simon-says]]. Alle de hurtige spil finder du under [[cat:arcade|arkadespil]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Hvor mange bobler skal jeg samle?",
+          "Tre eller flere i samme farve, der rører hinanden. Et par springer ikke, boblen sætter sig bare fast på brættet."
+        ],
+        [
+          "Hvad sker der med bobler, der bliver hængende?",
+          "De falder. En boble, der ikke længere hænger sammen med loftet, falder af brættet og giver 10 point med det samme efter skuddet."
+        ],
+        [
+          "Hvornår synker loftet?",
+          "Efter hvert sjette skud uden træf. Skud, der sprænger bobler, nulstiller tælleren, så jævnlige træffere holder brættet højt oppe. Nedtællingen vises øverst som “Sænkes om”."
+        ],
+        [
+          "Kan jeg lade skud hoppe mod væggene?",
+          "Ja. En boble hopper én gang mod venstre eller højre væg, og den prikkede sigtelinje viser hoppet, så du kan nå farver, der gemmer sig bag andre bobler."
+        ],
+        [
+          "Hvad sker der, hvis boblerne krydser den røde linje?",
+          "Så er spillet slut med det samme. Den stiplede røde linje nederst er den sidste forsvarslinje, og en boble, der når den, slutter spillet, også selvom du næsten var færdig med niveauet."
+        ],
+        [
+          "Hvor mange farver er der?",
+          "Fire fra start: rød, blå, grøn og gul. Fra niveau tre kommer en femte farve, lilla, til, og brættet starter en række dybere."
+        ],
+        [
+          "Bliver min bedste score gemt?",
+          "Ja. Din bedste score gemmes i denne browser på denne enhed og vises øverst på skærmen og på startkortet."
+        ],
+        [
+          "Er det her det officielle Bubble Shooter?",
+          "Nej. Skyd bobler er vores eget spil, lavet til denne side og inspireret af en klassisk genre. Det har ingen forbindelse til rettighedshaverne og er ikke godkendt af dem. Bubble Shooter er et varemærke, der tilhører sin ejer."
+        ]
+      ],
+      "h": "Spørgsmål"
+    }
+  ],
+  "nameNote": "Danish name chosen from general knowledge; not checked against Danish game portals."
+}

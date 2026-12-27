@@ -1,0 +1,112 @@
+{
+  "title": "Had",
+  "aka": [
+    "snake",
+    "hra had",
+    "had nokia",
+    "had online",
+    "klasický had"
+  ],
+  "seoTitle": "Had – klasická hra zdarma online",
+  "description": "Hraj Hada zdarma: realistický had na lesní mýtině. Jez vejce, rosť a překonej svůj rekord prstem nebo šipkami. Bez stahování.",
+  "tagline": "Jez vejce, rosť a nekousni se do ocasu.",
+  "time": "1–5 min",
+  "lede": "Klasický Had s realistickým hadem tam, kam patří: na travnaté lesní mýtině obložené kameny. Přejížděj prstem nebo mačkej šipky, jez vejce a sleduj, jak každé putuje hadím tělem. Nejlepší výsledek se ukládá na tvém zařízení.",
+  "controls": [
+    [
+      "Šipky nebo WASD",
+      "Řídit hada"
+    ],
+    [
+      "Klepnout nebo přejet prstem",
+      "Řídit na mobilu nebo tabletu"
+    ],
+    [
+      "Space nebo P",
+      "Pauza a pokračování"
+    ],
+    [
+      "Enter",
+      "Začít novou hru"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Jak se hraje Had",
+      "p": [
+        "Doveď hada k vejci. Každé vejce dá jeden bod a hada prodlouží o jeden článek a spolknuté vidíš, jak postupuje tělem.",
+        "Had se nikdy nezastaví a s každým vejcem trochu zrychlí. Hra končí, když narazí do kamenů na okraji nebo do vlastního těla."
+      ]
+    },
+    {
+      "h": "Ovládání",
+      "controls": true
+    },
+    {
+      "h": "Klasika, nebo bez zdí?",
+      "dl": [
+        [
+          "Klasika",
+          "Mýtinu obklopují kameny. Dotkneš se jich a je konec. Takhle se hrálo od začátku."
+        ],
+        [
+          "Bez zdí",
+          "Místo kamenů je vysoká tráva. Na jedné straně vylezeš a na druhé vlezeš, takže tě zastaví jen vlastní ocas. Dobrý režim na nácvik dlouhých jízd."
+        ]
+      ],
+      "p": [
+        "Každý režim má vlastní rekord, takže můžeš zkusit oba a o nic nepřijdeš."
+      ]
+    },
+    {
+      "h": "Zlaté vejce",
+      "p": [
+        "Každé sedmé vejce přinese zlaté s kroužkem kolem. Kroužek zmizí asi za pět sekund. Stihneš to a máš 5 bonusových bodů. Zlaté vejce hada neprodlouží, takže stojí za zacházku, i když je na mýtině těsno."
+      ]
+    },
+    {
+      "h": "Tipy na lepší skóre",
+      "ul": [
+        "Plánuj zatáčky pár políček dopředu. V plné rychlosti reaguješ se zpožděním, takže si každou připrav včas.",
+        "Když je had dlouhý, jezdi v úhledných smyčkách podél okrajů. Střed tak zůstane volný pro další vejce.",
+        "Než zatočíš do úzkého místa, ujisti se, že z něj vede cesta ven.",
+        "Můžeš rychle stisknout dva směry, třeba nahoru a hned vpravo, a ostře se otočit. Hra si zapamatuje oba.",
+        "Když potřebuješ přestávku, stiskni Space. Hra se pozastaví i sama, když přepneš kartu."
+      ]
+    },
+    {
+      "h": "Odkud se Had vzal",
+      "p": [
+        "Nápad pochází z arkády Blockade z roku 1976. Světovým hitem se had stal v roce 1997, kdy ho Nokia dala do svých telefonů, a od té doby je to oblíbená hra na pár volných minut."
+      ]
+    },
+    {
+      "h": "Další hry na zkoušku",
+      "p": [
+        "Baví tě hry na postřeh? Zjisti, jak rychlé máš reflexy, ve hře [[reaction-time-test]] nebo zkus klidnější výzvu, hru [[block-puzzle]]. Další rychlé hry najdeš v kategoriích [[cat:arcade|arkádové hry]] a [[cat:classic|klasické hry]]."
+      ]
+    },
+    {
+      "h": "Otázky",
+      "faq": [
+        [
+          "Dá se Had hrát na mobilu?",
+          "Ano. Klepni na tu stranu mýtiny, kam chceš jet, nebo kdekoli přejeď prstem a zatoč. Funguje v každém moderním mobilním prohlížeči."
+        ],
+        [
+          "Proč vejce, a ne jablka?",
+          "Skuteční hadi ovoce nejedí, ale vejce mnozí z nich ano. Hra se odehrává v hadím přirozeném prostředí, takže k němu patří i jídlo."
+        ],
+        [
+          "Ukládá se můj rekord?",
+          "Nejlepší výsledek se ukládá v prohlížeči na tomto zařízení, pro každý režim zvlášť. Když data prohlížeče vymažeš, zmizí."
+        ],
+        [
+          "Musím něco stahovat?",
+          "Ne. Hra běží v prohlížeči, bez instalace a bez účtu."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "\"Had\" is the everyday Czech name. From general knowledge, not checked online."
+}

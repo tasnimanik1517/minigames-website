@@ -1,0 +1,156 @@
+{
+  "title": "Geheugenspel",
+  "aka": [
+    "memory",
+    "memory spel",
+    "memorie",
+    "paren zoeken",
+    "kaartjes omdraaien"
+  ],
+  "seoTitle": "Geheugenspel – vind de paren, gratis voor 1 of 2 spelers",
+  "description": "Speel gratis het geheugenspel: draai twee kaarten om, vind de paren en verdien drie sterren. Vier groottes, vier plaatjessets, alleen of met zijn tweeën.",
+  "tagline": "Draai om, onthoud, combineer. Haal jij drie sterren?",
+  "time": "1–4 min",
+  "lede": "Het klassieke spel met de paren, met een vrolijk gezicht. Draai twee kaarten tegelijk om en houd elk paar dat je vindt. Speel alleen tegen de klok en je aantal zetten, of om de beurt met een vriend op hetzelfde scherm, met dieren, snoep, zeedieren of plaatjes uit de ruimte.",
+  "controls": [
+    [
+      "Klik of tik op een kaart",
+      "De kaart omdraaien"
+    ],
+    [
+      "Pijltjestoetsen",
+      "Van kaart naar kaart gaan"
+    ],
+    [
+      "Enter of Space",
+      "De gekozen kaart omdraaien"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Zo speel je het geheugenspel",
+      "p": [
+        "Alle kaarten liggen eerst dicht en elk plaatje staat op precies twee kaarten. Draai twee kaarten om. Zijn de plaatjes gelijk, dan blijft het paar open. Zo niet, dan gaan ze weer dicht en moet jij onthouden wat waar lag.",
+        "Speel je alleen, dan telt elk tweetal dat je omdraait als één zet, en de klok begint bij je eerste kaart. Vind alle paren in zo weinig mogelijk zetten."
+      ]
+    },
+    {
+      "h": "Besturing",
+      "controls": true
+    },
+    {
+      "h": "Groottes en sterren",
+      "p": [
+        "Kies in de opties onder het bord met hoeveel kaarten je speelt. Je sterren hangen af van het aantal zetten vergeleken met het aantal paren."
+      ],
+      "table": {
+        "head": [
+          "Grootte",
+          "Kaarten",
+          "Paren",
+          "3 sterren",
+          "2 sterren"
+        ],
+        "rows": [
+          [
+            "Makkelijk",
+            "12",
+            "6",
+            "9 zetten of minder",
+            "14 of minder"
+          ],
+          [
+            "Normaal",
+            "16",
+            "8",
+            "12 of minder",
+            "18 of minder"
+          ],
+          [
+            "Moeilijk",
+            "20",
+            "10",
+            "15 of minder",
+            "22 of minder"
+          ],
+          [
+            "Expert",
+            "30",
+            "15",
+            "23 of minder",
+            "33 of minder"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Met zijn tweeën op één scherm",
+      "p": [
+        "Kies 2 spelers en geef het apparaat steeds door. Het vakje bovenaan licht op bij wie aan de beurt is. Vind je een paar, dan krijg je een punt en mag je nog een keer; mis je, dan is de ander aan de beurt. Is het laatste paar gevonden, dan wint wie de meeste paren heeft, en bij evenveel is het gelijkspel.",
+        "Met zijn tweeën draait het om meer dan je eigen geheugen: elke kaart die je tegenstander omdraait is gratis informatie, dus let op zijn beurten net zo goed als op die van jezelf."
+      ]
+    },
+    {
+      "h": "Plaatjessets",
+      "dl": [
+        [
+          "Dieren",
+          "Panda’s, vossen, uilen, kikkers, eenhoorns en meer. De makkelijkste set voor jonge spelers, want elk plaatje heeft een naam die ze kennen."
+        ],
+        [
+          "Snoep",
+          "Donuts, cupcakes, lolly’s en taart. Sommige plaatjes hebben dezelfde kleuren, dus deze set is iets lastiger."
+        ],
+        [
+          "Oceaan",
+          "Vissen, octopussen, krabben, schildpadden en walvissen op zachtblauwe kaarten."
+        ],
+        [
+          "Ruimte",
+          "Raketten, planeten, kometen en astronauten op donkere kaarten, met een paar plaatjes die expres op elkaar lijken."
+        ]
+      ]
+    },
+    {
+      "h": "Zo onthoud je meer kaarten",
+      "ol": [
+        "Zeg in gedachten hoe het plaatje heet als een kaart omdraait: ‘vos, linksboven’. Woorden blijven beter hangen dan alleen beelden.",
+        "Draai kaarten om in een vaste volgorde, bijvoorbeeld rij voor rij, zodat je altijd weet welke je al hebt gezien.",
+        "Laat je eerste kaart een plaatje zien dat je al kent, draai dan zijn partner om. Is het nieuw, draai dan een kaart om die je nog niet hebt gezien: misschien heb je geluk, en anders ken je er weer een kaart bij.",
+        "Verdeel de kaarten die je kent in groepjes, zoals ‘het paar in de hoek’ of ‘de twee katten in de middelste rij’.",
+        "Verspil geen zetten aan kaarten waarvan je al weet dat ze niet bij elkaar horen."
+      ]
+    },
+    {
+      "h": "Waarom het moeilijker is dan het lijkt",
+      "p": [
+        "Je werkgeheugen, het deel dat bijhoudt wat er nu speelt, kan maar een handvol dingen tegelijk vasthouden. Onderzoekers discussiëren al lang over het aantal: het beroemde artikel van George Miller uit 1956 noemde ongeveer zeven, en later werk wijst voor de meeste mensen eerder op vier groepjes. Een bord van 30 kaarten gaat daar ver overheen, en daarom helpen benoemen en groeperen zo goed.",
+        "Het spel zelf is oud en heeft veel namen. In het Engels heet het vaak Concentration, ook de naam van een Amerikaanse televisiequiz die erop was gebaseerd, en in Groot-Brittannië kent men het als Pairs of Pelmanism."
+      ]
+    },
+    {
+      "h": "Meer spellen om te proberen",
+      "p": [
+        "Train een andere vaardigheid met de [[reaction-time-test]], of speel tegen een vriend [[tic-tac-toe]]. Voor een rustig ontdekspel is er [[endless-craft]]. Meer spellen voor twee staan bij [[cat:two-player|spellen voor 2 spelers]]."
+      ]
+    },
+    {
+      "h": "Vragen",
+      "faq": [
+        [
+          "Worden mijn beste scores bewaard?",
+          "Ja. Je beste resultaat per grootte, eerst op minste zetten en dan op snelste tijd, wordt op dit apparaat bewaard."
+        ],
+        [
+          "Is het geschikt voor kinderen?",
+          "Ja. Makkelijk met de set Dieren is een rustig begin, en er is geen timer die het spel beëindigt, dus niemand komt tijd tekort."
+        ],
+        [
+          "Is het bord elke keer anders?",
+          "Ja. De plaatjes worden elke keer willekeurig uit de set gekozen en geschud."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "\"Memory\" is a Ravensburger trademark in the Netherlands, so the title is the generic word and Memory is only in aka. From general knowledge, not checked online."
+}

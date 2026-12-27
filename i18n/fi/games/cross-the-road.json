@@ -1,0 +1,134 @@
+{
+  "title": "Ylitä tie",
+  "aka": [
+    "crossy road",
+    "kanapeli",
+    "kana ylittää tien",
+    "tienylityspeli",
+    "frogger"
+  ],
+  "seoTitle": "Ylitä tie – Ilmainen kanapeli netissä",
+  "description": "Pelaa Ylitä tie -peliä ilmaiseksi: hypitä kana vilkkaiden teiden ja jokien yli. Väistä autoja, matkusta tukeilla, kerää kolikoita ja mene pitkälle.",
+  "tagline": "Yksi kana. Loputon liikenne. Kuinka pitkälle hypit?",
+  "time": "2 min",
+  "lede": "Yksi kana, yksi loputon tie. Hypi eteenpäin ruohon yli, väistä tiellä virtaavia autoja, matkusta tukilla joen yli ja tee se uudelleen ja uudelleen, kunnes liikenne lopulta voittaa. Alku on lempeä, hitaita autoja ja leveitä aukkoja, ja mitä pidemmälle hypit, sitä nopeammaksi ja vilkkaammaksi meno käy. Pisin matkasi tallentuu, joten aina on vielä yksi rivi voitettavana.",
+  "controls": [
+    [
+      "Nuolinäppäimet tai WASD",
+      "Hyppy ylös, alas, vasemmalle tai oikealle"
+    ],
+    [
+      "Pyyhkäise tai napauta kanan ympärillä",
+      "Hyppy sormeasi kohti"
+    ],
+    [
+      "Taukopainike ylhäällä",
+      "Ylityksen tauko (peli pysähtyy myös itsestään, jos vaihdat välilehteä)"
+    ],
+    [
+      "”Pelaa uudelleen” -painike",
+      "Aloittaa uuden ylityksen"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Miten Ylitä tie -peliä pelataan",
+      "p": [
+        "Paina ”Pelaa” ja hypitä kanaa eteenpäin nuolinäppäimillä, WASDilla, pyyhkäisemällä tai napauttamalla kanan ympäriltä. Jokainen hyppy on yksi ruutu: ruoholle, tielle tai joessa kelluvalle tukille. Pisteesi ovat kaukaisin rivi, jolle pääset, ja lisäksi 5 pistettä jokaisesta matkalla poimitusta kolikosta.",
+        "Kolme ensimmäistä riviä ovat turvallista ruohoa, joten ehdit oppia hyppäämisen ennen kuin mikään liikkuu. Sen jälkeen maailma on sekoitus ruohoa, teitä ja jokia, joka luodaan joka kerralla uudelleen, joten kaksi ylitystä ei ole koskaan samanlaisia."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Ohjaimet"
+    },
+    {
+      "h": "Tiet, joet ja mikä pysäyttää matkan",
+      "p": [
+        "Tiellä autot ja rekat virtaavat yhteen suuntaan. Jos astut kaistalle väärällä hetkellä, litistyt. Tarkkaile siis aukkoja, hyppää ajoneuvojen väliin äläkä koskaan viivyttele keskellä tietä. Mitä pidemmälle pääset, sitä nopeampaa on liikenne ja sitä pienempiä ovat aukot.",
+        "Joella vaara on itse vesi: jos hyppäät ilman tukkia, molskahdat suoraan pohjaan. Tukit ajelehtivat joessa ja vievät sinut mukanaan, joten ylitä nopeasti äläkä koskaan matkusta tukilla ruudun reunan yli. Ruohorivillä kasvava puu estää hypyn, joten kierrä se.",
+        "Joillakin ruohoriveillä on kolikoita. Hyppää kolikon päälle, niin saat 5 bonuspistettä, mutta vain jos mutka ei vie sinua rekan eteen."
+      ]
+    },
+    {
+      "h": "Pisteet ja kolikot",
+      "table": {
+        "head": [
+          "Mitä teet",
+          "Pisteet"
+        ],
+        "rows": [
+          [
+            "Jokainen ylitetty rivi",
+            "1"
+          ],
+          [
+            "Jokainen kerätty kolikko",
+            "5"
+          ],
+          [
+            "Pisin matkasi",
+            "Tallennettu tälle laitteelle"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Froggerista kanaan",
+      "p": [
+        "Liikenteen läpi hyppiminen on pelihallien vanhimpia ideoita: Konamin vuonna 1981 julkaisemassa Froggerissa sammakko ylitti teitä ja jokia täsmälleen näin, ja siitä tuli yksi kaikkien aikojen kopioiduimmista pelihallipeleistä.",
+        "Australialaisen Hipster Whale -studion vuonna 2014 julkaisema Crossy Road otti saman idean, vaihtoi sammakon kanaan, teki ylityksestä loputtoman ja lisäsi kerättäviä kolikoita. Siitä tuli hitti puhelimissa, se ylitti 100 miljoonaa latausta ja teki vitsistä ”miksi kana ylitti tien?” pelin, jota voi oikeasti pelata. Tämä versio pitää saman säännön: yksi hyppy kerrallaan, eikä liikenne lopu koskaan."
+      ]
+    },
+    {
+      "h": "Vinkkejä pidemmälle pääsemiseen",
+      "ol": [
+        "Hypi lyhyissä pyrähdyksissä ja pysähdy turvalliselle ruoholle lukemaan edessä olevaa tietä. Kiirehtiminen liikenteeseen on yleisin tapa litistyä.",
+        "Ajoita hyppy niin, että laskeudut heti auton taakse, sen jättämään aukkoon, etkä jahtaa sen edessä olevaa.",
+        "Joella hyppää tukille lähelle sen keskikohtaa ja ylitä kahdella tai kolmella nopealla hypyllä. Tukki vie sinua sivulle koko ajan, kun seisot sen päällä.",
+        "Kolikot ovat mutkan arvoisia alussa, kun liikenne on hidasta. Myöhemmin 5 pistettä on harvoin riskialttiin sivuhypyn arvoinen.",
+        "Puhelimella pyyhkäise mieluummin kuin napautat: pyyhkäisy vie aina siihen suuntaan, jota tarkoitit, vaikka sormi osuisi hieman sivuun."
+      ]
+    },
+    {
+      "h": "Lisää arcade-pelejä",
+      "p": [
+        "Jos ohjaat mieluummin kuin hypit, syö munia ja kasva pitkäksi klassikossa: [[snake]]. Toinen loputon matka, hypyillä höystettynä, löytyy täältä: [[dino-runner]]. Kaikki nopeat pelit löydät kohdasta [[cat:arcade|arcade-pelit]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Miksi peli päättyi joella?",
+          "Vesi on tappavaa, ellet seiso tukilla. Hyppää tukille, ylitä nopeilla hypyillä äläkä koskaan matkusta sillä ruudun reunan yli, sillä se vie sinut mukanaan."
+        ],
+        [
+          "Nopeutuvatko autot?",
+          "Kyllä. Liikenne nopeutuu ja tihenee sitä mukaa, kun hypit pidemmälle, ja ajoneuvojen väliset aukot pienenevät, joten ylitys vaikeutuu koko ajan."
+        ],
+        [
+          "Mitä kolikot tekevät?",
+          "Jokainen kolikko lisää tulokseesi 5 bonuspistettä. Kolikoita on vain ruohoriveillä, eikä niiden kerääminen muuta liikennettä."
+        ],
+        [
+          "Voinko hypätä taaksepäin?",
+          "Kyllä. Hyppää alaspäin, niin palaat jo ylittämällesi riville. Siitä on hyötyä, kun edessä oleva tie on täynnä rekkoja ja tarvitset turvallisen odotuspaikan."
+        ],
+        [
+          "Tallentuuko ennätykseni?",
+          "Kyllä. Ennätyksesi tallentuu tähän selaimeen tällä laitteella, ja näet sen näytön yläreunassa ja aloituskortissa."
+        ],
+        [
+          "Voinko keskeyttää pelin?",
+          "Kyllä. Käytä yläreunan taukopainiketta. Peli pysähtyy myös itsestään, jos vaihdat toiseen välilehteen tai sovellukseen."
+        ],
+        [
+          "Onko tämä virallinen Crossy Road?",
+          "Ei. Ylitä tie on oma pelimme, joka on tehty tälle sivustolle ja jonka innoittajana on klassinen pelityyppi. Hipster Whale ei ole siinä mukana eikä ole hyväksynyt sitä. Crossy Road on omistajansa tavaramerkki."
+        ]
+      ],
+      "h": "Kysymyksiä"
+    }
+  ],
+  "nameNote": "Chosen from general knowledge of how Finnish players name this game; not checked against Finnish portals or search data yet."
+}

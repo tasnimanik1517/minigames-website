@@ -1,0 +1,169 @@
+{
+  "title": "Útok mimozemšťanů",
+  "aka": [
+    "space invaders",
+    "vesmírní vetřelci",
+    "hra s mimozemšťany",
+    "vesmírná střílečka",
+    "klasická arkáda"
+  ],
+  "seoTitle": "Útok mimozemšťanů – retro střílečka zdarma online",
+  "description": "Hraj Útok mimozemšťanů zdarma: hýbej dělem, sestřel vetřelce a nenech je přistát. Tři životy, nekonečné vlny a bonusový talíř.",
+  "tagline": "Retro arkáda: sestřel je, než přistanou.",
+  "time": "2 min",
+  "lede": "Arkádová klasika z roku 1978 v tvém prohlížeči. Shora pochodují řady pixelových vetřelců, krok do strany a s každým průchodem níž, a mezi nimi a Zemí stojí jen tvoje malé zelené dělo. Sestřel všechny a vyčisti vlnu, jenže další je rychlejší a nahoře občas prolétne červený talíř za 100 bodů. Máš tři životy, tak ať každý výstřel sedí.",
+  "controls": [
+    [
+      "← → nebo A / D či tažení po ploše",
+      "Hýbat dělem"
+    ],
+    [
+      "Space nebo tlačítko PAL",
+      "Střílet"
+    ],
+    [
+      "Tlačítko pauzy nahoře",
+      "Pozastavit hru (při přepnutí karty se pozastaví i sama)"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Jak se hraje Útok mimozemšťanů",
+      "p": [
+        "Klepni na „Začít obranu“ a vetřelci se dají do pohybu. Hýbej dělem šipkami nebo prstem po ploše a střílej klávesou Space či tlačítkem PAL. Každá střela sundá jednoho vetřelce. Kráčejí společně do stran, u okraje vždy klesnou o řadu a střílejí zpátky.",
+        "Máš tři životy. Zásah do děla jeden stojí, a když jediný vetřelec dosáhne zelené čáry země, hra okamžitě končí. Zničením všech vyčistíš vlnu: získáš 100 bonusových bodů a místo ní přijde rychlejší."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Ovládání"
+    },
+    {
+      "h": "Body",
+      "p": [
+        "Vetřelci nemají stejnou cenu. Malá oliheň nahoře vynáší nejvíc, krabi uprostřed 20 a velké chobotnice dole 10. Červený talíř, který občas prolétne nahoře, je za 100 bodů, tak ho sestřel pokaždé, když ho uvidíš."
+      ],
+      "table": {
+        "head": [
+          "Cíl",
+          "Body"
+        ],
+        "rows": [
+          [
+            "👾 Oliheň (horní řada)",
+            "30"
+          ],
+          [
+            "🦀 Krab (prostřední řady)",
+            "20"
+          ],
+          [
+            "🐙 Chobotnice (spodní řady)",
+            "10"
+          ],
+          [
+            "🛸 Červený talíř",
+            "100"
+          ],
+          [
+            "🏆 Bonus za vlnu",
+            "100"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Hodnosti obránce",
+      "table": {
+        "head": [
+          "Hodnost",
+          "Body"
+        ],
+        "rows": [
+          [
+            "🚀 První výstřel",
+            "Méně než 100"
+          ],
+          [
+            "👾 Lovec vetřelců",
+            "100–299"
+          ],
+          [
+            "🛡️ Obránce Země",
+            "300–599"
+          ],
+          [
+            "🏆 Vesmírné eso",
+            "600–999"
+          ],
+          [
+            "💎 Strážce galaxie",
+            "1 000–1 499"
+          ],
+          [
+            "👑 Šampion proti vetřelcům",
+            "1 500 nebo více"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Hra, která rozpoutala mánii",
+      "p": [
+        "Space Invaders vydala v Japonsku firma Taito v roce 1978 a navrhl je Tomohiro Nishikado. Byla to jedna z prvních stříleček s celou obrazovkou nepřátel, kteří se pohybují společně, a stala se fenoménem: zaplnila herny a podle legendy kvůli ní v Japonsku docházely mince po 100 jenech.",
+        "Nishikado ji postavil na hardwaru, který tolik postaviček sotva zvládal, a slavné zrychlování vzniklo náhodou: čím méně vetřelců zbylo, tím méně měl procesor co kreslit, a zbytek se hýbal rychleji. Tady je to stejné, proto je pár posledních vetřelců ve vlně nejrychlejších a nejnebezpečnějších."
+      ]
+    },
+    {
+      "h": "Tipy na obranu Země",
+      "ol": [
+        "Nejdřív sestřeluj spodní řady. Vetřelci dole jsou nejblíž přistání a prázdný sloupec ti otevře cestu k horním řadám.",
+        "Stůj pod mezerou, ne pod sloupcem. Střely vylétají od nejnižšího vetřelce ve sloupci, takže nejbezpečněji je tam, kde už nikdo nezbyl.",
+        "Hlídej okraje. U každého okraje vetřelci klesnou o řadu, ale čím užší je jejich formace, tím snáz je trefíš.",
+        "Počkej na talíř. Proletí nahoře rychle a je za 100 bodů, víc než tři olihně, ale nežeň se za ním přímo do rány.",
+        "Miř, nestřílej naslepo. Na obrazovce můžou být najednou jen tři tvoje střely, takže bezhlavá palba plýtvá. Počkej na vetřelce v linii a pak vystřel.",
+        "Na mobilu hýbej jedním palcem dělem a druhým mačkej PAL. Dělo sleduje prst, takže se můžeš hýbat a střílet zároveň."
+      ]
+    },
+    {
+      "h": "Další arkádové hry",
+      "p": [
+        "Chceš další rychlou klasiku? Rozbij zeď ve hře [[brick-breaker]] nebo plácej krtky ve hře [[whack-a-mole]]. Pokud radši létáš, než střílíš, proleť mezi trubkami ve hře [[flying-bird]]. Všechny rychlé hry najdeš v kategorii [[cat:arcade|arkádové hry]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Jak se hýbe a střílí?",
+          "Vlevo a vpravo se hýbeš šipkami nebo klávesami A a D, případně tažením prstu po ploše. Střílíš klávesou Space nebo žlutým tlačítkem PAL."
+        ],
+        [
+          "Kolik mám životů?",
+          "Tři. Zásah do děla jeden život vezme, potom se dělo vrátí s krátkou ochranou, aby tě netrefili dvakrát za sebou."
+        ],
+        [
+          "Co když vetřelci dosáhnou dolů?",
+          "Hra okamžitě končí, i když ti životy zbývají. Zelená čára dole je poslední obrana."
+        ],
+        [
+          "Proč vetřelci zrychlují?",
+          "Tak to bylo vždycky. Čím méně jich zbývá, tím rychleji kráčejí, a každá nová vlna začíná rychleji než ta předchozí."
+        ],
+        [
+          "Za kolik je červený talíř?",
+          "Za 100 bodů. Občas rychle proletí horní částí obrazovky. Sestřel ho, kdykoli máš volnou dráhu."
+        ],
+        [
+          "Uloží se můj nejlepší výsledek?",
+          "Ano. Nejlepší výsledek se ukládá v tomto prohlížeči na tomto zařízení a vidíš ho nahoře na obrazovce i na úvodní kartě."
+        ],
+        [
+          "Je to oficiální hra Space Invaders?",
+          "Ne. Útok mimozemšťanů je naše vlastní hra, vytvořená pro tento web v duchu klasického žánru. Nemá nic společného s firmou Taito a ta ji neschválila. Space Invaders je ochranná známka svého vlastníka."
+        ]
+      ],
+      "h": "Otázky"
+    }
+  ],
+  "nameNote": "Czech name chosen from general knowledge; not checked against Czech game portals."
+}

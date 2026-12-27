@@ -1,0 +1,169 @@
+{
+  "title": "Teka-teki Blok",
+  "aka": [
+    "block puzzle",
+    "susun blok",
+    "permainan isi baris",
+    "blok jeli",
+    "game blok"
+  ],
+  "seoTitle": "Teka-teki Blok – Percuma Dalam Talian, Tanpa Had Masa",
+  "description": "Main Teka-teki Blok percuma: seret blok jeli ke papan, penuhkan baris dan lajur dan bina kombo besar. Tanpa pemasa, permainan disimpan, tanpa muat turun.",
+  "tagline": "Penuhkan baris, lihat ia meletup, bina kombo.",
+  "time": "5–15 minit",
+  "lede": "Teka-teki tenang dengan letupan yang memuaskan. Anda mendapat tiga kepingan jeli setiap kali; letakkan di mana-mana yang muat, dan setiap baris atau lajur yang penuh akan meletup dan membuka ruang. Tiada jam dan tiada graviti, jadi fikirkan setiap langkah dengan tenang.",
+  "controls": [
+    [
+      "Seret satu kepingan",
+      "Ambil dari dulang dan letakkan di papan"
+    ],
+    [
+      "Ketik kepingan, kemudian ketik papan",
+      "Letakkan tanpa menyeret"
+    ],
+    [
+      "1, 2, 3",
+      "Pilih kepingan dengan papan kekunci"
+    ],
+    [
+      "Kekunci anak panah, kemudian Enter",
+      "Gerakkan bayangan dan letakkan kepingan"
+    ],
+    [
+      "Esc",
+      "Letakkan semula kepingan yang dipilih"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Cara bermain Teka-teki Blok",
+      "p": [
+        "Tiga kepingan menunggu dalam dulang di bawah papan. Seret setiap satu ke ruang yang memuatkan semua bloknya. Kepingan tidak boleh diputar, jadi kepingan sudut yang terbuka ke kiri akan sentiasa terbuka ke kiri.",
+        "Apabila satu baris atau lajur penuh, ia hilang dan petaknya kosong semula. Selepas ketiga-tiga kepingan diletakkan, anda mendapat tiga yang baharu. Permainan tamat apabila tiada satu pun kepingan di tangan anda yang muat di papan."
+      ]
+    },
+    {
+      "h": "Kawalan",
+      "controls": true
+    },
+    {
+      "h": "Pemarkahan",
+      "p": [
+        "Setiap blok yang diletakkan bernilai satu mata. Mata sebenar datang daripada membersihkan baris, dan membersihkan beberapa baris serentak jauh lebih bernilai daripada satu demi satu."
+      ],
+      "table": {
+        "head": [
+          "Apa yang anda buat",
+          "Papan 8×8",
+          "Papan 10×10"
+        ],
+        "rows": [
+          [
+            "Letakkan satu kepingan",
+            "1 setiap blok",
+            "1 setiap blok"
+          ],
+          [
+            "Hapuskan 1 baris",
+            "80",
+            "100"
+          ],
+          [
+            "Hapuskan 2 baris serentak",
+            "240",
+            "300"
+          ],
+          [
+            "Hapuskan 3 baris serentak",
+            "480",
+            "600"
+          ],
+          [
+            "Hapuskan 4 baris serentak",
+            "800",
+            "1,000"
+          ],
+          [
+            "Kosongkan seluruh papan",
+            "Bonus +240",
+            "Bonus +300"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Kombo",
+      "p": [
+        "Hapuskan baris beberapa giliran berturut-turut dan anda membina kombo. Pembilang di sebelah skor menunjukkannya, dan setiap langkah menambah separuh lagi kepada mata baris: yang kedua berturut-turut membayar 1.5 kali ganda, yang ketiga dua kali, yang keempat dua kali setengah dan seterusnya.",
+        "Anda tidak perlu menghapuskan baris pada setiap letakan. Kombo bertahan selama dua letakan tanpa penghapusan dan tamat pada yang ketiga. Itu memberi ruang untuk menyediakan penghapusan besar seterusnya."
+      ]
+    },
+    {
+      "h": "Petua untuk permainan yang lama",
+      "ol": [
+        "Sentiasa tinggalkan ruang 3×3 di suatu tempat. Segi empat besar ialah kepingan yang menamatkan kebanyakan permainan.",
+        "Tinggalkan ruang untuk kepingan panjang juga: lima petak kosong sebaris atau selajur sudah cukup untuk bar 1×5.",
+        "Jangan tinggalkan petak kosong tunggal yang dikelilingi blok. Hanya kepingan satu blok boleh mengisinya.",
+        "Letakkan kepingan yang paling sukar dahulu, semasa papan masih banyak pilihan.",
+        "Bina baris dekat tepi dan sudut serta biarkan bahagian tengah terbuka, supaya setiap bentuk ada tempat.",
+        "Kepingan kelabu dalam dulang bermakna ia tiada tempat di papan sekarang. Hapuskan satu baris sebelum yang tinggal di tangan anda semuanya kelabu.",
+        "Sediakan dua baris yang siap dengan kepingan yang sama, kemudian hapuskan serentak untuk bonus berganda."
+      ]
+    },
+    {
+      "h": "Dua saiz papan",
+      "dl": [
+        [
+          "8×8 Klasik",
+          "Papan biasa. Cukup sempit sehingga setiap letakan penting, dengan 80 mata untuk satu baris."
+        ],
+        [
+          "10×10 Besar",
+          "Lebih ruang untuk merancang dan memulihkan keadaan. Barisnya lebih panjang, jadi setiap penghapusan lebih bernilai."
+        ]
+      ]
+    },
+    {
+      "h": "Kepingan yang adil dan permainan yang disimpan",
+      "p": [
+        "Apabila tiga kepingan baharu diberikan, permainan memastikan sekurang-kurangnya satu daripadanya muat, jadi anda tidak akan kalah kerana kepingan yang memang tidak boleh diletakkan. Ada 37 bentuk, daripada satu blok hingga segi empat 3×3, yang muncul pada kadar berbeza; saiz kecil dan sederhana paling kerap.",
+        "Papan, kepingan dan skor anda disimpan pada peranti ini selepas setiap langkah, berasingan untuk setiap saiz papan, bersama skor terbaik anda."
+      ]
+    },
+    {
+      "h": "Teka-teki daripada poliomino",
+      "p": [
+        "Setiap kepingan dalam permainan ini ialah poliomino: bentuk daripada segi empat yang bercantum tepi ke tepi. Ahli matematik Solomon Golomb memberi nama itu pada tahun 1953 dan kemudian menulis sebuah buku tentangnya. Domino ada dua segi empat, tromino tiga, tetromino empat dan pentomino lima.",
+        "Teka-teki mengisi grid dengan poliomino sudah lama wujud dalam bentuk cetak. Meletakkannya satu demi satu dan menghapuskan baris yang penuh ialah idea lebih baharu yang popular di telefon, kerana permainan boleh dihentikan selepas mana-mana langkah dan disambung kemudian."
+      ]
+    },
+    {
+      "h": "Lagi permainan untuk dicuba",
+      "p": [
+        "Jika anda suka memadankan kepingan, cuba [[2048]] selepas ini, atau susun tiub berwarna-warni dalam [[ball-sort]]. Apabila mahu sesuatu yang lebih santai, campurkan benda baharu dalam [[endless-craft]]. Lagi banyak ada dalam [[cat:puzzle|permainan teka-teki]]."
+      ]
+    },
+    {
+      "h": "Soalan",
+      "faq": [
+        [
+          "Bolehkah saya memutar kepingan?",
+          "Tidak. Seperti kebanyakan permainan jenis ini, kepingan kekal dalam bentuk yang anda lihat di dulang. Merancang dengan had itu sebahagian daripada teka-tekinya."
+        ],
+        [
+          "Adakah ada had masa?",
+          "Tidak. Ambil seberapa lama masa yang anda mahu untuk setiap langkah."
+        ],
+        [
+          "Mengapa satu kepingan saya kelabu?",
+          "Buat masa ini ia tidak muat di mana-mana di papan. Ia boleh digunakan semula apabila satu baris hilang dan membuka ruang."
+        ],
+        [
+          "Bagaimana saya bermain di telefon?",
+          "Seret kepingan dengan jari. Ia terapung sedikit di atas hujung jari supaya anda nampak tempat ia akan mendarat, dan petaknya menyala sebelum anda melepaskannya."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Malay name chosen from general knowledge; not checked against Malay game portals."
+}

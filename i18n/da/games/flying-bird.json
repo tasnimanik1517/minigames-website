@@ -1,0 +1,137 @@
+{
+  "title": "Flyvende fugl",
+  "aka": [
+    "flappy bird",
+    "flappy bird spil",
+    "fuglespil",
+    "flappy",
+    "flyvende fugl spil"
+  ],
+  "seoTitle": "Flyvende fugl – Gratis fuglespil med ét tryk",
+  "description": "Spil Flyvende fugl gratis: tryk for at baske, og før en lille gul fugl gennem de grønne rør. Ét rør er ét point. Hvor langt kan du flyve? Ingen download.",
+  "tagline": "Tryk for at baske. Ram åbningen. Hvor langt kan du flyve?",
+  "time": "1 min",
+  "lede": "Klassikeren med ét tryk i din browser. En lille gul fugl, en række grønne rør og én knap: tryk for at baske. Hvert rør, du klarer, er et point, hvert tryk for meget er et styrt, og rørene kommer hurtigere, jo længere du flyver. Det tager ti sekunder at lære og meget længere at mestre. Din bedste flyvetur gemmes, så der er altid ét rør mere at slå.",
+  "controls": [
+    [
+      "Tryk, klik eller tryk på Space",
+      "Bask med vingerne"
+    ],
+    [
+      "Pil op eller W",
+      "Basker også"
+    ],
+    [
+      "Pauseknappen øverst",
+      "Sæt flyveturen på pause (det sker også af sig selv, hvis du skifter fane)"
+    ],
+    [
+      "Knappen Bask igen",
+      "Start en ny flyvetur"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Sådan spiller du Flyvende fugl",
+      "p": [
+        "Tryk på Begynd at baske, så er fuglen i luften. Tryk et vilkårligt sted, klik, eller tryk på Space for at baske med vingerne og stige lidt; mellem slagene trækker tyngdekraften den ned igen. Styr fuglen gennem åbningen i hvert grønt rør. Hvert rør, du klarer, er ét point, som vises med store tal øverst på skærmen.",
+        "Rører du et rør eller jorden, er flyveturen slut. Du ser, hvor mange rør du klarede, hvilken medalje det giver, og om du slog din bedste flyvetur, som gemmes på denne enhed."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Styring"
+    },
+    {
+      "h": "Sådan bliver rørene hurtigere",
+      "p": [
+        "Rørene begynder med at glide mod fuglen med omkring 132 pixels i sekundet, med en åbning på 205 pixels at flyve igennem, og der kommer et nyt rør for hver 265 pixels. Hvert rør, du klarer, gør de næste lidt hurtigere, op til omkring 200 pixels i sekundet. En tur, der føltes rolig ved rør fem, flimrer forbi ved rør tredive.",
+        "Åbningen mellem rørene bliver aldrig mindre: udfordringen er farten, ikke pladsen. Fuglen falder med op til 700 pixels i sekundet, så sent på en tur synker den længere, end du tror, af ét enkelt misset tryk."
+      ]
+    },
+    {
+      "h": "Flyvemedaljer",
+      "table": {
+        "head": [
+          "Medalje",
+          "Klarede rør"
+        ],
+        "rows": [
+          [
+            "🥚 Æg",
+            "Under 10"
+          ],
+          [
+            "🥉 Bronzeflyver",
+            "10 til 19"
+          ],
+          [
+            "🥈 Sølvflyver",
+            "20 til 29"
+          ],
+          [
+            "🥇 Guldflyver",
+            "30 til 39"
+          ],
+          [
+            "💎 Platinflyver",
+            "40 eller mere"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Fuglen, der tog internettet med storm",
+      "p": [
+        "Flappy Bird blev lavet af Dong Nguyen, en vietnamesisk udvikler, der arbejdede under navnet .GEARS. Han udgav det i maj 2013, og i månedsvis lagde næsten ingen mærke til det. I begyndelsen af 2014 skød det pludselig op i toppen af gratislisterne: det skulle være blevet downloadet over 50 millioner gange og på sit højeste have tjent omkring 50.000 dollars om dagen på annoncer.",
+        "I februar 2014, da berømmelsen var størst, fjernede Nguyen spillet og sagde, at succesen var blevet for meget. Det gjorde det kun mere berømt: telefoner med spillet på blev sat til salg på nettet, og en bølge af kloner fyldte butikkerne. Denne version er samme idé, gratis i din browser: ét tryk, én fugl og rør, der ikke tilgiver."
+      ]
+    },
+    {
+      "h": "Tips til at flyve længere",
+      "ol": [
+        "Bask i en fast rytme i stedet for at trykke vildt. Korte, jævne tryk holder fuglen nær midten af åbningen.",
+        "Sigt efter midten af hver åbning, ikke toppen. Fuglen synker hurtigt mellem trykkene, så flyver du højt, har du ingen margin.",
+        "Kig på det næste rør, ikke på fuglen. Fingeren kender allerede rytmen; øjnene skal være et rør foran.",
+        "Bask ikke to gange i træk, medmindre fuglen falder. Et dobbelt slag sender den oftere ind i det øverste rør, end det redder den.",
+        "Hold mobilen med begge hænder, og tryk med tommelfingeren. Med én hånd ryster skærmen på det værst tænkelige tidspunkt."
+      ]
+    },
+    {
+      "h": "Flere arkadespil",
+      "p": [
+        "Vil du teste dine reaktioner på en anden måde, så se, hvor hurtigt du trykker, når signalet kommer i [[reaction-time-test]]. Vil du hellere styre end baske, så spis æg, og bliv længere i klassiske [[snake]]. Alle de hurtige spil finder du under [[cat:arcade|arkadespil]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Hvordan får jeg fuglen til at flyve?",
+          "Tryk et vilkårligt sted på spillet, klik, eller tryk på Space, pil op eller W. Hvert tryk er ét vingeslag, der løfter fuglen lidt; mellem trykkene trækker tyngdekraften den ned."
+        ],
+        [
+          "Hvor hurtige bliver rørene?",
+          "De starter på omkring 132 pixels i sekundet og øger med 2 pixels i sekundet for hvert klaret rør, op til omkring 200 pixels i sekundet. Åbningen har altid samme størrelse."
+        ],
+        [
+          "Hvilken score giver medalje?",
+          "10 rør giver bronze, 20 sølv, 30 guld og 40 eller flere platin. Med færre end 10 rør får du medaljen Æg."
+        ],
+        [
+          "Bliver min bedste score gemt?",
+          "Ja. Din bedste flyvetur gemmes i denne browser på denne enhed og vises øverst på skærmen og på startkortet."
+        ],
+        [
+          "Kan jeg sætte spillet på pause?",
+          "Ja. Brug pauseknappen øverst. Spillet går også på pause af sig selv, hvis du skifter til en anden fane eller app, så fuglen aldrig styrter, mens du kigger væk."
+        ],
+        [
+          "Er det her det officielle Flappy Bird?",
+          "Nej. Flyvende fugl er vores eget spil, lavet til denne side og inspireret af en klassisk genre. Det har ingen forbindelse til rettighedshaverne og er ikke godkendt af dem. Flappy Bird er et varemærke, der tilhører sin ejer."
+        ]
+      ],
+      "h": "Spørgsmål"
+    }
+  ],
+  "nameNote": "Danish name chosen from general knowledge; not checked against Danish game portals."
+}

@@ -1,0 +1,106 @@
+{
+  "title": "Kryds og bolle",
+  "aka": [
+    "tre på stribe",
+    "tic tac toe",
+    "kryds og bolle online",
+    "x og o",
+    "kryds bolle spil"
+  ],
+  "seoTitle": "Kryds og bolle – Spil mod computeren eller en ven",
+  "description": "Spil Kryds og bolle gratis mod computeren (Let, Mellem eller uovervindelige Svær), med en ven online via et link eller på samme enhed. Ingen download.",
+  "tagline": "Tre på stribe vinder. Kan du slå Svær?",
+  "time": "1 min",
+  "lede": "Kryds og bolle mod en computer med tre sværhedsgrader eller mod en ven på samme skærm. Svær taber aldrig, så uafgjort er en sejr.",
+  "controls": [
+    [
+      "Klik eller tryk",
+      "Sæt dit tegn"
+    ],
+    [
+      "1 til 9",
+      "Sæt på et felt (1 er øverst til venstre)"
+    ],
+    [
+      "Piletasterne, derefter Enter",
+      "Flyt mellem felterne og sæt"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Regler",
+      "p": [
+        "Spillerne skiftes til at sætte deres tegn, X eller O, i et gitter på 3×3. Den første, der får tre på stribe, vandret, lodret eller diagonalt, vinder. Er alle ni felter fyldt uden tre på stribe, er runden uafgjort.",
+        "I denne version er du X mod computeren. Første træk skifter hver runde, så nogle gange begynder computeren."
+      ]
+    },
+    {
+      "h": "Styring",
+      "controls": true
+    },
+    {
+      "h": "Sådan taber du aldrig",
+      "p": [
+        "Perfekt spillet ender Kryds og bolle altid uafgjort. For at spille perfekt går du listen igennem ved hvert træk og tager det første, der passer:"
+      ],
+      "ol": [
+        "Vind: har du to på stribe, og er det tredje felt ledigt, så tag det.",
+        "Blokér: har modstanderen to på stribe, så tag det tredje felt.",
+        "Gaffel: lav et træk, der skaber to linjer med to på én gang. Kun den ene kan blokeres.",
+        "Stop en gaffel: kan modstanderen lave en i næste tur, så forhindr det, helst ved selv at få to på stribe, så der skal svares.",
+        "Tag midten.",
+        "Står modstanderen i et hjørne, så tag det modsatte hjørne.",
+        "Tag et ledigt hjørne.",
+        "Tag et ledigt felt i siden."
+      ]
+    },
+    {
+      "h": "Sværhedsgrader",
+      "dl": [
+        [
+          "Let",
+          "Mest tilfældigt. Ser nogle gange et vindende træk og blokerer sjældent dit. God til at lære spillet eller til de yngste."
+        ],
+        [
+          "Mellem",
+          "Tager en sejr, når den ser en, og blokerer som regel dine linjer, men kan fanges med en gaffel."
+        ],
+        [
+          "Svær",
+          "Ser på alle mulige spil, før den trækker, så den taber aldrig. Dit mål er uafgjort."
+        ]
+      ]
+    },
+    {
+      "h": "Et meget gammelt spil",
+      "p": [
+        "Spil med tre på stribe har eksisteret længe. I Romerriget spillede man en version, der hed terni lapilli, og i Storbritannien hedder spillet noughts and crosses.",
+        "I 1952 blev en version ved navn OXO programmeret på computeren EDSAC på universitetet i Cambridge. Det er et af de allerførste computerspil."
+      ]
+    },
+    {
+      "h": "Flere spil at prøve",
+      "p": [
+        "Klar til et større bræt? I [[tic-tac-toe-4x4-4-in-a-row]] spiller du det samme spil i et gitter på 4×4, hvor fire på stribe vinder. Vil du have et andet spil med en ven på samme skærm, så prøv [[rock-paper-scissors]], eller skiftes i [[memory-match]]. Der er flere spil for to under [[cat:two-player|spil for 2 spillere]] og flere tænkespil under [[cat:strategy|strategispil]]."
+      ]
+    },
+    {
+      "h": "Spørgsmål",
+      "faq": [
+        [
+          "Hvordan spiller jeg med en ven?",
+          "På to måder. For at spille online trykker du på Spil online under brættet og sender linket til din ven: spillet starter, så snart linket bliver åbnet, og I kan spille runde efter runde. For at dele én enhed åbner du indstillingerne og vælger 2 spillere. X begynder, derefter O."
+        ],
+        [
+          "Hvad er det bedste første træk?",
+          "Midten, og derefter et hjørne. De giver dig flest måder at få tre på stribe."
+        ],
+        [
+          "Bliver min score gemt?",
+          "Ja. Sejre, nederlag og uafgjorte tælles på din enhed, hver for sig for hver spiltype og sværhedsgrad."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "\"Kryds og bolle\" is the everyday Danish name. From general knowledge, not checked online."
+}

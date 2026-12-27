@@ -1,0 +1,142 @@
+{
+  "title": "Flipper",
+  "aka": [
+    "flipperspel",
+    "pinball",
+    "flipper online",
+    "flipperspel gratis",
+    "pinball spel"
+  ],
+  "seoTitle": "Flipper – Spela klassiskt flipperspel gratis online",
+  "description": "Spela Flipper gratis: slå med flipprarna, studsa bollen mot bumprarna och låt den inte rinna ut. Tre bollar och en jackpot på 500 poäng.",
+  "tagline": "Tre bollar. Två flipprar. Låt den inte rinna ut.",
+  "time": "2 min",
+  "lede": "Arkadklassikern, krympt till ett enda lysande bord. En silverboll faller uppifrån, studsar mot tre klara bumprar, skramlar längs slingshotarna och faller mot gapet mellan dina två flipprar. Din uppgift är att hålla den vid liv. Varje bumper är värd 100 poäng, varje slingshot 10, och tänder du alla tre bumprarna med samma boll vinner du en jackpot på 500 poäng. Du har tre bollar, och bordet förlåter aldrig ett sent slag.",
+  "controls": [
+    [
+      "Vänsterpilen eller Z",
+      "Slå med vänster flipper"
+    ],
+    [
+      "Högerpilen eller /",
+      "Slå med höger flipper"
+    ],
+    [
+      "Tryck på bordets vänstra eller högra halva",
+      "Slå med flippern på den sidan (håll intryckt för att hålla den uppe)"
+    ],
+    [
+      "Space eller ett tryck",
+      "Skjuta iväg bollen"
+    ],
+    [
+      "Pausknappen högst upp",
+      "Pausa spelet (det pausas också av sig självt om du byter flik)"
+    ],
+    [
+      "Knappen Spela igen",
+      "Starta ett nytt spel med tre bollar"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Så spelar du Flipper",
+      "p": [
+        "Tryck på Börja spela och tryck sedan på skärmen eller på Space för att skjuta iväg bollen. Den far upp genom bumprarna och kommer tillbaka ner mot flipprarna. Slå i rätt ögonblick för att skicka upp den igen: vänster flipper är vänsterpilen eller Z, höger är högerpilen eller /, och på mobilen trycker du på bordets vänstra eller högra halva. Håll en flipper uppe för att fånga bollen och låta den lugna sig innan du skjuter.",
+        "Bollen är förlorad när den faller mellan flipprarna, förbi de sluttande skenorna. Du har tre bollar per spel. När den tredje är borta är spelet slut och poängen slutgiltig. Slår du ditt rekord sparas det nya på den här enheten."
+      ]
+    },
+    {
+      "controls": true,
+      "h": "Kontroller"
+    },
+    {
+      "h": "Så fungerar poängen",
+      "p": [
+        "Varje bumperträff ger 100 poäng, och en bumper som träffats lyser så länge bollen är i spel. Tänd alla tre med samma boll så vinner du en jackpot på 500 poäng; sedan släcks lamporna och du kan vinna den igen. Varje slingshot ger 10 poäng, och en passage genom en rullbana tänder en stjärna för 50 poäng. Tänd båda stjärnorna med samma boll för en banbonus på 250 poäng.",
+        "Det finns ingen timer och inga nivåer: bara att bollen rinner ut avslutar den. Lång speltid är värd mycket mer än en lycklig studs, för varje bumper på vägen upp är 100 poäng till."
+      ],
+      "table": {
+        "head": [
+          "Vad som händer",
+          "Poäng"
+        ],
+        "rows": [
+          [
+            "Bumperträff",
+            "100"
+          ],
+          [
+            "Alla tre bumprarna tända med samma boll",
+            "500 jackpot"
+          ],
+          [
+            "Slingshotträff",
+            "10"
+          ],
+          [
+            "Rullbana",
+            "50"
+          ],
+          [
+            "Båda banorna tända med samma boll",
+            "250 bonus"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Från det första flipperspelet till arkaden",
+      "p": [
+        "Flipperspelet växte fram ur bagatell, ett sällskapsspel där man sköt kulor uppför ett sluttande bräde fullt av stift. Det första myntdrivna flipperspelet, Baffle Ball, kom 1931, och flipprarna som definierar spelet i dag kom först 1947, på Gottliebs Humpty Dumpty. Innan dess kunde spelarna bara se på när kulan föll.",
+        "Under 1970- och 1980-talen var flipperspel självklara i varje arkadhall, med elektronisk poängräkning, blinkande lampor och ljudeffekter, och The Addams Family (1992) blev det bäst säljande genom tiderna. Det här bordet behåller kärnan: två flipprar, tre bumprar och en boll som alltid vill rinna ut."
+      ]
+    },
+    {
+      "h": "Tips för högre poäng",
+      "ol": [
+        "Slå hellre en aning sent än tidigt. Bollen ska vara nära flippern när den svänger upp, så går slaget högt och rakt i stället för åt sidan.",
+        "Sikta på bumprarna, inte på väggarna. En boll upp genom mitten faller tillbaka genom bumprarna, där varje träff ger 100 poäng.",
+        "Fånga bollen när den rullar långsamt: håll en flipper uppe, låt bollen lägga sig och slå när du är redo att sikta.",
+        "Håll koll på bumprarnas lampor. Lyser två är jackpotten en bra träff bort, så sikta nästa skott på den mörka.",
+        "Håll mobilen i båda händerna och tryck med tummarna: vänster tumme för vänster flipper, höger för höger."
+      ]
+    },
+    {
+      "h": "Fler arkadspel",
+      "p": [
+        "Gillar du att studsa en boll, styr racketen och krossa tegelstenar i [[brick-breaker]]. För ett snabbare reflextest mot en flotta rymdvarelser, prova [[alien-attack]]. Alla snabba spel finns bland [[cat:arcade|arkadspelen]]."
+      ]
+    },
+    {
+      "faq": [
+        [
+          "Hur slår jag med flipprarna?",
+          "Vänsterpilen eller Z styr vänster flipper, högerpilen eller / den högra. På mobilen trycker du på bordets vänstra eller högra halva. Håll intryckt för att hålla en flipper uppe."
+        ],
+        [
+          "Hur många bollar får jag?",
+          "Tre bollar per spel. En boll är slut när den faller mellan flipprarna, och spelet är slut när den tredje är borta."
+        ],
+        [
+          "Hur vinner jag jackpotten?",
+          "Träffa alla tre bumprarna med samma boll. Varje träffad bumper fortsätter att lysa, och när den tredje tänds får du 500 poäng och lamporna släcks."
+        ],
+        [
+          "Vad är rullbanorna?",
+          "De två cirklarna med stjärnor till vänster och höger på bordet. Går bollen genom en tänds den för 50 poäng; båda med samma boll ger en bonus på 250 poäng."
+        ],
+        [
+          "Sparas mitt bästa resultat?",
+          "Ja. Ditt bästa resultat sparas i den här webbläsaren på den här enheten och visas högst upp på skärmen och på startkortet."
+        ],
+        [
+          "Kan jag pausa spelet?",
+          "Ja. Använd pausknappen högst upp. Spelet pausas också av sig självt om du byter till en annan flik eller app, så bollen rinner aldrig ut medan du tittar bort."
+        ]
+      ],
+      "h": "Frågor"
+    }
+  ],
+  "nameNote": "Swedish name chosen from general knowledge; not checked against Swedish game portals."
+}

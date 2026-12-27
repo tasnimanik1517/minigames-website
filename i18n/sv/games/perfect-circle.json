@@ -1,0 +1,145 @@
+{
+  "title": "Perfekt cirkel",
+  "aka": [
+    "rita en perfekt cirkel",
+    "perfect circle",
+    "cirkelspel",
+    "hur rund är din cirkel",
+    "rita cirkel test"
+  ],
+  "seoTitle": "Perfekt cirkel – Kan du rita en perfekt cirkel?",
+  "description": "Rita en cirkel runt planeten i ett drag och se hur rund den är, på tiondels procent när. Samla märken från Potatis till Giottos O och se en måne följa den.",
+  "tagline": "Rita en bana. Hur rund kan du få den?",
+  "time": "1 min",
+  "lede": "Kan du rita en perfekt cirkel på fri hand? Det är ett av de äldsta testen av en stadig hand, och här ritar du den som en bana: en mjuk slinga runt en liten blå planet, i ett enda drag. Spelet mäter hur rund den är på tiondels procent när, visar den perfekta cirkeln du siktade på och skickar en liten måne längs din bana.",
+  "controls": [
+    [
+      "Tryck och dra runt planeten",
+      "Rita cirkeln med musen eller ett finger"
+    ],
+    [
+      "Gå hela vägen runt",
+      "Spelet ger poäng när du är tillbaka vid starten"
+    ],
+    [
+      "Lyft fingret eller släpp musknappen",
+      "Sluta i förtid (kostar några poäng)"
+    ],
+    [
+      "Rita igen",
+      "Starta ett nytt försök när du vill"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Så spelar du Perfekt cirkel",
+      "p": [
+        "Tryck var som helst på himlen och rita en slinga runt planeten utan att lyfta fingret eller släppa musknappen. Linjen lyser grönt där den följer en jämn cirkel och blir gul, orange och till sist röd där den vinglar iväg. Det stora talet högst upp visar hur rund cirkeln är hittills.",
+        "Så fort du har gått hela varvet poängsätter spelet cirkeln, ritar den perfekta som en streckad linje och låter en måne flyga längs din bana. Det finns bara tre regler: gå runt planeten, inte igenom den; gör cirkeln mer än dubbelt så bred som planeten; och gå åtminstone det mesta av varvet. Stannar du lite för tidigt kostar varje saknad grad 0,15 poäng."
+      ]
+    },
+    {
+      "h": "Kontroller",
+      "controls": true
+    },
+    {
+      "h": "Så räknas poängen",
+      "p": [
+        "Spelet mäter avståndet från planetens mitt till punkter som är jämnt fördelade längs din linje. Snittet av avstånden är cirkelns radie, och poängen beror på hur mycket linjen avviker från den. Den jämna fördelningen gör att långsamma, försiktiga delar inte väger tyngre än snabba.",
+        "En cirkel som följer sin radie exakt ger 100 %. Varje 1 % i genomsnittlig avvikelse drar 4,5 poäng, så en cirkel vars radie i snitt varierar 2 % får ungefär 91 %. Att stanna i förtid kostar 0,15 poäng för varje grad du hoppar över."
+      ]
+    },
+    {
+      "h": "Banmärken",
+      "table": {
+        "head": [
+          "Märke",
+          "Poäng"
+        ],
+        "rows": [
+          [
+            "🥔 Potatis",
+            "Under 50 %"
+          ],
+          [
+            "🥚 Ägg",
+            "50 % till 69,9 %"
+          ],
+          [
+            "🍪 Kaka",
+            "70 % till 79,9 %"
+          ],
+          [
+            "🍊 Apelsin",
+            "80 % till 87,9 %"
+          ],
+          [
+            "🌕 Fullmåne",
+            "88 % till 93,9 %"
+          ],
+          [
+            "🔮 Kristallkula",
+            "94 % till 96,9 %"
+          ],
+          [
+            "⭕ Giottos O",
+            "97 % eller mer"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Historien om Giottos O",
+      "p": [
+        "Det finaste märket har fått sitt namn av en historia som Giorgio Vasari berättar i sina konstnärsbiografier från 1550. Påven Benedictus XI ska ha skickat en hovman för att samla in provteckningar från målare, så att han kunde välja vem som skulle smycka Peterskyrkan i Rom. När hovmannen kom till Giotto i Florens tog målaren ett papper och en penna med rött bläck, pressade armen mot sidan som en passare och ritade en enda cirkel.",
+        "Hovmannen trodde att han blev lurad, men påven och hans rådgivare förstod: en så rund cirkel, ritad på fri hand i ett enda drag, visade mer skicklighet än någon tavla. Historien gav Toscana talesättet ”rundare än Giottos O”. Vasari förklarar att det var ett skämt, för ordet tondo betydde både helt rund och trögtänkt."
+      ]
+    },
+    {
+      "h": "Tips för en rundare cirkel",
+      "ol": [
+        "Rör armen från armbågen eller axeln, inte från handleden, precis som Giotto låste armen mot sidan.",
+        "Rita i jämn, lagom fart. Går det mycket långsamt skakar linjen, och stressar du blir den tillplattad till en oval.",
+        "Titta på planeten i mitten i stället för på fingertoppen, och tänk på att hålla samma avstånd hela vägen runt.",
+        "Gör den större. I en liten cirkel blir varje liten skakning en stor procent.",
+        "Vila sidan av handen mot skärmkanten eller bordet när du ritar på mobilen.",
+        "Ta ett andetag och rita i en enda mjuk rörelse. Tvekan i början syns som en bula."
+      ]
+    },
+    {
+      "h": "Varför cirklar är så svåra att rita",
+      "p": [
+        "Armen fungerar som en uppsättning gångjärn. För att röra en fingertopp i en cirkel måste axel, armbåge och handled öka och minska farten i precis rätt ögonblick, och varje miss gör cirkeln till ett ägg eller en oval. De flesta ritar dessutom lite snabbare åt vissa håll än åt andra, och det drar ut ena sidan.",
+        "Cirklar är speciella i matematiken också: av alla former du kan rita med en linje av en viss längd omsluter cirkeln störst yta. Såpbubblor visar samma sak i tre dimensioner: en rund bubbla rymmer mest luft med minst såphinna, och därför svävar bubblor som klot."
+      ]
+    },
+    {
+      "h": "Fler skicklighetstester",
+      "p": [
+        "En stadig hand är en färdighet, snabbhet en annan. Ta reda på hur fort du reagerar i [[reaction-time-test]] eller hur många ord i minuten du klarar i [[typing-speed-test]]. För något lugnare, blanda fram nya saker i [[endless-craft]]. Alla tester finns bland [[cat:skill|skicklighetsspelen]]."
+      ]
+    },
+    {
+      "h": "Frågor",
+      "faq": [
+        [
+          "Var ska jag börja?",
+          "Var du vill, på vilket avstånd som helst från planeten. Medurs och moturs fungerar lika bra."
+        ],
+        [
+          "Varför fick min cirkel ingen poäng?",
+          "Den måste gå runt planeten utan att röra den, vara mer än dubbelt så bred som planeten och gå åtminstone det mesta av varvet. Meddelandet högst upp berättar vilken regel du missade."
+        ],
+        [
+          "Är det lättare med mus eller finger?",
+          "Båda fungerar. En mus är oftast stadigare, ett finger känns naturligare. Ditt bästa resultat sparas i båda fallen."
+        ],
+        [
+          "Sparas mitt bästa resultat?",
+          "Ja. Ditt bästa resultat och antalet försök sparas i den här webbläsaren på den här enheten."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Swedish name chosen from general knowledge; not checked against Swedish game portals."
+}

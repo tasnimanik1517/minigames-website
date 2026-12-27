@@ -1,0 +1,190 @@
+{
+  "title": "2048",
+  "aka": [
+    "2048 spil",
+    "2048 puslespil",
+    "talspil 2048",
+    "saml tal spil",
+    "tal puslespil"
+  ],
+  "seoTitle": "2048 – Spil talpuslespillet gratis online",
+  "description": "Spil 2048 gratis online: skub ædelsten, saml ens tal, og skab 2048-diamanten. Bræt på 3×3, 4×4 og 5×5, fortryd og gemte spil. Ingen download.",
+  "tagline": "Skub, saml, og skab 2048-stenen.",
+  "time": "5–20 min",
+  "lede": "Det klassiske talpuslespil, bygget om med juveler. Hver gang to ens sten smelter sammen, får du en sjældnere, indtil du har skabt den regnbuefarvede 2048-diamant. Vælg et bræt på 3×3, 4×4 eller 5×5, gem dine tre fortrydelser til det rette øjeblik, og vend tilbage til spillet, når du har lyst.",
+  "controls": [
+    [
+      "Piletasterne eller WASD",
+      "Skub alle sten i den retning"
+    ],
+    [
+      "Swipe",
+      "Skub på mobil eller tablet"
+    ],
+    [
+      "Træk med musen",
+      "Skub på en computer uden taster"
+    ],
+    [
+      "U eller Ctrl+Z",
+      "Fortryd sidste træk (tre pr. spil)"
+    ],
+    [
+      "N",
+      "Start et nyt spil"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Sådan spiller du 2048",
+      "p": [
+        "Hvert træk skubber alle sten på brættet så langt, de kan komme i én retning. Når to sten med samme tal mødes, bliver de til én sten med summen, så to 8’ere bliver en 16, og to 16’ere bliver en 32.",
+        "Efter hvert træk dukker en ny sten op på et ledigt felt. Som regel er det en 2’er, og én ud af ti gange er det en 4’er. Brættet fyldes langsomt, så det gælder om at skabe plads hurtigere, end den slipper op. Når du hverken kan skubbe eller samle, er spillet slut."
+      ]
+    },
+    {
+      "h": "Styring",
+      "controls": true
+    },
+    {
+      "h": "Ædelstenenes stige",
+      "p": [
+        "I denne version har hvert tal sin egen sten, så du kan læse brættet på farverne, før du læser tallene. Jo højere tal, desto stærkere glød."
+      ],
+      "table": {
+        "head": [
+          "Tal",
+          "Ædelsten"
+        ],
+        "rows": [
+          [
+            "2",
+            "Bleg akvamarin"
+          ],
+          [
+            "4",
+            "Mint"
+          ],
+          [
+            "8",
+            "Topas"
+          ],
+          [
+            "16",
+            "Rav"
+          ],
+          [
+            "32",
+            "Rubin"
+          ],
+          [
+            "64",
+            "Pink spinel"
+          ],
+          [
+            "128",
+            "Guld"
+          ],
+          [
+            "256",
+            "Smaragd"
+          ],
+          [
+            "512",
+            "Safir"
+          ],
+          [
+            "1024",
+            "Ametyst"
+          ],
+          [
+            "2048",
+            "Regnbuediamant"
+          ],
+          [
+            "4096 og op",
+            "Onyks med guldtal"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Tre brætstørrelser",
+      "dl": [
+        [
+          "3×3 Lille",
+          "Kun ni felter, så hvert træk tæller. Målet her er 512-safiren; 1024 er en rigtig bedrift."
+        ],
+        [
+          "4×4 Klassisk",
+          "Den oprindelige udfordring. Skab 2048-diamanten, og fortsæt så mod 4096."
+        ],
+        [
+          "5×5 Stort",
+          "Femogtyve felter giver plads til at rette fejl. En afslappet vej til 2048 og et godt bræt til at lære hjørnemetoden."
+        ]
+      ]
+    },
+    {
+      "h": "En strategi, der faktisk virker",
+      "p": [
+        "De fleste vindende spil følger samme plan: parkér din største sten i et hjørne, og lad den aldrig forlade det."
+      ],
+      "ol": [
+        "Vælg et hjørne, for eksempel nederst til venstre, og skub mest nedad og til venstre, så din største sten bliver der.",
+        "Byg en faldende kæde langs den nederste række: den største i hjørnet, så den næststørste ved siden af, og så videre. Så ruller sammensmeltningerne langs kæden som dominobrikker.",
+        "Hold den nederste række fuld. Er der et hul, kan et skub til højre trække stenen ud af hjørnet.",
+        "Brug den tredje retning (højre i eksemplet), når du er nødt til det, og undgå den fjerde (op), medmindre der ikke er andre træk.",
+        "Saml små sten tidligt. Et bræt fuldt af spredte 2’ere og 4’ere fyldes hurtigt.",
+        "Tænk ét træk frem: efter hvert skub lander en ny sten på et tilfældigt ledigt felt, og det kan være der, hvor du mindst vil have den.",
+        "Gem dine tre fortrydelser til rigtige nødsituationer, som når en sten lander i dit hjørne."
+      ]
+    },
+    {
+      "h": "Hvor mange træk og point kræver 2048?",
+      "p": [
+        "Nye sten er 2’ere og 4’ere, i gennemsnit 2,2 værd, og hvert træk tilføjer præcis én. At samle værdien 2048 i én sten kræver derfor mindst omkring 930 træk, og i et rigtigt spil flere, fordi der altid er andre sten på brættet.",
+        "Hver sammensmeltning lægger den nye stens tal til din score. Bygges en 2048-sten udelukkende af 2’ere, giver alle sammensmeltninger på vejen præcis 20.480 point. Derfor betyder en score omkring 20.000 som regel, at diamanten er tæt på."
+      ]
+    },
+    {
+      "h": "Hvor 2048 kommer fra",
+      "p": [
+        "Det oprindelige 2048 blev lavet af den italienske udvikler Gabriele Cirulli og udgivet gratis i marts 2014. Han byggede det på en weekend, og idéen med at skubbe og samle kom fra mobilspillet Threes! via en tidligere udgave, der hed 1024.",
+        "Inden for få uger blev det spillet af millioner af mennesker, og den åbne kildekode førte til utallige versioner. Denne holder fast i de klassiske regler og tilføjer egne ædelsten, tre brætstørrelser, fortryd og gemte spil."
+      ]
+    },
+    {
+      "h": "Flere spil at prøve",
+      "p": [
+        "Kan du lide at samle ting? Slip frugt i en krukke, og lav en vandmelon i [[fruit-merge]], eller fyld rækker og kolonner i [[block-puzzle]]. Vil du have et puslespil helt uden tidspres, så sorter farvede kugler i [[ball-sort]]. Flere hjernevridere finder du under [[cat:puzzle|puslespil]]."
+      ]
+    },
+    {
+      "h": "Spørgsmål",
+      "faq": [
+        [
+          "Slutter spillet ved 2048?",
+          "Nej. Når du har skabt 2048-diamanten, kan du fortsætte på samme bræt og gå efter 4096 og endnu højere."
+        ],
+        [
+          "Bliver mit spil gemt?",
+          "Ja. Dit igangværende spil og din rekord gemmes på denne enhed for hver brætstørrelse, så du kan lukke siden og fortsætte senere."
+        ],
+        [
+          "Hvordan virker Fortryd?",
+          "Du får tre fortrydelser pr. spil. Hver af dem tager dit seneste træk tilbage, også pointene. Du kan ikke fortryde to gange i træk."
+        ],
+        [
+          "Hvorfor kom der en 4’er i stedet for en 2’er?",
+          "Én ud af ti nye sten er en 4’er. Det er tilfældigt, så regn med det."
+        ],
+        [
+          "Kan jeg spille uden tastatur?",
+          "Ja. Swipe på mobil eller tablet, eller træk hen over brættet med musen."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Same name in Danish."
+}

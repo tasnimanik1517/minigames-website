@@ -1,0 +1,156 @@
+{
+  "title": "Párkereső",
+  "aka": [
+    "memóriajáték",
+    "memory játék",
+    "párosító játék",
+    "kártyás memóriajáték",
+    "memóriajáték gyerekeknek"
+  ],
+  "seoTitle": "Párkereső – Ingyenes memóriajáték 1 vagy 2 játékosnak",
+  "description": "Játssz ingyen a Párkeresővel: fordíts fel két kártyát, találd meg a párokat, és szerezz három csillagot. Négy méret, négy képkészlet, 1–2 játékos.",
+  "tagline": "Fordítsd fel, jegyezd meg, párosítsd. Megvan a három csillag?",
+  "time": "1–4 perc",
+  "lede": "A klasszikus párosító játék barátságos arccal. Egyszerre két kártyát fordíts fel, és tartsd meg az összes megtalált párt. Játssz egyedül az óra és a lépésszámod ellen, vagy felváltva egy baráttal ugyanazon a képernyőn, állatokkal, édességekkel, tengeri lényekkel vagy űrbéli képekkel a kártyákon.",
+  "controls": [
+    [
+      "Kattintás vagy koppintás egy kártyára",
+      "Felfordítod"
+    ],
+    [
+      "Nyílbillentyűk",
+      "Lépkedsz a kártyák között"
+    ],
+    [
+      "Enter vagy Space",
+      "A kijelölt kártya felfordítása"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Hogyan kell játszani a Párkeresővel",
+      "p": [
+        "Kezdetben minden kártya képpel lefelé van, és minden kép pontosan két kártyán szerepel. Fordíts fel bármelyik kettőt. Ha a képek egyeznek, a pár nyitva marad. Ha nem, mindkettő visszafordul, és neked kell megjegyezned, mi hol volt.",
+        "Egyedül játszva minden felfordított kártyapár egy lépés, és az óra az első kártyával indul. Találd meg az összes párt a lehető legkevesebb lépésből."
+      ]
+    },
+    {
+      "h": "Irányítás",
+      "controls": true
+    },
+    {
+      "h": "Méretek és csillagok",
+      "p": [
+        "A tábla alatti beállításokban választod ki, hány kártyával játszol. A csillagjaid attól függenek, hány lépés kellett a párok számához képest."
+      ],
+      "table": {
+        "head": [
+          "Méret",
+          "Kártyák",
+          "Párok",
+          "3 csillag",
+          "2 csillag"
+        ],
+        "rows": [
+          [
+            "Könnyű",
+            "12",
+            "6",
+            "9 lépés vagy kevesebb",
+            "14 vagy kevesebb"
+          ],
+          [
+            "Normál",
+            "16",
+            "8",
+            "12 vagy kevesebb",
+            "18 vagy kevesebb"
+          ],
+          [
+            "Nehéz",
+            "20",
+            "10",
+            "15 vagy kevesebb",
+            "22 vagy kevesebb"
+          ],
+          [
+            "Profi",
+            "30",
+            "15",
+            "23 vagy kevesebb",
+            "33 vagy kevesebb"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Két játékos egy képernyőn",
+      "p": [
+        "Válts „2 játékos” módra, és adogassátok az eszközt. A felső címke annál világít, aki következik. Ha találsz egy párt, pontot kapsz, és újra jössz, különben a másik játékos következik. Amikor az utolsó pár is megvan, az nyer, akinek több van, egyenlőségnél pedig döntetlen.",
+        "Kettesben nemcsak a saját memóriád számít: minden kártya, amelyet az ellenfél felfordít, ingyen információ neked, úgyhogy az ő körét is ugyanúgy figyeld, mint a sajátodat."
+      ]
+    },
+    {
+      "h": "Képkészletek",
+      "dl": [
+        [
+          "Állatok",
+          "Pandák, rókák, baglyok, békák, egyszarvúak és mások. A legkönnyebb készlet a kicsiknek, mert minden kép nevét ismerik."
+        ],
+        [
+          "Édességek",
+          "Fánkok, muffinok, nyalókák és torták. Több képnek egyforma a színe, ettől ez a készlet kicsit trükkösebb."
+        ],
+        [
+          "Óceán",
+          "Halak, polipok, rákok, teknősök és bálnák lágy kék kártyákon."
+        ],
+        [
+          "Űr",
+          "Rakéták, bolygók, üstökösök és űrhajósok sötét kártyákon, néhány szándékosan hasonló képpel."
+        ]
+      ]
+    },
+    {
+      "h": "Hogyan jegyezz meg több kártyát",
+      "ol": [
+        "Mondd ki magadban a kép nevét, amikor egy kártya felfordul: „róka, bal felső”. A szavak jobban megragadnak, mint a képek magukban.",
+        "Állandó sorrendben fordítsd fel a kártyákat, például soronként, így mindig tudod, melyiket láttad már.",
+        "Ha az első kártyád olyan képet mutat, amelyet már láttál, fordítsd fel a párját. Ha új, egy még nem látott kártyát fordíts fel: lehet szerencséd, és ha nem, akkor is megismertél még egyet.",
+        "Rendezd kis csoportokba az ismert kártyákat, például „a sarokpár” vagy „a két macska a középső sorban”.",
+        "Ne pazarolj lépést olyan kártyákra, amelyekről már tudod, hogy nem egyeznek."
+      ]
+    },
+    {
+      "h": "Miért nehezebb, mint amilyennek látszik",
+      "p": [
+        "A munkamemóriád, amely azt tartja számon, ami épp történik, egyszerre csak néhány dolgot bír el. A kutatók régóta vitatkoznak a számon: George Miller híres, 1956-os cikke körülbelül hetet javasolt, a későbbi munkák szerint a legtöbbeknél inkább négy csoport körül van. Egy 30 kártyás tábla ezt messze meghaladja, ezért számítanak ennyit a fenti elnevezős és csoportosítós trükkök.",
+        "Maga a játék régi, és sok neve van. Angolul gyakran Concentrationnek hívják, ez volt egy köré épült amerikai tévés vetélkedő címe is, Nagy-Britanniában pedig Pairs vagy Pelmanism néven ismerik."
+      ]
+    },
+    {
+      "h": "További játékok, amelyeket érdemes kipróbálni",
+      "p": [
+        "Eddz egy másik képességet itt: [[reaction-time-test]], vagy játssz egy baráttal ezzel: [[tic-tac-toe]]. Ha pihentető felfedezésre vágysz, próbáld ki ezt: [[endless-craft]]. Továbbiakat a [[cat:two-player|2 személyes játékok]] között találsz."
+      ]
+    },
+    {
+      "h": "Kérdések",
+      "faq": [
+        [
+          "Elmenti a legjobb eredményeimet?",
+          "Igen. Méretenként a legjobb eredményedet, először a legkevesebb lépést, aztán a leggyorsabb időt, ez az eszköz menti."
+        ],
+        [
+          "Gyerekeknek is jó?",
+          "Igen. A „Könnyű” szint az „Állatok” készlettel szelíd kezdés, és nincs óra, amely véget vetne a játéknak, így senki sem fut ki az időből."
+        ],
+        [
+          "Minden játékban más a tábla?",
+          "Igen. A képeket minden alkalommal véletlenszerűen választja a készletből, és megkeveri."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Generic \"find the pairs\" title; \"Memory\" is a trademark for this kind of game, so it is in aka only."
+}

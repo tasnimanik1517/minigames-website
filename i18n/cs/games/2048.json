@@ -1,0 +1,190 @@
+{
+  "title": "2048",
+  "aka": [
+    "hra 2048",
+    "hlavolam 2048",
+    "spojování čísel",
+    "číselná hra",
+    "2048 online"
+  ],
+  "seoTitle": "2048 – číselný hlavolam zdarma online",
+  "description": "Hraj 2048 zdarma: posouvej drahokamy, spojuj stejná čísla a vytvoř diamant 2048. Plochy 3×3, 4×4 a 5×5, vracení tahů a žádné stahování.",
+  "tagline": "Posouvej, spojuj a vytvoř drahokam 2048.",
+  "time": "5–20 min",
+  "lede": "Číselný hlavolam s drahokamy místo dlaždic. Každé spojení promění dva stejné kameny v jeden vzácnější, až po duhový diamant 2048. Vyber si plochu 3×3, 4×4 nebo 5×5, šetři tři vrácení tahu na horší časy a vracej se ke hře, kdy chceš.",
+  "controls": [
+    [
+      "Šipky nebo WASD",
+      "Posunout všechny drahokamy tím směrem"
+    ],
+    [
+      "Přejetí prstem",
+      "Posun na mobilu nebo tabletu"
+    ],
+    [
+      "Tažení myší",
+      "Posun na počítači bez kláves"
+    ],
+    [
+      "U nebo Ctrl+Z",
+      "Vrátit poslední tah (třikrát za hru)"
+    ],
+    [
+      "N",
+      "Začít novou hru"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Jak se hraje 2048",
+      "p": [
+        "Každý tah posune všechny drahokamy na ploše jedním směrem až na doraz. Když se potkají dva kameny se stejným číslem, spojí se v jeden s hodnotou jejich součtu: ze dvou 8 vznikne 16 a ze dvou 16 vznikne 32.",
+        "Po každém tahu se na volném políčku objeví nový drahokam. Většinou je to 2, v jednom případě z deseti 4. Plocha se pomalu plní, takže jde o to uvolňovat místo rychleji, než dojde. Když se už nic nedá posunout ani spojit, hra končí."
+      ]
+    },
+    {
+      "h": "Ovládání",
+      "controls": true
+    },
+    {
+      "h": "Žebříček drahokamů",
+      "p": [
+        "V této verzi má každé číslo vlastní kámen, takže plochu přečteš podle barev dřív, než rozeznáš číslice. Čím vyšší číslo, tím jasnější záře."
+      ],
+      "table": {
+        "head": [
+          "Číslo",
+          "Drahokam"
+        ],
+        "rows": [
+          [
+            "2",
+            "Bledý akvamarín"
+          ],
+          [
+            "4",
+            "Mátový"
+          ],
+          [
+            "8",
+            "Topaz"
+          ],
+          [
+            "16",
+            "Jantar"
+          ],
+          [
+            "32",
+            "Rubín"
+          ],
+          [
+            "64",
+            "Růžový spinel"
+          ],
+          [
+            "128",
+            "Zlato"
+          ],
+          [
+            "256",
+            "Smaragd"
+          ],
+          [
+            "512",
+            "Safír"
+          ],
+          [
+            "1024",
+            "Ametyst"
+          ],
+          [
+            "2048",
+            "Duhový diamant"
+          ],
+          [
+            "4096 a více",
+            "Onyx se zlatými číslicemi"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Tři velikosti plochy",
+      "dl": [
+        [
+          "3×3 Malá",
+          "Jen devět políček, takže záleží na každém tahu. Tady je cílem safír 512 a 1024 je opravdový úspěch."
+        ],
+        [
+          "4×4 Klasická",
+          "Původní výzva. Vytvoř diamant 2048 a pak pokračuj ke 4096."
+        ],
+        [
+          "5×5 Velká",
+          "Dvacet pět políček ti dá prostor chyby napravit. Pohodová cesta k 2048 a dobrá plocha na nácvik rohové metody."
+        ]
+      ]
+    },
+    {
+      "h": "Strategie, která opravdu funguje",
+      "p": [
+        "Většina vítězných her má stejný plán: dostaň největší drahokam do rohu a už ho odtamtud nepouštěj."
+      ],
+      "ol": [
+        "Vyber roh, třeba levý dolní, a posouvej hlavně dolů a doleva, aby největší drahokam zůstal na místě.",
+        "Ve spodní řadě stav klesající řetěz: největší v rohu, vedle něj druhý největší a tak dál. Spojení se pak sesypou jako domino.",
+        "Udržuj spodní řadu plnou. Když je v ní mezera, posun doprava může kámen z rohu vytáhnout.",
+        "Třetí směr (v tomto příkladu doprava) použij, když musíš, a čtvrtému (nahoru) se vyhni, dokud máš jiný tah.",
+        "Malé drahokamy spojuj brzy. Plocha posetá 2 a 4 se rychle zaplní.",
+        "Mysli o tah dopředu: po posunu spadne nový drahokam na náhodné prázdné políčko a může přistát přesně tam, kde ho nechceš.",
+        "Tři vrácení si nech na opravdové nouzové situace, třeba když se ti nějaký kámen dostane do rohu."
+      ]
+    },
+    {
+      "h": "Kolik tahů a bodů je na 2048 potřeba",
+      "p": [
+        "Nové drahokamy mají hodnotu 2 nebo 4, v průměru 2,2, a každý tah přidá přesně jeden. Nasbírat hodnotu 2048 do jednoho kamene znamená nejméně kolem 930 tahů, ve skutečnosti víc, protože na ploše vždy zůstávají i jiné drahokamy.",
+        "Každé spojení přičte ke skóre číslo nového kamene. Když drahokam 2048 postavíš jen z dvojek, dají všechna spojení cestou přesně 20 480 bodů. Proto skóre kolem 20 000 většinou znamená, že je diamant blízko."
+      ]
+    },
+    {
+      "h": "Odkud se vzalo 2048",
+      "p": [
+        "Původní 2048 vytvořil italský vývojář Gabriele Cirulli a zdarma ji vydal v březnu 2014. Udělal ji za víkend a nápad posouvat a spojovat pochází z mobilní hry Threes!, přes dřívější variantu jménem 1024.",
+        "Během několika týdnů ji hrály miliony lidí a otevřený kód vedl k nesčetným verzím. Tahle zachovává klasická pravidla a přidává vlastní kresby drahokamů, tři velikosti plochy, vracení tahů a ukládání hry."
+      ]
+    },
+    {
+      "h": "Další hry na zkoušku",
+      "p": [
+        "Baví tě spojování? Házej ovoce do sklenice a vypěstuj meloun ve hře [[fruit-merge]] nebo zaplňuj řady a sloupce ve hře [[block-puzzle]]. Bez jakéhokoli spěchu třiď barevné kuličky ve hře [[ball-sort]]. Další cvičení pro hlavu najdeš v kategorii [[cat:puzzle|hlavolamy]]."
+      ]
+    },
+    {
+      "h": "Otázky",
+      "faq": [
+        [
+          "Končí hra u 2048?",
+          "Ne. Po vytvoření diamantu 2048 můžeš na stejné ploše pokračovat ke 4096 a dál."
+        ],
+        [
+          "Uloží se moje hra?",
+          "Ano. Rozehraná hra i rekord se ukládají na tomto zařízení pro každou velikost plochy zvlášť, takže stránku můžeš zavřít a pokračovat později."
+        ],
+        [
+          "Jak funguje vracení tahů?",
+          "Za hru máš tři vrácení. Každé vezme zpět poslední tah i s body za něj. Dvakrát za sebou vrátit nejde."
+        ],
+        [
+          "Proč se objevila 4, a ne 2?",
+          "Jeden z deseti nových drahokamů je 4. Je to čistá náhoda, takže s tím počítej."
+        ],
+        [
+          "Dá se hrát bez klávesnice?",
+          "Ano. Na mobilu nebo tabletu přejížděj prstem, na počítači táhni myší po ploše."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Same name in Czech."
+}

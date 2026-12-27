@@ -1,0 +1,179 @@
+{
+  "title": "Slå ihop frukt",
+  "aka": [
+    "fruktspel",
+    "vattenmelonspel",
+    "suika game",
+    "fruit merge",
+    "släppa frukt spel"
+  ],
+  "seoTitle": "Slå ihop frukt – Gör en vattenmelon, gratis online",
+  "description": "Spela Slå ihop frukt gratis: släpp frukt i burken, para ihop två lika så att de blir en större och fortsätt hela vägen upp till vattenmelonen.",
+  "tagline": "Släpp, studsa, slå ihop och odla en vattenmelon.",
+  "time": "5–15 min",
+  "lede": "Ett studsigt, saftigt pussel med riktig fysik. Släpp små frukter i burken; när två likadana möts blir de nästa, större frukt, och en sammanslagning kan sätta igång nästa. Klättra från ett litet blåbär till en jättelik vattenmelon innan burken svämmar över.",
+  "controls": [
+    [
+      "Flytta musen eller fingret",
+      "Sikta med frukten ovanför burken"
+    ],
+    [
+      "Klicka, eller lyft fingret",
+      "Släppa frukten"
+    ],
+    [
+      "Piltangenterna eller A och D",
+      "Sikta med tangentbordet"
+    ],
+    [
+      "Space, Enter eller nedåtpilen",
+      "Släppa"
+    ]
+  ],
+  "sections": [
+    {
+      "h": "Så spelar du Slå ihop frukt",
+      "p": [
+        "Sikta med frukten ovanför burken och släpp den. Frukten rullar, studsar och staplas som riktiga föremål. När två frukter av samma sort rör vid varandra blir de en frukt av nästa storlek, precis där de möttes, och det blir plats i burken.",
+        "Bara de fem minsta frukterna släpps ner; allt större måste du odla fram genom att slå ihop. Spelet är slut när frukten når över den streckade linjen högst upp och stannar där i ungefär två sekunder. Linjen blinkar rött som varning först."
+      ]
+    },
+    {
+      "h": "Kontroller",
+      "controls": true
+    },
+    {
+      "h": "Fruktstegen och poängen",
+      "p": [
+        "Varje sammanslagning ger poängen för frukten som bildas. Remsan under burken visar hela stegen och lyser upp varje frukt du har gjort i spelet."
+      ],
+      "table": {
+        "head": [
+          "Steg",
+          "Frukt",
+          "Poäng när du gör den"
+        ],
+        "rows": [
+          [
+            "1",
+            "Blåbär",
+            "Släpps ner"
+          ],
+          [
+            "2",
+            "Körsbär",
+            "3"
+          ],
+          [
+            "3",
+            "Jordgubbe",
+            "6"
+          ],
+          [
+            "4",
+            "Lime",
+            "10"
+          ],
+          [
+            "5",
+            "Plommon",
+            "15"
+          ],
+          [
+            "6",
+            "Apelsin",
+            "21"
+          ],
+          [
+            "7",
+            "Äpple",
+            "28"
+          ],
+          [
+            "8",
+            "Persika",
+            "36"
+          ],
+          [
+            "9",
+            "Mango",
+            "45"
+          ],
+          [
+            "10",
+            "Kokosnöt",
+            "55"
+          ],
+          [
+            "11",
+            "Melon",
+            "66"
+          ],
+          [
+            "12",
+            "Vattenmelon",
+            "78"
+          ],
+          [
+            "Två vattenmeloner",
+            "Båda försvinner",
+            "200"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Kedjor och kombon",
+      "p": [
+        "En ny frukt dyker upp där de två föregående möttes och är större än båda. Därför hamnar den ofta mot en annan frukt i sin egen storlek och slås ihop igen. Tre eller fler sammanslagningar inom ungefär en sekund räknas som en kombo, och varje sammanslagning i en kombo ger dubbla poäng.",
+        "Nästa frukt visas högst upp, så du vet alltid vad som kommer. Blåbär och körsbär är vanligast; ett plommon, den största frukten som kan släppas, kommer ungefär en gång av tjugo."
+      ]
+    },
+    {
+      "h": "Tips för en hög poäng",
+      "ol": [
+        "Bygg i ett hörn. Håll din största frukt längst ner på ena sidan och låt storlekarna minska därifrån, som en trappa.",
+        "Begrav inte små frukter under stora. Ett blåbär som sitter fast på botten möter aldrig sin kompis.",
+        "Släpp varje frukt bredvid sin like, inte ovanpå högen. Frukt glider av runda toppar på sätt som är svåra att förutse.",
+        "Håll mitten av burken lägre än sidorna, så att ny frukt rullar mot paren du bygger.",
+        "Använd förhandsvisningen av nästa frukt för att planera två släpp framåt.",
+        "När linjen börjar blinka, släpp små frukter där de kan slås ihop direkt. En snabb sammanslagning sänker högen."
+      ]
+    },
+    {
+      "h": "Byggt med egen fysik",
+      "p": [
+        "Varje frukt är en cirkel i en liten fysiksimulering som körs åtta gånger per skärmuppdatering: tyngdkraften drar, överlappande frukter knuffar isär varandra i förhållande till sin storlek, och burkens väggar och botten håller allt på plats. Stora frukter knuffar små mer än tvärtom, och därför kan en ny melon lyfta halva burken.",
+        "Även fruktbilderna är ritade i kod, med egna ansikten, och målas en gång per skärmstorlek så att spelet flyter bra på mobilen."
+      ]
+    },
+    {
+      "h": "Fler spel att prova",
+      "p": [
+        "Gillar du sammanslagningen mest, prova [[2048]], där lika ädelstenar blir större. För ett pussel utan fysik, fyll rader i [[block-puzzle]]. Fler avkopplande spel finns bland de [[cat:casual|lättsamma spelen]]."
+      ]
+    },
+    {
+      "h": "Frågor",
+      "faq": [
+        [
+          "Går det att göra en vattenmelon?",
+          "Ja, men det kräver tålamod. Det går åt sammanslagningar motsvarande 2 048 blåbär, så god planering betyder mer än tur."
+        ],
+        [
+          "Sparas mitt spel?",
+          "Ja. Var varje frukt ligger och din poäng sparas på den här enheten med några sekunders mellanrum, så du kan stänga sidan och fortsätta senare."
+        ],
+        [
+          "Varför förlorade jag när frukten bara var över linjen en kort stund?",
+          "Den måste vara över linjen i ungefär två sekunder, och frukt du just har släppt räknas inte medan den faller. En hög som lägger sig över linjen avslutar spelet."
+        ],
+        [
+          "Kan jag spela med tangentbord?",
+          "Ja. Sikta med piltangenterna eller A och D och släpp med Space, Enter eller nedåtpilen."
+        ]
+      ]
+    }
+  ],
+  "nameNote": "Swedish name chosen from general knowledge; not checked against Swedish game portals."
+}
