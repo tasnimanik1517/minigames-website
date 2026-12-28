@@ -397,7 +397,7 @@
   function voice(net, cfg) {
     cfg = cfg || {};
     var h = MG.h, MAX = 6;
-    var on = false, joining = false, stream = null, muted = false, ice = STUN, peers = {}, others = {}, gone = false, noteTimer = 0;
+    var on = false, joining = false, joinSeq = 0, stream = null, muted = false, ice = STUN, peers = {}, others = {}, gone = false, noteTimer = 0;
     var sid = randCode(8); // this voice chat on this page; a reload gets a new one, so the others know to call again
     var el = h('div', { class: 'mg-voice' });
     var joinBtn = h('button', { class: 'mg-chip mg-voice-join', type: 'button' });
@@ -420,12 +420,13 @@
     function render() {
       if (gone) return;
       joinBtn.hidden = on; muteBtn.hidden = !on; leaveBtn.hidden = !on; count.hidden = !on;
-      joinBtn.disabled = joining;
+      joinBtn.disabled = false;
       var waiting = othersIn();
       joinBtn.classList.toggle('is-invite', !joining && waiting > 0);
       joinBtn.innerHTML = VOICE_ICONS.mic + '<span></span>';
       joinBtn.lastChild.textContent = joining ? 'Connecting…' : waiting > 0 ? 'Join voice chat' : 'Voice chat';
-      joinBtn.setAttribute('aria-label', joining ? 'Connecting…' : waiting > 0 ? 'Join voice chat' : 'Start voice chat');
+      joinBtn.setAttribute('aria-label', joining ? 'Cancel connecting voice chat' : waiting > 0 ? 'Join voice chat' : 'Start voice chat');
+      joinBtn.setAttribute('title', joining ? 'Tap to cancel' : '');
       if (on) {
         var off = !track() || muted;
         muteBtn.innerHTML = off ? VOICE_ICONS.micOff : VOICE_ICONS.mic;
@@ -572,20 +573,48 @@
     function join() {
       if (on || joining || gone) return;
       if (!window.RTCPeerConnection) { say('Voice chat does not work in this browser.'); return; }
-      joining = true; render();
+      var my = ++joinSeq;
+      joining = true;
+      say('Allow the microphone in your browser to talk. If you block it, you can still listen.', 12000);
+      render();
       var md = navigator.mediaDevices;
       var mic = md && md.getUserMedia ? md.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true }, video: false }) : Promise.reject({ name: 'NotSupportedError' });
       var why = '';
-      Promise.all([iceServers(), mic.then(function (s) { return s; }, function (e) { why = (e && e.name) || ''; return null; })]).then(function (r) {
+      var micWait = mic.then(function (s) { return s; }, function (e) { why = (e && e.name) || ''; return null; });
+      // Some browsers leave the microphone prompt pending without showing it clearly (or the player
+      // misses it). Never leave the button stuck on Connecting: after a short wait, join listen-only.
+      // If the microphone arrives late, attach it then; if the player cancelled or left, stop it.
+      var micSlow = new Promise(function (res) { setTimeout(function () { res('slow'); }, 12000); });
+      Promise.all([iceServers(), Promise.race([micWait, micSlow])]).then(function (r) {
+        if (my !== joinSeq || gone) { if (r[1] && r[1] !== 'slow') r[1].getTracks().forEach(function (t) { t.stop(); }); return; }
         joining = false;
-        if (gone) { if (r[1]) r[1].getTracks().forEach(function (t) { t.stop(); }); return; }
-        ice = r[0]; stream = r[1]; muted = false; on = true;
-        if (!stream) say(/^(NotAllowed|Security)Error$/.test(why) ? 'Microphone blocked. You can still listen. To talk, allow the microphone for this site in your browser.' : 'No microphone found. You can still listen to the other players.', 9000);
+        ice = r[0]; stream = r[1] === 'slow' ? null : r[1]; muted = false; on = true;
+        if (r[1] === 'slow') {
+          say('Microphone did not answer. You can still listen. To talk, leave voice chat and tap Voice chat again, then allow the microphone.', 10000);
+          micWait.then(function (s) {
+            if (!s) return;
+            if (on && my === joinSeq && !stream) {
+              stream = s; muted = false;
+              for (var k in peers) useMic(peers[k].pc);
+              say('Microphone is on. The others hear you once they join.', 5000);
+              render();
+            } else {
+              s.getTracks().forEach(function (t) { t.stop(); });
+            }
+          });
+        }
+        else if (!stream) say(/^(NotAllowed|Security)Error$/.test(why) ? 'Microphone blocked. You can still listen. To talk, allow the microphone for this site in your browser.' : 'No microphone found. You can still listen to the other players.', 9000);
         else say('Voice chat is on. The others hear you once they join.', 5000);
         net.signal(null, { k: 'join', s: sid });
         MG.event('voice_join', { mic: !!stream });
         render();
       });
+    }
+    function cancelJoin() {
+      if (!joining) return;
+      joinSeq++; joining = false;
+      say('Voice chat cancelled.', 4000);
+      render();
     }
     function leave() {
       if (!on) return;
@@ -596,7 +625,7 @@
     }
     function destroy() { gone = true; for (var k in peers) drop(+k); el.remove(); note.remove(); sink.remove(); if (notice) notice.remove(); }
     var notice = IN_APP ? appNotice(net, cfg.root) : null;
-    joinBtn.addEventListener('click', function () { MG.sfx.tap(); if (notice) notice.hidden = false; join(); });
+    joinBtn.addEventListener('click', function () { MG.sfx.tap(); if (joining) { cancelJoin(); return; } if (notice) notice.hidden = false; join(); });
     leaveBtn.addEventListener('click', function () { MG.sfx.tap(); leave(); });
     muteBtn.addEventListener('click', function () {
       var t = track(); if (!t) return;
