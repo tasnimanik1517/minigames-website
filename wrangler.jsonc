@@ -14,6 +14,11 @@
     "bindings": [{ "name": "ROOMS", "class_name": "GameRoom" }]
   },
   "migrations": [{ "tag": "v1", "new_sqlite_classes": ["GameRoom"] }],
+  // At most this many new AI mixes a minute for one visitor (see craftAllowed in worker.js). Kept
+  // roomy because many phones on one mobile network can share an address.
+  "ratelimits": [
+    { "name": "CRAFT_LIMIT", "namespace_id": "1001", "simple": { "limit": 40, "period": 60 } }
+  ],
   // Worker Previews (branch builds after "Switch to Worker Previews" in the dashboard): each
   // preview gets its own rooms. Production ignores this block.
   "previews": {

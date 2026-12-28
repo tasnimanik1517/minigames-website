@@ -71,7 +71,28 @@ function parseResult(text) {
   return { name: name, emoji: emoji };
 }
 
-async function craft(url, env, ctx) {
+// New pairs one visitor may ask the AI for (CRAFT_LIMIT in wrangler.jsonc), so a script cannot use up the
+// Groq quota for everyone. Pairs already in the cache are answered before this and never count. The game
+// treats the refusal like any failed mix. Worker Previews have no limiter and allow everything.
+async function craftAllowed(request, env) {
+  if (!env.CRAFT_LIMIT) return true;
+  let ip = request.headers.get('CF-Connecting-IP') || 'unknown';
+  // One IPv6 connection owns a whole /64, so the limit is per /64 there.
+  if (ip.includes(':')) {
+    const [head, tail] = ip.split('::');
+    const parts = head ? head.split(':') : [];
+    if (tail !== undefined) {
+      const end = tail ? tail.split(':') : [];
+      while (parts.length + end.length < 8) parts.push('0');
+      parts.push(...end);
+    }
+    ip = parts.slice(0, 4).join(':');
+  }
+  const { success } = await env.CRAFT_LIMIT.limit({ key: ip });
+  return success;
+}
+
+async function craft(request, url, env, ctx) {
   const a = cleanName(url.searchParams.get('a'));
   const b = cleanName(url.searchParams.get('b'));
   if (!a || !b) return json({ error: 'bad_input' }, 400);
@@ -81,6 +102,7 @@ async function craft(url, env, ctx) {
   if (hit) return hit;
 
   if (!env.GROQ_API_KEY) return json({ error: 'unconfigured' }, 503);
+  if (!(await craftAllowed(request, env))) return json({ error: 'busy' }, 429, { 'Retry-After': '60', 'Cache-Control': 'no-store' });
 
   // gpt-oss is a reasoning model: without reasoning_effort "low" it can spend
   // the whole token budget on hidden reasoning and return empty content, so
@@ -168,7 +190,7 @@ export default {
     }
     if (url.pathname === '/api/craft') {
       if (request.method !== 'GET') return json({ error: 'bad_input' }, 400);
-      return craft(url, env, ctx);
+      return craft(request, url, env, ctx);
     }
     const res = await env.ASSETS.fetch(request);
     // Anything that is not a page of this site answers 410 Gone instead of 404. Search Console lists
